@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (317) ===
+=== DERIVATION_CLASS: regular (319) ===
 
 
 
@@ -389,6 +389,37 @@ English Proto Input: *lḗwijaną
 ### Orthography & surface
 
 Outcome: lǣwan
+
+
+
+### Lexeme report
+
+#### Inherited rather than inserted \emph{w}
+
+West Saxon *lǣwan* ‘betray’ is the class-I weak infinitive, with
+Gothic *lēwjan* ‘betray’ and Old High German *gi-lāen* ‘betray’
+as comparative evidence. In this verb the labial belongs to the
+inherited stem. It did not enter the paradigm as in *sāwan* ‘sow’.
+After [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering),
+\emph{*lāwijaną} has a high front vowel after the labial. The root
+vowel fronts directly under [SC101 EAFLongAFronting](#rule-EAFLongAFronting),
+before the later English i-mutation stage. The current models agree in
+the preserved labial and the outcome *lǣwan*; the loss of the synchronic
+conditioning vowel and glide is later [@RingeTaylor2014, pp. 150--152].
+
+#### The past does not inherit the infinitive's history
+
+The Northumbrian preterites *bilēde* ‘betrayed’ and *belēede*
+‘betrayed’ are prefixed comparisons, not variants of the selected
+infinitive. An earlier third singular \emph{*lēwidē} gives the
+proper separate environment for loss of the labial, yielding hiatus.
+Ringe and Taylor allow syncope or contraction for the short-tail
+part of this history and interpret the repeated vowel of the second
+spelling as levelling. West Saxon *lǣwde* ‘betrayed’ instead retains
+the labial by paradigmatic generalization. Neither the Northern
+prehistorical sequence nor the West Saxon levelled one licenses a
+general deletion of an adjacent weak high vowel in the infinitive
+[@Campbell1959, pp. 100, 328; @RingeTaylor2014, pp. 259--260, 318].
 # bier
 PROTO: *bḗrō
 EXPECTED: bǣr
@@ -1549,6 +1580,54 @@ English Proto Input: *féxtaną
 
 Old English Orthography: *féohtan
 Outcome: feohtan
+# filter
+PROTO: *sḯx
+EXPECTED: sēoh
+OUTPUTS: sēoh
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *sḯx
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *sīox<br>OE Ws Io Merger: *sēox |
+
+
+
+### Orthography & surface
+
+Old English Orthography: *sēoh
+Outcome: sēoh
+
+
+
+### Lexeme report
+
+#### The verb and its grades
+
+This class I strong verb is distinct from the homophonous Old English infinitive *sēon* ‘see’. Seebold's comparative stem \emph{*seihw-a-} links Old High German *sīhan* and Old Frisian *sīa* with the English verb ‘strain, filter’, also used intransitively of oozing. Ringe and Taylor reconstruct a long root vowel and a voiceless labiovelar for the inherited infinitive \emph{*sīhʷaną}, in agreement with Orel's long vowel; Kroonen prints an unmarked *i* in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}. The contrasting participial grade is historically voiced, as shown by *āsiwen* and *āseowen* ‘strained’. It does not have a voiceless dorsal followed by a labial and is not an exception to medial delabialization [@Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 178–179, 344–345; @Orel2003, pp. 329–330; @Kroonen2013, pp. 435–436].
+
+#### The selected command
+
+The singular command [_sēoh_]{.iv lang=oe sort=seoh role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:14:1"} 'strain!' occurs in *Sēoh þurh clāþ* ‘strain through cloth’ (*Leechdoms* II.24.1 and III.14.18, as cited by Bosworth and Toller). CAPR selects the endingless West Germanic imperative with long root vowel and final dorsal, \emph{*sī́x}. The earlier strong singular imperative and its ending history are not separately scored here. The derivational input is after the disappearance of final labialization; it is not the Proto-Germanic infinitive with its suffix removed by the medial law. A final dorsal survives, as it does in the independently attested *þurhsēah* ‘strained through’ of *Bede* V.12, a past singular instead of an imperative. [@BosworthToller1898, s.v. *seón* ‘strain’; @RingeTaylor2014, pp. 48–49, 344; @Campbell1959, pp. 186–187 §464].
+
+Breaking gives \emph{*sīox} in all three orders. Since the dorsal is
+word-final, there is no intervocalic labial loss, no loss of the
+dorsal, and no hiatus to contract. The former output *sīoh* thus
+had the right consonant and the right early nucleus, but the wrong
+late vowel quality. The West Saxon merger of \emph{*īo} with
+\emph{*ēo} gives \emph{*sēox}; the written form *sēoh* follows
+without changing the original breaking or the treatment of the
+dorsal. The shortening of a diphthong or assimilation to a following
+vowel is not involved [@HoggGrammar1992, pp. 185--187, §§5.155--156;
+@RingeTaylor2014, pp. 338--339].
+
+#### The prefixed evidence
+
+In *Christ* C 1086 (1088 in the numbering used by Bosworth and Toller), *biseon mid swate* ‘sprinkled with blood’ describes the cross in parallel with *blode bistemed*. Despite looking like an infinitive, it is used as a participle; the prefixed infinitive \emph{*bisīhwan} is a comparative projection, not the earlier cell of that token. The short prefix is independently supported by Germanic *bi* and Seebold's \emph{bi-} comparisons. Cockayne's *āsiwen* and the genitive *āseownes* ‘of strained [honey]’ show an overt labial in another prefix and a distinct grade. Do not select an unprefixed stem to match a prefixed attestation or resolve the unusual *biseon* by assigning it to the ordinary voiced grade without further evidence [@BosworthToller1898, s.vv. *be-seón*, *seón*; @Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 65, 344–345].
 # filth
 PROTO: *fūliþǭ
 EXPECTED: fȳlþe
@@ -4255,6 +4334,40 @@ English Proto Input: *márkō
 ### Orthography & surface
 
 Outcome: mearc
+
+
+
+### Lexeme report
+
+#### A boundary noun
+
+Old English *mearc* ‘boundary, district’ is a feminine noun. The land
+boundaries assembled under this headword in Bosworth and Toller's supplement
+include inflected *mearce* ‘boundary’ in the charter description that
+distinguishes Eadgifu's boundary from the bishop's. That case form is not
+the selected citation cell. The verb *mearcian* ‘mark, fix bounds’ is not
+the target; a resemblance between the English gloss *march* and a modern
+verb does not change the grammatical identity of the comparison
+[@BosworthToller1898, s.vv. *mearc*, *mearcian*].
+
+Kroonen's feminine \emph{*markō-} ‘boundary, region’ has Gothic
+*marka* ‘boundary’, Old Saxon *marka* ‘border, region’ and Old High German
+*marka* ‘border, region’ alongside the Old English noun. The long
+ending in the selected nominative \emph{*márkō} represents this formation,
+not the ending of the related verb or of the distinct neuter noun for
+a mark. Related non-Germanic boundary terms support an old territorial
+sense, without deciding the precise verbal prehistory of the noun
+[@Kroonen2013, p. 355].
+
+#### Breaking and the loss of the ending
+
+The raised ending first appears as \emph{*u}; brightening supplies
+the front root vowel and breaking before the cluster gives
+\emph{*mearku}. The final high vowel falls after the heavy stem.
+All three orders therefore reach *mearc*. The surviving break in
+the stressed vowel is distinct from the loss of the ending,
+and does not require the separate form of the verb
+[@Campbell1959, pp. 53--54, 227--229; @Kroonen2013, p. 355].
 # mast
 PROTO: *mástaz
 EXPECTED: mæst
@@ -5189,6 +5302,62 @@ English Proto Input: *sáumaz
 ### Orthography & surface
 
 Outcome: sēam
+# see
+PROTO: *séxwaną
+EXPECTED: sēon
+OUTPUTS: sēon
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *séxwaną
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *séoxwaną<br>OE Heavy Syllable Nasal Apocope: *séoxwan<br>OE Secondary Nasalization: *séoxwąn<br>OE Post Velar W Loss: *séoxąn<br>OE Weak Tail Reduction: *séoxan<br>OE H Loss: *séoan<br>OE Contraction: *sḗon |
+
+
+
+### Orthography & surface
+
+Outcome: sēon
+
+
+
+### Lexeme report
+
+#### The inherited verb
+
+Gothic *saiƕan* ‘see’ preserves the inherited voiceless labiovelar in the infinitive. Old Saxon and Old High German *sehan* write a dorsal without a labial, and Old Frisian *siā* and Old Norse *sjá* reflect their own subsequent histories. Kroonen connects the Germanic verb with the Indo-European family of Latin *sequor* ‘follow’; the semantic connection is following with the eye, not a reconstruction of the English inflection. CAPR writes the comparative infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as a dorsal and labial sequence, not claiming that Proto-Germanic itself already had the West Germanic cluster [@Kroonen2013, pp. 431–432; @Orel2003, p. 323; @Seebold1970, pp. 387–388; @RingeTaylor2014, pp. 48–50, 315].
+
+#### The infinitive and the rest of the paradigm
+
+The selected simplex [_sēon_]{.iv lang=oe sort=seon role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14:1"} 'see' is the infinitive after *mæge* ‘may’ in the Old English *Boethius* 38.5 (Fox p. 206, line 21, as cited by Bosworth and Toller). The Cotton variant *gesion* has a prefix and is not the selected token. The inflected infinitive *tō sēonne* ‘to see’ in the Old English *Orosius* has a different ending. The common West Saxon *ġesēon* ‘see’ is another valuable comparison, not a reason to identify all three words [@BosworthToller1898, s.v. *seón*; @Bosworth1859, p. 52].
+
+West Saxon past singular *seah* ‘saw’ keeps final *h*; its root is not the intervocalic input of the infinitive. The plural *sāwon* ‘saw’ and the participle *sewen* ‘seen’ show the voiced alternant, while the corresponding Anglian forms have a levelled dorsal. These cells illuminate the inherited alternations without requiring the same consonant development in every member of the paradigm [@RingeTaylor2014, pp. 315–317, 344–345].
+
+#### Two losses and a contraction
+
+In the reconstruction through \emph{*sehwan}, breaking gives the short
+diphthong before the labial of the inherited dorsal is lost. After
+delabialization the dorsal itself is intervocalic; its loss leaves
+\emph{*seoan}, still with two syllabic nuclei. The first is short until
+contraction makes \emph{*sēon}. The acute carried by the executable
+notation survives that step; it is not an extra vowel or an independent
+condition on lengthening. The first-person form \emph{*sehu}, where the
+labial has become syllabic, is a different history
+[@Campbell1959, pp. 98--99, 185--187, §§234--235, 461, 464;
+@RingeTaylor2014, pp. 178, 315--317].
+
+All three orders formerly produced *seohwan*; separating medial
+delabialization and dorsal loss corrected that consonantal history
+but left *seoan*. With contraction the same inherited input now
+gives *sēon* in all three orders. The early Mercian spellings in the
+paradigm do not invalidate this path for West Saxon: a front vowel
+that had already been smoothed before dorsal loss met the weak
+vowel as a monophthong, and its contraction could therefore yield a
+different nucleus [@RingeTaylor2014, pp. 315--317].
 # seek
 PROTO: *sōkijaną
 EXPECTED: sēċan
@@ -5866,6 +6035,44 @@ English Proto Input: *sḗaną
 ### Orthography & surface
 
 Outcome: sāwan
+
+
+
+### Lexeme report
+
+#### The infinitive and the source of the labial
+
+Old English *sāwan* ‘sow’ is an infinitive, not the preterite
+*sēow* ‘sowed’. Its infinitival syntax is clear after *dyrren* ‘dare’
+in the *Pastoral Care* (Sweet, p. 427, l. 18). Gothic *saian* ‘sow’
+supports the comparative verb without the medial labial. Old Saxon
+*sājan* illustrates a different response to the original hiatus; the
+Old English medial \emph{w} is not inherited from the Gothic form
+[@Sweet1871, p. 427; @BosworthToller1898, s.v. *sáwan*;
+@RingeTaylor2014, pp. 12, 150--152].
+
+Þórhallsdóttir locates the phonetic source of \emph{w} before a syllabic
+\emph{*u}, in such cells as the first-person present and the plural
+preterite. The patterned agreement with the preterite and with verbs
+that did historically contain \emph{w} helps account for its extension.
+The infinitive ends in a low vowel and does not have the originating
+phonetic environment. The labial in this cell is therefore a case of
+paradigmatic spread, not a separate sound law conditioned by being
+an infinitive [@Thorhallsdottir1993, pp. 120, 126--127, 136].
+
+#### The protected low vowel
+
+[SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering) gives
+\emph{*sāaną}. [SC102 EAFHiatusWInsertion](#rule-EAFHiatusWInsertion)
+models the already generalized labial at this point; with a following
+low rather than high front vowel it blocks
+[SC101 EAFLongAFronting](#rule-EAFLongAFronting). Compare *lǣwan*
+‘betray’, in which inherited \emph{w} before a high front vowel
+does not block fronting. A and B2 change the end of the word before
+SC102 EAFHiatusWInsertion; the compatibility order does so after it.
+All preserve the relevant vowel context and yield *sāwan*.
+The match demonstrates the protection, not direct phonetic insertion
+between the two low vowels [@RingeTaylor2014, pp. 150--152].
 # span
 PROTO: *spánnaną
 EXPECTED: spannan
@@ -7842,6 +8049,41 @@ English Proto Input: *wúndōdē
 ### Orthography & surface
 
 Outcome: wundude
+
+
+
+### Lexeme report
+
+#### The West Saxon past
+
+Old English *wundude* ‘wounded’ is a third-person singular preterite
+of weak *wundian* ‘wound’, not an infinitive or participle. In the
+*Pastoral Care* the treatment of the body is described with this
+finite form. The other written variants in the same early West Saxon
+tradition are evidence for the distribution of weak vowels, not
+interchangeable spellings of every cell
+[@BosworthToller1898, s.v. *wundian*; @StauslandJohnsen2015, pp. 20, 28--29].
+
+#### The medial vowel
+
+Stausland Johnsen compares the preterite \emph{*wundōdē} with a
+participial form ending in \emph{*u}. After shortening, the vowel of
+the preterite remains medial and is shorter than the vowel of the
+participle after its final high vowel falls. The proposed raising of
+the medial vowel gives *wundude*; the participial counterpart with
+a final reduced syllable has *a*, not the same development. The
+derivational input writes the root stress explicitly; the contrasting
+participle is not substituted for it
+[@StauslandJohnsen2015, pp. 28--31].
+
+All three models distinguish shortening from
+[SC099 OEMedUnstressedORaising](#rule-OEMedUnstressedORaising):
+\emph{*wúndōdē} passes through \emph{*wúndodē} and
+\emph{*wúndudē} before the final vowel becomes *e*. The retained
+medial *u* agrees with the root vowel's protection from subsequent
+lowering. This is a result for the specified early West Saxon cell,
+not a claim that the same medial quality persists in every tradition
+[@Campbell1959, p. 156, §373; @StauslandJohnsen2015, pp. 28--31].
 # wring
 PROTO: *wrínganą
 EXPECTED: wringan
@@ -10415,14 +10657,14 @@ English Proto Input: *stráwjaną
 
 Old English Orthography: *strīeġan
 Outcome: strīeġan
-=== DERIVATION_CLASS: known_unmodelled (5) ===
+=== DERIVATION_CLASS: known_unmodelled (3) ===
 
 
 
 # call
 PROTO: *gakáwiθi
-EXPECTED: ġeċēð
-OUTPUTS: ġecēaiþ
+EXPECTED: ġeċīġð
+OUTPUTS: ġeceiþ
 
 
 
@@ -10432,14 +10674,14 @@ English Proto Input: *gakáwiθi
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *gakáwiθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Aw Long Diphthong: *gakḗawiθ<br>EAF Brightening Unstressed: *gækḗawiθ<br>OE Velar Palatalization: *ʝækḗawiθ<br>OE Prefix A Reduction: *ʝikḗawiθ<br>OE W Loss Before I: *ʝikḗaiθ<br>OE Prefix I Reduction: *ʝekḗaiθ<br>OE Palatal Fricative Merger: *jekḗaiθ |
+| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *gakáwiθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *gækáwiθ<br>EAF Brightening: *gækæwiθ<br>OE Velar Palatalization: *ʝækæwiθ<br>OE Prefix A Reduction: *ʝikæwiθ<br>OE I Umlaut: *ʝikewiθ<br>OE W Loss Before I: *ʝikeiθ<br>OE Prefix I Reduction: *ʝekeiθ<br>OE Palatal Fricative Merger: *jekeiθ |
 
 
 
 ### Orthography & surface
 
-Old English Orthography: ġ*ekḗaiþ
-Outcome: ġecēaiþ
+Old English Orthography: ġ*ekeiþ
+Outcome: ġeceiþ
 
 
 
@@ -10447,54 +10689,66 @@ Outcome: ġecēaiþ
 
 #### The comparative verb
 
-The Old English verb treated here is West Saxon *ċīeġan* ‘call’ beside Anglian and Kentish *ċēġan* ‘call’, with Old High German *gikewen* ‘call’. It is not the ancestor of Modern English *call*, which belongs with Old Norse *kalla*. Kroonen compares the former verb under [kaujan-]{.recon} ‘call, shout’; CAPR writes the simplex citation with root stress and an infinitival ending, \emph{*káwjaną}. Ringe and Taylor reconstruct a West Germanic geminated infinitive; neither its geminate nor the infinitival suffix belongs in the inherited third singular [@Kroonen2013, pp. 278–279, 282; @RingeTaylor2014, pp. 206, 247].
+West Saxon *ċīeġan* ‘call’ belongs with Anglian and Kentish *ċēġan*
+‘call’ and Old High German *gikewen* ‘call’, not with Old Norse *kalla*
+‘call’, the source of the modern English verb. The comparative citation
+\emph{*káwjaną} is the simplex. Ringe and Taylor reconstruct a West
+Germanic geminated infinitive whose subsequent diphthong is subject to
+mutation. The inherited third singular did not have that geminate or the
+infinitive's suffix, so its original nucleus cannot be read back from
+the infinitive [@Kroonen2013, pp. 278--279, 282;
+@RingeTaylor2014, pp. 206, 247, 260].
 
-#### The selected Mercian present
+#### Two witnesses for the present
 
-The interlinear gloss [_geceð_]{.iv lang=oe sort=geceth role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:14:1"} 'calls' stands over Latin *invocat*, with *abyssus* as subject and *abyssum* as object, in the Vespasian Psalter. It is the prefixed third-person present indicative singular. Sweet cites it as Psalm 41:11 in the glossary; the edited Latin text marks the line with verse number 8. The letters on the page do not show vowel length or palatalization. [_ġeċēð_]{.iv lang=oe sort=geceth role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:14:2"} 'calls' is a normalization informed by the Mercian history, not a diplomatic transcription [@Sweet1885, pp. 245, 609; @Campbell1959, p. 100, §237.1b; @RingeTaylor2014, p. 260].
+Sweet's Hatton text of the *Pastoral Care* has *gecigð* ‘calls down’
+at p. 39, l. 9; the Cotton counterpart on p. 38 agrees. The subject
+is the man who grows proud and draws his judge's wrath upon himself.
+The form is the prefixed third-person present indicative singular.
+The normalized [_ġeċīġð_]{.iv lang=oe sort=gecigeth role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:26" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:26:1"} ‘calls down’
+preserves the witness's vowel spelling, root-final *g* and dental
+letter, while adding editorial length and palatal marking. Campbell
+compares *ċīeġþ* ‘calls’ with forms with *ī* and *ȳ*, and explains the
+g-retaining inflection by extension from the fuller stem. The early
+West Saxon spelling *i* is not proof that all varieties of West Saxon
+had already completed the same merger of *īe*
+[@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328;
+@RingeTaylor2014, pp. 338--339, 351].
 
-The derivational input \emph{*gakáwiθi} represents Ringe and Taylor's Proto-West-Germanic reconstruction for this prefixed cell, with CAPR's root-accent and dorsal/dental notation. The prefix continues inherited unstressed \emph{*ga-}; a cognate prefix in High German makes it unnecessary to posit an English invention. This does not put the whole selected inflection back into Proto-Germanic. Old English *gecede* ‘called’ and *geced* ‘called’ belong to separate weak preterite and participial cells. In the Vespasian canticle gloss *þu bist geced* ‘you will be called’, the participle is part of a passive periphrasis, not another spelling of the present [@Sweet1885, pp. 416, 609; @RingeTaylor2014, pp. 206, 260].
+The Mercian Vespasian Psalter writes
+[_geceð_]{.iv lang=oe sort=geceth role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:37:1"} ‘calls’ over
+Latin *invocat*, with *abyssus* as subject and *abyssum* as object.
+Sweet's glossary cites Psalm 41:11 even though the printed line is
+numbered 8. Normalized *ġeċēð* attests contraction, not the West Saxon
+retention of a stem consonant. The canticle's *þu bist geced*
+‘you will be called’ and weak preterite *gecede* ‘called’ belong to
+different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
+@RingeTaylor2014, pp. 260, 318].
 
-#### Two stages still to distinguish
+#### What the derivation does not yet explain
 
-The loss of the labial before the front suffix leaves hiatus in the stressed root. The historical account then contracts the front vowels to *ē*. This is not the weak-suffix reduction seen in *liccian* ‘lick’. CAPR's foot restriction now keeps the stressed *e* in A and B2 but does not contract the resulting nucleus. Both yield *ġeceiþ* for the present, while compatibility yields *ġecēaiþ* from its differently prepared nucleus. The diagnostic West Germanic participle yields *ġeceid* in A and B2 and *ġecēaid* in compatibility; these are predictions, not attestations or replacements for the Mercian target. The remaining front-hiatus contraction should be adjudicated separately from both weak-vowel reduction and the contraction of broken nuclei [@Campbell1959, p. 100, §237.1b; @RingeTaylor2014, pp. 260, 318].
-# filter
-PROTO: *sḯx
-EXPECTED: sēoh
-OUTPUTS: sīoh
+The derivational input \emph{*gakáwiθi} keeps the inherited unstressed
+prefix and root accent. A and B2 exclude this high-front environment
+from the retained long-diphthong proxy. With the same restriction,
+the compatibility order no longer makes a long diphthong here.
+Fronting and mutation feed loss of the labial before the high front
+vowel, leaving root hiatus in all three orders; none resolves it
+to the West Saxon paradigm. The three outputs are *ġeceiþ*.
+The earlier compatibility prediction was *ġecēaiþ*.
 
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *sḯx
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *sīox |
-
-
-
-### Orthography & surface
-
-Old English Orthography: *sīoh
-Outcome: sīoh
-
-
-
-### Lexeme report
-
-#### The verb and its grades
-
-This class I strong verb is distinct from the homophonous Old English infinitive *sēon* ‘see’. Seebold's comparative stem \emph{*seihw-a-} links Old High German *sīhan* and Old Frisian *sīa* with the English verb ‘strain, filter’, also used intransitively of oozing. Ringe and Taylor reconstruct a long root vowel and a voiceless labiovelar for the inherited infinitive \emph{*sīhʷaną}, in agreement with Orel's long vowel; Kroonen prints an unmarked *i* in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}. The contrasting participial grade is historically voiced, as shown by *āsiwen* and *āseowen* ‘strained’. It does not have a voiceless dorsal followed by a labial and is not an exception to medial delabialization [@Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 178–179, 344–345; @Orel2003, pp. 329–330; @Kroonen2013, pp. 435–436].
-
-#### The selected command
-
-The singular command [_sēoh_]{.iv lang=oe sort=seoh role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:14:1"} 'strain!' occurs in *Sēoh þurh clāþ* ‘strain through cloth’ (*Leechdoms* II.24.1 and III.14.18, as cited by Bosworth and Toller). CAPR selects the endingless West Germanic imperative with long root vowel and final dorsal, \emph{*sī́x}. The earlier strong singular imperative and its ending history are not separately scored here. The derivational input is after the disappearance of final labialization; it is not the Proto-Germanic infinitive with its suffix removed by the medial law. A final dorsal survives, as it does in the independently attested *þurhsēah* ‘strained through’ of *Bede* V.12, a past singular instead of an imperative. All three current orders produce *sīoh*. The retained dorsal is right; the remaining difference is the long broken vowel [@BosworthToller1898, s.v. *seón* ‘strain’; @RingeTaylor2014, pp. 48–49, 344; @Campbell1959, pp. 186–187 §464].
-
-#### The prefixed evidence
-
-In *Christ* C 1086 (1088 in the numbering used by Bosworth and Toller), *biseon mid swate* ‘sprinkled with blood’ describes the cross in parallel with *blode bistemed*. Despite looking like an infinitive, it is used as a participle; the prefixed infinitive \emph{*bisīhwan} is a comparative projection, not the earlier cell of that token. The short prefix is independently supported by Germanic *bi* and Seebold's \emph{bi-} comparisons. Cockayne's *āsiwen* and the genitive *āseownes* ‘of strained [honey]’ show an overt labial in another prefix and a distinct grade. Do not select an unprefixed stem to match a prefixed attestation or resolve the unusual *biseon* by assigning it to the ordinary voiced grade without further evidence [@BosworthToller1898, s.vv. *be-seón*, *seón*; @Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 65, 344–345].
+The first missing consonantal result is not just typesetting. The
+palatalization stage gives a palatal consonant in the prefix but
+still has a velar stop at the beginning of the root. The following
+low front vowel is not sufficient for the model's medial stop
+environment. Separately, even palatalizing that stop would not supply
+the stem-final palatal of the West Saxon paradigm: the current order
+has inherited singleton labial loss, not extension of the West
+Saxon g-stem. The dental letters *þ* and *ð* vary in spelling and do
+not diagnose a different historical descent of the inherited dental.
+The Mercian contraction is independently real, but neither a general
+front-hiatus replacement nor a respelling would derive the attested
+West Saxon cell [@Campbell1959, pp. 100, 328; @RingeTaylor2014,
+pp. 203--204, 247, 260, 318].
 # fire
 PROTO: *fūri
 EXPECTED: fȳre
@@ -10589,44 +10843,6 @@ form and from the later analogical surface result.
 | lexeme-level heteroclitic headword | [fōr]{.recon} 'fire' ~ _\*fun-_ | comparative background only | fire family | explains the wider lexeme, but not the selected oblique input |
 | selected oblique-input proxy | [_\*fūri_]{.iv lang=pgmc sort=furi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86" occ_id="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86:1"} | regular output: [_fȳr_]{.iv lang=oe sort=fyr role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86" occ_id="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86:2"} 'fire' | [_fȳr_]{.iv lang=oe sort=fyr role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86" occ_id="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:86:3"} 'fire' | regular output; exact ancestral cell remains qualified |
 | later analogical surface form | — | attested [_fȳre_]{.iv lang=oe sort=fyre role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:87" occ_id="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:87:1"} 'fire' with restored _-e_ | [_fȳre_]{.iv lang=oe sort=fyre role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:87" occ_id="Germanic/docs/lexeme_reports/model_entries/2013-fire-fȳre.model.md:87:2"} 'fire' | genuine OE target, but not the direct phonological output |
-# see
-PROTO: *séxwaną
-EXPECTED: sēon
-OUTPUTS: seoan
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *séxwaną
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *séoxwaną<br>OE Heavy Syllable Nasal Apocope: *séoxwan<br>OE Secondary Nasalization: *séoxwąn<br>OE Post Velar W Loss: *séoxąn<br>OE Weak Tail Reduction: *séoxan<br>OE H Loss: *séoan |
-
-
-
-### Orthography & surface
-
-Outcome: seoan
-
-
-
-### Lexeme report
-
-#### The inherited verb
-
-Gothic *saiƕan* ‘see’ preserves the inherited voiceless labiovelar in the infinitive. Old Saxon and Old High German *sehan* write a dorsal without a labial, and Old Frisian *siā* and Old Norse *sjá* reflect their own subsequent histories. Kroonen connects the Germanic verb with the Indo-European family of Latin *sequor* ‘follow’; the semantic connection is following with the eye, not a reconstruction of the English inflection. CAPR writes the comparative infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as a dorsal and labial sequence, not claiming that Proto-Germanic itself already had the West Germanic cluster [@Kroonen2013, pp. 431–432; @Orel2003, p. 323; @Seebold1970, pp. 387–388; @RingeTaylor2014, pp. 48–50, 315].
-
-#### The infinitive and the rest of the paradigm
-
-The selected simplex [_sēon_]{.iv lang=oe sort=seon role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14:1"} 'see' is the infinitive after *mæge* ‘may’ in the Old English *Boethius* 38.5 (Fox p. 206, line 21, as cited by Bosworth and Toller). The Cotton variant *gesion* has a prefix and is not the selected token. The inflected infinitive *tō sēonne* ‘to see’ in the Old English *Orosius* has a different ending. The common West Saxon *ġesēon* ‘see’ is another valuable comparison, not a reason to identify all three words [@BosworthToller1898, s.v. *seón*; @Bosworth1859, p. 52].
-
-West Saxon past singular *seah* ‘saw’ keeps final *h*; its root is not the intervocalic input of the infinitive. The plural *sāwon* ‘saw’ and the participle *sewen* ‘seen’ show the voiced alternant, while the corresponding Anglian forms have a levelled dorsal. These cells illuminate the inherited alternations without requiring the same consonant development in every member of the paradigm [@RingeTaylor2014, pp. 315–317, 344–345].
-
-#### Two losses and a contraction
-
-In the reconstruction through \emph{*sehwan}, the labial is lost before the now-intervocalic dorsal is lost. Breaking is visible in the reconstructed \emph{*seohan}, and the later contraction gives *sēon*. Ringe and Taylor also reconstruct a first-person form \emph{*sehu}, where the labial has become syllabic: this is not a second application of loss before a following vowel. Before the reformulation of SC053 Postvelar labial loss, all three orders yielded *seohwan*. With singleton labial loss, the dorsal can also fall, but the result *seoan* still lacks the attested contraction. The target and the selected inherited input remain unchanged [@RingeTaylor2014, pp. 178, 315–317; @Campbell1959, pp. 185–187 §§461, 464].
 # tap
 PROTO: *táppô
 EXPECTED: tæppa

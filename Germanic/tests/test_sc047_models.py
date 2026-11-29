@@ -204,7 +204,7 @@ def test_active_corpus_uses_source_supported_common_cells():
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
         "2340": ("bádjai", "bedde"), "2341": ("kúnjas", "cynnes"),
-        "2342": ("gakáwiθi", "ġeċēð"), "2343": ("séxwaną", "sēon"),
+        "2342": ("gakáwiθi", "ġeċīġð"), "2343": ("séxwaną", "sēon"),
         "2344": ("sḯx", "sēoh"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
@@ -225,6 +225,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "20a6bbbb3d8fb173ec6bbb930198e6c29da2661c:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    before_ws = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "575ed741c456ae6076ba3cfa4fac34bb283fdfc6:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     models.verify_capture_inputs(result)
     with pytest.raises(ValueError, match="entry_context_metadata.tsv"):
         models.verify_capture_inputs({**result, "context_metadata_sha256": "stale"})
@@ -232,7 +236,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
     shared = {"2069", "2138", "2152", "2332", "2340", "2341"}
     common_mismatches = {
         "1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300",
-        "2342", "2343", "2344",
+        "2342",
     }
     for model, value in result["models"].items():
         historical = reference["models"][model]
@@ -267,15 +271,31 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         rows = corpus(result, arm)
         previous = {row["row_id"]: row for row in corpus(before_medial, arm)}
         assert len(previous) == 396
-        assert {row["row_id"]: row for row in rows if row["row_id"] in previous} == previous
+        accepted = {row["row_id"]: row for row in corpus(before_ws, arm)}
+        live = {row["row_id"]: row for row in rows}
+        assert {key: accepted[key] for key in previous} == previous
+        assert live.keys() == accepted.keys()
+        assert all(len(row["outputs"]) == 1 for row in live.values())
+        assert {key for key, row in live.items() if row != accepted[key]} == {
+            "2342", "2343", "2344",
+        }
+        assert {key for key, row in live.items() if row["trace"] != accepted[key]["trace"]} == (
+            {"2342", "2343", "2344"} if arm == "compatibility" else {"2343", "2344"})
+        assert live["2342"]["outputs"] == ["ġeceiþ"]
+        assert live["2343"]["outputs"] == ["sēon"]
+        assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
         assert set(by_id) == set(source)
         assert {key for key, trace in by_id.items() if stage in trace} == firing_ids
         assert by_id["2099"][stage] == ["*l*í*k*k*i*a*n"]
         see = by_id["2343"]
         assert see["OEPostVelarWLoss"] == ["*s*éo*x*ą*n"]
-        assert "OEHLoss" in see
-        assert "OEHLoss" not in by_id["2344"]
+        assert see["OEHLoss"] == ["*s*éo*a*n"]
+        assert see["OEContraction"] == ["*s*ḗo*n"]
+        filter_trace = by_id["2344"]
+        assert filter_trace["OEBreaking"] == ["*s*īo*x"]
+        assert filter_trace["OEWsIoMerger"] == ["*s*ēo*x"]
+        assert {"OEPostVelarWLoss", "OEHLoss", "OEContraction"}.isdisjoint(filter_trace)
         assert {key for key, trace in by_id.items() if "OEPostVelarWLoss" in trace} == {
             "2190", "2343",
         }
@@ -317,7 +337,7 @@ for requested, model, expected in (
     for form, output in (("nátjai", "nette"), ("xíwjas", "hīewes"), ("bádjai", "bedde"),
                          ("kúnjas", "cynnes"), ("xágjō", "heġġ"), ("rástǭ", "ræste"),
                          ("gakáwiθi", "ġeceiþ"), ("gakáwid", "ġeceid"),
-                         ("séxwaną", "seoan"), ("sḯx", "sīoh")):
+                         ("séxwaną", "sēon"), ("sḯx", "sēoh")):
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
     board = client.post("/new-board", json={"dataPath": "germanic-aligned-final.tsv",
                                          "transducer": "internal", **requested})
@@ -351,7 +371,7 @@ assert response.status_code == 400, response.data
 response = client.post("/get-transducers", json={"name": "germanic.txt", "model": "compatibility"})
 assert response.status_code == 200 and "regex OldEnglish;" in response.json["transducer"]
 compatibility_fst = model_bins("compatibility", ["Old_English"])["Old_English"]
-for form, output in (("gakáwiθi", "ġecēaiþ"), ("séxwaną", "seoan"), ("sḯx", "sīoh")):
+for form, output in (("gakáwiθi", "ġeceiþ"), ("séxwaną", "sēon"), ("sḯx", "sēoh")):
     assert set(compatibility_fst.apply_down(form)) == {output}, (form, output)
 with TemporaryDirectory() as directory:
     compatibility = germanic_models.MODEL_DIR / "old_english.bin"

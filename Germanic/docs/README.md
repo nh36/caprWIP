@@ -14,6 +14,10 @@ GENERATED (never hand-edited), or ARCHIVE (historical; never authoritative).
 | Shared application, holding and recovery navigation | [Shared documentation](../../docs/README.md) |
 | Superseded lexical research/process | [Lexical archive](lexeme_reports/archive/README.md) |
 
+The ordinary Old English target is West Saxon. A and B2 compare historical
+chronologies for that same target, not dialects. See the [target and
+exception policy](sound_changes/audits/west-saxon-targets.md).
+
 ## Routine operations (the paved road)
 
 Use these entry points instead of searching the repository. Each states what

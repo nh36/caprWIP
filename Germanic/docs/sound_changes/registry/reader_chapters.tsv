@@ -4,7 +4,7 @@
 # Crossed, duplicate, missing or noninitial first boundaries fail validation.
 # No entry order or per-file chapter membership is maintained here.
 chapter_id	title	intro_file	starts_at_sc
-1	From Proto-Germanic to Proto-Northwest Germanic	chap1-pgmc-to-pnwgmc-intro.md	SC103
+1	From Proto-Germanic to Proto-Northwest Germanic	chap1-pgmc-to-pnwgmc-intro.md	SC002
 2	From Proto-Northwest Germanic to Proto-West Germanic	chap2-pnwgmc-to-pwgmc-intro.md	SC096
 3	From Proto-West Germanic to Anglo-Frisian	chap3-pwgmc-to-af-intro.md	SC020
 4	From Anglo-Frisian to Old English	chap4-af-to-oe-intro.md	SC004

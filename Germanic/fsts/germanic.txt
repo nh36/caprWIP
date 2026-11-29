@@ -2275,9 +2275,9 @@ define OEJGlideIO Ctx([
 # Campbell p.45/Brunner p.49 inherited-geminate analysis; history deferred.
 # Straw now follows SC111 -> SC030 -> SC032 to reconstructed strea.
 define OEAwLongDiphthong Ctx([
-    {*a} {*w} -> {*ēa} {*w} || _ [EnglishStarVocalic | {*ô}],
+    {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
     # Stressed variant (prosodic tier):
-    {*á} {*w} -> {*ḗa} {*w} || _ [EnglishStarVocalic | {*ô}]
+    {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
 ]);
 
 # SC043 ordinary English stressed fronting (Campbell 1939:90-91;
@@ -3640,6 +3640,14 @@ define OEHLoss FootCtx([
 ]) .o. [{*ᶠ} -> 0];
 
 define OEContraction [
+    {*éo} {*a} -> {*ḗo},
+    {*ḗo} {*a} -> {*ḗo},
+    {*éa} {*a} -> {*ḗa},
+    {*ḗa} {*a} -> {*ḗa},
+    {*eo} {*æ} -> {*ēo},
+    {*ēo} {*æ} -> {*ēo},
+    {*éo} {*æ} -> {*ḗo},
+    {*ḗo} {*æ} -> {*ḗo},
     {*a} {*a} -> {*ā},
     {*e} {*e} -> {*ē},
     {*i} {*i} -> {*ī},
@@ -3879,11 +3887,18 @@ define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 define OldEnglishAfterEpenthesis OldEnglishCore # capr:bundle
     .o. OEEpentheticVowel;
 
+define OEWsIoMerger [
+    {*io} -> {*eo},
+    {*ío} -> {*éo},
+    {*īo} -> {*ēo}
+];
+
 define OldEnglishRules OldEnglishAfterEpenthesis # capr:bundle
     .o. OELateUnstressedAgSuffix
     .o. OEPalatalFricativeMerger
     .o. OECjCleanup
     .o. OEXsMerge
+    .o. OEWsIoMerger
     .o. OldEnglishOrthography
     # SC016: WS glide spelling after word-initial ġ (needs ġ from
     # OldEnglishOrthography; see adjudication dossier).

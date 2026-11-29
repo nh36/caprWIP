@@ -22,6 +22,7 @@ from check_bibliography_sanity import parse_entries
 from test_lexical_editorial_publication import (
     assert_nightmare_index_delta, assert_final_nasal_index_delta,
     assert_flask_nompl_index_delta, assert_sc083_sc053_index_delta,
+    assert_sc086_index_delta,
 )
 
 
@@ -721,6 +722,9 @@ def test_index_approval_changes_only_exact_world_input_and_variety_provenance():
     medial = [row for row in added if row["note"].startswith("SC083/SC053 lexical publication:")]
     assert_sc083_sc053_index_delta(medial)
     added = [row for row in added if row not in medial]
+    west_saxon = [row for row in added if row["note"].startswith("SC086 West Saxon integration:")]
+    assert_sc086_index_delta(west_saxon)
+    added = [row for row in added if row not in west_saxon]
     assert len(added) == 8
     expected = {
         ("selected_input", "explicit_tag", "*wír-àld"),

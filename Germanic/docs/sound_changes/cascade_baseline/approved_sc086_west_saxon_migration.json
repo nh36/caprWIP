@@ -1,0 +1,70 @@
+{
+  "adjudication": "SC086",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc086-adjudication.md",
+  "transition_id": "west_saxon_targets",
+  "previous_summary": {
+    "outputs_sha256": "93f979f2986c8ebbdf8ddf2221510f8a301e970d357960356f96f6cdcde294e5",
+    "lexical_outputs_sha256": "05489983106e630ea0e06bea8e51c6e18168a88f201818ca7f320a5a9a1d4588",
+    "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "changes": [
+    {
+      "row_id": "2342",
+      "before": {
+        "proto": "*gakáwiθi",
+        "proto_norm": "gakáwiθi",
+        "fst_input": "gakáwiθi",
+        "counterpart": "ġeċēð",
+        "outputs": "ġecēaiþ",
+        "match": "0"
+      },
+      "after": {
+        "proto": "*gakáwiθi",
+        "proto_norm": "gakáwiθi",
+        "fst_input": "gakáwiθi",
+        "counterpart": "ġeċīġð",
+        "outputs": "ġeceiþ",
+        "match": "0"
+      }
+    },
+    {
+      "row_id": "2343",
+      "before": {
+        "proto": "*séxwaną",
+        "proto_norm": "séxwaną",
+        "fst_input": "séxwaną",
+        "counterpart": "sēon",
+        "outputs": "seoan",
+        "match": "0"
+      },
+      "after": {
+        "proto": "*séxwaną",
+        "proto_norm": "séxwaną",
+        "fst_input": "séxwaną",
+        "counterpart": "sēon",
+        "outputs": "sēon",
+        "match": "1"
+      }
+    },
+    {
+      "row_id": "2344",
+      "before": {
+        "proto": "*sḯx",
+        "proto_norm": "sḯx",
+        "fst_input": "sḯx",
+        "counterpart": "sēoh",
+        "outputs": "sīoh",
+        "match": "0"
+      },
+      "after": {
+        "proto": "*sḯx",
+        "proto_norm": "sḯx",
+        "fst_input": "sḯx",
+        "counterpart": "sēoh",
+        "outputs": "sēoh",
+        "match": "1"
+      }
+    }
+  ]
+}

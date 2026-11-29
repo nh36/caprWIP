@@ -211,12 +211,12 @@ class Sc112Tests(unittest.TestCase):
         self.assertEqual(len(rows(LEGACY)), 380)
 
     def test_exact_counts_and_known_mismatch_membership(self):
-        self.assertEqual(sum(r["match"] == "1" for r in self.current.values()), 388)
-        self.assertEqual(sum(r["match"] == "0" for r in self.current.values()), 11)
+        self.assertEqual(sum(r["match"] == "1" for r in self.current.values()), 390)
+        self.assertEqual(sum(r["match"] == "0" for r in self.current.values()), 9)
         self.assertEqual(
             {r["row_id"] for r in self.current.values() if r["match"] == "0"},
             {"1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300",
-             "2342", "2343", "2344"},
+             "2342"},
         )
 
 

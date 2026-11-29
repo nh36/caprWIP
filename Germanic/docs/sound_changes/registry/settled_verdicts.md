@@ -57,6 +57,7 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC082 | Bounded inherited-j normalization | active | RESTRICT/REFORMULATE | `Germanic/docs/sound_changes/audits/sc082-adjudication.md` |
 | SC083 | OE Unstressed EI Contraction | active | RESTRICT | `Germanic/docs/sound_changes/audits/sc083-adjudication.md` |
 | SC085 | OE H Loss | active | REFORMULATE/RESTRICT | `Germanic/docs/sound_changes/audits/sc085-adjudication.md` |
+| SC086 | OE Contraction | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc086-adjudication.md` |
 | SC087 | OE R Metathesis | active | RETAIN | `Germanic/docs/sound_changes/audits/sc087-adjudication.md` |
 | SC089 | Late unstressed ag-suffix raising | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc089-adjudication.md` |
 | SC092 | Old English Orthography | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc092-adjudication.md` |
@@ -67,3 +68,4 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC104 | Anglo-Frisian rounding of the long nasalized low vowel | active | SPLIT | `Germanic/docs/sound_changes/audits/sc025-sc104-nasalized-low-vowel-adjudication.md` |
 | SC112 | Stressed monosyllabic lengthening before inherited r | active | RETAIN | `Germanic/docs/sound_changes/audits/sc112-monosyllabic-final-r-lengthening.md` |
 | SC114 | Ordinary nonhigh medial syncope | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc065-adjudication.md` |
+| SC118 | West Saxon io and eo merger | active | RETAIN | `Germanic/docs/sound_changes/audits/sc118-adjudication.md` |

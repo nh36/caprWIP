@@ -1,20 +1,69 @@
-# call — OE ġeċēð
+# call — OE ġeċīġð
 
 PROTO: *káwjaną
 PROTOFORM: *gakáwiθi
-COUNTERPART: ġeċēð
+COUNTERPART: ġeċīġð
 DERIVATION_CLASS: known_unmodelled
 
 ### The comparative verb
 
-The Old English verb treated here is West Saxon *ċīeġan* ‘call’ beside Anglian and Kentish *ċēġan* ‘call’, with Old High German *gikewen* ‘call’. It is not the ancestor of Modern English *call*, which belongs with Old Norse *kalla*. Kroonen compares the former verb under [kaujan-]{.recon} ‘call, shout’; CAPR writes the simplex citation with root stress and an infinitival ending, \emph{*káwjaną}. Ringe and Taylor reconstruct a West Germanic geminated infinitive; neither its geminate nor the infinitival suffix belongs in the inherited third singular [@Kroonen2013, pp. 278–279, 282; @RingeTaylor2014, pp. 206, 247].
+West Saxon *ċīeġan* ‘call’ belongs with Anglian and Kentish *ċēġan*
+‘call’ and Old High German *gikewen* ‘call’, not with Old Norse *kalla*
+‘call’, the source of the modern English verb. The comparative citation
+\emph{*káwjaną} is the simplex. Ringe and Taylor reconstruct a West
+Germanic geminated infinitive whose subsequent diphthong is subject to
+mutation. The inherited third singular did not have that geminate or the
+infinitive's suffix, so its original nucleus cannot be read back from
+the infinitive [@Kroonen2013, pp. 278--279, 282;
+@RingeTaylor2014, pp. 206, 247, 260].
 
-### The selected Mercian present
+### Two witnesses for the present
 
-The interlinear gloss [`geceð`]{.iv lang=oe sort=geceth role=evidence_form} 'calls' stands over Latin *invocat*, with *abyssus* as subject and *abyssum* as object, in the Vespasian Psalter. It is the prefixed third-person present indicative singular. Sweet cites it as Psalm 41:11 in the glossary; the edited Latin text marks the line with verse number 8. The letters on the page do not show vowel length or palatalization. [`ġeċēð`]{.iv lang=oe sort=geceth role=target_form} 'calls' is a normalization informed by the Mercian history, not a diplomatic transcription [@Sweet1885, pp. 245, 609; @Campbell1959, p. 100, §237.1b; @RingeTaylor2014, p. 260].
+Sweet's Hatton text of the *Pastoral Care* has *gecigð* ‘calls down’
+at p. 39, l. 9; the Cotton counterpart on p. 38 agrees. The subject
+is the man who grows proud and draws his judge's wrath upon himself.
+The form is the prefixed third-person present indicative singular.
+The normalized [`ġeċīġð`]{.iv lang=oe sort=gecigeth role=target_form} ‘calls down’
+preserves the witness's vowel spelling, root-final *g* and dental
+letter, while adding editorial length and palatal marking. Campbell
+compares *ċīeġþ* ‘calls’ with forms with *ī* and *ȳ*, and explains the
+g-retaining inflection by extension from the fuller stem. The early
+West Saxon spelling *i* is not proof that all varieties of West Saxon
+had already completed the same merger of *īe*
+[@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328;
+@RingeTaylor2014, pp. 338--339, 351].
 
-The selected input \emph{*gakáwiθi} represents Ringe and Taylor's Proto-West-Germanic reconstruction for this prefixed cell, with CAPR's root-accent and dorsal/dental notation. The prefix continues inherited unstressed \emph{*ga-}; a cognate prefix in High German makes it unnecessary to posit an English invention. This does not put the whole selected inflection back into Proto-Germanic. Old English *gecede* ‘called’ and *geced* ‘called’ belong to separate weak preterite and participial cells. In the Vespasian canticle gloss *þu bist geced* ‘you will be called’, the participle is part of a passive periphrasis, not another spelling of the present [@Sweet1885, pp. 416, 609; @RingeTaylor2014, pp. 206, 260].
+The Mercian Vespasian Psalter writes
+[`geceð`]{.iv lang=oe sort=geceth role=evidence_form} ‘calls’ over
+Latin *invocat*, with *abyssus* as subject and *abyssum* as object.
+Sweet's glossary cites Psalm 41:11 even though the printed line is
+numbered 8. Normalized *ġeċēð* attests contraction, not the West Saxon
+retention of a stem consonant. The canticle's *þu bist geced*
+‘you will be called’ and weak preterite *gecede* ‘called’ belong to
+different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
+@RingeTaylor2014, pp. 260, 318].
 
-### Two stages still to distinguish
+### What the derivation does not yet explain
 
-The loss of the labial before the front suffix leaves hiatus in the stressed root. The historical account then contracts the front vowels to *ē*. This is not the weak-suffix reduction seen in *liccian* ‘lick’. CAPR's foot restriction now keeps the stressed *e* in A and B2 but does not contract the resulting nucleus. Both yield *ġeceiþ* for the present, while compatibility yields *ġecēaiþ* from its differently prepared nucleus. The diagnostic West Germanic participle yields *ġeceid* in A and B2 and *ġecēaid* in compatibility; these are predictions, not attestations or replacements for the Mercian target. The remaining front-hiatus contraction should be adjudicated separately from both weak-vowel reduction and the contraction of broken nuclei [@Campbell1959, p. 100, §237.1b; @RingeTaylor2014, pp. 260, 318].
+The selected input \emph{*gakáwiθi} keeps the inherited unstressed
+prefix and root accent. A and B2 exclude this high-front environment
+from the retained long-diphthong proxy. With the same restriction,
+the compatibility order no longer makes a long diphthong here.
+Fronting and mutation feed loss of the labial before the high front
+vowel, leaving root hiatus in all three orders; none resolves it
+to the West Saxon paradigm. The three outputs are *ġeceiþ*.
+The earlier compatibility prediction was *ġecēaiþ*.
+
+The first missing consonantal result is not just typesetting. The
+palatalization stage gives a palatal consonant in the prefix but
+still has a velar stop at the beginning of the root. The following
+low front vowel is not sufficient for the model's medial stop
+environment. Separately, even palatalizing that stop would not supply
+the stem-final palatal of the West Saxon paradigm: the current order
+has inherited singleton labial loss, not extension of the West
+Saxon g-stem. The dental letters *þ* and *ð* vary in spelling and do
+not diagnose a different historical descent of the inherited dental.
+The Mercian contraction is independently real, but neither a general
+front-hiatus replacement nor a respelling would derive the attested
+West Saxon cell [@Campbell1959, pp. 100, 328; @RingeTaylor2014,
+pp. 203--204, 247, 260, 318].

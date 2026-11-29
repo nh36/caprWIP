@@ -684,15 +684,53 @@ branch. Each entry's source-supported historical analysis takes priority
 over both its identifier and its chapter placement; the latter follows
 executable order, not an independent historical-stage map.
 
+\section{\texorpdfstring{Proto-Germanic loss of \emph{*g} before
+\emph{*m}}{Proto-Germanic loss of  before }}\label{proto-germanic-loss-of-before}
+
+\subsection{\texorpdfstring{\CAPRRuleHeading{SC002. Proto-Germanic simplification of \emph{*gm}}{PGmcGmSimplification}}{}}\label{rule-PGmcGmSimplification}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{ReaderFacingFoma}
+define PGmcGmSimplification Ctx([
+    [{*g} -> 0 || _ {*m}]
+]);
+\end{ReaderFacingFoma}
+\end{minipage}
+
+In the inherited nouns for `dream' and `rein', the consonant of the
+verbal root was followed by the \emph{*m} of the nominal suffix. Kroonen
+reconstructs \emph{*draugma-} and \emph{*taugma-} behind \emph{*drauma-}
+and \emph{*tauma-}. His derivations with Verner's law identify the lost
+consonant as voiced, not the voiceless fricative \emph{*x}. Compare the
+preserved root consonants of \emph{*dreugan-} and \emph{*teuhan-}
+outside the nominal cluster. The agreement of Old Norse \emph{draumr}
+`dream', \emph{taumr} `rein' with Old High German \emph{troum} `dream',
+\emph{zoum} `rein' and Old English \emph{drēam} `joy, music',
+\emph{tēam} `line of descendants, team' points to loss in their common
+prehistory, not parallel late English shortening. The reconstructible
+clusters are Proto-Germanic; those reflexes place their simplification
+no later than common Northwest Germanic but do not by themselves order
+it against the other early loss before \emph{x}
+(\citeproc{ref-Kroonen2013}{Kroonen 2013, 100--101, 511}).
+
+The rule takes the voiced consonant of the reconstructed nominal stems
+as given. It maps \emph{*dráugmaz} to \emph{*dráumaz} and
+\emph{*táugmaz} to \emph{*táumaz}, without changing vowel quantity or
+removing \emph{*m}. The English long nuclei emerge later; they are not
+compensatory lengthening asserted by this definition. The source
+supports the inherited nominal clusters. The unrestricted
+adjacent-symbol replacement does not independently establish a law for a
+new cluster brought together at a later date or across a word boundary.
+
 \section{\texorpdfstring{Proto-Germanic loss of a nasal before
 \emph{*x}}{Proto-Germanic loss of a nasal before }}\label{proto-germanic-loss-of-a-nasal-before}
 
 \subsection{Historical discussion}\label{historical-discussion}
 
-The oldest change treated in this book is common to the whole family. In
-the group \Recon{-nx-} the nasal consonant was lost, the preceding vowel
-was lengthened in compensation, and that lengthened vowel was nasalized.
-Its results are shared by every daughter language: Gothic \emph{þeihan}
+This early change is common to the whole family. In the group
+\Recon{-nx-} the nasal consonant was lost, the preceding vowel was
+lengthened in compensation, and that lengthened vowel was nasalized. Its
+results are shared by every daughter language: Gothic \emph{þeihan}
 `thrive', \emph{brāhta} `brought', \emph{þūhta} `seemed' stand beside
 Old High German \emph{dīhan} `thrive', \emph{brāhta}, \emph{fūht} `damp'
 and Old English \emph{þēon} `thrive', \emph{brōhte} `brought',
@@ -4965,10 +5003,14 @@ does not date every feeder to West Saxon
 belong to the written surface of Old English and are treated in Chapter
 5.)
 
-The CAPR derivations target West Saxon Old English citation forms as the
-default comparator. Changes that belong to other dialects, or that are
-absent from West Saxon, may appear in lexical entries as comparanda
-rather than as derivational steps.
+The ordinary target is West Saxon. The two orders in this book compare
+chronologies for that same variety, not histories in different dialects.
+An early form from another dialect can preserve an ancestral state of
+West Saxon, but its early date does not establish that relationship. The
+lexical discussions distinguish attested and reconstructed West Saxon
+targets, comparative evidence for a named ancestral state, specifically
+regional innovations, and witnesses whose affiliation is uncertain. They
+identify older comparative selections explicitly as exceptions.
 
 The distinction between West Saxon and Anglian comparanda requires the
 actual text and dialect, not merely a regional label. Hogg discusses the
@@ -6272,9 +6314,9 @@ event.
 \noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OEAwLongDiphthong Ctx([
-    {*a} {*w} -> {*ēa} {*w} || _ [EnglishStarVocalic | {*ô}],
+    {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
     # Stressed variant (prosodic tier):
-    {*á} {*w} -> {*ḗa} {*w} || _ [EnglishStarVocalic | {*ô}]
+    {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
 ]);
 \end{ReaderFacingFoma}
 \end{minipage}
@@ -6286,10 +6328,13 @@ demonstrate a local simplification-then-lengthening chain here: their
 earlier reanalysis has already removed that input shape. The older
 displacement results for those geminates describe the superseded
 representation, not independent dates for the adopted early event. The
-two proxy clauses remain unchanged; their successful show finals do not
-decide the unresolved singleton-versus-geminate source premise. The old
-straw displacement observation measured dependence on a following vowel
-in the superseded proxy, not independent historical order
+proxy excludes the high-front environment where the inherited finite
+stem of \emph{ċīeġan} `call' instead had a short vowel before loss of
+the labial. All three show applications remain, but their results do not
+decide the unresolved singleton-versus-geminate source premise
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 247, 260}). The
+old straw displacement observation measured dependence on a following
+vowel in the superseded proxy, not independent historical order
 (\citeproc{ref-Campbell1959}{Campbell 1959, 45--47};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 171--75}).
 
@@ -11211,16 +11256,25 @@ agree with the glossary evidence for that sequence; neither their
 executable adjacency nor the copy dates establish an immediate
 historical succession.
 
-\section{Contraction after h-loss}\label{contraction-after-h-loss}
+\section{Contraction of adjacent
+vowels}\label{contraction-of-adjacent-vowels}
 
 \subsection{\texorpdfstring{SC086. Contraction of the resulting hiatus
 (\texttt{OEContraction})}{SC086. Contraction of the resulting hiatus (OEContraction)}}\label{rule-OEContraction}
 
-The following rule contracts the hiatus left by
+The rule contracts selected vowel pairs, including those left by
 \hyperref[rule-OEHLoss]{SC085 OEHLoss}.
 
 \begin{ReaderFacingFoma}
 define OEContraction [
+    {*éo} {*a} -> {*ḗo},
+    {*ḗo} {*a} -> {*ḗo},
+    {*éa} {*a} -> {*ḗa},
+    {*ḗa} {*a} -> {*ḗa},
+    {*eo} {*æ} -> {*ēo},
+    {*ēo} {*æ} -> {*ēo},
+    {*éo} {*æ} -> {*ḗo},
+    {*ḗo} {*æ} -> {*ḗo},
     {*a} {*a} -> {*ā},
     {*e} {*e} -> {*ē},
     {*i} {*i} -> {*ī},
@@ -11251,9 +11305,56 @@ define OEContraction [
 ];
 \end{ReaderFacingFoma}
 
-The rule contracts the vowel sequences created after \emph{h}-loss,
-producing \emph{flēon} `flee', \emph{slēan} `slay', and \emph{tēon}
-`draw'.
+\subsubsection{Dorsal loss and the quantity of the
+result}\label{dorsal-loss-and-the-quantity-of-the-result}
+
+The disappearance of the dorsal and the contraction of the vowels are
+separate. The earlier vowel may already be long, as in the infinitive
+\emph{flēon} `flee', or newly broken and short, as in \emph{sēon} `see'.
+In \emph{sēon}, breaking gives the short nucleus of \emph{*seohan}; loss
+gives \emph{*seoan}, still with hiatus; contraction makes the first
+nucleus long. In \emph{flēon}, the long diphthong was present before the
+dorsal fell. \emph{Slēan} `strike, slay' and \emph{tēon} `pull, draw'
+give further comparisons with different first vowels. The acute in the
+formal rule records supplied accent, not a historically distinct
+contraction or a second set of witnesses. It is carried from the short
+or already long first element onto the long result
+(\citeproc{ref-Campbell1959}{Campbell 1959, 98--100}, §§234--235;
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 314--16}).
+
+\subsubsection{Front and back weak
+vowels}\label{front-and-back-weak-vowels}
+
+The West Saxon third singular subjunctives \emph{flēo} `may flee' and
+\emph{sēo} `may see', and the direct form \emph{sēo} `pupil of the eye',
+support a broken nucleus before the reconstructed front weak vowel as
+well as a back weak vowel in the infinitives. The early Mercian `see'
+forms need not share that immediate input: smoothing had already
+replaced the diphthong before the dorsal fell. Compare \emph{fēo}
+`wealth, dative', supported by West Saxon and a likely Surrey witness,
+with the disputed exact weak-vowel reconstruction. The contracted vowel
+is much better supported than every executable spelling of its tail.
+These comparisons do not license a rule for every front vowel sequence
+(\citeproc{ref-HoggGrammar1992}{Hogg 1992a, 170--74}, §§5.131--135;
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 315--17}).
+
+\subsubsection{Other sources of hiatus}\label{other-sources-of-hiatus}
+
+The source of the hiatus is not an input symbol in this rule. In
+\emph{þrīe} `three', for example, the model starts the rule with two
+identical \emph{i} vowels after the preceding handling of a palatal
+glide. Other historical cases of contraction do follow loss of \emph{*w}
+before a high front vowel, but a common date with contraction after
+dorsal loss is not established, and some examples are also compatible
+with syncope or apocope. Compare Mercian \emph{geceð} `calls' with West
+Saxon \emph{gecigð} `calls down': the latter has a stem consonant from
+its paradigm, not the same hiatus pending contraction. An additional
+replacement for such unlike front vowels would require its own evidence
+(\citeproc{ref-Campbell1959}{Campbell 1959, 98--100, 328};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 259--60, 318}).
+
+\subsubsection{Retained hiatus and the ordering
+evidence}\label{retained-hiatus-and-the-ordering-evidence}
 
 Clay exposes the separate states. Épinal 3 \emph{thohae} `clay' and
 Corpus 207 \emph{thoae} `clay' are the diplomatic spellings
@@ -11403,6 +11504,54 @@ corresponding later constraint. For the selected West Saxon history, the
 sources support a late rearrangement after breaking without placing it
 immediately beside contraction.
 
+\section{Vowel insertion before a final
+resonant}\label{vowel-insertion-before-a-final-resonant}
+
+\subsection{\texorpdfstring{SC088. Old English epenthetic vowel
+(\texttt{OEEpentheticVowel})}{SC088. Old English epenthetic vowel (OEEpentheticVowel)}}\label{rule-OEEpentheticVowel}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{ReaderFacingFoma}
+define OEEpentheticVowel OEEpentheticInsertion
+    .o. OEEpentheticBackShift
+    .o. OEEpentheticFront
+    .o. OEGLInsertion;
+\end{ReaderFacingFoma}
+\end{minipage}
+
+Loss of final vowels left clusters that could acquire a new weak
+syllable. In final obstruent plus \emph{r}, early Mercian \emph{otr}
+`otter' stands beside West Saxon \emph{otor} and \emph{oter}. The latter
+variants distinguish insertion from the quality of the inserted vowel.
+West Saxon \emph{fodor} `sheath' and \emph{winter} `winter' illustrate
+the tendency for the vowel before \emph{r} to agree in frontness with
+the preceding vowel. In \emph{fugol} `bird' beside genitive
+\emph{fugles} `of a bird', the following case ending keeps the cluster
+out of word-final position. Early verse often ignores the intrusive
+vowel in scansion, and the earliest spellings do not establish a single
+date for every cluster (\citeproc{ref-Campbell1959}{Campbell 1959,
+151--52}; \citeproc{ref-HoggGrammar1992}{Hogg 1992a, 237--38},
+§§6.36--42; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
+327--32}).
+
+The implementation first inserts a neutral symbol before final \emph{r}
+after its defined consonant sequence, then spells that vowel as \emph{o}
+in the back-vowel environment and \emph{e} otherwise. The final
+\emph{gl} operation directly inserts \emph{o} before \emph{l}; it does
+not use or date the same intermediate. Thus the model gives
+\emph{winter}, \emph{wundor} `wonder' and \emph{fogol} `bird' at this
+stage, before the final spelling operations. The four named operations
+are components of the printed rule, not four historical events. The rule
+captures a bounded subset: it does not implement the broader variation
+before \emph{l}, \emph{n}, or \emph{m}, and the unconditional
+final-\emph{gl} clause is a computational approximation, not a claim
+that every such cluster acquired a vowel. Attested \emph{negl} `nail'
+and \emph{segl} `sail' make that limitation explicit at the level of
+spelling. The spelling alone does not identify a velar in either form; a
+palatal consonant is outside the velar clause
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 212--13,
+329--32}).
+
 \section{Late unstressed suffix
 raising}\label{late-unstressed-suffix-raising}
 
@@ -11470,6 +11619,61 @@ reduction and native rendering.
 \hyperref[rule-OEJClusterCoalescence]{SC057 OEJClusterCoalescence}
 remains a different cluster process. Stop affrication dates and the
 precise disputed eligibility domain are not settled by this merger.
+
+\section{West Saxon lowering of the high nonlow
+diphthong}\label{west-saxon-lowering-of-the-high-nonlow-diphthong}
+
+\subsection{\texorpdfstring{SC118. West Saxon merger of \emph{io} with
+\emph{eo}
+(\texttt{OEWsIoMerger})}{SC118. West Saxon merger of  with  (OEWsIoMerger)}}\label{rule-OEWsIoMerger}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{ReaderFacingFoma}
+define OEWsIoMerger [
+    {*io} -> {*eo},
+    {*ío} -> {*éo},
+    {*īo} -> {*ēo}
+];
+\end{ReaderFacingFoma}
+\end{minipage}
+
+By the time the English diphthongs had developed their mid back
+offglide, West Saxon still had long and short nuclei distinguished by
+the height of their first element. The change lowered that first element
+and kept quantity: \emph{*īo} fell together with \emph{*ēo}, and short
+\emph{*io} with \emph{*eo}. Early West Saxon spellings vary both ways;
+the merger is clearer in late West Saxon. It was also extensive in
+Mercian, but not generally in Northumbrian, and Kentish evidence does
+not support projecting the West Saxon direction of merger onto the long
+series there (\citeproc{ref-HoggGrammar1992}{Hogg 1992a, 185--90},
+§§5.155--162; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
+338--39}).
+
+Hogg's examples include earlier West Saxon \emph{līoht} `light' beside
+\emph{lēoht} `light', the \emph{Pastoral Care} variants \emph{dīofol}
+`devil' and \emph{dēofol} `devil', and the pronouns \emph{hīo} `she' and
+\emph{hēo} `she'. His short examples include \emph{hiora} and
+\emph{heora} `their', where the earlier diphthong is due to back
+mutation. The alternation in \emph{ēower} `your' includes spellings
+written against the merger's direction; it cannot alone determine an
+earlier phoneme. Earlier \emph{*frīond} `friend' and \emph{*īower} have
+different sources from one another and from inherited \emph{*eu} in
+\emph{þēof} `thief'. Their later spelling does not make those histories
+identical (\citeproc{ref-HoggGrammar1992}{Hogg 1992a, 185--87},
+§§5.155--156; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
+173--75, 338--39}).
+
+In the singular imperative \emph{sēoh} `strain!', breaking first gives
+\emph{*sīox}; the final fricative is not lost. The long clause gives
+\emph{*sēox}, and spelling gives \emph{sēoh}. An i-mutated nucleus
+\emph{*īe} is outside the operation. The executable rule acts late and
+does not touch either separate vowels in hiatus or an earlier \emph{*iu}
+nucleus. Where an earlier stage already spells a historical \emph{*iu}
+outcome as \emph{*ēo}, the late rule does not reconstruct the
+unrepresented distinction. This leaves the formation of those earlier
+nuclei as a separate question (\citeproc{ref-Campbell1959}{Campbell
+1959, 53--54, 101--2}; \citeproc{ref-HoggGrammar1992}{Hogg 1992a,
+185--87}, §§5.155--156).
 
 \newpage
 
@@ -11976,7 +12180,7 @@ each class, alphabetically by headword. Counts in this alpha are:
 \begin{itemize}
 \tightlist
 \item
-  Regular derivations: 105
+  Regular derivations: 111
 \item
   Attested variants: 6
 \item
@@ -11986,7 +12190,7 @@ each class, alphabetically by headword. Counts in this alpha are:
 \item
   Reconstructed Old English comparators: 3
 \item
-  Known but unmodelled developments: 5
+  Known but unmodelled developments: 3
 \item
   Unexplained or deliberately unmodelled exceptions: 5
 \end{itemize}
@@ -12339,6 +12543,51 @@ giving
 {\emph{beġinnan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!beginnan@\iventry{beġinnan}{}}
 `begin'.
 
+\section{\texorpdfstring{betray --- OE
+\emph{lǣwan}}{betray --- OE lǣwan}}\label{betray-oe-lux1e3wan}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!laewan@\iventry{lǣwan}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!lewijana@\iventry{*lḗwijaną}{}}
+
+Derivation: \emph{*lḗwijaną} \textgreater{} \emph{lǣwan} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-5}
+
+Model A and B2: \texttt{lḗwijaną} → \texttt{lāwijaną} → \texttt{lāwijan}
+→ \texttt{lǣwijan} → \texttt{lǣwijąn} → \texttt{lǣwjąn} →
+\texttt{lǣwjan} → \texttt{lǣwan}
+
+\subsection{\texorpdfstring{Inherited rather than inserted
+\emph{w}}{Inherited rather than inserted }}\label{inherited-rather-than-inserted}
+
+West Saxon \emph{lǣwan} `betray' is the class-I weak infinitive, with
+Gothic \emph{lēwjan} `betray' and Old High German \emph{gi-lāen}
+`betray' as comparative evidence. In this verb the labial belongs to the
+inherited stem. It did not enter the paradigm as in \emph{sāwan} `sow'.
+After \hyperref[rule-PNWGmcLongELowering]{SC024 PNWGmcLongELowering},
+\emph{*lāwijaną} has a high front vowel after the labial. The root vowel
+fronts directly under \hyperref[rule-EAFLongAFronting]{SC101
+EAFLongAFronting}, before the later English i-mutation stage. The
+current models agree in the preserved labial and the outcome
+\emph{lǣwan}; the loss of the synchronic conditioning vowel and glide is
+later (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 150--52}).
+
+\subsection{The past does not inherit the infinitive's
+history}\label{the-past-does-not-inherit-the-infinitives-history}
+
+The Northumbrian preterites \emph{bilēde} `betrayed' and \emph{belēede}
+`betrayed' are prefixed comparisons, not variants of the selected
+infinitive. An earlier third singular \emph{*lēwidē} gives the proper
+separate environment for loss of the labial, yielding hiatus. Ringe and
+Taylor allow syncope or contraction for the short-tail part of this
+history and interpret the repeated vowel of the second spelling as
+levelling. West Saxon \emph{lǣwde} `betrayed' instead retains the labial
+by paradigmatic generalization. Neither the Northern prehistorical
+sequence nor the West Saxon levelled one licenses a general deletion of
+an adjacent weak high vowel in the infinitive
+(\citeproc{ref-Campbell1959}{Campbell 1959, 100, 328};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 259--60, 318}).
+
 \section{\texorpdfstring{bier --- OE
 \emph{bǣr}}{bier --- OE bǣr}}\label{bier-oe-bux1e3r}
 
@@ -12347,7 +12596,7 @@ giving
 
 Derivation: \emph{*bḗrō} \textgreater{} \emph{bǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-5}
+\subsection{Derivation trace}\label{derivation-trace-6}
 
 Model A and B2: \texttt{bḗrō} → \texttt{bārō} → \texttt{bāru} →
 \texttt{bǣru} → \texttt{bǣr}
@@ -12412,7 +12661,7 @@ From
 
 Derivation: \emph{*búrdiz} \textgreater{} \emph{byrd} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-6}
+\subsection{Derivation trace}\label{derivation-trace-7}
 
 Model A and B2: \texttt{búrdiz} → \texttt{búrdi} → \texttt{byrdi} →
 \texttt{byrd}
@@ -12465,7 +12714,7 @@ noun.
 
 Derivation: \emph{*báiną} \textgreater{} \emph{bān} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-7}
+\subsection{Derivation trace}\label{derivation-trace-8}
 
 Model A and B2: \texttt{báiną} → \texttt{báin} → \texttt{bān}
 
@@ -12524,7 +12773,7 @@ noun.
 
 Derivation: \emph{*bōkz} \textgreater{} \emph{bōc} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-8}
+\subsection{Derivation trace}\label{derivation-trace-9}
 
 Model A and B2: \texttt{bōkz} → \texttt{bōk} → \texttt{bōc}
 
@@ -12598,7 +12847,7 @@ gone before either of those changes applied.
 
 Derivation: \emph{*búrōjaną} \textgreater{} \emph{borian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-9}
+\subsection{Derivation trace}\label{derivation-trace-10}
 
 Model A and B2: \texttt{búrōjaną} → \texttt{bórōjaną} → \texttt{bórōjan}
 → \texttt{bórōjąn} → \texttt{bórējąn} → \texttt{bórejąn} →
@@ -12643,7 +12892,7 @@ paradigm (\citeproc{ref-Campbell1959}{Campbell 1959, §§ 356.4,
 
 Derivation: \emph{*bō} \textgreater{} \emph{bū} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-10}
+\subsection{Derivation trace}\label{derivation-trace-11}
 
 Model A and B2: \texttt{bō} → \texttt{bū}
 
@@ -12802,7 +13051,7 @@ continuation of OE \emph{bū} \\
 
 Derivation: \emph{*báugijaną} \textgreater{} \emph{bīeġan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-11}
+\subsection{Derivation trace}\label{derivation-trace-12}
 
 Model A and B2: \texttt{báugijaną} → \texttt{báugijan} →
 \texttt{báeugijan} → \texttt{bēagijan} → \texttt{bēagijąn} →
@@ -12857,7 +13106,7 @@ therefore straightforward: \emph{*báugijaną} \textgreater{}
 
 Derivation: \emph{*brōkiz} \textgreater{} \emph{brēċ} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-12}
+\subsection{Derivation trace}\label{derivation-trace-13}
 
 Model A and B2: \texttt{brōkiz} → \texttt{brōki} → \texttt{brōʧi} →
 \texttt{brēʧi} → \texttt{brēʧ} → \texttt{brēċ}
@@ -12906,7 +13155,7 @@ is therefore regular: \Recon{brōkiz} `breeches' \textgreater{}
 
 Derivation: \emph{*kálbaz} \textgreater{} \emph{ċealf} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-13}
+\subsection{Derivation trace}\label{derivation-trace-14}
 
 Model A and B2: \texttt{kálbaz} → \texttt{kálba} → \texttt{kálb} →
 \texttt{kælb} → \texttt{kealb} → \texttt{ʧealb} → \texttt{ʧealβ} →
@@ -12962,7 +13211,7 @@ so \Recon{kálbaz} `calf' develops regularly to \emph{ċealf} `calf'
 
 Derivation: \emph{*rúkkaz} \textgreater{} \emph{rocc} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-14}
+\subsection{Derivation trace}\label{derivation-trace-15}
 
 Model A and B2: \texttt{rúkkaz} → \texttt{rókkaz} → \texttt{rókka} →
 \texttt{rókk} → \texttt{rocc}
@@ -13006,7 +13255,7 @@ This entry concerns the garment noun only. The stone word seen in
 
 Derivation: \emph{*kúrną} \textgreater{} \emph{corn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-15}
+\subsection{Derivation trace}\label{derivation-trace-16}
 
 Model A and B2: \texttt{kúrną} → \texttt{kórną} → \texttt{kórn} →
 \texttt{corn}
@@ -13056,7 +13305,7 @@ entry.
 Derivation: citation reconstruction \emph{*skutilaz}; form followed here
 \emph{*skútilaz} \textgreater{} \emph{sċytel} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-16}
+\subsection{Derivation trace}\label{derivation-trace-17}
 
 Model A and B2: \texttt{skútilaz} → \texttt{skútila} → \texttt{skútil} →
 \texttt{ʃútil} → \texttt{ʃytil} → \texttt{ʃytel} → \texttt{sċytel}
@@ -13183,7 +13432,7 @@ supplying an arbitrary nonfiring word.
 
 Derivation: \emph{*dḗdiz} \textgreater{} \emph{dǣd} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-17}
+\subsection{Derivation trace}\label{derivation-trace-18}
 
 Model A and B2: \texttt{dḗdiz} → \texttt{dādiz} → \texttt{dādi} →
 \texttt{dǣdi} → \texttt{dǣd}
@@ -13230,7 +13479,7 @@ treated here is therefore the regular West Saxon line.
 
 Derivation: \emph{*dáwwō} \textgreater{} \emph{dēaw} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-18}
+\subsection{Derivation trace}\label{derivation-trace-19}
 
 Model A and B2: \texttt{dáwwō} → \texttt{dáuwō} → \texttt{dáuwu} →
 \texttt{dáeuwu} → \texttt{dēawu} → \texttt{dēaw}
@@ -13266,7 +13515,7 @@ sentence stress (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
 
 Derivation: \emph{*dúrą} \textgreater{} \emph{dor} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-19}
+\subsection{Derivation trace}\label{derivation-trace-20}
 
 Model A and B2: \texttt{dúrą} → \texttt{dórą} → \texttt{dór} →
 \texttt{dor}
@@ -13324,7 +13573,7 @@ Ringe-Taylor (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 
 Derivation: \emph{*fáraną} \textgreater{} \emph{faran} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-20}
+\subsection{Derivation trace}\label{derivation-trace-21}
 
 Model A and B2: \texttt{fáraną} → \texttt{fáran} → \texttt{færan} →
 \texttt{faran} → \texttt{farąn} → \texttt{faran}
@@ -13380,7 +13629,7 @@ does not alter the infinitive headword (\citeproc{ref-Fulk2018}{Fulk
 
 Derivation: \emph{*féllą} \textgreater{} \emph{fell} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-21}
+\subsection{Derivation trace}\label{derivation-trace-22}
 
 Model A and B2: \texttt{féllą} → \texttt{féll} → \texttt{fell}
 
@@ -13431,7 +13680,7 @@ heavy-syllable nasal apocope yields \Recon{féll} `fell', surfacing as
 
 Derivation: \emph{*fárnaz} \textgreater{} \emph{fearn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-22}
+\subsection{Derivation trace}\label{derivation-trace-23}
 
 Model A and B2: \texttt{fárnaz} → \texttt{fárna} → \texttt{fárn} →
 \texttt{færn} → \texttt{fearn}
@@ -13485,7 +13734,7 @@ treated here is therefore the regular \emph{rC}-breaking line.
 
 Derivation: \emph{*félθuz} \textgreater{} \emph{feld} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-23}
+\subsection{Derivation trace}\label{derivation-trace-24}
 
 Model A and B2: \texttt{félθuz} → \texttt{félθu} → \texttt{féldu} →
 \texttt{féld} → \texttt{feld}
@@ -13528,6 +13777,87 @@ alternation or the regular \emph{*lþ} \textgreater{} \emph{ld}
 development, both accounts converge on the same Old English form
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 170}).
 
+\section{\texorpdfstring{filter --- OE
+\emph{sēoh}}{filter --- OE sēoh}}\label{filter-oe-sux113oh}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seoh@\iventry{sēoh}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sixwana@\iventry{*sī́xwaną}{}}
+\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!six@\iventry{*sī́x}{}}
+
+Derivation: citation reconstruction \emph{*sī́xwaną}; form followed here
+\emph{*sī́x} \textgreater{} \emph{sēoh} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-25}
+
+Model A and B2: \texttt{sḯx} → \texttt{sīox} → \texttt{sēox} →
+\texttt{sēoh}
+
+\subsection{The verb and its grades}\label{the-verb-and-its-grades}
+
+This class I strong verb is distinct from the homophonous Old English
+infinitive \emph{sēon} `see'. Seebold's comparative stem
+\emph{*seihw-a-} links Old High German \emph{sīhan} and Old Frisian
+\emph{sīa} with the English verb `strain, filter', also used
+intransitively of oozing. Ringe and Taylor reconstruct a long root vowel
+and a voiceless labiovelar for the inherited infinitive \emph{*sīhʷaną},
+in agreement with Orel's long vowel; Kroonen prints an unmarked \emph{i}
+in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}.
+The contrasting participial grade is historically voiced, as shown by
+\emph{āsiwen} and \emph{āseowen} `strained'. It does not have a
+voiceless dorsal followed by a labial and is not an exception to medial
+delabialization (\citeproc{ref-Seebold1970}{Seebold 1970, 389--90};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 178--79, 344--45};
+\citeproc{ref-Orel2003}{Orel 2003, 329--30};
+\citeproc{ref-Kroonen2013}{Kroonen 2013, 435--36}).
+
+\subsection{The selected command}\label{the-selected-command}
+
+The singular command
+{\emph{sēoh}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seoh@\iventry{sēoh}{}}
+`strain!' occurs in \emph{Sēoh þurh clāþ} `strain through cloth'
+(\emph{Leechdoms} II.24.1 and III.14.18, as cited by Bosworth and
+Toller). CAPR selects the endingless West Germanic imperative with long
+root vowel and final dorsal, \emph{*sī́x}. The earlier strong singular
+imperative and its ending history are not separately scored here. The
+derivational input is after the disappearance of final labialization; it
+is not the Proto-Germanic infinitive with its suffix removed by the
+medial law. A final dorsal survives, as it does in the independently
+attested \emph{þurhsēah} `strained through' of \emph{Bede} V.12, a past
+singular instead of an imperative.
+(\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898},
+s.v.~\emph{seón} `strain'; \citeproc{ref-RingeTaylor2014}{Ringe and
+Taylor 2014, 48--49, 344}; \citeproc{ref-Campbell1959}{Campbell 1959,
+186--87} §464).
+
+Breaking gives \emph{*sīox} in all three orders. Since the dorsal is
+word-final, there is no intervocalic labial loss, no loss of the dorsal,
+and no hiatus to contract. The former output \emph{sīoh} thus had the
+right consonant and the right early nucleus, but the wrong late vowel
+quality. The West Saxon merger of \emph{*īo} with \emph{*ēo} gives
+\emph{*sēox}; the written form \emph{sēoh} follows without changing the
+original breaking or the treatment of the dorsal. The shortening of a
+diphthong or assimilation to a following vowel is not involved
+(\citeproc{ref-HoggGrammar1992}{Hogg 1992a, 185--87}, §§5.155--156;
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 338--39}).
+
+\subsection{The prefixed evidence}\label{the-prefixed-evidence}
+
+In \emph{Christ} C 1086 (1088 in the numbering used by Bosworth and
+Toller), \emph{biseon mid swate} `sprinkled with blood' describes the
+cross in parallel with \emph{blode bistemed}. Despite looking like an
+infinitive, it is used as a participle; the prefixed infinitive
+\emph{*bisīhwan} is a comparative projection, not the earlier cell of
+that token. The short prefix is independently supported by Germanic
+\emph{bi} and Seebold's \emph{bi-} comparisons. Cockayne's \emph{āsiwen}
+and the genitive \emph{āseownes} `of strained {[}honey{]}' show an overt
+labial in another prefix and a distinct grade. Do not select an
+unprefixed stem to match a prefixed attestation or resolve the unusual
+\emph{biseon} by assigning it to the ordinary voiced grade without
+further evidence (\citeproc{ref-BosworthToller1898}{Bosworth and Toller
+1898}, s.vv.~\emph{be-seón}, \emph{seón};
+\citeproc{ref-Seebold1970}{Seebold 1970, 389--90};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 65, 344--45}).
+
 \section{\texorpdfstring{filth --- OE
 \emph{fȳlþe}}{filth --- OE fȳlþe}}\label{filth-oe-fux233luxfee}
 
@@ -13538,7 +13868,7 @@ development, both accounts converge on the same Old English form
 Derivation: citation reconstruction \emph{*fūliþō}; form followed here
 \emph{*fūliþǭ} \textgreater{} \emph{fȳlþe} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-24}
+\subsection{Derivation trace}\label{derivation-trace-26}
 
 Model A and B2: \texttt{fūliθǭ} → \texttt{fūliθā} → \texttt{fūliθǣ} →
 \texttt{fȳliθǣ} → \texttt{fȳlθǣ} → \texttt{fȳlθæ} → \texttt{fȳlθe} →
@@ -13683,7 +14013,7 @@ regular merely because the former cascade produced it.
 Derivation: citation reconstruction \emph{*flaskō}; form followed here
 \emph{*fláskōniz} \textgreater{} \emph{flascan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-25}
+\subsection{Derivation trace}\label{derivation-trace-27}
 
 Model A and B2: \texttt{fláskōniz} → \texttt{fláskōnz} →
 \texttt{fláskōn} → \texttt{flæskōn} → \texttt{flaskōn} →
@@ -14040,7 +14370,7 @@ not a prerequisite silently reopened by this selection.
 
 Derivation: \emph{*fláuxz} \textgreater{} \emph{flēah} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-26}
+\subsection{Derivation trace}\label{derivation-trace-28}
 
 Model A and B2: \texttt{fláuxz} → \texttt{fláux} → \texttt{fláeux} →
 \texttt{flēax} → \texttt{flēah}
@@ -14116,7 +14446,7 @@ vowel-final monosyllables.
 
 Derivation: \emph{*fléuganą} \textgreater{} \emph{flēogan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-27}
+\subsection{Derivation trace}\label{derivation-trace-29}
 
 Model A and B2: \texttt{fléuganą} → \texttt{fléugan} → \texttt{flēogan}
 → \texttt{flēogąn} → \texttt{flēogan}
@@ -14172,7 +14502,7 @@ is therefore regular: \emph{*fléuganą} \textgreater{} \emph{flēogan}
 
 Derivation: \emph{*léusaną} \textgreater{} \emph{lēosan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-28}
+\subsection{Derivation trace}\label{derivation-trace-30}
 
 Model A and B2: \texttt{léusaną} → \texttt{léusan} → \texttt{lēosan} →
 \texttt{lēosąn} → \texttt{lēosan}
@@ -14222,7 +14552,7 @@ Taylor 2014}). The prefixed forms follow the same verbal base with added
 
 Derivation: \emph{*fédwōr} \textgreater{} \emph{fēower} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-29}
+\subsection{Derivation trace}\label{derivation-trace-31}
 
 Model A and B2: \texttt{fédwōr} → \texttt{fédwar} → \texttt{féwwar} →
 \texttt{féuwar} → \texttt{fēowar} → \texttt{fēowær} → \texttt{fēower}
@@ -14259,7 +14589,7 @@ reconstruction or final target has changed.
 
 Derivation: \emph{*gángaz} \textgreater{} \emph{gang} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-30}
+\subsection{Derivation trace}\label{derivation-trace-32}
 
 Model A and B2: \texttt{gángaz} → \texttt{gánga} → \texttt{gáng} →
 \texttt{gang}
@@ -14315,7 +14645,7 @@ From \Recon{gángaz} `gang', loss of final \emph{-z} gives \Recon{gánga}
 
 Derivation: \emph{*gíftiz} \textgreater{} \emph{ġift} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-31}
+\subsection{Derivation trace}\label{derivation-trace-33}
 
 Model A and B2: \texttt{gíftiz} → \texttt{gífti} → \texttt{ʝífti} →
 \texttt{ʝíft} → \texttt{jíft} → \texttt{ġíft} → \texttt{ġift}
@@ -14576,7 +14906,7 @@ as such; it must not be silently delegated again to late OE mutation.
 
 Derivation: \emph{*gébaną} \textgreater{} \emph{ġiefan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-32}
+\subsection{Derivation trace}\label{derivation-trace-34}
 
 Model A and B2: \texttt{gébaną} → \texttt{géban} → \texttt{gébąn} →
 \texttt{ʝébąn} → \texttt{ʝíebąn} → \texttt{ʝíeβąn} → \texttt{ʝíeβan} →
@@ -14635,7 +14965,7 @@ therefore the regular West Saxon infinitive.
 
 Derivation: \emph{*gúlθą} \textgreater{} \emph{gold} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-33}
+\subsection{Derivation trace}\label{derivation-trace-35}
 
 Model A and B2: \texttt{gúlθą} → \texttt{gólθą} → \texttt{gólθ} →
 \texttt{góld} → \texttt{gold}
@@ -14682,7 +15012,7 @@ yields \Recon{góldą} `gold', and apocope gives \emph{gold}
 
 Derivation: \emph{*gánsz} \textgreater{} \emph{gōs} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-34}
+\subsection{Derivation trace}\label{derivation-trace-36}
 
 Model A and B2: \texttt{gánsz} → \texttt{gáns} → \texttt{gãns} →
 \texttt{gãs} → \texttt{gōs}
@@ -14757,7 +15087,7 @@ the root-noun ending was already gone.
 
 Derivation: \emph{*grábaną} \textgreater{} \emph{grafan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-35}
+\subsection{Derivation trace}\label{derivation-trace-37}
 
 Model A and B2: \texttt{grábaną} → \texttt{grában} → \texttt{græban} →
 \texttt{graban} → \texttt{grabąn} → \texttt{graβąn} → \texttt{graβan} →
@@ -14809,7 +15139,7 @@ paradigm positions and do not replace the infinitive \emph{grafan}
 
 Derivation: \emph{*gástiz} \textgreater{} \emph{ġiest} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-36}
+\subsection{Derivation trace}\label{derivation-trace-38}
 
 Model A and B2: \texttt{gástiz} → \texttt{gásti} → \texttt{gæsti} →
 \texttt{ʝæsti} → \texttt{ʝeasti} → \texttt{ʝiesti} → \texttt{ʝiest} →
@@ -14861,7 +15191,7 @@ comparators rather than corrections to that choice
 
 Derivation: \emph{*xḗrą} \textgreater{} \emph{hǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-37}
+\subsection{Derivation trace}\label{derivation-trace-39}
 
 Model A and B2: \texttt{xḗrą} → \texttt{xārą} → \texttt{xār} →
 \texttt{xǣr} → \texttt{çǣr} → \texttt{hǣr}
@@ -14908,7 +15238,7 @@ does not displace the ordinary simplex \emph{hǣr} `hair' treated here
 
 Derivation: \emph{*xándlōjaną} \textgreater{} \emph{handlian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-38}
+\subsection{Derivation trace}\label{derivation-trace-40}
 
 Model A and B2: \texttt{xándlōjaną} → \texttt{xándlōjan} →
 \texttt{xándlōjąn} → \texttt{xándlējąn} → \texttt{xándlejąn} →
@@ -14966,7 +15296,7 @@ remodelling remain separate questions
 
 Derivation: \emph{*xárbistuz} \textgreater{} \emph{hierfest} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-39}
+\subsection{Derivation trace}\label{derivation-trace-41}
 
 Model A and B2: \texttt{xárbistuz} → \texttt{xárbistu} →
 \texttt{xærbistu} → \texttt{xearbistu} → \texttt{çearbistu} →
@@ -15019,7 +15349,7 @@ non-West-Saxon or Anglian material in West Saxon transmission
 Derivation: \emph{*xáwją} \textgreater{} \emph{hīeġ} (regular in B2; A
 predicts short /e/ plus syllabic /i/).
 
-\subsection{Derivation trace}\label{derivation-trace-40}
+\subsection{Derivation trace}\label{derivation-trace-42}
 
 Model A: \texttt{xáwją} → \texttt{xáwj} → \texttt{xáwi} → \texttt{xæwi}
 → \texttt{çæwi} → \texttt{çewi} → \texttt{çei} → \texttt{hei}
@@ -15119,7 +15449,7 @@ the implemented rules, not an orthographic penalty.
 
 Derivation: \emph{*xágjō} \textgreater{} \emph{heġġ} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-41}
+\subsection{Derivation trace}\label{derivation-trace-43}
 
 Model A and B2: \texttt{xágjō} → \texttt{xágju} → \texttt{xággju} →
 \texttt{xæggju} → \texttt{çæggju} → \texttt{çæʤʤju} → \texttt{çeʤʤju} →
@@ -15196,7 +15526,7 @@ Old English citation evidence
 
 Derivation: \emph{*xélmaz} \textgreater{} \emph{helm} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-42}
+\subsection{Derivation trace}\label{derivation-trace-44}
 
 Model A and B2: \texttt{xélmaz} → \texttt{xélma} → \texttt{xélm} →
 \texttt{çélm} → \texttt{hélm} → \texttt{helm}
@@ -15246,7 +15576,7 @@ set. It should not be confused with Old English
 
 Derivation: \emph{*xélpaną} \textgreater{} \emph{helpan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-43}
+\subsection{Derivation trace}\label{derivation-trace-45}
 
 Model A and B2: \texttt{xélpaną} → \texttt{xélpan} → \texttt{çélpan} →
 \texttt{çélpąn} → \texttt{çélpan} → \texttt{hélpan} → \texttt{helpan}
@@ -15296,7 +15626,7 @@ Noun
 
 Derivation: \emph{*xáwwaną} \textgreater{} \emph{hēawan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-44}
+\subsection{Derivation trace}\label{derivation-trace-46}
 
 Model A and B2: \texttt{xáwwaną} → \texttt{xáuwaną} → \texttt{xáuwan} →
 \texttt{xáeuwan} → \texttt{xēawan} → \texttt{çēawan} → \texttt{çēawąn} →
@@ -15331,7 +15661,7 @@ is unchanged (\citeproc{ref-Campbell1959}{Campbell 1959, 45--47};
 
 Derivation: \emph{*xéndjō} \textgreater{} \emph{hind} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-45}
+\subsection{Derivation trace}\label{derivation-trace-47}
 
 Model A and B2: \texttt{xéndjō} → \texttt{xéndju} → \texttt{çéndju} →
 \texttt{çindju} → \texttt{çindj} → \texttt{çind} → \texttt{hind}
@@ -15376,7 +15706,7 @@ and does not belong to the noun history of \emph{hind}
 
 Derivation: \emph{*xáldaną} \textgreater{} \emph{healdan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-46}
+\subsection{Derivation trace}\label{derivation-trace-48}
 
 Model A and B2: \texttt{xáldaną} → \texttt{xáldan} → \texttt{xældan} →
 \texttt{xealdan} → \texttt{çealdan} → \texttt{çealdąn} →
@@ -15428,7 +15758,7 @@ that choice (\citeproc{ref-Campbell1959}{Campbell 1959};
 
 Derivation: \emph{*xúrną} \textgreater{} \emph{horn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-47}
+\subsection{Derivation trace}\label{derivation-trace-49}
 
 Model A and B2: \texttt{xúrną} → \texttt{xórną} → \texttt{xórn} →
 \texttt{hórn} → \texttt{horn}
@@ -15475,7 +15805,7 @@ background only. It does not replace the derivational input
 Derivation: citation reconstruction \emph{*xíwją}; form followed here
 \emph{*xíwjas} \textgreater{} \emph{hīewes} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-48}
+\subsection{Derivation trace}\label{derivation-trace-50}
 
 Model A and B2: \texttt{xíwjas} → \texttt{xíwwjas} → \texttt{xíuwjas} →
 \texttt{xīowjas} → \texttt{xīowjæs} → \texttt{çīowjæs} →
@@ -15724,7 +16054,7 @@ additional lexeme or analogical mechanism is introduced.
 Derivation: citation reconstruction \emph{*kúnją}; form followed here
 \emph{*kúnjas} \textgreater{} \emph{cynnes} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-49}
+\subsection{Derivation trace}\label{derivation-trace-51}
 
 Model A and B2: \texttt{kúnjas} → \texttt{kúnnjas} → \texttt{kúnnjæs} →
 \texttt{kynnjæs} → \texttt{kynnjes} → \texttt{kynnes} → \texttt{cynnes}
@@ -15782,7 +16112,7 @@ the transfer (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
 
 Derivation: \emph{*láidijaną} \textgreater{} \emph{lǣdan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-50}
+\subsection{Derivation trace}\label{derivation-trace-52}
 
 Model A and B2: \texttt{láidijaną} → \texttt{láidijan} →
 \texttt{lādijan} → \texttt{lādijąn} → \texttt{lādjąn} → \texttt{lǣdjąn}
@@ -15821,7 +16151,7 @@ reduction, and loss of \emph{j} after a heavy stem yield \emph{lǣdan}
 
 Derivation: \emph{*líznōjaną} \textgreater{} \emph{leornian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-51}
+\subsection{Derivation trace}\label{derivation-trace-53}
 
 Model A and B2: \texttt{líznōjaną} → \texttt{líznōjan} →
 \texttt{léznōjan} → \texttt{lérnōjan} → \texttt{léornōjan} →
@@ -15944,7 +16274,7 @@ interpreting the derivations (\citeproc{ref-Jasanoff1973}{Jasanoff 1973,
 
 Derivation: \emph{*líkkōjaną} \textgreater{} \emph{liccian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-52}
+\subsection{Derivation trace}\label{derivation-trace-54}
 
 Model A and B2: \texttt{líkkōjaną} → \texttt{líkkōjan} →
 \texttt{líkkōjąn} → \texttt{líkkējąn} → \texttt{líkkejąn} →
@@ -15996,7 +16326,7 @@ instead has \emph{-aþ} and does not go through that sequence
 
 Derivation: \emph{*xlídą} \textgreater{} \emph{hlid} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-53}
+\subsection{Derivation trace}\label{derivation-trace-55}
 
 Model A and B2: \texttt{xlídą} → \texttt{xlíd} → \texttt{hlíd} →
 \texttt{hlid}
@@ -16044,7 +16374,7 @@ Old English noun (\citeproc{ref-Orel2003}{Orel 2003};
 
 Derivation: \emph{*léuxtijaną} \textgreater{} \emph{līehtan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-54}
+\subsection{Derivation trace}\label{derivation-trace-56}
 
 Model A and B2: \texttt{léuxtijaną} → \texttt{léuxtijan} →
 \texttt{lēoxtijan} → \texttt{lēoxtijąn} → \texttt{lēoxtjąn} →
@@ -16102,7 +16432,7 @@ Ringe and Taylor and Campbell distinguish West Saxon
 
 Derivation: \emph{*líndō} \textgreater{} \emph{lind} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-55}
+\subsection{Derivation trace}\label{derivation-trace-57}
 
 Model A and B2: \texttt{líndō} → \texttt{líndu} → \texttt{línd} →
 \texttt{lind}
@@ -16154,7 +16484,7 @@ counterpart for this entry (\citeproc{ref-ClarkHall1960}{Clark Hall
 Derivation: citation reconstruction \emph{*lūtilaz}; form followed here
 \emph{*lūtilō} \textgreater{} \emph{lȳtelu} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-56}
+\subsection{Derivation trace}\label{derivation-trace-58}
 
 Model A and B2: \texttt{lūtilō} → \texttt{lūtilu} → \texttt{lȳtilu} →
 \texttt{lȳtelu}
@@ -16539,7 +16869,7 @@ imply that every form of `little' should retain its medial vowel.
 Derivation: citation reconstruction \emph{*nautīną}; form followed here
 \emph{*náutīnō} \textgreater{} \emph{nīetenu} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-57}
+\subsection{Derivation trace}\label{derivation-trace-59}
 
 Model A and B2: \texttt{náutīnō} → \texttt{náutīnu} → \texttt{náeutīnu}
 → \texttt{nēatīnu} → \texttt{nīetīnu} → \texttt{nīetinu} →
@@ -16642,7 +16972,7 @@ than duplicate admissions.
 
 Derivation: \emph{*lūsz} \textgreater{} \emph{lūs} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-58}
+\subsection{Derivation trace}\label{derivation-trace-60}
 
 Model A and B2: \texttt{lūsz} → \texttt{lūs}
 
@@ -16712,7 +17042,7 @@ either change.
 
 Derivation: \emph{*mákōjaną} \textgreater{} \emph{macian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-59}
+\subsection{Derivation trace}\label{derivation-trace-61}
 
 Model A and B2: \texttt{mákōjaną} → \texttt{mákōjan} → \texttt{mækōjan}
 → \texttt{makōjan} → \texttt{makōjąn} → \texttt{makējąn} →
@@ -16746,6 +17076,52 @@ extension spread (\citeproc{ref-Campbell1959}{Campbell 1959, §§ 159,
 356.4}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 80, 191,
 228}).
 
+\section{\texorpdfstring{march --- OE
+\emph{mearc}}{march --- OE mearc}}\label{march-oe-mearc}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!mearc@\iventry{mearc}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!marko@\iventry{*márkō}{}}
+
+Derivation: \emph{*márkō} \textgreater{} \emph{mearc} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-62}
+
+Model A and B2: \texttt{márkō} → \texttt{márku} → \texttt{mærku} →
+\texttt{mearku} → \texttt{meark} → \texttt{mearc}
+
+\subsection{A boundary noun}\label{a-boundary-noun}
+
+Old English \emph{mearc} `boundary, district' is a feminine noun. The
+land boundaries assembled under this headword in Bosworth and Toller's
+supplement include inflected \emph{mearce} `boundary' in the charter
+description that distinguishes Eadgifu's boundary from the bishop's.
+That case form is not the selected citation cell. The verb
+\emph{mearcian} `mark, fix bounds' is not the target; a resemblance
+between the English gloss \emph{march} and a modern verb does not change
+the grammatical identity of the comparison
+(\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898},
+s.vv.~\emph{mearc}, \emph{mearcian}).
+
+Kroonen's feminine \emph{*markō-} `boundary, region' has Gothic
+\emph{marka} `boundary', Old Saxon \emph{marka} `border, region' and Old
+High German \emph{marka} `border, region' alongside the Old English
+noun. The long ending in the selected nominative \emph{*márkō}
+represents this formation, not the ending of the related verb or of the
+distinct neuter noun for a mark. Related non-Germanic boundary terms
+support an old territorial sense, without deciding the precise verbal
+prehistory of the noun (\citeproc{ref-Kroonen2013}{Kroonen 2013, 355}).
+
+\subsection{Breaking and the loss of the
+ending}\label{breaking-and-the-loss-of-the-ending}
+
+The raised ending first appears as \emph{*u}; brightening supplies the
+front root vowel and breaking before the cluster gives \emph{*mearku}.
+The final high vowel falls after the heavy stem. All three orders
+therefore reach \emph{mearc}. The surviving break in the stressed vowel
+is distinct from the loss of the ending, and does not require the
+separate form of the verb (\citeproc{ref-Campbell1959}{Campbell 1959,
+53--54, 227--29}; \citeproc{ref-Kroonen2013}{Kroonen 2013, 355}).
+
 \section{\texorpdfstring{milk --- OE
 \emph{meoloc}}{milk --- OE meoloc}}\label{milk-oe-meoloc}
 
@@ -16754,7 +17130,7 @@ extension spread (\citeproc{ref-Campbell1959}{Campbell 1959, §§ 159,
 
 Derivation: \emph{*mélukz} \textgreater{} \emph{meoloc} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-60}
+\subsection{Derivation trace}\label{derivation-trace-63}
 
 Model A and B2: \texttt{mélukz} → \texttt{méluk} → \texttt{méoluk} →
 \texttt{méolok} → \texttt{meoloc}
@@ -16803,7 +17179,7 @@ leveled tradition associated with oblique forms, whereas \emph{meoloc} /
 
 Derivation: \emph{*mōdēr} \textgreater{} \emph{mōder} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-61}
+\subsection{Derivation trace}\label{derivation-trace-64}
 
 Model A and B2: \texttt{mōdēr} → \texttt{mōder}
 
@@ -16851,7 +17227,7 @@ here, but dictionaries usually print \emph{mōdor} / \emph{modor}
 
 Derivation: \emph{*nístą} \textgreater{} \emph{nest} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-62}
+\subsection{Derivation trace}\label{derivation-trace-65}
 
 Model A and B2: \texttt{nístą} → \texttt{níst} → \texttt{nést} →
 \texttt{nest}
@@ -16898,7 +17274,7 @@ retains that evidential qualification (\citeproc{ref-Hill2017}{Hill
 Derivation: citation reconstruction \emph{*nátją}; form followed here
 \emph{*nátjai} \textgreater{} \emph{nette} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-63}
+\subsection{Derivation trace}\label{derivation-trace-66}
 
 Model A and B2: \texttt{nátjai} → \texttt{nátjē} → \texttt{náttjē} →
 \texttt{nættjē} → \texttt{nettjē} → \texttt{nettje} → \texttt{nette}
@@ -16951,7 +17327,7 @@ the Old English form here.
 
 Derivation: \emph{*márōn} \textgreater{} \emph{mære} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-64}
+\subsection{Derivation trace}\label{derivation-trace-67}
 
 Model A and B2: \texttt{márōn} → \texttt{márǭ} → \texttt{márā} →
 \texttt{mærā} → \texttt{mærǣ} → \texttt{mæræ} → \texttt{mære}
@@ -17021,7 +17397,7 @@ computational match.
 
 Derivation: \emph{*régna-bùgô} \textgreater{} \emph{reġnboga} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-65}
+\subsection{Derivation trace}\label{derivation-trace-68}
 
 Model A and B2: \texttt{régna-bùgô} → \texttt{régnabùgô} →
 \texttt{régnabògô} → \texttt{régnabogô} → \texttt{régnæbogô} →
@@ -17224,6 +17600,86 @@ independently established date of formation has been found; the regular
 inherited route is viable, not demonstrably earlier than its
 compositional alternative.
 
+\section{\texorpdfstring{see --- OE
+\emph{sēon}}{see --- OE sēon}}\label{see-oe-sux113on}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seon@\iventry{sēon}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sexwana@\iventry{*séxwaną}{}}
+
+Derivation: \emph{*séxwaną} \textgreater{} \emph{sēon} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-69}
+
+Model A and B2: \texttt{séxwaną} → \texttt{séxwan} → \texttt{séoxwan} →
+\texttt{séoxwąn} → \texttt{séoxąn} → \texttt{séoxan} → \texttt{séoan} →
+\texttt{sḗon} → \texttt{sēon}
+
+\subsection{The inherited verb}\label{the-inherited-verb}
+
+Gothic \emph{saiƕan} `see' preserves the inherited voiceless labiovelar
+in the infinitive. Old Saxon and Old High German \emph{sehan} write a
+dorsal without a labial, and Old Frisian \emph{siā} and Old Norse
+\emph{sjá} reflect their own subsequent histories. Kroonen connects the
+Germanic verb with the Indo-European family of Latin \emph{sequor}
+`follow'; the semantic connection is following with the eye, not a
+reconstruction of the English inflection. CAPR writes the comparative
+infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as
+a dorsal and labial sequence, not claiming that Proto-Germanic itself
+already had the West Germanic cluster
+(\citeproc{ref-Kroonen2013}{Kroonen 2013, 431--32};
+\citeproc{ref-Orel2003}{Orel 2003, 323};
+\citeproc{ref-Seebold1970}{Seebold 1970, 387--88};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 48--50, 315}).
+
+\subsection{The infinitive and the rest of the
+paradigm}\label{the-infinitive-and-the-rest-of-the-paradigm}
+
+The selected simplex
+{\emph{sēon}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seon@\iventry{sēon}{}}
+`see' is the infinitive after \emph{mæge} `may' in the Old English
+\emph{Boethius} 38.5 (Fox p.~206, line 21, as cited by Bosworth and
+Toller). The Cotton variant \emph{gesion} has a prefix and is not the
+selected token. The inflected infinitive \emph{tō sēonne} `to see' in
+the Old English \emph{Orosius} has a different ending. The common West
+Saxon \emph{ġesēon} `see' is another valuable comparison, not a reason
+to identify all three words (\citeproc{ref-BosworthToller1898}{Bosworth
+and Toller 1898}, s.v.~\emph{seón}; \citeproc{ref-Bosworth1859}{Bosworth
+1859, 52}).
+
+West Saxon past singular \emph{seah} `saw' keeps final \emph{h}; its
+root is not the intervocalic input of the infinitive. The plural
+\emph{sāwon} `saw' and the participle \emph{sewen} `seen' show the
+voiced alternant, while the corresponding Anglian forms have a levelled
+dorsal. These cells illuminate the inherited alternations without
+requiring the same consonant development in every member of the paradigm
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 315--17,
+344--45}).
+
+\subsection{Two losses and a
+contraction}\label{two-losses-and-a-contraction}
+
+In the reconstruction through \emph{*sehwan}, breaking gives the short
+diphthong before the labial of the inherited dorsal is lost. After
+delabialization the dorsal itself is intervocalic; its loss leaves
+\emph{*seoan}, still with two syllabic nuclei. The first is short until
+contraction makes \emph{*sēon}. The acute carried by the executable
+notation survives that step; it is not an extra vowel or an independent
+condition on lengthening. The first-person form \emph{*sehu}, where the
+labial has become syllabic, is a different history
+(\citeproc{ref-Campbell1959}{Campbell 1959, 98--99, 185--87},
+§§234--235, 461, 464; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor
+2014, 178, 315--17}).
+
+All three orders formerly produced \emph{seohwan}; separating medial
+delabialization and dorsal loss corrected that consonantal history but
+left \emph{seoan}. With contraction the same inherited input now gives
+\emph{sēon} in all three orders. The early Mercian spellings in the
+paradigm do not invalidate this path for West Saxon: a front vowel that
+had already been smoothed before dorsal loss met the weak vowel as a
+monophthong, and its contraction could therefore yield a different
+nucleus (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
+315--17}).
+
 \section{\texorpdfstring{sheep --- OE
 \emph{sċēap}}{sheep --- OE sċēap}}\label{sheep-oe-sux10bux113ap}
 
@@ -17232,7 +17688,7 @@ compositional alternative.
 
 Derivation: \emph{*skḗpą} \textgreater{} \emph{sċēap} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-66}
+\subsection{Derivation trace}\label{derivation-trace-70}
 
 Model A and B2: \texttt{skḗpą} → \texttt{skāpą} → \texttt{skāp} →
 \texttt{skǣp} → \texttt{ʃǣp} → \texttt{ʃēap} → \texttt{sċēap}
@@ -17277,7 +17733,7 @@ headword (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014};
 
 Derivation: \emph{*skíllingaz} \textgreater{} \emph{sċilling} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-67}
+\subsection{Derivation trace}\label{derivation-trace-71}
 
 Model A and B2: \texttt{skíllingaz} → \texttt{skíllinga} →
 \texttt{skílling} → \texttt{ʃílling} → \texttt{ʃílleng} →
@@ -17330,7 +17786,7 @@ background of the cognate set. The derivational input \Recon{skíllingaz}
 
 Derivation: \emph{*skúflō} \textgreater{} \emph{sċofl} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-68}
+\subsection{Derivation trace}\label{derivation-trace-72}
 
 Model A and B2: \texttt{skúflō} → \texttt{skóflō} → \texttt{skóflu} →
 \texttt{ʃóflu} → \texttt{ʃófl} → \texttt{sċófl} → \texttt{sċofl}
@@ -17363,7 +17819,7 @@ PNWGmcFinalLongORaising}.
 
 Derivation: \emph{*skáwōjaną} \textgreater{} \emph{sċēawian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-69}
+\subsection{Derivation trace}\label{derivation-trace-73}
 
 Model A and B2: \texttt{skáwōjaną} → \texttt{skáwōjan} →
 \texttt{skḗawōjan} → \texttt{skḗawōjąn} → \texttt{ʃḗawōjąn} →
@@ -17450,7 +17906,7 @@ articulation.
 
 Derivation: \emph{*slḗpaną} \textgreater{} \emph{slǣpan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-70}
+\subsection{Derivation trace}\label{derivation-trace-74}
 
 Model A and B2: \texttt{slḗpaną} → \texttt{slāpaną} → \texttt{slāpan} →
 \texttt{slǣpan} → \texttt{slǣpąn} → \texttt{slǣpan}
@@ -17514,7 +17970,7 @@ this row represents the verb \emph{slǣpan} `sleep', whereas \emph{slǣp}
 
 Derivation: \emph{*smérwijaną} \textgreater{} \emph{smierwan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-71}
+\subsection{Derivation trace}\label{derivation-trace-75}
 
 Model A and B2: \texttt{smérwijaną} → \texttt{smérwijan} →
 \texttt{sméorwijan} → \texttt{sméorwijąn} → \texttt{sméorwjąn} →
@@ -17583,7 +18039,7 @@ family:
 
 Derivation: \emph{*súrgō} \textgreater{} \emph{sorg} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-72}
+\subsection{Derivation trace}\label{derivation-trace-76}
 
 Model A and B2: \texttt{súrgō} → \texttt{sórgō} → \texttt{sórgu} →
 \texttt{sórg} → \texttt{sorg}
@@ -17618,7 +18074,7 @@ The comparative economy argument and its limits are developed in
 Derivation: citation reconstruction \emph{*sáiwalō}; form followed here
 \emph{*sáiwalǭ} \textgreater{} \emph{sāwle} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-73}
+\subsection{Derivation trace}\label{derivation-trace-77}
 
 Model A and B2: \texttt{sáiwalǭ} → \texttt{sāwalǭ} → \texttt{sāwalā} →
 \texttt{sāwælā} → \texttt{sāwælǣ} → \texttt{sāwlǣ} → \texttt{sāwlæ} →
@@ -17710,6 +18166,58 @@ explained nominative. The \emph{regular} classification applies to the
 explicitly selected Proto-Germanic-to-Old-English accusative span, not
 to an unchanged whole paradigm.
 
+\section{\texorpdfstring{sow --- OE
+\emph{sāwan}}{sow --- OE sāwan}}\label{sow-oe-sux101wan}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sawan@\iventry{sāwan}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!seana@\iventry{*sḗaną}{}}
+
+Derivation: \emph{*sḗaną} \textgreater{} \emph{sāwan} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-78}
+
+Model A and B2: \texttt{sḗaną} → \texttt{sāaną} → \texttt{sāan} →
+\texttt{sāwan} → \texttt{sāwąn} → \texttt{sāwan}
+
+\subsection{The infinitive and the source of the
+labial}\label{the-infinitive-and-the-source-of-the-labial}
+
+Old English \emph{sāwan} `sow' is an infinitive, not the preterite
+\emph{sēow} `sowed'. Its infinitival syntax is clear after \emph{dyrren}
+`dare' in the \emph{Pastoral Care} (Sweet, p.~427, l. 18). Gothic
+\emph{saian} `sow' supports the comparative verb without the medial
+labial. Old Saxon \emph{sājan} illustrates a different response to the
+original hiatus; the Old English medial \emph{w} is not inherited from
+the Gothic form (\citeproc{ref-Sweet1871}{Sweet 1871, 427};
+\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898},
+s.v.~\emph{sáwan}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
+12, 150--52}).
+
+Þórhallsdóttir locates the phonetic source of \emph{w} before a syllabic
+\emph{*u}, in such cells as the first-person present and the plural
+preterite. The patterned agreement with the preterite and with verbs
+that did historically contain \emph{w} helps account for its extension.
+The infinitive ends in a low vowel and does not have the originating
+phonetic environment. The labial in this cell is therefore a case of
+paradigmatic spread, not a separate sound law conditioned by being an
+infinitive (\citeproc{ref-Thorhallsdottir1993}{Þórhallsdóttir 1993, 120,
+126--27, 136}).
+
+\subsection{The protected low vowel}\label{the-protected-low-vowel}
+
+\hyperref[rule-PNWGmcLongELowering]{SC024 PNWGmcLongELowering} gives
+\emph{*sāaną}. \hyperref[rule-EAFHiatusWInsertion]{SC102
+EAFHiatusWInsertion} models the already generalized labial at this
+point; with a following low rather than high front vowel it blocks
+\hyperref[rule-EAFLongAFronting]{SC101 EAFLongAFronting}. Compare
+\emph{lǣwan} `betray', in which inherited \emph{w} before a high front
+vowel does not block fronting. A and B2 change the end of the word
+before SC102 EAFHiatusWInsertion; the compatibility order does so after
+it. All preserve the relevant vowel context and yield \emph{sāwan}. The
+match demonstrates the protection, not direct phonetic insertion between
+the two low vowels (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor
+2014, 150--52}).
+
 \section{\texorpdfstring{span --- OE
 \emph{spannan}}{span --- OE spannan}}\label{span-oe-spannan}
 
@@ -17718,7 +18226,7 @@ to an unchanged whole paradigm.
 
 Derivation: \emph{*spánnaną} \textgreater{} \emph{spannan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-74}
+\subsection{Derivation trace}\label{derivation-trace-79}
 
 Model A and B2: \texttt{spánnaną} → \texttt{spánnan} → \texttt{spánnąn}
 → \texttt{spánnan} → \texttt{spannan}
@@ -17766,7 +18274,7 @@ material. The form represented here is the verb
 
 Derivation: \emph{*spárrô} \textgreater{} \emph{spearra} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-75}
+\subsection{Derivation trace}\label{derivation-trace-80}
 
 Model A and B2: \texttt{spárrô} → \texttt{spærrô} → \texttt{spearrô} →
 \texttt{spearra}
@@ -17819,7 +18327,7 @@ This entry concerns the noun
 Derivation: citation reconstruction \emph{*spénnilō}; form followed here
 \emph{*spénnilǭ} \textgreater{} \emph{spinle} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-76}
+\subsection{Derivation trace}\label{derivation-trace-81}
 
 Model A and B2: \texttt{spénnilǭ} → \texttt{spénnilā} →
 \texttt{spénnilǣ} → \texttt{spinnilǣ} → \texttt{spinnlǣ} →
@@ -17915,7 +18423,7 @@ second productive heavy-root deletion.
 
 Derivation: \emph{*stéllijaną} \textgreater{} \emph{stillan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-77}
+\subsection{Derivation trace}\label{derivation-trace-82}
 
 Model A and B2: \texttt{stéllijaną} → \texttt{stéllijan} →
 \texttt{stéllijąn} → \texttt{stélljąn} → \texttt{stilljąn} →
@@ -17966,7 +18474,7 @@ is the verb represented here, while
 
 Derivation: \emph{*súmaraz} \textgreater{} \emph{sumer} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-78}
+\subsection{Derivation trace}\label{derivation-trace-83}
 
 Model A and B2: \texttt{súmaraz} → \texttt{súmara} → \texttt{súmar} →
 \texttt{súmær} → \texttt{súmer} → \texttt{sumer}
@@ -18039,7 +18547,7 @@ English (\citeproc{ref-ClarkHall1960}{Clark Hall 1960};
 
 Derivation: \emph{*súndrōjaną} \textgreater{} \emph{sundrian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-79}
+\subsection{Derivation trace}\label{derivation-trace-84}
 
 Model A and B2: \texttt{súndrōjaną} → \texttt{súndrōjan} →
 \texttt{súndrōjąn} → \texttt{súndrējąn} → \texttt{súndrejąn} →
@@ -18103,7 +18611,7 @@ Class II verb \emph{sundrian} (\citeproc{ref-Orel2003}{Orel 2003};
 
 Derivation: \emph{*swálwōn} \textgreater{} \emph{swealwe} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-80}
+\subsection{Derivation trace}\label{derivation-trace-85}
 
 Model A and B2: \texttt{swálwōn} → \texttt{swálwǭ} → \texttt{swálwā} →
 \texttt{swælwā} → \texttt{swælwǣ} → \texttt{swealwǣ} → \texttt{swealwæ}
@@ -18152,7 +18660,7 @@ Taylor 2014, 200}; \citeproc{ref-Kroonen2013}{Kroonen 2013, 535}).
 Derivation: citation reconstruction \emph{*swī́ną}; form followed here
 \emph{*swī́ną} \textgreater{} \emph{swīn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-81}
+\subsection{Derivation trace}\label{derivation-trace-86}
 
 Model A and B2: \texttt{swḯną} → \texttt{swḯn} → \texttt{swīn}
 
@@ -18195,7 +18703,7 @@ represent the same lexical form.
 
 Derivation: \emph{*θár} \textgreater{} \emph{þǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-82}
+\subsection{Derivation trace}\label{derivation-trace-87}
 
 Model A and B2: \texttt{θár} → \texttt{θār} → \texttt{θǣr} →
 \texttt{þǣr}
@@ -18270,7 +18778,7 @@ cannot independently order SC015 relative to lengthening.
 
 Derivation: \emph{*θánkijaną} \textgreater{} \emph{þenċan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-83}
+\subsection{Derivation trace}\label{derivation-trace-88}
 
 Model A and B2: \texttt{θánkijaną} → \texttt{θánkijan} →
 \texttt{θánkijąn} → \texttt{θánkjąn} → \texttt{θánʧjąn} →
@@ -18315,7 +18823,7 @@ Campbell's assibilation discussion uses the same verb \emph{þencan}
 
 Derivation: \emph{*θúrnaz} \textgreater{} \emph{þorn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-84}
+\subsection{Derivation trace}\label{derivation-trace-89}
 
 Model A and B2: \texttt{θúrnaz} → \texttt{θórnaz} → \texttt{θórna} →
 \texttt{θórn} → \texttt{þórn} → \texttt{þorn}
@@ -18358,7 +18866,7 @@ Old English target itself is simply the citation form \emph{þorn}
 
 Derivation: \emph{*θánxtē} \textgreater{} \emph{þōhte} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-85}
+\subsection{Derivation trace}\label{derivation-trace-90}
 
 Model A and B2: \texttt{θánxtē} → \texttt{θãxtē} → \texttt{θōxtē} →
 \texttt{θōxte} → \texttt{þōhte}
@@ -18487,7 +18995,7 @@ entailment to an independently demonstrated ordering. See
 Derivation: citation reconstruction \emph{*tī́diz}; form followed here
 \emph{*tī́diz} \textgreater{} \emph{tīd} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-86}
+\subsection{Derivation trace}\label{derivation-trace-91}
 
 Model A and B2: \texttt{tḯdiz} → \texttt{tḯdi} → \texttt{tḯd} →
 \texttt{tīd}
@@ -18528,7 +19036,7 @@ English \emph{tide} can also lead to the separate weak verb \emph{tīdan}
 
 Derivation: \emph{*táikną} \textgreater{} \emph{tācn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-87}
+\subsection{Derivation trace}\label{derivation-trace-92}
 
 Model A and B2: \texttt{táikną} → \texttt{táikn} → \texttt{tākn} →
 \texttt{tācn}
@@ -18572,7 +19080,7 @@ that does not displace the older unbroken form
 
 Derivation: \emph{*tūną} \textgreater{} \emph{tūn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-88}
+\subsection{Derivation trace}\label{derivation-trace-93}
 
 Model A and B2: \texttt{tūną} → \texttt{tūn}
 
@@ -18612,7 +19120,7 @@ direct citation form \emph{tūn} `town', not an oblique \Recon{tūnăn}
 
 Derivation: \emph{*wádaną} \textgreater{} \emph{wadan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-89}
+\subsection{Derivation trace}\label{derivation-trace-94}
 
 Model A and B2: \texttt{wádaną} → \texttt{wádan} → \texttt{wædan} →
 \texttt{wadan} → \texttt{wadąn} → \texttt{wadan}
@@ -18661,7 +19169,7 @@ output.
 
 Derivation: \emph{*wérpaną} \textgreater{} \emph{weorpan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-90}
+\subsection{Derivation trace}\label{derivation-trace-95}
 
 Model A and B2: \texttt{wérpaną} → \texttt{wérpan} → \texttt{wéorpan} →
 \texttt{wéorpąn} → \texttt{wéorpan} → \texttt{weorpan}
@@ -18703,7 +19211,7 @@ target is the infinitive \emph{weorpan}.
 
 Derivation: \emph{*wáskaną} \textgreater{} \emph{wascan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-91}
+\subsection{Derivation trace}\label{derivation-trace-96}
 
 Model A and B2: \texttt{wáskaną} → \texttt{wáskan} → \texttt{wæskan} →
 \texttt{waskan} → \texttt{waskąn} → \texttt{waskan} → \texttt{wascan}
@@ -18748,7 +19256,7 @@ entry.
 
 Derivation: \emph{*wáxsaną} \textgreater{} \emph{weaxan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-92}
+\subsection{Derivation trace}\label{derivation-trace-97}
 
 Model A and B2: \texttt{wáxsaną} → \texttt{wáxsan} → \texttt{wæxsan} →
 \texttt{weaxsan} → \texttt{weaxsąn} → \texttt{weaxsan} →
@@ -18795,7 +19303,7 @@ lexical or paradigm slots.
 
 Derivation: \emph{*wégaz} \textgreater{} \emph{weġ} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-93}
+\subsection{Derivation trace}\label{derivation-trace-98}
 
 Model A and B2: \texttt{wégaz} → \texttt{wéga} → \texttt{wég} →
 \texttt{wéʝ} → \texttt{wéj} → \texttt{wéġ} → \texttt{weġ}
@@ -18846,7 +19354,7 @@ evidence for `way'.
 
 Derivation: \emph{*wḗpną} \textgreater{} \emph{wǣpn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-94}
+\subsection{Derivation trace}\label{derivation-trace-99}
 
 Model A and B2: \texttt{wḗpną} → \texttt{wāpną} → \texttt{wāpn} →
 \texttt{wǣpn}
@@ -18899,7 +19407,7 @@ remains the regular unbroken oblique comparator
 
 Derivation: \emph{*wéstą} \textgreater{} \emph{west} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-95}
+\subsection{Derivation trace}\label{derivation-trace-100}
 
 Model A and B2: \texttt{wéstą} → \texttt{wést} → \texttt{west}
 
@@ -18973,7 +19481,7 @@ depend on resolving those wider questions.
 
 Derivation: \emph{*wéθruz} \textgreater{} \emph{weþer} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-96}
+\subsection{Derivation trace}\label{derivation-trace-101}
 
 Model A and B2: \texttt{wéθruz} → \texttt{wéθru} → \texttt{wéθr} →
 \texttt{wéθer} → \texttt{wéþer} → \texttt{weþer}
@@ -19048,7 +19556,7 @@ masculine \emph{u}-stem reconstruction.
 
 Derivation: \emph{*xwár} \textgreater{} \emph{hwǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-97}
+\subsection{Derivation trace}\label{derivation-trace-102}
 
 Model A and B2: \texttt{xwár} → \texttt{xwār} → \texttt{xwǣr} →
 \texttt{hwǣr}
@@ -19127,7 +19635,7 @@ lowering of inherited \emph{*ē₁} in SC024.
 
 Derivation: \emph{*xwáz} \textgreater{} \emph{hwā} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-98}
+\subsection{Derivation trace}\label{derivation-trace-103}
 
 Model A and B2: \texttt{xwáz} → \texttt{xwā} → \texttt{hwā}
 
@@ -19210,7 +19718,7 @@ See
 
 Derivation: \emph{*wéljô} \textgreater{} \emph{willa} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-99}
+\subsection{Derivation trace}\label{derivation-trace-104}
 
 Model A and B2: \texttt{wéljô} → \texttt{wélljô} → \texttt{willjô} →
 \texttt{willja} → \texttt{willa}
@@ -19256,7 +19764,7 @@ for the noun row (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 
 Derivation: \emph{*wíndaną} \textgreater{} \emph{windan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-100}
+\subsection{Derivation trace}\label{derivation-trace-105}
 
 Model A and B2: \texttt{wíndaną} → \texttt{wíndan} → \texttt{wíndąn} →
 \texttt{wíndan} → \texttt{windan}
@@ -19302,7 +19810,7 @@ class-III verb, not the noun (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 
 Derivation: \emph{*wálθuz} \textgreater{} \emph{weald} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-101}
+\subsection{Derivation trace}\label{derivation-trace-106}
 
 Model A and B2: \texttt{wálθuz} → \texttt{wálθu} → \texttt{wáldu} →
 \texttt{wældu} → \texttt{wealdu} → \texttt{weald}
@@ -19362,7 +19870,7 @@ English form here is normalized
 Derivation: citation reconstruction \emph{*wíra-àldiz}; form followed
 here \emph{*wír-àldiz} \textgreater{} \emph{weorold} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-102}
+\subsection{Derivation trace}\label{derivation-trace-107}
 
 Model A and B2: \texttt{wír-àldiz} → \texttt{wíràldiz} →
 \texttt{wíràldz} → \texttt{wíràld} → \texttt{wéràld} → \texttt{wéruld} →
@@ -19665,6 +20173,53 @@ line \\
 \end{longtable}
 }
 
+\section{\texorpdfstring{wound --- OE
+\emph{wundude}}{wound --- OE wundude}}\label{wound-oe-wundude}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!wundude@\iventry{wundude}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!wundode@\iventry{*wúndōdē}{}}
+
+Derivation: \emph{*wúndōdē} \textgreater{} \emph{wundude} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-108}
+
+Model A and B2: \texttt{wúndōdē} → \texttt{wúndodē} → \texttt{wúndudē} →
+\texttt{wúndude} → \texttt{wundude}
+
+\subsection{The West Saxon past}\label{the-west-saxon-past}
+
+Old English \emph{wundude} `wounded' is a third-person singular
+preterite of weak \emph{wundian} `wound', not an infinitive or
+participle. In the \emph{Pastoral Care} the treatment of the body is
+described with this finite form. The other written variants in the same
+early West Saxon tradition are evidence for the distribution of weak
+vowels, not interchangeable spellings of every cell
+(\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898},
+s.v.~\emph{wundian}; \citeproc{ref-StauslandJohnsen2015}{Stausland
+Johnsen 2015, 20, 28--29}).
+
+\subsection{The medial vowel}\label{the-medial-vowel}
+
+Stausland Johnsen compares the preterite \emph{*wundōdē} with a
+participial form ending in \emph{*u}. After shortening, the vowel of the
+preterite remains medial and is shorter than the vowel of the participle
+after its final high vowel falls. The proposed raising of the medial
+vowel gives \emph{wundude}; the participial counterpart with a final
+reduced syllable has \emph{a}, not the same development. The
+derivational input writes the root stress explicitly; the contrasting
+participle is not substituted for it
+(\citeproc{ref-StauslandJohnsen2015}{Stausland Johnsen 2015, 28--31}).
+
+All three models distinguish shortening from
+\hyperref[rule-OEMedUnstressedORaising]{SC099 OEMedUnstressedORaising}:
+\emph{*wúndōdē} passes through \emph{*wúndodē} and \emph{*wúndudē}
+before the final vowel becomes \emph{e}. The retained medial \emph{u}
+agrees with the root vowel's protection from subsequent lowering. This
+is a result for the specified early West Saxon cell, not a claim that
+the same medial quality persists in every tradition
+(\citeproc{ref-Campbell1959}{Campbell 1959, 156}, §373;
+\citeproc{ref-StauslandJohnsen2015}{Stausland Johnsen 2015, 28--31}).
+
 \section{\texorpdfstring{yarn --- OE
 \emph{ġearn}}{yarn --- OE ġearn}}\label{yarn-oe-ux121earn}
 
@@ -19673,7 +20228,7 @@ line \\
 
 Derivation: \emph{*gárną} \textgreater{} \emph{ġearn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-103}
+\subsection{Derivation trace}\label{derivation-trace-109}
 
 Model A and B2: \texttt{gárną} → \texttt{gárn} → \texttt{gærn} →
 \texttt{gearn} → \texttt{ʝearn} → \texttt{jearn} → \texttt{ġearn}
@@ -19723,7 +20278,7 @@ to the same noun. The comparative stem \emph{*garna-} and oblique
 
 Derivation: \emph{*ízwiz} \textgreater{} \emph{ēow} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-104}
+\subsection{Derivation trace}\label{derivation-trace-110}
 
 Model A and B2: \texttt{ízwiz} → \texttt{ᵘízwiz} → \texttt{ᵘíwwiz} →
 \texttt{ᵘíuwiz} → \texttt{ᵘíuwi} → \texttt{íuw} → \texttt{ēow}
@@ -19839,7 +20394,7 @@ normalized away.
 Derivation: citation reconstruction \emph{*kwíθuz}; form followed here
 \emph{*kwéðuz} \textgreater{} \emph{cwedu} (attested variant).
 
-\subsection{Derivation trace}\label{derivation-trace-105}
+\subsection{Derivation trace}\label{derivation-trace-111}
 
 Model A and B2: \texttt{kwéðuz} → \texttt{kwéðu} → \texttt{kwédu} →
 \texttt{cwedu}
@@ -19954,7 +20509,7 @@ Derivation: citation reconstruction \emph{*érθa-kùnðaz}; form followed
 here \emph{*érθa-kùnðǭ} \textgreater{} \emph{eorþcunde} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-106}
+\subsection{Derivation trace}\label{derivation-trace-112}
 
 Model A and B2: \texttt{érθa-kùnðǭ} → \texttt{érθakùnðǭ} →
 \texttt{érθakùndǭ} → \texttt{érθakùndā} → \texttt{érθækùndā} →
@@ -20267,7 +20822,7 @@ final-overheavy protection, nor an additional analogy.
 Derivation: \emph{*xámaraz} \textgreater{} \emph{hamer} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-107}
+\subsection{Derivation trace}\label{derivation-trace-113}
 
 Model A and B2: \texttt{xámaraz} → \texttt{xámara} → \texttt{xámar} →
 \texttt{xámær} → \texttt{xámer} → \texttt{hámer} → \texttt{hamer}
@@ -20397,7 +20952,7 @@ that the sound law varies by word.
 
 Derivation: \emph{*téxun} \textgreater{} \emph{tēon} (attested variant).
 
-\subsection{Derivation trace}\label{derivation-trace-108}
+\subsection{Derivation trace}\label{derivation-trace-114}
 
 Model A and B2: \texttt{téxun} → \texttt{téoxun} → \texttt{téoxon} →
 \texttt{téoon} → \texttt{tḗon} → \texttt{tēon}
@@ -20492,7 +21047,7 @@ form \\
 Derivation: \emph{*θréjez} \textgreater{} \emph{þrīe} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-109}
+\subsection{Derivation trace}\label{derivation-trace-115}
 
 Model A and B2: \texttt{θréjez} → \texttt{θréje} → \texttt{θrije} →
 \texttt{θriie} → \texttt{θrīe} → \texttt{þrīe}
@@ -20592,7 +21147,7 @@ the cell compared here \\
 Derivation: \emph{*wábsaz} \textgreater{} \emph{wæfs} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-110}
+\subsection{Derivation trace}\label{derivation-trace-116}
 
 Model A and B2: \texttt{wábsaz} → \texttt{wábsa} → \texttt{wábs} →
 \texttt{wæbs} → \texttt{wæβs} → \texttt{wæfs}
@@ -20721,7 +21276,7 @@ independently of the successful output.
 Derivation: citation reconstruction \emph{*búdmaz}; form followed here
 \emph{*búttmaz} \textgreater{} \emph{botm} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-111}
+\subsection{Derivation trace}\label{derivation-trace-117}
 
 Model A and B2: \texttt{búttmaz} → \texttt{bóttmaz} → \texttt{bóttma} →
 \texttt{bóttm} → \texttt{bótm} → \texttt{botm}
@@ -20777,7 +21332,7 @@ English paradigm cells.
 Derivation: citation reconstruction \emph{*brándaz}; form followed here
 \emph{*brándas} \textgreater{} \emph{brandes} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-112}
+\subsection{Derivation trace}\label{derivation-trace-118}
 
 Model A and B2: \texttt{brándas} → \texttt{brándæs} → \texttt{brándes} →
 \texttt{brandes}
@@ -20899,7 +21454,7 @@ entry is that
 Derivation: citation reconstruction \emph{*brústz}; form followed here
 \emph{*bréustą} \textgreater{} \emph{brēost} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-113}
+\subsection{Derivation trace}\label{derivation-trace-119}
 
 Model A and B2: \texttt{bréustą} → \texttt{bréust} → \texttt{brēost}
 
@@ -21023,7 +21578,7 @@ branch, not of the root noun
 Derivation: citation reconstruction \emph{*kráftiz}; form followed here
 \emph{*kráftaz} \textgreater{} \emph{cræft} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-114}
+\subsection{Derivation trace}\label{derivation-trace-120}
 
 Model A and B2: \texttt{kráftaz} → \texttt{kráfta} → \texttt{kráft} →
 \texttt{kræft} → \texttt{cræft}
@@ -21085,7 +21640,7 @@ Candidate input & OE output & Result \\
 Derivation: citation reconstruction \emph{*déljaz}; form followed here
 \emph{*déliz} \textgreater{} \emph{dile} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-115}
+\subsection{Derivation trace}\label{derivation-trace-121}
 
 Model A and B2: \texttt{déliz} → \texttt{déli} → \texttt{dili} →
 \texttt{dile}
@@ -21205,7 +21760,7 @@ ja-stem branch.
 Derivation: citation reconstruction \emph{*fastēną}; form followed here
 \emph{*fástijaną} \textgreater{} \emph{festan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-116}
+\subsection{Derivation trace}\label{derivation-trace-122}
 
 Model A and B2: \texttt{fástijaną} → \texttt{fástijan} →
 \texttt{fæstijan} → \texttt{fæstijąn} → \texttt{fæstjąn} →
@@ -21340,7 +21895,7 @@ layer.
 Derivation: citation reconstruction \emph{*féxu}; form followed here
 \emph{*féx} \textgreater{} \emph{feoh} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-117}
+\subsection{Derivation trace}\label{derivation-trace-123}
 
 Model A and B2: \texttt{féx} → \texttt{féox} → \texttt{féoh} →
 \texttt{feoh}
@@ -21416,7 +21971,7 @@ remain unchanged.
 Derivation: citation reconstruction \emph{*fulgēną}; form followed here
 \emph{*fúlgijaną} \textgreater{} \emph{fylġan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-118}
+\subsection{Derivation trace}\label{derivation-trace-124}
 
 Model A and B2: \texttt{fúlgijaną} → \texttt{fúlgijan} →
 \texttt{fúlgijąn} → \texttt{fúlgjąn} → \texttt{fúlʝjąn} →
@@ -21578,7 +22133,7 @@ The relevant point is the class split.
 Derivation: citation reconstruction \emph{*gállą}; form followed here
 \emph{*gállô} \textgreater{} \emph{ġealla} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-119}
+\subsection{Derivation trace}\label{derivation-trace-125}
 
 Model A and B2: \texttt{gállô} → \texttt{gællô} → \texttt{geallô} →
 \texttt{ʝeallô} → \texttt{ʝealla} → \texttt{jealla} → \texttt{ġealla}
@@ -21701,7 +22256,7 @@ serves only as a family heading.
 Derivation: citation reconstruction \emph{*xémenaz}; form followed here
 \emph{*xébun} \textgreater{} \emph{heofon} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-120}
+\subsection{Derivation trace}\label{derivation-trace-126}
 
 Model A and B2: \texttt{xébun} → \texttt{çébun} → \texttt{çéobun} →
 \texttt{çéoβun} → \texttt{çéoβon} → \texttt{héoβon} → \texttt{heofon}
@@ -22000,7 +22555,7 @@ implementation audit
 Derivation: citation reconstruction \emph{*kníxtaz}; form followed here
 \emph{*knéxtaz} \textgreater{} \emph{cniht} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-121}
+\subsection{Derivation trace}\label{derivation-trace-127}
 
 Model A and B2: \texttt{knéxtaz} → \texttt{knéxta} → \texttt{knéxt} →
 \texttt{knéoxt} → \texttt{knixt} → \texttt{kniht} → \texttt{cniht}
@@ -22117,7 +22672,7 @@ here cell \\
 Derivation: citation reconstruction \emph{*laθōjaną}; form followed here
 \emph{*xláðaną} \textgreater{} \emph{hladan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-122}
+\subsection{Derivation trace}\label{derivation-trace-128}
 
 Model A and B2: \texttt{xláðaną} → \texttt{xláðan} → \texttt{xládan} →
 \texttt{xlædan} → \texttt{xladan} → \texttt{xladąn} → \texttt{xladan} →
@@ -22211,7 +22766,7 @@ attested OE infinitive \\
 Derivation: citation reconstruction \emph{*lábbaz}; form followed here
 \emph{*láppô} \textgreater{} \emph{lappa} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-123}
+\subsection{Derivation trace}\label{derivation-trace-129}
 
 Model A and B2: \texttt{láppô} → \texttt{læppô} → \texttt{lappô} →
 \texttt{lappa}
@@ -22308,7 +22863,7 @@ within the same OE tradition \\
 Derivation: citation reconstruction \emph{*lákaną}; form followed here
 \emph{*xláxjaną} \textgreater{} \emph{hliehhan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-124}
+\subsection{Derivation trace}\label{derivation-trace-130}
 
 Model A: \texttt{xláxjaną} → \texttt{xláxjan} → \texttt{xláxxjan} →
 \texttt{xlæxxjan} → \texttt{xleaxxjan} → \texttt{xleaxçjan} →
@@ -22426,7 +22981,7 @@ evidence, but secondary to the form compared here \\
 Derivation: citation reconstruction \emph{*laimōn}; form followed here
 \emph{*láimą} \textgreater{} \emph{lām} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-125}
+\subsection{Derivation trace}\label{derivation-trace-131}
 
 Model A and B2: \texttt{láimą} → \texttt{láim} → \texttt{lām}
 
@@ -22511,7 +23066,7 @@ attested OE noun \\
 Derivation: citation reconstruction \emph{*lungō}; form followed here
 \emph{*lúnganjō} \textgreater{} \emph{lungen} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-126}
+\subsection{Derivation trace}\label{derivation-trace-132}
 
 Model A and B2: \texttt{lúnganjō} → \texttt{lúnganju} →
 \texttt{lúngannju} → \texttt{lúngennju} → \texttt{lúngennj} →
@@ -22610,7 +23165,7 @@ normalized input form used here \\
 Derivation: citation reconstruction \emph{*nablô}; form followed here
 \emph{*nábulô} \textgreater{} \emph{nafola} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-127}
+\subsection{Derivation trace}\label{derivation-trace-133}
 
 Model A and B2: \texttt{nábulô} → \texttt{næbulô} → \texttt{nabulô} →
 \texttt{naβulô} → \texttt{naβula} → \texttt{naβola} → \texttt{nafola}
@@ -22732,7 +23287,7 @@ later OE reduction stages & same lexical history & attested
 Derivation: citation reconstruction \emph{*xnákkaz}; form followed here
 \emph{*xnékkô} \textgreater{} \emph{hnecca} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-128}
+\subsection{Derivation trace}\label{derivation-trace-134}
 
 Model A and B2: \texttt{xnékkô} → \texttt{xnékka} → \texttt{hnékka} →
 \texttt{hnecca}
@@ -22854,7 +23409,7 @@ oblique paradigm background &
 Derivation: citation reconstruction \emph{*nḗθlō}; form followed here
 \emph{*nḗðlō} \textgreater{} \emph{nǣdl} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-129}
+\subsection{Derivation trace}\label{derivation-trace-135}
 
 Model A and B2: \texttt{nḗðlō} → \texttt{nāðlō} → \texttt{nāðlu} →
 \texttt{nādlu} → \texttt{nǣdlu} → \texttt{nǣdl}
@@ -22959,7 +23514,7 @@ Proto-Germanic form followed here \\
 Derivation: citation reconstruction \emph{*nasō}; form followed here
 \emph{*núsō} \textgreater{} \emph{nosu} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-130}
+\subsection{Derivation trace}\label{derivation-trace-136}
 
 Model A and B2: \texttt{núsō} → \texttt{nósō} → \texttt{nósu} →
 \texttt{nosu}
@@ -23072,7 +23627,7 @@ noun \\
 Derivation: citation reconstruction \emph{*sapōn}; form followed here
 \emph{*sápą} \textgreater{} \emph{sæp} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-131}
+\subsection{Derivation trace}\label{derivation-trace-137}
 
 Model A and B2: \texttt{sápą} → \texttt{sáp} → \texttt{sæp}
 
@@ -23187,7 +23742,7 @@ selected a-stem input &
 Derivation: citation reconstruction \emph{*sái}; form followed here
 \emph{*sáiwiz} \textgreater{} \emph{sǣ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-132}
+\subsection{Derivation trace}\label{derivation-trace-138}
 
 Model A and B2: \texttt{sáiwiz} → \texttt{sáiwi} → \texttt{sāwi} →
 \texttt{sǣwi} → \texttt{sǣi} → \texttt{sǣ}
@@ -23293,7 +23848,7 @@ selected i-stem input &
 Derivation: citation reconstruction \emph{*síbaz}; form followed here
 \emph{*síbi} \textgreater{} \emph{sife} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-133}
+\subsection{Derivation trace}\label{derivation-trace-139}
 
 Model A and B2: \texttt{síbi} → \texttt{síβi} → \texttt{síβe} →
 \texttt{sife}
@@ -23416,7 +23971,7 @@ evidence \\
 Derivation: citation reconstruction \emph{*sparēną}; form followed here
 \emph{*spárōjaną} \textgreater{} \emph{sparian} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-134}
+\subsection{Derivation trace}\label{derivation-trace-140}
 
 Model A and B2: \texttt{spárōjaną} → \texttt{spárōjan} →
 \texttt{spærōjan} → \texttt{sparōjan} → \texttt{sparōjąn} →
@@ -23564,7 +24119,7 @@ citation form \\
 Derivation: citation reconstruction \emph{*stábiz}; form followed here
 \emph{*stábaz} \textgreater{} \emph{stæf} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-135}
+\subsection{Derivation trace}\label{derivation-trace-141}
 
 Model A and B2: \texttt{stábaz} → \texttt{stába} → \texttt{stáb} →
 \texttt{stæb} → \texttt{stæβ} → \texttt{stæf}
@@ -23668,7 +24223,7 @@ selected a-stem input &
 Derivation: citation reconstruction \emph{*stámnaz}; form followed here
 \emph{*stámniz} \textgreater{} \emph{stefn} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-136}
+\subsection{Derivation trace}\label{derivation-trace-142}
 
 Model A and B2: \texttt{stámniz} → \texttt{stámni} → \texttt{stáβni} →
 \texttt{stæβni} → \texttt{steβni} → \texttt{steβn} → \texttt{stefn}
@@ -23880,7 +24435,7 @@ be used as row 2216's derivational input} \\
 Derivation: citation reconstruction \emph{*swánaz}; form followed here
 \emph{*swánas} \textgreater{} \emph{swanes} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-137}
+\subsection{Derivation trace}\label{derivation-trace-143}
 
 Model A and B2: \texttt{swánas} → \texttt{swánæs} → \texttt{swánes} →
 \texttt{swanes}
@@ -23982,7 +24537,7 @@ genitive singular &
 Derivation: citation reconstruction \emph{*θūs-undī}; form followed here
 \emph{*θūs-èndi} \textgreater{} \emph{þūsend} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-138}
+\subsection{Derivation trace}\label{derivation-trace-144}
 
 Model A and B2: \texttt{θūs-èndi} → \texttt{θūsèndi} → \texttt{θūsènd} →
 \texttt{θūsend} → \texttt{þūsend}
@@ -24093,7 +24648,7 @@ input \\
 Derivation: citation reconstruction \emph{*tímrą}; form followed here
 \emph{*tímbrą} \textgreater{} \emph{timber} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-139}
+\subsection{Derivation trace}\label{derivation-trace-145}
 
 Model A and B2: \texttt{tímbrą} → \texttt{tímbr} → \texttt{tímber} →
 \texttt{timber}
@@ -24191,7 +24746,7 @@ modeled input &
 Derivation: citation reconstruction \emph{*wakēną}; form followed here
 \emph{*wákaną} \textgreater{} \emph{wacan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-140}
+\subsection{Derivation trace}\label{derivation-trace-146}
 
 Model A and B2: \texttt{wákaną} → \texttt{wákan} → \texttt{wækan} →
 \texttt{wakan} → \texttt{wakąn} → \texttt{wakan} → \texttt{wacan}
@@ -24298,7 +24853,7 @@ infinitive \\
 Derivation: citation reconstruction \emph{*wátną}; form followed here
 \emph{*wátōr} \textgreater{} \emph{wæter} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-141}
+\subsection{Derivation trace}\label{derivation-trace-147}
 
 Model A and B2: \texttt{wátōr} → \texttt{wátar} → \texttt{wátær} →
 \texttt{wætær} → \texttt{wæter}
@@ -24403,7 +24958,7 @@ inherited singular input &
 Derivation: citation reconstruction \emph{*wálaz}; form followed here
 \emph{*xwálaz} \textgreater{} \emph{hwæl} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-142}
+\subsection{Derivation trace}\label{derivation-trace-148}
 
 Model A and B2: \texttt{xwálaz} → \texttt{xwála} → \texttt{xwál} →
 \texttt{xwæl} → \texttt{hwæl}
@@ -24508,7 +25063,7 @@ branch \\
 Derivation: citation reconstruction \emph{*wainōjaną}; form followed
 here \emph{*xwī́naną} \textgreater{} \emph{hwīnan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-143}
+\subsection{Derivation trace}\label{derivation-trace-149}
 
 Model A and B2: \texttt{xwḯnaną} → \texttt{xwḯnan} → \texttt{xwḯnąn} →
 \texttt{xwḯnan} → \texttt{hwḯnan} → \texttt{hwīnan}
@@ -24646,7 +25201,7 @@ behind ON
 Derivation: citation reconstruction \emph{*wáiθiz}; form followed here
 \emph{*wī́θagą} \textgreater{} \emph{wīþiġ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-144}
+\subsection{Derivation trace}\label{derivation-trace-150}
 
 Model A and B2: \texttt{wḯθagą} → \texttt{wḯθag} → \texttt{wḯθæg} →
 \texttt{wḯθæʝ} → \texttt{wḯθeʝ} → \texttt{wḯθiʝ} → \texttt{wḯθij} →
@@ -24762,7 +25317,7 @@ Campbell/Adamczyk-style heavy ja-stem \emph{-e} / zero outcome &
 Derivation: citation reconstruction \emph{*júgunθiz}; form followed here
 \emph{*júgunθ} \textgreater{} \emph{ġeoguþ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-145}
+\subsection{Derivation trace}\label{derivation-trace-151}
 
 Model A and B2: \texttt{júgunθ} → \texttt{júgūnθ} → \texttt{júgūθ} →
 \texttt{júguθ} → \texttt{ġúguþ} → \texttt{ġéoguþ} → \texttt{ġeoguþ}
@@ -24901,7 +25456,7 @@ identified.
 Derivation: citation reconstruction \emph{*bánną}; form followed here
 \emph{*bánnas} \textgreater{} \emph{bannes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-146}
+\subsection{Derivation trace}\label{derivation-trace-152}
 
 Model A and B2: \texttt{bánnas} → \texttt{bánnæs} → \texttt{bánnes} →
 \texttt{bannes}
@@ -25003,7 +25558,7 @@ genitive singular &
 Derivation: citation reconstruction \emph{*bázją}; form followed here
 \emph{*bázjas} \textgreater{} \emph{berġes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-147}
+\subsection{Derivation trace}\label{derivation-trace-153}
 
 Model A and B2: \texttt{bázjas} → \texttt{bárjas} → \texttt{bárjæs} →
 \texttt{bærjæs} → \texttt{berjæs} → \texttt{berjes} → \texttt{berġes}
@@ -25113,7 +25668,7 @@ genitive singular &
 Derivation: citation reconstruction \emph{*burōną}; form followed here
 \emph{*búrōθi} \textgreater{} \emph{boraþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-148}
+\subsection{Derivation trace}\label{derivation-trace-154}
 
 Model A and B2: \texttt{búrōθi} → \texttt{búrōθ} → \texttt{bórōθ} →
 \texttt{bóroθ} → \texttt{bóraθ} → \texttt{bóraþ} → \texttt{boraþ}
@@ -25227,7 +25782,7 @@ imperative singular companion &
 Derivation: citation reconstruction \emph{*burōną}; form followed here
 \emph{*búrô} \textgreater{} \emph{bora} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-149}
+\subsection{Derivation trace}\label{derivation-trace-155}
 
 Model A and B2: \texttt{búrô} → \texttt{bórô} → \texttt{bóra} →
 \texttt{bora}
@@ -25334,7 +25889,7 @@ imperative singular &
 Derivation: citation reconstruction \emph{*béuganą}; form followed here
 \emph{*báug} \textgreater{} \emph{bēag} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-150}
+\subsection{Derivation trace}\label{derivation-trace-156}
 
 Model A and B2: \texttt{báug} → \texttt{báeug} → \texttt{bēag}
 
@@ -25467,7 +26022,7 @@ undergone later leveling.
 Derivation: citation reconstruction \emph{*kōz}; form followed here
 \emph{*kūi} \textgreater{} \emph{cȳ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-151}
+\subsection{Derivation trace}\label{derivation-trace-157}
 
 Model A and B2: \texttt{kūi} → \texttt{kȳi} → \texttt{kȳ} → \texttt{cȳ}
 
@@ -25614,7 +26169,7 @@ path to attested
 Derivation: citation reconstruction \emph{*fínθaną}; form followed here
 \emph{*fúnðanai} \textgreater{} \emph{fundne} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-152}
+\subsection{Derivation trace}\label{derivation-trace-158}
 
 Model A and B2: \texttt{fúnðanai} → \texttt{fúnðanē} → \texttt{fúndanē}
 → \texttt{fúndnē} → \texttt{fúndne} → \texttt{fundne}
@@ -25751,7 +26306,7 @@ invalidate the independently supported nominative plural.
 Derivation: citation reconstruction \emph{*furxtīn}; form followed here
 \emph{*fúrxtīnaz} \textgreater{} \emph{fyrhte} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-153}
+\subsection{Derivation trace}\label{derivation-trace-159}
 
 Model A and B2: \texttt{fúrxtīnaz} → \texttt{fúrxtīna} →
 \texttt{fúrxtīn} → \texttt{fúrxtī} → \texttt{fyrxtī} → \texttt{fyrxti} →
@@ -25885,7 +26440,7 @@ later analogical layer.
 Derivation: citation reconstruction \emph{*xabēną}; form followed here
 \emph{*xábēθi} \textgreater{} \emph{hæfeþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-154}
+\subsection{Derivation trace}\label{derivation-trace-160}
 
 Model A and B2: \texttt{xábēθi} → \texttt{xábēθ} → \texttt{xæbēθ} →
 \texttt{çæbēθ} → \texttt{çæβēθ} → \texttt{çæβeθ} → \texttt{hæβeþ} →
@@ -26016,7 +26571,7 @@ here \\
 Derivation: citation reconstruction \emph{*knéwą}; form followed here
 \emph{*knéwai} \textgreater{} \emph{cneowe} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-155}
+\subsection{Derivation trace}\label{derivation-trace-161}
 
 Model A and B2: \texttt{knéwai} → \texttt{knéwē} → \texttt{knéowē} →
 \texttt{knéowe} → \texttt{cneowe}
@@ -26219,7 +26774,7 @@ of the lexeme's paradigm from the sound-law path of the chosen cell.
 Derivation: citation reconstruction \emph{*liznōjaną}; form followed
 here \emph{*líznōθi} \textgreater{} \emph{leornaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-156}
+\subsection{Derivation trace}\label{derivation-trace-162}
 
 Model A and B2: \texttt{líznōθi} → \texttt{líznōθ} → \texttt{léznōθ} →
 \texttt{lérnōθ} → \texttt{léornōθ} → \texttt{léornoθ} → \texttt{léornaθ}
@@ -26278,7 +26833,7 @@ selected vowel itself requires analogical replacement
 Derivation: citation reconstruction \emph{*liznōjaną}; form followed
 here \emph{*líznô} \textgreater{} \emph{leorna} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-157}
+\subsection{Derivation trace}\label{derivation-trace-163}
 
 Model A and B2: \texttt{líznô} → \texttt{léznô} → \texttt{lérnô} →
 \texttt{léornô} → \texttt{léorna} → \texttt{leorna}
@@ -26331,7 +26886,7 @@ selection or an extra replacement needed for this imperative
 Derivation: citation reconstruction \emph{*likkōną}; form followed here
 \emph{*líkkōθi} \textgreater{} \emph{liccaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-158}
+\subsection{Derivation trace}\label{derivation-trace-164}
 
 Model A and B2: \texttt{líkkōθi} → \texttt{líkkōθ} → \texttt{líkkoθ} →
 \texttt{líkkaθ} → \texttt{líkkaþ} → \texttt{liccaþ}
@@ -26450,7 +27005,7 @@ form here \\
 Derivation: citation reconstruction \emph{*likkōną}; form followed here
 \emph{*líkkô} \textgreater{} \emph{licca} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-159}
+\subsection{Derivation trace}\label{derivation-trace-165}
 
 Model A and B2: \texttt{líkkô} → \texttt{líkka} → \texttt{licca}
 
@@ -26571,7 +27126,7 @@ present third singular companion &
 Derivation: citation reconstruction \emph{*libēną}; form followed here
 \emph{*líbēθi} \textgreater{} \emph{lifeþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-160}
+\subsection{Derivation trace}\label{derivation-trace-166}
 
 Model A and B2: \texttt{líbēθi} → \texttt{líbēθ} → \texttt{líβēθ} →
 \texttt{líβeθ} → \texttt{líβeþ} → \texttt{lifeþ}
@@ -26690,7 +27245,7 @@ and related finite remodeling &
 Derivation: citation reconstruction \emph{*makōną}; form followed here
 \emph{*mákōθi} \textgreater{} \emph{macaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-161}
+\subsection{Derivation trace}\label{derivation-trace-167}
 
 Model A and B2: \texttt{mákōθi} → \texttt{mákōθ} → \texttt{mækōθ} →
 \texttt{makōθ} → \texttt{makoθ} → \texttt{makaθ} → \texttt{makaþ} →
@@ -26813,7 +27368,7 @@ imperative singular companion &
 Derivation: citation reconstruction \emph{*makōną}; form followed here
 \emph{*mákô} \textgreater{} \emph{maca} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-162}
+\subsection{Derivation trace}\label{derivation-trace-168}
 
 Model A and B2: \texttt{mákô} → \texttt{mækô} → \texttt{makô} →
 \texttt{maka} → \texttt{maca}
@@ -26941,7 +27496,7 @@ present third singular companion &
 Derivation: citation reconstruction \emph{*mánnaz}; form followed here
 \emph{*mánnas} \textgreater{} \emph{mannes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-163}
+\subsection{Derivation trace}\label{derivation-trace-169}
 
 Model A and B2: \texttt{mánnas} → \texttt{mánnæs} → \texttt{mánnes} →
 \texttt{mannes}
@@ -27067,7 +27622,7 @@ genitive singular &
 Derivation: citation reconstruction \emph{*mizdō}; form followed here
 \emph{*mízdai} \textgreater{} \emph{meorde} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-164}
+\subsection{Derivation trace}\label{derivation-trace-170}
 
 Model A and B2: \texttt{mízdai} → \texttt{mízdē} → \texttt{mézdē} →
 \texttt{mérdē} → \texttt{méordē} → \texttt{méorde} → \texttt{meorde}
@@ -27218,7 +27773,7 @@ singular target \\
 Derivation: citation reconstruction \emph{*náxtz}; form followed here
 \emph{*náxti} \textgreater{} \emph{niht} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-165}
+\subsection{Derivation trace}\label{derivation-trace-171}
 
 Model A and B2: \texttt{náxti} → \texttt{næxti} → \texttt{neaxti} →
 \texttt{niexti} → \texttt{nixti} → \texttt{nixt} → \texttt{niht}
@@ -27339,7 +27894,7 @@ selected dative singular &
 Derivation: citation reconstruction \emph{*rastō}; form followed here
 \emph{*rástǭ} \textgreater{} \emph{ræste} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-166}
+\subsection{Derivation trace}\label{derivation-trace-172}
 
 Model A and B2: \texttt{rástǭ} → \texttt{rástā} → \texttt{ræstā} →
 \texttt{ræstǣ} → \texttt{ræstæ} → \texttt{ræste}
@@ -27408,7 +27963,7 @@ that cell's regular derivation.
 Derivation: citation reconstruction \emph{*skuldrō}; form followed here
 \emph{*skúldramiz} \textgreater{} \emph{sċuldrum} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-167}
+\subsection{Derivation trace}\label{derivation-trace-173}
 
 Model A and B2: \texttt{skúldramiz} → \texttt{skúldrumiz} →
 \texttt{skúldrumz} → \texttt{skúldrum} → \texttt{ʃúldrum} →
@@ -27585,7 +28140,7 @@ compare unlike cells.
 Derivation: citation reconstruction \emph{*skéubaną}; form followed here
 \emph{*skáub} \textgreater{} \emph{sċēaf} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-168}
+\subsection{Derivation trace}\label{derivation-trace-174}
 
 Model A and B2: \texttt{skáub} → \texttt{skáeub} → \texttt{skēab} →
 \texttt{ʃēab} → \texttt{ʃēaβ} → \texttt{sċēaβ} → \texttt{sċēaf}
@@ -27720,7 +28275,7 @@ past participle &
 Derivation: citation reconstruction \emph{*skawōną}; form followed here
 \emph{*skáwōθi} \textgreater{} \emph{sċēawaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-169}
+\subsection{Derivation trace}\label{derivation-trace-175}
 
 Model A and B2: \texttt{skáwōθi} → \texttt{skáwōθ} → \texttt{skḗawōθ} →
 \texttt{ʃḗawōθ} → \texttt{ʃḗawoθ} → \texttt{ʃḗawaθ} → \texttt{sċḗawaþ} →
@@ -27857,7 +28412,7 @@ form compared here \\
 Derivation: citation reconstruction \emph{*skawōną}; form followed here
 \emph{*skáwô} \textgreater{} \emph{sċēawa} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-170}
+\subsection{Derivation trace}\label{derivation-trace-176}
 
 Model A and B2: \texttt{skáwô} → \texttt{skḗawô} → \texttt{ʃḗawô} →
 \texttt{ʃḗawa} → \texttt{sċḗawa} → \texttt{sċēawa}
@@ -27977,7 +28532,7 @@ present third singular companion &
 Derivation: citation reconstruction \emph{*spannō}; form followed here
 \emph{*spánnai} \textgreater{} \emph{spanne} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-171}
+\subsection{Derivation trace}\label{derivation-trace-177}
 
 Model A and B2: \texttt{spánnai} → \texttt{spánnē} → \texttt{spánne} →
 \texttt{spanne}
@@ -28074,7 +28629,7 @@ dative singular compared here &
 Derivation: \emph{*stráwą} yields regular \Recon{strēa}; the Old English
 form here is \emph{strēaw} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-172}
+\subsection{Derivation trace}\label{derivation-trace-178}
 
 Model A and B2: \texttt{stráwą} → \texttt{stráw} → \texttt{stráu} →
 \texttt{stráeu} → \texttt{strēa}
@@ -28205,7 +28760,7 @@ rule.
 Derivation: citation reconstruction \emph{*θéstilaz}; form followed here
 \emph{*θístilas} \textgreater{} \emph{þistles} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-173}
+\subsection{Derivation trace}\label{derivation-trace-179}
 
 Model A and B2: \texttt{θístilas} → \texttt{θéstilas} →
 \texttt{θéstilæs} → \texttt{θistilæs} → \texttt{θistlæs} →
@@ -28321,7 +28876,7 @@ Derivation: citation reconstruction \emph{*knúppaz}; form followed here
 \emph{*knúbbô} \textgreater{} \emph{*cnobba} (reconstructed Old English
 comparator).
 
-\subsection{Derivation trace}\label{derivation-trace-174}
+\subsection{Derivation trace}\label{derivation-trace-180}
 
 Model A and B2: \texttt{knúbbô} → \texttt{knóbbô} → \texttt{knóbba} →
 \texttt{cnobba}
@@ -28419,7 +28974,7 @@ Derivation: citation reconstruction \emph{*ráukiz}; form followed here
 \emph{*ráukaz} \textgreater{} \emph{*rēac} (reconstructed Old English
 comparator).
 
-\subsection{Derivation trace}\label{derivation-trace-175}
+\subsection{Derivation trace}\label{derivation-trace-181}
 
 Model A and B2: \texttt{ráukaz} → \texttt{ráuka} → \texttt{ráuk} →
 \texttt{ráeuk} → \texttt{rēak} → \texttt{rēac}
@@ -28497,7 +29052,7 @@ remains philological background.
 Derivation: \emph{*stráwjaną} \textgreater{} \emph{*strīeġan}
 (reconstructed Old English comparator).
 
-\subsection{Derivation trace}\label{derivation-trace-176}
+\subsection{Derivation trace}\label{derivation-trace-182}
 
 Model A: \texttt{stráwjaną} → \texttt{stráwjan} → \texttt{stráwwjan} →
 \texttt{stráujan} → \texttt{stráeujan} → \texttt{strēajan} →
@@ -28627,17 +29182,17 @@ the target. Naming the gap explains the status without pretending that
 no historical account exists.
 
 \section{\texorpdfstring{call --- OE
-\emph{ġeċēð}}{call --- OE ġeċēð}}\label{call-oe-ux121eux10bux113uxf0}
+\emph{ġeċīġð}}{call --- OE ġeċīġð}}\label{call-oe-ux121eux10bux12bux121uxf0}
 
-\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!geced@\iventry{ġeċēð}{}}
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!gecigd@\iventry{ġeċīġð}{}}
 \index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!kawjana@\iventry{*káwjaną}{}}
 \index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!gakawithi@\iventry{*gakáwiθi}{}}
 
 Derivation: citation reconstruction \emph{*káwjaną}; form followed here
-\emph{*gakáwiθi} yields \Recon{ġecēaiþ}; the Old English form here is
-\emph{ġeċēð} (known but unmodelled development).
+\emph{*gakáwiθi} yields \Recon{ġeceiþ}; the Old English form here is
+\emph{ġeċīġð} (known but unmodelled development).
 
-\subsection{Derivation trace}\label{derivation-trace-177}
+\subsection{Derivation trace}\label{derivation-trace-183}
 
 Model A and B2: \texttt{gakáwiθi} → \texttt{gakáwiθ} → \texttt{ᶠgakáwiθ}
 → \texttt{ᶠgækáwiθ} → \texttt{ᶠgækæwiθ} → \texttt{ᶠʝækæwiθ} →
@@ -28647,135 +29202,74 @@ Model A and B2: \texttt{gakáwiθi} → \texttt{gakáwiθ} → \texttt{ᶠgakáw
 
 \subsection{The comparative verb}\label{the-comparative-verb}
 
-The Old English verb treated here is West Saxon \emph{ċīeġan} `call'
-beside Anglian and Kentish \emph{ċēġan} `call', with Old High German
-\emph{gikewen} `call'. It is not the ancestor of Modern English
-\emph{call}, which belongs with Old Norse \emph{kalla}. Kroonen compares
-the former verb under \Recon{kaujan-} `call, shout'; CAPR writes the
-simplex citation with root stress and an infinitival ending,
-\emph{*káwjaną}. Ringe and Taylor reconstruct a West Germanic geminated
-infinitive; neither its geminate nor the infinitival suffix belongs in
-the inherited third singular (\citeproc{ref-Kroonen2013}{Kroonen 2013,
-278--79, 282}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
-206, 247}).
+West Saxon \emph{ċīeġan} `call' belongs with Anglian and Kentish
+\emph{ċēġan} `call' and Old High German \emph{gikewen} `call', not with
+Old Norse \emph{kalla} `call', the source of the modern English verb.
+The comparative citation \emph{*káwjaną} is the simplex. Ringe and
+Taylor reconstruct a West Germanic geminated infinitive whose subsequent
+diphthong is subject to mutation. The inherited third singular did not
+have that geminate or the infinitive's suffix, so its original nucleus
+cannot be read back from the infinitive
+(\citeproc{ref-Kroonen2013}{Kroonen 2013, 278--79, 282};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 206, 247, 260}).
 
-\subsection{The selected Mercian
-present}\label{the-selected-mercian-present}
+\subsection{Two witnesses for the
+present}\label{two-witnesses-for-the-present}
 
-The interlinear gloss
+Sweet's Hatton text of the \emph{Pastoral Care} has \emph{gecigð} `calls
+down' at p.~39, l. 9; the Cotton counterpart on p.~38 agrees. The
+subject is the man who grows proud and draws his judge's wrath upon
+himself. The form is the prefixed third-person present indicative
+singular. The normalized
+{\emph{ġeċīġð}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!gecigeth@\iventry{ġeċīġð}{}}
+`calls down' preserves the witness's vowel spelling, root-final \emph{g}
+and dental letter, while adding editorial length and palatal marking.
+Campbell compares \emph{ċīeġþ} `calls' with forms with \emph{ī} and
+\emph{ȳ}, and explains the g-retaining inflection by extension from the
+fuller stem. The early West Saxon spelling \emph{i} is not proof that
+all varieties of West Saxon had already completed the same merger of
+\emph{īe} (\citeproc{ref-Sweet1871}{Sweet 1871, 38--39};
+\citeproc{ref-Campbell1959}{Campbell 1959, 100, 328};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 338--39, 351}).
+
+The Mercian Vespasian Psalter writes
 {\emph{geceð}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!geceth@\iventry{geceð}{}}
-`calls' stands over Latin \emph{invocat}, with \emph{abyssus} as subject
-and \emph{abyssum} as object, in the Vespasian Psalter. It is the
-prefixed third-person present indicative singular. Sweet cites it as
-Psalm 41:11 in the glossary; the edited Latin text marks the line with
-verse number 8. The letters on the page do not show vowel length or
-palatalization.
-{\emph{ġeċēð}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!geceth@\iventry{ġeċēð}{}}
-`calls' is a normalization informed by the Mercian history, not a
-diplomatic transcription (\citeproc{ref-Sweet1885}{Sweet 1885, 245,
-609}; \citeproc{ref-Campbell1959}{Campbell 1959, 100}, §237.1b;
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 260}).
-
-The derivational input \emph{*gakáwiθi} represents Ringe and Taylor's
-Proto-West-Germanic reconstruction for this prefixed cell, with CAPR's
-root-accent and dorsal/dental notation. The prefix continues inherited
-unstressed \emph{*ga-}; a cognate prefix in High German makes it
-unnecessary to posit an English invention. This does not put the whole
-selected inflection back into Proto-Germanic. Old English \emph{gecede}
-`called' and \emph{geced} `called' belong to separate weak preterite and
-participial cells. In the Vespasian canticle gloss \emph{þu bist geced}
-`you will be called', the participle is part of a passive periphrasis,
-not another spelling of the present (\citeproc{ref-Sweet1885}{Sweet
-1885, 416, 609}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
-206, 260}).
-
-\subsection{Two stages still to
-distinguish}\label{two-stages-still-to-distinguish}
-
-The loss of the labial before the front suffix leaves hiatus in the
-stressed root. The historical account then contracts the front vowels to
-\emph{ē}. This is not the weak-suffix reduction seen in \emph{liccian}
-`lick'. CAPR's foot restriction now keeps the stressed \emph{e} in A and
-B2 but does not contract the resulting nucleus. Both yield \emph{ġeceiþ}
-for the present, while compatibility yields \emph{ġecēaiþ} from its
-differently prepared nucleus. The diagnostic West Germanic participle
-yields \emph{ġeceid} in A and B2 and \emph{ġecēaid} in compatibility;
-these are predictions, not attestations or replacements for the Mercian
-target. The remaining front-hiatus contraction should be adjudicated
-separately from both weak-vowel reduction and the contraction of broken
-nuclei (\citeproc{ref-Campbell1959}{Campbell 1959, 100}, §237.1b;
+`calls' over Latin \emph{invocat}, with \emph{abyssus} as subject and
+\emph{abyssum} as object. Sweet's glossary cites Psalm 41:11 even though
+the printed line is numbered 8. Normalized \emph{ġeċēð} attests
+contraction, not the West Saxon retention of a stem consonant. The
+canticle's \emph{þu bist geced} `you will be called' and weak preterite
+\emph{gecede} `called' belong to different cells
+(\citeproc{ref-Sweet1885}{Sweet 1885, 245, 416, 609};
+\citeproc{ref-Campbell1959}{Campbell 1959, 100};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 260, 318}).
 
-\section{\texorpdfstring{filter --- OE
-\emph{sēoh}}{filter --- OE sēoh}}\label{filter-oe-sux113oh}
+\subsection{What the derivation does not yet
+explain}\label{what-the-derivation-does-not-yet-explain}
 
-\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seoh@\iventry{sēoh}{}}
-\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sixwana@\iventry{*sī́xwaną}{}}
-\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!six@\iventry{*sī́x}{}}
+The derivational input \emph{*gakáwiθi} keeps the inherited unstressed
+prefix and root accent. A and B2 exclude this high-front environment
+from the retained long-diphthong proxy. With the same restriction, the
+compatibility order no longer makes a long diphthong here. Fronting and
+mutation feed loss of the labial before the high front vowel, leaving
+root hiatus in all three orders; none resolves it to the West Saxon
+paradigm. The three outputs are \emph{ġeceiþ}. The earlier compatibility
+prediction was \emph{ġecēaiþ}.
 
-Derivation: citation reconstruction \emph{*sī́xwaną}; form followed here
-\emph{*sī́x} yields \Recon{sīoh}; the Old English form here is
-\emph{sēoh} (known but unmodelled development).
-
-\subsection{Derivation trace}\label{derivation-trace-178}
-
-Model A and B2: \texttt{sḯx} → \texttt{sīox} → \texttt{sīoh}
-
-\subsection{The verb and its grades}\label{the-verb-and-its-grades}
-
-This class I strong verb is distinct from the homophonous Old English
-infinitive \emph{sēon} `see'. Seebold's comparative stem
-\emph{*seihw-a-} links Old High German \emph{sīhan} and Old Frisian
-\emph{sīa} with the English verb `strain, filter', also used
-intransitively of oozing. Ringe and Taylor reconstruct a long root vowel
-and a voiceless labiovelar for the inherited infinitive \emph{*sīhʷaną},
-in agreement with Orel's long vowel; Kroonen prints an unmarked \emph{i}
-in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}.
-The contrasting participial grade is historically voiced, as shown by
-\emph{āsiwen} and \emph{āseowen} `strained'. It does not have a
-voiceless dorsal followed by a labial and is not an exception to medial
-delabialization (\citeproc{ref-Seebold1970}{Seebold 1970, 389--90};
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 178--79, 344--45};
-\citeproc{ref-Orel2003}{Orel 2003, 329--30};
-\citeproc{ref-Kroonen2013}{Kroonen 2013, 435--36}).
-
-\subsection{The selected command}\label{the-selected-command}
-
-The singular command
-{\emph{sēoh}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seoh@\iventry{sēoh}{}}
-`strain!' occurs in \emph{Sēoh þurh clāþ} `strain through cloth'
-(\emph{Leechdoms} II.24.1 and III.14.18, as cited by Bosworth and
-Toller). CAPR selects the endingless West Germanic imperative with long
-root vowel and final dorsal, \emph{*sī́x}. The earlier strong singular
-imperative and its ending history are not separately scored here. The
-derivational input is after the disappearance of final labialization; it
-is not the Proto-Germanic infinitive with its suffix removed by the
-medial law. A final dorsal survives, as it does in the independently
-attested \emph{þurhsēah} `strained through' of \emph{Bede} V.12, a past
-singular instead of an imperative. All three current orders produce
-\emph{sīoh}. The retained dorsal is right; the remaining difference is
-the long broken vowel (\citeproc{ref-BosworthToller1898}{Bosworth and
-Toller 1898}, s.v.~\emph{seón} `strain';
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 48--49, 344};
-\citeproc{ref-Campbell1959}{Campbell 1959, 186--87} §464).
-
-\subsection{The prefixed evidence}\label{the-prefixed-evidence}
-
-In \emph{Christ} C 1086 (1088 in the numbering used by Bosworth and
-Toller), \emph{biseon mid swate} `sprinkled with blood' describes the
-cross in parallel with \emph{blode bistemed}. Despite looking like an
-infinitive, it is used as a participle; the prefixed infinitive
-\emph{*bisīhwan} is a comparative projection, not the earlier cell of
-that token. The short prefix is independently supported by Germanic
-\emph{bi} and Seebold's \emph{bi-} comparisons. Cockayne's \emph{āsiwen}
-and the genitive \emph{āseownes} `of strained {[}honey{]}' show an overt
-labial in another prefix and a distinct grade. Do not select an
-unprefixed stem to match a prefixed attestation or resolve the unusual
-\emph{biseon} by assigning it to the ordinary voiced grade without
-further evidence (\citeproc{ref-BosworthToller1898}{Bosworth and Toller
-1898}, s.vv.~\emph{be-seón}, \emph{seón};
-\citeproc{ref-Seebold1970}{Seebold 1970, 389--90};
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 65, 344--45}).
+The first missing consonantal result is not just typesetting. The
+palatalization stage gives a palatal consonant in the prefix but still
+has a velar stop at the beginning of the root. The following low front
+vowel is not sufficient for the model's medial stop environment.
+Separately, even palatalizing that stop would not supply the stem-final
+palatal of the West Saxon paradigm: the current order has inherited
+singleton labial loss, not extension of the West Saxon g-stem. The
+dental letters \emph{þ} and \emph{ð} vary in spelling and do not
+diagnose a different historical descent of the inherited dental. The
+Mercian contraction is independently real, but neither a general
+front-hiatus replacement nor a respelling would derive the attested West
+Saxon cell (\citeproc{ref-Campbell1959}{Campbell 1959, 100, 328};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 203--4, 247, 260,
+318}).
 
 \section{\texorpdfstring{fire --- OE
 \emph{fȳre}}{fire --- OE fȳre}}\label{fire-oe-fux233re}
@@ -28786,7 +29280,7 @@ further evidence (\citeproc{ref-BosworthToller1898}{Bosworth and Toller
 Derivation: \emph{*fūri} yields regular \Recon{fȳr}; the Old English
 form here is \emph{fȳre} (known but unmodelled development).
 
-\subsection{Derivation trace}\label{derivation-trace-179}
+\subsection{Derivation trace}\label{derivation-trace-184}
 
 Model A and B2: \texttt{fūri} → \texttt{fȳri} → \texttt{fȳr}
 
@@ -28918,78 +29412,6 @@ later analogical surface form & --- & attested
 \end{longtable}
 }
 
-\section{\texorpdfstring{see --- OE
-\emph{sēon}}{see --- OE sēon}}\label{see-oe-sux113on}
-
-\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seon@\iventry{sēon}{}}
-\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sexwana@\iventry{*séxwaną}{}}
-
-Derivation: \emph{*séxwaną} yields regular \Recon{seoan}; the Old
-English form here is \emph{sēon} (known but unmodelled development).
-
-\subsection{Derivation trace}\label{derivation-trace-180}
-
-Model A and B2: \texttt{séxwaną} → \texttt{séxwan} → \texttt{séoxwan} →
-\texttt{séoxwąn} → \texttt{séoxąn} → \texttt{séoxan} → \texttt{séoan} →
-\texttt{seoan}
-
-\subsection{The inherited verb}\label{the-inherited-verb}
-
-Gothic \emph{saiƕan} `see' preserves the inherited voiceless labiovelar
-in the infinitive. Old Saxon and Old High German \emph{sehan} write a
-dorsal without a labial, and Old Frisian \emph{siā} and Old Norse
-\emph{sjá} reflect their own subsequent histories. Kroonen connects the
-Germanic verb with the Indo-European family of Latin \emph{sequor}
-`follow'; the semantic connection is following with the eye, not a
-reconstruction of the English inflection. CAPR writes the comparative
-infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as
-a dorsal and labial sequence, not claiming that Proto-Germanic itself
-already had the West Germanic cluster
-(\citeproc{ref-Kroonen2013}{Kroonen 2013, 431--32};
-\citeproc{ref-Orel2003}{Orel 2003, 323};
-\citeproc{ref-Seebold1970}{Seebold 1970, 387--88};
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 48--50, 315}).
-
-\subsection{The infinitive and the rest of the
-paradigm}\label{the-infinitive-and-the-rest-of-the-paradigm}
-
-The selected simplex
-{\emph{sēon}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!seon@\iventry{sēon}{}}
-`see' is the infinitive after \emph{mæge} `may' in the Old English
-\emph{Boethius} 38.5 (Fox p.~206, line 21, as cited by Bosworth and
-Toller). The Cotton variant \emph{gesion} has a prefix and is not the
-selected token. The inflected infinitive \emph{tō sēonne} `to see' in
-the Old English \emph{Orosius} has a different ending. The common West
-Saxon \emph{ġesēon} `see' is another valuable comparison, not a reason
-to identify all three words (\citeproc{ref-BosworthToller1898}{Bosworth
-and Toller 1898}, s.v.~\emph{seón}; \citeproc{ref-Bosworth1859}{Bosworth
-1859, 52}).
-
-West Saxon past singular \emph{seah} `saw' keeps final \emph{h}; its
-root is not the intervocalic input of the infinitive. The plural
-\emph{sāwon} `saw' and the participle \emph{sewen} `seen' show the
-voiced alternant, while the corresponding Anglian forms have a levelled
-dorsal. These cells illuminate the inherited alternations without
-requiring the same consonant development in every member of the paradigm
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 315--17,
-344--45}).
-
-\subsection{Two losses and a
-contraction}\label{two-losses-and-a-contraction}
-
-In the reconstruction through \emph{*sehwan}, the labial is lost before
-the now-intervocalic dorsal is lost. Breaking is visible in the
-reconstructed \emph{*seohan}, and the later contraction gives
-\emph{sēon}. Ringe and Taylor also reconstruct a first-person form
-\emph{*sehu}, where the labial has become syllabic: this is not a second
-application of loss before a following vowel. Before the reformulation
-of SC053 Postvelar labial loss, all three orders yielded \emph{seohwan}.
-With singleton labial loss, the dorsal can also fall, but the result
-\emph{seoan} still lacks the attested contraction. The target and the
-selected inherited input remain unchanged
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 178, 315--17};
-\citeproc{ref-Campbell1959}{Campbell 1959, 185--87} §§461, 464).
-
 \section{\texorpdfstring{tap --- OE
 \emph{tæppa}}{tap --- OE tæppa}}\label{tap-oe-tuxe6ppa}
 
@@ -28999,7 +29421,7 @@ selected inherited input remain unchanged
 Derivation: \emph{*táppô} yields regular \Recon{tappa}; the Old English
 form here is \emph{tæppa} (known but unmodelled development).
 
-\subsection{Derivation trace}\label{derivation-trace-181}
+\subsection{Derivation trace}\label{derivation-trace-185}
 
 Model A and B2: \texttt{táppô} → \texttt{tæppô} → \texttt{tappô} →
 \texttt{tappa}
@@ -29100,7 +29522,7 @@ explain the mismatch.
 Derivation: \emph{*búkkaz} yields regular \Recon{bocc}; the Old English
 form here is \emph{bucc} (unexplained exception).
 
-\subsection{Derivation trace}\label{derivation-trace-182}
+\subsection{Derivation trace}\label{derivation-trace-186}
 
 Model A and B2: \texttt{búkkaz} → \texttt{bókkaz} → \texttt{bókka} →
 \texttt{bókk} → \texttt{bocc}
@@ -29204,7 +29626,7 @@ parallel OE lexical background & --- &
 Derivation: \emph{*fúglaz} yields regular \Recon{fogol}; the Old English
 form here is \emph{fugol} (unexplained exception).
 
-\subsection{Derivation trace}\label{derivation-trace-183}
+\subsection{Derivation trace}\label{derivation-trace-187}
 
 Model A and B2: \texttt{fúglaz} → \texttt{fóglaz} → \texttt{fógla} →
 \texttt{fógl} → \texttt{fógol} → \texttt{fogol}
@@ -29306,7 +29728,7 @@ is regular, but no accepted lautgesetzlich pathway has been found from
 Derivation: \emph{*rústaz} yields regular \Recon{rost}; the Old English
 form here is \emph{rust} (unexplained exception).
 
-\subsection{Derivation trace}\label{derivation-trace-184}
+\subsection{Derivation trace}\label{derivation-trace-188}
 
 Model A and B2: \texttt{rústaz} → \texttt{róstaz} → \texttt{rósta} →
 \texttt{róst} → \texttt{rost}
@@ -29424,7 +29846,7 @@ the ordinary citation noun.
 Derivation: \emph{*wúlfaz} yields regular \Recon{wolf}; the Old English
 form here is \emph{wulf} (unexplained exception).
 
-\subsection{Derivation trace}\label{derivation-trace-185}
+\subsection{Derivation trace}\label{derivation-trace-189}
 
 Model A and B2: \texttt{wúlfaz} → \texttt{wólfaz} → \texttt{wólfa} →
 \texttt{wólf} → \texttt{wolf}
@@ -29530,7 +29952,7 @@ preservation of \emph{u} remains unexplained \\
 Derivation: \emph{*wúllō} yields regular \Recon{woll}; the Old English
 form here is \emph{wull} (unexplained exception).
 
-\subsection{Derivation trace}\label{derivation-trace-186}
+\subsection{Derivation trace}\label{derivation-trace-190}
 
 Model A and B2: \texttt{wúllō} → \texttt{wóllō} → \texttt{wóllu} →
 \texttt{wóll} → \texttt{woll}

@@ -13,10 +13,10 @@ source_change_id	target_change_id	relation_type	direction_basis	evidence_basis	w
 SC014	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		3		5		nonordering_observation
 SC014	SC087	no_break_search_boundary	later_boundary	boundary_observation		3	102	5	104	nonordering_observation
 SC015	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		18		20		nonordering_observation
-SC016	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		109		111		nonordering_observation
-SC016	SC017	superseded_experiment	later_boundary	archived_experiment	displacement_witness	109	19	111	21	superseded_experiment
-SC017	SC016	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	19	109	21	111	superseded_experiment
-SC017	SC016	one_sided_chronology	later_boundary	stage_entailed	feeding	19	109	21	111	consistent
+SC016	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		110		112		nonordering_observation
+SC016	SC017	superseded_experiment	later_boundary	archived_experiment	displacement_witness	110	19	112	21	superseded_experiment
+SC017	SC016	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	19	110	21	112	superseded_experiment
+SC017	SC016	one_sided_chronology	later_boundary	stage_entailed	feeding	19	110	21	112	consistent
 SC017	SC019	technical_computational	later_boundary	boundary_observation	displacement_witness	19	21	21	23	nonordering_observation
 SC018	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		20		22		nonordering_observation
 SC018	SC087	no_break_search_boundary	later_boundary	boundary_observation		20	102	22	104	nonordering_observation

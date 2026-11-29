@@ -139,6 +139,33 @@ def assert_sc083_sc053_index_delta(rows):
     assert all(row["action"] == "add" and not row.get("variety") for row in rows)
 
 
+def assert_sc086_index_delta(rows):
+    published = (
+        ("betray", "lǣwan", "*lḗwijaną"), ("march", "mearc", "*márkō"),
+        ("sow", "sāwan", "*sḗaną"), ("wound", "wundude", "*wúndōdē"),
+    )
+    expected = set()
+    for headword, target, protoform in published:
+        heading = f"{headword} — OE {target}"
+        expected.update({
+            ("oe", target, "target_form", "lexical_heading", heading),
+            ("pgmc", protoform, "source_protoform", "lexical_protoform", heading),
+        })
+    heading = "call — OE ġeċīġð"
+    expected.update({
+        ("oe", "ġeċīġð", "target_form", "lexical_heading", heading),
+        ("oe", "ġeċīġð", "target_form", "explicit_tag",
+         "Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md"),
+        ("pgmc", "*káwjaną", "source_protoform", "lexical_proto", heading),
+        ("pwgmc", "*gakáwiθi", "source_protoform", "lexical_protoform", heading),
+        ("pwgmc", "*gakáwiθi", "selected_input", "trace_proto_input", heading),
+    })
+    keys = ("language", "form", "form_role", "source_scope", "source_ref")
+    assert len(rows) == len(expected)
+    assert {tuple(row[key] for key in keys) for row in rows} == expected
+    assert all(row["action"] == "add" and not row["variety"] for row in rows)
+
+
 class EditorialPublicationTests(unittest.TestCase):
     def test_selected_find_and_soul_have_one_printed_entry_with_all_sites(self):
         path = ROOT / "Germanic/docs/book/index_verborum_book_print_unique.tsv"
@@ -180,7 +207,8 @@ class EditorialPublicationTests(unittest.TestCase):
                          PRINCIPAL | {"1934", "1941", "2148", "2162", "2224", "2283",
                                       "2335", "2336", "2337", "2208", "2011",
                                       "2053", "2201", "2282", "2006", "2338", "2339",
-                                      "2055", "2342", "2343", "2344"})
+                                      "2055", "2342", "2343", "2344", "2120",
+                                      "2327", "2328", "2329"})
         beaver = self.by_id["1941"]
         self.assertEqual(beaver.derivation_class, "regular")
         self.assertFalse(beaver.note)
@@ -475,7 +503,8 @@ class EditorialPublicationTests(unittest.TestCase):
             path = REPORTS / row.editorial_report_path
             old = "" if row.row_id in {
                 "1941", "2148", "2224", "2283", "2335", "2336", "2337", "2208",
-                "2201", "2282", "2006", "2338", "2339", "2055", "2342", "2343", "2344"
+                "2201", "2282", "2006", "2338", "2339", "2055", "2342", "2343", "2344",
+                "2120", "2327", "2328", "2329",
             } else committed(path)
             pattern = r"\[[^\]\n]*@[^\]\n]*(?:\n[^\]]*)?\]"
             added = Counter(re.findall(pattern, path.read_text())) - Counter(re.findall(pattern, old))

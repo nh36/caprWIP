@@ -442,10 +442,24 @@ class LegacySubsetTests(unittest.TestCase):
         after_call = baseline("_pre_sc053_medial_labiovelars")
         for before, after, approval in (
             (before_call, after_call, "approved_sc083_call_expansion.json"),
-            (after_call, baseline(""), "approved_sc053_medial_expansion.json"),
+            (after_call, baseline("_pre_sc086_west_saxon_targets"),
+             "approved_sc053_medial_expansion.json"),
         ):
             mod.validate_expansion_transition(
                 before, after, json.loads((BASELINE_DIR / approval).read_text()))
+
+    def test_sc086_preserves_the_accepted_399_row_reference(self):
+        mod = _load_module("cascade_baseline", TOOLS / "cascade_baseline.py")
+        previous = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc086_west_saxon_targets.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc086_west_saxon_targets.json")
+        current = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs.tsv",
+            BASELINE_DIR / "cascade_baseline_summary.json")
+        approval = json.loads((BASELINE_DIR / "approved_sc086_west_saxon_migration.json").read_text())
+        self.assertEqual({change["row_id"] for change in approval["changes"]},
+                         {"2342", "2343", "2344"})
+        mod.validate_cell_transition(previous, current, approval)
 
     def test_later_admitted_migration_is_checked_but_not_added_to_legacy(self):
         import copy

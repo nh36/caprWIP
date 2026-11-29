@@ -40,6 +40,16 @@ Existing useful controls are retained until canonical replacements exist.
 The present seleweard, gaduling and utumist controls are conditional or
 stage-level evidence, not additional accepted lexical entries.
 
+## Dialect for lexical admission
+
+Select an attested West Saxon endpoint for the justified grammatical cell,
+or an independently reconstructed West Saxon endpoint explicitly marked as
+such. An early non-West-Saxon form may witness a shared ancestral state only
+if the entry names that state and explains its independent historical basis.
+Distinguish regional innovations and uncertain affiliation from such evidence.
+Existing documented exceptions are not precedents; target migrations require
+separate explicit approval. See the [bounded exception review](../sound_changes/audits/west-saxon-targets.md).
+
 ## Selective-report policy
 
 The generated derivation report should include `### Lexeme report` **only** for

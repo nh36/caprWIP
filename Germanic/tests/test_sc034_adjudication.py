@@ -26,7 +26,6 @@ EXPECTED = {
     "2186": ("*s*k*á*w*ō*j*a*n*ą", "*s*k*ḗa*w*ō*j*a*n*ą"),
     "2317": ("*s*k*á*w*ô", "*s*k*ḗa*w*ô"),
     "2318": ("*s*k*á*w*ō*θ", "*s*k*ḗa*w*ō*θ"),
-    "2342": ("*g*a*k*á*w*i*θ", "*g*a*k*ḗa*w*i*θ"),
 }
 
 
@@ -42,7 +41,7 @@ class SC034AdjudicationTests(unittest.TestCase):
         self.assertEqual(trace_provenance_problems(trace), [])
         self.assertEqual(len(self.records), 399)
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
-        for identifier in ("2333", "2334"):
+        for identifier in ("2333", "2334", "2342"):
             forms = self.records[identifier][2]
             self.assertEqual(forms["OEDiphthongLeveling"], forms["OEAwLongDiphthong"])
         actual = {}

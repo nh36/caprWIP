@@ -2,7 +2,7 @@
 
 ## Historical discussion
 
-The oldest change treated in this book is common to the whole family. In the
+This early change is common to the whole family. In the
 group [-nx-]{.recon} the nasal consonant was lost, the preceding vowel was
 lengthened in compensation, and that lengthened vowel was nasalized. Its results
 are shared by every daughter language: Gothic *þeihan* ‘thrive’, *brāhta* ‘brought’, *þūhta* ‘seemed’ stand

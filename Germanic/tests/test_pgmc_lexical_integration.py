@@ -45,8 +45,8 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual(len(self.rows), 405)
         self.assertEqual(len(self.editorial), 405)
         for key, value in {"legacy": 380, "selected": 399, "audit": 405,
-                           "assembled": 187, "production_pilots": 11,
-                           "format_tests": 1, "reviewed_rows": 29, "scoped_cases": 32}.items():
+                           "assembled": 191, "production_pilots": 11,
+                           "format_tests": 1, "reviewed_rows": 33, "scoped_cases": 36}.items():
             with self.subTest(key=key):
                 self.assertEqual(self.stats[key], value)
         required = {row["row_id"] for row in self.crosswalk if row["old_policy_requires_report"]}
@@ -73,8 +73,7 @@ class IntegrationTests(unittest.TestCase):
             self.assertEqual(self.rows[row_id]["legacy380"], 1)
 
     def test_real_assembly_differences(self):
-        self.assertEqual(self.stats["required_not_assembled"],
-                         ["2120", "2327", "2328", "2329"])
+        self.assertEqual(self.stats["required_not_assembled"], [])
         self.assertEqual(self.stats["assembled_not_required"],
                          ["1933", "1955", "1956", "1989", "2018", "2029", "2044", "2061", "2074",
                           "2099", "2113", "2117", "2137", "2148", "2185", "2200", "2283"])

@@ -109,14 +109,15 @@ SC082	OEIntervocalicJVocalization	historical_sound_change	Old English	Bounded in
 SC083	OEUnstressedEIContraction	historical_sound_change	Old English	OE Unstressed EI Contraction	oe	english_specific	A	adjudicated	RESTRICT	100	98
 SC084	OEWeightCleanup	technical_marker	Old English	OE Weight Cleanup				unadjudicated		101	99
 SC085	OEHLoss	historical_sound_change	Old English	OE H Loss	oe	english_specific	A	adjudicated	REFORMULATE/RESTRICT	102	100
-SC086	OEContraction	historical_sound_change	Old English	OE Contraction	oe	english_specific	A	unadjudicated		103	101
+SC086	OEContraction	historical_sound_change	Old English	OE Contraction	oe	english_specific	A	adjudicated	REFORMULATE	103	101
 SC087	OERMetathesis	historical_sound_change	Old English	OE R Metathesis	oe	english_specific	A	adjudicated	RETAIN	104	102
 SC088	OEEpentheticVowel	historical_sound_change	Old English	OE Epenthetic Vowel				unadjudicated		105	103
 SC089	OELateUnstressedAgSuffix	historical_sound_change	Old English	Late unstressed ag-suffix raising	oe	english_specific	B	adjudicated	REFORMULATE	106	104
 SC109	OEPalatalFricativeMerger	support_stage	Old English	Postmutation palatal-fricative merger serialization				unadjudicated		107	105
 SC090	OECjCleanup	orthography_surface	Old English	OE Cj Cleanup				unadjudicated		108	106
 SC091	OEXsMerge	orthography_surface	Old English	OE Xs Merge				unadjudicated		109	107
-SC092	OldEnglishOrthography	orthography_surface	Orthography & surface	Old English Orthography				adjudicated	REFORMULATE	110	108
-SC016	OEWsPalatalGlide	orthography_surface	Orthography & surface	OE Ws Palatal Glide	oe_ws	west_saxon	A	adjudicated	REFORMULATE/REORDER	111	109
-SC094	OldEnglishRemoveStars	orthography_surface	Orthography & surface	Old English Remove Stars				unadjudicated		112	110
-SC095	OldEnglishSurface	support_stage	Orthography & surface	Old English Surface				unadjudicated		113	
+SC118	OEWsIoMerger	historical_sound_change	Old English	West Saxon io and eo merger	ws_oe	west_saxon	A	adjudicated	RETAIN	110	108
+SC092	OldEnglishOrthography	orthography_surface	Orthography & surface	Old English Orthography				adjudicated	REFORMULATE	111	109
+SC016	OEWsPalatalGlide	orthography_surface	Orthography & surface	OE Ws Palatal Glide	oe_ws	west_saxon	A	adjudicated	REFORMULATE/REORDER	112	110
+SC094	OldEnglishRemoveStars	orthography_surface	Orthography & surface	Old English Remove Stars				unadjudicated		113	111
+SC095	OldEnglishSurface	support_stage	Orthography & surface	Old English Surface				unadjudicated		114	

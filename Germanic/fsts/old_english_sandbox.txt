@@ -232,13 +232,15 @@ define S108OECjCleanup S107OEPalatalFricativeMerger
     .o. OECjCleanup;
 define S109OEXsMerge S108OECjCleanup
     .o. OEXsMerge;
-define S110OldEnglishOrthography S109OEXsMerge
+define S110OEWsIoMerger S109OEXsMerge
+    .o. OEWsIoMerger;
+define S111OldEnglishOrthography S110OEWsIoMerger
     .o. OldEnglishOrthography;
-define S111OEWsPalatalGlide S110OldEnglishOrthography
+define S112OEWsPalatalGlide S111OldEnglishOrthography
     .o. OEWsPalatalGlide;
-define S112OldEnglishRemoveStars S111OEWsPalatalGlide
+define S113OldEnglishRemoveStars S112OEWsPalatalGlide
     .o. OldEnglishRemoveStars;
-define S113OldEnglishSurface S112OldEnglishRemoveStars
+define S114OldEnglishSurface S113OldEnglishRemoveStars
     .o. OldEnglishSurface;
 
 clear stack
@@ -678,17 +680,21 @@ regex S109OEXsMerge;
 save stack old_english_sandbox_after_oe_xs_merge.bin
 
 clear stack
-regex S110OldEnglishOrthography;
+regex S110OEWsIoMerger;
+save stack old_english_sandbox_after_oe_ws_io_merger.bin
+
+clear stack
+regex S111OldEnglishOrthography;
 save stack old_english_sandbox_after_old_english_orthography.bin
 
 clear stack
-regex S111OEWsPalatalGlide;
+regex S112OEWsPalatalGlide;
 save stack old_english_sandbox_after_oe_ws_palatal_glide.bin
 
 clear stack
-regex S112OldEnglishRemoveStars;
+regex S113OldEnglishRemoveStars;
 save stack old_english_sandbox_after_old_english_remove_stars.bin
 
 clear stack
-regex S113OldEnglishSurface;
+regex S114OldEnglishSurface;
 save stack old_english_sandbox_after_old_english_surface.bin

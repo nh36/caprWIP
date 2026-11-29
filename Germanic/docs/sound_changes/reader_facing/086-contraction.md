@@ -1,11 +1,20 @@
-# Contraction after h-loss
+# Contraction of adjacent vowels
 
 ## SC086. Contraction of the resulting hiatus (`OEContraction`) {#rule-OEContraction}
 
-The following rule contracts the hiatus left by [SC085 OEHLoss](#rule-OEHLoss).
+The rule contracts selected vowel pairs, including those left by
+[SC085 OEHLoss](#rule-OEHLoss).
 
 ```foma
 define OEContraction [
+    {*éo} {*a} -> {*ḗo},
+    {*ḗo} {*a} -> {*ḗo},
+    {*éa} {*a} -> {*ḗa},
+    {*ḗa} {*a} -> {*ḗa},
+    {*eo} {*æ} -> {*ēo},
+    {*ēo} {*æ} -> {*ēo},
+    {*éo} {*æ} -> {*ḗo},
+    {*ḗo} {*æ} -> {*ḗo},
     {*a} {*a} -> {*ā},
     {*e} {*e} -> {*ē},
     {*i} {*i} -> {*ī},
@@ -36,8 +45,55 @@ define OEContraction [
 ];
 ```
 
-The rule contracts the vowel sequences created after \emph{h}-loss, producing
-*flēon* ‘flee’, *slēan* ‘slay’, and *tēon* ‘draw’.
+### Dorsal loss and the quantity of the result
+
+The disappearance of the dorsal and the contraction of the vowels
+are separate. The earlier vowel may already be long, as in the
+infinitive *flēon* ‘flee’, or newly broken and short, as in *sēon*
+‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan};
+loss gives \emph{*seoan}, still with hiatus; contraction makes the
+first nucleus long. In *flēon*, the long diphthong was present before
+the dorsal fell. *Slēan* ‘strike, slay’ and *tēon* ‘pull, draw’ give
+further comparisons with different first vowels. The acute in the
+formal rule records supplied accent, not a historically distinct
+contraction or a second set of witnesses. It is carried from the
+short or already long first element onto the long result
+[@Campbell1959, pp. 98--100, §§234--235;
+@RingeTaylor2014, pp. 314--316].
+
+### Front and back weak vowels
+
+The West Saxon third singular subjunctives *flēo* ‘may flee’
+and *sēo* ‘may see’, and the direct form *sēo* ‘pupil of the
+eye’, support a broken nucleus before the reconstructed front
+weak vowel as well as a back weak vowel in the infinitives.
+The early Mercian ‘see’ forms need not share that immediate
+input: smoothing had already replaced the diphthong before
+the dorsal fell. Compare *fēo* ‘wealth, dative’, supported by
+West Saxon and a likely Surrey witness, with the disputed
+exact weak-vowel reconstruction. The contracted vowel is much
+better supported than every executable spelling of its tail.
+These comparisons do not license a rule for every front
+vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
+@RingeTaylor2014, pp. 315--317].
+
+### Other sources of hiatus
+
+The source of the hiatus is not an input symbol in this rule.
+In *þrīe* ‘three’, for example, the model starts the rule with
+two identical *i* vowels after the preceding handling of a
+palatal glide. Other historical cases of contraction do follow
+loss of \emph{*w} before a high front vowel, but a common date
+with contraction after dorsal loss is not established, and
+some examples are also compatible with syncope or apocope.
+Compare Mercian *geceð* ‘calls’ with West Saxon *gecigð*
+‘calls down’: the latter has a stem consonant from its
+paradigm, not the same hiatus pending contraction. An
+additional replacement for such unlike front vowels would
+require its own evidence [@Campbell1959, pp. 98--100, 328;
+@RingeTaylor2014, pp. 259--260, 318].
+
+### Retained hiatus and the ordering evidence
 
 Clay exposes the separate states. Épinal 3 *thohae* 'clay' and Corpus 207
 *thoae* 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].

@@ -1,25 +1,25 @@
 === PROVENANCE ===
 trace_provenance_version: 2
-germanic.txt sha256: 92df874cfdfa8f23dc551f15056bf2cc5cb0c4b6d723f1c0488d1fb65ac555c8
-old_english_sandbox.txt sha256: 3753d17cdb928652a8d0090e632d0fcf20a42e488a4a3c3d485868cb74e0b1a7
-germanic-aligned-final.tsv sha256: 52a480ae3b31e8e37f670e0940bbd95d6dee6a61cef8c0aa5612b899094d9008
+germanic.txt sha256: d14bc20b42c39f9b6b77cff489b28da4ecd56b673f17622b863d9a2e25cd4faf
+old_english_sandbox.txt sha256: b04b67511116d803dbe7a3a3e3817e08960a28038c99756aa40cbf0248625dd9
+germanic-aligned-final.tsv sha256: b05f7a601b7c480dcc31b09e56165e3fbbaaee1ce3a7b53bbda4aef507b89995
 entry_context_metadata.tsv sha256: 6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914
 oe_input_context.py sha256: d5ffa81382d7117d59a3ca031a038d98ef64e94d24e03a8152815f46c88d9b67
 oe_full_trace_report.py sha256: dad0d16f3c52b89c2a3e2ef52d7f5126659cd045d93df73c4cb3652765f14ec0
 oe_pipeline.py sha256: 742068d0091372e72865c235b4289c430f30fab83e2d1b4a6edb040a7570fcd6
 sound_change_order_sensitivity.py sha256: 99e5dbb355b2af3e2aa29b1ad2f5feaeaef75be7efaa11a3de824370e046a03c
 capr_runtime.py sha256: e9f5e2613fdaaeb8d80801751c734bb6dea4a414ce3e4c18e0e425223f13c8ec
-old_english.bin sha256 (informational): 0c5d439585a102202971e653dbae74febdd947b7cdbcbf8c57e9364ec7211bbf
+old_english.bin sha256 (informational): ebbb52e544542283c18c265c0279561983401d10664b79e8f37bba834d3b7e27
 bins_provenance: canonical (build manifest validated against current sources and expected bin set)
-build_manifest_built_at: 2026-11-28T16:37:20+0000
+build_manifest_built_at: 2026-11-29T10:33:51+0000
 build_manifest_runner: docker
 build_manifest_foma_version: foma 0.10.0alpha
-build_manifest_expected_bins: 114
-manifest:germanic-aligned-final.tsv sha256: 52a480ae3b31e8e37f670e0940bbd95d6dee6a61cef8c0aa5612b899094d9008
-manifest:germanic.txt sha256: 92df874cfdfa8f23dc551f15056bf2cc5cb0c4b6d723f1c0488d1fb65ac555c8
-manifest:old_english_sandbox.txt sha256: 3753d17cdb928652a8d0090e632d0fcf20a42e488a4a3c3d485868cb74e0b1a7
+build_manifest_expected_bins: 115
+manifest:germanic-aligned-final.tsv sha256: b05f7a601b7c480dcc31b09e56165e3fbbaaee1ce3a7b53bbda4aef507b89995
+manifest:germanic.txt sha256: d14bc20b42c39f9b6b77cff489b28da4ecd56b673f17622b863d9a2e25cd4faf
+manifest:old_english_sandbox.txt sha256: b04b67511116d803dbe7a3a3e3817e08960a28038c99756aa40cbf0248625dd9
 
-=== BUCKET: exact_match (388) ===
+=== BUCKET: exact_match (390) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -148,6 +148,7 @@ OELateUnstressedAgSuffix [no-change]: *n*ǣ*d*r*e
 OEPalatalFricativeMerger [no-change]: *n*ǣ*d*r*e
 OECjCleanup [no-change]: *n*ǣ*d*r*e
 OEXsMerge [no-change]: *n*ǣ*d*r*e
+OEWsIoMerger [no-change]: *n*ǣ*d*r*e
 
 ## Section 5: Orthography & surface
 
@@ -283,6 +284,7 @@ OELateUnstressedAgSuffix [no-change]: *b*a*k*a*n
 OEPalatalFricativeMerger [no-change]: *b*a*k*a*n
 OECjCleanup [no-change]: *b*a*k*a*n
 OEXsMerge [no-change]: *b*a*k*a*n
+OEWsIoMerger [no-change]: *b*a*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -418,6 +420,7 @@ OELateUnstressedAgSuffix [no-change]: *b*á*n*n*e*s
 OEPalatalFricativeMerger [no-change]: *b*á*n*n*e*s
 OECjCleanup [no-change]: *b*á*n*n*e*s
 OEXsMerge [no-change]: *b*á*n*n*e*s
+OEWsIoMerger [no-change]: *b*á*n*n*e*s
 
 ## Section 5: Orthography & surface
 
@@ -553,6 +556,7 @@ OELateUnstressedAgSuffix [no-change]: *b*éo*r*g
 OEPalatalFricativeMerger [no-change]: *b*éo*r*g
 OECjCleanup [no-change]: *b*éo*r*g
 OEXsMerge [no-change]: *b*éo*r*g
+OEWsIoMerger [no-change]: *b*éo*r*g
 
 ## Section 5: Orthography & surface
 
@@ -688,6 +692,7 @@ OELateUnstressedAgSuffix [no-change]: *b*æ*s*t
 OEPalatalFricativeMerger [no-change]: *b*æ*s*t
 OECjCleanup [no-change]: *b*æ*s*t
 OEXsMerge [no-change]: *b*æ*s*t
+OEWsIoMerger [no-change]: *b*æ*s*t
 
 ## Section 5: Orthography & surface
 
@@ -823,6 +828,7 @@ OELateUnstressedAgSuffix [no-change]: *b*æ*θ
 OEPalatalFricativeMerger [no-change]: *b*æ*θ
 OECjCleanup [no-change]: *b*æ*θ
 OEXsMerge [no-change]: *b*æ*θ
+OEWsIoMerger [no-change]: *b*æ*θ
 
 ## Section 5: Orthography & surface
 
@@ -958,6 +964,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ea*r*d
 OEPalatalFricativeMerger [no-change]: *b*ea*r*d
 OECjCleanup [no-change]: *b*ea*r*d
 OEXsMerge [no-change]: *b*ea*r*d
+OEWsIoMerger [no-change]: *b*ea*r*d
 
 ## Section 5: Orthography & surface
 
@@ -1093,6 +1100,7 @@ OELateUnstressedAgSuffix [no-change]: *b*é*β*e*r
 OEPalatalFricativeMerger [no-change]: *b*é*β*e*r
 OECjCleanup [no-change]: *b*é*β*e*r
 OEXsMerge [no-change]: *b*é*β*e*r
+OEWsIoMerger [no-change]: *b*é*β*e*r
 
 ## Section 5: Orthography & surface
 
@@ -1228,6 +1236,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ō*k
 OEPalatalFricativeMerger [no-change]: *b*ō*k
 OECjCleanup [no-change]: *b*ō*k
 OEXsMerge [no-change]: *b*ō*k
+OEWsIoMerger [no-change]: *b*ō*k
 
 ## Section 5: Orthography & surface
 
@@ -1363,6 +1372,7 @@ OELateUnstressedAgSuffix [no-change]: *b*e*ʝ*í*n*n*a*n
 OEPalatalFricativeMerger: *b*e*j*í*n*n*a*n
 OECjCleanup [no-change]: *b*e*j*í*n*n*a*n
 OEXsMerge [no-change]: *b*e*j*í*n*n*a*n
+OEWsIoMerger [no-change]: *b*e*j*í*n*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -1498,6 +1508,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*e*l*īe*β*a*n
 OEPalatalFricativeMerger: *j*e*l*īe*β*a*n
 OECjCleanup [no-change]: *j*e*l*īe*β*a*n
 OEXsMerge [no-change]: *j*e*l*īe*β*a*n
+OEWsIoMerger [no-change]: *j*e*l*īe*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -1633,6 +1644,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ie*l*ʝ
 OEPalatalFricativeMerger: *b*ie*l*j
 OECjCleanup [no-change]: *b*ie*l*j
 OEXsMerge [no-change]: *b*ie*l*j
+OEWsIoMerger [no-change]: *b*ie*l*j
 
 ## Section 5: Orthography & surface
 
@@ -1768,6 +1780,7 @@ OELateUnstressedAgSuffix [no-change]: *b*e*r*j*e*s
 OEPalatalFricativeMerger [no-change]: *b*e*r*j*e*s
 OECjCleanup [no-change]: *b*e*r*j*e*s
 OEXsMerge [no-change]: *b*e*r*j*e*s
+OEWsIoMerger [no-change]: *b*e*r*j*e*s
 
 ## Section 5: Orthography & surface
 
@@ -1903,6 +1916,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ǣ*r
 OEPalatalFricativeMerger [no-change]: *b*ǣ*r
 OECjCleanup [no-change]: *b*ǣ*r
 OEXsMerge [no-change]: *b*ǣ*r
+OEWsIoMerger [no-change]: *b*ǣ*r
 
 ## Section 5: Orthography & surface
 
@@ -2038,6 +2052,7 @@ OELateUnstressedAgSuffix [no-change]: *b*í*n*d*a*n
 OEPalatalFricativeMerger [no-change]: *b*í*n*d*a*n
 OECjCleanup [no-change]: *b*í*n*d*a*n
 OEXsMerge [no-change]: *b*í*n*d*a*n
+OEWsIoMerger [no-change]: *b*í*n*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -2173,6 +2188,7 @@ OELateUnstressedAgSuffix [no-change]: *b*y*r*d
 OEPalatalFricativeMerger [no-change]: *b*y*r*d
 OECjCleanup [no-change]: *b*y*r*d
 OEXsMerge [no-change]: *b*y*r*d
+OEWsIoMerger [no-change]: *b*y*r*d
 
 ## Section 5: Orthography & surface
 
@@ -2308,6 +2324,7 @@ OELateUnstressedAgSuffix [no-change]: *b*l*ō*d
 OEPalatalFricativeMerger [no-change]: *b*l*ō*d
 OECjCleanup [no-change]: *b*l*ō*d
 OEXsMerge [no-change]: *b*l*ō*d
+OEWsIoMerger [no-change]: *b*l*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -2443,6 +2460,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*r*d
 OEPalatalFricativeMerger [no-change]: *b*ó*r*d
 OECjCleanup [no-change]: *b*ó*r*d
 OEXsMerge [no-change]: *b*ó*r*d
+OEWsIoMerger [no-change]: *b*ó*r*d
 
 ## Section 5: Orthography & surface
 
@@ -2578,6 +2596,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ā*n
 OEPalatalFricativeMerger [no-change]: *b*ā*n
 OECjCleanup [no-change]: *b*ā*n
 OEXsMerge [no-change]: *b*ā*n
+OEWsIoMerger [no-change]: *b*ā*n
 
 ## Section 5: Orthography & surface
 
@@ -2713,6 +2732,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ō*k
 OEPalatalFricativeMerger [no-change]: *b*ō*k
 OECjCleanup [no-change]: *b*ō*k
 OEXsMerge [no-change]: *b*ō*k
+OEWsIoMerger [no-change]: *b*ō*k
 
 ## Section 5: Orthography & surface
 
@@ -2848,6 +2868,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*r*i*a*n
 OEPalatalFricativeMerger [no-change]: *b*ó*r*i*a*n
 OECjCleanup [no-change]: *b*ó*r*i*a*n
 OEXsMerge [no-change]: *b*ó*r*i*a*n
+OEWsIoMerger [no-change]: *b*ó*r*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -2983,6 +3004,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ō*s*m
 OEPalatalFricativeMerger [no-change]: *b*ō*s*m
 OECjCleanup [no-change]: *b*ō*s*m
 OEXsMerge [no-change]: *b*ō*s*m
+OEWsIoMerger [no-change]: *b*ō*s*m
 
 ## Section 5: Orthography & surface
 
@@ -3118,6 +3140,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ū
 OEPalatalFricativeMerger [no-change]: *b*ū
 OECjCleanup [no-change]: *b*ū
 OEXsMerge [no-change]: *b*ū
+OEWsIoMerger [no-change]: *b*ū
 
 ## Section 5: Orthography & surface
 
@@ -3253,6 +3276,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*t*m
 OEPalatalFricativeMerger [no-change]: *b*ó*t*m
 OECjCleanup [no-change]: *b*ó*t*m
 OEXsMerge [no-change]: *b*ó*t*m
+OEWsIoMerger [no-change]: *b*ó*t*m
 
 ## Section 5: Orthography & surface
 
@@ -3388,6 +3412,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ō*g
 OEPalatalFricativeMerger [no-change]: *b*ō*g
 OECjCleanup [no-change]: *b*ō*g
 OEXsMerge [no-change]: *b*ō*g
+OEWsIoMerger [no-change]: *b*ō*g
 
 ## Section 5: Orthography & surface
 
@@ -3523,6 +3548,7 @@ OELateUnstressedAgSuffix [no-change]: *b*īe*ʝ*a*n
 OEPalatalFricativeMerger: *b*īe*j*a*n
 OECjCleanup [no-change]: *b*īe*j*a*n
 OEXsMerge [no-change]: *b*īe*j*a*n
+OEWsIoMerger [no-change]: *b*īe*j*a*n
 
 ## Section 5: Orthography & surface
 
@@ -3658,6 +3684,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ēa*g
 OEPalatalFricativeMerger [no-change]: *b*ēa*g
 OECjCleanup [no-change]: *b*ēa*g
 OEXsMerge [no-change]: *b*ēa*g
+OEWsIoMerger [no-change]: *b*ēa*g
 
 ## Section 5: Orthography & surface
 
@@ -3793,6 +3820,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*g*a
 OEPalatalFricativeMerger [no-change]: *b*ó*g*a
 OECjCleanup [no-change]: *b*ó*g*a
 OEXsMerge [no-change]: *b*ó*g*a
+OEWsIoMerger [no-change]: *b*ó*g*a
 
 ## Section 5: Orthography & surface
 
@@ -3928,6 +3956,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ū*r
 OEPalatalFricativeMerger [no-change]: *b*ū*r
 OECjCleanup [no-change]: *b*ū*r
 OEXsMerge [no-change]: *b*ū*r
+OEWsIoMerger [no-change]: *b*ū*r
 
 ## Section 5: Orthography & surface
 
@@ -4063,6 +4092,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*á*n*d*e*s
 OEPalatalFricativeMerger [no-change]: *b*r*á*n*d*e*s
 OECjCleanup [no-change]: *b*r*á*n*d*e*s
 OEXsMerge [no-change]: *b*r*á*n*d*e*s
+OEWsIoMerger [no-change]: *b*r*á*n*d*e*s
 
 ## Section 5: Orthography & surface
 
@@ -4198,6 +4228,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*ēa*d
 OEPalatalFricativeMerger [no-change]: *b*r*ēa*d
 OECjCleanup [no-change]: *b*r*ēa*d
 OEXsMerge [no-change]: *b*r*ēa*d
+OEWsIoMerger [no-change]: *b*r*ēa*d
 
 ## Section 5: Orthography & surface
 
@@ -4333,6 +4364,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*é*k*a*n
 OEPalatalFricativeMerger [no-change]: *b*r*é*k*a*n
 OECjCleanup [no-change]: *b*r*é*k*a*n
 OEXsMerge [no-change]: *b*r*é*k*a*n
+OEWsIoMerger [no-change]: *b*r*é*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -4468,6 +4500,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*ēo*s*t
 OEPalatalFricativeMerger [no-change]: *b*r*ēo*s*t
 OECjCleanup [no-change]: *b*r*ēo*s*t
 OEXsMerge [no-change]: *b*r*ēo*s*t
+OEWsIoMerger [no-change]: *b*r*ēo*s*t
 
 ## Section 5: Orthography & surface
 
@@ -4603,6 +4636,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*ē*ʧ
 OEPalatalFricativeMerger [no-change]: *b*r*ē*ʧ
 OECjCleanup [no-change]: *b*r*ē*ʧ
 OEXsMerge [no-change]: *b*r*ē*ʧ
+OEWsIoMerger [no-change]: *b*r*ē*ʧ
 
 ## Section 5: Orthography & surface
 
@@ -4738,6 +4772,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*ȳ*d
 OEPalatalFricativeMerger [no-change]: *b*r*ȳ*d
 OECjCleanup [no-change]: *b*r*ȳ*d
 OEXsMerge [no-change]: *b*r*ȳ*d
+OEWsIoMerger [no-change]: *b*r*ȳ*d
 
 ## Section 5: Orthography & surface
 
@@ -4873,6 +4908,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*í*n*g*a*n
 OEPalatalFricativeMerger [no-change]: *b*r*í*n*g*a*n
 OECjCleanup [no-change]: *b*r*í*n*g*a*n
 OEXsMerge [no-change]: *b*r*í*n*g*a*n
+OEWsIoMerger [no-change]: *b*r*í*n*g*a*n
 
 ## Section 5: Orthography & surface
 
@@ -5008,6 +5044,7 @@ OELateUnstressedAgSuffix [no-change]: *b*r*ū*k*a*n
 OEPalatalFricativeMerger [no-change]: *b*r*ū*k*a*n
 OECjCleanup [no-change]: *b*r*ū*k*a*n
 OEXsMerge [no-change]: *b*r*ū*k*a*n
+OEWsIoMerger [no-change]: *b*r*ū*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -5143,6 +5180,7 @@ OELateUnstressedAgSuffix [no-change]: *b*é*r*s*t*a*n
 OEPalatalFricativeMerger [no-change]: *b*é*r*s*t*a*n
 OECjCleanup [no-change]: *b*é*r*s*t*a*n
 OEXsMerge [no-change]: *b*é*r*s*t*a*n
+OEWsIoMerger [no-change]: *b*é*r*s*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -5278,6 +5316,7 @@ OELateUnstressedAgSuffix [no-change]: *ʧ*ea*l*β
 OEPalatalFricativeMerger [no-change]: *ʧ*ea*l*β
 OECjCleanup [no-change]: *ʧ*ea*l*β
 OEXsMerge [no-change]: *ʧ*ea*l*β
+OEWsIoMerger [no-change]: *ʧ*ea*l*β
 
 ## Section 5: Orthography & surface
 
@@ -5413,6 +5452,7 @@ OELateUnstressedAgSuffix [no-change]: *ʧ*ēo*w*a*n
 OEPalatalFricativeMerger [no-change]: *ʧ*ēo*w*a*n
 OECjCleanup [no-change]: *ʧ*ēo*w*a*n
 OEXsMerge [no-change]: *ʧ*ēo*w*a*n
+OEWsIoMerger [no-change]: *ʧ*ēo*w*a*n
 
 ## Section 5: Orthography & surface
 
@@ -5548,6 +5588,7 @@ OELateUnstressedAgSuffix [no-change]: *k*l*í*m*b*a*n
 OEPalatalFricativeMerger [no-change]: *k*l*í*m*b*a*n
 OECjCleanup [no-change]: *k*l*í*m*b*a*n
 OEXsMerge [no-change]: *k*l*í*m*b*a*n
+OEWsIoMerger [no-change]: *k*l*í*m*b*a*n
 
 ## Section 5: Orthography & surface
 
@@ -5683,6 +5724,7 @@ OELateUnstressedAgSuffix [no-change]: *k*á*m*b
 OEPalatalFricativeMerger [no-change]: *k*á*m*b
 OECjCleanup [no-change]: *k*á*m*b
 OEXsMerge [no-change]: *k*á*m*b
+OEWsIoMerger [no-change]: *k*á*m*b
 
 ## Section 5: Orthography & surface
 
@@ -5818,6 +5860,7 @@ OELateUnstressedAgSuffix [no-change]: *k*ó*r*n
 OEPalatalFricativeMerger [no-change]: *k*ó*r*n
 OECjCleanup [no-change]: *k*ó*r*n
 OEXsMerge [no-change]: *k*ó*r*n
+OEWsIoMerger [no-change]: *k*ó*r*n
 
 ## Section 5: Orthography & surface
 
@@ -5953,6 +5996,7 @@ OELateUnstressedAgSuffix [no-change]: *k*ȳ
 OEPalatalFricativeMerger [no-change]: *k*ȳ
 OECjCleanup [no-change]: *k*ȳ
 OEXsMerge [no-change]: *k*ȳ
+OEWsIoMerger [no-change]: *k*ȳ
 
 ## Section 5: Orthography & surface
 
@@ -6088,6 +6132,7 @@ OELateUnstressedAgSuffix [no-change]: *k*r*æ*f*t
 OEPalatalFricativeMerger [no-change]: *k*r*æ*f*t
 OECjCleanup [no-change]: *k*r*æ*f*t
 OEXsMerge [no-change]: *k*r*æ*f*t
+OEWsIoMerger [no-change]: *k*r*æ*f*t
 
 ## Section 5: Orthography & surface
 
@@ -6223,6 +6268,7 @@ OELateUnstressedAgSuffix [no-change]: *k*r*ó*p*p
 OEPalatalFricativeMerger [no-change]: *k*r*ó*p*p
 OECjCleanup [no-change]: *k*r*ó*p*p
 OEXsMerge [no-change]: *k*r*ó*p*p
+OEWsIoMerger [no-change]: *k*r*ó*p*p
 
 ## Section 5: Orthography & surface
 
@@ -6358,6 +6404,7 @@ OELateUnstressedAgSuffix [no-change]: *k*w*é*d*u
 OEPalatalFricativeMerger [no-change]: *k*w*é*d*u
 OECjCleanup [no-change]: *k*w*é*d*u
 OEXsMerge [no-change]: *k*w*é*d*u
+OEWsIoMerger [no-change]: *k*w*é*d*u
 
 ## Section 5: Orthography & surface
 
@@ -6493,6 +6540,7 @@ OELateUnstressedAgSuffix [no-change]: *d*æ*l
 OEPalatalFricativeMerger [no-change]: *d*æ*l
 OECjCleanup [no-change]: *d*æ*l
 OEXsMerge [no-change]: *d*æ*l
+OEWsIoMerger [no-change]: *d*æ*l
 
 ## Section 5: Orthography & surface
 
@@ -6628,6 +6676,7 @@ OELateUnstressedAgSuffix [no-change]: *d*æ*ʝ
 OEPalatalFricativeMerger: *d*æ*j
 OECjCleanup [no-change]: *d*æ*j
 OEXsMerge [no-change]: *d*æ*j
+OEWsIoMerger [no-change]: *d*æ*j
 
 ## Section 5: Orthography & surface
 
@@ -6763,6 +6812,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ǣ*l
 OEPalatalFricativeMerger [no-change]: *d*ǣ*l
 OECjCleanup [no-change]: *d*ǣ*l
 OEXsMerge [no-change]: *d*ǣ*l
+OEWsIoMerger [no-change]: *d*ǣ*l
 
 ## Section 5: Orthography & surface
 
@@ -6898,6 +6948,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ǣ*d
 OEPalatalFricativeMerger [no-change]: *d*ǣ*d
 OECjCleanup [no-change]: *d*ǣ*d
 OEXsMerge [no-change]: *d*ǣ*d
+OEWsIoMerger [no-change]: *d*ǣ*d
 
 ## Section 5: Orthography & surface
 
@@ -7033,6 +7084,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ēo*r*a
 OEPalatalFricativeMerger [no-change]: *d*ēo*r*a
 OECjCleanup [no-change]: *d*ēo*r*a
 OEXsMerge [no-change]: *d*ēo*r*a
+OEWsIoMerger [no-change]: *d*ēo*r*a
 
 ## Section 5: Orthography & surface
 
@@ -7168,6 +7220,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ēa*w
 OEPalatalFricativeMerger [no-change]: *d*ēa*w
 OECjCleanup [no-change]: *d*ēa*w
 OEXsMerge [no-change]: *d*ēa*w
+OEWsIoMerger [no-change]: *d*ēa*w
 
 ## Section 5: Orthography & surface
 
@@ -7303,6 +7356,7 @@ OELateUnstressedAgSuffix [no-change]: *d*i*l*e
 OEPalatalFricativeMerger [no-change]: *d*i*l*e
 OECjCleanup [no-change]: *d*i*l*e
 OEXsMerge [no-change]: *d*i*l*e
+OEWsIoMerger [no-change]: *d*i*l*e
 
 ## Section 5: Orthography & surface
 
@@ -7438,6 +7492,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ō*n
 OEPalatalFricativeMerger [no-change]: *d*ō*n
 OECjCleanup [no-change]: *d*ō*n
 OEXsMerge [no-change]: *d*ō*n
+OEWsIoMerger [no-change]: *d*ō*n
 
 ## Section 5: Orthography & surface
 
@@ -7573,6 +7628,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ó*r
 OEPalatalFricativeMerger [no-change]: *d*ó*r
 OECjCleanup [no-change]: *d*ó*r
 OEXsMerge [no-change]: *d*ó*r
+OEWsIoMerger [no-change]: *d*ó*r
 
 ## Section 5: Orthography & surface
 
@@ -7708,6 +7764,7 @@ OELateUnstressedAgSuffix [no-change]: *d*ā*g
 OEPalatalFricativeMerger [no-change]: *d*ā*g
 OECjCleanup [no-change]: *d*ā*g
 OEXsMerge [no-change]: *d*ā*g
+OEWsIoMerger [no-change]: *d*ā*g
 
 ## Section 5: Orthography & surface
 
@@ -7843,6 +7900,7 @@ OELateUnstressedAgSuffix [no-change]: *d*r*ēa*m
 OEPalatalFricativeMerger [no-change]: *d*r*ēa*m
 OECjCleanup [no-change]: *d*r*ēa*m
 OEXsMerge [no-change]: *d*r*ēa*m
+OEWsIoMerger [no-change]: *d*r*ēa*m
 
 ## Section 5: Orthography & surface
 
@@ -7978,6 +8036,7 @@ OELateUnstressedAgSuffix [no-change]: *d*r*e*n*ʧ
 OEPalatalFricativeMerger [no-change]: *d*r*e*n*ʧ
 OECjCleanup [no-change]: *d*r*e*n*ʧ
 OEXsMerge [no-change]: *d*r*e*n*ʧ
+OEWsIoMerger [no-change]: *d*r*e*n*ʧ
 
 ## Section 5: Orthography & surface
 
@@ -8113,6 +8172,7 @@ OELateUnstressedAgSuffix [no-change]: *d*r*í*n*k*a*n
 OEPalatalFricativeMerger [no-change]: *d*r*í*n*k*a*n
 OECjCleanup [no-change]: *d*r*í*n*k*a*n
 OEXsMerge [no-change]: *d*r*í*n*k*a*n
+OEWsIoMerger [no-change]: *d*r*í*n*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -8248,6 +8308,7 @@ OELateUnstressedAgSuffix [no-change]: *d*r*ḯ*β*a*n
 OEPalatalFricativeMerger [no-change]: *d*r*ḯ*β*a*n
 OECjCleanup [no-change]: *d*r*ḯ*β*a*n
 OEXsMerge [no-change]: *d*r*ḯ*β*a*n
+OEWsIoMerger [no-change]: *d*r*ḯ*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -8383,6 +8444,7 @@ OELateUnstressedAgSuffix [no-change]: *éo*r*θ*e
 OEPalatalFricativeMerger [no-change]: *éo*r*θ*e
 OECjCleanup [no-change]: *éo*r*θ*e
 OEXsMerge [no-change]: *éo*r*θ*e
+OEWsIoMerger [no-change]: *éo*r*θ*e
 
 ## Section 5: Orthography & surface
 
@@ -8518,6 +8580,7 @@ OELateUnstressedAgSuffix [no-change]: *é*t*a*n
 OEPalatalFricativeMerger [no-change]: *é*t*a*n
 OECjCleanup [no-change]: *é*t*a*n
 OEXsMerge [no-change]: *é*t*a*n
+OEWsIoMerger [no-change]: *é*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -8653,6 +8716,7 @@ OELateUnstressedAgSuffix [no-change]: *ǣ*l
 OEPalatalFricativeMerger [no-change]: *ǣ*l
 OECjCleanup [no-change]: *ǣ*l
 OEXsMerge [no-change]: *ǣ*l
+OEWsIoMerger [no-change]: *ǣ*l
 
 ## Section 5: Orthography & surface
 
@@ -8788,6 +8852,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ea*l*l*a*n
 OEPalatalFricativeMerger [no-change]: *f*ea*l*l*a*n
 OECjCleanup [no-change]: *f*ea*l*l*a*n
 OEXsMerge [no-change]: *f*ea*l*l*a*n
+OEWsIoMerger [no-change]: *f*ea*l*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -8923,6 +8988,7 @@ OELateUnstressedAgSuffix [no-change]: *f*a*r*a*n
 OEPalatalFricativeMerger [no-change]: *f*a*r*a*n
 OECjCleanup [no-change]: *f*a*r*a*n
 OEXsMerge [no-change]: *f*a*r*a*n
+OEWsIoMerger [no-change]: *f*a*r*a*n
 
 ## Section 5: Orthography & surface
 
@@ -9058,6 +9124,7 @@ OELateUnstressedAgSuffix [no-change]: *f*e*s*t*a*n
 OEPalatalFricativeMerger [no-change]: *f*e*s*t*a*n
 OECjCleanup [no-change]: *f*e*s*t*a*n
 OEXsMerge [no-change]: *f*e*s*t*a*n
+OEWsIoMerger [no-change]: *f*e*s*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -9193,6 +9260,7 @@ OELateUnstressedAgSuffix [no-change]: *f*æ*d*e*r
 OEPalatalFricativeMerger [no-change]: *f*æ*d*e*r
 OECjCleanup [no-change]: *f*æ*d*e*r
 OEXsMerge [no-change]: *f*æ*d*e*r
+OEWsIoMerger [no-change]: *f*æ*d*e*r
 
 ## Section 5: Orthography & surface
 
@@ -9328,6 +9396,7 @@ OELateUnstressedAgSuffix [no-change]: *f*éo*x
 OEPalatalFricativeMerger [no-change]: *f*éo*x
 OECjCleanup [no-change]: *f*éo*x
 OEXsMerge [no-change]: *f*éo*x
+OEWsIoMerger [no-change]: *f*éo*x
 
 ## Section 5: Orthography & surface
 
@@ -9463,6 +9532,7 @@ OELateUnstressedAgSuffix [no-change]: *f*é*l*l
 OEPalatalFricativeMerger [no-change]: *f*é*l*l
 OECjCleanup [no-change]: *f*é*l*l
 OEXsMerge [no-change]: *f*é*l*l
+OEWsIoMerger [no-change]: *f*é*l*l
 
 ## Section 5: Orthography & surface
 
@@ -9598,6 +9668,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ea*r*n
 OEPalatalFricativeMerger [no-change]: *f*ea*r*n
 OECjCleanup [no-change]: *f*ea*r*n
 OEXsMerge [no-change]: *f*ea*r*n
+OEWsIoMerger [no-change]: *f*ea*r*n
 
 ## Section 5: Orthography & surface
 
@@ -9733,6 +9804,7 @@ OELateUnstressedAgSuffix [no-change]: *f*é*l*d
 OEPalatalFricativeMerger [no-change]: *f*é*l*d
 OECjCleanup [no-change]: *f*é*l*d
 OEXsMerge [no-change]: *f*é*l*d
+OEWsIoMerger [no-change]: *f*é*l*d
 
 ## Section 5: Orthography & surface
 
@@ -9868,6 +9940,7 @@ OELateUnstressedAgSuffix [no-change]: *f*éo*x*t*a*n
 OEPalatalFricativeMerger [no-change]: *f*éo*x*t*a*n
 OECjCleanup [no-change]: *f*éo*x*t*a*n
 OEXsMerge [no-change]: *f*éo*x*t*a*n
+OEWsIoMerger [no-change]: *f*éo*x*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -10003,6 +10076,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ú*n*d*n*e
 OEPalatalFricativeMerger [no-change]: *f*ú*n*d*n*e
 OECjCleanup [no-change]: *f*ú*n*d*n*e
 OEXsMerge [no-change]: *f*ú*n*d*n*e
+OEWsIoMerger [no-change]: *f*ú*n*d*n*e
 
 ## Section 5: Orthography & surface
 
@@ -10138,6 +10212,7 @@ OELateUnstressedAgSuffix [no-change]: *f*í*n*g*e*r
 OEPalatalFricativeMerger [no-change]: *f*í*n*g*e*r
 OECjCleanup [no-change]: *f*í*n*g*e*r
 OEXsMerge [no-change]: *f*í*n*g*e*r
+OEWsIoMerger [no-change]: *f*í*n*g*e*r
 
 ## Section 5: Orthography & surface
 
@@ -10273,6 +10348,7 @@ OELateUnstressedAgSuffix [no-change]: *f*í*ʃ
 OEPalatalFricativeMerger [no-change]: *f*í*ʃ
 OECjCleanup [no-change]: *f*í*ʃ
 OEXsMerge [no-change]: *f*í*ʃ
+OEWsIoMerger [no-change]: *f*í*ʃ
 
 ## Section 5: Orthography & surface
 
@@ -10408,6 +10484,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ȳ*s*t
 OEPalatalFricativeMerger [no-change]: *f*ȳ*s*t
 OECjCleanup [no-change]: *f*ȳ*s*t
 OEXsMerge [no-change]: *f*ȳ*s*t
+OEWsIoMerger [no-change]: *f*ȳ*s*t
 
 ## Section 5: Orthography & surface
 
@@ -10543,6 +10620,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*a*s*k*a*n
 OEPalatalFricativeMerger [no-change]: *f*l*a*s*k*a*n
 OECjCleanup [no-change]: *f*l*a*s*k*a*n
 OEXsMerge [no-change]: *f*l*a*s*k*a*n
+OEWsIoMerger [no-change]: *f*l*a*s*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -10678,6 +10756,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ea*x*s
 OEPalatalFricativeMerger [no-change]: *f*l*ea*x*s
 OECjCleanup [no-change]: *f*l*ea*x*s
 OEXsMerge: *f*l*eaXS
+OEWsIoMerger [no-change]: *f*l*eaXS
 
 ## Section 5: Orthography & surface
 
@@ -10813,6 +10892,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ēa*x
 OEPalatalFricativeMerger [no-change]: *f*l*ēa*x
 OECjCleanup [no-change]: *f*l*ēa*x
 OEXsMerge [no-change]: *f*l*ēa*x
+OEWsIoMerger [no-change]: *f*l*ēa*x
 
 ## Section 5: Orthography & surface
 
@@ -10948,6 +11028,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ēo*n
 OEPalatalFricativeMerger [no-change]: *f*l*ēo*n
 OECjCleanup [no-change]: *f*l*ēo*n
 OEXsMerge [no-change]: *f*l*ēo*n
+OEWsIoMerger [no-change]: *f*l*ēo*n
 
 ## Section 5: Orthography & surface
 
@@ -11083,6 +11164,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ǣ*ʃ
 OEPalatalFricativeMerger [no-change]: *f*l*ǣ*ʃ
 OECjCleanup [no-change]: *f*l*ǣ*ʃ
 OEXsMerge [no-change]: *f*l*ǣ*ʃ
+OEWsIoMerger [no-change]: *f*l*ǣ*ʃ
 
 ## Section 5: Orthography & surface
 
@@ -11218,6 +11300,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ō*d
 OEPalatalFricativeMerger [no-change]: *f*l*ō*d
 OECjCleanup [no-change]: *f*l*ō*d
 OEXsMerge [no-change]: *f*l*ō*d
+OEWsIoMerger [no-change]: *f*l*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -11353,6 +11436,7 @@ OELateUnstressedAgSuffix [no-change]: *f*l*ēo*g*a*n
 OEPalatalFricativeMerger [no-change]: *f*l*ēo*g*a*n
 OECjCleanup [no-change]: *f*l*ēo*g*a*n
 OEXsMerge [no-change]: *f*l*ēo*g*a*n
+OEWsIoMerger [no-change]: *f*l*ēo*g*a*n
 
 ## Section 5: Orthography & surface
 
@@ -11488,6 +11572,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ó*l*a
 OEPalatalFricativeMerger [no-change]: *f*ó*l*a
 OECjCleanup [no-change]: *f*ó*l*a
 OEXsMerge [no-change]: *f*ó*l*a
+OEWsIoMerger [no-change]: *f*ó*l*a
 
 ## Section 5: Orthography & surface
 
@@ -11623,6 +11708,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ō*d*o*r
 OEPalatalFricativeMerger [no-change]: *f*ō*d*o*r
 OECjCleanup [no-change]: *f*ō*d*o*r
 OEXsMerge [no-change]: *f*ō*d*o*r
+OEWsIoMerger [no-change]: *f*ō*d*o*r
 
 ## Section 5: Orthography & surface
 
@@ -11758,6 +11844,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ea*l*d*a*n
 OEPalatalFricativeMerger [no-change]: *f*ea*l*d*a*n
 OECjCleanup [no-change]: *f*ea*l*d*a*n
 OEXsMerge [no-change]: *f*ea*l*d*a*n
+OEWsIoMerger [no-change]: *f*ea*l*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -11893,6 +11980,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ó*l*k
 OEPalatalFricativeMerger [no-change]: *f*ó*l*k
 OECjCleanup [no-change]: *f*ó*l*k
 OEXsMerge [no-change]: *f*ó*l*k
+OEWsIoMerger [no-change]: *f*ó*l*k
 
 ## Section 5: Orthography & surface
 
@@ -12028,6 +12116,7 @@ OELateUnstressedAgSuffix [no-change]: *f*y*l*ʝ*a*n
 OEPalatalFricativeMerger: *f*y*l*j*a*n
 OECjCleanup [no-change]: *f*y*l*j*a*n
 OEXsMerge [no-change]: *f*y*l*j*a*n
+OEWsIoMerger [no-change]: *f*y*l*j*a*n
 
 ## Section 5: Orthography & surface
 
@@ -12163,6 +12252,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ēo*s*a*n
 OEPalatalFricativeMerger [no-change]: *l*ēo*s*a*n
 OECjCleanup [no-change]: *l*ēo*s*a*n
 OEXsMerge [no-change]: *l*ēo*s*a*n
+OEWsIoMerger [no-change]: *l*ēo*s*a*n
 
 ## Section 5: Orthography & surface
 
@@ -12298,6 +12388,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ēo*w*e*r
 OEPalatalFricativeMerger [no-change]: *f*ēo*w*e*r
 OECjCleanup [no-change]: *f*ēo*w*e*r
 OEXsMerge [no-change]: *f*ēo*w*e*r
+OEWsIoMerger [no-change]: *f*ēo*w*e*r
 
 ## Section 5: Orthography & surface
 
@@ -12433,6 +12524,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ó*x*s
 OEPalatalFricativeMerger [no-change]: *f*ó*x*s
 OECjCleanup [no-change]: *f*ó*x*s
 OEXsMerge: *f*óXS
+OEWsIoMerger [no-change]: *f*óXS
 
 ## Section 5: Orthography & surface
 
@@ -12568,6 +12660,7 @@ OELateUnstressedAgSuffix [no-change]: *f*r*ēo*s*a*n
 OEPalatalFricativeMerger [no-change]: *f*r*ēo*s*a*n
 OECjCleanup [no-change]: *f*r*ēo*s*a*n
 OEXsMerge [no-change]: *f*r*ēo*s*a*n
+OEWsIoMerger [no-change]: *f*r*ēo*s*a*n
 
 ## Section 5: Orthography & surface
 
@@ -12703,6 +12796,7 @@ OELateUnstressedAgSuffix [no-change]: *f*r*ēo*n*d
 OEPalatalFricativeMerger [no-change]: *f*r*ēo*n*d
 OECjCleanup [no-change]: *f*r*ēo*n*d
 OEXsMerge [no-change]: *f*r*ēo*n*d
+OEWsIoMerger [no-change]: *f*r*ēo*n*d
 
 ## Section 5: Orthography & surface
 
@@ -12838,6 +12932,7 @@ OELateUnstressedAgSuffix [no-change]: *f*y*r*x*t*e
 OEPalatalFricativeMerger [no-change]: *f*y*r*x*t*e
 OECjCleanup [no-change]: *f*y*r*x*t*e
 OEXsMerge [no-change]: *f*y*r*x*t*e
+OEWsIoMerger [no-change]: *f*y*r*x*t*e
 
 ## Section 5: Orthography & surface
 
@@ -12973,6 +13068,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ó*r*s*t
 OEPalatalFricativeMerger [no-change]: *f*ó*r*s*t
 OECjCleanup [no-change]: *f*ó*r*s*t
 OEXsMerge [no-change]: *f*ó*r*s*t
+OEWsIoMerger [no-change]: *f*ó*r*s*t
 
 ## Section 5: Orthography & surface
 
@@ -13108,6 +13204,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ú*r*x
 OEPalatalFricativeMerger [no-change]: *f*ú*r*x
 OECjCleanup [no-change]: *f*ú*r*x
 OEXsMerge [no-change]: *f*ú*r*x
+OEWsIoMerger [no-change]: *f*ú*r*x
 
 ## Section 5: Orthography & surface
 
@@ -13243,6 +13340,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*ea*l*l*a
 OEPalatalFricativeMerger: *j*ea*l*l*a
 OECjCleanup [no-change]: *j*ea*l*l*a
 OEXsMerge [no-change]: *j*ea*l*l*a
+OEWsIoMerger [no-change]: *j*ea*l*l*a
 
 ## Section 5: Orthography & surface
 
@@ -13378,6 +13476,7 @@ OELateUnstressedAgSuffix [no-change]: *g*á*n*g
 OEPalatalFricativeMerger [no-change]: *g*á*n*g
 OECjCleanup [no-change]: *g*á*n*g
 OEXsMerge [no-change]: *g*á*n*g
+OEWsIoMerger [no-change]: *g*á*n*g
 
 ## Section 5: Orthography & surface
 
@@ -13513,6 +13612,7 @@ OELateUnstressedAgSuffix [no-change]: *g*ā*s*t
 OEPalatalFricativeMerger [no-change]: *g*ā*s*t
 OECjCleanup [no-change]: *g*ā*s*t
 OEXsMerge [no-change]: *g*ā*s*t
+OEWsIoMerger [no-change]: *g*ā*s*t
 
 ## Section 5: Orthography & surface
 
@@ -13648,6 +13748,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*í*f*t
 OEPalatalFricativeMerger: *j*í*f*t
 OECjCleanup [no-change]: *j*í*f*t
 OEXsMerge [no-change]: *j*í*f*t
+OEWsIoMerger [no-change]: *j*í*f*t
 
 ## Section 5: Orthography & surface
 
@@ -13783,6 +13884,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*íe*β*a*n
 OEPalatalFricativeMerger: *j*íe*β*a*n
 OECjCleanup [no-change]: *j*íe*β*a*n
 OEXsMerge [no-change]: *j*íe*β*a*n
+OEWsIoMerger [no-change]: *j*íe*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -13918,6 +14020,7 @@ OELateUnstressedAgSuffix [no-change]: *g*ó*d
 OEPalatalFricativeMerger [no-change]: *g*ó*d
 OECjCleanup [no-change]: *g*ó*d
 OEXsMerge [no-change]: *g*ó*d
+OEWsIoMerger [no-change]: *g*ó*d
 
 ## Section 5: Orthography & surface
 
@@ -14053,6 +14156,7 @@ OELateUnstressedAgSuffix [no-change]: *g*ó*l*d
 OEPalatalFricativeMerger [no-change]: *g*ó*l*d
 OECjCleanup [no-change]: *g*ó*l*d
 OEXsMerge [no-change]: *g*ó*l*d
+OEWsIoMerger [no-change]: *g*ó*l*d
 
 ## Section 5: Orthography & surface
 
@@ -14188,6 +14292,7 @@ OELateUnstressedAgSuffix [no-change]: *g*ō*s
 OEPalatalFricativeMerger [no-change]: *g*ō*s
 OECjCleanup [no-change]: *g*ō*s
 OEXsMerge [no-change]: *g*ō*s
+OEWsIoMerger [no-change]: *g*ō*s
 
 ## Section 5: Orthography & surface
 
@@ -14323,6 +14428,7 @@ OELateUnstressedAgSuffix [no-change]: *g*r*æ*s
 OEPalatalFricativeMerger [no-change]: *g*r*æ*s
 OECjCleanup [no-change]: *g*r*æ*s
 OEXsMerge [no-change]: *g*r*æ*s
+OEWsIoMerger [no-change]: *g*r*æ*s
 
 ## Section 5: Orthography & surface
 
@@ -14458,6 +14564,7 @@ OELateUnstressedAgSuffix [no-change]: *g*r*a*β*a*n
 OEPalatalFricativeMerger [no-change]: *g*r*a*β*a*n
 OECjCleanup [no-change]: *g*r*a*β*a*n
 OEXsMerge [no-change]: *g*r*a*β*a*n
+OEWsIoMerger [no-change]: *g*r*a*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -14593,6 +14700,7 @@ OELateUnstressedAgSuffix [no-change]: *g*r*ḯ*p*a*n
 OEPalatalFricativeMerger [no-change]: *g*r*ḯ*p*a*n
 OECjCleanup [no-change]: *g*r*ḯ*p*a*n
 OEXsMerge [no-change]: *g*r*ḯ*p*a*n
+OEWsIoMerger [no-change]: *g*r*ḯ*p*a*n
 
 ## Section 5: Orthography & surface
 
@@ -14728,6 +14836,7 @@ OELateUnstressedAgSuffix [no-change]: *g*r*ú*n*d
 OEPalatalFricativeMerger [no-change]: *g*r*ú*n*d
 OECjCleanup [no-change]: *g*r*ú*n*d
 OEXsMerge [no-change]: *g*r*ú*n*d
+OEWsIoMerger [no-change]: *g*r*ú*n*d
 
 ## Section 5: Orthography & surface
 
@@ -14863,6 +14972,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*ie*s*t
 OEPalatalFricativeMerger: *j*ie*s*t
 OECjCleanup [no-change]: *j*ie*s*t
 OEXsMerge [no-change]: *j*ie*s*t
+OEWsIoMerger [no-change]: *j*ie*s*t
 
 ## Section 5: Orthography & surface
 
@@ -14998,6 +15108,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*æ*ʝ*l
 OEPalatalFricativeMerger: *ç*æ*j*l
 OECjCleanup [no-change]: *ç*æ*j*l
 OEXsMerge [no-change]: *ç*æ*j*l
+OEWsIoMerger [no-change]: *ç*æ*j*l
 
 ## Section 5: Orthography & surface
 
@@ -15133,6 +15244,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ǣ*r
 OEPalatalFricativeMerger [no-change]: *ç*ǣ*r
 OECjCleanup [no-change]: *ç*ǣ*r
 OEXsMerge [no-change]: *ç*ǣ*r
+OEWsIoMerger [no-change]: *ç*ǣ*r
 
 ## Section 5: Orthography & surface
 
@@ -15268,6 +15380,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ea*l*l
 OEPalatalFricativeMerger [no-change]: *ç*ea*l*l
 OECjCleanup [no-change]: *ç*ea*l*l
 OEXsMerge [no-change]: *ç*ea*l*l
+OEWsIoMerger [no-change]: *ç*ea*l*l
 
 ## Section 5: Orthography & surface
 
@@ -15403,6 +15516,7 @@ OELateUnstressedAgSuffix [no-change]: *x*á*m*e*r
 OEPalatalFricativeMerger [no-change]: *x*á*m*e*r
 OECjCleanup [no-change]: *x*á*m*e*r
 OEXsMerge [no-change]: *x*á*m*e*r
+OEWsIoMerger [no-change]: *x*á*m*e*r
 
 ## Section 5: Orthography & surface
 
@@ -15538,6 +15652,7 @@ OELateUnstressedAgSuffix [no-change]: *x*á*n*d
 OEPalatalFricativeMerger [no-change]: *x*á*n*d
 OECjCleanup [no-change]: *x*á*n*d
 OEXsMerge [no-change]: *x*á*n*d
+OEWsIoMerger [no-change]: *x*á*n*d
 
 ## Section 5: Orthography & surface
 
@@ -15673,6 +15788,7 @@ OELateUnstressedAgSuffix [no-change]: *x*á*n*d*l*i*a*n
 OEPalatalFricativeMerger [no-change]: *x*á*n*d*l*i*a*n
 OECjCleanup [no-change]: *x*á*n*d*l*i*a*n
 OEXsMerge [no-change]: *x*á*n*d*l*i*a*n
+OEWsIoMerger [no-change]: *x*á*n*d*l*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -15808,6 +15924,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ea*r*m
 OEPalatalFricativeMerger [no-change]: *ç*ea*r*m
 OECjCleanup [no-change]: *ç*ea*r*m
 OEXsMerge [no-change]: *ç*ea*r*m
+OEWsIoMerger [no-change]: *ç*ea*r*m
 
 ## Section 5: Orthography & surface
 
@@ -15943,6 +16060,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ie*r*β*e*s*t
 OEPalatalFricativeMerger [no-change]: *ç*ie*r*β*e*s*t
 OECjCleanup [no-change]: *ç*ie*r*β*e*s*t
 OEXsMerge [no-change]: *ç*ie*r*β*e*s*t
+OEWsIoMerger [no-change]: *ç*ie*r*β*e*s*t
 
 ## Section 5: Orthography & surface
 
@@ -16078,6 +16196,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*æ*β*e*θ
 OEPalatalFricativeMerger [no-change]: *ç*æ*β*e*θ
 OECjCleanup [no-change]: *ç*æ*β*e*θ
 OEXsMerge [no-change]: *ç*æ*β*e*θ
+OEWsIoMerger [no-change]: *ç*æ*β*e*θ
 
 ## Section 5: Orthography & surface
 
@@ -16213,6 +16332,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*a*g*a
 OEPalatalFricativeMerger [no-change]: *ç*a*g*a
 OECjCleanup [no-change]: *ç*a*g*a
 OEXsMerge [no-change]: *ç*a*g*a
+OEWsIoMerger [no-change]: *ç*a*g*a
 
 ## Section 5: Orthography & surface
 
@@ -16348,6 +16468,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*a*β*o*k
 OEPalatalFricativeMerger [no-change]: *ç*a*β*o*k
 OECjCleanup [no-change]: *ç*a*β*o*k
 OEXsMerge [no-change]: *ç*a*β*o*k
+OEWsIoMerger [no-change]: *ç*a*β*o*k
 
 ## Section 5: Orthography & surface
 
@@ -16483,6 +16604,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*īe*j
 OEPalatalFricativeMerger [no-change]: *ç*īe*j
 OECjCleanup [no-change]: *ç*īe*j
 OEXsMerge [no-change]: *ç*īe*j
+OEWsIoMerger [no-change]: *ç*īe*j
 
 ## Section 5: Orthography & surface
 
@@ -16618,6 +16740,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*æ*s*l
 OEPalatalFricativeMerger [no-change]: *ç*æ*s*l
 OECjCleanup [no-change]: *ç*æ*s*l
 OEXsMerge [no-change]: *ç*æ*s*l
+OEWsIoMerger [no-change]: *ç*æ*s*l
 
 ## Section 5: Orthography & surface
 
@@ -16753,6 +16876,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ēa*β*o*d
 OEPalatalFricativeMerger [no-change]: *ç*ēa*β*o*d
 OECjCleanup [no-change]: *ç*ēa*β*o*d
 OEXsMerge [no-change]: *ç*ēa*β*o*d
+OEWsIoMerger [no-change]: *ç*ēa*β*o*d
 
 ## Section 5: Orthography & surface
 
@@ -16888,6 +17012,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ǣ*l*a*n
 OEPalatalFricativeMerger [no-change]: *x*ǣ*l*a*n
 OECjCleanup [no-change]: *x*ǣ*l*a*n
 OEXsMerge [no-change]: *x*ǣ*l*a*n
+OEWsIoMerger [no-change]: *x*ǣ*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -17023,6 +17148,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*éo*r*t*e
 OEPalatalFricativeMerger [no-change]: *ç*éo*r*t*e
 OECjCleanup [no-change]: *ç*éo*r*t*e
 OEXsMerge [no-change]: *ç*éo*r*t*e
+OEWsIoMerger [no-change]: *ç*éo*r*t*e
 
 ## Section 5: Orthography & surface
 
@@ -17158,6 +17284,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*éo*r*θ
 OEPalatalFricativeMerger [no-change]: *ç*éo*r*θ
 OECjCleanup [no-change]: *ç*éo*r*θ
 OEXsMerge [no-change]: *ç*éo*r*θ
+OEWsIoMerger [no-change]: *ç*éo*r*θ
 
 ## Section 5: Orthography & surface
 
@@ -17293,6 +17420,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ǣ*θ
 OEPalatalFricativeMerger [no-change]: *x*ǣ*θ
 OECjCleanup [no-change]: *x*ǣ*θ
 OEXsMerge [no-change]: *x*ǣ*θ
+OEWsIoMerger [no-change]: *x*ǣ*θ
 
 ## Section 5: Orthography & surface
 
@@ -17428,6 +17556,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*éo*β*o*n
 OEPalatalFricativeMerger [no-change]: *ç*éo*β*o*n
 OECjCleanup [no-change]: *ç*éo*β*o*n
 OEXsMerge [no-change]: *ç*éo*β*o*n
+OEWsIoMerger [no-change]: *ç*éo*β*o*n
 
 ## Section 5: Orthography & surface
 
@@ -17563,6 +17692,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*e*ʤ*ʤ
 OEPalatalFricativeMerger [no-change]: *ç*e*ʤ*ʤ
 OECjCleanup [no-change]: *ç*e*ʤ*ʤ
 OEXsMerge [no-change]: *ç*e*ʤ*ʤ
+OEWsIoMerger [no-change]: *ç*e*ʤ*ʤ
 
 ## Section 5: Orthography & surface
 
@@ -17698,6 +17828,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*é*l*m
 OEPalatalFricativeMerger [no-change]: *ç*é*l*m
 OECjCleanup [no-change]: *ç*é*l*m
 OEXsMerge [no-change]: *ç*é*l*m
+OEWsIoMerger [no-change]: *ç*é*l*m
 
 ## Section 5: Orthography & surface
 
@@ -17833,6 +17964,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*é*l*p*a*n
 OEPalatalFricativeMerger [no-change]: *ç*é*l*p*a*n
 OECjCleanup [no-change]: *ç*é*l*p*a*n
 OEXsMerge [no-change]: *ç*é*l*p*a*n
+OEWsIoMerger [no-change]: *ç*é*l*p*a*n
 
 ## Section 5: Orthography & surface
 
@@ -17968,6 +18100,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*é*l*p
 OEPalatalFricativeMerger [no-change]: *ç*é*l*p
 OECjCleanup [no-change]: *ç*é*l*p
 OEXsMerge [no-change]: *ç*é*l*p
+OEWsIoMerger [no-change]: *ç*é*l*p
 
 ## Section 5: Orthography & surface
 
@@ -18103,6 +18236,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*éo*r*d
 OEPalatalFricativeMerger [no-change]: *ç*éo*r*d
 OECjCleanup [no-change]: *ç*éo*r*d
 OEXsMerge [no-change]: *ç*éo*r*d
+OEWsIoMerger [no-change]: *ç*éo*r*d
 
 ## Section 5: Orthography & surface
 
@@ -18238,6 +18372,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ēa*w*a*n
 OEPalatalFricativeMerger [no-change]: *ç*ēa*w*a*n
 OECjCleanup [no-change]: *ç*ēa*w*a*n
 OEXsMerge [no-change]: *ç*ēa*w*a*n
+OEWsIoMerger [no-change]: *ç*ēa*w*a*n
 
 ## Section 5: Orthography & surface
 
@@ -18373,6 +18508,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*i*n*d
 OEPalatalFricativeMerger [no-change]: *ç*i*n*d
 OECjCleanup [no-change]: *ç*i*n*d
 OEXsMerge [no-change]: *ç*i*n*d
+OEWsIoMerger [no-change]: *ç*i*n*d
 
 ## Section 5: Orthography & surface
 
@@ -18508,6 +18644,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ó*r*d
 OEPalatalFricativeMerger [no-change]: *x*ó*r*d
 OECjCleanup [no-change]: *x*ó*r*d
 OEXsMerge [no-change]: *x*ó*r*d
+OEWsIoMerger [no-change]: *x*ó*r*d
 
 ## Section 5: Orthography & surface
 
@@ -18643,6 +18780,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*ea*l*d*a*n
 OEPalatalFricativeMerger [no-change]: *ç*ea*l*d*a*n
 OECjCleanup [no-change]: *ç*ea*l*d*a*n
 OEXsMerge [no-change]: *ç*ea*l*d*a*n
+OEWsIoMerger [no-change]: *ç*ea*l*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -18778,6 +18916,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ā*m
 OEPalatalFricativeMerger [no-change]: *x*ā*m
 OECjCleanup [no-change]: *x*ā*m
 OEXsMerge [no-change]: *x*ā*m
+OEWsIoMerger [no-change]: *x*ā*m
 
 ## Section 5: Orthography & surface
 
@@ -18913,6 +19052,7 @@ OELateUnstressedAgSuffix: *x*ú*n*i*ʝ
 OEPalatalFricativeMerger: *x*ú*n*i*j
 OECjCleanup [no-change]: *x*ú*n*i*j
 OEXsMerge [no-change]: *x*ú*n*i*j
+OEWsIoMerger [no-change]: *x*ú*n*i*j
 
 ## Section 5: Orthography & surface
 
@@ -19048,6 +19188,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ō*d
 OEPalatalFricativeMerger [no-change]: *x*ō*d
 OECjCleanup [no-change]: *x*ō*d
 OEXsMerge [no-change]: *x*ō*d
+OEWsIoMerger [no-change]: *x*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -19183,6 +19324,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ō*f
 OEPalatalFricativeMerger [no-change]: *x*ō*f
 OECjCleanup [no-change]: *x*ō*f
 OEXsMerge [no-change]: *x*ō*f
+OEWsIoMerger [no-change]: *x*ō*f
 
 ## Section 5: Orthography & surface
 
@@ -19318,6 +19460,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ó*r*n
 OEPalatalFricativeMerger [no-change]: *x*ó*r*n
 OECjCleanup [no-change]: *x*ó*r*n
 OEXsMerge [no-change]: *x*ó*r*n
+OEWsIoMerger [no-change]: *x*ó*r*n
 
 ## Section 5: Orthography & surface
 
@@ -19453,6 +19596,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ú*n*d
 OEPalatalFricativeMerger [no-change]: *x*ú*n*d
 OECjCleanup [no-change]: *x*ú*n*d
 OEXsMerge [no-change]: *x*ú*n*d
+OEWsIoMerger [no-change]: *x*ú*n*d
 
 ## Section 5: Orthography & surface
 
@@ -19588,6 +19732,7 @@ OELateUnstressedAgSuffix [no-change]: *k*n*é*d*a*n
 OEPalatalFricativeMerger [no-change]: *k*n*é*d*a*n
 OECjCleanup [no-change]: *k*n*é*d*a*n
 OEXsMerge [no-change]: *k*n*é*d*a*n
+OEWsIoMerger [no-change]: *k*n*é*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -19723,6 +19868,7 @@ OELateUnstressedAgSuffix [no-change]: *k*n*éo*w*e
 OEPalatalFricativeMerger [no-change]: *k*n*éo*w*e
 OECjCleanup [no-change]: *k*n*éo*w*e
 OEXsMerge [no-change]: *k*n*éo*w*e
+OEWsIoMerger [no-change]: *k*n*éo*w*e
 
 ## Section 5: Orthography & surface
 
@@ -19858,6 +20004,7 @@ OELateUnstressedAgSuffix [no-change]: *k*n*i*x*t
 OEPalatalFricativeMerger [no-change]: *k*n*i*x*t
 OECjCleanup [no-change]: *k*n*i*x*t
 OEXsMerge [no-change]: *k*n*i*x*t
+OEWsIoMerger [no-change]: *k*n*i*x*t
 
 ## Section 5: Orthography & surface
 
@@ -19993,6 +20140,7 @@ OELateUnstressedAgSuffix [no-change]: *k*n*ó*b*b*a
 OEPalatalFricativeMerger [no-change]: *k*n*ó*b*b*a
 OECjCleanup [no-change]: *k*n*ó*b*b*a
 OEXsMerge [no-change]: *k*n*ó*b*b*a
+OEWsIoMerger [no-change]: *k*n*ó*b*b*a
 
 ## Section 5: Orthography & surface
 
@@ -20128,6 +20276,7 @@ OELateUnstressedAgSuffix [no-change]: *x*l*a*d*a*n
 OEPalatalFricativeMerger [no-change]: *x*l*a*d*a*n
 OECjCleanup [no-change]: *x*l*a*d*a*n
 OEXsMerge [no-change]: *x*l*a*d*a*n
+OEWsIoMerger [no-change]: *x*l*a*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -20263,6 +20412,7 @@ OELateUnstressedAgSuffix [no-change]: *l*á*n*d
 OEPalatalFricativeMerger [no-change]: *l*á*n*d
 OECjCleanup [no-change]: *l*á*n*d
 OEXsMerge [no-change]: *l*á*n*d
+OEWsIoMerger [no-change]: *l*á*n*d
 
 ## Section 5: Orthography & surface
 
@@ -20398,6 +20548,7 @@ OELateUnstressedAgSuffix [no-change]: *l*a*p*p*a
 OEPalatalFricativeMerger [no-change]: *l*a*p*p*a
 OECjCleanup [no-change]: *l*a*p*p*a
 OEXsMerge [no-change]: *l*a*p*p*a
+OEWsIoMerger [no-change]: *l*a*p*p*a
 
 ## Section 5: Orthography & surface
 
@@ -20533,6 +20684,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ǣ*s*t*a*n
 OEPalatalFricativeMerger [no-change]: *l*ǣ*s*t*a*n
 OECjCleanup [no-change]: *l*ǣ*s*t*a*n
 OEXsMerge [no-change]: *l*ǣ*s*t*a*n
+OEWsIoMerger [no-change]: *l*ǣ*s*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -20668,6 +20820,7 @@ OELateUnstressedAgSuffix [no-change]: *x*l*ie*x*ç*a*n
 OEPalatalFricativeMerger [no-change]: *x*l*ie*x*ç*a*n
 OECjCleanup [no-change]: *x*l*ie*x*ç*a*n
 OEXsMerge [no-change]: *x*l*ie*x*ç*a*n
+OEWsIoMerger [no-change]: *x*l*ie*x*ç*a*n
 
 ## Section 5: Orthography & surface
 
@@ -20803,6 +20956,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ǣ*d*a*n
 OEPalatalFricativeMerger [no-change]: *l*ǣ*d*a*n
 OECjCleanup [no-change]: *l*ǣ*d*a*n
 OEXsMerge [no-change]: *l*ǣ*d*a*n
+OEWsIoMerger [no-change]: *l*ǣ*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -20938,6 +21092,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ēa*β
 OEPalatalFricativeMerger [no-change]: *l*ēa*β
 OECjCleanup [no-change]: *l*ēa*β
 OEXsMerge [no-change]: *l*ēa*β
+OEWsIoMerger [no-change]: *l*ēa*β
 
 ## Section 5: Orthography & surface
 
@@ -21073,6 +21228,7 @@ OELateUnstressedAgSuffix [no-change]: *l*éo*r*n*i*a*n
 OEPalatalFricativeMerger [no-change]: *l*éo*r*n*i*a*n
 OECjCleanup [no-change]: *l*éo*r*n*i*a*n
 OEXsMerge [no-change]: *l*éo*r*n*i*a*n
+OEWsIoMerger [no-change]: *l*éo*r*n*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -21208,6 +21364,7 @@ OELateUnstressedAgSuffix [no-change]: *l*é*θ*e*r
 OEPalatalFricativeMerger [no-change]: *l*é*θ*e*r
 OECjCleanup [no-change]: *l*é*θ*e*r
 OEXsMerge [no-change]: *l*é*θ*e*r
+OEWsIoMerger [no-change]: *l*é*θ*e*r
 
 ## Section 5: Orthography & surface
 
@@ -21343,6 +21500,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ēa*k
 OEPalatalFricativeMerger [no-change]: *l*ēa*k
 OECjCleanup [no-change]: *l*ēa*k
 OEXsMerge [no-change]: *l*ēa*k
+OEWsIoMerger [no-change]: *l*ēa*k
 
 ## Section 5: Orthography & surface
 
@@ -21478,6 +21636,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ǣ*t*a*n
 OEPalatalFricativeMerger [no-change]: *l*ǣ*t*a*n
 OECjCleanup [no-change]: *l*ǣ*t*a*n
 OEXsMerge [no-change]: *l*ǣ*t*a*n
+OEWsIoMerger [no-change]: *l*ǣ*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -21613,6 +21772,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*k*k*i*a*n
 OEPalatalFricativeMerger [no-change]: *l*í*k*k*i*a*n
 OECjCleanup [no-change]: *l*í*k*k*i*a*n
 OEXsMerge [no-change]: *l*í*k*k*i*a*n
+OEWsIoMerger [no-change]: *l*í*k*k*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -21748,6 +21908,7 @@ OELateUnstressedAgSuffix [no-change]: *x*l*í*d
 OEPalatalFricativeMerger [no-change]: *x*l*í*d
 OECjCleanup [no-change]: *x*l*í*d
 OEXsMerge [no-change]: *x*l*í*d
+OEWsIoMerger [no-change]: *x*l*í*d
 
 ## Section 5: Orthography & surface
 
@@ -21883,6 +22044,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ḯ*β
 OEPalatalFricativeMerger [no-change]: *l*ḯ*β
 OECjCleanup [no-change]: *l*ḯ*β
 OEXsMerge [no-change]: *l*ḯ*β
+OEWsIoMerger [no-change]: *l*ḯ*β
 
 ## Section 5: Orthography & surface
 
@@ -22018,6 +22180,7 @@ OELateUnstressedAgSuffix [no-change]: *l*īe*x*t*a*n
 OEPalatalFricativeMerger [no-change]: *l*īe*x*t*a*n
 OECjCleanup [no-change]: *l*īe*x*t*a*n
 OEXsMerge [no-change]: *l*īe*x*t*a*n
+OEWsIoMerger [no-change]: *l*īe*x*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -22153,6 +22316,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ḯ*m
 OEPalatalFricativeMerger [no-change]: *l*ḯ*m
 OECjCleanup [no-change]: *l*ḯ*m
 OEXsMerge [no-change]: *l*ḯ*m
+OEWsIoMerger [no-change]: *l*ḯ*m
 
 ## Section 5: Orthography & surface
 
@@ -22288,6 +22452,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*n*d
 OEPalatalFricativeMerger [no-change]: *l*í*n*d
 OECjCleanup [no-change]: *l*í*n*d
 OEXsMerge [no-change]: *l*í*n*d
+OEWsIoMerger [no-change]: *l*í*n*d
 
 ## Section 5: Orthography & surface
 
@@ -22423,6 +22588,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ḯ*n*e
 OEPalatalFricativeMerger [no-change]: *l*ḯ*n*e
 OECjCleanup [no-change]: *l*ḯ*n*e
 OEXsMerge [no-change]: *l*ḯ*n*e
+OEWsIoMerger [no-change]: *l*ḯ*n*e
 
 ## Section 5: Orthography & surface
 
@@ -22558,6 +22724,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ḯ*s*t*e
 OEPalatalFricativeMerger [no-change]: *l*ḯ*s*t*e
 OECjCleanup [no-change]: *l*ḯ*s*t*e
 OEXsMerge [no-change]: *l*ḯ*s*t*e
+OEWsIoMerger [no-change]: *l*ḯ*s*t*e
 
 ## Section 5: Orthography & surface
 
@@ -22693,6 +22860,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*β*e*θ
 OEPalatalFricativeMerger [no-change]: *l*í*β*e*θ
 OECjCleanup [no-change]: *l*í*β*e*θ
 OEXsMerge [no-change]: *l*í*β*e*θ
+OEWsIoMerger [no-change]: *l*í*β*e*θ
 
 ## Section 5: Orthography & surface
 
@@ -22828,6 +22996,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*β*e*r
 OEPalatalFricativeMerger [no-change]: *l*í*β*e*r
 OECjCleanup [no-change]: *l*í*β*e*r
 OEXsMerge [no-change]: *l*í*β*e*r
+OEWsIoMerger [no-change]: *l*í*β*e*r
 
 ## Section 5: Orthography & surface
 
@@ -22963,6 +23132,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ā*m
 OEPalatalFricativeMerger [no-change]: *l*ā*m
 OECjCleanup [no-change]: *l*ā*m
 OEXsMerge [no-change]: *l*ā*m
+OEWsIoMerger [no-change]: *l*ā*m
 
 ## Section 5: Orthography & surface
 
@@ -23098,6 +23268,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ā*θ
 OEPalatalFricativeMerger [no-change]: *l*ā*θ
 OECjCleanup [no-change]: *l*ā*θ
 OEXsMerge [no-change]: *l*ā*θ
+OEWsIoMerger [no-change]: *l*ā*θ
 
 ## Section 5: Orthography & surface
 
@@ -23233,6 +23404,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ó*k
 OEPalatalFricativeMerger [no-change]: *l*ó*k
 OECjCleanup [no-change]: *l*ó*k
 OEXsMerge [no-change]: *l*ó*k
+OEWsIoMerger [no-change]: *l*ó*k
 
 ## Section 5: Orthography & surface
 
@@ -23368,6 +23540,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ó*k*k
 OEPalatalFricativeMerger [no-change]: *l*ó*k*k
 OECjCleanup [no-change]: *l*ó*k*k
 OEXsMerge [no-change]: *l*ó*k*k
+OEWsIoMerger [no-change]: *l*ó*k*k
 
 ## Section 5: Orthography & surface
 
@@ -23503,6 +23676,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ū*s
 OEPalatalFricativeMerger [no-change]: *l*ū*s
 OECjCleanup [no-change]: *l*ū*s
 OEXsMerge [no-change]: *l*ū*s
+OEWsIoMerger [no-change]: *l*ū*s
 
 ## Section 5: Orthography & surface
 
@@ -23638,6 +23812,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ú*n*g*e*n
 OEPalatalFricativeMerger [no-change]: *l*ú*n*g*e*n
 OECjCleanup [no-change]: *l*ú*n*g*e*n
 OEXsMerge [no-change]: *l*ú*n*g*e*n
+OEWsIoMerger [no-change]: *l*ú*n*g*e*n
 
 ## Section 5: Orthography & surface
 
@@ -23773,6 +23948,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ú*s*t
 OEPalatalFricativeMerger [no-change]: *l*ú*s*t
 OECjCleanup [no-change]: *l*ú*s*t
 OEXsMerge [no-change]: *l*ú*s*t
+OEWsIoMerger [no-change]: *l*ú*s*t
 
 ## Section 5: Orthography & surface
 
@@ -23908,6 +24084,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ēa*g
 OEPalatalFricativeMerger [no-change]: *l*ēa*g
 OECjCleanup [no-change]: *l*ēa*g
 OEXsMerge [no-change]: *l*ēa*g
+OEWsIoMerger [no-change]: *l*ēa*g
 
 ## Section 5: Orthography & surface
 
@@ -24043,6 +24220,7 @@ OELateUnstressedAgSuffix [no-change]: *m*a*k*i*a*n
 OEPalatalFricativeMerger [no-change]: *m*a*k*i*a*n
 OECjCleanup [no-change]: *m*a*k*i*a*n
 OEXsMerge [no-change]: *m*a*k*i*a*n
+OEWsIoMerger [no-change]: *m*a*k*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -24178,6 +24356,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ea*l*t
 OEPalatalFricativeMerger [no-change]: *m*ea*l*t
 OECjCleanup [no-change]: *m*ea*l*t
 OEXsMerge [no-change]: *m*ea*l*t
+OEWsIoMerger [no-change]: *m*ea*l*t
 
 ## Section 5: Orthography & surface
 
@@ -24313,6 +24492,7 @@ OELateUnstressedAgSuffix [no-change]: *m*á*n*n*e*s
 OEPalatalFricativeMerger [no-change]: *m*á*n*n*e*s
 OECjCleanup [no-change]: *m*á*n*n*e*s
 OEXsMerge [no-change]: *m*á*n*n*e*s
+OEWsIoMerger [no-change]: *m*á*n*n*e*s
 
 ## Section 5: Orthography & surface
 
@@ -24448,6 +24628,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ea*r*k
 OEPalatalFricativeMerger [no-change]: *m*ea*r*k
 OECjCleanup [no-change]: *m*ea*r*k
 OEXsMerge [no-change]: *m*ea*r*k
+OEWsIoMerger [no-change]: *m*ea*r*k
 
 ## Section 5: Orthography & surface
 
@@ -24583,6 +24764,7 @@ OELateUnstressedAgSuffix [no-change]: *m*æ*s*t
 OEPalatalFricativeMerger [no-change]: *m*æ*s*t
 OECjCleanup [no-change]: *m*æ*s*t
 OEXsMerge [no-change]: *m*æ*s*t
+OEWsIoMerger [no-change]: *m*æ*s*t
 
 ## Section 5: Orthography & surface
 
@@ -24718,6 +24900,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ǣ*l
 OEPalatalFricativeMerger [no-change]: *m*ǣ*l
 OECjCleanup [no-change]: *m*ǣ*l
 OEXsMerge [no-change]: *m*ǣ*l
+OEWsIoMerger [no-change]: *m*ǣ*l
 
 ## Section 5: Orthography & surface
 
@@ -24853,6 +25036,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ǣ*n*a*n
 OEPalatalFricativeMerger [no-change]: *m*ǣ*n*a*n
 OECjCleanup [no-change]: *m*ǣ*n*a*n
 OEXsMerge [no-change]: *m*ǣ*n*a*n
+OEWsIoMerger [no-change]: *m*ǣ*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -24988,6 +25172,7 @@ OELateUnstressedAgSuffix [no-change]: *m*éo*r*d*e
 OEPalatalFricativeMerger [no-change]: *m*éo*r*d*e
 OECjCleanup [no-change]: *m*éo*r*d*e
 OEXsMerge [no-change]: *m*éo*r*d*e
+OEWsIoMerger [no-change]: *m*éo*r*d*e
 
 ## Section 5: Orthography & surface
 
@@ -25123,6 +25308,7 @@ OELateUnstressedAgSuffix [no-change]: *m*i*x*t
 OEPalatalFricativeMerger [no-change]: *m*i*x*t
 OECjCleanup [no-change]: *m*i*x*t
 OEXsMerge [no-change]: *m*i*x*t
+OEWsIoMerger [no-change]: *m*i*x*t
 
 ## Section 5: Orthography & surface
 
@@ -25258,6 +25444,7 @@ OELateUnstressedAgSuffix [no-change]: *m*éo*l*o*k
 OEPalatalFricativeMerger [no-change]: *m*éo*l*o*k
 OECjCleanup [no-change]: *m*éo*l*o*k
 OEXsMerge [no-change]: *m*éo*l*o*k
+OEWsIoMerger [no-change]: *m*éo*l*o*k
 
 ## Section 5: Orthography & surface
 
@@ -25393,6 +25580,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ō*n*a*θ
 OEPalatalFricativeMerger [no-change]: *m*ō*n*a*θ
 OECjCleanup [no-change]: *m*ō*n*a*θ
 OEXsMerge [no-change]: *m*ō*n*a*θ
+OEWsIoMerger [no-change]: *m*ō*n*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -25528,6 +25716,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ō*d
 OEPalatalFricativeMerger [no-change]: *m*ō*d
 OECjCleanup [no-change]: *m*ō*d
 OEXsMerge [no-change]: *m*ō*d
+OEWsIoMerger [no-change]: *m*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -25663,6 +25852,7 @@ OELateUnstressedAgSuffix [no-change]: *m*ō*d*e*r
 OEPalatalFricativeMerger [no-change]: *m*ō*d*e*r
 OECjCleanup [no-change]: *m*ō*d*e*r
 OEXsMerge [no-change]: *m*ō*d*e*r
+OEWsIoMerger [no-change]: *m*ō*d*e*r
 
 ## Section 5: Orthography & surface
 
@@ -25798,6 +25988,7 @@ OELateUnstressedAgSuffix [no-change]: *n*æ*ʝ*l
 OEPalatalFricativeMerger: *n*æ*j*l
 OECjCleanup [no-change]: *n*æ*j*l
 OEXsMerge [no-change]: *n*æ*j*l
+OEWsIoMerger [no-change]: *n*æ*j*l
 
 ## Section 5: Orthography & surface
 
@@ -25933,6 +26124,7 @@ OELateUnstressedAgSuffix [no-change]: *n*á*m*a
 OEPalatalFricativeMerger [no-change]: *n*á*m*a
 OECjCleanup [no-change]: *n*á*m*a
 OEXsMerge [no-change]: *n*á*m*a
+OEWsIoMerger [no-change]: *n*á*m*a
 
 ## Section 5: Orthography & surface
 
@@ -26068,6 +26260,7 @@ OELateUnstressedAgSuffix [no-change]: *n*a*β*u
 OEPalatalFricativeMerger [no-change]: *n*a*β*u
 OECjCleanup [no-change]: *n*a*β*u
 OEXsMerge [no-change]: *n*a*β*u
+OEWsIoMerger [no-change]: *n*a*β*u
 
 ## Section 5: Orthography & surface
 
@@ -26203,6 +26396,7 @@ OELateUnstressedAgSuffix [no-change]: *n*a*β*o*l*a
 OEPalatalFricativeMerger [no-change]: *n*a*β*o*l*a
 OECjCleanup [no-change]: *n*a*β*o*l*a
 OEXsMerge [no-change]: *n*a*β*o*l*a
+OEWsIoMerger [no-change]: *n*a*β*o*l*a
 
 ## Section 5: Orthography & surface
 
@@ -26338,6 +26532,7 @@ OELateUnstressedAgSuffix [no-change]: *x*n*é*k*k*a
 OEPalatalFricativeMerger [no-change]: *x*n*é*k*k*a
 OECjCleanup [no-change]: *x*n*é*k*k*a
 OEXsMerge [no-change]: *x*n*é*k*k*a
+OEWsIoMerger [no-change]: *x*n*é*k*k*a
 
 ## Section 5: Orthography & surface
 
@@ -26473,6 +26668,7 @@ OELateUnstressedAgSuffix [no-change]: *n*īe*d
 OEPalatalFricativeMerger [no-change]: *n*īe*d
 OECjCleanup [no-change]: *n*īe*d
 OEXsMerge [no-change]: *n*īe*d
+OEWsIoMerger [no-change]: *n*īe*d
 
 ## Section 5: Orthography & surface
 
@@ -26608,6 +26804,7 @@ OELateUnstressedAgSuffix [no-change]: *n*ǣ*d*l
 OEPalatalFricativeMerger [no-change]: *n*ǣ*d*l
 OECjCleanup [no-change]: *n*ǣ*d*l
 OEXsMerge [no-change]: *n*ǣ*d*l
+OEWsIoMerger [no-change]: *n*ǣ*d*l
 
 ## Section 5: Orthography & surface
 
@@ -26743,6 +26940,7 @@ OELateUnstressedAgSuffix [no-change]: *n*é*s*t
 OEPalatalFricativeMerger [no-change]: *n*é*s*t
 OECjCleanup [no-change]: *n*é*s*t
 OEXsMerge [no-change]: *n*é*s*t
+OEWsIoMerger [no-change]: *n*é*s*t
 
 ## Section 5: Orthography & surface
 
@@ -26878,6 +27076,7 @@ OELateUnstressedAgSuffix [no-change]: *n*e*t*t*e
 OEPalatalFricativeMerger [no-change]: *n*e*t*t*e
 OECjCleanup [no-change]: *n*e*t*t*e
 OEXsMerge [no-change]: *n*e*t*t*e
+OEWsIoMerger [no-change]: *n*e*t*t*e
 
 ## Section 5: Orthography & surface
 
@@ -27013,6 +27212,7 @@ OELateUnstressedAgSuffix [no-change]: *n*e*t*l*e
 OEPalatalFricativeMerger [no-change]: *n*e*t*l*e
 OECjCleanup [no-change]: *n*e*t*l*e
 OEXsMerge [no-change]: *n*e*t*l*e
+OEWsIoMerger [no-change]: *n*e*t*l*e
 
 ## Section 5: Orthography & surface
 
@@ -27148,6 +27348,7 @@ OELateUnstressedAgSuffix [no-change]: *n*i*x*t
 OEPalatalFricativeMerger [no-change]: *n*i*x*t
 OECjCleanup [no-change]: *n*i*x*t
 OEXsMerge [no-change]: *n*i*x*t
+OEWsIoMerger [no-change]: *n*i*x*t
 
 ## Section 5: Orthography & surface
 
@@ -27283,6 +27484,7 @@ OELateUnstressedAgSuffix [no-change]: *m*æ*r*e
 OEPalatalFricativeMerger [no-change]: *m*æ*r*e
 OECjCleanup [no-change]: *m*æ*r*e
 OEXsMerge [no-change]: *m*æ*r*e
+OEWsIoMerger [no-change]: *m*æ*r*e
 
 ## Section 5: Orthography & surface
 
@@ -27418,6 +27620,7 @@ OELateUnstressedAgSuffix [no-change]: *n*í*g*o*n
 OEPalatalFricativeMerger [no-change]: *n*í*g*o*n
 OECjCleanup [no-change]: *n*í*g*o*n
 OEXsMerge [no-change]: *n*í*g*o*n
+OEWsIoMerger [no-change]: *n*í*g*o*n
 
 ## Section 5: Orthography & surface
 
@@ -27553,6 +27756,7 @@ OELateUnstressedAgSuffix [no-change]: *n*ó*s*u
 OEPalatalFricativeMerger [no-change]: *n*ó*s*u
 OECjCleanup [no-change]: *n*ó*s*u
 OEXsMerge [no-change]: *n*ó*s*u
+OEWsIoMerger [no-change]: *n*ó*s*u
 
 ## Section 5: Orthography & surface
 
@@ -27688,6 +27892,7 @@ OELateUnstressedAgSuffix [no-change]: *ā*n
 OEPalatalFricativeMerger [no-change]: *ā*n
 OECjCleanup [no-change]: *ā*n
 OEXsMerge [no-change]: *ā*n
+OEWsIoMerger [no-change]: *ā*n
 
 ## Section 5: Orthography & surface
 
@@ -27823,6 +28028,7 @@ OELateUnstressedAgSuffix [no-change]: *ó*f*n
 OEPalatalFricativeMerger [no-change]: *ó*f*n
 OECjCleanup [no-change]: *ó*f*n
 OEXsMerge [no-change]: *ó*f*n
+OEWsIoMerger [no-change]: *ó*f*n
 
 ## Section 5: Orthography & surface
 
@@ -27958,6 +28164,7 @@ OELateUnstressedAgSuffix [no-change]: *ó*x*s*a
 OEPalatalFricativeMerger [no-change]: *ó*x*s*a
 OECjCleanup [no-change]: *ó*x*s*a
 OEXsMerge: *óXS*a
+OEWsIoMerger [no-change]: *óXS*a
 
 ## Section 5: Orthography & surface
 
@@ -28093,6 +28300,7 @@ OELateUnstressedAgSuffix [no-change]: *r*é*ʝ*n
 OEPalatalFricativeMerger: *r*é*j*n
 OECjCleanup [no-change]: *r*é*j*n
 OEXsMerge [no-change]: *r*é*j*n
+OEWsIoMerger [no-change]: *r*é*j*n
 
 ## Section 5: Orthography & surface
 
@@ -28228,6 +28436,7 @@ OELateUnstressedAgSuffix [no-change]: *r*é*ʝ*n*b*o*g*a
 OEPalatalFricativeMerger: *r*é*j*n*b*o*g*a
 OECjCleanup [no-change]: *r*é*j*n*b*o*g*a
 OEXsMerge [no-change]: *r*é*j*n*b*o*g*a
+OEWsIoMerger [no-change]: *r*é*j*n*b*o*g*a
 
 ## Section 5: Orthography & surface
 
@@ -28363,6 +28572,7 @@ OELateUnstressedAgSuffix [no-change]: *x*r*æ*β*n
 OEPalatalFricativeMerger [no-change]: *x*r*æ*β*n
 OECjCleanup [no-change]: *x*r*æ*β*n
 OEXsMerge [no-change]: *x*r*æ*β*n
+OEWsIoMerger [no-change]: *x*r*æ*β*n
 
 ## Section 5: Orthography & surface
 
@@ -28498,6 +28708,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ǣ*d*a*n
 OEPalatalFricativeMerger [no-change]: *r*ǣ*d*a*n
 OECjCleanup [no-change]: *r*ǣ*d*a*n
 OEXsMerge [no-change]: *r*ǣ*d*a*n
+OEWsIoMerger [no-change]: *r*ǣ*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -28633,6 +28844,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ēa*k
 OEPalatalFricativeMerger [no-change]: *r*ēa*k
 OECjCleanup [no-change]: *r*ēa*k
 OEXsMerge [no-change]: *r*ēa*k
+OEWsIoMerger [no-change]: *r*ēa*k
 
 ## Section 5: Orthography & surface
 
@@ -28768,6 +28980,7 @@ OELateUnstressedAgSuffix [no-change]: *r*æ*s*t*e
 OEPalatalFricativeMerger [no-change]: *r*æ*s*t*e
 OECjCleanup [no-change]: *r*æ*s*t*e
 OEXsMerge [no-change]: *r*æ*s*t*e
+OEWsIoMerger [no-change]: *r*æ*s*t*e
 
 ## Section 5: Orthography & surface
 
@@ -28903,6 +29116,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ḯ*d*a*n
 OEPalatalFricativeMerger [no-change]: *r*ḯ*d*a*n
 OECjCleanup [no-change]: *r*ḯ*d*a*n
 OEXsMerge [no-change]: *r*ḯ*d*a*n
+OEWsIoMerger [no-change]: *r*ḯ*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -29038,6 +29252,7 @@ OELateUnstressedAgSuffix [no-change]: *r*í*n*d
 OEPalatalFricativeMerger [no-change]: *r*í*n*d
 OECjCleanup [no-change]: *r*í*n*d
 OEXsMerge [no-change]: *r*í*n*d
+OEWsIoMerger [no-change]: *r*í*n*d
 
 ## Section 5: Orthography & surface
 
@@ -29173,6 +29388,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ó*k*k
 OEPalatalFricativeMerger [no-change]: *r*ó*k*k
 OECjCleanup [no-change]: *r*ó*k*k
 OEXsMerge [no-change]: *r*ó*k*k
+OEWsIoMerger [no-change]: *r*ó*k*k
 
 ## Section 5: Orthography & surface
 
@@ -29308,6 +29524,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ō*d
 OEPalatalFricativeMerger [no-change]: *r*ō*d
 OECjCleanup [no-change]: *r*ō*d
 OEXsMerge [no-change]: *r*ō*d
+OEWsIoMerger [no-change]: *r*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -29443,6 +29660,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ū*m
 OEPalatalFricativeMerger [no-change]: *r*ū*m
 OECjCleanup [no-change]: *r*ū*m
 OEXsMerge [no-change]: *r*ū*m
+OEWsIoMerger [no-change]: *r*ū*m
 
 ## Section 5: Orthography & surface
 
@@ -29578,6 +29796,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ā*p
 OEPalatalFricativeMerger [no-change]: *r*ā*p
 OECjCleanup [no-change]: *r*ā*p
 OEXsMerge [no-change]: *r*ā*p
+OEWsIoMerger [no-change]: *r*ā*p
 
 ## Section 5: Orthography & surface
 
@@ -29713,6 +29932,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ō*θ*o*r
 OEPalatalFricativeMerger [no-change]: *r*ō*θ*o*r
 OECjCleanup [no-change]: *r*ō*θ*o*r
 OEXsMerge [no-change]: *r*ō*θ*o*r
+OEWsIoMerger [no-change]: *r*ō*θ*o*r
 
 ## Section 5: Orthography & surface
 
@@ -29848,6 +30068,7 @@ OELateUnstressedAgSuffix [no-change]: *r*í*n*n*a*n
 OEPalatalFricativeMerger [no-change]: *r*í*n*n*a*n
 OECjCleanup [no-change]: *r*í*n*n*a*n
 OEXsMerge [no-change]: *r*í*n*n*a*n
+OEWsIoMerger [no-change]: *r*í*n*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -29983,6 +30204,7 @@ OELateUnstressedAgSuffix [no-change]: *r*y*ʝ*e
 OEPalatalFricativeMerger: *r*y*j*e
 OECjCleanup [no-change]: *r*y*j*e
 OEXsMerge [no-change]: *r*y*j*e
+OEWsIoMerger [no-change]: *r*y*j*e
 
 ## Section 5: Orthography & surface
 
@@ -30118,6 +30340,7 @@ OELateUnstressedAgSuffix [no-change]: *s*é*ʝ*l
 OEPalatalFricativeMerger: *s*é*j*l
 OECjCleanup [no-change]: *s*é*j*l
 OEXsMerge [no-change]: *s*é*j*l
+OEWsIoMerger [no-change]: *s*é*j*l
 
 ## Section 5: Orthography & surface
 
@@ -30253,6 +30476,7 @@ OELateUnstressedAgSuffix [no-change]: *s*a*k*u
 OEPalatalFricativeMerger [no-change]: *s*a*k*u
 OECjCleanup [no-change]: *s*a*k*u
 OEXsMerge [no-change]: *s*a*k*u
+OEWsIoMerger [no-change]: *s*a*k*u
 
 ## Section 5: Orthography & surface
 
@@ -30388,6 +30612,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ea*l*t
 OEPalatalFricativeMerger [no-change]: *s*ea*l*t
 OECjCleanup [no-change]: *s*ea*l*t
 OEXsMerge [no-change]: *s*ea*l*t
+OEWsIoMerger [no-change]: *s*ea*l*t
 
 ## Section 5: Orthography & surface
 
@@ -30523,6 +30748,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ea*l*β
 OEPalatalFricativeMerger [no-change]: *s*ea*l*β
 OECjCleanup [no-change]: *s*ea*l*β
 OEXsMerge [no-change]: *s*ea*l*β
+OEWsIoMerger [no-change]: *s*ea*l*β
 
 ## Section 5: Orthography & surface
 
@@ -30658,6 +30884,7 @@ OELateUnstressedAgSuffix [no-change]: *s*æ*p
 OEPalatalFricativeMerger [no-change]: *s*æ*p
 OECjCleanup [no-change]: *s*æ*p
 OEXsMerge [no-change]: *s*æ*p
+OEWsIoMerger [no-change]: *s*æ*p
 
 ## Section 5: Orthography & surface
 
@@ -30793,6 +31020,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ǣ
 OEPalatalFricativeMerger [no-change]: *s*ǣ
 OECjCleanup [no-change]: *s*ǣ
 OEXsMerge [no-change]: *s*ǣ
+OEWsIoMerger [no-change]: *s*ǣ
 
 ## Section 5: Orthography & surface
 
@@ -30928,6 +31156,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ēa*m
 OEPalatalFricativeMerger [no-change]: *s*ēa*m
 OECjCleanup [no-change]: *s*ēa*m
 OEXsMerge [no-change]: *s*ēa*m
+OEWsIoMerger [no-change]: *s*ēa*m
 
 ## Section 5: Orthography & surface
 
@@ -31063,6 +31292,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ē*ʧ*a*n
 OEPalatalFricativeMerger [no-change]: *s*ē*ʧ*a*n
 OECjCleanup [no-change]: *s*ē*ʧ*a*n
 OEXsMerge [no-change]: *s*ē*ʧ*a*n
+OEWsIoMerger [no-change]: *s*ē*ʧ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -31198,6 +31428,7 @@ OELateUnstressedAgSuffix [no-change]: *s*e*n*d*a*n
 OEPalatalFricativeMerger [no-change]: *s*e*n*d*a*n
 OECjCleanup [no-change]: *s*e*n*d*a*n
 OEXsMerge [no-change]: *s*e*n*d*a*n
+OEWsIoMerger [no-change]: *s*e*n*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -31333,6 +31564,7 @@ OELateUnstressedAgSuffix [no-change]: *s*e*t*t*a*n
 OEPalatalFricativeMerger [no-change]: *s*e*t*t*a*n
 OECjCleanup [no-change]: *s*e*t*t*a*n
 OEXsMerge [no-change]: *s*e*t*t*a*n
+OEWsIoMerger [no-change]: *s*e*t*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -31468,6 +31700,7 @@ OELateUnstressedAgSuffix [no-change]: *s*éo*β*o*n
 OEPalatalFricativeMerger [no-change]: *s*éo*β*o*n
 OECjCleanup [no-change]: *s*éo*β*o*n
 OEXsMerge [no-change]: *s*éo*β*o*n
+OEWsIoMerger [no-change]: *s*éo*β*o*n
 
 ## Section 5: Orthography & surface
 
@@ -31603,6 +31836,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ea*f*t
 OEPalatalFricativeMerger [no-change]: *ʃ*ea*f*t
 OECjCleanup [no-change]: *ʃ*ea*f*t
 OEXsMerge [no-change]: *ʃ*ea*f*t
+OEWsIoMerger [no-change]: *ʃ*ea*f*t
 
 ## Section 5: Orthography & surface
 
@@ -31738,6 +31972,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*á*m*u
 OEPalatalFricativeMerger [no-change]: *ʃ*á*m*u
 OECjCleanup [no-change]: *ʃ*á*m*u
 OEXsMerge [no-change]: *ʃ*á*m*u
+OEWsIoMerger [no-change]: *ʃ*á*m*u
 
 ## Section 5: Orthography & surface
 
@@ -31873,6 +32108,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*íe*r*a*n
 OEPalatalFricativeMerger [no-change]: *ʃ*íe*r*a*n
 OECjCleanup [no-change]: *ʃ*íe*r*a*n
 OEXsMerge [no-change]: *ʃ*íe*r*a*n
+OEWsIoMerger [no-change]: *ʃ*íe*r*a*n
 
 ## Section 5: Orthography & surface
 
@@ -32008,6 +32244,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ēa*θ
 OEPalatalFricativeMerger [no-change]: *ʃ*ēa*θ
 OECjCleanup [no-change]: *ʃ*ēa*θ
 OEXsMerge [no-change]: *ʃ*ēa*θ
+OEWsIoMerger [no-change]: *ʃ*ēa*θ
 
 ## Section 5: Orthography & surface
 
@@ -32143,6 +32380,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ēa*p
 OEPalatalFricativeMerger [no-change]: *ʃ*ēa*p
 OECjCleanup [no-change]: *ʃ*ēa*p
 OEXsMerge [no-change]: *ʃ*ēa*p
+OEWsIoMerger [no-change]: *ʃ*ēa*p
 
 ## Section 5: Orthography & surface
 
@@ -32278,6 +32516,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*íe*l*d
 OEPalatalFricativeMerger [no-change]: *ʃ*íe*l*d
 OECjCleanup [no-change]: *ʃ*íe*l*d
 OEXsMerge [no-change]: *ʃ*íe*l*d
+OEWsIoMerger [no-change]: *ʃ*íe*l*d
 
 ## Section 5: Orthography & surface
 
@@ -32413,6 +32652,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*í*l*l*i*n*g
 OEPalatalFricativeMerger [no-change]: *ʃ*í*l*l*i*n*g
 OECjCleanup [no-change]: *ʃ*í*l*l*i*n*g
 OEXsMerge [no-change]: *ʃ*í*l*l*i*n*g
+OEWsIoMerger [no-change]: *ʃ*í*l*l*i*n*g
 
 ## Section 5: Orthography & surface
 
@@ -32548,6 +32788,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ḯ*n*a*n
 OEPalatalFricativeMerger [no-change]: *ʃ*ḯ*n*a*n
 OECjCleanup [no-change]: *ʃ*ḯ*n*a*n
 OEXsMerge [no-change]: *ʃ*ḯ*n*a*n
+OEWsIoMerger [no-change]: *ʃ*ḯ*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -32683,6 +32924,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ú*l*d*r*u*m
 OEPalatalFricativeMerger [no-change]: *ʃ*ú*l*d*r*u*m
 OECjCleanup [no-change]: *ʃ*ú*l*d*r*u*m
 OEXsMerge [no-change]: *ʃ*ú*l*d*r*u*m
+OEWsIoMerger [no-change]: *ʃ*ú*l*d*r*u*m
 
 ## Section 5: Orthography & surface
 
@@ -32818,6 +33060,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ēa*β
 OEPalatalFricativeMerger [no-change]: *ʃ*ēa*β
 OECjCleanup [no-change]: *ʃ*ēa*β
 OEXsMerge [no-change]: *ʃ*ēa*β
+OEWsIoMerger [no-change]: *ʃ*ēa*β
 
 ## Section 5: Orthography & surface
 
@@ -32953,6 +33196,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ó*f*l
 OEPalatalFricativeMerger [no-change]: *ʃ*ó*f*l
 OECjCleanup [no-change]: *ʃ*ó*f*l
 OEXsMerge [no-change]: *ʃ*ó*f*l
+OEWsIoMerger [no-change]: *ʃ*ó*f*l
 
 ## Section 5: Orthography & surface
 
@@ -33088,6 +33332,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ḗa*w*i*a*n
 OEPalatalFricativeMerger [no-change]: *ʃ*ḗa*w*i*a*n
 OECjCleanup [no-change]: *ʃ*ḗa*w*i*a*n
 OEXsMerge [no-change]: *ʃ*ḗa*w*i*a*n
+OEWsIoMerger [no-change]: *ʃ*ḗa*w*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -33223,6 +33468,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ū*r
 OEPalatalFricativeMerger [no-change]: *ʃ*ū*r
 OECjCleanup [no-change]: *ʃ*ū*r
 OEXsMerge [no-change]: *ʃ*ū*r
+OEWsIoMerger [no-change]: *ʃ*ū*r
 
 ## Section 5: Orthography & surface
 
@@ -33358,6 +33604,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ḯ*d*e
 OEPalatalFricativeMerger [no-change]: *s*ḯ*d*e
 OECjCleanup [no-change]: *s*ḯ*d*e
 OEXsMerge [no-change]: *s*ḯ*d*e
+OEWsIoMerger [no-change]: *s*ḯ*d*e
 
 ## Section 5: Orthography & surface
 
@@ -33493,6 +33740,7 @@ OELateUnstressedAgSuffix [no-change]: *s*í*β*e
 OEPalatalFricativeMerger [no-change]: *s*í*β*e
 OECjCleanup [no-change]: *s*í*β*e
 OEXsMerge [no-change]: *s*í*β*e
+OEWsIoMerger [no-change]: *s*í*β*e
 
 ## Section 5: Orthography & surface
 
@@ -33628,6 +33876,7 @@ OELateUnstressedAgSuffix [no-change]: *s*í*n*g*a*n
 OEPalatalFricativeMerger [no-change]: *s*í*n*g*a*n
 OECjCleanup [no-change]: *s*í*n*g*a*n
 OEXsMerge [no-change]: *s*í*n*g*a*n
+OEWsIoMerger [no-change]: *s*í*n*g*a*n
 
 ## Section 5: Orthography & surface
 
@@ -33763,6 +34012,7 @@ OELateUnstressedAgSuffix [no-change]: *s*e*n*ʤ*a*n
 OEPalatalFricativeMerger [no-change]: *s*e*n*ʤ*a*n
 OECjCleanup [no-change]: *s*e*n*ʤ*a*n
 OEXsMerge [no-change]: *s*e*n*ʤ*a*n
+OEWsIoMerger [no-change]: *s*e*n*ʤ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -33898,6 +34148,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*é*s*t*e*r
 OEPalatalFricativeMerger [no-change]: *s*w*é*s*t*e*r
 OECjCleanup [no-change]: *s*w*é*s*t*e*r
 OEXsMerge [no-change]: *s*w*é*s*t*e*r
+OEWsIoMerger [no-change]: *s*w*é*s*t*e*r
 
 ## Section 5: Orthography & surface
 
@@ -34033,6 +34284,7 @@ OELateUnstressedAgSuffix [no-change]: *s*i*t*t*a*n
 OEPalatalFricativeMerger [no-change]: *s*i*t*t*a*n
 OECjCleanup [no-change]: *s*i*t*t*a*n
 OEXsMerge [no-change]: *s*i*t*t*a*n
+OEWsIoMerger [no-change]: *s*i*t*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -34168,6 +34420,7 @@ OELateUnstressedAgSuffix [no-change]: *s*i*x*s
 OEPalatalFricativeMerger [no-change]: *s*i*x*s
 OECjCleanup [no-change]: *s*i*x*s
 OEXsMerge: *s*iXS
+OEWsIoMerger [no-change]: *s*iXS
 
 ## Section 5: Orthography & surface
 
@@ -34303,6 +34556,7 @@ OELateUnstressedAgSuffix [no-change]: *s*l*ēa*n
 OEPalatalFricativeMerger [no-change]: *s*l*ēa*n
 OECjCleanup [no-change]: *s*l*ēa*n
 OEXsMerge [no-change]: *s*l*ēa*n
+OEWsIoMerger [no-change]: *s*l*ēa*n
 
 ## Section 5: Orthography & surface
 
@@ -34438,6 +34692,7 @@ OELateUnstressedAgSuffix [no-change]: *s*l*ǣ*p*a*n
 OEPalatalFricativeMerger [no-change]: *s*l*ǣ*p*a*n
 OECjCleanup [no-change]: *s*l*ǣ*p*a*n
 OEXsMerge [no-change]: *s*l*ǣ*p*a*n
+OEWsIoMerger [no-change]: *s*l*ǣ*p*a*n
 
 ## Section 5: Orthography & surface
 
@@ -34573,6 +34828,7 @@ OELateUnstressedAgSuffix [no-change]: *s*l*ḯ*m
 OEPalatalFricativeMerger [no-change]: *s*l*ḯ*m
 OECjCleanup [no-change]: *s*l*ḯ*m
 OEXsMerge [no-change]: *s*l*ḯ*m
+OEWsIoMerger [no-change]: *s*l*ḯ*m
 
 ## Section 5: Orthography & surface
 
@@ -34708,6 +34964,7 @@ OELateUnstressedAgSuffix [no-change]: *s*m*íe*r*w*a*n
 OEPalatalFricativeMerger [no-change]: *s*m*íe*r*w*a*n
 OECjCleanup [no-change]: *s*m*íe*r*w*a*n
 OEXsMerge [no-change]: *s*m*íe*r*w*a*n
+OEWsIoMerger [no-change]: *s*m*íe*r*w*a*n
 
 ## Section 5: Orthography & surface
 
@@ -34843,6 +35100,7 @@ OELateUnstressedAgSuffix [no-change]: *s*n*ā*w
 OEPalatalFricativeMerger [no-change]: *s*n*ā*w
 OECjCleanup [no-change]: *s*n*ā*w
 OEXsMerge [no-change]: *s*n*ā*w
+OEWsIoMerger [no-change]: *s*n*ā*w
 
 ## Section 5: Orthography & surface
 
@@ -34978,6 +35236,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ó*r*g
 OEPalatalFricativeMerger [no-change]: *s*ó*r*g
 OECjCleanup [no-change]: *s*ó*r*g
 OEXsMerge [no-change]: *s*ó*r*g
+OEWsIoMerger [no-change]: *s*ó*r*g
 
 ## Section 5: Orthography & surface
 
@@ -35113,6 +35372,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ā*w*l*e
 OEPalatalFricativeMerger [no-change]: *s*ā*w*l*e
 OECjCleanup [no-change]: *s*ā*w*l*e
 OEXsMerge [no-change]: *s*ā*w*l*e
+OEWsIoMerger [no-change]: *s*ā*w*l*e
 
 ## Section 5: Orthography & surface
 
@@ -35248,6 +35508,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*á*n*n*a*n
 OEPalatalFricativeMerger [no-change]: *s*p*á*n*n*a*n
 OECjCleanup [no-change]: *s*p*á*n*n*a*n
 OEXsMerge [no-change]: *s*p*á*n*n*a*n
+OEWsIoMerger [no-change]: *s*p*á*n*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -35383,6 +35644,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*á*n*n*e
 OEPalatalFricativeMerger [no-change]: *s*p*á*n*n*e
 OECjCleanup [no-change]: *s*p*á*n*n*e
 OEXsMerge [no-change]: *s*p*á*n*n*e
+OEWsIoMerger [no-change]: *s*p*á*n*n*e
 
 ## Section 5: Orthography & surface
 
@@ -35518,6 +35780,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*ea*r*r*a
 OEPalatalFricativeMerger [no-change]: *s*p*ea*r*r*a
 OECjCleanup [no-change]: *s*p*ea*r*r*a
 OEXsMerge [no-change]: *s*p*ea*r*r*a
+OEWsIoMerger [no-change]: *s*p*ea*r*r*a
 
 ## Section 5: Orthography & surface
 
@@ -35653,6 +35916,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*a*r*i*a*n
 OEPalatalFricativeMerger [no-change]: *s*p*a*r*i*a*n
 OECjCleanup [no-change]: *s*p*a*r*i*a*n
 OEXsMerge [no-change]: *s*p*a*r*i*a*n
+OEWsIoMerger [no-change]: *s*p*a*r*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -35788,6 +36052,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*éo*r*u
 OEPalatalFricativeMerger [no-change]: *s*p*éo*r*u
 OECjCleanup [no-change]: *s*p*éo*r*u
 OEXsMerge [no-change]: *s*p*éo*r*u
+OEWsIoMerger [no-change]: *s*p*éo*r*u
 
 ## Section 5: Orthography & surface
 
@@ -35923,6 +36188,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*í*n*n*a*n
 OEPalatalFricativeMerger [no-change]: *s*p*í*n*n*a*n
 OECjCleanup [no-change]: *s*p*í*n*n*a*n
 OEXsMerge [no-change]: *s*p*í*n*n*a*n
+OEWsIoMerger [no-change]: *s*p*í*n*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -36058,6 +36324,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*i*n*l*e
 OEPalatalFricativeMerger [no-change]: *s*p*i*n*l*e
 OECjCleanup [no-change]: *s*p*i*n*l*e
 OEXsMerge [no-change]: *s*p*i*n*l*e
+OEWsIoMerger [no-change]: *s*p*i*n*l*e
 
 ## Section 5: Orthography & surface
 
@@ -36193,6 +36460,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*ō*n
 OEPalatalFricativeMerger [no-change]: *s*p*ō*n
 OECjCleanup [no-change]: *s*p*ō*n
 OEXsMerge [no-change]: *s*p*ō*n
+OEWsIoMerger [no-change]: *s*p*ō*n
 
 ## Section 5: Orthography & surface
 
@@ -36328,6 +36596,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*r*ǣ*d*a*n
 OEPalatalFricativeMerger [no-change]: *s*p*r*ǣ*d*a*n
 OECjCleanup [no-change]: *s*p*r*ǣ*d*a*n
 OEXsMerge [no-change]: *s*p*r*ǣ*d*a*n
+OEWsIoMerger [no-change]: *s*p*r*ǣ*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -36463,6 +36732,7 @@ OELateUnstressedAgSuffix [no-change]: *s*p*ó*r*a
 OEPalatalFricativeMerger [no-change]: *s*p*ó*r*a
 OECjCleanup [no-change]: *s*p*ó*r*a
 OEXsMerge [no-change]: *s*p*ó*r*a
+OEWsIoMerger [no-change]: *s*p*ó*r*a
 
 ## Section 5: Orthography & surface
 
@@ -36598,6 +36868,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*æ*β
 OEPalatalFricativeMerger [no-change]: *s*t*æ*β
 OECjCleanup [no-change]: *s*t*æ*β
 OEXsMerge [no-change]: *s*t*æ*β
+OEWsIoMerger [no-change]: *s*t*æ*β
 
 ## Section 5: Orthography & surface
 
@@ -36733,6 +37004,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*y*r*t*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*y*r*t*a*n
 OECjCleanup [no-change]: *s*t*y*r*t*a*n
 OEXsMerge [no-change]: *s*t*y*r*t*a*n
+OEWsIoMerger [no-change]: *s*t*y*r*t*a*n
 
 ## Section 5: Orthography & surface
 
@@ -36868,6 +37140,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*éo*r*β*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*éo*r*β*a*n
 OECjCleanup [no-change]: *s*t*éo*r*β*a*n
 OEXsMerge [no-change]: *s*t*éo*r*β*a*n
+OEWsIoMerger [no-change]: *s*t*éo*r*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -37003,6 +37276,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*é*l*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*é*l*a*n
 OECjCleanup [no-change]: *s*t*é*l*a*n
 OEXsMerge [no-change]: *s*t*é*l*a*n
+OEWsIoMerger [no-change]: *s*t*é*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -37138,6 +37412,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*e*β*n
 OEPalatalFricativeMerger [no-change]: *s*t*e*β*n
 OECjCleanup [no-change]: *s*t*e*β*n
 OEXsMerge [no-change]: *s*t*e*β*n
+OEWsIoMerger [no-change]: *s*t*e*β*n
 
 ## Section 5: Orthography & surface
 
@@ -37273,6 +37548,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*i*l*l*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*i*l*l*a*n
 OECjCleanup [no-change]: *s*t*i*l*l*a*n
 OEXsMerge [no-change]: *s*t*i*l*l*a*n
+OEWsIoMerger [no-change]: *s*t*i*l*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -37408,6 +37684,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ó*k*k
 OEPalatalFricativeMerger [no-change]: *s*t*ó*k*k
 OECjCleanup [no-change]: *s*t*ó*k*k
 OEXsMerge [no-change]: *s*t*ó*k*k
+OEWsIoMerger [no-change]: *s*t*ó*k*k
 
 ## Section 5: Orthography & surface
 
@@ -37543,6 +37820,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ā*n
 OEPalatalFricativeMerger [no-change]: *s*t*ā*n
 OECjCleanup [no-change]: *s*t*ā*n
 OEXsMerge [no-change]: *s*t*ā*n
+OEWsIoMerger [no-change]: *s*t*ā*n
 
 ## Section 5: Orthography & surface
 
@@ -37678,6 +37956,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ō*l
 OEPalatalFricativeMerger [no-change]: *s*t*ō*l
 OECjCleanup [no-change]: *s*t*ō*l
 OEXsMerge [no-change]: *s*t*ō*l
+OEWsIoMerger [no-change]: *s*t*ō*l
 
 ## Section 5: Orthography & surface
 
@@ -37813,6 +38092,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ó*r*k
 OEPalatalFricativeMerger [no-change]: *s*t*ó*r*k
 OECjCleanup [no-change]: *s*t*ó*r*k
 OEXsMerge [no-change]: *s*t*ó*r*k
+OEWsIoMerger [no-change]: *s*t*ó*r*k
 
 ## Section 5: Orthography & surface
 
@@ -37948,6 +38228,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ó*r*m
 OEPalatalFricativeMerger [no-change]: *s*t*ó*r*m
 OECjCleanup [no-change]: *s*t*ó*r*m
 OEXsMerge [no-change]: *s*t*ó*r*m
+OEWsIoMerger [no-change]: *s*t*ó*r*m
 
 ## Section 5: Orthography & surface
 
@@ -38083,6 +38364,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*r*ēa*m
 OEPalatalFricativeMerger [no-change]: *s*t*r*ēa*m
 OECjCleanup [no-change]: *s*t*r*ēa*m
 OEXsMerge [no-change]: *s*t*r*ēa*m
+OEWsIoMerger [no-change]: *s*t*r*ēa*m
 
 ## Section 5: Orthography & surface
 
@@ -38218,6 +38500,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*r*e*ʧ*ʧ*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*r*e*ʧ*ʧ*a*n
 OECjCleanup [no-change]: *s*t*r*e*ʧ*ʧ*a*n
 OEXsMerge [no-change]: *s*t*r*e*ʧ*ʧ*a*n
+OEWsIoMerger [no-change]: *s*t*r*e*ʧ*ʧ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -38353,6 +38636,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*r*īe*ʒ*a*n
 OEPalatalFricativeMerger [no-change]: *s*t*r*īe*ʒ*a*n
 OECjCleanup [no-change]: *s*t*r*īe*ʒ*a*n
 OEXsMerge [no-change]: *s*t*r*īe*ʒ*a*n
+OEWsIoMerger [no-change]: *s*t*r*īe*ʒ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -38488,6 +38772,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*r*e*n*ʤ
 OEPalatalFricativeMerger [no-change]: *s*t*r*e*n*ʤ
 OECjCleanup [no-change]: *s*t*r*e*n*ʤ
 OEXsMerge [no-change]: *s*t*r*e*n*ʤ
+OEWsIoMerger [no-change]: *s*t*r*e*n*ʤ
 
 ## Section 5: Orthography & surface
 
@@ -38623,6 +38908,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*ō*d
 OEPalatalFricativeMerger [no-change]: *s*t*ō*d
 OECjCleanup [no-change]: *s*t*ō*d
 OEXsMerge [no-change]: *s*t*ō*d
+OEWsIoMerger [no-change]: *s*t*ō*d
 
 ## Section 5: Orthography & surface
 
@@ -38758,6 +39044,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ú*m*e*r
 OEPalatalFricativeMerger [no-change]: *s*ú*m*e*r
 OECjCleanup [no-change]: *s*ú*m*e*r
 OEXsMerge [no-change]: *s*ú*m*e*r
+OEWsIoMerger [no-change]: *s*ú*m*e*r
 
 ## Section 5: Orthography & surface
 
@@ -38893,6 +39180,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ú*n*n*e
 OEPalatalFricativeMerger [no-change]: *s*ú*n*n*e
 OECjCleanup [no-change]: *s*ú*n*n*e
 OEXsMerge [no-change]: *s*ú*n*n*e
+OEWsIoMerger [no-change]: *s*ú*n*n*e
 
 ## Section 5: Orthography & surface
 
@@ -39028,6 +39316,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ú*n*d*r*i*a*n
 OEPalatalFricativeMerger [no-change]: *s*ú*n*d*r*i*a*n
 OECjCleanup [no-change]: *s*ú*n*d*r*i*a*n
 OEXsMerge [no-change]: *s*ú*n*d*r*i*a*n
+OEWsIoMerger [no-change]: *s*ú*n*d*r*i*a*n
 
 ## Section 5: Orthography & surface
 
@@ -39163,6 +39452,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ū*p*a*n
 OEPalatalFricativeMerger [no-change]: *s*ū*p*a*n
 OECjCleanup [no-change]: *s*ū*p*a*n
 OEXsMerge [no-change]: *s*ū*p*a*n
+OEWsIoMerger [no-change]: *s*ū*p*a*n
 
 ## Section 5: Orthography & surface
 
@@ -39298,6 +39588,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*ea*l*w*e
 OEPalatalFricativeMerger [no-change]: *s*w*ea*l*w*e
 OECjCleanup [no-change]: *s*w*ea*l*w*e
 OEXsMerge [no-change]: *s*w*ea*l*w*e
+OEWsIoMerger [no-change]: *s*w*ea*l*w*e
 
 ## Section 5: Orthography & surface
 
@@ -39433,6 +39724,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*á*n*e*s
 OEPalatalFricativeMerger [no-change]: *s*w*á*n*e*s
 OECjCleanup [no-change]: *s*w*á*n*e*s
 OEXsMerge [no-change]: *s*w*á*n*e*s
+OEWsIoMerger [no-change]: *s*w*á*n*e*s
 
 ## Section 5: Orthography & surface
 
@@ -39568,6 +39860,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*é*l*l*a*n
 OEPalatalFricativeMerger [no-change]: *s*w*é*l*l*a*n
 OECjCleanup [no-change]: *s*w*é*l*l*a*n
 OEXsMerge [no-change]: *s*w*é*l*l*a*n
+OEWsIoMerger [no-change]: *s*w*é*l*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -39703,6 +39996,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*í*m*m*a*n
 OEPalatalFricativeMerger [no-change]: *s*w*í*m*m*a*n
 OECjCleanup [no-change]: *s*w*í*m*m*a*n
 OEXsMerge [no-change]: *s*w*í*m*m*a*n
+OEWsIoMerger [no-change]: *s*w*í*m*m*a*n
 
 ## Section 5: Orthography & surface
 
@@ -39838,6 +40132,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*ḯ*n
 OEPalatalFricativeMerger [no-change]: *s*w*ḯ*n
 OECjCleanup [no-change]: *s*w*ḯ*n
 OEXsMerge [no-change]: *s*w*ḯ*n
+OEWsIoMerger [no-change]: *s*w*ḯ*n
 
 ## Section 5: Orthography & surface
 
@@ -39973,6 +40268,7 @@ OELateUnstressedAgSuffix [no-change]: *s*w*éo*r*d
 OEPalatalFricativeMerger [no-change]: *s*w*éo*r*d
 OECjCleanup [no-change]: *s*w*éo*r*d
 OEXsMerge [no-change]: *s*w*éo*r*d
+OEWsIoMerger [no-change]: *s*w*éo*r*d
 
 ## Section 5: Orthography & surface
 
@@ -40108,6 +40404,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ēa*m
 OEPalatalFricativeMerger [no-change]: *t*ēa*m
 OECjCleanup [no-change]: *t*ēa*m
 OEXsMerge [no-change]: *t*ēa*m
+OEWsIoMerger [no-change]: *t*ēa*m
 
 ## Section 5: Orthography & surface
 
@@ -40243,6 +40540,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ḗo*n
 OEPalatalFricativeMerger [no-change]: *t*ḗo*n
 OECjCleanup [no-change]: *t*ḗo*n
 OEXsMerge [no-change]: *t*ḗo*n
+OEWsIoMerger [no-change]: *t*ḗo*n
 
 ## Section 5: Orthography & surface
 
@@ -40378,6 +40676,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*é*ʝ*n
 OEPalatalFricativeMerger: *θ*é*j*n
 OECjCleanup [no-change]: *θ*é*j*n
 OEXsMerge [no-change]: *θ*é*j*n
+OEWsIoMerger [no-change]: *θ*é*j*n
 
 ## Section 5: Orthography & surface
 
@@ -40513,6 +40812,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*á*n*k
 OEPalatalFricativeMerger [no-change]: *θ*á*n*k
 OECjCleanup [no-change]: *θ*á*n*k
 OEXsMerge [no-change]: *θ*á*n*k
+OEWsIoMerger [no-change]: *θ*á*n*k
 
 ## Section 5: Orthography & surface
 
@@ -40648,6 +40948,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*æ*k
 OEPalatalFricativeMerger [no-change]: *θ*æ*k
 OECjCleanup [no-change]: *θ*æ*k
 OEXsMerge [no-change]: *θ*æ*k
+OEWsIoMerger [no-change]: *θ*æ*k
 
 ## Section 5: Orthography & surface
 
@@ -40783,6 +41084,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ēo*β
 OEPalatalFricativeMerger [no-change]: *θ*ēo*β
 OECjCleanup [no-change]: *θ*ēo*β
 OEXsMerge [no-change]: *θ*ēo*β
+OEWsIoMerger [no-change]: *θ*ēo*β
 
 ## Section 5: Orthography & surface
 
@@ -40918,6 +41220,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*í*n*g
 OEPalatalFricativeMerger [no-change]: *θ*í*n*g
 OECjCleanup [no-change]: *θ*í*n*g
 OEXsMerge [no-change]: *θ*í*n*g
+OEWsIoMerger [no-change]: *θ*í*n*g
 
 ## Section 5: Orthography & surface
 
@@ -41053,6 +41356,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*e*n*ʧ*a*n
 OEPalatalFricativeMerger [no-change]: *θ*e*n*ʧ*a*n
 OECjCleanup [no-change]: *θ*e*n*ʧ*a*n
 OEXsMerge [no-change]: *θ*e*n*ʧ*a*n
+OEWsIoMerger [no-change]: *θ*e*n*ʧ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -41188,6 +41492,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ú*r*s*t
 OEPalatalFricativeMerger [no-change]: *θ*ú*r*s*t
 OECjCleanup [no-change]: *θ*ú*r*s*t
 OEXsMerge [no-change]: *θ*ú*r*s*t
+OEWsIoMerger [no-change]: *θ*ú*r*s*t
 
 ## Section 5: Orthography & surface
 
@@ -41323,6 +41628,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*i*s*t*l*e*s
 OEPalatalFricativeMerger [no-change]: *θ*i*s*t*l*e*s
 OECjCleanup [no-change]: *θ*i*s*t*l*e*s
 OEXsMerge [no-change]: *θ*i*s*t*l*e*s
+OEWsIoMerger [no-change]: *θ*i*s*t*l*e*s
 
 ## Section 5: Orthography & surface
 
@@ -41458,6 +41764,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ó*r*n
 OEPalatalFricativeMerger [no-change]: *θ*ó*r*n
 OECjCleanup [no-change]: *θ*ó*r*n
 OEXsMerge [no-change]: *θ*ó*r*n
+OEWsIoMerger [no-change]: *θ*ó*r*n
 
 ## Section 5: Orthography & surface
 
@@ -41593,6 +41900,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ū*s*e*n*d
 OEPalatalFricativeMerger [no-change]: *θ*ū*s*e*n*d
 OECjCleanup [no-change]: *θ*ū*s*e*n*d
 OEXsMerge [no-change]: *θ*ū*s*e*n*d
+OEWsIoMerger [no-change]: *θ*ū*s*e*n*d
 
 ## Section 5: Orthography & surface
 
@@ -41728,6 +42036,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*r*é*ʃ*a*n
 OEPalatalFricativeMerger [no-change]: *θ*r*é*ʃ*a*n
 OECjCleanup [no-change]: *θ*r*é*ʃ*a*n
 OEXsMerge [no-change]: *θ*r*é*ʃ*a*n
+OEWsIoMerger [no-change]: *θ*r*é*ʃ*a*n
 
 ## Section 5: Orthography & surface
 
@@ -41863,6 +42172,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*r*ī*e
 OEPalatalFricativeMerger [no-change]: *θ*r*ī*e
 OECjCleanup [no-change]: *θ*r*ī*e
 OEXsMerge [no-change]: *θ*r*ī*e
+OEWsIoMerger [no-change]: *θ*r*ī*e
 
 ## Section 5: Orthography & surface
 
@@ -41998,6 +42308,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ú*n*o*r
 OEPalatalFricativeMerger [no-change]: *θ*ú*n*o*r
 OECjCleanup [no-change]: *θ*ú*n*o*r
 OEXsMerge [no-change]: *θ*ú*n*o*r
+OEWsIoMerger [no-change]: *θ*ú*n*o*r
 
 ## Section 5: Orthography & surface
 
@@ -42133,6 +42444,7 @@ OELateUnstressedAgSuffix [no-change]: *t*í*k*k*a
 OEPalatalFricativeMerger [no-change]: *t*í*k*k*a
 OECjCleanup [no-change]: *t*í*k*k*a
 OEXsMerge [no-change]: *t*í*k*k*a
+OEWsIoMerger [no-change]: *t*í*k*k*a
 
 ## Section 5: Orthography & surface
 
@@ -42268,6 +42580,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ḯ*d
 OEPalatalFricativeMerger [no-change]: *t*ḯ*d
 OECjCleanup [no-change]: *t*ḯ*d
 OEXsMerge [no-change]: *t*ḯ*d
+OEWsIoMerger [no-change]: *t*ḯ*d
 
 ## Section 5: Orthography & surface
 
@@ -42403,6 +42716,7 @@ OELateUnstressedAgSuffix [no-change]: *t*í*m*b*e*r
 OEPalatalFricativeMerger [no-change]: *t*í*m*b*e*r
 OECjCleanup [no-change]: *t*í*m*b*e*r
 OEXsMerge [no-change]: *t*í*m*b*e*r
+OEWsIoMerger [no-change]: *t*í*m*b*e*r
 
 ## Section 5: Orthography & surface
 
@@ -42538,6 +42852,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ā
 OEPalatalFricativeMerger [no-change]: *t*ā
 OECjCleanup [no-change]: *t*ā
 OEXsMerge [no-change]: *t*ā
+OEWsIoMerger [no-change]: *t*ā
 
 ## Section 5: Orthography & surface
 
@@ -42673,6 +42988,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ā*k*n
 OEPalatalFricativeMerger [no-change]: *t*ā*k*n
 OECjCleanup [no-change]: *t*ā*k*n
 OEXsMerge [no-change]: *t*ā*k*n
+OEWsIoMerger [no-change]: *t*ā*k*n
 
 ## Section 5: Orthography & surface
 
@@ -42808,6 +43124,7 @@ OELateUnstressedAgSuffix [no-change]: *t*á*n*g
 OEPalatalFricativeMerger [no-change]: *t*á*n*g
 OECjCleanup [no-change]: *t*á*n*g
 OEXsMerge [no-change]: *t*á*n*g
+OEWsIoMerger [no-change]: *t*á*n*g
 
 ## Section 5: Orthography & surface
 
@@ -42943,6 +43260,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ú*n*g*e
 OEPalatalFricativeMerger [no-change]: *t*ú*n*g*e
 OECjCleanup [no-change]: *t*ú*n*g*e
 OEXsMerge [no-change]: *t*ú*n*g*e
+OEWsIoMerger [no-change]: *t*ú*n*g*e
 
 ## Section 5: Orthography & surface
 
@@ -43078,6 +43396,7 @@ OELateUnstressedAgSuffix [no-change]: *t*ū*n
 OEPalatalFricativeMerger [no-change]: *t*ū*n
 OECjCleanup [no-change]: *t*ū*n
 OEXsMerge [no-change]: *t*ū*n
+OEWsIoMerger [no-change]: *t*ū*n
 
 ## Section 5: Orthography & surface
 
@@ -43213,6 +43532,7 @@ OELateUnstressedAgSuffix [no-change]: *t*r*é*d*a*n
 OEPalatalFricativeMerger [no-change]: *t*r*é*d*a*n
 OECjCleanup [no-change]: *t*r*é*d*a*n
 OEXsMerge [no-change]: *t*r*é*d*a*n
+OEWsIoMerger [no-change]: *t*r*é*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -43348,6 +43668,7 @@ OELateUnstressedAgSuffix [no-change]: *t*r*ó*g
 OEPalatalFricativeMerger [no-change]: *t*r*ó*g
 OECjCleanup [no-change]: *t*r*ó*g
 OEXsMerge [no-change]: *t*r*ó*g
+OEWsIoMerger [no-change]: *t*r*ó*g
 
 ## Section 5: Orthography & surface
 
@@ -43483,6 +43804,7 @@ OELateUnstressedAgSuffix [no-change]: *w*a*d*a*n
 OEPalatalFricativeMerger [no-change]: *w*a*d*a*n
 OECjCleanup [no-change]: *w*a*d*a*n
 OEXsMerge [no-change]: *w*a*d*a*n
+OEWsIoMerger [no-change]: *w*a*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -43618,6 +43940,7 @@ OELateUnstressedAgSuffix [no-change]: *w*æ*ʝ*n
 OEPalatalFricativeMerger: *w*æ*j*n
 OECjCleanup [no-change]: *w*æ*j*n
 OEXsMerge [no-change]: *w*æ*j*n
+OEWsIoMerger [no-change]: *w*æ*j*n
 
 ## Section 5: Orthography & surface
 
@@ -43753,6 +44076,7 @@ OELateUnstressedAgSuffix [no-change]: *w*a*k*a*n
 OEPalatalFricativeMerger [no-change]: *w*a*k*a*n
 OECjCleanup [no-change]: *w*a*k*a*n
 OEXsMerge [no-change]: *w*a*k*a*n
+OEWsIoMerger [no-change]: *w*a*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -43888,6 +44212,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*r*p
 OEPalatalFricativeMerger [no-change]: *w*ea*r*p
 OECjCleanup [no-change]: *w*ea*r*p
 OEXsMerge [no-change]: *w*ea*r*p
+OEWsIoMerger [no-change]: *w*ea*r*p
 
 ## Section 5: Orthography & surface
 
@@ -44023,6 +44348,7 @@ OELateUnstressedAgSuffix [no-change]: *w*éo*r*p*a*n
 OEPalatalFricativeMerger [no-change]: *w*éo*r*p*a*n
 OECjCleanup [no-change]: *w*éo*r*p*a*n
 OEXsMerge [no-change]: *w*éo*r*p*a*n
+OEWsIoMerger [no-change]: *w*éo*r*p*a*n
 
 ## Section 5: Orthography & surface
 
@@ -44158,6 +44484,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*r*t*e
 OEPalatalFricativeMerger [no-change]: *w*ea*r*t*e
 OECjCleanup [no-change]: *w*ea*r*t*e
 OEXsMerge [no-change]: *w*ea*r*t*e
+OEWsIoMerger [no-change]: *w*ea*r*t*e
 
 ## Section 5: Orthography & surface
 
@@ -44293,6 +44620,7 @@ OELateUnstressedAgSuffix [no-change]: *w*a*s*k*a*n
 OEPalatalFricativeMerger [no-change]: *w*a*s*k*a*n
 OECjCleanup [no-change]: *w*a*s*k*a*n
 OEXsMerge [no-change]: *w*a*s*k*a*n
+OEWsIoMerger [no-change]: *w*a*s*k*a*n
 
 ## Section 5: Orthography & surface
 
@@ -44428,6 +44756,7 @@ OELateUnstressedAgSuffix [no-change]: *w*æ*β*s
 OEPalatalFricativeMerger [no-change]: *w*æ*β*s
 OECjCleanup [no-change]: *w*æ*β*s
 OEXsMerge [no-change]: *w*æ*β*s
+OEWsIoMerger [no-change]: *w*æ*β*s
 
 ## Section 5: Orthography & surface
 
@@ -44563,6 +44892,7 @@ OELateUnstressedAgSuffix [no-change]: *w*æ*t*e*r
 OEPalatalFricativeMerger [no-change]: *w*æ*t*e*r
 OECjCleanup [no-change]: *w*æ*t*e*r
 OEXsMerge [no-change]: *w*æ*t*e*r
+OEWsIoMerger [no-change]: *w*æ*t*e*r
 
 ## Section 5: Orthography & surface
 
@@ -44698,6 +45028,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*x*s
 OEPalatalFricativeMerger [no-change]: *w*ea*x*s
 OECjCleanup [no-change]: *w*ea*x*s
 OEXsMerge: *w*eaXS
+OEWsIoMerger [no-change]: *w*eaXS
 
 ## Section 5: Orthography & surface
 
@@ -44833,6 +45164,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*x*s*a*n
 OEPalatalFricativeMerger [no-change]: *w*ea*x*s*a*n
 OECjCleanup [no-change]: *w*ea*x*s*a*n
 OEXsMerge: *w*eaXS*a*n
+OEWsIoMerger [no-change]: *w*eaXS*a*n
 
 ## Section 5: Orthography & surface
 
@@ -44968,6 +45300,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*ʝ
 OEPalatalFricativeMerger: *w*é*j
 OECjCleanup [no-change]: *w*é*j
 OEXsMerge [no-change]: *w*é*j
+OEWsIoMerger [no-change]: *w*é*j
 
 ## Section 5: Orthography & surface
 
@@ -45103,6 +45436,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ǣ*p*n
 OEPalatalFricativeMerger [no-change]: *w*ǣ*p*n
 OECjCleanup [no-change]: *w*ǣ*p*n
 OEXsMerge [no-change]: *w*ǣ*p*n
+OEWsIoMerger [no-change]: *w*ǣ*p*n
 
 ## Section 5: Orthography & surface
 
@@ -45238,6 +45572,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*s*l*e
 OEPalatalFricativeMerger [no-change]: *w*é*s*l*e
 OECjCleanup [no-change]: *w*é*s*l*e
 OEXsMerge [no-change]: *w*é*s*l*e
+OEWsIoMerger [no-change]: *w*é*s*l*e
 
 ## Section 5: Orthography & surface
 
@@ -45373,6 +45708,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*d*e*r
 OEPalatalFricativeMerger [no-change]: *w*é*d*e*r
 OECjCleanup [no-change]: *w*é*d*e*r
 OEXsMerge [no-change]: *w*é*d*e*r
+OEWsIoMerger [no-change]: *w*é*d*e*r
 
 ## Section 5: Orthography & surface
 
@@ -45508,6 +45844,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*β*a*n
 OEPalatalFricativeMerger [no-change]: *w*é*β*a*n
 OECjCleanup [no-change]: *w*é*β*a*n
 OEXsMerge [no-change]: *w*é*β*a*n
+OEWsIoMerger [no-change]: *w*é*β*a*n
 
 ## Section 5: Orthography & surface
 
@@ -45643,6 +45980,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*s*t
 OEPalatalFricativeMerger [no-change]: *w*é*s*t
 OECjCleanup [no-change]: *w*é*s*t
 OEXsMerge [no-change]: *w*é*s*t
+OEWsIoMerger [no-change]: *w*é*s*t
 
 ## Section 5: Orthography & surface
 
@@ -45778,6 +46116,7 @@ OELateUnstressedAgSuffix [no-change]: *w*é*θ*e*r
 OEPalatalFricativeMerger [no-change]: *w*é*θ*e*r
 OECjCleanup [no-change]: *w*é*θ*e*r
 OEXsMerge [no-change]: *w*é*θ*e*r
+OEWsIoMerger [no-change]: *w*é*θ*e*r
 
 ## Section 5: Orthography & surface
 
@@ -45913,6 +46252,7 @@ OELateUnstressedAgSuffix [no-change]: *x*w*æ*l
 OEPalatalFricativeMerger [no-change]: *x*w*æ*l
 OECjCleanup [no-change]: *x*w*æ*l
 OEXsMerge [no-change]: *x*w*æ*l
+OEWsIoMerger [no-change]: *x*w*æ*l
 
 ## Section 5: Orthography & surface
 
@@ -46048,6 +46388,7 @@ OELateUnstressedAgSuffix [no-change]: *x*w*ḯ*l
 OEPalatalFricativeMerger [no-change]: *x*w*ḯ*l
 OECjCleanup [no-change]: *x*w*ḯ*l
 OEXsMerge [no-change]: *x*w*ḯ*l
+OEWsIoMerger [no-change]: *x*w*ḯ*l
 
 ## Section 5: Orthography & surface
 
@@ -46183,6 +46524,7 @@ OELateUnstressedAgSuffix [no-change]: *x*w*ḯ*n*a*n
 OEPalatalFricativeMerger [no-change]: *x*w*ḯ*n*a*n
 OECjCleanup [no-change]: *x*w*ḯ*n*a*n
 OEXsMerge [no-change]: *x*w*ḯ*n*a*n
+OEWsIoMerger [no-change]: *x*w*ḯ*n*a*n
 
 ## Section 5: Orthography & surface
 
@@ -46318,6 +46660,7 @@ OELateUnstressedAgSuffix [no-change]: *x*ō*r*e
 OEPalatalFricativeMerger [no-change]: *x*ō*r*e
 OECjCleanup [no-change]: *x*ō*r*e
 OEXsMerge [no-change]: *x*ō*r*e
+OEWsIoMerger [no-change]: *x*ō*r*e
 
 ## Section 5: Orthography & surface
 
@@ -46453,6 +46796,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ú*d*u*w*e
 OEPalatalFricativeMerger [no-change]: *w*ú*d*u*w*e
 OECjCleanup [no-change]: *w*ú*d*u*w*e
 OEXsMerge [no-change]: *w*ú*d*u*w*e
+OEWsIoMerger [no-change]: *w*ú*d*u*w*e
 
 ## Section 5: Orthography & surface
 
@@ -46588,6 +46932,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*l*d*a*n
 OEPalatalFricativeMerger [no-change]: *w*ea*l*d*a*n
 OECjCleanup [no-change]: *w*ea*l*d*a*n
 OEXsMerge [no-change]: *w*ea*l*d*a*n
+OEWsIoMerger [no-change]: *w*ea*l*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -46723,6 +47068,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ḯ*β
 OEPalatalFricativeMerger [no-change]: *w*ḯ*β
 OECjCleanup [no-change]: *w*ḯ*β
 OEXsMerge [no-change]: *w*ḯ*β
+OEWsIoMerger [no-change]: *w*ḯ*β
 
 ## Section 5: Orthography & surface
 
@@ -46858,6 +47204,7 @@ OELateUnstressedAgSuffix [no-change]: *w*i*x*t
 OEPalatalFricativeMerger [no-change]: *w*i*x*t
 OECjCleanup [no-change]: *w*i*x*t
 OEXsMerge [no-change]: *w*i*x*t
+OEWsIoMerger [no-change]: *w*i*x*t
 
 ## Section 5: Orthography & surface
 
@@ -46993,6 +47340,7 @@ OELateUnstressedAgSuffix [no-change]: *w*i*l*l*a*n
 OEPalatalFricativeMerger [no-change]: *w*i*l*l*a*n
 OECjCleanup [no-change]: *w*i*l*l*a*n
 OEXsMerge [no-change]: *w*i*l*l*a*n
+OEWsIoMerger [no-change]: *w*i*l*l*a*n
 
 ## Section 5: Orthography & surface
 
@@ -47128,6 +47476,7 @@ OELateUnstressedAgSuffix [no-change]: *w*i*l*l*a
 OEPalatalFricativeMerger [no-change]: *w*i*l*l*a
 OECjCleanup [no-change]: *w*i*l*l*a
 OEXsMerge [no-change]: *w*i*l*l*a
+OEWsIoMerger [no-change]: *w*i*l*l*a
 
 ## Section 5: Orthography & surface
 
@@ -47263,6 +47612,7 @@ OELateUnstressedAgSuffix [no-change]: *w*í*n*d*a*n
 OEPalatalFricativeMerger [no-change]: *w*í*n*d*a*n
 OECjCleanup [no-change]: *w*í*n*d*a*n
 OEXsMerge [no-change]: *w*í*n*d*a*n
+OEWsIoMerger [no-change]: *w*í*n*d*a*n
 
 ## Section 5: Orthography & surface
 
@@ -47398,6 +47748,7 @@ OELateUnstressedAgSuffix [no-change]: *w*í*n*t*e*r
 OEPalatalFricativeMerger [no-change]: *w*í*n*t*e*r
 OECjCleanup [no-change]: *w*í*n*t*e*r
 OEXsMerge [no-change]: *w*í*n*t*e*r
+OEWsIoMerger [no-change]: *w*í*n*t*e*r
 
 ## Section 5: Orthography & surface
 
@@ -47533,6 +47884,7 @@ OELateUnstressedAgSuffix: *w*ḯ*θ*i*ʝ
 OEPalatalFricativeMerger: *w*ḯ*θ*i*j
 OECjCleanup [no-change]: *w*ḯ*θ*i*j
 OEXsMerge [no-change]: *w*ḯ*θ*i*j
+OEWsIoMerger [no-change]: *w*ḯ*θ*i*j
 
 ## Section 5: Orthography & surface
 
@@ -47668,6 +48020,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ea*l*d
 OEPalatalFricativeMerger [no-change]: *w*ea*l*d
 OECjCleanup [no-change]: *w*ea*l*d
 OEXsMerge [no-change]: *w*ea*l*d
+OEWsIoMerger [no-change]: *w*ea*l*d
 
 ## Section 5: Orthography & surface
 
@@ -47803,6 +48156,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ú*n*d*o*r
 OEPalatalFricativeMerger [no-change]: *w*ú*n*d*o*r
 OECjCleanup [no-change]: *w*ú*n*d*o*r
 OEXsMerge [no-change]: *w*ú*n*d*o*r
+OEWsIoMerger [no-change]: *w*ú*n*d*o*r
 
 ## Section 5: Orthography & surface
 
@@ -47938,6 +48292,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ó*r*d
 OEPalatalFricativeMerger [no-change]: *w*ó*r*d
 OECjCleanup [no-change]: *w*ó*r*d
 OEXsMerge [no-change]: *w*ó*r*d
+OEWsIoMerger [no-change]: *w*ó*r*d
 
 ## Section 5: Orthography & surface
 
@@ -48073,6 +48428,7 @@ OELateUnstressedAgSuffix [no-change]: *w*éo*r*o*l*d
 OEPalatalFricativeMerger [no-change]: *w*éo*r*o*l*d
 OECjCleanup [no-change]: *w*éo*r*o*l*d
 OEXsMerge [no-change]: *w*éo*r*o*l*d
+OEWsIoMerger [no-change]: *w*éo*r*o*l*d
 
 ## Section 5: Orthography & surface
 
@@ -48208,6 +48564,7 @@ OELateUnstressedAgSuffix [no-change]: *w*y*r*m
 OEPalatalFricativeMerger [no-change]: *w*y*r*m
 OECjCleanup [no-change]: *w*y*r*m
 OEXsMerge [no-change]: *w*y*r*m
+OEWsIoMerger [no-change]: *w*y*r*m
 
 ## Section 5: Orthography & surface
 
@@ -48343,6 +48700,7 @@ OELateUnstressedAgSuffix [no-change]: *w*r*í*n*g*a*n
 OEPalatalFricativeMerger [no-change]: *w*r*í*n*g*a*n
 OECjCleanup [no-change]: *w*r*í*n*g*a*n
 OEXsMerge [no-change]: *w*r*í*n*g*a*n
+OEWsIoMerger [no-change]: *w*r*í*n*g*a*n
 
 ## Section 5: Orthography & surface
 
@@ -48478,6 +48836,7 @@ OELateUnstressedAgSuffix [no-change]: *ʝ*ea*r*n
 OEPalatalFricativeMerger: *j*ea*r*n
 OECjCleanup [no-change]: *j*ea*r*n
 OEXsMerge [no-change]: *j*ea*r*n
+OEWsIoMerger [no-change]: *j*ea*r*n
 
 ## Section 5: Orthography & surface
 
@@ -48613,6 +48972,7 @@ OELateUnstressedAgSuffix [no-change]: *j*ēa*r
 OEPalatalFricativeMerger [no-change]: *j*ēa*r
 OECjCleanup [no-change]: *j*ēa*r
 OEXsMerge [no-change]: *j*ēa*r
+OEWsIoMerger [no-change]: *j*ēa*r
 
 ## Section 5: Orthography & surface
 
@@ -48748,6 +49108,7 @@ OELateUnstressedAgSuffix [no-change]: *j*ó*k
 OEPalatalFricativeMerger [no-change]: *j*ó*k
 OECjCleanup [no-change]: *j*ó*k
 OEXsMerge [no-change]: *j*ó*k
+OEWsIoMerger [no-change]: *j*ó*k
 
 ## Section 5: Orthography & surface
 
@@ -48883,6 +49244,7 @@ OELateUnstressedAgSuffix [no-change]: *j*ú*g*u*θ
 OEPalatalFricativeMerger [no-change]: *j*ú*g*u*θ
 OECjCleanup [no-change]: *j*ú*g*u*θ
 OEXsMerge [no-change]: *j*ú*g*u*θ
+OEWsIoMerger [no-change]: *j*ú*g*u*θ
 
 ## Section 5: Orthography & surface
 
@@ -49018,6 +49380,7 @@ OELateUnstressedAgSuffix [no-change]: *m*a*k*a
 OEPalatalFricativeMerger [no-change]: *m*a*k*a
 OECjCleanup [no-change]: *m*a*k*a
 OEXsMerge [no-change]: *m*a*k*a
+OEWsIoMerger [no-change]: *m*a*k*a
 
 ## Section 5: Orthography & surface
 
@@ -49153,6 +49516,7 @@ OELateUnstressedAgSuffix [no-change]: *m*a*k*a*θ
 OEPalatalFricativeMerger [no-change]: *m*a*k*a*θ
 OECjCleanup [no-change]: *m*a*k*a*θ
 OEXsMerge [no-change]: *m*a*k*a*θ
+OEWsIoMerger [no-change]: *m*a*k*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -49288,6 +49652,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*r*a
 OEPalatalFricativeMerger [no-change]: *b*ó*r*a
 OECjCleanup [no-change]: *b*ó*r*a
 OEXsMerge [no-change]: *b*ó*r*a
+OEWsIoMerger [no-change]: *b*ó*r*a
 
 ## Section 5: Orthography & surface
 
@@ -49423,6 +49788,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*r*a*θ
 OEPalatalFricativeMerger [no-change]: *b*ó*r*a*θ
 OECjCleanup [no-change]: *b*ó*r*a*θ
 OEXsMerge [no-change]: *b*ó*r*a*θ
+OEWsIoMerger [no-change]: *b*ó*r*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -49558,6 +49924,7 @@ OELateUnstressedAgSuffix [no-change]: *l*éo*r*n*a
 OEPalatalFricativeMerger [no-change]: *l*éo*r*n*a
 OECjCleanup [no-change]: *l*éo*r*n*a
 OEXsMerge [no-change]: *l*éo*r*n*a
+OEWsIoMerger [no-change]: *l*éo*r*n*a
 
 ## Section 5: Orthography & surface
 
@@ -49693,6 +50060,7 @@ OELateUnstressedAgSuffix [no-change]: *l*éo*r*n*a*θ
 OEPalatalFricativeMerger [no-change]: *l*éo*r*n*a*θ
 OECjCleanup [no-change]: *l*éo*r*n*a*θ
 OEXsMerge [no-change]: *l*éo*r*n*a*θ
+OEWsIoMerger [no-change]: *l*éo*r*n*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -49828,6 +50196,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*k*k*a
 OEPalatalFricativeMerger [no-change]: *l*í*k*k*a
 OECjCleanup [no-change]: *l*í*k*k*a
 OEXsMerge [no-change]: *l*í*k*k*a
+OEWsIoMerger [no-change]: *l*í*k*k*a
 
 ## Section 5: Orthography & surface
 
@@ -49963,6 +50332,7 @@ OELateUnstressedAgSuffix [no-change]: *l*í*k*k*a*θ
 OEPalatalFricativeMerger [no-change]: *l*í*k*k*a*θ
 OECjCleanup [no-change]: *l*í*k*k*a*θ
 OEXsMerge [no-change]: *l*í*k*k*a*θ
+OEWsIoMerger [no-change]: *l*í*k*k*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -50098,6 +50468,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ḗa*w*a
 OEPalatalFricativeMerger [no-change]: *ʃ*ḗa*w*a
 OECjCleanup [no-change]: *ʃ*ḗa*w*a
 OEXsMerge [no-change]: *ʃ*ḗa*w*a
+OEWsIoMerger [no-change]: *ʃ*ḗa*w*a
 
 ## Section 5: Orthography & surface
 
@@ -50233,6 +50604,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*ḗa*w*a*θ
 OEPalatalFricativeMerger [no-change]: *ʃ*ḗa*w*a*θ
 OECjCleanup [no-change]: *ʃ*ḗa*w*a*θ
 OEXsMerge [no-change]: *ʃ*ḗa*w*a*θ
+OEWsIoMerger [no-change]: *ʃ*ḗa*w*a*θ
 
 ## Section 5: Orthography & surface
 
@@ -50368,6 +50740,7 @@ OELateUnstressedAgSuffix [no-change]: *x*w*ā
 OEPalatalFricativeMerger [no-change]: *x*w*ā
 OECjCleanup [no-change]: *x*w*ā
 OEXsMerge [no-change]: *x*w*ā
+OEWsIoMerger [no-change]: *x*w*ā
 
 ## Section 5: Orthography & surface
 
@@ -50503,6 +50876,7 @@ OELateUnstressedAgSuffix [no-change]: *ēo*w
 OEPalatalFricativeMerger [no-change]: *ēo*w
 OECjCleanup [no-change]: *ēo*w
 OEXsMerge [no-change]: *ēo*w
+OEWsIoMerger [no-change]: *ēo*w
 
 ## Section 5: Orthography & surface
 
@@ -50638,6 +51012,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ú*n*d*u*d*e
 OEPalatalFricativeMerger [no-change]: *w*ú*n*d*u*d*e
 OECjCleanup [no-change]: *w*ú*n*d*u*d*e
 OEXsMerge [no-change]: *w*ú*n*d*u*d*e
+OEWsIoMerger [no-change]: *w*ú*n*d*u*d*e
 
 ## Section 5: Orthography & surface
 
@@ -50773,6 +51148,7 @@ OELateUnstressedAgSuffix [no-change]: *s*ā*w*a*n
 OEPalatalFricativeMerger [no-change]: *s*ā*w*a*n
 OECjCleanup [no-change]: *s*ā*w*a*n
 OEXsMerge [no-change]: *s*ā*w*a*n
+OEWsIoMerger [no-change]: *s*ā*w*a*n
 
 ## Section 5: Orthography & surface
 
@@ -50908,6 +51284,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ǣ*w*a*n
 OEPalatalFricativeMerger [no-change]: *l*ǣ*w*a*n
 OECjCleanup [no-change]: *l*ǣ*w*a*n
 OEXsMerge [no-change]: *l*ǣ*w*a*n
+OEWsIoMerger [no-change]: *l*ǣ*w*a*n
 
 ## Section 5: Orthography & surface
 
@@ -51043,6 +51420,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ō*x*t*e
 OEPalatalFricativeMerger [no-change]: *θ*ō*x*t*e
 OECjCleanup [no-change]: *θ*ō*x*t*e
 OEXsMerge [no-change]: *θ*ō*x*t*e
+OEWsIoMerger [no-change]: *θ*ō*x*t*e
 
 ## Section 5: Orthography & surface
 
@@ -51178,6 +51556,7 @@ OELateUnstressedAgSuffix [no-change]: *ç*īe*w*e*s
 OEPalatalFricativeMerger [no-change]: *ç*īe*w*e*s
 OECjCleanup [no-change]: *ç*īe*w*e*s
 OEXsMerge [no-change]: *ç*īe*w*e*s
+OEWsIoMerger [no-change]: *ç*īe*w*e*s
 
 ## Section 5: Orthography & surface
 
@@ -51313,6 +51692,7 @@ OELateUnstressedAgSuffix [no-change]: *θ*ǣ*r
 OEPalatalFricativeMerger [no-change]: *θ*ǣ*r
 OECjCleanup [no-change]: *θ*ǣ*r
 OEXsMerge [no-change]: *θ*ǣ*r
+OEWsIoMerger [no-change]: *θ*ǣ*r
 
 ## Section 5: Orthography & surface
 
@@ -51448,6 +51828,7 @@ OELateUnstressedAgSuffix [no-change]: *x*w*ǣ*r
 OEPalatalFricativeMerger [no-change]: *x*w*ǣ*r
 OECjCleanup [no-change]: *x*w*ǣ*r
 OEXsMerge [no-change]: *x*w*ǣ*r
+OEWsIoMerger [no-change]: *x*w*ǣ*r
 
 ## Section 5: Orthography & surface
 
@@ -51583,6 +51964,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ȳ*l*θ*e
 OEPalatalFricativeMerger [no-change]: *f*ȳ*l*θ*e
 OECjCleanup [no-change]: *f*ȳ*l*θ*e
 OEXsMerge [no-change]: *f*ȳ*l*θ*e
+OEWsIoMerger [no-change]: *f*ȳ*l*θ*e
 
 ## Section 5: Orthography & surface
 
@@ -51718,6 +52100,7 @@ OELateUnstressedAgSuffix [no-change]: *éo*r*θ*k*u*n*d*e
 OEPalatalFricativeMerger [no-change]: *éo*r*θ*k*u*n*d*e
 OECjCleanup [no-change]: *éo*r*θ*k*u*n*d*e
 OEXsMerge [no-change]: *éo*r*θ*k*u*n*d*e
+OEWsIoMerger [no-change]: *éo*r*θ*k*u*n*d*e
 
 ## Section 5: Orthography & surface
 
@@ -51853,6 +52236,7 @@ OELateUnstressedAgSuffix [no-change]: *l*ȳ*t*e*l*u
 OEPalatalFricativeMerger [no-change]: *l*ȳ*t*e*l*u
 OECjCleanup [no-change]: *l*ȳ*t*e*l*u
 OEXsMerge [no-change]: *l*ȳ*t*e*l*u
+OEWsIoMerger [no-change]: *l*ȳ*t*e*l*u
 
 ## Section 5: Orthography & surface
 
@@ -51988,6 +52372,7 @@ OELateUnstressedAgSuffix [no-change]: *n*īe*t*e*n*u
 OEPalatalFricativeMerger [no-change]: *n*īe*t*e*n*u
 OECjCleanup [no-change]: *n*īe*t*e*n*u
 OEXsMerge [no-change]: *n*īe*t*e*n*u
+OEWsIoMerger [no-change]: *n*īe*t*e*n*u
 
 ## Section 5: Orthography & surface
 
@@ -52123,6 +52508,7 @@ OELateUnstressedAgSuffix [no-change]: *ʃ*y*t*e*l
 OEPalatalFricativeMerger [no-change]: *ʃ*y*t*e*l
 OECjCleanup [no-change]: *ʃ*y*t*e*l
 OEXsMerge [no-change]: *ʃ*y*t*e*l
+OEWsIoMerger [no-change]: *ʃ*y*t*e*l
 
 ## Section 5: Orthography & surface
 
@@ -52258,6 +52644,7 @@ OELateUnstressedAgSuffix [no-change]: *b*e*d*d*e
 OEPalatalFricativeMerger [no-change]: *b*e*d*d*e
 OECjCleanup [no-change]: *b*e*d*d*e
 OEXsMerge [no-change]: *b*e*d*d*e
+OEWsIoMerger [no-change]: *b*e*d*d*e
 
 ## Section 5: Orthography & surface
 
@@ -52393,6 +52780,7 @@ OELateUnstressedAgSuffix [no-change]: *k*y*n*n*e*s
 OEPalatalFricativeMerger [no-change]: *k*y*n*n*e*s
 OECjCleanup [no-change]: *k*y*n*n*e*s
 OEXsMerge [no-change]: *k*y*n*n*e*s
+OEWsIoMerger [no-change]: *k*y*n*n*e*s
 
 ## Section 5: Orthography & surface
 
@@ -52401,14 +52789,147 @@ OEWsPalatalGlide [no-change]: *k*y*n*n*e*s
 OldEnglishRemoveStars: cynnes
 OldEnglishSurface [no-change]: cynnes
 
+--- see ---
+PROTO: *séxwaną
+INPUT_CONTEXT: SC098; stress=stressed; finality=final
+EXPECTED: sēon
+OUTPUTS: sēon
 
-=== BUCKET: breaking_missing (1) ===
+
+## Section 1: Proto-Germanic consonant inheritance
+
+EnglishProtoInput: *s*é*x*w*a*n*ą
+PGmcGmSimplification [no-change]: *s*é*x*w*a*n*ą
+PGmcNasalLossBeforeX [no-change]: *s*é*x*w*a*n*ą
+RootNounNomZLoss [no-change]: *s*é*x*w*a*n*ą
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *s*é*x*w*a*n*ą
+PNWGmcAToUBeforeM [no-change]: *s*é*x*w*a*n*ą
+PNWGmcLongELowering [no-change]: *s*é*x*w*a*n*ą
+PNWGmcNStemNLoss [no-change]: *s*é*x*w*a*n*ą
+PWGmcEarlyIApocope [no-change]: *s*é*x*w*a*n*ą
+PWGmcFinalOrLowering [no-change]: *s*é*x*w*a*n*ą
+PWGmcCoronalWAssimilation [no-change]: *s*é*x*w*a*n*ą
+OEWWSimplification [no-change]: *s*é*x*w*a*n*ą
+PWGmcIjContraction [no-change]: *s*é*x*w*a*n*ą
+PWGmcJGemination [no-change]: *s*é*x*w*a*n*ą
+PWGmcSyllabicJ [no-change]: *s*é*x*w*a*n*ą
+PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*w*a*n*ą
+EAFLThVoicing [no-change]: *s*é*x*w*a*n*ą
+PWGmcDentalHardening [no-change]: *s*é*x*w*a*n*ą
+PWGmcEndinglessAw [no-change]: *s*é*x*w*a*n*ą
+PNWGmcILowering [no-change]: *s*é*x*w*a*n*ą
+PNWGmcULowering [no-change]: *s*é*x*w*a*n*ą
+PNWGmcStressedMonosyllableORaising [no-change]: *s*é*x*w*a*n*ą
+PNWGmcFinalLongORaising [no-change]: *s*é*x*w*a*n*ą
+EAFFinalZDeletion [no-change]: *s*é*x*w*a*n*ą
+PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*x*w*a*n*ą
+MonosyllabicFinalZLoss [no-change]: *s*é*x*w*a*n*ą
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *s*é*x*w*a*n*ą
+EAFRhotacism [no-change]: *s*é*x*w*a*n*ą
+PNWGmcMnDissimilation [no-change]: *s*é*x*w*a*n*ą
+EAFNasalSpirantLengthening [no-change]: *s*é*x*w*a*n*ą
+EAFNasalSpirantLoss [no-change]: *s*é*x*w*a*n*ą
+EAFHiatusWInsertion [no-change]: *s*é*x*w*a*n*ą
+EAFLongANasalRounding [no-change]: *s*é*x*w*a*n*ą
+EAFNasalizedLowRounding [no-change]: *s*é*x*w*a*n*ą
+EAFLongAFronting [no-change]: *s*é*x*w*a*n*ą
+OEStressFootContext [no-change]: *s*é*x*w*a*n*ą
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *s*é*x*w*a*n*ą
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *s*é*x*w*a*n*ą
+OEAuBrightening [no-change]: *s*é*x*w*a*n*ą
+OEEwLongDiphthong [no-change]: *s*é*x*w*a*n*ą
+OEJWWSimplification [no-change]: *s*é*x*w*a*n*ą
+OEJGlideIO [no-change]: *s*é*x*w*a*n*ą
+OEDiphthongLeveling [no-change]: *s*é*x*w*a*n*ą
+OEAwLongDiphthong [no-change]: *s*é*x*w*a*n*ą
+OECompoundLinkingSyncope [no-change]: *s*é*x*w*a*n*ą
+OEStripSecondaryStress [no-change]: *s*é*x*w*a*n*ą
+OEInterStressRaising [no-change]: *s*é*x*w*a*n*ą
+OEWICombinativeUUmlaut [no-change]: *s*é*x*w*a*n*ą
+PWGmcFinalBareALoss [no-change]: *s*é*x*w*a*n*ą
+NWGmcInStemNLoss [no-change]: *s*é*x*w*a*n*ą
+PWGmcSurvivingBimoricOUnrounding [no-change]: *s*é*x*w*a*n*ą
+EAFBrighteningUnstressed [no-change]: *s*é*x*w*a*n*ą
+EAFBrightening [no-change]: *s*é*x*w*a*n*ą
+EAFBrighteningLongFinal [no-change]: *s*é*x*w*a*n*ą
+OEBreaking: *s*éo*x*w*a*n*ą
+OEVelarFricativePalatalization [no-change]: *s*éo*x*w*a*n*ą
+OEARestoration [no-change]: *s*éo*x*w*a*n*ą
+OEHeavySyllableNasalApocope: *s*éo*x*w*a*n
+OESecondaryNasalization: *s*éo*x*w*ą*n
+SieversLawSyncope [no-change]: *s*éo*x*w*ą*n
+OESkPalatalization [no-change]: *s*éo*x*w*ą*n
+OEVelarPalatalization [no-change]: *s*éo*x*w*ą*n
+OEPrefixAReduction [no-change]: *s*éo*x*w*ą*n
+OEPostVelarWLoss: *s*éo*x*ą*n
+OEWsPalatalDiphthongization [no-change]: *s*éo*x*ą*n
+OEIUmlaut [no-change]: *s*éo*x*ą*n
+OEWLossBeforeI [no-change]: *s*éo*x*ą*n
+OELatePalatalDiphthong [no-change]: *s*éo*x*ą*n
+OEJClusterCoalescence [no-change]: *s*éo*x*ą*n
+OEBackMutation [no-change]: *s*éo*x*ą*n
+OEWsPalatalUmlaut [no-change]: *s*éo*x*ą*n
+OEWeakTailNasalLoss [no-change]: *s*éo*x*ą*n
+OEWeightMarkers [no-change]: *s*éo*x*ą*n
+OENonHighSyn [no-change]: *s*éo*x*ą*n
+PGmcBAllophony [no-change]: *s*éo*x*ą*n
+OEMedLongShort [no-change]: *s*éo*x*ą*n
+OEHighVowelApocope [no-change]: *s*éo*x*ą*n
+OEMedialSyncope [no-change]: *s*éo*x*ą*n
+OEHighLinkSyncope [no-change]: *s*éo*x*ą*n
+OELAdjacentSyncope [no-change]: *s*éo*x*ą*n
+OEHighStressDecode [no-change]: *s*éo*x*ą*n
+OEDentalAssimilation [no-change]: *s*éo*x*ą*n
+OEPreconsonantalDegemination [no-change]: *s*éo*x*ą*n
+OEEarlyOShortening [no-change]: *s*éo*x*ą*n
+OEUnstressedFrontingEarly [no-change]: *s*éo*x*ą*n
+OELateOShortening [no-change]: *s*éo*x*ą*n
+OEMedUnstressedORaising [no-change]: *s*éo*x*ą*n
+OEFinalUnstressedOLowering [no-change]: *s*éo*x*ą*n
+OEUnstressedLongVowelShortening [no-change]: *s*éo*x*ą*n
+OEUnstressedAEMerger [no-change]: *s*éo*x*ą*n
+OEMedUnstressedILowering1 [no-change]: *s*éo*x*ą*n
+OEMedUnstressedILowering [no-change]: *s*éo*x*ą*n
+OEMedUnstressedULowering [no-change]: *s*éo*x*ą*n
+OEPrefixIReduction [no-change]: *s*éo*x*ą*n
+OEWeakTailReduction: *s*éo*x*a*n
+OEJLossAfterHeavy [no-change]: *s*éo*x*a*n
+OEFinalGeminateSimplification [no-change]: *s*éo*x*a*n
+OEJStrengtheningAfterFrontDiphthong [no-change]: *s*éo*x*a*n
+OEIntervocalicJVocalization [no-change]: *s*éo*x*a*n
+OEUnstressedEIContraction [no-change]: *s*éo*x*a*n
+OEWeightCleanup [no-change]: *s*éo*x*a*n
+OEHLoss: *s*éo*a*n
+OEContraction: *s*ḗo*n
+OERMetathesis [no-change]: *s*ḗo*n
+OEEpentheticVowel [no-change]: *s*ḗo*n
+OELateUnstressedAgSuffix [no-change]: *s*ḗo*n
+OEPalatalFricativeMerger [no-change]: *s*ḗo*n
+OECjCleanup [no-change]: *s*ḗo*n
+OEXsMerge [no-change]: *s*ḗo*n
+OEWsIoMerger [no-change]: *s*ḗo*n
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography [no-change]: *s*ḗo*n
+OEWsPalatalGlide [no-change]: *s*ḗo*n
+OldEnglishRemoveStars: sēon
+OldEnglishSurface [no-change]: sēon
 
 --- filter ---
 PROTO: *sḯx
 INPUT_CONTEXT: SC098; stress=stressed; finality=final
 EXPECTED: sēoh
-OUTPUTS: sīoh
+OUTPUTS: sēoh
 
 
 ## Section 1: Proto-Germanic consonant inheritance
@@ -52531,151 +53052,153 @@ OELateUnstressedAgSuffix [no-change]: *s*īo*x
 OEPalatalFricativeMerger [no-change]: *s*īo*x
 OECjCleanup [no-change]: *s*īo*x
 OEXsMerge [no-change]: *s*īo*x
+OEWsIoMerger: *s*ēo*x
 
 ## Section 5: Orthography & surface
 
-OldEnglishOrthography: *s*īoh
-OEWsPalatalGlide [no-change]: *s*īoh
-OldEnglishRemoveStars: sīoh
-OldEnglishSurface [no-change]: sīoh
+OldEnglishOrthography: *s*ēoh
+OEWsPalatalGlide [no-change]: *s*ēoh
+OldEnglishRemoveStars: sēoh
+OldEnglishSurface [no-change]: sēoh
 
 
 === BUCKET: long_vowel_missing (1) ===
 
---- see ---
-PROTO: *séxwaną
+--- call ---
+PROTO: *gakáwiθi
 INPUT_CONTEXT: SC098; stress=stressed; finality=final
-EXPECTED: sēon
-OUTPUTS: seoan
+EXPECTED: ġeċīġð
+OUTPUTS: ġeceiþ
 
 
 ## Section 1: Proto-Germanic consonant inheritance
 
-EnglishProtoInput: *s*é*x*w*a*n*ą
-PGmcGmSimplification [no-change]: *s*é*x*w*a*n*ą
-PGmcNasalLossBeforeX [no-change]: *s*é*x*w*a*n*ą
-RootNounNomZLoss [no-change]: *s*é*x*w*a*n*ą
+EnglishProtoInput: *g*a*k*á*w*i*θ*i
+PGmcGmSimplification [no-change]: *g*a*k*á*w*i*θ*i
+PGmcNasalLossBeforeX [no-change]: *g*a*k*á*w*i*θ*i
+RootNounNomZLoss [no-change]: *g*a*k*á*w*i*θ*i
 
 ## Section 2: Northwest and West Germanic developments
 
-PNWGmcUnstressedAiMonophthongization [no-change]: *s*é*x*w*a*n*ą
-PNWGmcAToUBeforeM [no-change]: *s*é*x*w*a*n*ą
-PNWGmcLongELowering [no-change]: *s*é*x*w*a*n*ą
-PNWGmcNStemNLoss [no-change]: *s*é*x*w*a*n*ą
-PWGmcEarlyIApocope [no-change]: *s*é*x*w*a*n*ą
-PWGmcFinalOrLowering [no-change]: *s*é*x*w*a*n*ą
-PWGmcCoronalWAssimilation [no-change]: *s*é*x*w*a*n*ą
-OEWWSimplification [no-change]: *s*é*x*w*a*n*ą
-PWGmcIjContraction [no-change]: *s*é*x*w*a*n*ą
-PWGmcJGemination [no-change]: *s*é*x*w*a*n*ą
-PWGmcSyllabicJ [no-change]: *s*é*x*w*a*n*ą
-PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*w*a*n*ą
-EAFLThVoicing [no-change]: *s*é*x*w*a*n*ą
-PWGmcDentalHardening [no-change]: *s*é*x*w*a*n*ą
-PWGmcEndinglessAw [no-change]: *s*é*x*w*a*n*ą
-PNWGmcILowering [no-change]: *s*é*x*w*a*n*ą
-PNWGmcULowering [no-change]: *s*é*x*w*a*n*ą
-PNWGmcStressedMonosyllableORaising [no-change]: *s*é*x*w*a*n*ą
-PNWGmcFinalLongORaising [no-change]: *s*é*x*w*a*n*ą
-EAFFinalZDeletion [no-change]: *s*é*x*w*a*n*ą
-PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*x*w*a*n*ą
-MonosyllabicFinalZLoss [no-change]: *s*é*x*w*a*n*ą
-PNWGmcMonosyllabicFinalRLengthening [no-change]: *s*é*x*w*a*n*ą
-EAFRhotacism [no-change]: *s*é*x*w*a*n*ą
-PNWGmcMnDissimilation [no-change]: *s*é*x*w*a*n*ą
-EAFNasalSpirantLengthening [no-change]: *s*é*x*w*a*n*ą
-EAFNasalSpirantLoss [no-change]: *s*é*x*w*a*n*ą
-EAFHiatusWInsertion [no-change]: *s*é*x*w*a*n*ą
-EAFLongANasalRounding [no-change]: *s*é*x*w*a*n*ą
-EAFNasalizedLowRounding [no-change]: *s*é*x*w*a*n*ą
-EAFLongAFronting [no-change]: *s*é*x*w*a*n*ą
-OEStressFootContext [no-change]: *s*é*x*w*a*n*ą
+PNWGmcUnstressedAiMonophthongization [no-change]: *g*a*k*á*w*i*θ*i
+PNWGmcAToUBeforeM [no-change]: *g*a*k*á*w*i*θ*i
+PNWGmcLongELowering [no-change]: *g*a*k*á*w*i*θ*i
+PNWGmcNStemNLoss [no-change]: *g*a*k*á*w*i*θ*i
+PWGmcEarlyIApocope: *g*a*k*á*w*i*θ
+PWGmcFinalOrLowering [no-change]: *g*a*k*á*w*i*θ
+PWGmcCoronalWAssimilation [no-change]: *g*a*k*á*w*i*θ
+OEWWSimplification [no-change]: *g*a*k*á*w*i*θ
+PWGmcIjContraction [no-change]: *g*a*k*á*w*i*θ
+PWGmcJGemination [no-change]: *g*a*k*á*w*i*θ
+PWGmcSyllabicJ [no-change]: *g*a*k*á*w*i*θ
+PNWGmcPreconsonantalXLoss [no-change]: *g*a*k*á*w*i*θ
+EAFLThVoicing [no-change]: *g*a*k*á*w*i*θ
+PWGmcDentalHardening [no-change]: *g*a*k*á*w*i*θ
+PWGmcEndinglessAw [no-change]: *g*a*k*á*w*i*θ
+PNWGmcILowering [no-change]: *g*a*k*á*w*i*θ
+PNWGmcULowering [no-change]: *g*a*k*á*w*i*θ
+PNWGmcStressedMonosyllableORaising [no-change]: *g*a*k*á*w*i*θ
+PNWGmcFinalLongORaising [no-change]: *g*a*k*á*w*i*θ
+EAFFinalZDeletion [no-change]: *g*a*k*á*w*i*θ
+PWGmcUnstressedWordFinalIApocope [no-change]: *g*a*k*á*w*i*θ
+MonosyllabicFinalZLoss [no-change]: *g*a*k*á*w*i*θ
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *g*a*k*á*w*i*θ
+EAFRhotacism [no-change]: *g*a*k*á*w*i*θ
+PNWGmcMnDissimilation [no-change]: *g*a*k*á*w*i*θ
+EAFNasalSpirantLengthening [no-change]: *g*a*k*á*w*i*θ
+EAFNasalSpirantLoss [no-change]: *g*a*k*á*w*i*θ
+EAFHiatusWInsertion [no-change]: *g*a*k*á*w*i*θ
+EAFLongANasalRounding [no-change]: *g*a*k*á*w*i*θ
+EAFNasalizedLowRounding [no-change]: *g*a*k*á*w*i*θ
+EAFLongAFronting [no-change]: *g*a*k*á*w*i*θ
+OEStressFootContext [no-change]: *g*a*k*á*w*i*θ
 
 ## Section 3: Early Anglo-Frisian (North Sea Germanic)
 
-EAFAiMonophthongization [no-change]: *s*é*x*w*a*n*ą
+EAFAiMonophthongization [no-change]: *g*a*k*á*w*i*θ
 
 ## Section 4: Old English
 
-OEAwwjResolution [no-change]: *s*é*x*w*a*n*ą
-OEAuBrightening [no-change]: *s*é*x*w*a*n*ą
-OEEwLongDiphthong [no-change]: *s*é*x*w*a*n*ą
-OEJWWSimplification [no-change]: *s*é*x*w*a*n*ą
-OEJGlideIO [no-change]: *s*é*x*w*a*n*ą
-OEDiphthongLeveling [no-change]: *s*é*x*w*a*n*ą
-OEAwLongDiphthong [no-change]: *s*é*x*w*a*n*ą
-OECompoundLinkingSyncope [no-change]: *s*é*x*w*a*n*ą
-OEStripSecondaryStress [no-change]: *s*é*x*w*a*n*ą
-OEInterStressRaising [no-change]: *s*é*x*w*a*n*ą
-OEWICombinativeUUmlaut [no-change]: *s*é*x*w*a*n*ą
-PWGmcFinalBareALoss [no-change]: *s*é*x*w*a*n*ą
-NWGmcInStemNLoss [no-change]: *s*é*x*w*a*n*ą
-PWGmcSurvivingBimoricOUnrounding [no-change]: *s*é*x*w*a*n*ą
-EAFBrighteningUnstressed [no-change]: *s*é*x*w*a*n*ą
-EAFBrightening [no-change]: *s*é*x*w*a*n*ą
-EAFBrighteningLongFinal [no-change]: *s*é*x*w*a*n*ą
-OEBreaking: *s*éo*x*w*a*n*ą
-OEVelarFricativePalatalization [no-change]: *s*éo*x*w*a*n*ą
-OEARestoration [no-change]: *s*éo*x*w*a*n*ą
-OEHeavySyllableNasalApocope: *s*éo*x*w*a*n
-OESecondaryNasalization: *s*éo*x*w*ą*n
-SieversLawSyncope [no-change]: *s*éo*x*w*ą*n
-OESkPalatalization [no-change]: *s*éo*x*w*ą*n
-OEVelarPalatalization [no-change]: *s*éo*x*w*ą*n
-OEPrefixAReduction [no-change]: *s*éo*x*w*ą*n
-OEPostVelarWLoss: *s*éo*x*ą*n
-OEWsPalatalDiphthongization [no-change]: *s*éo*x*ą*n
-OEIUmlaut [no-change]: *s*éo*x*ą*n
-OEWLossBeforeI [no-change]: *s*éo*x*ą*n
-OELatePalatalDiphthong [no-change]: *s*éo*x*ą*n
-OEJClusterCoalescence [no-change]: *s*éo*x*ą*n
-OEBackMutation [no-change]: *s*éo*x*ą*n
-OEWsPalatalUmlaut [no-change]: *s*éo*x*ą*n
-OEWeakTailNasalLoss [no-change]: *s*éo*x*ą*n
-OEWeightMarkers [no-change]: *s*éo*x*ą*n
-OENonHighSyn [no-change]: *s*éo*x*ą*n
-PGmcBAllophony [no-change]: *s*éo*x*ą*n
-OEMedLongShort [no-change]: *s*éo*x*ą*n
-OEHighVowelApocope [no-change]: *s*éo*x*ą*n
-OEMedialSyncope [no-change]: *s*éo*x*ą*n
-OEHighLinkSyncope [no-change]: *s*éo*x*ą*n
-OELAdjacentSyncope [no-change]: *s*éo*x*ą*n
-OEHighStressDecode [no-change]: *s*éo*x*ą*n
-OEDentalAssimilation [no-change]: *s*éo*x*ą*n
-OEPreconsonantalDegemination [no-change]: *s*éo*x*ą*n
-OEEarlyOShortening [no-change]: *s*éo*x*ą*n
-OEUnstressedFrontingEarly [no-change]: *s*éo*x*ą*n
-OELateOShortening [no-change]: *s*éo*x*ą*n
-OEMedUnstressedORaising [no-change]: *s*éo*x*ą*n
-OEFinalUnstressedOLowering [no-change]: *s*éo*x*ą*n
-OEUnstressedLongVowelShortening [no-change]: *s*éo*x*ą*n
-OEUnstressedAEMerger [no-change]: *s*éo*x*ą*n
-OEMedUnstressedILowering1 [no-change]: *s*éo*x*ą*n
-OEMedUnstressedILowering [no-change]: *s*éo*x*ą*n
-OEMedUnstressedULowering [no-change]: *s*éo*x*ą*n
-OEPrefixIReduction [no-change]: *s*éo*x*ą*n
-OEWeakTailReduction: *s*éo*x*a*n
-OEJLossAfterHeavy [no-change]: *s*éo*x*a*n
-OEFinalGeminateSimplification [no-change]: *s*éo*x*a*n
-OEJStrengtheningAfterFrontDiphthong [no-change]: *s*éo*x*a*n
-OEIntervocalicJVocalization [no-change]: *s*éo*x*a*n
-OEUnstressedEIContraction [no-change]: *s*éo*x*a*n
-OEWeightCleanup [no-change]: *s*éo*x*a*n
-OEHLoss: *s*éo*a*n
-OEContraction [no-change]: *s*éo*a*n
-OERMetathesis [no-change]: *s*éo*a*n
-OEEpentheticVowel [no-change]: *s*éo*a*n
-OELateUnstressedAgSuffix [no-change]: *s*éo*a*n
-OEPalatalFricativeMerger [no-change]: *s*éo*a*n
-OECjCleanup [no-change]: *s*éo*a*n
-OEXsMerge [no-change]: *s*éo*a*n
+OEAwwjResolution [no-change]: *g*a*k*á*w*i*θ
+OEAuBrightening [no-change]: *g*a*k*á*w*i*θ
+OEEwLongDiphthong [no-change]: *g*a*k*á*w*i*θ
+OEJWWSimplification [no-change]: *g*a*k*á*w*i*θ
+OEJGlideIO [no-change]: *g*a*k*á*w*i*θ
+OEDiphthongLeveling [no-change]: *g*a*k*á*w*i*θ
+OEAwLongDiphthong [no-change]: *g*a*k*á*w*i*θ
+OECompoundLinkingSyncope [no-change]: *g*a*k*á*w*i*θ
+OEStripSecondaryStress [no-change]: *g*a*k*á*w*i*θ
+OEInterStressRaising [no-change]: *g*a*k*á*w*i*θ
+OEWICombinativeUUmlaut [no-change]: *g*a*k*á*w*i*θ
+PWGmcFinalBareALoss [no-change]: *g*a*k*á*w*i*θ
+NWGmcInStemNLoss [no-change]: *g*a*k*á*w*i*θ
+PWGmcSurvivingBimoricOUnrounding [no-change]: *g*a*k*á*w*i*θ
+EAFBrighteningUnstressed: *g*æ*k*á*w*i*θ
+EAFBrightening: *g*æ*k*æ*w*i*θ
+EAFBrighteningLongFinal [no-change]: *g*æ*k*æ*w*i*θ
+OEBreaking [no-change]: *g*æ*k*æ*w*i*θ
+OEVelarFricativePalatalization [no-change]: *g*æ*k*æ*w*i*θ
+OEARestoration [no-change]: *g*æ*k*æ*w*i*θ
+OEHeavySyllableNasalApocope [no-change]: *g*æ*k*æ*w*i*θ
+OESecondaryNasalization [no-change]: *g*æ*k*æ*w*i*θ
+SieversLawSyncope [no-change]: *g*æ*k*æ*w*i*θ
+OESkPalatalization [no-change]: *g*æ*k*æ*w*i*θ
+OEVelarPalatalization: *ʝ*æ*k*æ*w*i*θ
+OEPrefixAReduction: *ʝ*i*k*æ*w*i*θ
+OEPostVelarWLoss [no-change]: *ʝ*i*k*æ*w*i*θ
+OEWsPalatalDiphthongization [no-change]: *ʝ*i*k*æ*w*i*θ
+OEIUmlaut: *ʝ*i*k*e*w*i*θ
+OEWLossBeforeI: *ʝ*i*k*e*i*θ
+OELatePalatalDiphthong [no-change]: *ʝ*i*k*e*i*θ
+OEJClusterCoalescence [no-change]: *ʝ*i*k*e*i*θ
+OEBackMutation [no-change]: *ʝ*i*k*e*i*θ
+OEWsPalatalUmlaut [no-change]: *ʝ*i*k*e*i*θ
+OEWeakTailNasalLoss [no-change]: *ʝ*i*k*e*i*θ
+OEWeightMarkers [no-change]: *ʝ*i*k*e*i*θ
+OENonHighSyn [no-change]: *ʝ*i*k*e*i*θ
+PGmcBAllophony [no-change]: *ʝ*i*k*e*i*θ
+OEMedLongShort [no-change]: *ʝ*i*k*e*i*θ
+OEHighVowelApocope [no-change]: *ʝ*i*k*e*i*θ
+OEMedialSyncope [no-change]: *ʝ*i*k*e*i*θ
+OEHighLinkSyncope [no-change]: *ʝ*i*k*e*i*θ
+OELAdjacentSyncope [no-change]: *ʝ*i*k*e*i*θ
+OEHighStressDecode [no-change]: *ʝ*i*k*e*i*θ
+OEDentalAssimilation [no-change]: *ʝ*i*k*e*i*θ
+OEPreconsonantalDegemination [no-change]: *ʝ*i*k*e*i*θ
+OEEarlyOShortening [no-change]: *ʝ*i*k*e*i*θ
+OEUnstressedFrontingEarly [no-change]: *ʝ*i*k*e*i*θ
+OELateOShortening [no-change]: *ʝ*i*k*e*i*θ
+OEMedUnstressedORaising [no-change]: *ʝ*i*k*e*i*θ
+OEFinalUnstressedOLowering [no-change]: *ʝ*i*k*e*i*θ
+OEUnstressedLongVowelShortening [no-change]: *ʝ*i*k*e*i*θ
+OEUnstressedAEMerger [no-change]: *ʝ*i*k*e*i*θ
+OEMedUnstressedILowering1 [no-change]: *ʝ*i*k*e*i*θ
+OEMedUnstressedILowering [no-change]: *ʝ*i*k*e*i*θ
+OEMedUnstressedULowering [no-change]: *ʝ*i*k*e*i*θ
+OEPrefixIReduction: *ʝ*e*k*e*i*θ
+OEWeakTailReduction [no-change]: *ʝ*e*k*e*i*θ
+OEJLossAfterHeavy [no-change]: *ʝ*e*k*e*i*θ
+OEFinalGeminateSimplification [no-change]: *ʝ*e*k*e*i*θ
+OEJStrengtheningAfterFrontDiphthong [no-change]: *ʝ*e*k*e*i*θ
+OEIntervocalicJVocalization [no-change]: *ʝ*e*k*e*i*θ
+OEUnstressedEIContraction [no-change]: *ʝ*e*k*e*i*θ
+OEWeightCleanup [no-change]: *ʝ*e*k*e*i*θ
+OEHLoss [no-change]: *ʝ*e*k*e*i*θ
+OEContraction [no-change]: *ʝ*e*k*e*i*θ
+OERMetathesis [no-change]: *ʝ*e*k*e*i*θ
+OEEpentheticVowel [no-change]: *ʝ*e*k*e*i*θ
+OELateUnstressedAgSuffix [no-change]: *ʝ*e*k*e*i*θ
+OEPalatalFricativeMerger: *j*e*k*e*i*θ
+OECjCleanup [no-change]: *j*e*k*e*i*θ
+OEXsMerge [no-change]: *j*e*k*e*i*θ
+OEWsIoMerger [no-change]: *j*e*k*e*i*θ
 
 ## Section 5: Orthography & surface
 
-OldEnglishOrthography [no-change]: *s*éo*a*n
-OEWsPalatalGlide [no-change]: *s*éo*a*n
-OldEnglishRemoveStars: seoan
-OldEnglishSurface [no-change]: seoan
+OldEnglishOrthography: ġ*e*k*e*iþ
+OEWsPalatalGlide [no-change]: ġ*e*k*e*iþ
+OldEnglishRemoveStars: ġeceiþ
+OldEnglishSurface [no-change]: ġeceiþ
 
 
 === BUCKET: final_vowel_extra (1) ===
@@ -52807,6 +53330,7 @@ OELateUnstressedAgSuffix [no-change]: *s*t*r*ēa
 OEPalatalFricativeMerger [no-change]: *s*t*r*ēa
 OECjCleanup [no-change]: *s*t*r*ēa
 OEXsMerge [no-change]: *s*t*r*ēa
+OEWsIoMerger [no-change]: *s*t*r*ēa
 
 ## Section 5: Orthography & surface
 
@@ -52945,6 +53469,7 @@ OELateUnstressedAgSuffix [no-change]: *t*a*p*p*a
 OEPalatalFricativeMerger [no-change]: *t*a*p*p*a
 OECjCleanup [no-change]: *t*a*p*p*a
 OEXsMerge [no-change]: *t*a*p*p*a
+OEWsIoMerger [no-change]: *t*a*p*p*a
 
 ## Section 5: Orthography & surface
 
@@ -53083,6 +53608,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ȳ*r
 OEPalatalFricativeMerger [no-change]: *f*ȳ*r
 OECjCleanup [no-change]: *f*ȳ*r
 OEXsMerge [no-change]: *f*ȳ*r
+OEWsIoMerger [no-change]: *f*ȳ*r
 
 ## Section 5: Orthography & surface
 
@@ -53090,144 +53616,6 @@ OldEnglishOrthography [no-change]: *f*ȳ*r
 OEWsPalatalGlide [no-change]: *f*ȳ*r
 OldEnglishRemoveStars: fȳr
 OldEnglishSurface [no-change]: fȳr
-
-
-=== BUCKET: breaking_extra_other (1) ===
-
---- call ---
-PROTO: *gakáwiθi
-INPUT_CONTEXT: SC098; stress=stressed; finality=final
-EXPECTED: ġeċēð
-OUTPUTS: ġecēaiþ
-
-
-## Section 1: Proto-Germanic consonant inheritance
-
-EnglishProtoInput: *g*a*k*á*w*i*θ*i
-PGmcGmSimplification [no-change]: *g*a*k*á*w*i*θ*i
-PGmcNasalLossBeforeX [no-change]: *g*a*k*á*w*i*θ*i
-RootNounNomZLoss [no-change]: *g*a*k*á*w*i*θ*i
-
-## Section 2: Northwest and West Germanic developments
-
-PNWGmcUnstressedAiMonophthongization [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcAToUBeforeM [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcLongELowering [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcNStemNLoss [no-change]: *g*a*k*á*w*i*θ*i
-PWGmcEarlyIApocope: *g*a*k*á*w*i*θ
-PWGmcFinalOrLowering [no-change]: *g*a*k*á*w*i*θ
-PWGmcCoronalWAssimilation [no-change]: *g*a*k*á*w*i*θ
-OEWWSimplification [no-change]: *g*a*k*á*w*i*θ
-PWGmcIjContraction [no-change]: *g*a*k*á*w*i*θ
-PWGmcJGemination [no-change]: *g*a*k*á*w*i*θ
-PWGmcSyllabicJ [no-change]: *g*a*k*á*w*i*θ
-PNWGmcPreconsonantalXLoss [no-change]: *g*a*k*á*w*i*θ
-EAFLThVoicing [no-change]: *g*a*k*á*w*i*θ
-PWGmcDentalHardening [no-change]: *g*a*k*á*w*i*θ
-PWGmcEndinglessAw [no-change]: *g*a*k*á*w*i*θ
-PNWGmcILowering [no-change]: *g*a*k*á*w*i*θ
-PNWGmcULowering [no-change]: *g*a*k*á*w*i*θ
-PNWGmcStressedMonosyllableORaising [no-change]: *g*a*k*á*w*i*θ
-PNWGmcFinalLongORaising [no-change]: *g*a*k*á*w*i*θ
-EAFFinalZDeletion [no-change]: *g*a*k*á*w*i*θ
-PWGmcUnstressedWordFinalIApocope [no-change]: *g*a*k*á*w*i*θ
-MonosyllabicFinalZLoss [no-change]: *g*a*k*á*w*i*θ
-PNWGmcMonosyllabicFinalRLengthening [no-change]: *g*a*k*á*w*i*θ
-EAFRhotacism [no-change]: *g*a*k*á*w*i*θ
-PNWGmcMnDissimilation [no-change]: *g*a*k*á*w*i*θ
-EAFNasalSpirantLengthening [no-change]: *g*a*k*á*w*i*θ
-EAFNasalSpirantLoss [no-change]: *g*a*k*á*w*i*θ
-EAFHiatusWInsertion [no-change]: *g*a*k*á*w*i*θ
-EAFLongANasalRounding [no-change]: *g*a*k*á*w*i*θ
-EAFNasalizedLowRounding [no-change]: *g*a*k*á*w*i*θ
-EAFLongAFronting [no-change]: *g*a*k*á*w*i*θ
-OEStressFootContext [no-change]: *g*a*k*á*w*i*θ
-
-## Section 3: Early Anglo-Frisian (North Sea Germanic)
-
-EAFAiMonophthongization [no-change]: *g*a*k*á*w*i*θ
-
-## Section 4: Old English
-
-OEAwwjResolution [no-change]: *g*a*k*á*w*i*θ
-OEAuBrightening [no-change]: *g*a*k*á*w*i*θ
-OEEwLongDiphthong [no-change]: *g*a*k*á*w*i*θ
-OEJWWSimplification [no-change]: *g*a*k*á*w*i*θ
-OEJGlideIO [no-change]: *g*a*k*á*w*i*θ
-OEDiphthongLeveling [no-change]: *g*a*k*á*w*i*θ
-OEAwLongDiphthong: *g*a*k*ḗa*w*i*θ
-OECompoundLinkingSyncope [no-change]: *g*a*k*ḗa*w*i*θ
-OEStripSecondaryStress [no-change]: *g*a*k*ḗa*w*i*θ
-OEInterStressRaising [no-change]: *g*a*k*ḗa*w*i*θ
-OEWICombinativeUUmlaut [no-change]: *g*a*k*ḗa*w*i*θ
-PWGmcFinalBareALoss [no-change]: *g*a*k*ḗa*w*i*θ
-NWGmcInStemNLoss [no-change]: *g*a*k*ḗa*w*i*θ
-PWGmcSurvivingBimoricOUnrounding [no-change]: *g*a*k*ḗa*w*i*θ
-EAFBrighteningUnstressed: *g*æ*k*ḗa*w*i*θ
-EAFBrightening [no-change]: *g*æ*k*ḗa*w*i*θ
-EAFBrighteningLongFinal [no-change]: *g*æ*k*ḗa*w*i*θ
-OEBreaking [no-change]: *g*æ*k*ḗa*w*i*θ
-OEVelarFricativePalatalization [no-change]: *g*æ*k*ḗa*w*i*θ
-OEARestoration [no-change]: *g*æ*k*ḗa*w*i*θ
-OEHeavySyllableNasalApocope [no-change]: *g*æ*k*ḗa*w*i*θ
-OESecondaryNasalization [no-change]: *g*æ*k*ḗa*w*i*θ
-SieversLawSyncope [no-change]: *g*æ*k*ḗa*w*i*θ
-OESkPalatalization [no-change]: *g*æ*k*ḗa*w*i*θ
-OEVelarPalatalization: *ʝ*æ*k*ḗa*w*i*θ
-OEPrefixAReduction: *ʝ*i*k*ḗa*w*i*θ
-OEPostVelarWLoss [no-change]: *ʝ*i*k*ḗa*w*i*θ
-OEWsPalatalDiphthongization [no-change]: *ʝ*i*k*ḗa*w*i*θ
-OEIUmlaut [no-change]: *ʝ*i*k*ḗa*w*i*θ
-OEWLossBeforeI: *ʝ*i*k*ḗa*i*θ
-OELatePalatalDiphthong [no-change]: *ʝ*i*k*ḗa*i*θ
-OEJClusterCoalescence [no-change]: *ʝ*i*k*ḗa*i*θ
-OEBackMutation [no-change]: *ʝ*i*k*ḗa*i*θ
-OEWsPalatalUmlaut [no-change]: *ʝ*i*k*ḗa*i*θ
-OEWeakTailNasalLoss [no-change]: *ʝ*i*k*ḗa*i*θ
-OEWeightMarkers [no-change]: *ʝ*i*k*ḗa*i*θ
-OENonHighSyn [no-change]: *ʝ*i*k*ḗa*i*θ
-PGmcBAllophony [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedLongShort [no-change]: *ʝ*i*k*ḗa*i*θ
-OEHighVowelApocope [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedialSyncope [no-change]: *ʝ*i*k*ḗa*i*θ
-OEHighLinkSyncope [no-change]: *ʝ*i*k*ḗa*i*θ
-OELAdjacentSyncope [no-change]: *ʝ*i*k*ḗa*i*θ
-OEHighStressDecode [no-change]: *ʝ*i*k*ḗa*i*θ
-OEDentalAssimilation [no-change]: *ʝ*i*k*ḗa*i*θ
-OEPreconsonantalDegemination [no-change]: *ʝ*i*k*ḗa*i*θ
-OEEarlyOShortening [no-change]: *ʝ*i*k*ḗa*i*θ
-OEUnstressedFrontingEarly [no-change]: *ʝ*i*k*ḗa*i*θ
-OELateOShortening [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedUnstressedORaising [no-change]: *ʝ*i*k*ḗa*i*θ
-OEFinalUnstressedOLowering [no-change]: *ʝ*i*k*ḗa*i*θ
-OEUnstressedLongVowelShortening [no-change]: *ʝ*i*k*ḗa*i*θ
-OEUnstressedAEMerger [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedUnstressedILowering1 [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedUnstressedILowering [no-change]: *ʝ*i*k*ḗa*i*θ
-OEMedUnstressedULowering [no-change]: *ʝ*i*k*ḗa*i*θ
-OEPrefixIReduction: *ʝ*e*k*ḗa*i*θ
-OEWeakTailReduction [no-change]: *ʝ*e*k*ḗa*i*θ
-OEJLossAfterHeavy [no-change]: *ʝ*e*k*ḗa*i*θ
-OEFinalGeminateSimplification [no-change]: *ʝ*e*k*ḗa*i*θ
-OEJStrengtheningAfterFrontDiphthong [no-change]: *ʝ*e*k*ḗa*i*θ
-OEIntervocalicJVocalization [no-change]: *ʝ*e*k*ḗa*i*θ
-OEUnstressedEIContraction [no-change]: *ʝ*e*k*ḗa*i*θ
-OEWeightCleanup [no-change]: *ʝ*e*k*ḗa*i*θ
-OEHLoss [no-change]: *ʝ*e*k*ḗa*i*θ
-OEContraction [no-change]: *ʝ*e*k*ḗa*i*θ
-OERMetathesis [no-change]: *ʝ*e*k*ḗa*i*θ
-OEEpentheticVowel [no-change]: *ʝ*e*k*ḗa*i*θ
-OELateUnstressedAgSuffix [no-change]: *ʝ*e*k*ḗa*i*θ
-OEPalatalFricativeMerger: *j*e*k*ḗa*i*θ
-OECjCleanup [no-change]: *j*e*k*ḗa*i*θ
-OEXsMerge [no-change]: *j*e*k*ḗa*i*θ
-
-## Section 5: Orthography & surface
-
-OldEnglishOrthography: ġ*e*k*ḗa*iþ
-OEWsPalatalGlide [no-change]: ġ*e*k*ḗa*iþ
-OldEnglishRemoveStars: ġecēaiþ
-OldEnglishSurface [no-change]: ġecēaiþ
 
 
 === BUCKET: vowel_quality_other (5) ===
@@ -53359,6 +53747,7 @@ OELateUnstressedAgSuffix [no-change]: *b*ó*k*k
 OEPalatalFricativeMerger [no-change]: *b*ó*k*k
 OECjCleanup [no-change]: *b*ó*k*k
 OEXsMerge [no-change]: *b*ó*k*k
+OEWsIoMerger [no-change]: *b*ó*k*k
 
 ## Section 5: Orthography & surface
 
@@ -53494,6 +53883,7 @@ OELateUnstressedAgSuffix [no-change]: *f*ó*g*o*l
 OEPalatalFricativeMerger [no-change]: *f*ó*g*o*l
 OECjCleanup [no-change]: *f*ó*g*o*l
 OEXsMerge [no-change]: *f*ó*g*o*l
+OEWsIoMerger [no-change]: *f*ó*g*o*l
 
 ## Section 5: Orthography & surface
 
@@ -53629,6 +54019,7 @@ OELateUnstressedAgSuffix [no-change]: *r*ó*s*t
 OEPalatalFricativeMerger [no-change]: *r*ó*s*t
 OECjCleanup [no-change]: *r*ó*s*t
 OEXsMerge [no-change]: *r*ó*s*t
+OEWsIoMerger [no-change]: *r*ó*s*t
 
 ## Section 5: Orthography & surface
 
@@ -53764,6 +54155,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ó*l*f
 OEPalatalFricativeMerger [no-change]: *w*ó*l*f
 OECjCleanup [no-change]: *w*ó*l*f
 OEXsMerge [no-change]: *w*ó*l*f
+OEWsIoMerger [no-change]: *w*ó*l*f
 
 ## Section 5: Orthography & surface
 
@@ -53899,6 +54291,7 @@ OELateUnstressedAgSuffix [no-change]: *w*ó*l*l
 OEPalatalFricativeMerger [no-change]: *w*ó*l*l
 OECjCleanup [no-change]: *w*ó*l*l
 OEXsMerge [no-change]: *w*ó*l*l
+OEWsIoMerger [no-change]: *w*ó*l*l
 
 ## Section 5: Orthography & surface
 
@@ -53963,7 +54356,7 @@ withy | *wḯθagą | exp wīþiġ | afb *w*ḯ*θ*æ*g*ą | ar *w*ḯ*θ*æ*g*�
 hue | *xíwjas | exp hīewes | afb *x*īo*w*j*æ*s | ar *ç*īo*w*j*æ*s
 earthly | *érθa-kùnðǭ | exp eorþcunde | afb *é*r*θ*æ*k*ù*n*d*ā | ar *éo*r*θ*æ*k*ù*n*d*ǣ
 kin | *kúnjas | exp cynnes | afb *k*ú*n*n*j*æ*s | ar *k*ú*n*n*j*æ*s
-call | *gakáwiθi | exp ġeċēð | afb *ᶠ*g*æ*k*ḗa*w*i*θ | ar *ᶠ*g*æ*k*ḗa*w*i*θ
+call | *gakáwiθi | exp ġeċīġð | afb *ᶠ*g*æ*k*æ*w*i*θ | ar *ᶠ*g*æ*k*æ*w*i*θ
 
 --- unfronted_by_ar (8) ---
 bake | *bákaną | exp bacan | afb *b*æ*k*a*n*ą | ar *b*a*k*a*n*ą
@@ -54013,7 +54406,7 @@ wield | *wáldaną | exp wealdan | afb *w*æ*l*d*a*n*ą | ar *w*ea*l*d*a*n*ą
 withy | *wḯθagą | exp wīþiġ | afb *w*ḯ*θ*æ*g*ą | ar *w*ḯ*θ*æ*g*ą
 hue | *xíwjas | exp hīewes | afb *x*īo*w*j*æ*s | ar *ç*īo*w*j*æ*s
 kin | *kúnjas | exp cynnes | afb *k*ú*n*n*j*æ*s | ar *k*ú*n*n*j*æ*s
-call | *gakáwiθi | exp ġeċēð | afb *ᶠ*g*æ*k*ḗa*w*i*θ | ar *ᶠ*g*æ*k*ḗa*w*i*θ
+call | *gakáwiθi | exp ġeċīġð | afb *ᶠ*g*æ*k*æ*w*i*θ | ar *ᶠ*g*æ*k*æ*w*i*θ
 
 --- fronting_plus_unfronting_correct (7) ---
 bake | *bákaną | exp bacan | afb *b*æ*k*a*n*ą | ar *b*a*k*a*n*ą
@@ -54193,7 +54586,7 @@ PNWGmcStressedMonosyllableORaising: raw = *ᵘ*íu*w*i*z
 PNWGmcFinalLongORaising: raw = *ᵘ*íu*w*i*z
 EAFFinalZDeletion: raw = *ᵘ*íu*w*i
 
---- call | *gakáwiθi | ġeċēð ---
+--- call | *gakáwiθi | ġeċīġð ---
 OEStressFootContext: raw = *ᶠ*g*a*k*á*w*i*θ
 EAFAiMonophthongization: raw = *ᶠ*g*a*k*á*w*i*θ
 OEAwwjResolution: raw = *ᶠ*g*a*k*á*w*i*θ
@@ -54202,64 +54595,64 @@ OEEwLongDiphthong: raw = *ᶠ*g*a*k*á*w*i*θ
 OEJWWSimplification: raw = *ᶠ*g*a*k*á*w*i*θ
 OEJGlideIO: raw = *ᶠ*g*a*k*á*w*i*θ
 OEDiphthongLeveling: raw = *ᶠ*g*a*k*á*w*i*θ
-OEAwLongDiphthong: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-OECompoundLinkingSyncope: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-OEStripSecondaryStress: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-OEInterStressRaising: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-OEWICombinativeUUmlaut: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-PWGmcFinalBareALoss: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-NWGmcInStemNLoss: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-PWGmcSurvivingBimoricOUnrounding: raw = *ᶠ*g*a*k*ḗa*w*i*θ
-EAFBrighteningUnstressed: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-EAFBrightening: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-EAFBrighteningLongFinal: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OEBreaking: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OEVelarFricativePalatalization: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OEARestoration: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OEHeavySyllableNasalApocope: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OESecondaryNasalization: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-SieversLawSyncope: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OESkPalatalization: raw = *ᶠ*g*æ*k*ḗa*w*i*θ
-OEVelarPalatalization: raw = *ᶠ*ʝ*æ*k*ḗa*w*i*θ
-OEPrefixAReduction: raw = *ᶠ*ʝ*i*k*ḗa*w*i*θ
-OEPostVelarWLoss: raw = *ᶠ*ʝ*i*k*ḗa*w*i*θ
-OEWsPalatalDiphthongization: raw = *ᶠ*ʝ*i*k*ḗa*w*i*θ
-OEIUmlaut: raw = *ᶠ*ʝ*i*k*ḗa*w*i*θ
-OEWLossBeforeI: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OELatePalatalDiphthong: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEJClusterCoalescence: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEBackMutation: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEWsPalatalUmlaut: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEWeakTailNasalLoss: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEWeightMarkers: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OENonHighSyn: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-PGmcBAllophony: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedLongShort: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEHighVowelApocope: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedialSyncope: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEHighLinkSyncope: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OELAdjacentSyncope: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEHighStressDecode: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEDentalAssimilation: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEPreconsonantalDegemination: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEEarlyOShortening: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEUnstressedFrontingEarly: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OELateOShortening: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedUnstressedORaising: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEFinalUnstressedOLowering: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEUnstressedLongVowelShortening: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEUnstressedAEMerger: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedUnstressedILowering1: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedUnstressedILowering: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEMedUnstressedULowering: raw = *ᶠ*ʝ*i*k*ḗa*i*θ
-OEPrefixIReduction: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEWeakTailReduction: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEJLossAfterHeavy: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEFinalGeminateSimplification: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEJStrengtheningAfterFrontDiphthong: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEIntervocalicJVocalization: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEUnstressedEIContraction: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
-OEWeightCleanup: raw = *ᶠ*ʝ*e*k*ḗa*i*θ
+OEAwLongDiphthong: raw = *ᶠ*g*a*k*á*w*i*θ
+OECompoundLinkingSyncope: raw = *ᶠ*g*a*k*á*w*i*θ
+OEStripSecondaryStress: raw = *ᶠ*g*a*k*á*w*i*θ
+OEInterStressRaising: raw = *ᶠ*g*a*k*á*w*i*θ
+OEWICombinativeUUmlaut: raw = *ᶠ*g*a*k*á*w*i*θ
+PWGmcFinalBareALoss: raw = *ᶠ*g*a*k*á*w*i*θ
+NWGmcInStemNLoss: raw = *ᶠ*g*a*k*á*w*i*θ
+PWGmcSurvivingBimoricOUnrounding: raw = *ᶠ*g*a*k*á*w*i*θ
+EAFBrighteningUnstressed: raw = *ᶠ*g*æ*k*á*w*i*θ
+EAFBrightening: raw = *ᶠ*g*æ*k*æ*w*i*θ
+EAFBrighteningLongFinal: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OEBreaking: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OEVelarFricativePalatalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OEARestoration: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OEHeavySyllableNasalApocope: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OESecondaryNasalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
+SieversLawSyncope: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OESkPalatalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
+OEVelarPalatalization: raw = *ᶠ*ʝ*æ*k*æ*w*i*θ
+OEPrefixAReduction: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
+OEPostVelarWLoss: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
+OEWsPalatalDiphthongization: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
+OEIUmlaut: raw = *ᶠ*ʝ*i*k*e*w*i*θ
+OEWLossBeforeI: raw = *ᶠ*ʝ*i*k*e*i*θ
+OELatePalatalDiphthong: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEJClusterCoalescence: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEBackMutation: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEWsPalatalUmlaut: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEWeakTailNasalLoss: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEWeightMarkers: raw = *ᶠ*ʝ*i*k*e*i*θ
+OENonHighSyn: raw = *ᶠ*ʝ*i*k*e*i*θ
+PGmcBAllophony: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedLongShort: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEHighVowelApocope: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedialSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEHighLinkSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
+OELAdjacentSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEHighStressDecode: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEDentalAssimilation: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEPreconsonantalDegemination: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEEarlyOShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEUnstressedFrontingEarly: raw = *ᶠ*ʝ*i*k*e*i*θ
+OELateOShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedUnstressedORaising: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEFinalUnstressedOLowering: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEUnstressedLongVowelShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEUnstressedAEMerger: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedUnstressedILowering1: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedUnstressedILowering: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEMedUnstressedULowering: raw = *ᶠ*ʝ*i*k*e*i*θ
+OEPrefixIReduction: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEWeakTailReduction: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEJLossAfterHeavy: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEFinalGeminateSimplification: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEJStrengtheningAfterFrontDiphthong: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEIntervocalicJVocalization: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEUnstressedEIContraction: raw = *ᶠ*ʝ*e*k*e*i*θ
+OEWeightCleanup: raw = *ᶠ*ʝ*e*k*e*i*θ
 
 
 === STAGE FIRING SUMMARY ===
@@ -54389,8 +54782,8 @@ hue :: *xíwjas
 OEDiphthongLeveling: 34
 believe :: *galáubijaną, bow :: *báugijaną, bow :: *báug, bread :: *bráudą, breast :: *bréustą, chew :: *kéwwaną, deer :: *déuzô, dew :: *dáwwō, dream :: *dráugmaz, flea :: *fláuxz, flee :: *fléuxaną, fly :: *fléuganą, forlorn :: *léusaną, four :: *fédwōr, freeze :: *fréusaną, friend :: *fríjōndz, hay :: *xáwją, head :: *xáubudą, hew :: *xáwwaną, leaf :: *láubą, leek :: *láukaz, light :: *léuxtijaną, lye :: *láugō, need :: *náudiz, reek :: *ráukaz, seam :: *sáumaz, shove :: *skáub, stream :: *stráumaz, strew :: *stráwjaną, team :: *táugmaz, thief :: *θéubaz, you :: *ízwiz, livestock :: *náutīnō, straw :: *stráwą
 
-OEAwLongDiphthong: 4
-show :: *skáwōjaną, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, call :: *gakáwiθi
+OEAwLongDiphthong: 3
+show :: *skáwōjaną, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi
 
 OECompoundLinkingSyncope: 0
 
@@ -54415,14 +54808,14 @@ adder :: *nḗdrōn, earth :: *érθōn, heart :: *xértōn, line :: *lḯnōn, 
 EAFBrighteningUnstressed: 19
 ban :: *bánnas, believe :: *galáubijaną, berry :: *bázjas, brand :: *brándas, four :: *fédwōr, hammer :: *xámaraz, honey :: *xúnagą, man :: *mánnas, rainbow :: *régna-bùgô, soul :: *sáiwalǭ, summer :: *súmaraz, swan :: *swánas, thistle :: *θístilas, water :: *wátōr, withy :: *wḯθagą, hue :: *xíwjas, earthly :: *érθa-kùnðǭ, kin :: *kúnjas, call :: *gakáwiθi
 
-EAFBrightening: 81
-bake :: *bákaną, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, belly :: *bálgiz, berry :: *bázjas, calf :: *kálbaz, craft :: *kráftaz, dale :: *dálaz, day :: *dágaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fern :: *fárnaz, flask :: *fláskōniz, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, grass :: *grásą, grave :: *grábaną, guest :: *gástiz, hail :: *xáglą, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, hedge :: *xágjō, hold :: *xáldaną, lade :: *xláðaną, lap :: *láppô, laugh :: *xláxjaną, make :: *mákōjaną, malt :: *máltaz, march :: *márkō, mast :: *mástaz, might :: *máxtiz, nail :: *náglaz, nave :: *nábō, navel :: *nábulô, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, raven :: *xrábnaz, rest :: *rástǭ, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, set :: *sátjaną, shaft :: *skáftą, slay :: *sláxaną, spar :: *spárrô, spare :: *spárōjaną, staff :: *stábaz, stem :: *stámniz, stretch :: *strákkijaną, swallow :: *swálwōn, thatch :: *θáką, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, whale :: *xwálaz, wield :: *wáldaną, wold :: *wálθuz, yarn :: *gárną, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bed :: *bádjai, tap :: *táppô
+EAFBrightening: 82
+bake :: *bákaną, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, belly :: *bálgiz, berry :: *bázjas, calf :: *kálbaz, craft :: *kráftaz, dale :: *dálaz, day :: *dágaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fern :: *fárnaz, flask :: *fláskōniz, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, grass :: *grásą, grave :: *grábaną, guest :: *gástiz, hail :: *xáglą, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, hedge :: *xágjō, hold :: *xáldaną, lade :: *xláðaną, lap :: *láppô, laugh :: *xláxjaną, make :: *mákōjaną, malt :: *máltaz, march :: *márkō, mast :: *mástaz, might :: *máxtiz, nail :: *náglaz, nave :: *nábō, navel :: *nábulô, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, raven :: *xrábnaz, rest :: *rástǭ, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, set :: *sátjaną, shaft :: *skáftą, slay :: *sláxaną, spar :: *spárrô, spare :: *spárōjaną, staff :: *stábaz, stem :: *stámniz, stretch :: *strákkijaną, swallow :: *swálwōn, thatch :: *θáką, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, whale :: *xwálaz, wield :: *wáldaną, wold :: *wálθuz, yarn :: *gárną, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bed :: *bádjai, call :: *gakáwiθi, tap :: *táppô
 
 EAFBrighteningLongFinal: 21
 adder :: *nḗdrōn, earth :: *érθōn, heart :: *xértōn, line :: *lḯnōn, list :: *lḯstōn, nettle :: *nátilōn, nightmare :: *márōn, rest :: *rástǭ, side :: *sḯdōn, soul :: *sáiwalǭ, spindle :: *spénnilǭ, sun :: *súnnōn, swallow :: *swálwōn, toe :: *táixōn, tongue :: *túngōn, wart :: *wártōn, weasel :: *wéslōn, whore :: *xōrōn, widow :: *wíduwōn, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ
 
 OEBreaking: 52
-barrow :: *bérgą, beard :: *bárdaz, belly :: *bálgiz, calf :: *kálbaz, earth :: *érθōn, fall :: *fállaną, fee :: *féx, fern :: *fárnaz, fight :: *féxtaną, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, heart :: *xértōn, hearth :: *xérθaz, herd :: *xérdō, hold :: *xáldaną, knee :: *knéwai, knight :: *knéxtaz, laugh :: *xláxjaną, learn :: *líznōjaną, malt :: *máltaz, march :: *márkō, meed :: *mízdai, might :: *máxtiz, night :: *náxti, salt :: *sáltą, salve :: *sálbō, six :: *séxs, slay :: *sláxaną, smear :: *smérwijaną, spar :: *spárrô, starve :: *stérbaną, swallow :: *swálwōn, sword :: *swérdą, ten :: *téxun, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wax :: *wáxsą, wax :: *wáxsaną, wield :: *wáldaną, wight :: *wéxtiz, wold :: *wálθuz, yarn :: *gárną, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, earthly :: *érθa-kùnðǭ, filter :: *sḯx, see :: *séxwaną
+barrow :: *bérgą, beard :: *bárdaz, belly :: *bálgiz, calf :: *kálbaz, earth :: *érθōn, fall :: *fállaną, fee :: *féx, fern :: *fárnaz, fight :: *féxtaną, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, heart :: *xértōn, hearth :: *xérθaz, herd :: *xérdō, hold :: *xáldaną, knee :: *knéwai, knight :: *knéxtaz, laugh :: *xláxjaną, learn :: *líznōjaną, malt :: *máltaz, march :: *márkō, meed :: *mízdai, might :: *máxtiz, night :: *náxti, salt :: *sáltą, salve :: *sálbō, six :: *séxs, slay :: *sláxaną, smear :: *smérwijaną, spar :: *spárrô, starve :: *stérbaną, swallow :: *swálwōn, sword :: *swérdą, ten :: *téxun, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wax :: *wáxsą, wax :: *wáxsaną, wield :: *wáldaną, wight :: *wéxtiz, wold :: *wálθuz, yarn :: *gárną, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, earthly :: *érθa-kùnðǭ, see :: *séxwaną, filter :: *sḯx
 
 OEVelarFricativePalatalization: 25
 hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hay :: *xáwją, hazel :: *xáslaz, head :: *xáubudą, heart :: *xértōn, hearth :: *xérθaz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hold :: *xáldaną, laugh :: *xláxjaną, toe :: *táixōn, hue :: *xíwjas
@@ -54454,8 +54847,8 @@ sing :: *síngwaną, see :: *séxwaną
 OEWsPalatalDiphthongization: 7
 give :: *gébaną, guest :: *gástiz, shaft :: *skáftą, shear :: *skéraną, sheep :: *skḗpą, shield :: *skélduz, year :: *jḗrą
 
-OEIUmlaut: 74
-believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, birth :: *búrdiz, bore :: *búrōjaną, bow :: *báugijaną, breeches :: *brōkiz, bride :: *brūdiz, cow :: *kūi, deal :: *dáiliz, dill :: *déliz, drench :: *dránkiz, fast :: *fástijaną, fist :: *fúnxstiz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, guest :: *gástiz, handle :: *xándlōjaną, harvest :: *xárbistuz, hay :: *xáwją, heal :: *xáilijaną, heath :: *xáiθiz, hedge :: *xágjō, hind :: *xéndjō, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, learn :: *líznōjaną, lick :: *líkkōjaną, light :: *léuxtijaną, lung :: *lúnganjō, make :: *mákōjaną, mean :: *máinijaną, might :: *máxtiz, need :: *náudiz, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, rye :: *rúgiz, sea :: *sáiwiz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, sheath :: *skáiθiz, show :: *skáwōjaną, singe :: *sángijaną, sit :: *sétjaną, smear :: *smérwijaną, spare :: *spárōjaną, spindle :: *spénnilǭ, spread :: *spráidijaną, start :: *stúrtijaną, stem :: *stámniz, still :: *stéllijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, sunder :: *súndrōjaną, think :: *θánkijaną, thistle :: *θístilas, three :: *θréjez, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, worm :: *wúrmiz, hue :: *xíwjas, filth :: *fūliþǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, fire :: *fūri
+OEIUmlaut: 75
+believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, birth :: *búrdiz, bore :: *búrōjaną, bow :: *báugijaną, breeches :: *brōkiz, bride :: *brūdiz, cow :: *kūi, deal :: *dáiliz, dill :: *déliz, drench :: *dránkiz, fast :: *fástijaną, fist :: *fúnxstiz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, guest :: *gástiz, handle :: *xándlōjaną, harvest :: *xárbistuz, hay :: *xáwją, heal :: *xáilijaną, heath :: *xáiθiz, hedge :: *xágjō, hind :: *xéndjō, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, learn :: *líznōjaną, lick :: *líkkōjaną, light :: *léuxtijaną, lung :: *lúnganjō, make :: *mákōjaną, mean :: *máinijaną, might :: *máxtiz, need :: *náudiz, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, rye :: *rúgiz, sea :: *sáiwiz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, sheath :: *skáiθiz, show :: *skáwōjaną, singe :: *sángijaną, sit :: *sétjaną, smear :: *smérwijaną, spare :: *spárōjaną, spindle :: *spénnilǭ, spread :: *spráidijaną, start :: *stúrtijaną, stem :: *stámniz, still :: *stéllijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, sunder :: *súndrōjaną, think :: *θánkijaną, thistle :: *θístilas, three :: *θréjez, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, worm :: *wúrmiz, hue :: *xíwjas, filth :: *fūliþǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, call :: *gakáwiθi, fire :: *fūri
 
 OEWLossBeforeI: 2
 sea :: *sáiwiz, call :: *gakáwiθi
@@ -54556,8 +54949,8 @@ OEWeightCleanup: 0
 OEHLoss: 5
 flee :: *fléuxaną, slay :: *sláxaną, ten :: *téxun, toe :: *táixōn, see :: *séxwaną
 
-OEContraction: 5
-flee :: *fléuxaną, slay :: *sláxaną, ten :: *téxun, three :: *θréjez, toe :: *táixōn
+OEContraction: 6
+flee :: *fléuxaną, slay :: *sláxaną, ten :: *téxun, three :: *θréjez, toe :: *táixōn, see :: *séxwaną
 
 OERMetathesis: 2
 burst :: *bréstaną, frost :: *frústą
@@ -54576,6 +54969,9 @@ OECjCleanup: 0
 OEXsMerge: 6
 flax :: *fláxsą, fox :: *fúxsaz, ox :: *úxsô, six :: *séxs, wax :: *wáxsą, wax :: *wáxsaną
 
+OEWsIoMerger: 1
+filter :: *sḯx
+
 OldEnglishOrthography: 137
 bath :: *báθą, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bow :: *báugijaną, breeches :: *brōkiz, calf :: *kálbaz, chew :: *kéwwaną, day :: *dágaz, drench :: *dránkiz, earth :: *érθōn, fee :: *féx, fight :: *féxtaną, fish :: *fískaz, flea :: *fláuxz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, furrow :: *fúrx, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hay :: *xáwją, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knight :: *knéxtaz, lade :: *xláðaną, laugh :: *xláxjaną, leather :: *léθrą, lid :: *xlídą, light :: *léuxtijaną, live :: *líbēθi, loath :: *láiθaz, might :: *máxtiz, month :: *mḗnōθz, nail :: *náglaz, neck :: *xnékkô, night :: *náxti, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, rudder :: *rōθraz, rye :: *rúgiz, sail :: *séglą, seek :: *sōkijaną, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, singe :: *sángijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, wain :: *wágnaz, way :: *wégaz, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, wight :: *wéxtiz, withy :: *wḯθagą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (3sg) :: *mákōθi, bore (3sg) :: *búrōθi, learn (3sg) :: *líznōθi, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, dart :: *skútilaz, filter :: *sḯx, call :: *gakáwiθi
 
@@ -54583,6 +54979,6 @@ OEWsPalatalGlide: 2
 yoke :: *júką, youth :: *júgunθ
 
 OldEnglishRemoveStars: 399
-adder :: *nḗdrōn, bake :: *bákaną, ban :: *bánnas, barrow :: *bérgą, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, beaver :: *bébruz, beech :: *bōkō, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bier :: *bḗrō, bind :: *bíndaną, birth :: *búrdiz, blood :: *blōdą, board :: *búrdą, bone :: *báiną, book :: *bōkz, bore :: *búrōjaną, bosom :: *bōsmaz, both :: *bō, bottom :: *búttmaz, bough :: *bōguz, bow :: *báugijaną, bow :: *báug, bow :: *búgô, bower :: *būrą, brand :: *brándas, bread :: *bráudą, break :: *brékaną, breast :: *bréustą, breeches :: *brōkiz, bride :: *brūdiz, bring :: *brínganą, brook :: *brūkaną, burst :: *bréstaną, calf :: *kálbaz, chew :: *kéwwaną, climb :: *klímbaną, comb :: *kámbaz, corn :: *kúrną, cow :: *kūi, craft :: *kráftaz, crop :: *krúppaz, cud :: *kwéðuz, dale :: *dálaz, day :: *dágaz, deal :: *dáiliz, deed :: *dḗdiz, deer :: *déuzô, dew :: *dáwwō, dill :: *déliz, do :: *dōną, door :: *dúrą, dough :: *dáigaz, dream :: *dráugmaz, drench :: *dránkiz, drink :: *drínkaną, drive :: *drḯbaną, earth :: *érθōn, eat :: *étaną, eel :: *ḗlaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fee :: *féx, fell :: *féllą, fern :: *fárnaz, field :: *félθuz, fight :: *féxtaną, find :: *fúnðanai, finger :: *fíngraz, fish :: *fískaz, fist :: *fúnxstiz, flask :: *fláskōniz, flax :: *fláxsą, flea :: *fláuxz, flee :: *fléuxaną, flesh :: *fláiskiz, flood :: *flōduz, fly :: *fléuganą, foal :: *fúlô, fodder :: *fōdrą, fold :: *fálθaną, folk :: *fúlką, follow :: *fúlgijaną, forlorn :: *léusaną, four :: *fédwōr, fox :: *fúxsaz, freeze :: *fréusaną, friend :: *fríjōndz, fright :: *fúrxtīnaz, frost :: *frústą, furrow :: *fúrx, gall :: *gállô, gang :: *gángaz, ghost :: *gáistaz, gift :: *gíftiz, give :: *gébaną, god :: *gúdą, gold :: *gúlθą, goose :: *gánsz, grass :: *grásą, grave :: *grábaną, gripe :: *grḯpaną, ground :: *grúnduz, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hay :: *xáwją, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knead :: *knédaną, knee :: *knéwai, knight :: *knéxtaz, knob :: *knúbbô, lade :: *xláðaną, land :: *lándą, lap :: *láppô, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, leaf :: *láubą, learn :: *líznōjaną, leather :: *léθrą, leek :: *láukaz, let :: *lḗtaną, lick :: *líkkōjaną, lid :: *xlídą, life :: *lḯbą, light :: *léuxtijaną, lime :: *lḯmą, linden :: *líndō, line :: *lḯnōn, list :: *lḯstōn, live :: *líbēθi, liver :: *líbrō, loam :: *láimą, loath :: *láiθaz, lock :: *lúką, lock :: *lúkkaz, louse :: *lūsz, lung :: *lúnganjō, lust :: *lústuz, lye :: *láugō, make :: *mákōjaną, malt :: *máltaz, man :: *mánnas, march :: *márkō, mast :: *mástaz, meal :: *mḗlą, mean :: *máinijaną, meed :: *mízdai, might :: *máxtiz, milk :: *mélukz, month :: *mḗnōθz, mood :: *mōdaz, mother :: *mōdēr, nail :: *náglaz, name :: *námô, nave :: *nábō, navel :: *nábulô, neck :: *xnékkô, need :: *náudiz, needle :: *nḗðlō, nest :: *nístą, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, nine :: *nígun, nose :: *núsō, one :: *áinaz, oven :: *úfnaz, ox :: *úxsô, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, read :: *rḗdaną, reek :: *ráukaz, rest :: *rástǭ, ride :: *rḯdaną, rind :: *ríndō, coat :: *rúkkaz, rood :: *rōdō, room :: *rūmą, rope :: *ráipą, rudder :: *rōθraz, run :: *rínnaną, rye :: *rúgiz, sail :: *séglą, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, sea :: *sáiwiz, seam :: *sáumaz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, seven :: *sébun, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, side :: *sḯdōn, sieve :: *síbi, sing :: *síngwaną, singe :: *sángijaną, sister :: *swéstēr, sit :: *sétjaną, six :: *séxs, slay :: *sláxaną, sleep :: *slḗpaną, slime :: *slḯmą, smear :: *smérwijaną, snow :: *snáiwaz, sorrow :: *súrgō, soul :: *sáiwalǭ, span :: *spánnaną, span :: *spánnai, spar :: *spárrô, spare :: *spárōjaną, spear :: *spéru, spin :: *spínnaną, spindle :: *spénnilǭ, spoon :: *spḗnuz, spread :: *spráidijaną, spur :: *spúrô, staff :: *stábaz, start :: *stúrtijaną, starve :: *stérbaną, steal :: *stélaną, stem :: *stámniz, still :: *stéllijaną, stock :: *stúkkaz, stone :: *stáinaz, stool :: *stōlaz, stork :: *stúrkaz, storm :: *stúrmaz, stream :: *stráumaz, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, stud :: *stōdą, summer :: *súmaraz, sun :: *súnnōn, sunder :: *súndrōjaną, sup :: *sūpaną, swallow :: *swálwōn, swan :: *swánas, swell :: *swéllaną, swim :: *swímmaną, swine :: *swḯną, sword :: *swérdą, team :: *táugmaz, ten :: *téxun, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, tick :: *tíkkô, tide :: *tḯdiz, timber :: *tímbrą, toe :: *táixōn, token :: *táikną, tongs :: *tángō, tongue :: *túngōn, town :: *tūną, tread :: *trédaną, trough :: *trúgą, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, way :: *wégaz, weapon :: *wḗpną, weasel :: *wéslōn, weather :: *wédrą, weave :: *wébaną, west :: *wéstą, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, widow :: *wíduwōn, wield :: *wáldaną, wife :: *wḯbą, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, wind :: *wíndaną, winter :: *wíntruz, withy :: *wḯθagą, wold :: *wálθuz, wonder :: *wúndrą, word :: *wúrdą, world :: *wír-àldiz, worm :: *wúrmiz, wring :: *wrínganą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bore (iptv.2sg) :: *búrô, bore (3sg) :: *búrōθi, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, lick (iptv.2sg) :: *líkkô, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, you :: *ízwiz, wound :: *wúndōdē, sow :: *sḗaną, betray :: *lḗwijaną, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, filter :: *sḯx, see :: *séxwaną, straw :: *stráwą, tap :: *táppô, fire :: *fūri, call :: *gakáwiθi, buck :: *búkkaz, fowl :: *fúglaz, rust :: *rústaz, wolf :: *wúlfaz, wool :: *wúllō
+adder :: *nḗdrōn, bake :: *bákaną, ban :: *bánnas, barrow :: *bérgą, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, beaver :: *bébruz, beech :: *bōkō, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bier :: *bḗrō, bind :: *bíndaną, birth :: *búrdiz, blood :: *blōdą, board :: *búrdą, bone :: *báiną, book :: *bōkz, bore :: *búrōjaną, bosom :: *bōsmaz, both :: *bō, bottom :: *búttmaz, bough :: *bōguz, bow :: *báugijaną, bow :: *báug, bow :: *búgô, bower :: *būrą, brand :: *brándas, bread :: *bráudą, break :: *brékaną, breast :: *bréustą, breeches :: *brōkiz, bride :: *brūdiz, bring :: *brínganą, brook :: *brūkaną, burst :: *bréstaną, calf :: *kálbaz, chew :: *kéwwaną, climb :: *klímbaną, comb :: *kámbaz, corn :: *kúrną, cow :: *kūi, craft :: *kráftaz, crop :: *krúppaz, cud :: *kwéðuz, dale :: *dálaz, day :: *dágaz, deal :: *dáiliz, deed :: *dḗdiz, deer :: *déuzô, dew :: *dáwwō, dill :: *déliz, do :: *dōną, door :: *dúrą, dough :: *dáigaz, dream :: *dráugmaz, drench :: *dránkiz, drink :: *drínkaną, drive :: *drḯbaną, earth :: *érθōn, eat :: *étaną, eel :: *ḗlaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fee :: *féx, fell :: *féllą, fern :: *fárnaz, field :: *félθuz, fight :: *féxtaną, find :: *fúnðanai, finger :: *fíngraz, fish :: *fískaz, fist :: *fúnxstiz, flask :: *fláskōniz, flax :: *fláxsą, flea :: *fláuxz, flee :: *fléuxaną, flesh :: *fláiskiz, flood :: *flōduz, fly :: *fléuganą, foal :: *fúlô, fodder :: *fōdrą, fold :: *fálθaną, folk :: *fúlką, follow :: *fúlgijaną, forlorn :: *léusaną, four :: *fédwōr, fox :: *fúxsaz, freeze :: *fréusaną, friend :: *fríjōndz, fright :: *fúrxtīnaz, frost :: *frústą, furrow :: *fúrx, gall :: *gállô, gang :: *gángaz, ghost :: *gáistaz, gift :: *gíftiz, give :: *gébaną, god :: *gúdą, gold :: *gúlθą, goose :: *gánsz, grass :: *grásą, grave :: *grábaną, gripe :: *grḯpaną, ground :: *grúnduz, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hay :: *xáwją, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knead :: *knédaną, knee :: *knéwai, knight :: *knéxtaz, knob :: *knúbbô, lade :: *xláðaną, land :: *lándą, lap :: *láppô, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, leaf :: *láubą, learn :: *líznōjaną, leather :: *léθrą, leek :: *láukaz, let :: *lḗtaną, lick :: *líkkōjaną, lid :: *xlídą, life :: *lḯbą, light :: *léuxtijaną, lime :: *lḯmą, linden :: *líndō, line :: *lḯnōn, list :: *lḯstōn, live :: *líbēθi, liver :: *líbrō, loam :: *láimą, loath :: *láiθaz, lock :: *lúką, lock :: *lúkkaz, louse :: *lūsz, lung :: *lúnganjō, lust :: *lústuz, lye :: *láugō, make :: *mákōjaną, malt :: *máltaz, man :: *mánnas, march :: *márkō, mast :: *mástaz, meal :: *mḗlą, mean :: *máinijaną, meed :: *mízdai, might :: *máxtiz, milk :: *mélukz, month :: *mḗnōθz, mood :: *mōdaz, mother :: *mōdēr, nail :: *náglaz, name :: *námô, nave :: *nábō, navel :: *nábulô, neck :: *xnékkô, need :: *náudiz, needle :: *nḗðlō, nest :: *nístą, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, nine :: *nígun, nose :: *núsō, one :: *áinaz, oven :: *úfnaz, ox :: *úxsô, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, read :: *rḗdaną, reek :: *ráukaz, rest :: *rástǭ, ride :: *rḯdaną, rind :: *ríndō, coat :: *rúkkaz, rood :: *rōdō, room :: *rūmą, rope :: *ráipą, rudder :: *rōθraz, run :: *rínnaną, rye :: *rúgiz, sail :: *séglą, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, sea :: *sáiwiz, seam :: *sáumaz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, seven :: *sébun, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, side :: *sḯdōn, sieve :: *síbi, sing :: *síngwaną, singe :: *sángijaną, sister :: *swéstēr, sit :: *sétjaną, six :: *séxs, slay :: *sláxaną, sleep :: *slḗpaną, slime :: *slḯmą, smear :: *smérwijaną, snow :: *snáiwaz, sorrow :: *súrgō, soul :: *sáiwalǭ, span :: *spánnaną, span :: *spánnai, spar :: *spárrô, spare :: *spárōjaną, spear :: *spéru, spin :: *spínnaną, spindle :: *spénnilǭ, spoon :: *spḗnuz, spread :: *spráidijaną, spur :: *spúrô, staff :: *stábaz, start :: *stúrtijaną, starve :: *stérbaną, steal :: *stélaną, stem :: *stámniz, still :: *stéllijaną, stock :: *stúkkaz, stone :: *stáinaz, stool :: *stōlaz, stork :: *stúrkaz, storm :: *stúrmaz, stream :: *stráumaz, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, stud :: *stōdą, summer :: *súmaraz, sun :: *súnnōn, sunder :: *súndrōjaną, sup :: *sūpaną, swallow :: *swálwōn, swan :: *swánas, swell :: *swéllaną, swim :: *swímmaną, swine :: *swḯną, sword :: *swérdą, team :: *táugmaz, ten :: *téxun, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, tick :: *tíkkô, tide :: *tḯdiz, timber :: *tímbrą, toe :: *táixōn, token :: *táikną, tongs :: *tángō, tongue :: *túngōn, town :: *tūną, tread :: *trédaną, trough :: *trúgą, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, way :: *wégaz, weapon :: *wḗpną, weasel :: *wéslōn, weather :: *wédrą, weave :: *wébaną, west :: *wéstą, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, widow :: *wíduwōn, wield :: *wáldaną, wife :: *wḯbą, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, wind :: *wíndaną, winter :: *wíntruz, withy :: *wḯθagą, wold :: *wálθuz, wonder :: *wúndrą, word :: *wúrdą, world :: *wír-àldiz, worm :: *wúrmiz, wring :: *wrínganą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bore (iptv.2sg) :: *búrô, bore (3sg) :: *búrōθi, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, lick (iptv.2sg) :: *líkkô, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, you :: *ízwiz, wound :: *wúndōdē, sow :: *sḗaną, betray :: *lḗwijaną, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, see :: *séxwaną, filter :: *sḯx, call :: *gakáwiθi, straw :: *stráwą, tap :: *táppô, fire :: *fūri, buck :: *búkkaz, fowl :: *fúglaz, rust :: *rústaz, wolf :: *wúlfaz, wool :: *wúllō
 
 OldEnglishSurface: 0

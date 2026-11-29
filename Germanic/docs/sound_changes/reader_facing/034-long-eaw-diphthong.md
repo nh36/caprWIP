@@ -49,9 +49,9 @@ established general singleton sound law or a newly dated West Saxon event.
 
 ```foma
 define OEAwLongDiphthong Ctx([
-    {*a} {*w} -> {*ēa} {*w} || _ [EnglishStarVocalic | {*ô}],
+    {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
     # Stressed variant (prosodic tier):
-    {*á} {*w} -> {*ḗa} {*w} || _ [EnglishStarVocalic | {*ô}]
+    {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
 ]);
 ```
 
@@ -62,8 +62,11 @@ hew no longer demonstrate a local simplification-then-lengthening chain
 here: their earlier reanalysis has already removed that input shape.
 The older displacement results for those geminates describe the superseded
 representation, not independent dates for the adopted early event.
-The two proxy clauses remain unchanged; their successful show finals
-do not decide the unresolved singleton-versus-geminate source premise.
+The proxy excludes the high-front environment where the inherited
+finite stem of *ċīeġan* ‘call’ instead had a short vowel before loss
+of the labial. All three show applications remain, but their results
+do not decide the unresolved singleton-versus-geminate source premise
+[@RingeTaylor2014, pp. 247, 260].
 The old straw displacement observation measured dependence on a
 following vowel in the superseded proxy, not independent historical order
 [@Campbell1959, pp. 45--47; @RingeTaylor2014, pp. 171--175].

@@ -1030,7 +1030,7 @@ class ReadingScopeTests(unittest.TestCase):
         self.assertEqual(sum(row["scope"] == "core_triage" and
                              row["alignment_status"] == "bounded_limit"
                              for row in tables["comparisons"]), 405)
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
         survey.analytical.require_alignment_complete(corpus, tables["comparisons"])
 
     def test_both_neuter_does_not_absorb_other_genders_three_or_two(self):
@@ -1195,7 +1195,7 @@ class ReadingScopeTests(unittest.TestCase):
                 self.assertTrue(all(survey.analytical.feature_values(p) for p in members))
                 self.assertEqual(case["explanation_status"], "unestablished")
                 self.assertTrue(case["alignment_limits"])
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_break_expected_antecedent_is_not_an_author_opposition(self):
         corpus, _, forms, _ = survey.load()
@@ -1356,7 +1356,7 @@ class ReadingScopeTests(unittest.TestCase):
         cases = {c["comparison_id"]: c for c in tables["comparisons"]}
         members = [p for p in tables["analyses"] if p["row_id"] in set(map(str, range(1974, 1982)))]
         self.assertEqual(len(members), 131)
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
         for row_id in map(str, range(1974, 1982)):
             positions = [p for p in members if p["row_id"] == row_id]
             case = cases["core-" + row_id]
@@ -1749,7 +1749,7 @@ class ReadingScopeTests(unittest.TestCase):
                                  {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                     for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_fly_derivatives_insect_and_identity_limited_finite_remain_distinct(self):
         corpus, _, forms, _ = survey.load()
@@ -1942,7 +1942,7 @@ class ReadingScopeTests(unittest.TestCase):
         self.assertEqual((reason["reason_target"], reason["support_mode"]),
                          ("divergence_explanation", "analyst_inference"))
         self.assertIn("No directly named rebuttal", reason["statement"])
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
         survey.require_core_complete(corpus, sources, reviews)
 
     def test_seventeenth_literal_receipts_and_exact_source_amendments(self):
@@ -2190,7 +2190,7 @@ class ReadingScopeTests(unittest.TestCase):
         owners = survey.read_table(directory / "alignment-2054-2061-consultation-amendments.tsv")
         self.assertEqual([(r["row_id"], r["source_key"], r["field"], r["old_value"], r["new_value"])
                           for r in owners], [("2061", "Fulk2018", "status", "discussion_only", "evidence_found")])
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_hand_handle_shared_base_and_harm_homonyms(self):
         corpus, _, forms, _ = survey.load()
@@ -2306,7 +2306,7 @@ class ReadingScopeTests(unittest.TestCase):
             self.assertEqual(set(survey.ids(case["alignment_evidence_ids"])), {p["evidence_id"] for p in positions})
             self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                 for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_grave_verb_root_and_gripe_iterative_do_not_manufacture_opposition(self):
         corpus, _, forms, _ = survey.load()
@@ -2492,7 +2492,7 @@ class ReadingScopeTests(unittest.TestCase):
             self.assertEqual(set(survey.ids(case["alignment_evidence_ids"])), {p["evidence_id"] for p in positions})
             self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                 for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_gift_shared_evidence_units_and_velar_control_do_not_collapse(self):
         corpus, _, forms, _ = survey.load()
@@ -2650,7 +2650,7 @@ class ReadingScopeTests(unittest.TestCase):
                                  {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                     for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_fowl_comparanda_and_explicit_pwgmc_variant_do_not_collapse(self):
         corpus, _, forms, _ = survey.load()
@@ -2821,7 +2821,7 @@ class ReadingScopeTests(unittest.TestCase):
                 self.assertEqual(set(survey.ids(case["alignment_evidence_ids"])), {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                     for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_fish_plural_and_cluster_label_do_not_supply_a_singular(self):
         corpus, _, forms, _ = survey.load()
@@ -3037,7 +3037,7 @@ class ReadingScopeTests(unittest.TestCase):
                 self.assertEqual(set(survey.ids(case["alignment_evidence_ids"])), {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                     for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
         self.assertEqual(next(c for c in tables["comparisons"]
                              if c["comparison_id"] == "core-2008")["comparability"], "substantive_difference")
 
@@ -3217,7 +3217,7 @@ class ReadingScopeTests(unittest.TestCase):
                 self.assertEqual(set(survey.ids(case["alignment_evidence_ids"])), {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                     for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
         self.assertEqual(next(c for c in tables["comparisons"]
                              if c["comparison_id"] == "core-2004")["comparability"], "different_units")
 
@@ -3371,7 +3371,7 @@ class ReadingScopeTests(unittest.TestCase):
                                  {p["evidence_id"] for p in positions})
                 self.assertTrue(all(p["status"] == "reviewed"
                                     and p["attribution_status"] != "unclear" for p in positions))
-        self.assertEqual(len(reviews), 1447)
+        self.assertEqual(len(reviews), 1448)
 
     def test_do_direct_rebuttal_is_later_present_history_not_pgmc_root_verdict(self):
         corpus, _, forms, _ = survey.load()
@@ -4141,7 +4141,7 @@ class EighteenthAlignmentTests(unittest.TestCase):
             review = next(r for r in self.reviews if (r["row_id"], r["source_key"]) == (row, source))
             self.assertEqual((receipt["old_value"], review["status"], receipt["new_value"]),
                              ("discussion_only", "evidence_found", "evidence_found"))
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] == "Fulk2018" for r in self.reviews), 150)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
 
@@ -4349,7 +4349,7 @@ class NineteenthAlignmentTests(unittest.TestCase):
         review = next(r for r in self.reviews if (r["row_id"], r["source_key"]) == ("2085", "Fulk2018"))
         self.assertEqual((receipts[0]["old_value"], receipts[0]["new_value"], review["status"]),
                          ("discussion_only", "evidence_found", "evidence_found"))
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
 
 
@@ -4689,7 +4689,7 @@ class TwentyFirstAlignmentTests(unittest.TestCase):
             review = next(r for r in self.reviews if (r["row_id"], r["source_key"]) == (row, source))
             self.assertEqual((receipt["old_value"], receipt["new_value"], review["status"]),
                              ("discussion_only", "evidence_found", "evidence_found"))
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
 
@@ -4850,7 +4850,7 @@ class TwentySecondAlignmentTests(unittest.TestCase):
         self.assertEqual(self.cases["core-2108"]["explanation_status"], "unestablished")
 
     def test_attestations_do_not_manufacture_reconstructions_or_new_consultations(self):
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
         for row in ("2107", "2108", "2109"):
@@ -4884,8 +4884,8 @@ class FortyEighthAlignmentTests(unittest.TestCase):
     def test_individual_finite_rows_and_shared_denominators(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (152, 108))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment48-") for p in self.members), 92)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[n]) for n in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[n]) for n in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2310, 2318)):
             members = [p for p in self.members if p["row_id"] == row]
             case = self.cases["core-" + row]
@@ -5020,8 +5020,8 @@ class FortySeventhAlignmentTests(unittest.TestCase):
     def test_individual_identity_and_completion_denominators(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (174, 170))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment47-") for p in self.members), 95)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2302, 2310)):
             members = [p for p in self.members if p["row_id"] == row]
             case = self.cases["core-" + row]
@@ -5172,8 +5172,8 @@ class FortySixthAlignmentTests(unittest.TestCase):
     def test_all_individual_identities_and_precise_core_limits(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (126, 124))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment46-") for p in self.members), 55)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2294, 2302)):
             members = [p for p in self.members if p["row_id"] == row]
             case = self.cases["core-" + row]
@@ -5325,8 +5325,8 @@ class FortyFifthAlignmentTests(unittest.TestCase):
     def test_individual_identities_and_bounded_limits(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (174, 168))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment45-") for p in self.members), 92)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2286, 2294)):
             case = self.cases["core-" + row]
             members = [p for p in self.members if p["row_id"] == row]
@@ -5453,8 +5453,8 @@ class FortyFourthAlignmentTests(unittest.TestCase):
     def test_individual_identities_and_bounded_core_limits(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (124, 120))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment44-") for p in self.members), 56)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2278, 2286)):
             case = self.cases["core-" + row]
             members = [p for p in self.members if p["row_id"] == row]
@@ -5597,8 +5597,8 @@ class FortyThirdAlignmentTests(unittest.TestCase):
     def test_all_identities_have_individual_cells_without_adopting_science(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (184, 179))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment43-") for p in self.members), 111)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2270, 2278)):
             case = self.cases["core-" + row]
             members = [p for p in self.members if p["row_id"] == row]
@@ -5756,8 +5756,8 @@ class FortySecondAlignmentTests(unittest.TestCase):
     def test_all_inherited_identities_are_reviewed_without_scientific_adoption(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (176, 172))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment42-") for p in self.members), 84)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2262, 2270)):
             case = self.cases["core-" + row]
             members = [p for p in self.members if p["row_id"] == row]
@@ -5920,8 +5920,8 @@ class FortyFirstAlignmentTests(unittest.TestCase):
     def test_all_inherited_identities_and_whole_row_limits_survive(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (200, 194))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment41-") for p in self.members), 93)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         for row in map(str, range(2254, 2262)):
             case = self.cases["core-" + row]
             members = [p for p in self.members if p["row_id"] == row]
@@ -6085,8 +6085,8 @@ class FortiethAlignmentTests(unittest.TestCase):
             self.assertTrue(case["alignment_limits"])
             self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                 and survey.analytical.feature_values(p) for p in members))
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES), (6944, 505, 1278))
         survey.analytical.require_alignment_complete(self.corpus, self.tables["comparisons"])
 
     def test_exact_source_receipts_preserve_certification_and_shared_owners(self):
@@ -6260,9 +6260,9 @@ class ThirtyNinthAlignmentTests(unittest.TestCase):
             self.assertTrue(case["alignment_limits"])
             self.assertTrue(all(p["status"] == "reviewed" and p["attribution_status"] != "unclear"
                                 and survey.analytical.feature_values(p) for p in members))
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
         self.assertEqual(tuple(len(self.tables[name]) for name in survey.analytical.TABLES),
-                         (6943, 505, 1278))
+                         (6944, 505, 1278))
         survey.analytical.require_alignment_complete(self.corpus, self.tables["comparisons"])
 
     def test_exact_reversible_receipts_and_unchanged_consultation_owners(self):
@@ -6470,7 +6470,7 @@ class ThirtyEighthAlignmentTests(unittest.TestCase):
         self.assertFalse((self.directory / "alignment-2230-2237-owner-amendments.tsv").exists())
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
         survey.analytical.require_alignment_complete(self.corpus, self.tables["comparisons"])
 
     def test_all_native_paragraphs_hashes_and_literal_spans_resolve(self):
@@ -6636,7 +6636,7 @@ class ThirtySeventhAlignmentTests(unittest.TestCase):
             self.assertNotEqual(r["old_value"], r["new_value"])
             self.assertTrue(r["printed_pages"] and r["source_basis"])
         self.assertFalse((self.directory / "alignment-2222-2229-owner-amendments.tsv").exists())
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
 
@@ -8294,7 +8294,7 @@ class TwentySeventhAlignmentTests(unittest.TestCase):
             self.assertEqual(self.position("2149", f"kroonen-core-2149-{n}")["relation_to_row"], "same_etymon_other_cell")
         self.assertEqual(self.evidence["alignment27-raven-rt-late"]["diplomatic_form"], "hreefen")
         self.assertEqual(self.evidence["alignment27-raven-rt-mn"]["diplomatic_form"], "hreemn")
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
 
 
 class TwentySixthAlignmentTests(unittest.TestCase):
@@ -8456,7 +8456,7 @@ class TwentySixthAlignmentTests(unittest.TestCase):
             reasons = [r for r in self.tables["rationales"] if cid in survey.ids(r["comparison_ids"])]
             self.assertTrue(reasons)
             self.assertTrue(all(r["reason_target"] == "position_support" for r in reasons))
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
 
 
@@ -8613,7 +8613,7 @@ class TwentyFifthAlignmentTests(unittest.TestCase):
         self.assertEqual(self.position("2132", "orel-core-2132-2")["relation_to_row"], "same_etymon_other_cell")
 
     def test_actual_reviews_and_unestablished_causes_are_not_new_votes(self):
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
         for cid in ("milk-u-and-inflected-triggers", "name-root-and-collective-history"):
@@ -8806,7 +8806,7 @@ class TwentyFourthAlignmentTests(unittest.TestCase):
         targets = survey.read_table(survey.ROOT / survey.DIRECTORY / "review_targets.tsv")
         self.assertEqual(sum((r["row_id"], r["source_key"]) == ("2125", "RingeTaylor2014") for r in targets), 1)
         self.assertIn("conditional", self.evidence["alignment24-might-rt-endpoint"]["argument"])
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
         for row in ("2118", "2121", "2123"):
@@ -8918,7 +8918,7 @@ class TwentyThirdAlignmentTests(unittest.TestCase):
         self.assertEqual(self.evidence["alignment-lock-fulk-oe-close"]["diplomatic_form"], "lūcan")
         self.assertEqual(self.position("2111", "alignment-lock-fulk-oe-close")["attribution_status"],
                          "illustrative")
-        self.assertEqual(len(self.reviews), 1447)
+        self.assertEqual(len(self.reviews), 1448)
         self.assertEqual(sum(r["source_key"] in survey.CORE_SOURCES for r in self.reviews), 810)
         self.assertEqual(sum(f["source_key"] in survey.CORE_SOURCES for f in self.forms), 2514)
 
@@ -9027,8 +9027,8 @@ class FortyNinthAlignmentTests(unittest.TestCase):
     def test_exact_noncontiguous_population_and_individual_positions(self):
         self.assertEqual((len(self.members), len({p["evidence_id"] for p in self.members})), (182, 179))
         self.assertEqual(sum(not p["evidence_id"].startswith("alignment49-") for p in self.members), 133)
-        self.assertEqual((len(self.forms), len(self.reviews)), (6615, 1447))
-        self.assertEqual(tuple(len(self.tables[n]) for n in survey.analytical.TABLES), (6943, 505, 1278))
+        self.assertEqual((len(self.forms), len(self.reviews)), (6616, 1448))
+        self.assertEqual(tuple(len(self.tables[n]) for n in survey.analytical.TABLES), (6944, 505, 1278))
         for row in self.rows:
             members = [p for p in self.members if p["row_id"] == row]
             case = self.cases["core-" + row]

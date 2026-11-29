@@ -106,6 +106,7 @@ position	foma_identifier	origin_block
 105	OEPalatalFricativeMerger	OldEnglishRules
 106	OECjCleanup	OldEnglishRules
 107	OEXsMerge	OldEnglishRules
-108	OldEnglishOrthography	OldEnglishRules
-109	OEWsPalatalGlide	OldEnglishRules
-110	OldEnglishRemoveStars	OldEnglishRules
+108	OEWsIoMerger	OldEnglishRules
+109	OldEnglishOrthography	OldEnglishRules
+110	OEWsPalatalGlide	OldEnglishRules
+111	OldEnglishRemoveStars	OldEnglishRules

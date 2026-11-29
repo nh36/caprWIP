@@ -3,7 +3,7 @@
 PROTO: *sḯxwaną
 PROTOFORM: *sḯx
 COUNTERPART: sēoh
-DERIVATION_CLASS: known_unmodelled
+DERIVATION_CLASS: regular
 
 ### The verb and its grades
 
@@ -11,7 +11,18 @@ This class I strong verb is distinct from the homophonous Old English infinitive
 
 ### The selected command
 
-The singular command [`sēoh`]{.iv lang=oe sort=seoh role=target_form} 'strain!' occurs in *Sēoh þurh clāþ* ‘strain through cloth’ (*Leechdoms* II.24.1 and III.14.18, as cited by Bosworth and Toller). CAPR selects the endingless West Germanic imperative with long root vowel and final dorsal, \emph{*sḯx}. The earlier strong singular imperative and its ending history are not separately scored here. The selected input is after the disappearance of final labialization; it is not the Proto-Germanic infinitive with its suffix removed by the medial law. A final dorsal survives, as it does in the independently attested *þurhsēah* ‘strained through’ of *Bede* V.12, a past singular instead of an imperative. All three current orders produce *sīoh*. The retained dorsal is right; the remaining difference is the long broken vowel [@BosworthToller1898, s.v. *seón* ‘strain’; @RingeTaylor2014, pp. 48–49, 344; @Campbell1959, pp. 186–187 §464].
+The singular command [`sēoh`]{.iv lang=oe sort=seoh role=target_form} 'strain!' occurs in *Sēoh þurh clāþ* ‘strain through cloth’ (*Leechdoms* II.24.1 and III.14.18, as cited by Bosworth and Toller). CAPR selects the endingless West Germanic imperative with long root vowel and final dorsal, \emph{*sḯx}. The earlier strong singular imperative and its ending history are not separately scored here. The selected input is after the disappearance of final labialization; it is not the Proto-Germanic infinitive with its suffix removed by the medial law. A final dorsal survives, as it does in the independently attested *þurhsēah* ‘strained through’ of *Bede* V.12, a past singular instead of an imperative. [@BosworthToller1898, s.v. *seón* ‘strain’; @RingeTaylor2014, pp. 48–49, 344; @Campbell1959, pp. 186–187 §464].
+
+Breaking gives \emph{*sīox} in all three orders. Since the dorsal is
+word-final, there is no intervocalic labial loss, no loss of the
+dorsal, and no hiatus to contract. The former output *sīoh* thus
+had the right consonant and the right early nucleus, but the wrong
+late vowel quality. The West Saxon merger of \emph{*īo} with
+\emph{*ēo} gives \emph{*sēox}; the written form *sēoh* follows
+without changing the original breaking or the treatment of the
+dorsal. The shortening of a diphthong or assimilation to a following
+vowel is not involved [@HoggGrammar1992, pp. 185--187, §§5.155--156;
+@RingeTaylor2014, pp. 338--339].
 
 ### The prefixed evidence
 

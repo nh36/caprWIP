@@ -31,7 +31,18 @@ reader-facing argument.
 The SC053 lexical follow-up also preserves two provisional dossiers outside
 the corpus and assembled book: [lend](provisional/lend-onleon.md) and
 [strainer](provisional/strainer-seohhe.md). They document the remaining
-selected-input and admission constraints; neither is a production entry.
+selected-input and admission constraints at the time of SC053; neither is
+admitted to the corpus. The subsequent West Saxon comparison retains the
+independent early long broken nucleus in ‘lend’. Its simplex still gives
+*lēoan* rather than *lēon* after the late merger, and the prefixed comparison
+lacks a validated input analysis for the prefix, root stress and inflection.
+In ‘strainer’, the earlier singleton probe now gives *seoe*; neither this
+result nor the gate's rejection of the later geminate input disproves the
+West Germanic gemination account. See the [SC086 residue](../../sound_changes/audits/sc086-adjudication.md#residue).
+
+West Saxon is the ordinary target for new or migrated selected forms in
+both model orders. See the [lexical admission standard](../report_schema.md#dialect-for-lexical-admission)
+for the distinction between endpoint and comparative evidence.
 
 The pilot adopts arguments into the six mature models and bake, rather than
 inserting these prototypes. Knee's full quantity/paradigm scholarship and

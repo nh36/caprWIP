@@ -5,7 +5,7 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
 Population: 405 OE rows; 399 runnable.
-Required source/row targets: 1413; retained actual consultations: 34; unchecked targets: 0; declared verification gaps: 0.
+Required source/row targets: 1413; retained actual consultations: 35; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -11566,7 +11566,7 @@ Coverage: 2 checks; 0 unchecked; 0 verification gaps.
 
 <a id="row-2342"></a>
 
-## 2342: call / ġeċēð
+## 2342: call / ġeċīġð
 
 Current citation: *káwjaną (pgmc); selected input: *gakáwiθi (pwgmc; variety: none; explicit_sidecar).
 Runnable: 1; derivation class: known_unmodelled.
@@ -11576,15 +11576,16 @@ Runnable: 1; derivation class: known_unmodelled.
 | call-kroonen-2342 | Kroonen2013 pp.282 | kaujan- | pgmc / stem / Simplex comparative stem | *káwjaną CAPR supplies accent, consonantal w and infinitival ending. Comparative citation, not evidence for the entire prefixed cell. | text_checked |
 | call-rt-present-2342 | RingeTaylor2014 pp.260 | *gakawiþi | pwgmc / word / Prefixed present indicative third singular | *gakáwiθi CAPR adds the root accent and writes θ for þ. The West Germanic reconstructed cell is distinct from the Proto-Germanic simplex citation. | text_checked |
 | call-sweet-present-2342 | Sweet1885 pp.245,609 | geceð | oe / attestation / Prefixed Mercian present indicative third singular | ġeċēð Marks vowel quantity and palatal articulation, not printed in the token. Geceð glosses invocat with singular abyssus as subject. | page_image_checked |
+| call-sweet-ws-present-2342 | Sweet1871 pp.38-39 | gecigð | oe / attestation / Prefixed West Saxon present indicative third singular | ġeċīġð Editorial vowel length and palatal markings; dental letter retained. Third singular with the prefixed verb and a g-retaining stem in both manuscripts. | page_image_checked |
 
-Coverage: 4 checks; 0 unchecked; 0 verification gaps.
+Coverage: 5 checks; 0 unchecked; 0 verification gaps.
 
 <a id="row-2343"></a>
 
 ## 2343: see / sēon
 
 Current citation: *séxwaną (pgmc); selected input: *séxwaną (pgmc; variety: none; equality_convention).
-Runnable: 1; derivation class: known_unmodelled.
+Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |
@@ -11599,7 +11600,7 @@ Coverage: 3 checks; 0 unchecked; 0 verification gaps.
 ## 2344: filter / sēoh
 
 Current citation: *sḯxwaną (pgmc); selected input: *sḯx (pwgmc; variety: none; explicit_sidecar).
-Runnable: 1; derivation class: known_unmodelled.
+Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |

@@ -20,10 +20,14 @@ West Saxon [@RingeTaylor2014, pp. 41--42, 65--66, 171--173, 215--217].
 spellings, SC016, belong to the written surface of Old English and are treated
 in Chapter 5.)
 
-The CAPR derivations target West Saxon Old English citation forms as the default
-comparator. Changes that belong to other dialects, or that are absent from West
-Saxon, may appear in lexical entries as comparanda rather than as derivational
-steps.
+The ordinary target is West Saxon. The two orders in this book compare
+chronologies for that same variety, not histories in different dialects.
+An early form from another dialect can preserve an ancestral state of
+West Saxon, but its early date does not establish that relationship.
+The lexical discussions distinguish attested and reconstructed West Saxon
+targets, comparative evidence for a named ancestral state, specifically
+regional innovations, and witnesses whose affiliation is uncertain. They
+identify older comparative selections explicitly as exceptions.
 
 The distinction between West Saxon and Anglian comparanda requires the
 actual text and dialect, not merely a regional label. Hogg discusses the

@@ -1,6 +1,6 @@
 # Missing lexeme reports for publish mode
 
-- Missing required production reports: 141
+- Missing required production reports: 137
 
 | ID | Concept | Counterpart | DERIVATION_CLASS | NOTE? | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -63,7 +63,6 @@
 | 2109 | loam | lām | early_analogy | no | DERIVATION_CLASS=early_analogy |
 | 2114 | lung | lungen | early_analogy | yes | NOTE, DERIVATION_CLASS=early_analogy |
 | 2119 | man | mannes | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
-| 2120 | march | mearc | regular | yes | NOTE |
 | 2124 | meed | meorde | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2126 | milk | meoloc | regular | yes | NOTE |
 | 2129 | mother | mōder | regular | yes | NOTE |
@@ -138,9 +137,6 @@
 | 2317 | show (iptv.2sg) | sċēawa | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2318 | show (3sg) | sċēawaþ | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2322 | who | hwā | regular | yes | NOTE |
-| 2327 | wound | wundude | regular | yes | NOTE |
-| 2328 | sow | sāwan | regular | yes | NOTE |
-| 2329 | betray | lǣwan | regular | yes | NOTE |
 | 2333 | there | þǣr | regular | yes | NOTE |
 | 2334 | where | hwǣr | regular | yes | NOTE |
 | 2340 | bed | bedde | regular | yes | NOTE |

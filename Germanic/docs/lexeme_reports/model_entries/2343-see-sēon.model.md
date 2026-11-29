@@ -3,7 +3,7 @@
 PROTO: *séxwaną
 PROTOFORM: *séxwaną
 COUNTERPART: sēon
-DERIVATION_CLASS: known_unmodelled
+DERIVATION_CLASS: regular
 
 ### The inherited verb
 
@@ -17,4 +17,22 @@ West Saxon past singular *seah* ‘saw’ keeps final *h*; its root is not the i
 
 ### Two losses and a contraction
 
-In the reconstruction through \emph{*sehwan}, the labial is lost before the now-intervocalic dorsal is lost. Breaking is visible in the reconstructed \emph{*seohan}, and the later contraction gives *sēon*. Ringe and Taylor also reconstruct a first-person form \emph{*sehu}, where the labial has become syllabic: this is not a second application of loss before a following vowel. Before the reformulation of SC053 Postvelar labial loss, all three orders yielded *seohwan*. With singleton labial loss, the dorsal can also fall, but the result *seoan* still lacks the attested contraction. The target and the selected inherited input remain unchanged [@RingeTaylor2014, pp. 178, 315–317; @Campbell1959, pp. 185–187 §§461, 464].
+In the reconstruction through \emph{*sehwan}, breaking gives the short
+diphthong before the labial of the inherited dorsal is lost. After
+delabialization the dorsal itself is intervocalic; its loss leaves
+\emph{*seoan}, still with two syllabic nuclei. The first is short until
+contraction makes \emph{*sēon}. The acute carried by the executable
+notation survives that step; it is not an extra vowel or an independent
+condition on lengthening. The first-person form \emph{*sehu}, where the
+labial has become syllabic, is a different history
+[@Campbell1959, pp. 98--99, 185--187, §§234--235, 461, 464;
+@RingeTaylor2014, pp. 178, 315--317].
+
+All three orders formerly produced *seohwan*; separating medial
+delabialization and dorsal loss corrected that consonantal history
+but left *seoan*. With contraction the same inherited input now
+gives *sēon* in all three orders. The early Mercian spellings in the
+paradigm do not invalidate this path for West Saxon: a front vowel
+that had already been smoothed before dorsal loss met the weak
+vowel as a monophthong, and its contraction could therefore yield a
+different nucleus [@RingeTaylor2014, pp. 315--317].

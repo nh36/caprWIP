@@ -104,11 +104,46 @@ analysis takes priority over both its identifier and its chapter placement;
 the latter follows executable order, not an independent historical-stage map.
 
 
+## Proto-Germanic loss of \emph{*g} before \emph{*m}
+
+### \CAPRRuleHeading{SC002. Proto-Germanic simplification of \emph{*gm}}{PGmcGmSimplification} {#rule-PGmcGmSimplification}
+
+```foma
+define PGmcGmSimplification Ctx([
+    [{*g} -> 0 || _ {*m}]
+]);
+```
+
+In the inherited nouns for ‘dream’ and ‘rein’, the consonant of the verbal
+root was followed by the \emph{*m} of the nominal suffix. Kroonen
+reconstructs \emph{*draugma-} and \emph{*taugma-} behind
+\emph{*drauma-} and \emph{*tauma-}. His derivations with Verner's law
+identify the lost consonant as voiced, not the voiceless fricative
+\emph{*x}. Compare the preserved root consonants of \emph{*dreugan-}
+and \emph{*teuhan-} outside the nominal cluster. The agreement of Old
+Norse *draumr* ‘dream’, *taumr* ‘rein’ with Old High German *troum*
+‘dream’, *zoum* ‘rein’ and Old English *drēam* ‘joy, music’, *tēam*
+‘line of descendants, team’ points to loss in their common prehistory,
+not parallel late English shortening. The reconstructible clusters
+are Proto-Germanic; those reflexes place their simplification no later
+than common Northwest Germanic but do not by themselves order it
+against the other early loss before *x* [@Kroonen2013, pp. 100--101,
+511].
+
+The rule takes the voiced consonant of the reconstructed nominal stems
+as given. It maps \emph{*dráugmaz} to \emph{*dráumaz} and
+\emph{*táugmaz} to \emph{*táumaz}, without changing vowel quantity or
+removing \emph{*m}. The English long nuclei emerge later; they are not
+compensatory lengthening asserted by this definition. The source supports
+the inherited nominal clusters. The unrestricted adjacent-symbol
+replacement does not independently establish a law for a new cluster
+brought together at a later date or across a word boundary.
+
 ## Proto-Germanic loss of a nasal before \emph{*x}
 
 ### Historical discussion
 
-The oldest change treated in this book is common to the whole family. In the
+This early change is common to the whole family. In the
 group [-nx-]{.recon} the nasal consonant was lost, the preceding vowel was
 lengthened in compensation, and that lengthened vowel was nasalized. Its results
 are shared by every daughter language: Gothic *þeihan* ‘thrive’, *brāhta* ‘brought’, *þūhta* ‘seemed’ stand
@@ -2990,10 +3025,14 @@ West Saxon [@RingeTaylor2014, pp. 41--42, 65--66, 171--173, 215--217].
 spellings, SC016, belong to the written surface of Old English and are treated
 in Chapter 5.)
 
-The CAPR derivations target West Saxon Old English citation forms as the default
-comparator. Changes that belong to other dialects, or that are absent from West
-Saxon, may appear in lexical entries as comparanda rather than as derivational
-steps.
+The ordinary target is West Saxon. The two orders in this book compare
+chronologies for that same variety, not histories in different dialects.
+An early form from another dialect can preserve an ancestral state of
+West Saxon, but its early date does not establish that relationship.
+The lexical discussions distinguish attested and reconstructed West Saxon
+targets, comparative evidence for a named ancestral state, specifically
+regional innovations, and witnesses whose affiliation is uncertain. They
+identify older comparative selections explicitly as exceptions.
 
 The distinction between West Saxon and Anglian comparanda requires the
 actual text and dialect, not merely a regional label. Hogg discusses the
@@ -4015,9 +4054,9 @@ established general singleton sound law or a newly dated West Saxon event.
 
 ```foma
 define OEAwLongDiphthong Ctx([
-    {*a} {*w} -> {*ēa} {*w} || _ [EnglishStarVocalic | {*ô}],
+    {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
     # Stressed variant (prosodic tier):
-    {*á} {*w} -> {*ḗa} {*w} || _ [EnglishStarVocalic | {*ô}]
+    {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
 ]);
 ```
 
@@ -4028,8 +4067,11 @@ hew no longer demonstrate a local simplification-then-lengthening chain
 here: their earlier reanalysis has already removed that input shape.
 The older displacement results for those geminates describe the superseded
 representation, not independent dates for the adopted early event.
-The two proxy clauses remain unchanged; their successful show finals
-do not decide the unresolved singleton-versus-geminate source premise.
+The proxy excludes the high-front environment where the inherited
+finite stem of *ċīeġan* ‘call’ instead had a short vowel before loss
+of the labial. All three show applications remain, but their results
+do not decide the unresolved singleton-versus-geminate source premise
+[@RingeTaylor2014, pp. 247, 260].
 The old straw displacement observation measured dependence on a
 following vowel in the superseded proxy, not independent historical order
 [@Campbell1959, pp. 45--47; @RingeTaylor2014, pp. 171--175].
@@ -8012,14 +8054,23 @@ contracted endpoint cannot decide it.
 
 If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēon* ‘flee’, PGmc [sláxaną]{.recon} ‘slay’ yields [*sleaan*]{.pred} rather than expected *slēan* ‘slay’, PGmc [téxun]{.recon} ‘draw’ yields [*teoon*]{.pred} rather than expected *tēon* ‘draw’, and PGmc [táixōn]{.recon} ‘toe’ yields [*tāe*]{.pred} rather than expected *tā* ‘toe’. These outputs require loss before contraction in the current cascade. The four displacement witnesses agree with the glossary evidence for that sequence; neither their executable adjacency nor the copy dates establish an immediate historical succession.
 
-## Contraction after h-loss
+## Contraction of adjacent vowels
 
 ### SC086. Contraction of the resulting hiatus (`OEContraction`) {#rule-OEContraction}
 
-The following rule contracts the hiatus left by [SC085 OEHLoss](#rule-OEHLoss).
+The rule contracts selected vowel pairs, including those left by
+[SC085 OEHLoss](#rule-OEHLoss).
 
 ```foma
 define OEContraction [
+    {*éo} {*a} -> {*ḗo},
+    {*ḗo} {*a} -> {*ḗo},
+    {*éa} {*a} -> {*ḗa},
+    {*ḗa} {*a} -> {*ḗa},
+    {*eo} {*æ} -> {*ēo},
+    {*ēo} {*æ} -> {*ēo},
+    {*éo} {*æ} -> {*ḗo},
+    {*ḗo} {*æ} -> {*ḗo},
     {*a} {*a} -> {*ā},
     {*e} {*e} -> {*ē},
     {*i} {*i} -> {*ī},
@@ -8050,8 +8101,55 @@ define OEContraction [
 ];
 ```
 
-The rule contracts the vowel sequences created after \emph{h}-loss, producing
-*flēon* ‘flee’, *slēan* ‘slay’, and *tēon* ‘draw’.
+#### Dorsal loss and the quantity of the result
+
+The disappearance of the dorsal and the contraction of the vowels
+are separate. The earlier vowel may already be long, as in the
+infinitive *flēon* ‘flee’, or newly broken and short, as in *sēon*
+‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan};
+loss gives \emph{*seoan}, still with hiatus; contraction makes the
+first nucleus long. In *flēon*, the long diphthong was present before
+the dorsal fell. *Slēan* ‘strike, slay’ and *tēon* ‘pull, draw’ give
+further comparisons with different first vowels. The acute in the
+formal rule records supplied accent, not a historically distinct
+contraction or a second set of witnesses. It is carried from the
+short or already long first element onto the long result
+[@Campbell1959, pp. 98--100, §§234--235;
+@RingeTaylor2014, pp. 314--316].
+
+#### Front and back weak vowels
+
+The West Saxon third singular subjunctives *flēo* ‘may flee’
+and *sēo* ‘may see’, and the direct form *sēo* ‘pupil of the
+eye’, support a broken nucleus before the reconstructed front
+weak vowel as well as a back weak vowel in the infinitives.
+The early Mercian ‘see’ forms need not share that immediate
+input: smoothing had already replaced the diphthong before
+the dorsal fell. Compare *fēo* ‘wealth, dative’, supported by
+West Saxon and a likely Surrey witness, with the disputed
+exact weak-vowel reconstruction. The contracted vowel is much
+better supported than every executable spelling of its tail.
+These comparisons do not license a rule for every front
+vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
+@RingeTaylor2014, pp. 315--317].
+
+#### Other sources of hiatus
+
+The source of the hiatus is not an input symbol in this rule.
+In *þrīe* ‘three’, for example, the model starts the rule with
+two identical *i* vowels after the preceding handling of a
+palatal glide. Other historical cases of contraction do follow
+loss of \emph{*w} before a high front vowel, but a common date
+with contraction after dorsal loss is not established, and
+some examples are also compatible with syncope or apocope.
+Compare Mercian *geceð* ‘calls’ with West Saxon *gecigð*
+‘calls down’: the latter has a stem consonant from its
+paradigm, not the same hiatus pending contraction. An
+additional replacement for such unlike front vowels would
+require its own evidence [@Campbell1959, pp. 98--100, 328;
+@RingeTaylor2014, pp. 259--260, 318].
+
+#### Retained hiatus and the ordering evidence
 
 Clay exposes the separate states. Épinal 3 *thohae* 'clay' and Corpus 207
 *thoae* 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].
@@ -8174,6 +8272,47 @@ The lexical evidence fixes the earlier relation but does not identify a correspo
 later constraint. For the selected West Saxon history, the sources support a late
 rearrangement after breaking without placing it immediately beside contraction.
 
+## Vowel insertion before a final resonant
+
+### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel}
+
+```foma
+define OEEpentheticVowel OEEpentheticInsertion
+    .o. OEEpentheticBackShift
+    .o. OEEpentheticFront
+    .o. OEGLInsertion;
+```
+
+Loss of final vowels left clusters that could acquire a new weak syllable.
+In final obstruent plus \emph{r}, early Mercian *otr* ‘otter’ stands
+beside West Saxon *otor* and *oter*. The latter variants distinguish
+insertion from the quality of the inserted vowel. West Saxon *fodor*
+‘sheath’ and *winter* ‘winter’ illustrate the tendency for the vowel
+before \emph{r} to agree in frontness with the preceding vowel. In
+*fugol* ‘bird’ beside genitive *fugles* ‘of a bird’, the following case
+ending keeps the cluster out of word-final position. Early verse often
+ignores the intrusive vowel in scansion, and the earliest spellings
+do not establish a single date for every cluster [@Campbell1959,
+pp. 151--152; @HoggGrammar1992, pp. 237--238, §§6.36--42;
+@RingeTaylor2014, pp. 327--332].
+
+The implementation first inserts a neutral symbol before final
+\emph{r} after its defined consonant sequence, then spells that vowel
+as \emph{o} in the back-vowel environment and \emph{e} otherwise.
+The final \emph{gl} operation directly inserts \emph{o} before
+\emph{l}; it does not use or date the same intermediate. Thus the
+model gives *winter*, *wundor* ‘wonder’ and *fogol* ‘bird’ at this
+stage, before the final spelling operations. The four named operations
+are components of the printed rule, not four historical events. The
+rule captures a bounded subset: it does not implement the broader
+variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional
+final-\emph{gl} clause is a computational approximation, not a claim
+that every such cluster acquired a vowel. Attested *negl* ‘nail’ and
+*segl* ‘sail’ make that limitation explicit at the level of spelling.
+The spelling alone does not identify a velar in either form; a
+palatal consonant is outside the velar clause
+[@RingeTaylor2014, pp. 212--213, 329--332].
+
 ## Late unstressed suffix raising
 
 ### Historical discussion
@@ -8233,6 +8372,52 @@ late palatal raising, syllable weight, reduction and native rendering.
 [SC057 OEJClusterCoalescence](#rule-OEJClusterCoalescence) remains a
 different cluster process. Stop affrication dates and the precise
 disputed eligibility domain are not settled by this merger.
+
+## West Saxon lowering of the high nonlow diphthong
+
+### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger}
+
+```foma
+define OEWsIoMerger [
+    {*io} -> {*eo},
+    {*ío} -> {*éo},
+    {*īo} -> {*ēo}
+];
+```
+
+By the time the English diphthongs had developed their mid back offglide,
+West Saxon still had long and short nuclei distinguished by the height
+of their first element. The change lowered that first element and kept
+quantity: \emph{*īo} fell together with \emph{*ēo}, and short
+\emph{*io} with \emph{*eo}. Early West Saxon spellings vary both ways;
+the merger is clearer in late West Saxon. It was also extensive in
+Mercian, but not generally in Northumbrian, and Kentish evidence
+does not support projecting the West Saxon direction of merger onto
+the long series there [@HoggGrammar1992, pp. 185--190, §§5.155--162;
+@RingeTaylor2014, pp. 338--339].
+
+Hogg's examples include earlier West Saxon *līoht* ‘light’ beside
+*lēoht* ‘light’, the *Pastoral Care* variants *dīofol* ‘devil’ and
+*dēofol* ‘devil’, and the pronouns *hīo* ‘she’ and *hēo* ‘she’. His short examples
+include *hiora* and *heora* ‘their’, where the earlier diphthong is
+due to back mutation. The alternation in *ēower* ‘your’ includes
+spellings written against the merger's direction; it cannot alone
+determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and
+\emph{*īower} have different sources from one another and from
+inherited \emph{*eu} in *þēof* ‘thief’. Their later spelling does
+not make those histories identical [@HoggGrammar1992, pp. 185--187,
+§§5.155--156; @RingeTaylor2014, pp. 173--175, 338--339].
+
+In the singular imperative *sēoh* ‘strain!’, breaking first gives
+\emph{*sīox}; the final fricative is not lost. The long clause gives
+\emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus
+\emph{*īe} is outside the operation. The executable rule acts late
+and does not touch either separate vowels in hiatus or an earlier
+\emph{*iu} nucleus. Where an earlier stage already spells a historical
+\emph{*iu} outcome as \emph{*ēo}, the late rule does not reconstruct the
+unrepresented distinction. This leaves the formation of those
+earlier nuclei as a separate question [@Campbell1959, pp. 53--54,
+101--102; @HoggGrammar1992, pp. 185--187, §§5.155--156].
 
 \newpage
 

@@ -439,3 +439,18 @@ Straw's noun/verb derivational direction remains a separate question;
 the regular reconstructed output is not an attested free West Saxon case.
 Dew and hew's existing adopted early-reanalysis explanations remain
 applicable and need no mechanical SC034-reference insertion.
+
+## Bounded compatibility follow-up
+
+The accepted West Germanic finite input *gakáwiθi has a short stressed
+vowel before *w + i; Ringe and Taylor pp. 247, 260, 318 distinguish
+it from the geminated infinitive and reconstruct fronting and loss of
+the labial in the inherited cell. West Saxon subsequently levels
+the g-retaining stem (Campbell pp. 100, 328). The compatibility
+proxy's long diphthong was therefore spurious here. Restrict its
+already narrow role by the same `i/ī` exclusion used in A/B2:
+‘show’ retains all three firings; no older output changes; ‘call’
+now gives `ġeceiþ` in all three orders, still a mismatch to the
+independently selected West Saxon form. This changes neither the
+original SC034 verdict on ‘show’ nor any archival observations.
+Trace and selected-cell effects are recorded in the SC086 adjudication.

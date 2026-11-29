@@ -3,16 +3,16 @@
 - Total OE rows with real counterpart: 399
 - Manifest entries loaded: 12
 - Rows requiring lexeme report: 178
-- Required rows with published SOURCE: 37
-- Required rows with no published SOURCE: 141
-- Rows selected independently for philological discussion: 27
+- Required rows with published SOURCE: 41
+- Required rows with no published SOURCE: 137
+- Rows selected independently for philological discussion: 31
 - Required rows with manifest-backed production reports: 11
-- Required rows with source material available but no manifest-backed production report: 163
-- Required rows with no source material found: 4
+- Required rows with source material available but no manifest-backed production report: 165
+- Required rows with no source material found: 2
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 92
+- Regular rows with NOTE (report required): 94
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -21,10 +21,10 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | attested_variant | 6 | 6 | 1 | 5 | 0 |
 | early_analogy | 35 | 35 | 2 | 33 | 0 |
-| known_unmodelled | 5 | 5 | 2 | 3 | 0 |
+| known_unmodelled | 3 | 3 | 2 | 0 | 1 |
 | late_analogy | 28 | 28 | 4 | 24 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 317 | 96 | 0 | 92 | 4 |
+| regular | 319 | 98 | 0 | 97 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -40,6 +40,7 @@
 | 2053 | hammer | hamer | attested_variant | yes | certified_editorial_source | - | model_entries/2053-hammer-hameres.model.md | NOTE, DERIVATION_CLASS=attested_variant, philological=hammer-citation-hamer |
 | 2055 | handle | handlian | regular | yes | certified_editorial_source | - | model_entries/2055-handle-handlian.model.md | NOTE, philological=handle-infinitive-formation |
 | 2085 | knee | cneowe | late_analogy | yes | certified_editorial_source | - | model_entries/2085-knee-cneowe.model.md | NOTE, DERIVATION_CLASS=late_analogy, philological=knee-ending |
+| 2120 | march | mearc | regular | yes | certified_editorial_source | - | model_entries/2120-march-mearc.model.md | NOTE, philological=march-boundary-formation |
 | 2148 | rainbow | reġnboga | regular | no | certified_editorial_source | - | model_entries/2148-rainbow-reġnboga.model.md | philological=rainbow-early-root-lowering |
 | 2162 | rust | rust | unexplained_unmodelled | yes | certified_editorial_source | - | model_entries/2162-rust-rust.model.md | NOTE, DERIVATION_CLASS=unexplained_unmodelled, philological=rust-masculine-citation |
 | 2201 | soul | sāwle | regular | yes | certified_editorial_source | - | model_entries/2201-soul-sāwle.model.md | NOTE, philological=soul-inherited-accusative |
@@ -48,6 +49,9 @@
 | 2282 | west | west | regular | yes | certified_editorial_source | - | model_entries/2282-west-west.model.md | NOTE, philological=west-neuter-base |
 | 2283 | wether | weþer | regular | no | certified_editorial_source | - | model_entries/2283-wether-weþer.model.md | philological=wether-masculine-u-stem |
 | 2326 | you | ēow | regular | yes | certified_editorial_source | - | model_entries/2326-you-ēow.model.md | NOTE, philological=you-oblique-origin |
+| 2327 | wound | wundude | regular | yes | certified_editorial_source | - | model_entries/2327-wound-wundude.model.md | NOTE, philological=wound-weak-past-quantity |
+| 2328 | sow | sāwan | regular | yes | certified_editorial_source | - | model_entries/2328-sow-sāwan.model.md | NOTE, philological=sow-origin-of-labial |
+| 2329 | betray | lǣwan | regular | yes | certified_editorial_source | - | model_entries/2329-betray-lǣwan.model.md | NOTE, philological=betray-inherited-labial |
 | 2330 | thought | þōhte | regular | yes | certified_editorial_source | - | model_entries/2330-thought-þōhte.model.md | NOTE, philological=thought-connectorless-origin |
 | 2332 | hue | hīewes | regular | yes | certified_editorial_source | - | model_entries/2332-hue-hīew.model.md | NOTE, philological=hue-vowel-formation |
 | 2335 | filth | fȳlþe | regular | yes | certified_editorial_source | - | model_entries/2335-filth-fȳlþ.model.md | NOTE, philological=filth-endingless-nominative |
@@ -55,9 +59,9 @@
 | 2337 | little | lȳtelu | regular | yes | certified_editorial_source | - | model_entries/2337-little-lȳtelu.model.md | NOTE, philological=little-hll-retention |
 | 2338 | livestock | nīetenu | regular | yes | certified_editorial_source | - | model_entries/2338-livestock-nīetenu.model.md | NOTE, philological=livestock-hvd-regression |
 | 2339 | dart | sċytel | regular | yes | certified_editorial_source | - | model_entries/2339-dart-sċytel.model.md | NOTE, philological=dart-hvd-regression |
-| 2342 | call | ġeċēð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
-| 2343 | see | sēon | known_unmodelled | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=see-medial-labiovelar |
-| 2344 | filter | sēoh | known_unmodelled | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=filter-voiceless-and-voiced |
+| 2342 | call | ġeċīġð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
+| 2343 | see | sēon | regular | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, philological=see-medial-labiovelar |
+| 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
 
 ## Required rows with manifest-backed production reports
 
@@ -98,7 +102,7 @@
 | 1980 | cow | cȳ | late_analogy | yes | source_material | - | archive/dev_notes_slices/1980-cow-cȳ.md, archive/packets/1980-cow-cȳ.md, model_entries/1980-cow-cȳ.model.md, model_entries/1980-cow-cȳ.source_ledger.md, research_memos/1980-cow-cȳ.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 1987 | deed | dǣd | regular | yes | source_material | - | archive/dev_notes_slices/1987-deed-dǣd.md, model_entries/1987-deed-dǣd.model.md, model_entries/1987-deed-dǣd.source_ledger.md, research_memos/1987-deed-dǣd.md | NOTE |
 | 1990 | dill | dile | early_analogy | yes | source_material | - | archive/dev_notes_slices/1990-dill-dile.md, archive/packets/1990-dill-dile.md, model_entries/1990-dill-dile.model.md, model_entries/1990-dill-dile.source_ledger.md, research_memos/1990-dill-dile.md | NOTE, DERIVATION_CLASS=early_analogy |
-| 1992 | door | dor | regular | yes | source_material | - | archive/dev_notes_slices/1992-door-dor.md, archive/packets/1992-door-dor.md, model_entries/1992-door-dor.model.md, model_entries/1992-door-dor.source_ledger.md, model_entries/2183-shoulder-sċuldrum.model.md, model_entries/2183-shoulder-sċuldrum.source_ledger.md, model_entries/2343-see-sēon.source_ledger.md, pgmc_integration/provisional/lend-onleon.md, pgmc_integration/provisional/strainer-seohhe.md, pgmc_reconstructions/comparison_map.md, research_memos/1992-door-dor.md | NOTE |
+| 1992 | door | dor | regular | yes | source_material | - | archive/dev_notes_slices/1992-door-dor.md, archive/packets/1992-door-dor.md, model_entries/1992-door-dor.model.md, model_entries/1992-door-dor.source_ledger.md, model_entries/2183-shoulder-sċuldrum.model.md, model_entries/2183-shoulder-sċuldrum.source_ledger.md, model_entries/2343-see-sēon.source_ledger.md, model_entries/2344-filter-sēoh.source_ledger.md, pgmc_integration/provisional/lend-onleon.md, pgmc_integration/provisional/strainer-seohhe.md, pgmc_reconstructions/comparison_map.md, research_memos/1992-door-dor.md | NOTE |
 | 2003 | fare | faran | regular | yes | source_material | - | archive/dev_notes_slices/2003-fare-faran.md, archive/packets/2003-fare-faran.md, model_entries/2003-fare-faran.model.md, model_entries/2003-fare-faran.source_ledger.md, research_memos/2003-fare-faran.md | NOTE |
 | 2004 | fast | festan | early_analogy | yes | source_material | - | archive/dev_notes_slices/2004-fast-festan.md, archive/packets/2004-fast-festan.md, model_entries/2004-fast-festan.model.md, model_entries/2004-fast-festan.source_ledger.md, research_memos/2004-fast-festan.md | NOTE, DERIVATION_CLASS=early_analogy |
 | 2006 | fee | feoh | early_analogy | no | certified_editorial_source | - | model_entries/2006-fee-feoh.model.md | DERIVATION_CLASS=early_analogy, philological=fee-early-a-stem-transfer |
@@ -145,7 +149,7 @@
 | 2109 | loam | lām | early_analogy | no | source_material | - | archive/dev_notes_slices/2109-loam-lām.md, archive/packets/2109-loam-lām.md, model_entries/2109-loam-lām.model.md, model_entries/2109-loam-lām.source_ledger.md, research_memos/2109-loam-lām.md | DERIVATION_CLASS=early_analogy |
 | 2114 | lung | lungen | early_analogy | yes | source_material | - | archive/dev_notes_slices/2114-lung-lungen.md, archive/packets/2114-lung-lungen.md, model_entries/2114-lung-lungen.model.md, model_entries/2114-lung-lungen.source_ledger.md, research_memos/2114-lung-lungen.md | NOTE, DERIVATION_CLASS=early_analogy |
 | 2119 | man | mannes | late_analogy | yes | source_material | - | archive/dev_notes_slices/2119-man-mannes.md, model_entries/2119-man-mannes.model.md, model_entries/2119-man-mannes.source_ledger.md, research_memos/2119-man-mannes.md | NOTE, DERIVATION_CLASS=late_analogy |
-| 2120 | march | mearc | regular | yes | source_material | - | archive/dev_notes_slices/2120-marrow-mearg.md, archive/packets/2120-march-mearc.md, model_entries/2120-march-mearc.production_exception.md, research_memos/2120-march-mearc.md | NOTE |
+| 2120 | march | mearc | regular | yes | certified_editorial_source | - | model_entries/2120-march-mearc.model.md | NOTE, philological=march-boundary-formation |
 | 2124 | meed | meorde | late_analogy | yes | source_material | - | archive/dev_notes_slices/2124-meadow-mǣd.md, model_entries/2124-meed-meorde.model.md, model_entries/2124-meed-meorde.source_ledger.md, research_memos/2124-meed-meorde.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 2126 | milk | meoloc | regular | yes | source_material | - | archive/dev_notes_slices/2126-milk-meoloc.md, archive/packets/2126-milk-meoloc.md, model_entries/2126-milk-meoloc.model.md, model_entries/2126-milk-meoloc.source_ledger.md, research_memos/2126-milk-meoloc.md | NOTE |
 | 2129 | mother | mōder | regular | yes | source_material | - | archive/dev_notes_slices/2129-mother-mōder.md, model_entries/2129-mother-mōder.source_ledger.md, research_memos/2129-mother-mōder.md | NOTE |
@@ -228,6 +232,9 @@
 | 2318 | show (3sg) | sċēawaþ | late_analogy | yes | source_material | - | archive/dev_notes_slices/2318-show-(3sg)-sċēawaþ.md, model_entries/2318-show-(3sg)-sċēawaþ.model.md, model_entries/2318-show-(3sg)-sċēawaþ.source_ledger.md, research_memos/2318-show-(3sg)-sċēawaþ.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 2322 | who | hwā | regular | yes | source_material | - | model_entries/2322-who-hwā.model.md, model_entries/2322-who-hwā.source_ledger.md, research_memos/2322-who-hwā.md | NOTE |
 | 2326 | you | ēow | regular | yes | certified_editorial_source | - | model_entries/2326-you-ēow.model.md | NOTE, philological=you-oblique-origin |
+| 2327 | wound | wundude | regular | yes | certified_editorial_source | - | model_entries/2327-wound-wundude.model.md | NOTE, philological=wound-weak-past-quantity |
+| 2328 | sow | sāwan | regular | yes | certified_editorial_source | - | model_entries/2328-sow-sāwan.model.md | NOTE, philological=sow-origin-of-labial |
+| 2329 | betray | lǣwan | regular | yes | certified_editorial_source | - | model_entries/2329-betray-lǣwan.model.md | NOTE, philological=betray-inherited-labial |
 | 2330 | thought | þōhte | regular | yes | certified_editorial_source | - | model_entries/2330-thought-þōhte.model.md | NOTE, philological=thought-connectorless-origin |
 | 2332 | hue | hīewes | regular | yes | certified_editorial_source | - | model_entries/2332-hue-hīew.model.md | NOTE, philological=hue-vowel-formation |
 | 2333 | there | þǣr | regular | yes | source_material | - | model_entries/2333-there-þǣr.model.md, model_entries/2333-there-þǣr.source_ledger.md | NOTE |
@@ -239,18 +246,15 @@
 | 2339 | dart | sċytel | regular | yes | certified_editorial_source | - | model_entries/2339-dart-sċytel.model.md | NOTE, philological=dart-hvd-regression |
 | 2340 | bed | bedde | regular | yes | source_material | - | model_entries/2340-bed-bedd.model.md, model_entries/2340-bed-bedd.source_ledger.md | NOTE |
 | 2341 | kin | cynnes | regular | yes | source_material | - | model_entries/2341-kin-cynn.model.md, model_entries/2341-kin-cynn.source_ledger.md | NOTE |
-| 2342 | call | ġeċēð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
-| 2343 | see | sēon | known_unmodelled | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=see-medial-labiovelar |
-| 2344 | filter | sēoh | known_unmodelled | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=filter-voiceless-and-voiced |
+| 2343 | see | sēon | regular | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, philological=see-medial-labiovelar |
+| 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
 
 ## Required rows with no source material found
 
 | ID | Concept | Counterpart | DERIVATION_CLASS | NOTE? | Coverage category | Production status | Production report / source-material path(s) | Requirement basis |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2055 | handle | handlian | regular | yes | certified_editorial_source | - | model_entries/2055-handle-handlian.model.md | NOTE, philological=handle-infinitive-formation |
-| 2327 | wound | wundude | regular | yes | none | - | - | NOTE |
-| 2328 | sow | sāwan | regular | yes | none | - | - | NOTE |
-| 2329 | betray | lǣwan | regular | yes | none | - | - | NOTE |
+| 2342 | call | ġeċīġð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
 
 ## Regular rows with empty NOTE and no report required
 
@@ -500,8 +504,8 @@
 - archive/packets/2138-net-nett.md -> ambiguous among 1943:beġinnan, 2057:hierfest
 - model_entries/2061-hay-hīeġ.model.md -> ambiguous among 2061:hīeġ, 2282:west
 - model_entries/2117-make-macian.source_ledger.md -> ambiguous among 2117:macian, 2282:west
-- model_entries/2344-filter-sēoh.source_ledger.md -> ambiguous among 1992:dor, 2054:hand, 2344:sēoh
-- pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six
+- model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2327:wundude
+- pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six, 2282:west
 - pgmc_integration/examples/2330-thought.md -> ambiguous among 1992:dor, 2301:word
 - pgmc_integration/schema-proposal.md -> ambiguous among 2072:help, 2194:six, 2301:word
 - writing_skill/anti_patterns.md -> ambiguous among 1992:dor, 2054:hand, 2111:loc, 2301:word

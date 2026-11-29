@@ -13,8 +13,14 @@ The scoped [SC083 adjudication](sound_changes/audits/sc083-adjudication.md)
 follows that integration to assess the common weak-vowel proxy in all
 three cascades. The scoped [SC053 adjudication](sound_changes/audits/sc053-adjudication.md)
 continues that follow-up with singleton medial labiovelars and their
-lexical witnesses. The saved programme does not advance: SC050 remains
-next, and the contraction work is separately deferred.
+lexical witnesses. The [SC086 adjudication](sound_changes/audits/sc086-adjudication.md)
+completes the contracted derivation of 'see'; the separate late
+[SC118 merger](sound_changes/audits/sc118-adjudication.md) completes
+'filter' while preserving its early broken nucleus. Both orders target
+West Saxon. The attested West Saxon target of 'call' is selected, but
+its derivation remains unresolved. The ordinary programme still resumes
+at SC050; early labial loss before *u* and early nucleus formation remain
+deferred.
 
 The [SC047/SC048 research pass](sound_changes/audits/sc047-adjudication.md)
 distinguishes early low-vowel loss from its retained late nasal fragment,

@@ -489,3 +489,16 @@ remove	oe	flasce	regular_output	explicit_tag	Germanic/docs/lexeme_reports/model_
 remove	pgmc	*flaskō	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2016-flask-flasce.model.md	Final nasal candidate: comparative headword remains in metadata and unstarred tagged prose, not a complete weak nominative.	
 remove	pgmc	*fláskōn	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2016-flask-flasce.model.md	Final nasal candidate: unchanged selected input remains in metadata and unstarred tagged prose; redundant starred tag removed.	
 remove	pgmc	flaskǭ	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2016-flask-flasce.model.md	Final nasal candidate: obsolete ending illustration replaced by independently justified complete oblique hypotheses.	
+add	oe	lǣwan	target_form	lexical_heading	betray — OE lǣwan	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	mearc	target_form	lexical_heading	march — OE mearc	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	sāwan	target_form	lexical_heading	sow — OE sāwan	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	wundude	target_form	lexical_heading	wound — OE wundude	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	ġeċīġð	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	ġeċīġð	target_form	lexical_heading	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pgmc	*káwjaną	source_protoform	lexical_proto	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pgmc	*lḗwijaną	source_protoform	lexical_protoform	betray — OE lǣwan	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pgmc	*márkō	source_protoform	lexical_protoform	march — OE mearc	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pgmc	*sḗaną	source_protoform	lexical_protoform	sow — OE sāwan	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pgmc	*wúndōdē	source_protoform	lexical_protoform	wound — OE wundude	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pwgmc	*gakáwiθi	selected_input	trace_proto_input	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
+add	pwgmc	*gakáwiθi	source_protoform	lexical_protoform	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
