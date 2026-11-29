@@ -27,6 +27,30 @@ inside the stressed root after loss of \emph{w} and developed a long
 vowel, not the weak outcome [@Campbell1959, §237.1b;
 @RingeTaylor2014, pp. 260, 318]. The foot marker does not itself model
 that contraction or diagnose stress after an unmarked longer prefix.
+The West Saxon third singular *ġeċīġð* ‘calls down’ in the *Pastoral
+Care* instead carries the long nucleus and stem-final palatal associated
+with the fuller stem. Model A and B2 leave the inherited singleton inputs
+of the present and participle unchanged at this boundary. The finite
+comparison remains a control on stress, not a selected derivation of the
+levelled West Saxon form [@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328].
+The simplex infinitive *ċīeġan* ‘call’ illustrates the donor: labial
+gemination gives rise to a diphthong and a palatal glide, whereas
+the inherited finite stem has singleton \emph{*w}. The constructed
+prefixed infinitive does not independently palatalize the root onset
+in either model. The observed prefixed spelling cannot distinguish
+transmission of the onset with the fuller stem from an independently
+conditioned palatalization [@RingeTaylor2014, pp. 203--206, 247, 260].
+
+The Mercian result does not license a West Saxon stressed medial
+contraction. The early glosses assigned to ‘strew’ may instead reflect
+vocalization of *g*; neither the gloss tradition nor the later meter
+settles the ancestry and quantity of a West Saxon finite cell
+[@Pheifer1974, p. lxxii, §59.2 n. 1; @HoggGrammar1992, pp. 174--175, §5.133 n. 2].
+The Anglian ‘strike’ form supports length-producing contraction after
+loss of \emph{*h}, but its West Saxon counterpart retains the consonant.
+In ‘flock’, the vowel after the dental was already long, so it is
+not evidence for the relative timing of contraction and loss of short
+high vowels [@RingeTaylor2014, pp. 259, 317--318].
 
 Moving this rule before [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization)
 makes the reconstructed inputs [búrōjaną]{.recon} ‘bore’ and

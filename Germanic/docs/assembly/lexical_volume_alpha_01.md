@@ -9,6 +9,15 @@ Regular derivations establish the reach of the sound laws. The remaining
 classes mark, without concealment, the places where attestation, morphology,
 analogy, or an unresolved mismatch intervenes.
 
+The inherited finite comparison for West Saxon *ġeċīġð* ‘calls down’
+is research evidence, not a scored lexical derivation: the recorded form
+has extended the fuller stem through the paradigm. The sound-change account
+discusses the inherited hiatus separately from that extension.
+Likewise, the labial-less plural participle of ‘prepare’ witnesses the
+loss of \emph{*w}, but does not yet supply a secure full inherited entry.
+The phonological account compares it with the protected infinitive
+without counting it as a lexical derivation.
+
 The catalogue proceeds from words; the sound-change account proceeds from rules.
 Together they allow each proposed sound law to be tested against its lexical
 witnesses and each etymology against the complete ordered history.
@@ -34,7 +43,7 @@ The lexical catalogue is ordered by seven derivation classes and, within each cl
 - Early analogy: 35
 - Late analogy: 28
 - Reconstructed Old English comparators: 3
-- Known but unmodelled developments: 3
+- Known but unmodelled developments: 2
 - Unexplained or deliberately unmodelled exceptions: 5
 
 \clearpage
@@ -16705,137 +16714,6 @@ The historical development is sufficiently supported by comparative and philolog
 evidence, but the current transducer cascade does not yet implement the phonological
 or morphological process required to derive the target. Naming the gap explains the
 status without pretending that no historical account exists.
-
-### call — OE _ġeċīġð_
-
-Derivation: citation reconstruction _\*káwjaną_; form followed here _\*gakáwiθi_ yields [ġeceiþ]{.recon form_role=regular_output}; the Old English form here is _ġeċīġð_ (known but unmodelled development).
-
-#### Derivation trace
-
-Proto input: _\*gakáwiθi_
-
-\begingroup
-\setlength{\fboxsep}{6pt}
-\noindent\fbox{%
-\begin{minipage}{0.97\linewidth}
-\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Earlier Germanic changes}\par
-\vspace{0.35em}
-\raggedright
-\centering\textbf{Northwest and West Germanic}\par
-\raggedright
-\vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Early I Apocope} & \emph{*gakáwiθ} \\
-\end{tabularx}
-\vspace{0.6em}
-\centering\textbf{Early Anglo-Frisian}\par
-\raggedright
-\vspace{0.2em}
-\raggedright [no change]\par
-\end{minipage}
-&
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Old English changes}\par
-\vspace{0.35em}
-\raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening Unstressed} & \emph{*gækáwiθ} \\
-\mbox{EAF Brightening} & \emph{*gækæwiθ} \\
-\mbox{OE Velar Palatalization} & \emph{*ʝækæwiθ} \\
-\mbox{OE Prefix A Reduction} & \emph{*ʝikæwiθ} \\
-\mbox{OE I Umlaut} & \emph{*ʝikewiθ} \\
-\mbox{OE W Loss Before I} & \emph{*ʝikeiθ} \\
-\mbox{OE Prefix I Reduction} & \emph{*ʝekeiθ} \\
-\mbox{OE Palatal Fricative Merger} & \emph{*jekeiθ} \\
-\end{tabularx}
-\end{minipage}
-\\
-\end{tabular}
-\end{minipage}%
-}
-\endgroup
-
-Regular outcome: [ġeceiþ]{.recon form_role=regular_output}
-
-Old English form: _ġeċīġð_
-
-#### The comparative verb
-
-West Saxon *ċīeġan* ‘call’ belongs with Anglian and Kentish *ċēġan*
-‘call’ and Old High German *gikewen* ‘call’, not with Old Norse *kalla*
-‘call’, the source of the modern English verb. The comparative citation
-\emph{*káwjaną} is the simplex. Ringe and Taylor reconstruct a West
-Germanic geminated infinitive whose subsequent diphthong is subject to
-mutation. The inherited third singular did not have that geminate or the
-infinitive's suffix, so its original nucleus cannot be read back from
-the infinitive [@Kroonen2013, pp. 278--279, 282;
-@RingeTaylor2014, pp. 206, 247, 260].
-
-#### Two witnesses for the present
-
-Sweet's Hatton text of the *Pastoral Care* has *gecigð* ‘calls down’
-at p. 39, l. 9; the Cotton counterpart on p. 38 agrees. The subject
-is the man who grows proud and draws his judge's wrath upon himself.
-The form is the prefixed third-person present indicative singular.
-The normalized [_ġeċīġð_]{.iv lang=oe sort=gecigeth role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:26" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:26:1"} ‘calls down’
-preserves the witness's vowel spelling, root-final *g* and dental
-letter, while adding editorial length and palatal marking. Campbell
-compares *ċīeġþ* ‘calls’ with forms with *ī* and *ȳ*, and explains the
-g-retaining inflection by extension from the fuller stem. The early
-West Saxon spelling *i* is not proof that all varieties of West Saxon
-had already completed the same merger of *īe*
-[@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328;
-@RingeTaylor2014, pp. 338--339, 351].
-
-The Mercian Vespasian Psalter writes
-[_geceð_]{.iv lang=oe sort=geceth role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md:37:1"} ‘calls’ over
-Latin *invocat*, with *abyssus* as subject and *abyssum* as object.
-Sweet's glossary cites Psalm 41:11 even though the printed line is
-numbered 8. Normalized *ġeċēð* attests contraction, not the West Saxon
-retention of a stem consonant. The canticle's *þu bist geced*
-‘you will be called’ and weak preterite *gecede* ‘called’ belong to
-different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
-@RingeTaylor2014, pp. 260, 318].
-
-#### What the derivation does not yet explain
-
-The derivational input \emph{*gakáwiθi} keeps the inherited unstressed
-prefix and root accent. A and B2 exclude this high-front environment
-from the retained long-diphthong proxy.
-Fronting and mutation feed loss of the labial before the high front
-vowel, leaving root hiatus in both models; neither resolves it
-to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
-compatibility cascade. Its earlier prediction was *ġecēaiþ*.
-
-The fuller infinitive is an independent donor comparison.
-Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
-inherited labial gemination to a diphthong plus palatal glide, then
-fronting and mutation; this gives both a source of the long nucleus
-and a stem-final palatal. Here *ġ* continues the palatal element,
-not the reflex of a labial by contraction. Campbell's account of
-extension in the finite forms explains why the inherited singleton
-input need not produce the attested finite stem by sound change alone.
-Transmission of the palatal onset with the fuller stem is also
-possible; the prefixed spelling cannot distinguish that from an
-independently palatalized prefixed root
-[@Campbell1959, pp. 100, 328; @RingeTaylor2014, pp. 206, 247, 260].
-
-The first missing consonantal result is not just typesetting. The
-palatalization stage gives a palatal consonant in the prefix but
-still has a velar stop at the beginning of the root. The following
-low front vowel is not sufficient for the model's medial stop
-environment. Separately, even palatalizing that stop would not supply
-the stem-final palatal of the West Saxon paradigm: the current order
-has inherited singleton labial loss, not extension of the West
-Saxon g-stem. The dental letters *þ* and *ð* vary in spelling and do
-not diagnose a different historical descent of the inherited dental.
-The Mercian contraction is independently real, but neither a general
-front-hiatus replacement nor a respelling would derive the attested
-West Saxon cell [@Campbell1959, pp. 100, 328; @RingeTaylor2014,
-pp. 203--204, 247, 260, 318].
 
 ### fire — OE _fȳre_
 

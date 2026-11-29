@@ -193,8 +193,8 @@ Mercian Psalter *geceð* as a prefixed third singular, glossing *invocat*
 that West Germanic inflection, \emph{*gakawiþi}; Kroonen (2013:282)
 supplies the separate comparative simplex stem. The witness is not a
 past participle or evidence for a complete Proto-Germanic prefixed
-reconstruction. See the [lexical chapter](../../lexeme_reports/model_entries/2342-call-ġeċēð.model.md)
-and its [source ledger](../../lexeme_reports/model_entries/2342-call-ġeċēð.source_ledger.md).
+reconstruction. See the [research dossier](../../lexeme_reports/research_memos/2342-call-ġeċēð.model.md)
+and its [source ledger](../../lexeme_reports/research_memos/2342-call-ġeċēð.source_ledger.md).
 
 Approve the one-row expansion as a **known unmodelled** mismatch:
 normalize the target to *ġeċēð*, retaining the newly verified

@@ -27,6 +27,21 @@ supply the chronology, rather than successful output alone
 [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss) and this distinct
 glide loss together explain *pyle*.
 
+The ‘prepare’ paradigm shows why the loss is not simply contraction of
+two vowels. Early syncope in \emph{*-CijV-} protects the *w* of *ġierwan*
+‘prepare’; syllabic \emph{*i} in the finite stem instead permits loss
+after a consonant. In the past this opens the preceding syllable,
+and the medial vowel survives the later general syncope after a light
+syllable. Hatton *ġeġierede* and Cotton
+*ġeġirede* ‘clad’, agreeing with plural *sacerdas* ‘priests’, directly
+attest the labial-less stem in a participle, not the simplex finite
+preterite [@Sweet1871, pp. 92--93; @RingeTaylor2014, pp. 258--260,
+299]. The nearby *ġeġearwað* ‘prepares’ shows the competing *w*-bearing
+stem; Campbell distinguishes retention in the protected environment
+from paradigm levelling [@Campbell1959, pp. 327--328]. The attested
+participle is not selected here: the fully prefixed ancestral input
+is less secure than the stage-local account of the labial loss.
+
 The former sea-only displacement supplied two distant implementation
 limits: before [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion)
 or after [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope),

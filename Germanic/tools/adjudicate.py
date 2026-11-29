@@ -39,6 +39,11 @@
         population and the existing migration ledger remain protected;
         the exact pre-expansion baseline is archived before writing.
 
+    python3 Germanic/tools/adjudicate.py SC083 --adopt-retirement-baseline --approval approved_sc083_call_retirement.json
+        Retain one precisely identified non-legacy row as research only.
+        Verify the previous source and native evaluator records, preserve the
+        previous baseline bytes and reject every unrelated change.
+
     python3 Germanic/tools/adjudicate.py SC024 --evidence
         Deterministically gather the executable (runtime) evidence: run the
         control-plane refresh with an unconditional stage-bin rebuild
@@ -670,20 +675,84 @@ def check_a_adoption(previous, candidate, approval):
         raise ValueError("unapproved Model A output or population change")
 
 
+def adopt_lexical_retirement(approval_path, approval):
+    import csv
+    import gzip
+    import hashlib
+    from sc047_models import CURRENT_CAPTURE
+
+    try:
+        filename, _, _ = cascade_baseline.retirement_names(approval)
+        if approval_path.name != filename or not approval["rationale"].strip():
+            raise ValueError("lexical retirement requires a named approval and rationale")
+        corpus = "Germanic/data/germanic-aligned-final.tsv"
+        previous = subprocess.check_output(
+            ["git", "show", f"HEAD:{corpus}"], cwd=REPO_ROOT, text=True)
+        with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as source:
+            cascade_baseline.validate_retirement_source(
+                previous, list(csv.DictReader(source, delimiter="\t")), approval)
+        for field in ("research_destination", "source_ledger", "decision_record"):
+            path = (REPO_ROOT / approval[field]).resolve()
+            if not path.is_relative_to(REPO_ROOT / "Germanic/docs") or not path.is_file():
+                raise ValueError(f"preserved lexical retirement evidence missing: {field}")
+        captured = subprocess.check_output(
+            ["git", "show", f"HEAD:{CURRENT_CAPTURE.relative_to(REPO_ROOT)}"], cwd=REPO_ROOT)
+        if hashlib.sha256(captured).hexdigest() != approval["before"]["capture_sha256"]:
+            raise ValueError("lexical retirement predecessor model capture changed")
+        before = json.loads(gzip.decompress(captured))["models"]["A"]["active_corpus"]
+        record = approval["record"]
+        approved_retirements = cascade_baseline.approved_retirement_records(BASELINE_SUMMARY.parent)
+        code = (
+            "import json,sys;sys.path.insert(0,'tools');"
+            "from capr_runtime import layout;"
+            "from germanic_models import model_bin_path;"
+            "from cascade_baseline import build_baseline;"
+            "rt=layout();"
+            "print(json.dumps({'A':build_baseline(rt.corpus_tsv,model_bin_path('A'),check_legacy=False),"
+            "'B2':build_baseline(rt.corpus_tsv,model_bin_path('B2'),"
+            f"retired_nonlegacy=json.loads({json.dumps([*approved_retirements, record])!r}))}}))"
+        )
+        result = run_in_runner("python3 -c " + shlex.quote(code),
+                               capture_output=True, text=True)
+        if result.returncode:
+            raise ValueError(result.stderr.strip())
+        candidate = json.loads(result.stdout)
+        identity = ("row_id", "concept", "proto", "proto_norm", "fst_input",
+                    "word_stress", "phonological_finality", "counterpart")
+        expected_a = {
+            row["row_id"]: (*[row[k] for k in identity], "|".join(row["outputs"]))
+            for row in before if row["row_id"] != record["row_id"]
+        }
+        got_a = {row["row_id"]: tuple(row[k] for k in (*identity, "outputs"))
+                 for row in candidate["A"]["records"]}
+        if len(before) != len(expected_a) + 1 or got_a != expected_a:
+            raise ValueError("lexical retirement changes unrelated Model A records")
+        cascade_baseline.adopt_retirement_baseline(
+            candidate["B2"], BASELINE_SUMMARY.parent, approval)
+    except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
+        print("BASELINE FAILED: " + str(exc), file=sys.stderr)
+        return 1
+    print("Approved lexical retirement adopted; every other selected record and legacy protection unchanged.")
+    return 0
+
+
 def main() -> int:
     args = sys.argv[1:]
     if len(args) in {2, 4} and args[1] in {
-        "--adopt-context-baseline", "--adopt-cell-baseline", "--adopt-expansion-baseline"
+        "--adopt-context-baseline", "--adopt-cell-baseline", "--adopt-expansion-baseline",
+        "--adopt-retirement-baseline",
     }:
         cell_migration = args[1] == "--adopt-cell-baseline"
         expansion = args[1] == "--adopt-expansion-baseline"
-        if expansion and len(args) != 4:
-            print("BASELINE FAILED: lexical expansion requires an explicit approval", file=sys.stderr)
+        retirement = args[1] == "--adopt-retirement-baseline"
+        approval_kind = "retirement" if retirement else "expansion" if expansion else "migration"
+        if (expansion or retirement) and len(args) != 4:
+            print(f"BASELINE FAILED: lexical {approval_kind} requires an explicit approval", file=sys.stderr)
             return 2
         if len(args) == 4 and (
-            not (cell_migration or expansion) or args[2] != "--approval"
+            not (cell_migration or expansion or retirement) or args[2] != "--approval"
             or not re.fullmatch(
-                r"approved_[a-z0-9_]+_" + ("expansion" if expansion else "migration") + r"\.json",
+                rf"approved_[a-z0-9_]+_{approval_kind}\.json",
                 args[3])
         ):
             print("BASELINE FAILED: invalid explicit approval filename", file=sys.stderr)
@@ -697,6 +766,8 @@ def main() -> int:
         if args[0] != approval["adjudication"]:
             print("BASELINE FAILED: command does not name the approved adjudication", file=sys.stderr)
             return 2
+        if retirement:
+            return adopt_lexical_retirement(approval_path, approval)
         code = (
             "import sys,json;sys.path.insert(0,'tools');"
             "from capr_runtime import layout;"

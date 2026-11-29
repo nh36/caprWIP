@@ -212,6 +212,7 @@ class LexicalExpansionTests(unittest.TestCase):
             for name in ("cascade_baseline_outputs.tsv", "cascade_baseline_summary.json",
                          "cascade_baseline_outputs_legacy380.tsv", "approved_input_migrations.tsv"):
                 (directory / name).write_bytes((BASE / name).read_bytes())
+            adjudication_run._copy_retirement_references(BASE, directory)
             originals = {path.name: path.read_bytes() for path in directory.iterdir()}
             transition = dict(approval_filename="approved_fixture_expansion.json",
                               approval=self.approval, candidate=self.candidate)
@@ -220,8 +221,9 @@ class LexicalExpansionTests(unittest.TestCase):
             for path, data in planned.items():
                 if not path.name.startswith("approved_"):
                     self.assertEqual(path.read_bytes(), data)
-            for name in ("cascade_baseline_outputs_legacy380.tsv", "approved_input_migrations.tsv"):
-                self.assertEqual((directory / name).read_bytes(), originals[name])
+            for name, data in originals.items():
+                if name not in ("cascade_baseline_outputs.tsv", "cascade_baseline_summary.json"):
+                    self.assertEqual((directory / name).read_bytes(), data)
             self.assertEqual(
                 (directory / "cascade_baseline_outputs_pre_sc063_expansion_test.tsv").read_bytes(),
                 originals["cascade_baseline_outputs.tsv"])

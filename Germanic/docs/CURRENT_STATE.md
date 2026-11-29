@@ -17,8 +17,12 @@ lexical witnesses. The [SC086 adjudication](sound_changes/audits/sc086-adjudicat
 completes the contracted derivation of 'see'; the separate late
 [SC118 merger](sound_changes/audits/sc118-adjudication.md) completes
 'filter' while preserving its early broken nucleus. Both models target
-West Saxon. The attested West Saxon target of 'call' is selected, but
-its derivation remains unresolved. The ordinary programme still resumes
+West Saxon. The [lexical follow-up](sound_changes/audits/sc083-call-retirement-and-medial-hiatus.md)
+retires 'call' from scoring but retains its dossier and both stressed
+SC083 controls. The Hatton 'prepare' participle is a positive witness
+to labial loss, but its full inherited entry is not yet selected.
+A West Saxon rule for stressed medial *e.i* contraction remains deferred.
+The ordinary programme still resumes
 at SC050; early labial loss before *u* and early nucleus formation remain
 deferred.
 

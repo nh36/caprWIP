@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2641
-- Internal production unique forms: 1299
-- Printed main occurrences: 2550
-- Printed main unique forms: 1289
+- Internal production occurrences: 2635
+- Internal production unique forms: 1295
+- Printed main occurrences: 2544
+- Printed main unique forms: 1285
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,10 +15,10 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1303 | 562 |
-| Proto-Germanic | 1060 | 592 |
+| Old English | 1300 | 560 |
+| Proto-Germanic | 1059 | 591 |
 | Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 19 | 9 |
+| Proto-West Germanic | 17 | 8 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 30 | 21 |
@@ -36,11 +36,11 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 433 |
-| source_protoform | 416 |
-| selected_input | 568 |
+| target_form | 431 |
+| source_protoform | 414 |
+| selected_input | 567 |
 | comparison_form | 904 |
-| evidence_form | 229 |
+| evidence_form | 228 |
 
 ## Internal-only rows by reason
 
@@ -57,15 +57,15 @@
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 137
-- `notation_or_segment`: 1136
+- `notation_or_segment`: 1140
 - `yielded_output`: 51
 
 - Reader-facing include_in_example_index=yes: 603
-- Reader-facing include_in_example_index=no: 1136
+- Reader-facing include_in_example_index=no: 1140
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1308
+- Unique printed entries: 1303
 - Print anomaly rows: 51
 - Hard print anomalies: 0
 
@@ -124,7 +124,6 @@
 | Language | Display | Sort key | Occurrences | Roles |
 | --- | --- | --- | ---: | --- |
 | pwgmc | `*bakan` | bakan | 1 | comparison_form |
-| pwgmc | `*gakáwiθi` | gakawithi | 2 | selected_input; source_protoform |
 | pwgmc | `*júgunθ` | jugunth | 5 | selected_input; source_protoform |
 | pwgmc | `*nábulô` | nabulo | 4 | selected_input; source_protoform |
 | pwgmc | `*rástē` | raste | 1 | comparison_form |

@@ -3604,11 +3604,11 @@ class CoreCompletionTests(unittest.TestCase):
 
 
 class LiveSurveyTests(unittest.TestCase):
-    def test_complete_population_includes_six_nonrunnable_rows(self):
+    def test_complete_population_includes_seven_nonrunnable_rows(self):
         corpus, sources, forms, reviews = survey.load()
         self.assertEqual(len(corpus), 405)
         self.assertEqual({row["row_id"] for row in corpus if row["runnable"] == "0"},
-                         {"1935", "1947", "1948", "1994", "2156", "2218"})
+                         {"1935", "1947", "1948", "1994", "2156", "2218", "2342"})
         self.assertEqual(sum(row["stage_basis"] == "explicit_sidecar" for row in corpus), 95)
         self.assertFalse(survey.incomplete(
             sources, survey.coverage_rows(corpus, sources, reviews)))

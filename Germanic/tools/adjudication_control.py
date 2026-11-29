@@ -418,17 +418,39 @@ def approved_baseline_transition(directory: Path, approvals: list[str]) -> bool:
         for ref in approvals:
             try:
                 approval = json.loads((REPO_ROOT / ref).read_text())
-                validator = (baseline.validate_context_transition if "input_changes" in approval
+                validator = (baseline.validate_retirement_transition if "record" in approval
+                             else baseline.validate_context_transition if "input_changes" in approval
                              else baseline.validate_expansion_transition if "additions" in approval
                              else baseline.validate_cell_transition)
                 validator(previous, candidate, approval)
                 legacy = list(csv.DictReader(
                     (directory / "cascade_baseline_outputs_legacy380.tsv").open(), delimiter="\t"))
-                if baseline.projection_sha256(legacy, "proto_norm") != approval["legacy_archive_sha256"]:
+                if "record" in approval:
+                    corpus = "Germanic/data/germanic-aligned-final.tsv"
+                    with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as source:
+                        baseline.validate_retirement_source(
+                            _git("show", f"HEAD:{corpus}"),
+                            list(csv.DictReader(source, delimiter="\t")), approval)
+                    name, outputs, summary = baseline.retirement_names(approval)
+                    if Path(ref).name != name or any(
+                        (directory / archived).read_text(encoding="utf-8") !=
+                        _git("show", f"HEAD:{rel}/{live}")
+                        for archived, live in (
+                            (outputs, "cascade_baseline_outputs.tsv"),
+                            (summary, "cascade_baseline_summary.json"))):
+                        continue
+                    retirement_records = baseline.approved_retirement_records(directory)
+                    if approval["record"] not in retirement_records:
+                        continue
+                    baseline._check_file_hash(directory / "approved_input_migrations.tsv",
+                                              approval["before"]["migrations_sha256"])
+                elif baseline.projection_sha256(legacy, "proto_norm") != approval["legacy_archive_sha256"]:
                     continue
                 with (directory / "approved_input_migrations.tsv").open() as handle:
                     migrations = list(csv.DictReader(handle, delimiter="\t"))
-                selected = baseline.legacy_subset(candidate["records"], legacy, migrations)
+                selected = baseline.legacy_subset(
+                    candidate["records"], legacy, migrations,
+                    retired_nonlegacy=baseline.approved_retirement_records(directory))
                 if baseline.projection_sha256(selected, "proto_norm") == candidate["summary"]["legacy_subset_sha256"]:
                     return True
             except (OSError, ValueError, KeyError, TypeError):
@@ -562,11 +584,29 @@ def preflight(sc_id: str, operation: str = "investigate",
         report.add("memo_verdict", NOT_APPLICABLE,
                    "verdict/memo agreement is checked at finalisation")
 
-    # 7. ARCHIVE files are frozen: any worktree modification blocks.
+    # 7. ARCHIVE files are frozen after the approved first addition.
     changes = set(worktree_changes())
     archive_rel = {str(p.relative_to(REPO_ROOT))
                    for p in artifact_graph.ARCHIVE_PATHS}
-    touched_archive = sorted(changes & archive_rel)
+    baseline_dir = str(adjudicate.BASELINE_SUMMARY.parent.relative_to(REPO_ROOT))
+    approvals = sorted(c for c in changes
+                       if Path(c).name.startswith("approved_")
+                       and c.startswith(baseline_dir + "/"))
+    permitted_new = set()
+    for ref in approvals:
+        if not ref.endswith("_retirement.json"):
+            continue
+        import cascade_baseline as baseline
+
+        try:
+            names = baseline.retirement_names(json.loads((REPO_ROOT / ref).read_text()))
+        except (OSError, ValueError, TypeError):
+            continue
+        paths = {f"{baseline_dir}/{name}" for name in names}
+        if (paths <= changes and not _git("ls-tree", "HEAD", "--", *sorted(paths))
+                and approved_baseline_transition(adjudicate.BASELINE_SUMMARY.parent, [ref])):
+            permitted_new.update(paths)
+    touched_archive = sorted(changes & archive_rel - permitted_new)
     if touched_archive:
         report.add("archive_frozen", BLOCKED,
                    "ARCHIVE/FROZEN records are modified in the worktree "
@@ -577,15 +617,11 @@ def preflight(sc_id: str, operation: str = "investigate",
     # 8. Protected baseline summaries change only via the approved adoption
     #    mechanism (adjudicate --adopt-*-baseline with an approval receipt).
     baseline_rel = str(adjudicate.BASELINE_SUMMARY.relative_to(REPO_ROOT))
-    baseline_dir = str(adjudicate.BASELINE_SUMMARY.parent.relative_to(REPO_ROOT))
     touched_baseline = sorted(
         c for c in changes
         if c == baseline_rel
         or (c.startswith(baseline_dir + "/")
             and "baseline" in Path(c).name and c not in archive_rel))
-    approvals = sorted(c for c in changes
-                       if Path(c).name.startswith("approved_")
-                       and c.startswith(baseline_dir + "/"))
     if touched_baseline and not approved_baseline_transition(
             adjudicate.BASELINE_SUMMARY.parent, approvals):
         report.add("protected_baselines", BLOCKED,

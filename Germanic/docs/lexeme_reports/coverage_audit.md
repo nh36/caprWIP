@@ -1,14 +1,14 @@
 # Old English lexeme-report coverage audit
 
-- Total OE rows with real counterpart: 399
+- Total OE rows with real counterpart: 398
 - Manifest entries loaded: 12
-- Rows requiring lexeme report: 178
-- Required rows with published SOURCE: 41
+- Rows requiring lexeme report: 177
+- Required rows with published SOURCE: 40
 - Required rows with no published SOURCE: 137
-- Rows selected independently for philological discussion: 31
+- Rows selected independently for philological discussion: 30
 - Required rows with manifest-backed production reports: 11
 - Required rows with source material available but no manifest-backed production report: 165
-- Required rows with no source material found: 2
+- Required rows with no source material found: 1
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
@@ -21,7 +21,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | attested_variant | 6 | 6 | 1 | 5 | 0 |
 | early_analogy | 35 | 35 | 2 | 33 | 0 |
-| known_unmodelled | 3 | 3 | 2 | 0 | 1 |
+| known_unmodelled | 2 | 2 | 2 | 0 | 0 |
 | late_analogy | 28 | 28 | 4 | 24 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
 | regular | 319 | 98 | 0 | 97 | 1 |
@@ -59,7 +59,6 @@
 | 2337 | little | lȳtelu | regular | yes | certified_editorial_source | - | model_entries/2337-little-lȳtelu.model.md | NOTE, philological=little-hll-retention |
 | 2338 | livestock | nīetenu | regular | yes | certified_editorial_source | - | model_entries/2338-livestock-nīetenu.model.md | NOTE, philological=livestock-hvd-regression |
 | 2339 | dart | sċytel | regular | yes | certified_editorial_source | - | model_entries/2339-dart-sċytel.model.md | NOTE, philological=dart-hvd-regression |
-| 2342 | call | ġeċīġð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
 | 2343 | see | sēon | regular | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, philological=see-medial-labiovelar |
 | 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
 
@@ -254,7 +253,6 @@
 | ID | Concept | Counterpart | DERIVATION_CLASS | NOTE? | Coverage category | Production status | Production report / source-material path(s) | Requirement basis |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2055 | handle | handlian | regular | yes | certified_editorial_source | - | model_entries/2055-handle-handlian.model.md | NOTE, philological=handle-infinitive-formation |
-| 2342 | call | ġeċīġð | known_unmodelled | yes | certified_editorial_source | - | model_entries/2342-call-ġeċēð.model.md | NOTE, DERIVATION_CLASS=known_unmodelled, philological=call-stressed-front-hiatus |
 
 ## Regular rows with empty NOTE and no report required
 

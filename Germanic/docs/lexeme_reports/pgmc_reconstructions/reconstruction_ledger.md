@@ -4,7 +4,7 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 405 OE rows; 399 runnable.
+Population: 405 OE rows; 398 runnable.
 Required source/row targets: 1413; retained actual consultations: 35; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
@@ -11566,10 +11566,10 @@ Coverage: 2 checks; 0 unchecked; 0 verification gaps.
 
 <a id="row-2342"></a>
 
-## 2342: call / ġeċīġð
+## 2342: call / -
 
 Current citation: *káwjaną (pgmc); selected input: *gakáwiθi (pwgmc; variety: none; explicit_sidecar).
-Runnable: 1; derivation class: known_unmodelled.
+Runnable: 0; derivation class: .
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |

@@ -191,6 +191,12 @@ def _focused_tests(receipt: dict) -> bool:
     return False
 
 
+def _copy_retirement_references(directory: Path, isolated: Path) -> None:
+    for pattern in ("approved_*_retirement.json", "cascade_baseline_*_pre_*_retirement.*"):
+        for path in directory.glob(pattern):
+            shutil.copyfile(path, isolated / path.name)
+
+
 def _cell_transition_files(transition: dict, directory: Path) -> dict[Path, bytes]:
     """Derive exact protected effects by rehearsing the existing cell adopter."""
     import cascade_baseline as baseline
@@ -242,6 +248,7 @@ def _cell_transition_files(transition: dict, directory: Path) -> dict[Path, byte
                      "cascade_baseline_outputs_legacy380.tsv"):
             shutil.copyfile(directory / name, isolated / name)
         (isolated / migration_path.name).write_bytes(migrations)
+        _copy_retirement_references(directory, isolated)
         baseline.adopt_cell_baseline(candidate, isolated, approval)
         files = {directory / name: (isolated / name).read_bytes() for name in [
             "cascade_baseline_outputs.tsv", "cascade_baseline_summary.json", *archives]}
@@ -278,6 +285,7 @@ def _expansion_transition_files(transition: dict, directory: Path) -> dict[Path,
         for name in ("cascade_baseline_outputs.tsv", "cascade_baseline_summary.json",
                      "cascade_baseline_outputs_legacy380.tsv", "approved_input_migrations.tsv"):
             shutil.copyfile(directory / name, isolated / name)
+        _copy_retirement_references(directory, isolated)
         baseline.adopt_expansion_baseline(candidate, isolated, approval)
         files = {directory / name: (isolated / name).read_bytes() for name in [
             "cascade_baseline_outputs.tsv", "cascade_baseline_summary.json", *archives]}

@@ -4,13 +4,13 @@ MODEL A
 OE KNOWN PROBLEMS / MISMATCH TRIAGE REPORT
 ========================================================================
 
-Total mismatches:         10
+Total mismatches:         9
   Tractable (no ledger):  1
   exception               3
-  open                    1
+  open                    0
   parked                  0
   wontfix                 5
-Stale ledger entries:     0
+Stale ledger entries:     1
 
 Tractable = candidate for the mismatch-loop methodology.
 Parked    = investigated, recorded as notable finding, no fix.
@@ -81,22 +81,18 @@ EXCEPTION  (3)
     added:  2026-10-13
 
 ========================================================================
-OPEN  (1)
+OPEN  (0)
 ========================================================================
---- west_saxon_g_stem_extension (1) ---
-  *gakáwiθi          -> ġeceiþ               (expected ġeċīġð)
-    reason: All three models give ġeceiþ against West Saxon ġeċīġð. The root onset remains velar; the inherited finite input does not supply the extended g-stem or its long vowel. The Mercian contraction is a comparandum, not a repair for this target.
-    refs:   Campbell1959 pp.100,328;RingeTaylor2014 pp.247,260,318,351;Sweet1871 pp.38–39
-    added:  2026-11-28
+  (none)
 
 ========================================================================
-STALE LEDGER ENTRIES  (0)
+STALE LEDGER ENTRIES  (1)
 ========================================================================
 Ledger protos that no longer appear in the mismatch report.
 These may indicate fixed mismatches whose ledger entry should be
 removed, or proto-string drift between TSV and ledger.
 
-  (none)
+  *gakáwiθi           status=open  category=west_saxon_g_stem_extension
 
 
 MODEL B2
@@ -105,13 +101,13 @@ MODEL B2
 OE KNOWN PROBLEMS / MISMATCH TRIAGE REPORT
 ========================================================================
 
-Total mismatches:         9
+Total mismatches:         8
   Tractable (no ledger):  0
   exception               3
-  open                    1
+  open                    0
   parked                  0
   wontfix                 5
-Stale ledger entries:     0
+Stale ledger entries:     1
 
 Tractable = candidate for the mismatch-loop methodology.
 Parked    = investigated, recorded as notable finding, no fix.
@@ -181,20 +177,16 @@ EXCEPTION  (3)
     added:  2026-10-13
 
 ========================================================================
-OPEN  (1)
+OPEN  (0)
 ========================================================================
---- west_saxon_g_stem_extension (1) ---
-  *gakáwiθi          -> ġeceiþ               (expected ġeċīġð)
-    reason: All three models give ġeceiþ against West Saxon ġeċīġð. The root onset remains velar; the inherited finite input does not supply the extended g-stem or its long vowel. The Mercian contraction is a comparandum, not a repair for this target.
-    refs:   Campbell1959 pp.100,328;RingeTaylor2014 pp.247,260,318,351;Sweet1871 pp.38–39
-    added:  2026-11-28
+  (none)
 
 ========================================================================
-STALE LEDGER ENTRIES  (0)
+STALE LEDGER ENTRIES  (1)
 ========================================================================
 Ledger protos that no longer appear in the mismatch report.
 These may indicate fixed mismatches whose ledger entry should be
 removed, or proto-string drift between TSV and ledger.
 
-  (none)
+  *gakáwiθi           status=open  category=west_saxon_g_stem_extension
 

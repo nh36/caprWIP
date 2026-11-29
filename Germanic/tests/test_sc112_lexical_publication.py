@@ -84,11 +84,11 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
         current = table(path.read_text())
         now = {row["row_id"]: row for row in current}
         self.assertEqual(len(current), len(now))
-        self.assertEqual((len(old), len(now)), (165, 191))
+        self.assertEqual((len(old), len(now)), (165, 190))
         self.assertEqual(set(now) - set(old), {
             "2148", "2333", "2334", "2335", "2336", "2201", "2282", "2006",
             "2337", "2208", "2338", "2339", "2061", "2340", "2341",
-            "1956", "2055", "2099", "2117", "2342", "2343", "2344",
+            "1956", "2055", "2099", "2117", "2343", "2344",
             "2120", "2327", "2328", "2329"})
         self.assertEqual(set(old) - set(now), set())
         self.assertEqual(sum(r["derivation_class"] == "regular" for r in current), 111)

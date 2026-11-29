@@ -2,20 +2,20 @@
 trace_provenance_version: 2
 germanic.txt sha256: 3493d2afb725413738099ff03c0fe6ae7a118a7a48d34d8b47ec97ca961d9ca0
 old_english_sandbox.txt sha256: 50e2d8afbaf395b0443d5c92a336d2464a4a575317d85551a98d932ed263559a
-germanic-aligned-final.tsv sha256: b05f7a601b7c480dcc31b09e56165e3fbbaaee1ce3a7b53bbda4aef507b89995
+germanic-aligned-final.tsv sha256: 45b16496ccd84e0f52a58eb391c43f87dff12e6cc89832af8500c6e2fcc907c2
 entry_context_metadata.tsv sha256: 6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914
 oe_input_context.py sha256: d5ffa81382d7117d59a3ca031a038d98ef64e94d24e03a8152815f46c88d9b67
 oe_full_trace_report.py sha256: de6743604f05bf8827ccbe5bf9448e47ceb9a4d1544f4e9451cb2c446a7ca1e7
 oe_pipeline.py sha256: 742068d0091372e72865c235b4289c430f30fab83e2d1b4a6edb040a7570fcd6
 sound_change_order_sensitivity.py sha256: e878ba70f33e90eec4d685ba31d86b754a5c774ea8c0c0e91a2d37ae53334c93
 capr_runtime.py sha256: e9f5e2613fdaaeb8d80801751c734bb6dea4a414ce3e4c18e0e425223f13c8ec
-old_english.bin sha256 (informational): 82ce714b2ee35eacdc6e7074631d98f74f40ed6f236a49e91dbc58d0d510ea67
+old_english.bin sha256 (informational): adc1ab435591a81bd2f2ecd9089b755c557338fc46f7ae3e776808ae9f4e8fd7
 bins_provenance: canonical (build manifest validated against current sources and expected bin set)
-build_manifest_built_at: 2026-11-29T15:45:55+0000
+build_manifest_built_at: 2026-11-29T23:29:21+0000
 build_manifest_runner: docker
 build_manifest_foma_version: foma 0.10.0alpha
 build_manifest_expected_bins: 119
-manifest:germanic-aligned-final.tsv sha256: b05f7a601b7c480dcc31b09e56165e3fbbaaee1ce3a7b53bbda4aef507b89995
+manifest:germanic-aligned-final.tsv sha256: 45b16496ccd84e0f52a58eb391c43f87dff12e6cc89832af8500c6e2fcc907c2
 manifest:germanic.txt sha256: 3493d2afb725413738099ff03c0fe6ae7a118a7a48d34d8b47ec97ca961d9ca0
 manifest:old_english_sandbox.txt sha256: 50e2d8afbaf395b0443d5c92a336d2464a4a575317d85551a98d932ed263559a
 
@@ -54625,149 +54625,6 @@ OldEnglishRemoveStars: hei
 OldEnglishSurface [no-change]: hei
 
 
-=== BUCKET: long_vowel_missing (1) ===
-
---- call ---
-PROTO: *gakáwiθi
-INPUT_CONTEXT: SC098; stress=stressed; finality=final
-EXPECTED: ġeċīġð
-OUTPUTS: ġeceiþ
-
-
-## Section 1: Proto-Germanic consonant inheritance
-
-SC047ProtoInput: *g*a*k*á*w*i*θ*i
-PGmcGmSimplification [no-change]: *g*a*k*á*w*i*θ*i
-PGmcNasalLossBeforeX [no-change]: *g*a*k*á*w*i*θ*i
-RootNounNomZLoss [no-change]: *g*a*k*á*w*i*θ*i
-
-## Section 2: Northwest and West Germanic developments
-
-PNWGmcUnstressedAiMonophthongization [no-change]: *g*a*k*á*w*i*θ*i
-SC047FinalOi [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcAToUBeforeM [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcLongELowering [no-change]: *g*a*k*á*w*i*θ*i
-PNWGmcNStemNLoss [no-change]: *g*a*k*á*w*i*θ*i
-PWGmcEarlyIApocope: *g*a*k*á*w*i*θ
-PWGmcFinalOrLowering [no-change]: *g*a*k*á*w*i*θ
-PWGmcCoronalWAssimilation [no-change]: *g*a*k*á*w*i*θ
-OEWWSimplification [no-change]: *g*a*k*á*w*i*θ
-PWGmcIjContraction [no-change]: *g*a*k*á*w*i*θ
-PNWGmcULowering [no-change]: *g*a*k*á*w*i*θ
-PNWGmcMonosyllabicFinalRLengthening [no-change]: *g*a*k*á*w*i*θ
-PNWGmcFinalLongORaising [no-change]: *g*a*k*á*w*i*θ
-EAFFinalZDeletion [no-change]: *g*a*k*á*w*i*θ
-PWGmcFinalBareALoss [no-change]: *g*a*k*á*w*i*θ
-FON [no-change]: *g*a*k*á*w*i*θ
-OEHeavySyllableNasalApocope [no-change]: *g*a*k*á*w*i*θ
-FNG [no-change]: *g*a*k*á*w*i*θ
-PWGmcJGemination [no-change]: *g*a*k*á*w*i*θ
-PWGmcSyllabicJ [no-change]: *g*a*k*á*w*i*θ
-PNWGmcPreconsonantalXLoss [no-change]: *g*a*k*á*w*i*θ
-EAFLThVoicing [no-change]: *g*a*k*á*w*i*θ
-PWGmcDentalHardening [no-change]: *g*a*k*á*w*i*θ
-FW [no-change]: *g*a*k*á*w*i*θ
-PNWGmcILowering [no-change]: *g*a*k*á*w*i*θ
-PNWGmcStressedMonosyllableORaising [no-change]: *g*a*k*á*w*i*θ
-PWGmcUnstressedWordFinalIApocope [no-change]: *g*a*k*á*w*i*θ
-MonosyllabicFinalZLoss [no-change]: *g*a*k*á*w*i*θ
-EAFRhotacism [no-change]: *g*a*k*á*w*i*θ
-PNWGmcMnDissimilation [no-change]: *g*a*k*á*w*i*θ
-EAFNasalSpirantLengthening [no-change]: *g*a*k*á*w*i*θ
-EAFNasalSpirantLoss [no-change]: *g*a*k*á*w*i*θ
-EAFHiatusWInsertion [no-change]: *g*a*k*á*w*i*θ
-EAFLongANasalRounding [no-change]: *g*a*k*á*w*i*θ
-EAFNasalizedLowRounding [no-change]: *g*a*k*á*w*i*θ
-EAFLongAFronting [no-change]: *g*a*k*á*w*i*θ
-OEStressFootContext [no-change]: *g*a*k*á*w*i*θ
-
-## Section 3: Early Anglo-Frisian (North Sea Germanic)
-
-EAFAiMonophthongization [no-change]: *g*a*k*á*w*i*θ
-
-## Section 4: Old English
-
-OEAwwjResolution [no-change]: *g*a*k*á*w*i*θ
-OEAuBrightening [no-change]: *g*a*k*á*w*i*θ
-OEEwLongDiphthong [no-change]: *g*a*k*á*w*i*θ
-OEJWWSimplification [no-change]: *g*a*k*á*w*i*θ
-OEJGlideIO [no-change]: *g*a*k*á*w*i*θ
-OEDiphthongLeveling [no-change]: *g*a*k*á*w*i*θ
-SC047NarrowAw [no-change]: *g*a*k*á*w*i*θ
-OECompoundLinkingSyncope [no-change]: *g*a*k*á*w*i*θ
-OEStripSecondaryStress [no-change]: *g*a*k*á*w*i*θ
-OEInterStressRaising [no-change]: *g*a*k*á*w*i*θ
-OEWICombinativeUUmlaut [no-change]: *g*a*k*á*w*i*θ
-NWGmcInStemNLoss [no-change]: *g*a*k*á*w*i*θ
-PWGmcSurvivingBimoricOUnrounding [no-change]: *g*a*k*á*w*i*θ
-EAFBrighteningUnstressed: *g*æ*k*á*w*i*θ
-EAFBrightening: *g*æ*k*æ*w*i*θ
-EAFBrighteningLongFinal [no-change]: *g*æ*k*æ*w*i*θ
-OEBreaking [no-change]: *g*æ*k*æ*w*i*θ
-OEVelarFricativePalatalization [no-change]: *g*æ*k*æ*w*i*θ
-OEARestoration [no-change]: *g*æ*k*æ*w*i*θ
-OESecondaryNasalization [no-change]: *g*æ*k*æ*w*i*θ
-SieversLawSyncope [no-change]: *g*æ*k*æ*w*i*θ
-OESkPalatalization [no-change]: *g*æ*k*æ*w*i*θ
-OEVelarPalatalization: *ʝ*æ*k*æ*w*i*θ
-OEPrefixAReduction: *ʝ*i*k*æ*w*i*θ
-OEPostVelarWLoss [no-change]: *ʝ*i*k*æ*w*i*θ
-OEWsPalatalDiphthongization [no-change]: *ʝ*i*k*æ*w*i*θ
-OEIUmlaut: *ʝ*i*k*e*w*i*θ
-OEWLossBeforeI: *ʝ*i*k*e*i*θ
-SC047FinalIi [no-change]: *ʝ*i*k*e*i*θ
-OELatePalatalDiphthong [no-change]: *ʝ*i*k*e*i*θ
-OEJClusterCoalescence [no-change]: *ʝ*i*k*e*i*θ
-OEBackMutation [no-change]: *ʝ*i*k*e*i*θ
-OEWsPalatalUmlaut [no-change]: *ʝ*i*k*e*i*θ
-OEWeakTailNasalLoss [no-change]: *ʝ*i*k*e*i*θ
-OEWeightMarkers [no-change]: *ʝ*i*k*e*i*θ
-OENonHighSyn [no-change]: *ʝ*i*k*e*i*θ
-PGmcBAllophony [no-change]: *ʝ*i*k*e*i*θ
-OEMedLongShort [no-change]: *ʝ*i*k*e*i*θ
-OEHighVowelApocope [no-change]: *ʝ*i*k*e*i*θ
-OEMedialSyncope [no-change]: *ʝ*i*k*e*i*θ
-OEHighLinkSyncope [no-change]: *ʝ*i*k*e*i*θ
-OELAdjacentSyncope [no-change]: *ʝ*i*k*e*i*θ
-OEHighStressDecode [no-change]: *ʝ*i*k*e*i*θ
-OEDentalAssimilation [no-change]: *ʝ*i*k*e*i*θ
-OEPreconsonantalDegemination [no-change]: *ʝ*i*k*e*i*θ
-OEEarlyOShortening [no-change]: *ʝ*i*k*e*i*θ
-OEUnstressedFrontingEarly [no-change]: *ʝ*i*k*e*i*θ
-OELateOShortening [no-change]: *ʝ*i*k*e*i*θ
-OEMedUnstressedORaising [no-change]: *ʝ*i*k*e*i*θ
-OEFinalUnstressedOLowering [no-change]: *ʝ*i*k*e*i*θ
-OEUnstressedLongVowelShortening [no-change]: *ʝ*i*k*e*i*θ
-OEUnstressedAEMerger [no-change]: *ʝ*i*k*e*i*θ
-OEMedUnstressedILowering1 [no-change]: *ʝ*i*k*e*i*θ
-OEMedUnstressedILowering [no-change]: *ʝ*i*k*e*i*θ
-OEMedUnstressedULowering [no-change]: *ʝ*i*k*e*i*θ
-OEPrefixIReduction: *ʝ*e*k*e*i*θ
-OEWeakTailReduction [no-change]: *ʝ*e*k*e*i*θ
-OEJLossAfterHeavy [no-change]: *ʝ*e*k*e*i*θ
-OEFinalGeminateSimplification [no-change]: *ʝ*e*k*e*i*θ
-OEJStrengtheningAfterFrontDiphthong [no-change]: *ʝ*e*k*e*i*θ
-OEIntervocalicJVocalization [no-change]: *ʝ*e*k*e*i*θ
-OEUnstressedEIContraction [no-change]: *ʝ*e*k*e*i*θ
-OEWeightCleanup [no-change]: *ʝ*e*k*e*i*θ
-OEHLoss [no-change]: *ʝ*e*k*e*i*θ
-OEContraction [no-change]: *ʝ*e*k*e*i*θ
-OERMetathesis [no-change]: *ʝ*e*k*e*i*θ
-OEEpentheticVowel [no-change]: *ʝ*e*k*e*i*θ
-OELateUnstressedAgSuffix [no-change]: *ʝ*e*k*e*i*θ
-OEPalatalFricativeMerger: *j*e*k*e*i*θ
-OECjCleanup [no-change]: *j*e*k*e*i*θ
-OEXsMerge [no-change]: *j*e*k*e*i*θ
-OEWsIoMerger [no-change]: *j*e*k*e*i*θ
-
-## Section 5: Orthography & surface
-
-OldEnglishOrthography: ġ*e*k*e*iþ
-OEWsPalatalGlide [no-change]: ġ*e*k*e*iþ
-OldEnglishRemoveStars: ġeceiþ
-OldEnglishSurface [no-change]: ġeceiþ
-
-
 === BUCKET: final_vowel_extra (1) ===
 
 --- straw ---
@@ -55902,7 +55759,7 @@ OldEnglishSurface [no-change]: woll
 
 === A-FRONTING AUDIT ===
 
---- fronted (53) ---
+--- fronted (52) ---
 bake | *bákaną | exp bacan | afb *b*æ*k*a*n | ar *b*a*k*a*n
 ban | *bánnas | exp bannes | afb *b*á*n*n*æ*s | ar *b*á*n*n*æ*s
 beard | *bárdaz | exp beard | afb *b*æ*r*d | ar *b*ea*r*d
@@ -55955,7 +55812,6 @@ withy | *wḯθagą | exp wīþiġ | afb *w*ḯ*θ*æ*g | ar *w*ḯ*θ*æ*g
 hue | *xíwjas | exp hīewes | afb *x*īo*w*j*æ*s | ar *ç*īo*w*j*æ*s
 earthly | *érθa-kùnðǭ | exp eorþcunde | afb *é*r*θ*æ*k*ù*n*d*ā | ar *éo*r*θ*æ*k*ù*n*d*ǣ
 kin | *kúnjas | exp cynnes | afb *k*ú*n*n*j*æ*s | ar *k*ú*n*n*j*æ*s
-call | *gakáwiθi | exp ġeċīġð | afb *ᶠ*g*æ*k*æ*w*i*θ | ar *ᶠ*g*æ*k*æ*w*i*θ
 
 --- unfronted_by_ar (8) ---
 bake | *bákaną | exp bacan | afb *b*æ*k*a*n | ar *b*a*k*a*n
@@ -55967,7 +55823,7 @@ wake | *wákaną | exp wacan | afb *w*æ*k*a*n | ar *w*a*k*a*n
 wash | *wáskaną | exp wascan | afb *w*æ*s*k*a*n | ar *w*a*s*k*a*n
 earthly | *érθa-kùnðǭ | exp eorþcunde | afb *é*r*θ*æ*k*ù*n*d*ā | ar *éo*r*θ*æ*k*ù*n*d*ǣ
 
---- fronting_correct (38) ---
+--- fronting_correct (37) ---
 beard | *bárdaz | exp beard | afb *b*æ*r*d | ar *b*ea*r*d
 believe | *galáubijaną | exp ġelīefan | afb *ᶠ*g*æ*l*ēa*b*i*j*a*n | ar *ᶠ*g*æ*l*ēa*b*i*j*a*n
 berry | *bázjas | exp berġes | afb *b*æ*r*j*æ*s | ar *b*æ*r*j*æ*s
@@ -56005,7 +55861,6 @@ wield | *wáldaną | exp wealdan | afb *w*æ*l*d*a*n | ar *w*ea*l*d*a*n
 withy | *wḯθagą | exp wīþiġ | afb *w*ḯ*θ*æ*g | ar *w*ḯ*θ*æ*g
 hue | *xíwjas | exp hīewes | afb *x*īo*w*j*æ*s | ar *ç*īo*w*j*æ*s
 kin | *kúnjas | exp cynnes | afb *k*ú*n*n*j*æ*s | ar *k*ú*n*n*j*æ*s
-call | *gakáwiθi | exp ġeċīġð | afb *ᶠ*g*æ*k*æ*w*i*θ | ar *ᶠ*g*æ*k*æ*w*i*θ
 
 --- fronting_plus_unfronting_correct (7) ---
 bake | *bákaną | exp bacan | afb *b*æ*k*a*n | ar *b*a*k*a*n
@@ -56021,7 +55876,7 @@ earthly | *érθa-kùnðǭ | exp eorþcunde | afb *é*r*θ*æ*k*ù*n*d*ā | ar *
 
 === RAW STAGE FIDELITY ===
 
-entries with raw-stage distinctions: 4
+entries with raw-stage distinctions: 3
 
 --- begin | *bigínnaną | beġinnan ---
 OEStressFootContext: raw = *ᶠ*b*i*g*í*n*n*a*n
@@ -56189,73 +56044,6 @@ FW: raw = *ᵘ*íu*w*i
 PNWGmcILowering: raw = *ᵘ*íu*w*i
 PNWGmcStressedMonosyllableORaising: raw = *ᵘ*íu*w*i
 
---- call | *gakáwiθi | ġeċīġð ---
-OEStressFootContext: raw = *ᶠ*g*a*k*á*w*i*θ
-EAFAiMonophthongization: raw = *ᶠ*g*a*k*á*w*i*θ
-OEAwwjResolution: raw = *ᶠ*g*a*k*á*w*i*θ
-OEAuBrightening: raw = *ᶠ*g*a*k*á*w*i*θ
-OEEwLongDiphthong: raw = *ᶠ*g*a*k*á*w*i*θ
-OEJWWSimplification: raw = *ᶠ*g*a*k*á*w*i*θ
-OEJGlideIO: raw = *ᶠ*g*a*k*á*w*i*θ
-OEDiphthongLeveling: raw = *ᶠ*g*a*k*á*w*i*θ
-SC047NarrowAw: raw = *ᶠ*g*a*k*á*w*i*θ
-OECompoundLinkingSyncope: raw = *ᶠ*g*a*k*á*w*i*θ
-OEStripSecondaryStress: raw = *ᶠ*g*a*k*á*w*i*θ
-OEInterStressRaising: raw = *ᶠ*g*a*k*á*w*i*θ
-OEWICombinativeUUmlaut: raw = *ᶠ*g*a*k*á*w*i*θ
-NWGmcInStemNLoss: raw = *ᶠ*g*a*k*á*w*i*θ
-PWGmcSurvivingBimoricOUnrounding: raw = *ᶠ*g*a*k*á*w*i*θ
-EAFBrighteningUnstressed: raw = *ᶠ*g*æ*k*á*w*i*θ
-EAFBrightening: raw = *ᶠ*g*æ*k*æ*w*i*θ
-EAFBrighteningLongFinal: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OEBreaking: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OEVelarFricativePalatalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OEARestoration: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OESecondaryNasalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
-SieversLawSyncope: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OESkPalatalization: raw = *ᶠ*g*æ*k*æ*w*i*θ
-OEVelarPalatalization: raw = *ᶠ*ʝ*æ*k*æ*w*i*θ
-OEPrefixAReduction: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
-OEPostVelarWLoss: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
-OEWsPalatalDiphthongization: raw = *ᶠ*ʝ*i*k*æ*w*i*θ
-OEIUmlaut: raw = *ᶠ*ʝ*i*k*e*w*i*θ
-OEWLossBeforeI: raw = *ᶠ*ʝ*i*k*e*i*θ
-SC047FinalIi: raw = *ᶠ*ʝ*i*k*e*i*θ
-OELatePalatalDiphthong: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEJClusterCoalescence: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEBackMutation: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEWsPalatalUmlaut: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEWeakTailNasalLoss: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEWeightMarkers: raw = *ᶠ*ʝ*i*k*e*i*θ
-OENonHighSyn: raw = *ᶠ*ʝ*i*k*e*i*θ
-PGmcBAllophony: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedLongShort: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEHighVowelApocope: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedialSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEHighLinkSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
-OELAdjacentSyncope: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEHighStressDecode: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEDentalAssimilation: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEPreconsonantalDegemination: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEEarlyOShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEUnstressedFrontingEarly: raw = *ᶠ*ʝ*i*k*e*i*θ
-OELateOShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedUnstressedORaising: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEFinalUnstressedOLowering: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEUnstressedLongVowelShortening: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEUnstressedAEMerger: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedUnstressedILowering1: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedUnstressedILowering: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEMedUnstressedULowering: raw = *ᶠ*ʝ*i*k*e*i*θ
-OEPrefixIReduction: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEWeakTailReduction: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEJLossAfterHeavy: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEFinalGeminateSimplification: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEJStrengtheningAfterFrontDiphthong: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEIntervocalicJVocalization: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEUnstressedEIContraction: raw = *ᶠ*ʝ*e*k*e*i*θ
-OEWeightCleanup: raw = *ᶠ*ʝ*e*k*e*i*θ
-
 
 === STAGE FIRING SUMMARY ===
 
@@ -56284,8 +56072,8 @@ adder :: *nḗdrōn, bier :: *bḗrō, deed :: *dḗdiz, eel :: *ḗlaz, hair ::
 PNWGmcNStemNLoss: 16
 adder :: *nḗdrōn, earth :: *érθōn, heart :: *xértōn, line :: *lḯnōn, list :: *lḯstōn, nettle :: *nátilōn, nightmare :: *márōn, side :: *sḯdōn, sun :: *súnnōn, swallow :: *swálwōn, toe :: *táixōn, tongue :: *túngōn, wart :: *wártōn, weasel :: *wéslōn, whore :: *xōrōn, widow :: *wíduwōn
 
-PWGmcEarlyIApocope: 12
-flask :: *fláskōniz, have :: *xábēθi, live :: *líbēθi, shoulder :: *skúldramiz, thousand :: *θūs-èndi, world :: *wír-àldiz, make (3sg) :: *mákōθi, bore (3sg) :: *búrōθi, learn (3sg) :: *líznōθi, lick (3sg) :: *líkkōθi, show (3sg) :: *skáwōθi, call :: *gakáwiθi
+PWGmcEarlyIApocope: 11
+flask :: *fláskōniz, have :: *xábēθi, live :: *líbēθi, shoulder :: *skúldramiz, thousand :: *θūs-èndi, world :: *wír-àldiz, make (3sg) :: *mákōθi, bore (3sg) :: *búrōθi, learn (3sg) :: *líznōθi, lick (3sg) :: *líkkōθi, show (3sg) :: *skáwōθi
 
 PWGmcFinalOrLowering: 2
 four :: *fédwōr, water :: *wátōr
@@ -56417,11 +56205,11 @@ fright :: *fúrxtīnaz
 PWGmcSurvivingBimoricOUnrounding: 21
 adder :: *nḗdrōn, earth :: *érθōn, heart :: *xértōn, line :: *lḯnōn, list :: *lḯstōn, nettle :: *nátilōn, nightmare :: *márōn, rest :: *rástǭ, side :: *sḯdōn, soul :: *sáiwalǭ, spindle :: *spénnilǭ, sun :: *súnnōn, swallow :: *swálwōn, toe :: *táixōn, tongue :: *túngōn, wart :: *wártōn, weasel :: *wéslōn, whore :: *xōrōn, widow :: *wíduwōn, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ
 
-EAFBrighteningUnstressed: 19
-ban :: *bánnas, believe :: *galáubijaną, berry :: *bázjas, brand :: *brándas, four :: *fédwōr, hammer :: *xámaraz, honey :: *xúnagą, man :: *mánnas, rainbow :: *régna-bùgô, soul :: *sáiwalǭ, summer :: *súmaraz, swan :: *swánas, thistle :: *θístilas, water :: *wátōr, withy :: *wḯθagą, hue :: *xíwjas, earthly :: *érθa-kùnðǭ, kin :: *kúnjas, call :: *gakáwiθi
+EAFBrighteningUnstressed: 18
+ban :: *bánnas, believe :: *galáubijaną, berry :: *bázjas, brand :: *brándas, four :: *fédwōr, hammer :: *xámaraz, honey :: *xúnagą, man :: *mánnas, rainbow :: *régna-bùgô, soul :: *sáiwalǭ, summer :: *súmaraz, swan :: *swánas, thistle :: *θístilas, water :: *wátōr, withy :: *wḯθagą, hue :: *xíwjas, earthly :: *érθa-kùnðǭ, kin :: *kúnjas
 
-EAFBrightening: 83
-bake :: *bákaną, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, belly :: *bálgiz, berry :: *bázjas, calf :: *kálbaz, craft :: *kráftaz, dale :: *dálaz, day :: *dágaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fern :: *fárnaz, flask :: *fláskōniz, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, grass :: *grásą, grave :: *grábaną, guest :: *gástiz, hail :: *xáglą, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, hedge :: *xágjō, hold :: *xáldaną, lade :: *xláðaną, lap :: *láppô, laugh :: *xláxjaną, make :: *mákōjaną, malt :: *máltaz, march :: *márkō, mast :: *mástaz, might :: *máxtiz, nail :: *náglaz, nave :: *nábō, navel :: *nábulô, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, raven :: *xrábnaz, rest :: *rástǭ, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, set :: *sátjaną, shaft :: *skáftą, slay :: *sláxaną, spar :: *spárrô, spare :: *spárōjaną, staff :: *stábaz, stem :: *stámniz, stretch :: *strákkijaną, swallow :: *swálwōn, thatch :: *θáką, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, whale :: *xwálaz, wield :: *wáldaną, wold :: *wálθuz, yarn :: *gárną, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bed :: *bádjai, hay :: *xáwją, call :: *gakáwiθi, tap :: *táppô
+EAFBrightening: 82
+bake :: *bákaną, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, belly :: *bálgiz, berry :: *bázjas, calf :: *kálbaz, craft :: *kráftaz, dale :: *dálaz, day :: *dágaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fern :: *fárnaz, flask :: *fláskōniz, flax :: *fláxsą, fold :: *fálθaną, gall :: *gállô, grass :: *grásą, grave :: *grábaną, guest :: *gástiz, hail :: *xáglą, hall :: *xállō, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, hedge :: *xágjō, hold :: *xáldaną, lade :: *xláðaną, lap :: *láppô, laugh :: *xláxjaną, make :: *mákōjaną, malt :: *máltaz, march :: *márkō, mast :: *mástaz, might :: *máxtiz, nail :: *náglaz, nave :: *nábō, navel :: *nábulô, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, raven :: *xrábnaz, rest :: *rástǭ, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, set :: *sátjaną, shaft :: *skáftą, slay :: *sláxaną, spar :: *spárrô, spare :: *spárōjaną, staff :: *stábaz, stem :: *stámniz, stretch :: *strákkijaną, swallow :: *swálwōn, thatch :: *θáką, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, whale :: *xwálaz, wield :: *wáldaną, wold :: *wálθuz, yarn :: *gárną, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bed :: *bádjai, hay :: *xáwją, tap :: *táppô
 
 EAFBrighteningLongFinal: 21
 adder :: *nḗdrōn, earth :: *érθōn, heart :: *xértōn, line :: *lḯnōn, list :: *lḯstōn, nettle :: *nátilōn, nightmare :: *márōn, rest :: *rástǭ, side :: *sḯdōn, soul :: *sáiwalǭ, spindle :: *spénnilǭ, sun :: *súnnōn, swallow :: *swálwōn, toe :: *táixōn, tongue :: *túngōn, wart :: *wártōn, weasel :: *wéslōn, whore :: *xōrōn, widow :: *wíduwōn, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ
@@ -56444,11 +56232,11 @@ believe :: *galáubijaną, bow :: *báugijaną, fast :: *fástijaną, follow :: 
 OESkPalatalization: 19
 fish :: *fískaz, flesh :: *fláiskiz, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, thrash :: *θréskaną, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, dart :: *skútilaz
 
-OEVelarPalatalization: 33
-begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, bow :: *báugijaną, breeches :: *brōkiz, calf :: *kálbaz, chew :: *kéwwaną, day :: *dágaz, drench :: *dránkiz, follow :: *fúlgijaną, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, hedge :: *xágjō, honey :: *xúnagą, nail :: *náglaz, rain :: *régną, rainbow :: *régna-bùgô, rye :: *rúgiz, sail :: *séglą, seek :: *sōkijaną, singe :: *sángijaną, stretch :: *strákkijaną, string :: *strángiz, thane :: *θégnaz, think :: *θánkijaną, wain :: *wágnaz, way :: *wégaz, withy :: *wḯθagą, yarn :: *gárną, call :: *gakáwiθi
+OEVelarPalatalization: 32
+begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, bow :: *báugijaną, breeches :: *brōkiz, calf :: *kálbaz, chew :: *kéwwaną, day :: *dágaz, drench :: *dránkiz, follow :: *fúlgijaną, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, hedge :: *xágjō, honey :: *xúnagą, nail :: *náglaz, rain :: *régną, rainbow :: *régna-bùgô, rye :: *rúgiz, sail :: *séglą, seek :: *sōkijaną, singe :: *sángijaną, stretch :: *strákkijaną, string :: *strángiz, thane :: *θégnaz, think :: *θánkijaną, wain :: *wágnaz, way :: *wégaz, withy :: *wḯθagą, yarn :: *gárną
 
-OEPrefixAReduction: 2
-believe :: *galáubijaną, call :: *gakáwiθi
+OEPrefixAReduction: 1
+believe :: *galáubijaną
 
 OEPostVelarWLoss: 2
 sing :: *síngwaną, see :: *séxwaną
@@ -56456,11 +56244,11 @@ sing :: *síngwaną, see :: *séxwaną
 OEWsPalatalDiphthongization: 7
 give :: *gébaną, guest :: *gástiz, shaft :: *skáftą, shear :: *skéraną, sheep :: *skḗpą, shield :: *skélduz, year :: *jḗrą
 
-OEIUmlaut: 75
-believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, birth :: *búrdiz, bore :: *búrōjaną, bow :: *báugijaną, breeches :: *brōkiz, bride :: *brūdiz, cow :: *kūi, deal :: *dáiliz, dill :: *déliz, drench :: *dránkiz, fast :: *fástijaną, fist :: *fúnxstiz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, guest :: *gástiz, handle :: *xándlōjaną, harvest :: *xárbistuz, heal :: *xáilijaną, heath :: *xáiθiz, hedge :: *xágjō, hind :: *xéndjō, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, learn :: *líznōjaną, lick :: *líkkōjaną, light :: *léuxtijaną, lung :: *lúnganjō, make :: *mákōjaną, mean :: *máinijaną, might :: *máxtiz, need :: *náudiz, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, rye :: *rúgiz, sea :: *sáiwiz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, sheath :: *skáiθiz, show :: *skáwōjaną, singe :: *sángijaną, sit :: *sétjaną, smear :: *smérwijaną, spare :: *spárōjaną, spindle :: *spénnilǭ, spread :: *spráidijaną, start :: *stúrtijaną, stem :: *stámniz, still :: *stéllijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, sunder :: *súndrōjaną, think :: *θánkijaną, thistle :: *θístilas, three :: *θréjez, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, worm :: *wúrmiz, hue :: *xíwjas, filth :: *fūliþǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, hay :: *xáwją, call :: *gakáwiθi, fire :: *fūri
+OEIUmlaut: 74
+believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, birth :: *búrdiz, bore :: *búrōjaną, bow :: *báugijaną, breeches :: *brōkiz, bride :: *brūdiz, cow :: *kūi, deal :: *dáiliz, dill :: *déliz, drench :: *dránkiz, fast :: *fástijaną, fist :: *fúnxstiz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, guest :: *gástiz, handle :: *xándlōjaną, harvest :: *xárbistuz, heal :: *xáilijaną, heath :: *xáiθiz, hedge :: *xágjō, hind :: *xéndjō, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, learn :: *líznōjaną, lick :: *líkkōjaną, light :: *léuxtijaną, lung :: *lúnganjō, make :: *mákōjaną, mean :: *máinijaną, might :: *máxtiz, need :: *náudiz, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, rye :: *rúgiz, sea :: *sáiwiz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, sheath :: *skáiθiz, show :: *skáwōjaną, singe :: *sángijaną, sit :: *sétjaną, smear :: *smérwijaną, spare :: *spárōjaną, spindle :: *spénnilǭ, spread :: *spráidijaną, start :: *stúrtijaną, stem :: *stámniz, still :: *stéllijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, sunder :: *súndrōjaną, think :: *θánkijaną, thistle :: *θístilas, three :: *θréjez, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, worm :: *wúrmiz, hue :: *xíwjas, filth :: *fūliþǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, hay :: *xáwją, fire :: *fūri
 
-OEWLossBeforeI: 3
-sea :: *sáiwiz, hay :: *xáwją, call :: *gakáwiθi
+OEWLossBeforeI: 2
+sea :: *sáiwiz, hay :: *xáwją
 
 SC047FinalIi: 0
 
@@ -56534,8 +56322,8 @@ shilling :: *skíllingaz
 OEMedUnstressedULowering: 9
 hawk :: *xábukaz, head :: *xáubudą, heaven :: *xébun, milk :: *mélukz, navel :: *nábulô, nine :: *nígun, seven :: *sébun, ten :: *téxun, world :: *wír-àldiz
 
-OEPrefixIReduction: 3
-begin :: *bigínnaną, believe :: *galáubijaną, call :: *gakáwiθi
+OEPrefixIReduction: 2
+begin :: *bigínnaną, believe :: *galáubijaną
 
 OEWeakTailReduction: 90
 bake :: *bákaną, begin :: *bigínnaną, believe :: *galáubijaną, bind :: *bíndaną, bore :: *búrōjaną, bow :: *báugijaną, break :: *brékaną, bring :: *brínganą, brook :: *brūkaną, burst :: *bréstaną, chew :: *kéwwaną, climb :: *klímbaną, drink :: *drínkaną, drive :: *drḯbaną, eat :: *étaną, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, fight :: *féxtaną, flee :: *fléuxaną, fly :: *fléuganą, fold :: *fálθaną, follow :: *fúlgijaną, forlorn :: *léusaną, freeze :: *fréusaną, give :: *gébaną, grave :: *grábaną, gripe :: *grḯpaną, handle :: *xándlōjaną, heal :: *xáilijaną, help :: *xélpaną, hew :: *xáwwaną, hold :: *xáldaną, knead :: *knédaną, lade :: *xláðaną, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, learn :: *líznōjaną, let :: *lḗtaną, lick :: *líkkōjaną, light :: *léuxtijaną, make :: *mákōjaną, mean :: *máinijaną, read :: *rḗdaną, ride :: *rḯdaną, run :: *rínnaną, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, shear :: *skéraną, shine :: *skḯnaną, show :: *skáwōjaną, sing :: *síngwaną, singe :: *sángijaną, sit :: *sétjaną, slay :: *sláxaną, sleep :: *slḗpaną, smear :: *smérwijaną, span :: *spánnaną, spare :: *spárōjaną, spin :: *spínnaną, spread :: *spráidijaną, start :: *stúrtijaną, starve :: *stérbaną, steal :: *stélaną, still :: *stéllijaną, stretch :: *strákkijaną, strew :: *stráwjaną, sunder :: *súndrōjaną, sup :: *sūpaną, swell :: *swéllaną, swim :: *swímmaną, think :: *θánkijaną, thrash :: *θréskaną, tread :: *trédaną, wade :: *wádaną, wake :: *wákaną, warp :: *wérpaną, wash :: *wáskaną, wax :: *wáxsaną, weave :: *wébaną, whine :: *xwḯnaną, wield :: *wáldaną, will :: *wéljaną, wind :: *wíndaną, wring :: *wrínganą, sow :: *sḗaną, betray :: *lḗwijaną, see :: *séxwaną
@@ -56572,8 +56360,8 @@ beaver :: *bébruz, finger :: *fíngraz, fodder :: *fōdrą, leather :: *léθr�
 OELateUnstressedAgSuffix: 2
 honey :: *xúnagą, withy :: *wḯθagą
 
-OEPalatalFricativeMerger: 23
-begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, bow :: *báugijaną, day :: *dágaz, follow :: *fúlgijaną, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, honey :: *xúnagą, nail :: *náglaz, rain :: *régną, rainbow :: *régna-bùgô, rye :: *rúgiz, sail :: *séglą, thane :: *θégnaz, wain :: *wágnaz, way :: *wégaz, withy :: *wḯθagą, yarn :: *gárną, call :: *gakáwiθi
+OEPalatalFricativeMerger: 22
+begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, bow :: *báugijaną, day :: *dágaz, follow :: *fúlgijaną, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, honey :: *xúnagą, nail :: *náglaz, rain :: *régną, rainbow :: *régna-bùgô, rye :: *rúgiz, sail :: *séglą, thane :: *θégnaz, wain :: *wágnaz, way :: *wégaz, withy :: *wḯθagą, yarn :: *gárną
 
 OECjCleanup: 0
 
@@ -56583,13 +56371,13 @@ flax :: *fláxsą, fox :: *fúxsaz, ox :: *úxsô, six :: *séxs, wax :: *wáxs�
 OEWsIoMerger: 1
 filter :: *sḯx
 
-OldEnglishOrthography: 137
-bath :: *báθą, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bow :: *báugijaną, breeches :: *brōkiz, calf :: *kálbaz, chew :: *kéwwaną, day :: *dágaz, drench :: *dránkiz, earth :: *érθōn, fee :: *féx, fight :: *féxtaną, fish :: *fískaz, flea :: *fláuxz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, furrow :: *fúrx, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knight :: *knéxtaz, lade :: *xláðaną, laugh :: *xláxjaną, leather :: *léθrą, lid :: *xlídą, light :: *léuxtijaną, live :: *líbēθi, loath :: *láiθaz, might :: *máxtiz, month :: *mḗnōθz, nail :: *náglaz, neck :: *xnékkô, night :: *náxti, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, rudder :: *rōθraz, rye :: *rúgiz, sail :: *séglą, seek :: *sōkijaną, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, singe :: *sángijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, wain :: *wágnaz, way :: *wégaz, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, wight :: *wéxtiz, withy :: *wḯθagą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (3sg) :: *mákōθi, bore (3sg) :: *búrōθi, learn (3sg) :: *líznōθi, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, dart :: *skútilaz, filter :: *sḯx, hay :: *xáwją, call :: *gakáwiθi
+OldEnglishOrthography: 136
+bath :: *báθą, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bow :: *báugijaną, breeches :: *brōkiz, calf :: *kálbaz, chew :: *kéwwaną, day :: *dágaz, drench :: *dránkiz, earth :: *érθōn, fee :: *féx, fight :: *féxtaną, fish :: *fískaz, flea :: *fláuxz, flesh :: *fláiskiz, follow :: *fúlgijaną, fright :: *fúrxtīnaz, furrow :: *fúrx, gall :: *gállô, gift :: *gíftiz, give :: *gébaną, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knight :: *knéxtaz, lade :: *xláðaną, laugh :: *xláxjaną, leather :: *léθrą, lid :: *xlídą, light :: *léuxtijaną, live :: *líbēθi, loath :: *láiθaz, might :: *máxtiz, month :: *mḗnōθz, nail :: *náglaz, neck :: *xnékkô, night :: *náxti, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, rudder :: *rōθraz, rye :: *rúgiz, sail :: *séglą, seek :: *sōkijaną, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, singe :: *sángijaną, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, wain :: *wágnaz, way :: *wégaz, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, wight :: *wéxtiz, withy :: *wḯθagą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (3sg) :: *mákōθi, bore (3sg) :: *búrōθi, learn (3sg) :: *líznōθi, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, dart :: *skútilaz, filter :: *sḯx, hay :: *xáwją
 
 OEWsPalatalGlide: 2
 yoke :: *júką, youth :: *júgunθ
 
-OldEnglishRemoveStars: 399
-adder :: *nḗdrōn, bake :: *bákaną, ban :: *bánnas, barrow :: *bérgą, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, beaver :: *bébruz, beech :: *bōkō, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bier :: *bḗrō, bind :: *bíndaną, birth :: *búrdiz, blood :: *blōdą, board :: *búrdą, bone :: *báiną, book :: *bōkz, bore :: *búrōjaną, bosom :: *bōsmaz, both :: *bō, bottom :: *búttmaz, bough :: *bōguz, bow :: *báugijaną, bow :: *báug, bow :: *búgô, bower :: *būrą, brand :: *brándas, bread :: *bráudą, break :: *brékaną, breast :: *bréustą, breeches :: *brōkiz, bride :: *brūdiz, bring :: *brínganą, brook :: *brūkaną, burst :: *bréstaną, calf :: *kálbaz, chew :: *kéwwaną, climb :: *klímbaną, comb :: *kámbaz, corn :: *kúrną, cow :: *kūi, craft :: *kráftaz, crop :: *krúppaz, cud :: *kwéðuz, dale :: *dálaz, day :: *dágaz, deal :: *dáiliz, deed :: *dḗdiz, deer :: *déuzô, dew :: *dáwwō, dill :: *déliz, do :: *dōną, door :: *dúrą, dough :: *dáigaz, dream :: *dráugmaz, drench :: *dránkiz, drink :: *drínkaną, drive :: *drḯbaną, earth :: *érθōn, eat :: *étaną, eel :: *ḗlaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fee :: *féx, fell :: *féllą, fern :: *fárnaz, field :: *félθuz, fight :: *féxtaną, find :: *fúnðanai, finger :: *fíngraz, fish :: *fískaz, fist :: *fúnxstiz, flask :: *fláskōniz, flax :: *fláxsą, flea :: *fláuxz, flee :: *fléuxaną, flesh :: *fláiskiz, flood :: *flōduz, fly :: *fléuganą, foal :: *fúlô, fodder :: *fōdrą, fold :: *fálθaną, folk :: *fúlką, follow :: *fúlgijaną, forlorn :: *léusaną, four :: *fédwōr, fox :: *fúxsaz, freeze :: *fréusaną, friend :: *fríjōndz, fright :: *fúrxtīnaz, frost :: *frústą, furrow :: *fúrx, gall :: *gállô, gang :: *gángaz, ghost :: *gáistaz, gift :: *gíftiz, give :: *gébaną, god :: *gúdą, gold :: *gúlθą, goose :: *gánsz, grass :: *grásą, grave :: *grábaną, gripe :: *grḯpaną, ground :: *grúnduz, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knead :: *knédaną, knee :: *knéwai, knight :: *knéxtaz, knob :: *knúbbô, lade :: *xláðaną, land :: *lándą, lap :: *láppô, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, leaf :: *láubą, learn :: *líznōjaną, leather :: *léθrą, leek :: *láukaz, let :: *lḗtaną, lick :: *líkkōjaną, lid :: *xlídą, life :: *lḯbą, light :: *léuxtijaną, lime :: *lḯmą, linden :: *líndō, line :: *lḯnōn, list :: *lḯstōn, live :: *líbēθi, liver :: *líbrō, loam :: *láimą, loath :: *láiθaz, lock :: *lúką, lock :: *lúkkaz, louse :: *lūsz, lung :: *lúnganjō, lust :: *lústuz, lye :: *láugō, make :: *mákōjaną, malt :: *máltaz, man :: *mánnas, march :: *márkō, mast :: *mástaz, meal :: *mḗlą, mean :: *máinijaną, meed :: *mízdai, might :: *máxtiz, milk :: *mélukz, month :: *mḗnōθz, mood :: *mōdaz, mother :: *mōdēr, nail :: *náglaz, name :: *námô, nave :: *nábō, navel :: *nábulô, neck :: *xnékkô, need :: *náudiz, needle :: *nḗðlō, nest :: *nístą, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, nine :: *nígun, nose :: *núsō, one :: *áinaz, oven :: *úfnaz, ox :: *úxsô, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, read :: *rḗdaną, reek :: *ráukaz, rest :: *rástǭ, ride :: *rḯdaną, rind :: *ríndō, coat :: *rúkkaz, rood :: *rōdō, room :: *rūmą, rope :: *ráipą, rudder :: *rōθraz, run :: *rínnaną, rye :: *rúgiz, sail :: *séglą, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, sea :: *sáiwiz, seam :: *sáumaz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, seven :: *sébun, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, side :: *sḯdōn, sieve :: *síbi, sing :: *síngwaną, singe :: *sángijaną, sister :: *swéstēr, sit :: *sétjaną, six :: *séxs, slay :: *sláxaną, sleep :: *slḗpaną, slime :: *slḯmą, smear :: *smérwijaną, snow :: *snáiwaz, sorrow :: *súrgō, soul :: *sáiwalǭ, span :: *spánnaną, span :: *spánnai, spar :: *spárrô, spare :: *spárōjaną, spear :: *spéru, spin :: *spínnaną, spindle :: *spénnilǭ, spoon :: *spḗnuz, spread :: *spráidijaną, spur :: *spúrô, staff :: *stábaz, start :: *stúrtijaną, starve :: *stérbaną, steal :: *stélaną, stem :: *stámniz, still :: *stéllijaną, stock :: *stúkkaz, stone :: *stáinaz, stool :: *stōlaz, stork :: *stúrkaz, storm :: *stúrmaz, stream :: *stráumaz, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, stud :: *stōdą, summer :: *súmaraz, sun :: *súnnōn, sunder :: *súndrōjaną, sup :: *sūpaną, swallow :: *swálwōn, swan :: *swánas, swell :: *swéllaną, swim :: *swímmaną, swine :: *swḯną, sword :: *swérdą, team :: *táugmaz, ten :: *téxun, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, tick :: *tíkkô, tide :: *tḯdiz, timber :: *tímbrą, toe :: *táixōn, token :: *táikną, tongs :: *tángō, tongue :: *túngōn, town :: *tūną, tread :: *trédaną, trough :: *trúgą, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, way :: *wégaz, weapon :: *wḗpną, weasel :: *wéslōn, weather :: *wédrą, weave :: *wébaną, west :: *wéstą, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, widow :: *wíduwōn, wield :: *wáldaną, wife :: *wḯbą, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, wind :: *wíndaną, winter :: *wíntruz, withy :: *wḯθagą, wold :: *wálθuz, wonder :: *wúndrą, word :: *wúrdą, world :: *wír-àldiz, worm :: *wúrmiz, wring :: *wrínganą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bore (iptv.2sg) :: *búrô, bore (3sg) :: *búrōθi, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, lick (iptv.2sg) :: *líkkô, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, you :: *ízwiz, wound :: *wúndōdē, sow :: *sḗaną, betray :: *lḗwijaną, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, see :: *séxwaną, filter :: *sḯx, hay :: *xáwją, call :: *gakáwiθi, straw :: *stráwą, tap :: *táppô, fire :: *fūri, buck :: *búkkaz, fowl :: *fúglaz, rust :: *rústaz, wolf :: *wúlfaz, wool :: *wúllō
+OldEnglishRemoveStars: 398
+adder :: *nḗdrōn, bake :: *bákaną, ban :: *bánnas, barrow :: *bérgą, bast :: *bástą, bath :: *báθą, beard :: *bárdaz, beaver :: *bébruz, beech :: *bōkō, begin :: *bigínnaną, believe :: *galáubijaną, belly :: *bálgiz, berry :: *bázjas, bier :: *bḗrō, bind :: *bíndaną, birth :: *búrdiz, blood :: *blōdą, board :: *búrdą, bone :: *báiną, book :: *bōkz, bore :: *búrōjaną, bosom :: *bōsmaz, both :: *bō, bottom :: *búttmaz, bough :: *bōguz, bow :: *báugijaną, bow :: *báug, bow :: *búgô, bower :: *būrą, brand :: *brándas, bread :: *bráudą, break :: *brékaną, breast :: *bréustą, breeches :: *brōkiz, bride :: *brūdiz, bring :: *brínganą, brook :: *brūkaną, burst :: *bréstaną, calf :: *kálbaz, chew :: *kéwwaną, climb :: *klímbaną, comb :: *kámbaz, corn :: *kúrną, cow :: *kūi, craft :: *kráftaz, crop :: *krúppaz, cud :: *kwéðuz, dale :: *dálaz, day :: *dágaz, deal :: *dáiliz, deed :: *dḗdiz, deer :: *déuzô, dew :: *dáwwō, dill :: *déliz, do :: *dōną, door :: *dúrą, dough :: *dáigaz, dream :: *dráugmaz, drench :: *dránkiz, drink :: *drínkaną, drive :: *drḯbaną, earth :: *érθōn, eat :: *étaną, eel :: *ḗlaz, fall :: *fállaną, fare :: *fáraną, fast :: *fástijaną, father :: *fádēr, fee :: *féx, fell :: *féllą, fern :: *fárnaz, field :: *félθuz, fight :: *féxtaną, find :: *fúnðanai, finger :: *fíngraz, fish :: *fískaz, fist :: *fúnxstiz, flask :: *fláskōniz, flax :: *fláxsą, flea :: *fláuxz, flee :: *fléuxaną, flesh :: *fláiskiz, flood :: *flōduz, fly :: *fléuganą, foal :: *fúlô, fodder :: *fōdrą, fold :: *fálθaną, folk :: *fúlką, follow :: *fúlgijaną, forlorn :: *léusaną, four :: *fédwōr, fox :: *fúxsaz, freeze :: *fréusaną, friend :: *fríjōndz, fright :: *fúrxtīnaz, frost :: *frústą, furrow :: *fúrx, gall :: *gállô, gang :: *gángaz, ghost :: *gáistaz, gift :: *gíftiz, give :: *gébaną, god :: *gúdą, gold :: *gúlθą, goose :: *gánsz, grass :: *grásą, grave :: *grábaną, gripe :: *grḯpaną, ground :: *grúnduz, guest :: *gástiz, hail :: *xáglą, hair :: *xḗrą, hall :: *xállō, hammer :: *xámaraz, hand :: *xánduz, handle :: *xándlōjaną, harm :: *xármaz, harvest :: *xárbistuz, have :: *xábēθi, haw :: *xágô, hawk :: *xábukaz, hazel :: *xáslaz, head :: *xáubudą, heal :: *xáilijaną, heart :: *xértōn, hearth :: *xérθaz, heath :: *xáiθiz, heaven :: *xébun, hedge :: *xágjō, helm :: *xélmaz, help :: *xélpaną, help :: *xélpō, herd :: *xérdō, hew :: *xáwwaną, hind :: *xéndjō, hoard :: *xúzdą, hold :: *xáldaną, home :: *xáimaz, honey :: *xúnagą, hood :: *xōdaz, hoof :: *xōfaz, horn :: *xúrną, hound :: *xúndaz, knead :: *knédaną, knee :: *knéwai, knight :: *knéxtaz, knob :: *knúbbô, lade :: *xláðaną, land :: *lándą, lap :: *láppô, last :: *láistijaną, laugh :: *xláxjaną, lead :: *láidijaną, leaf :: *láubą, learn :: *líznōjaną, leather :: *léθrą, leek :: *láukaz, let :: *lḗtaną, lick :: *líkkōjaną, lid :: *xlídą, life :: *lḯbą, light :: *léuxtijaną, lime :: *lḯmą, linden :: *líndō, line :: *lḯnōn, list :: *lḯstōn, live :: *líbēθi, liver :: *líbrō, loam :: *láimą, loath :: *láiθaz, lock :: *lúką, lock :: *lúkkaz, louse :: *lūsz, lung :: *lúnganjō, lust :: *lústuz, lye :: *láugō, make :: *mákōjaną, malt :: *máltaz, man :: *mánnas, march :: *márkō, mast :: *mástaz, meal :: *mḗlą, mean :: *máinijaną, meed :: *mízdai, might :: *máxtiz, milk :: *mélukz, month :: *mḗnōθz, mood :: *mōdaz, mother :: *mōdēr, nail :: *náglaz, name :: *námô, nave :: *nábō, navel :: *nábulô, neck :: *xnékkô, need :: *náudiz, needle :: *nḗðlō, nest :: *nístą, net :: *nátjai, nettle :: *nátilōn, night :: *náxti, nightmare :: *márōn, nine :: *nígun, nose :: *núsō, one :: *áinaz, oven :: *úfnaz, ox :: *úxsô, rain :: *régną, rainbow :: *régna-bùgô, raven :: *xrábnaz, read :: *rḗdaną, reek :: *ráukaz, rest :: *rástǭ, ride :: *rḯdaną, rind :: *ríndō, coat :: *rúkkaz, rood :: *rōdō, room :: *rūmą, rope :: *ráipą, rudder :: *rōθraz, run :: *rínnaną, rye :: *rúgiz, sail :: *séglą, sake :: *sákō, salt :: *sáltą, salve :: *sálbō, sap :: *sápą, sea :: *sáiwiz, seam :: *sáumaz, seek :: *sōkijaną, send :: *sándijaną, set :: *sátjaną, seven :: *sébun, shaft :: *skáftą, shame :: *skámō, shear :: *skéraną, sheath :: *skáiθiz, sheep :: *skḗpą, shield :: *skélduz, shilling :: *skíllingaz, shine :: *skḯnaną, shoulder :: *skúldramiz, shove :: *skáub, shovel :: *skúflō, show :: *skáwōjaną, shower :: *skūrō, side :: *sḯdōn, sieve :: *síbi, sing :: *síngwaną, singe :: *sángijaną, sister :: *swéstēr, sit :: *sétjaną, six :: *séxs, slay :: *sláxaną, sleep :: *slḗpaną, slime :: *slḯmą, smear :: *smérwijaną, snow :: *snáiwaz, sorrow :: *súrgō, soul :: *sáiwalǭ, span :: *spánnaną, span :: *spánnai, spar :: *spárrô, spare :: *spárōjaną, spear :: *spéru, spin :: *spínnaną, spindle :: *spénnilǭ, spoon :: *spḗnuz, spread :: *spráidijaną, spur :: *spúrô, staff :: *stábaz, start :: *stúrtijaną, starve :: *stérbaną, steal :: *stélaną, stem :: *stámniz, still :: *stéllijaną, stock :: *stúkkaz, stone :: *stáinaz, stool :: *stōlaz, stork :: *stúrkaz, storm :: *stúrmaz, stream :: *stráumaz, stretch :: *strákkijaną, strew :: *stráwjaną, string :: *strángiz, stud :: *stōdą, summer :: *súmaraz, sun :: *súnnōn, sunder :: *súndrōjaną, sup :: *sūpaną, swallow :: *swálwōn, swan :: *swánas, swell :: *swéllaną, swim :: *swímmaną, swine :: *swḯną, sword :: *swérdą, team :: *táugmaz, ten :: *téxun, thane :: *θégnaz, thanks :: *θánkaz, thatch :: *θáką, thief :: *θéubaz, thing :: *θíngą, think :: *θánkijaną, thirst :: *θúrstuz, thistle :: *θístilas, thorn :: *θúrnaz, thousand :: *θūs-èndi, thrash :: *θréskaną, three :: *θréjez, thunder :: *θúnraz, tick :: *tíkkô, tide :: *tḯdiz, timber :: *tímbrą, toe :: *táixōn, token :: *táikną, tongs :: *tángō, tongue :: *túngōn, town :: *tūną, tread :: *trédaną, trough :: *trúgą, wade :: *wádaną, wain :: *wágnaz, wake :: *wákaną, warp :: *wárpą, warp :: *wérpaną, wart :: *wártōn, wash :: *wáskaną, wasp :: *wábsaz, water :: *wátōr, wax :: *wáxsą, wax :: *wáxsaną, way :: *wégaz, weapon :: *wḗpną, weasel :: *wéslōn, weather :: *wédrą, weave :: *wébaną, west :: *wéstą, wether :: *wéθruz, whale :: *xwálaz, while :: *xwḯlō, whine :: *xwḯnaną, whore :: *xōrōn, widow :: *wíduwōn, wield :: *wáldaną, wife :: *wḯbą, wight :: *wéxtiz, will :: *wéljaną, will :: *wéljô, wind :: *wíndaną, winter :: *wíntruz, withy :: *wḯθagą, wold :: *wálθuz, wonder :: *wúndrą, word :: *wúrdą, world :: *wír-àldiz, worm :: *wúrmiz, wring :: *wrínganą, yarn :: *gárną, year :: *jḗrą, yoke :: *júką, youth :: *júgunθ, make (iptv.2sg) :: *mákô, make (3sg) :: *mákōθi, bore (iptv.2sg) :: *búrô, bore (3sg) :: *búrōθi, learn (iptv.2sg) :: *líznô, learn (3sg) :: *líznōθi, lick (iptv.2sg) :: *líkkô, lick (3sg) :: *líkkōθi, show (iptv.2sg) :: *skáwô, show (3sg) :: *skáwōθi, who :: *xwáz, you :: *ízwiz, wound :: *wúndōdē, sow :: *sḗaną, betray :: *lḗwijaną, thought :: *θánxtē, hue :: *xíwjas, there :: *θár, where :: *xwár, filth :: *fūliþǭ, earthly :: *érθa-kùnðǭ, little :: *lūtilō, livestock :: *náutīnō, dart :: *skútilaz, bed :: *bádjai, kin :: *kúnjas, see :: *séxwaną, filter :: *sḯx, hay :: *xáwją, straw :: *stráwą, tap :: *táppô, fire :: *fūri, buck :: *búkkaz, fowl :: *fúglaz, rust :: *rústaz, wolf :: *wúlfaz, wool :: *wúllō
 
 OldEnglishSurface: 0

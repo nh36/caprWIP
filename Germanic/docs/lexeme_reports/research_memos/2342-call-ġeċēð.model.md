@@ -5,6 +5,10 @@ PROTOFORM: *gakáwiθi
 COUNTERPART: ġeċīġð
 DERIVATION_CLASS: known_unmodelled
 
+**Research only.** The metadata above records the former scored
+comparison. The attested finite cell generalizes the fuller stem; neither
+it nor the simplex infinitive is selected in the catalogue.
+
 ### The comparative verb
 
 West Saxon *ċīeġan* ‘call’ belongs with Anglian and Kentish *ċēġan*
@@ -45,7 +49,7 @@ different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
 
 ### What the derivation does not yet explain
 
-The selected input \emph{*gakáwiθi} keeps the inherited unstressed
+The former selected input \emph{*gakáwiθi} keeps the inherited unstressed
 prefix and root accent. A and B2 exclude this high-front environment
 from the retained long-diphthong proxy.
 Fronting and mutation feed loss of the labial before the high front
@@ -54,6 +58,10 @@ to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
 compatibility cascade. Its earlier prediction was *ġecēaiþ*.
 
 The fuller infinitive is an independent donor comparison.
+Both native models give *ċīeġan* from the simplex \emph{*káwjaną}.
+The constructed prefixed infinitive \emph{*gakáwjaną} instead gives
+*ġecīeġan* in both: its velar root onset is a model prediction, not
+an attestation. Neither experiment supplies a new selected cell.
 Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
 inherited labial gemination to a diphthong plus palatal glide, then
 fronting and mutation; this gives both a source of the long nucleus

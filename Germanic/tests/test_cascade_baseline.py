@@ -119,7 +119,8 @@ class LegacySubsetTests(unittest.TestCase):
         mod = _load_module("cascade_baseline", TOOLS / "cascade_baseline.py")
         with (BASELINE_DIR / "approved_input_migrations.tsv").open(encoding="utf-8") as handle:
             migrations = list(csv.DictReader(handle, delimiter="\t"))
-        selected = mod.legacy_subset(self.current_rows, self.legacy_rows, migrations)
+        selected = mod.legacy_subset(self.current_rows, self.legacy_rows, migrations,
+                                     retired_nonlegacy=mod.approved_retirement_records(BASELINE_DIR))
         self.assertEqual(len(selected), 380)
         self.assertEqual([m["row_id"] for m in migrations],
                          ["2040", "2085", "2224", "2162", "2283", "2095", "2313", "2314",
@@ -454,19 +455,50 @@ class LegacySubsetTests(unittest.TestCase):
             BASELINE_DIR / "cascade_baseline_outputs_pre_sc086_west_saxon_targets.tsv",
             BASELINE_DIR / "cascade_baseline_summary_pre_sc086_west_saxon_targets.json")
         current = mod.read_baseline(
-            BASELINE_DIR / "cascade_baseline_outputs.tsv",
-            BASELINE_DIR / "cascade_baseline_summary.json")
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc083_call_retirement.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc083_call_retirement.json")
         approval = json.loads((BASELINE_DIR / "approved_sc086_west_saxon_migration.json").read_text())
         self.assertEqual({change["row_id"] for change in approval["changes"]},
                          {"2342", "2343", "2344"})
         mod.validate_cell_transition(previous, current, approval)
+
+    def test_sc083_retirement_preserves_every_other_record(self):
+        import subprocess
+
+        mod = _load_module("cascade_baseline", TOOLS / "cascade_baseline.py")
+        previous = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc083_call_retirement.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc083_call_retirement.json")
+        current = mod.read_baseline(BASELINE_DIR / "cascade_baseline_outputs.tsv",
+                                    BASELINE_DIR / "cascade_baseline_summary.json")
+        approval = json.loads((BASELINE_DIR / "approved_sc083_call_retirement.json").read_text())
+        self.assertEqual(mod.approved_retirement_records(BASELINE_DIR), [approval["record"]])
+        self.assertEqual(approval["record"]["row_id"], "2342")
+        mod.validate_retirement_transition(previous, current, approval)
+        records = current["records"]
+        for unrelated in (records[1:], [dict(records[0], outputs="wrong"), *records[1:]]):
+            with self.assertRaisesRegex(ValueError, "beyond the approved row"):
+                mod.validate_retirement_transition(previous, dict(current, records=unrelated),
+                                                   approval)
+        corpus = "Germanic/data/germanic-aligned-final.tsv"
+        prior_source = subprocess.check_output(
+            ["git", "show", f"89034dad5620a6b6d05188ec2647dfeb3f06ee4a:{corpus}"],
+            cwd=REPO_ROOT, text=True)
+        with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
+            after = list(csv.DictReader(stream, delimiter="\t"))
+        mod.validate_retirement_source(prior_source, after, approval)
+        with self.assertRaisesRegex(ValueError, "remain present as research only"):
+            mod.validate_retirement_source(prior_source, [r for r in after if r["ID"] != "2342"],
+                                           approval)
 
     def test_later_admitted_migration_is_checked_but_not_added_to_legacy(self):
         import copy
         mod = _load_module("cascade_baseline", TOOLS / "cascade_baseline.py")
         with (BASELINE_DIR / "approved_input_migrations.tsv").open(encoding="utf-8") as handle:
             migrations = list(csv.DictReader(handle, delimiter="\t"))
-        selected = mod.legacy_subset(self.current_rows, self.legacy_rows, migrations)
+        retirements = mod.approved_retirement_records(BASELINE_DIR)
+        selected = mod.legacy_subset(self.current_rows, self.legacy_rows, migrations,
+                                     retired_nonlegacy=retirements)
         self.assertNotIn("2335", {r["row_id"] for r in selected})
         for field, wrong in (
             ("new_proto", "*fūlīn"), ("new_counterpart", "fūlþe"),
@@ -475,7 +507,8 @@ class LegacySubsetTests(unittest.TestCase):
             approved = copy.deepcopy(migrations)
             next(r for r in approved if r["row_id"] == "2335")[field] = wrong
             with self.subTest(field=field), self.assertRaises(ValueError):
-                mod.legacy_subset(self.current_rows, self.legacy_rows, approved)
+                mod.legacy_subset(self.current_rows, self.legacy_rows, approved,
+                                  retired_nonlegacy=retirements)
 
     def test_all_pre_sc056_selected_outputs_are_preserved(self):
         mod = _load_module("cascade_baseline", TOOLS / "cascade_baseline.py")

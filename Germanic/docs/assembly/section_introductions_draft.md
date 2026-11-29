@@ -65,6 +65,15 @@ mismatch.
 
 ## Note on the later sound-change volume / report
 
+The inherited finite comparison for West Saxon *ġeċīġð* ‘calls down’
+is research evidence, not a scored lexical derivation: the recorded form
+has extended the fuller stem through the paradigm. The sound-change account
+discusses the inherited hiatus separately from that extension.
+Likewise, the labial-less plural participle of ‘prepare’ witnesses the
+loss of \emph{*w}, but does not yet supply a secure full inherited entry.
+The phonological account compares it with the protected infinitive
+without counting it as a lexical derivation.
+
 The catalogue proceeds from words; the sound-change account proceeds from rules.
 Together they allow each proposed sound law to be tested against its lexical
 witnesses and each etymology against the complete ordered history.

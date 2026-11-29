@@ -8,21 +8,21 @@ verified A/B2 capture and lexical manifests. `documented_outputs` gives Model A;
 | Measure | Count |
 | --- | ---: |
 | legacy | 380 |
-| selected | 399 |
+| selected | 398 |
 | audit | 405 |
 | legacy_current_required | 155 |
-| required | 174 |
-| assembled | 191 |
+| required | 173 |
+| assembled | 190 |
 | production_pilots | 11 |
 | format_tests | 1 |
 | reviewed_rows | 33 |
 | scoped_cases | 36 |
-| philological_selected | 31 |
-| pilot_current_required | 178 |
+| philological_selected | 30 |
+| pilot_current_required | 177 |
 
-added_selected: 2322, 2326, 2327, 2328, 2329, 2330, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344.
+added_selected: 2322, 2326, 2327, 2328, 2329, 2330, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344.
 
-research_only: 1935, 1947, 1948, 1994, 2156, 2218.
+research_only: 1935, 1947, 1948, 1994, 2156, 2218, 2342.
 
 required_not_assembled: .
 

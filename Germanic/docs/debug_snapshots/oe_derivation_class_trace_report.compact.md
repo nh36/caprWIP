@@ -9467,33 +9467,7 @@ NOTE: Unattested West Saxon cognate; reconstructed *strīeġan per regular WS de
 
 
 
-=== DERIVATION_CLASS: known_unmodelled (3) ===
-
-
-
-# call
-PROTO: *gakáwiθi
-EXPECTED: ġeċīġð
-OUTPUTS: ġeceiþ
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *gakáwiθi
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *gakáwiθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *gækáwiθ<br>EAF Brightening: *gækæwiθ<br>OE Velar Palatalization: *ʝækæwiθ<br>OE Prefix A Reduction: *ʝikæwiθ<br>OE I Umlaut: *ʝikewiθ<br>OE W Loss Before I: *ʝikeiθ<br>OE Prefix I Reduction: *ʝekeiθ<br>OE Palatal Fricative Merger: *jekeiθ |
-
-
-
-### Orthography & surface
-
-Old English Orthography: ġ*ekeiþ
-Outcome: ġeceiþ
-
-NOTE: Prefixed third singular present, Hatton and Cotton gecigð (Sweet 1871 pp.38–39). Mercian geceð remains comparative.
+=== DERIVATION_CLASS: known_unmodelled (2) ===
 
 
 

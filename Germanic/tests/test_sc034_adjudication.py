@@ -39,9 +39,9 @@ class SC034AdjudicationTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertEqual(trace_provenance_problems(trace), [])
-        self.assertEqual(len(self.records), 399)
+        self.assertEqual(len(self.records), 398)
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
-        for identifier in ("2333", "2334", "2342"):
+        for identifier in ("2333", "2334"):
             forms = self.records[identifier][2]
             self.assertEqual(forms["OEDiphthongLeveling"], forms["SC047NarrowAw"])
         actual = {}

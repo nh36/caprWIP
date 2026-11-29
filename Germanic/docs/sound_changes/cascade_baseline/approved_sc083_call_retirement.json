@@ -1,0 +1,48 @@
+{
+  "adjudication": "SC083",
+  "transition_id": "sc083_call",
+  "rationale": "The attested West Saxon finite cell generalizes the fuller stem; its inherited singleton input is a stressed-hiatus control, not a regular derivation of the attested target.",
+  "decision_record": "Germanic/docs/sound_changes/audits/sc083-call-retirement-and-medial-hiatus.md",
+  "research_destination": "Germanic/docs/lexeme_reports/research_memos/2342-call-ġeċēð.model.md",
+  "source_ledger": "Germanic/docs/lexeme_reports/research_memos/2342-call-ġeċēð.source_ledger.md",
+  "source_record": {
+    "ID": "2342",
+    "TOKENS": "j e tʃ iː j ð",
+    "PROTOFORM": "*gakáwiθi",
+    "ALIGNMENT": "j e tʃ iː j ð",
+    "IPA": "jetʃiːjð",
+    "COUNTERPART": "ġeċīġð",
+    "COGIDS": "565",
+    "DOCULECT": "Old_English",
+    "NOTE": "Prefixed third singular present, Hatton and Cotton gecigð (Sweet 1871 pp.38–39). Mercian geceð remains comparative.",
+    "HISTORY": "Inherited PWGmc input as in Ringe and Taylor 2014 p.260; the West Saxon g-retaining paradigm is discussed by Campbell 1959 pp.100, 328. Model ġeceiþ leaves stem extension and palatal articulation unresolved.",
+    "DERIVATION_CLASS": "known_unmodelled",
+    "STRUCTURE": "",
+    "BORROWING": "",
+    "CONCEPT": "call",
+    "PROTO": "*káwjaną",
+    "GLOSSID": "394"
+  },
+  "before": {
+    "corpus_sha256": "b05f7a601b7c480dcc31b09e56165e3fbbaaee1ce3a7b53bbda4aef507b89995",
+    "outputs_sha256": "f4c701a6fd29f91c9d755e9dce5a7616b302a27353503f74a06fe81e9b54f1cc",
+    "summary_sha256": "4574100e34488b2087121bac12abcdc400686e2f26381b2c7e0908da81f39d21",
+    "legacy_archive_sha256": "d2120039e72861573056f9aa015a28f9d85573d5b1e391cdd5fdabb60781849a",
+    "migrations_sha256": "4e878d90b6890df5b41e99213eb80b9977f410aba2e85482c32f3d51c624658c",
+    "capture_sha256": "d2c4c788f69a6cb63fac1c23bb19a789822a7da306b5b2902d5d8a7cd0e34bd1"
+  },
+  "record": {
+    "row_id": "2342",
+    "concept": "call",
+    "proto": "*gakáwiθi",
+    "proto_norm": "gakáwiθi",
+    "fst_input": "gakáwiθi",
+    "word_stress": "stressed",
+    "phonological_finality": "final",
+    "counterpart": "ġeċīġð",
+    "accepted": "1",
+    "output_count": "1",
+    "match": "0",
+    "outputs": "ġeceiþ"
+  }
+}

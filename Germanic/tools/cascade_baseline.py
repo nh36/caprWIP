@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import json
 import re
 import subprocess
@@ -52,7 +53,7 @@ def load_oe_rows(tsv_path: Path) -> list[dict[str, str]]:
 
 
 def legacy_subset(records: list[dict], legacy_rows: list[dict],
-                  migrations: list[dict]) -> list[dict]:
+                  migrations: list[dict], *, retired_nonlegacy=None) -> list[dict]:
     """Resolve frozen identities, permitting only exact documented migrations."""
     by_key = {}
     by_id = {}
@@ -133,9 +134,17 @@ def legacy_subset(records: list[dict], legacy_rows: list[dict],
                 raise ValueError(f"unapproved legacy {field} drift: {key}")
         selected.append(current)
     legacy_ids = {record["row_id"] for record in selected}
+    if retired_nonlegacy is None:
+        # Archived experiments use the live ledger without passing a directory.
+        retired_nonlegacy = ()
+        if any(approved[key]["row_id"] not in by_id for key in set(approved) - used):
+            retired_nonlegacy = approved_retirement_records(
+                Path(__file__).resolve().parents[1] / "docs/sound_changes/cascade_baseline")
+    retired = {row["row_id"]: row for row in retired_nonlegacy}
     for key in set(approved) - used:
         migration = approved[key]
-        current = by_id.get(migration["row_id"])
+        identifier = migration["row_id"]
+        current = by_id.get(identifier, retired.get(identifier))
         # The approval ledger also covers cells admitted after the frozen subset.
         if current is None or current["row_id"] in legacy_ids or any(
             current[field] != migration[value] for field, value in (
@@ -176,7 +185,7 @@ def apply_batch(bin_path: Path, forms: list[str]) -> dict[str, list[str]]:
 
 
 def build_baseline(tsv_path: Path, bin_path: Path, *,
-                   check_legacy: bool = True) -> dict[str, object]:
+                   check_legacy: bool = True, retired_nonlegacy=None) -> dict[str, object]:
     """Evaluate native outputs; optionally enforce the protected B2 migration ledger."""
     rows = load_oe_rows(tsv_path)
     # Deterministic input order for reproducibility.
@@ -240,7 +249,10 @@ def build_baseline(tsv_path: Path, bin_path: Path, *,
         migration_path = legacy_path.with_name("approved_input_migrations.tsv")
         with migration_path.open(encoding="utf-8") as handle:
             migrations = list(csv.DictReader(handle, delimiter="\t"))
-        selected = legacy_subset(records, legacy_rows, migrations)
+        if retired_nonlegacy is None:
+            retired_nonlegacy = approved_retirement_records(legacy_path.parent)
+        selected = legacy_subset(records, legacy_rows, migrations,
+                                 retired_nonlegacy=retired_nonlegacy)
         legacy_hasher = hashlib.sha256()
         for r in selected:
             legacy_hasher.update((r["proto_norm"] + "\x1f" + r["outputs"] + "\x1e").encode("utf-8"))
@@ -439,7 +451,8 @@ def adopt_cell_baseline(candidate: dict, out_dir: Path, approval: dict) -> None:
         raise ValueError("immutable legacy380 archive fingerprint changed")
     with (out_dir / "approved_input_migrations.tsv").open(encoding="utf-8") as handle:
         migrations = list(csv.DictReader(handle, delimiter="\t"))
-    selected = legacy_subset(candidate["records"], legacy_rows, migrations)
+    selected = legacy_subset(candidate["records"], legacy_rows, migrations,
+                             retired_nonlegacy=approved_retirement_records(out_dir))
     if projection_sha256(selected, "proto_norm") != candidate["summary"]["legacy_subset_sha256"]:
         raise ValueError("paradigm-cell active legacy fingerprint mismatch")
     if archive_outputs.exists() and current == candidate:
@@ -532,6 +545,10 @@ def validate_expansion_transition(previous: dict, candidate: dict, approval: dic
                 or row["match"] not in {"0", "1"}
                 or (row["match"] == "1") != (row["counterpart"] in outputs)):
             raise ValueError(f"inconsistent lexical admission: {identifier}")
+    validate_population_summaries(previous, candidate)
+
+
+def validate_population_summaries(previous, candidate):
     for baseline in (previous, candidate):
         records = baseline["records"]
         expected = {
@@ -547,7 +564,7 @@ def validate_expansion_transition(previous: dict, candidate: dict, approval: dic
             "legacy_subset_sha256": previous["summary"]["legacy_subset_sha256"],
         }
         if baseline["summary"] != expected:
-            raise ValueError("lexical expansion summary disagrees with records or protected legacy")
+            raise ValueError("lexical transition summary disagrees with records or protected legacy")
 
 
 def adopt_expansion_baseline(candidate: dict, out_dir: Path, approval: dict) -> None:
@@ -573,7 +590,8 @@ def adopt_expansion_baseline(candidate: dict, out_dir: Path, approval: dict) -> 
         raise ValueError("immutable legacy380 archive fingerprint changed")
     with (out_dir / "approved_input_migrations.tsv").open(encoding="utf-8") as handle:
         migrations = list(csv.DictReader(handle, delimiter="\t"))
-    selected = legacy_subset(candidate["records"], legacy, migrations)
+    selected = legacy_subset(candidate["records"], legacy, migrations,
+                             retired_nonlegacy=approved_retirement_records(out_dir))
     if projection_sha256(selected, "proto_norm") != candidate["summary"]["legacy_subset_sha256"]:
         raise ValueError("lexical expansion active legacy fingerprint mismatch")
     if archive_outputs.exists() and current == candidate:
@@ -584,6 +602,107 @@ def adopt_expansion_baseline(candidate: dict, out_dir: Path, approval: dict) -> 
         archive_outputs.write_bytes(outputs.read_bytes())
         archive_summary.write_bytes(summary.read_bytes())
     write_outputs(candidate, out_dir)
+
+
+def retirement_names(approval: dict) -> tuple[str, str, str]:
+    if not isinstance(approval, dict):
+        raise ValueError("invalid lexical retirement approval")
+    transition = approval.get("transition_id")
+    if not isinstance(transition, str) or not re.fullmatch(r"[a-z][a-z0-9_]*", transition):
+        raise ValueError("invalid lexical retirement identity")
+    return (f"approved_{transition}_retirement.json",
+            f"cascade_baseline_outputs_pre_{transition}_retirement.tsv",
+            f"cascade_baseline_summary_pre_{transition}_retirement.json")
+
+
+def _check_file_hash(path: Path, expected: str) -> None:
+    if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+        raise ValueError(f"lexical retirement fingerprint changed: {path.name}")
+
+
+def _retired_record(directory: Path, approval: dict, outputs: Path, summary: Path) -> dict:
+    _check_file_hash(outputs, approval["before"]["outputs_sha256"])
+    _check_file_hash(summary, approval["before"]["summary_sha256"])
+    legacy = directory / "cascade_baseline_outputs_legacy380.tsv"
+    _check_file_hash(legacy, approval["before"]["legacy_archive_sha256"])
+    record = approval["record"]
+    previous = read_baseline(outputs, summary)
+    if sum(row == record for row in previous["records"]) != 1:
+        raise ValueError("approved retirement does not name the complete previous record")
+    return record
+
+
+def validate_retirement_source(previous_text: str, candidate, approval: dict) -> None:
+    if hashlib.sha256(previous_text.encode()).hexdigest() != approval["before"]["corpus_sha256"]:
+        raise ValueError("lexical retirement predecessor corpus fingerprint changed")
+    previous = list(csv.DictReader(io.StringIO(previous_text), delimiter="\t"))
+    record = approval["source_record"]
+    row_id = approval["record"]["row_id"]
+    matches = [row for row in previous if row["ID"] == row_id]
+    if matches != [record] or record["COUNTERPART"] != approval["record"]["counterpart"]:
+        raise ValueError("lexical retirement source record does not match the predecessor")
+    current = [row for row in candidate if row["ID"] == row_id]
+    if (len(current) != 1 or current[0]["COUNTERPART"] != "-"
+            or current[0]["DERIVATION_CLASS"]):
+        raise ValueError("retired lexical source must remain present as research only")
+    expected = dict(record, COUNTERPART="-", DERIVATION_CLASS="", NOTE=current[0]["NOTE"])
+    if candidate != [expected if row["ID"] == row_id else row for row in previous]:
+        raise ValueError("lexical retirement changes unrelated aligned source fields")
+
+
+def approved_retirement_records(directory: Path) -> list[dict]:
+    records = []
+    for path in sorted(directory.glob("approved_*_retirement.json")):
+        approval = json.loads(path.read_text(encoding="utf-8"))
+        name, outputs, summary = retirement_names(approval)
+        if path.name != name:
+            raise ValueError("lexical retirement approval filename mismatch")
+        # A proposed approval is not in force until the adopter freezes its predecessor.
+        if not (directory / outputs).exists() and not (directory / summary).exists():
+            continue
+        records.append(_retired_record(directory, approval, directory / outputs,
+                                       directory / summary))
+    return records
+
+
+def validate_retirement_transition(previous: dict, candidate: dict, approval: dict) -> None:
+    retired = approval["record"]
+    if sum(row == retired for row in previous["records"]) != 1 or candidate["records"] != [
+            row for row in previous["records"] if row["row_id"] != retired["row_id"]]:
+        raise ValueError("lexical retirement changes records beyond the approved row")
+    if len(candidate["records"]) != len(previous["records"]) - 1:
+        raise ValueError("lexical retirement requires exactly one previously selected identity")
+    validate_population_summaries(previous, candidate)
+
+
+def adopt_retirement_baseline(candidate: dict, directory: Path, approval: dict) -> None:
+    filename, archive_outputs, archive_summary = retirement_names(approval)
+    if json.loads((directory / filename).read_text(encoding="utf-8")) != approval:
+        raise ValueError("lexical retirement requires its explicit approval file")
+    outputs = directory / "cascade_baseline_outputs.tsv"
+    summary = directory / "cascade_baseline_summary.json"
+    if (directory / archive_outputs).exists() or (directory / archive_summary).exists():
+        raise ValueError("lexical retirement cannot overwrite its frozen predecessor")
+    record = _retired_record(directory, approval, outputs, summary)
+    migration_path = directory / "approved_input_migrations.tsv"
+    _check_file_hash(migration_path, approval["before"]["migrations_sha256"])
+    previous = read_baseline(outputs, summary)
+    validate_retirement_transition(previous, candidate, approval)
+    with (directory / "cascade_baseline_outputs_legacy380.tsv").open(encoding="utf-8") as handle:
+        legacy = list(csv.DictReader(handle, delimiter="\t"))
+    with migration_path.open(encoding="utf-8") as handle:
+        migrations = list(csv.DictReader(handle, delimiter="\t"))
+    if any(row["row_id"] == record["row_id"] for row in legacy_subset(
+            previous["records"], legacy, migrations,
+            retired_nonlegacy=approved_retirement_records(directory))):
+        raise ValueError("cannot retire a legacy380 identity")
+    selected = legacy_subset(candidate["records"], legacy, migrations,
+                             retired_nonlegacy=[*approved_retirement_records(directory), record])
+    if projection_sha256(selected, "proto_norm") != previous["summary"]["legacy_subset_sha256"]:
+        raise ValueError("lexical retirement changes the active legacy fingerprint")
+    (directory / archive_outputs).write_bytes(outputs.read_bytes())
+    (directory / archive_summary).write_bytes(summary.read_bytes())
+    write_outputs(candidate, directory)
 
 
 def write_outputs(baseline: dict[str, object], out_dir: Path) -> None:

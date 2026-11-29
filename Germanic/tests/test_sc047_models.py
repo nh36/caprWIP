@@ -14,6 +14,21 @@ import sc047_models as models
 from oe_pipeline import stages
 
 ARCHIVED_ACTIVE = models.CELLS.parent / "captures" / "sc047-active-v2.json.gz"
+ACCEPTED_BEFORE_CALL = "89034dad5620a6b6d05188ec2647dfeb3f06ee4a"
+
+
+def before_call(path):
+    root = models.ROOT.parent
+    return subprocess.check_output(
+        ["git", "show", f"{ACCEPTED_BEFORE_CALL}:{path.relative_to(root)}"], cwd=root)
+
+
+def capture_before_call():
+    import hashlib
+
+    raw = before_call(models.CURRENT_CAPTURE)
+    assert hashlib.sha256(raw).hexdigest() == "d2c4c788f69a6cb63fac1c23bb19a789822a7da306b5b2902d5d8a7cd0e34bd1"
+    return json.loads(gzip.decompress(raw))
 
 
 def test_compatibility_retirement_preserves_both_active_models():
@@ -21,7 +36,7 @@ def test_compatibility_retirement_preserves_both_active_models():
     assert models.sha(archived) == "d2d940c32a3486c1b7b53d00505e025831b2d4cd6cffd902fcec1ca3cc148381"
     with gzip.open(archived, "rt", encoding="utf-8") as stream:
         before = json.load(stream)
-    current = comparison.load_capture()
+    current = capture_before_call()
     assert comparison.scores(current) == {"A": (389, 399), "B2": (390, 399)}
     for model in models.MODELS:
         for field in ("order", "active_corpus", "paradigms", "queries"):
@@ -32,9 +47,9 @@ def test_compatibility_retirement_preserves_both_active_models():
             for row in before["models"][model]["corpus"]
         ]
     path = models.DOCS / "sound_changes/cascade_baseline/cascade_baseline_outputs.tsv"
-    with path.open(encoding="utf-8") as stream:
-        migration_reference = {r["row_id"]: (r["fst_input"], r["counterpart"], r["outputs"])
-                               for r in csv.DictReader(stream, delimiter="\t")}
+    migration_reference = {r["row_id"]: (r["fst_input"], r["counterpart"], r["outputs"])
+                           for r in csv.DictReader(before_call(path).decode().splitlines(),
+                                                   delimiter="\t")}
     assert migration_reference == {
         r["row_id"]: (r["fst_input"], r["counterpart"], "|".join(r["outputs"]))
         for r in current["models"]["B2"]["active_corpus"]
@@ -58,8 +73,10 @@ def test_active_comparison_keeps_selected_and_diagnostic_evidence_separate():
     assert [concept for concept, kind in comparisons if kind == "different outputs"] == ["hay"]
     assert ("laugh", "same outputs, different changed-stage traces") in comparisons
 
-    panel = {(row[0], row[1]): row[2:8]
-             for row in comparison.panel_rows(comparison.paradigm_pairs(capture))}
+    published_panel = list(comparison.panel_rows(comparison.paradigm_pairs(capture)))
+    assert published_panel == list(
+        comparison.panel_rows(comparison.paradigm_pairs(capture_before_call())))
+    panel = {(row[0], row[1]): row[2:8] for row in published_panel}
     assert panel["net", "acc.sg"] == (
         "discriminator", "nátją", "nett", '["nete"]', '["nett"]', "different outputs")
     assert panel["net", "dat.sg"][:5] == ("coherence", "nátjai", "nette", '["nette"]', '["nette"]')
@@ -248,18 +265,19 @@ def test_active_corpus_uses_source_supported_common_cells():
 
     rows = load_rows(models.ROOT / "data/germanic-aligned-final.tsv")
     by_id = {row["row_id"]: row for row in rows}
-    assert len(rows) == len(by_id) == 399
+    assert len(rows) == len(by_id) == 398
     assert {row_id: (by_id[row_id]["fst_input"], by_id[row_id]["counterpart"])
             for row_id in ("1988", "2061", "2069", "2138", "2152", "2332", "2340", "2341",
-                           "2342", "2343", "2344")} == {
+                           "2343", "2344")} == {
         "1988": ("déuzô", "dēora"), "2061": ("xáwją", "hīeġ"),
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
         "2340": ("bádjai", "bedde"), "2341": ("kúnjas", "cynnes"),
-        "2342": ("gakáwiθi", "ġeċīġð"), "2343": ("séxwaną", "sēon"),
+        "2343": ("séxwaną", "sēon"),
         "2344": ("sḯx", "sēoh"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
+    assert "2342" not in by_id
 
 
 def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_controls():
@@ -288,7 +306,6 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
     shared = {"2069", "2138", "2152", "2332", "2340", "2341"}
     common_mismatches = {
         "1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300",
-        "2342",
     }
     for model, value in result["models"].items():
         historical = reference["models"][model]
@@ -314,6 +331,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
             assert intermediate["OEIUmlaut"] == ["*ç*īe*j"]
 
     stage = "OEUnstressedEIContraction"
+    certified_models = capture_before_call()["models"]
     firing_ids = {"1956", "2055", "2095", "2099", "2117", "2186", "2205", "2232"}
     def corpus(capture, arm):
         return (capture["compatibility_active_corpus"] if arm == "compatibility"
@@ -321,20 +339,25 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
 
     for arm in ("A", "B2"):
         rows = corpus(result, arm)
+        certified = certified_models[arm]
         previous = {row["row_id"]: row for row in corpus(before_medial, arm)}
         assert len(previous) == 396
         accepted = {row["row_id"]: row for row in corpus(before_ws, arm)}
-        live = {row["row_id"]: row for row in rows}
+        historical = {row["row_id"]: row for row in certified["active_corpus"]}
         assert {key: accepted[key] for key in previous} == previous
-        assert live.keys() == accepted.keys()
-        assert all(len(row["outputs"]) == 1 for row in live.values())
-        assert {key for key, row in live.items() if row != accepted[key]} == {
+        assert historical.keys() == accepted.keys()
+        assert {key for key, row in historical.items() if row != accepted[key]} == {
             "2342", "2343", "2344",
         }
-        assert {key for key, row in live.items() if row["trace"] != accepted[key]["trace"]} == {
+        assert {key for key, row in historical.items() if row["trace"] != accepted[key]["trace"]} == {
             "2343", "2344",
         }
-        assert live["2342"]["outputs"] == ["ġeceiþ"]
+        assert historical["2342"]["outputs"] == ["ġeceiþ"]
+        live = {row["row_id"]: row for row in rows}
+        assert live == {key: row for key, row in historical.items() if key != "2342"}
+        assert all(len(row["outputs"]) == 1 for row in live.values())
+        for field in ("order", "corpus", "paradigms", "queries"):
+            assert result["models"][arm][field] == certified[field]
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
@@ -360,7 +383,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
             trace = queries[form]["trace"]
             assert next(outputs for name, outputs in reversed(trace) if name in earlier) == [
                 f"*ᶠ*ʝ*e*k*e*i*{suffix}"]
-            assert stage not in dict(trace)
+            assert {stage, "SC047NarrowAw"}.isdisjoint(dict(trace))
 
 
 @pytest.mark.runtime
@@ -448,6 +471,9 @@ def test_shared_book_indexes_admitted_entries_and_comparative_evidence():
     with (docs / "assembly/manifest_all_by_class.tsv").open(encoding="utf-8") as stream:
         manifest = list(csv.DictReader(stream, delimiter="\t"))
     book = (docs / "assembly/capr_book_draft_alpha_01.md").read_text(encoding="utf-8")
+    assert not any(entry["row_id"] == "2342" for entry in manifest)
+    assert "\n## call — OE " not in book
+    assert "finite comparison for West Saxon" in book
     for key, headword, target in (("2340", "bedd", "bedde"), ("2341", "cynn", "cynnes")):
         row, = [entry for entry in manifest if entry["row_id"] == key]
         assert row["counterpart"] == target

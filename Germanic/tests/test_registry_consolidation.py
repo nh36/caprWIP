@@ -385,7 +385,10 @@ class FingerprintGuardTests(unittest.TestCase):
                 encoding="utf-8"))
         self.assertEqual(before_west_saxon["outputs_sha256"],
                          "93f979f2986c8ebbdf8ddf2221510f8a301e970d357960356f96f6cdcde294e5")
-        self.assertEqual(data["outputs_sha256"],
+        before_retirement = json.loads(
+            (BASELINE / "cascade_baseline_summary_pre_sc083_call_retirement.json").read_text(
+                encoding="utf-8"))
+        self.assertEqual(before_retirement["outputs_sha256"],
                          "1e37648ef3b3b0ada431df5094f1a39abfd1711e7fb192d8687af6285261dc40")
         previous = {
             row["row_id"]: row

@@ -2,8 +2,8 @@
 
 ## Corpus scan summary
 
-- Total current model entries found: **191**
-- Confident trace matches: **191**
+- Total current model entries found: **190**
+- Confident trace matches: **190**
 - Non-confident trace matches: **0**
 
 ## Counts by derivation class
@@ -15,7 +15,7 @@
 | `early_analogy` (Early analogy and pre-Old-English input selection) | 35 |
 | `late_analogy` (Late analogy and paradigm-cell selection) | 28 |
 | `reconstructed_oe` (Reconstructed Old English comparators) | 3 |
-| `known_unmodelled` (Known but unmodelled remodellings) | 3 |
+| `known_unmodelled` (Known but unmodelled remodellings) | 2 |
 | `unexplained_unmodelled` (Unexplained or deliberately unmodelled exceptions) | 5 |
 
 ## Editorial order
@@ -27,7 +27,7 @@
 
 | Trace-match status | Count |
 | :--- | ---: |
-| `confident` | 191 |
+| `confident` | 190 |
 | `ambiguous` | 0 |
 | `low_confidence` | 0 |
 | `no_lexical_match` | 0 |

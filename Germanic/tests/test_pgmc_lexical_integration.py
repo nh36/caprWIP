@@ -44,8 +44,8 @@ class IntegrationTests(unittest.TestCase):
     def test_population_counts_and_unique_ids(self):
         self.assertEqual(len(self.rows), 405)
         self.assertEqual(len(self.editorial), 405)
-        for key, value in {"legacy": 380, "selected": 399, "audit": 405,
-                           "assembled": 191, "production_pilots": 11,
+        for key, value in {"legacy": 380, "selected": 398, "audit": 405,
+                           "assembled": 190, "production_pilots": 11,
                            "format_tests": 1, "reviewed_rows": 33, "scoped_cases": 36}.items():
             with self.subTest(key=key):
                 self.assertEqual(self.stats[key], value)
@@ -54,7 +54,7 @@ class IntegrationTests(unittest.TestCase):
                            if self.rows[identifier]["legacy380"]}
         self.assertIn("2224", legacy_required)
         self.assertIn("2006", legacy_required)
-        self.assertEqual(len(required - {"2224", "2006"}), 172)
+        self.assertEqual(len(required - {"2224", "2006"}), 171)
         self.assertEqual(len(legacy_required - {"2224", "2006"}), 153)
         self.assertEqual(self.stats["required"], len(required))
         self.assertEqual(self.stats["legacy_current_required"], len(legacy_required))
@@ -63,9 +63,9 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual(self.stats["added_selected"],
                          ["2322", "2326", "2327", "2328", "2329", "2330", "2332",
                           "2333", "2334", "2335", "2336", "2337", "2338", "2339", "2340", "2341",
-                          "2342", "2343", "2344"])
+                          "2343", "2344"])
         self.assertEqual(self.stats["research_only"],
-                         ["1935", "1947", "1948", "1994", "2156", "2218"])
+                         ["1935", "1947", "1948", "1994", "2156", "2218", "2342"])
         for row_id in self.stats["research_only"]:
             self.assertEqual(self.rows[row_id]["target"], "-")
             self.assertEqual(self.rows[row_id]["old_policy_requires_report"], 0)

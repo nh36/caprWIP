@@ -186,7 +186,8 @@ def build(root: Path = ROOT, *, mode: str = "full") -> tuple[list[dict], list[di
     baseline = unique(current, "row_id", "selected baseline")
     legacy = cascade_baseline.legacy_subset(
         current, table(base / "cascade_baseline_outputs_legacy380.tsv"),
-        table(base / "approved_input_migrations.tsv"))
+        table(base / "approved_input_migrations.tsv"),
+        retired_nonlegacy=cascade_baseline.approved_retirement_records(base))
     legacy_ids = {row["row_id"] for row in legacy}
     runnable = {row_id for row_id, row in corpus.items() if row["runnable"] == "1"}
     active = {model: unique(rows, "row_id", f"selected Model {model}")
