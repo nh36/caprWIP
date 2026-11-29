@@ -105,8 +105,8 @@ print(json.dumps(actual))
         text=True, capture_output=True, check=True, timeout=180)
     actual = json.loads(result.stdout)
     expected = {
-        "1934": ("*b*æ*k*a*n*ą", "*b*a*k*a*n*ą", "bacan"),
-        "1938": ("*b*æ*s*t*ą", "*b*æ*s*t*ą", "bæst"),
+        "1934": ("*b*æ*k*a*n", "*b*a*k*a*n", "bacan"),
+        "1938": ("*b*æ*s*t", "*b*æ*s*t", "bæst"),
         "1981": ("*k*r*æ*f*t", "*k*r*æ*f*t", "cræft"),
         "1985": ("*d*æ*g", "*d*æ*g", "dæġ"),
         "2016": ("*f*l*æ*s*k*ō*n", "*f*l*a*s*k*ō*n", "flascan"),
@@ -114,7 +114,7 @@ print(json.dumps(actual))
         "2141": ("*m*æ*r*ǣ", "*m*æ*r*ǣ", "mære"),
         "2148": ("*r*é*g*n*æ*b*o*g*ô", "*r*é*g*n*æ*b*o*g*ô", "reġnboga"),
         "2240": ("*t*æ*p*p*ô", "*t*a*p*p*ô", "tappa"),
-        "2266": ("*w*æ*d*a*n*ą", "*w*a*d*a*n*ą", "wadan"),
+        "2266": ("*w*æ*d*a*n", "*w*a*d*a*n", "wadan"),
         "2336": ("*éo*r*θ*æ*k*ù*n*d*ǣ", "*éo*r*θ*æ*k*ù*n*d*ǣ", "eorþcunde"),
     }
     assert actual.keys() == expected.keys()

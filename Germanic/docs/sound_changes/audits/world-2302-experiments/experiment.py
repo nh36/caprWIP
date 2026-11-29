@@ -358,7 +358,10 @@ def reassessment_orders(order):
     ):
         models[name] = ["WBackU" if item == back else item for item in sequence]
     early_strip = [item for item in order if item != STRIP]
-    models["F-global-strip-control"] = after(early_strip, "EnglishProtoInput", STRIP)
+    gateway = order[0]
+    if gateway not in {"EnglishProtoInput", "SC047ProtoInput"}:
+        raise ValueError(f"Unexpected input gateway: {gateway}")
+    models["F-global-strip-control"] = after(early_strip, gateway, STRIP)
     return models
 
 

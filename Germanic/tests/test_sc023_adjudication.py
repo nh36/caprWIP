@@ -214,7 +214,7 @@ class SC023AdjudicationTests(unittest.TestCase):
     def test_complete_flask_cells_preserve_secondary_n_and_take_the_late_route(self):
         forms = ["fláskōniz", "fláskōni"]
         gateway = runtime_stage_batch(
-            "old_english_sandbox_after_english_proto_input.bin", forms)
+            "old_english_sandbox_after_sc_047_proto_input.bin", forms)
         self.assertEqual(gateway, [
             ["*f*l*á*s*k*ō*n*i*z"], ["*f*l*á*s*k*ō*n*i"],
         ])

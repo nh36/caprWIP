@@ -156,7 +156,7 @@ class E1ComplexAdjudicationTests(unittest.TestCase):
         return before, after
 
     def across_fronting(self, form):
-        before = self.stage("eaf_long_a_nasal_rounding", form)
+        before = self.stage("eaf_nasalized_low_rounding", form)
         after = self.stage("eaf_long_a_fronting", form)
         return before, after
 
@@ -334,10 +334,10 @@ class E1ComplexAdjudicationTests(unittest.TestCase):
     @requires_runtime
     def test_oral_branch_fronts_the_intermediate_a(self):
         self.assertEqual(
-            self.across_fronting("skāpą"), (["*s*k*ā*p*ą"], ["*s*k*ǣ*p*ą"])
+            self.across_fronting("skāpą"), (["*s*k*ā*p"], ["*s*k*ǣ*p"])
         )
         self.assertEqual(
-            self.across_fronting("jārą"), (["*j*ā*r*ą"], ["*j*ǣ*r*ą"])
+            self.across_fronting("jārą"), (["*j*ā*r"], ["*j*ǣ*r"])
         )
         self.assertEqual(self.baseline["sheep"]["outputs"], "sċēap")
         self.assertEqual(self.baseline["year"]["outputs"], "ġēar")
@@ -356,7 +356,7 @@ class E1ComplexAdjudicationTests(unittest.TestCase):
     def test_sc102_inserts_the_hiatus_w_in_sow_only(self):
         self.assertEqual(
             self.across_w_insertion("sḗaną"),
-            (["*s*ā*a*n*ą"], ["*s*ā*w*a*n*ą"]),
+            (["*s*ā*a*n"], ["*s*ā*w*a*n"]),
             "SC102 must repair the *ā.a hiatus of sow with *w "
             "(R/T p. 12: *sāaną > OE sāwan)",
         )
@@ -383,7 +383,7 @@ class E1ComplexAdjudicationTests(unittest.TestCase):
         self.assertEqual(before, after,
                          "sow's *ā must NOT front before its hiatus *w "
                          "(R/T p. 151; Hogg 1992: 81)")
-        self.assertEqual(after, ["*s*ā*w*a*n*ą"])
+        self.assertEqual(after, ["*s*ā*w*a*n"])
         self.assertEqual(self.baseline["sow"]["outputs"], "sāwan")
 
     @requires_runtime
@@ -394,8 +394,8 @@ class E1ComplexAdjudicationTests(unittest.TestCase):
         self.assertNotEqual(before, after,
                             "betray's *ā must front before *w + *i "
                             "(the high-front exception to the *w block)")
-        self.assertEqual(before, ["*l*ā*w*i*j*a*n*ą"])
-        self.assertEqual(after, ["*l*ǣ*w*i*j*a*n*ą"])
+        self.assertEqual(before, ["*l*ā*w*i*j*a*n"])
+        self.assertEqual(after, ["*l*ǣ*w*i*j*a*n"])
         self.assertEqual(self.baseline["betray"]["outputs"], "lǣwan")
 
     @requires_runtime

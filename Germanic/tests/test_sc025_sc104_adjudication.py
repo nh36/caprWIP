@@ -394,13 +394,13 @@ class NasalizedLowVowelAdjudicationTests(unittest.TestCase):
         *x loss.  In þōhte the *x survives to the surface as orthographic h.
         SC028 itself is NOT adjudicated here; only its behaviour is observed."""
         thought = self.baseline["thought"]["proto"].lstrip("*")
-        before = self.stage("eaf_nasal_spirant_loss", thought)[0]
+        before = self.stage("pwgmc_syllabic_j", thought)[0]
         after = self.stage("pnwgmc_preconsonantal_x_loss", thought)[0]
         self.assertEqual(before, after, "SC028 must not fire on thought")
         self.assertIn("*x", after, "the *x survives, and surfaces as h")
         fist = self.baseline["fist"]["proto"].lstrip("*")
         self.assertNotEqual(
-            self.stage("eaf_nasal_spirant_loss", fist)[0],
+            self.stage("pwgmc_syllabic_j", fist)[0],
             self.stage("pnwgmc_preconsonantal_x_loss", fist)[0],
             "fist, by contrast, does lose its *x at SC028")
 

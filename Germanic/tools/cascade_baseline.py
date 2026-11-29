@@ -175,7 +175,9 @@ def apply_batch(bin_path: Path, forms: list[str]) -> dict[str, list[str]]:
     return {form: sorted(results.get(form, set())) for form in forms}
 
 
-def build_baseline(tsv_path: Path, bin_path: Path) -> dict[str, object]:
+def build_baseline(tsv_path: Path, bin_path: Path, *,
+                   check_legacy: bool = True) -> dict[str, object]:
+    """Evaluate native outputs; optionally enforce the protected B2 migration ledger."""
     rows = load_oe_rows(tsv_path)
     # Deterministic input order for reproducibility.
     rows.sort(key=lambda r: (evaluation_input(r), r["counterpart"], r["concept"]))
@@ -232,7 +234,7 @@ def build_baseline(tsv_path: Path, bin_path: Path) -> dict[str, object]:
     if not legacy_path.exists():
         # container layout: /usr/app/data + /usr/app/docs
         legacy_path = Path("docs/sound_changes/cascade_baseline/cascade_baseline_outputs_legacy380.tsv")
-    if legacy_path.exists():
+    if check_legacy and legacy_path.exists():
         with legacy_path.open(encoding="utf-8") as handle:
             legacy_rows = list(csv.DictReader(handle, delimiter="\t"))
         migration_path = legacy_path.with_name("approved_input_migrations.tsv")
@@ -604,8 +606,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tsv", type=Path, default=runtime.corpus_tsv)
     network = parser.add_mutually_exclusive_group()
-    network.add_argument("--model", choices=("A", "B2"), default="A")
-    network.add_argument("--bin", type=Path, help="Explicit experimental binary")
+    network.add_argument("--model", choices=("A", "B2"), default="A",
+                         help="Active model (default: A); only B2 checks the legacy ledger")
+    network.add_argument("--bin", type=Path,
+                         help="Explicit experimental binary (no legacy ledger check)")
     parser.add_argument("--out-dir", type=Path, help="Scratch directory for diagnostic artifacts")
     parser.add_argument("--print-summary", action="store_true",
                         help="Print the summary JSON to stdout without writing files")
@@ -614,10 +618,11 @@ def main() -> int:
     protected = (runtime.docs_dir / "sound_changes/cascade_baseline").resolve()
     if args.out_dir and args.out_dir.resolve().is_relative_to(protected):
         parser.error("protected baselines can change only through approved adjudication adoption")
+    check_legacy = args.bin is None and args.model == "B2"
     if args.bin is None:
         from germanic_models import model_bin_path
         args.bin = model_bin_path(args.model)
-    baseline = build_baseline(args.tsv, args.bin)
+    baseline = build_baseline(args.tsv, args.bin, check_legacy=check_legacy)
     if args.print_summary or args.out_dir is None:
         print(json.dumps(baseline["summary"], indent=2, ensure_ascii=False))
     else:

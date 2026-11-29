@@ -201,6 +201,8 @@ def test_fresh_adopted_cascade_and_phonological_components(isolated_definitions)
     assert expected["climb-stress-erased"] == ["ġiestegan"]
     # Quantitative HVD deletes the weak vowel in this deliberately stress-erased foil.
     expected["climb-stress-erased"] = ["ġiestgan"]
+    # This staged foil enters after A's early loss of final bare *a.
+    expected["accented-ga"] = ["ġeatwa"]
     assert data["staged_control_finals"] == expected
     controls = data["controls"]
     assert controls["raising"]["outputs"] == [

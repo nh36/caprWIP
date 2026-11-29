@@ -168,7 +168,8 @@ with tempfile.TemporaryDirectory(prefix="capr_clay_fringe_") as temporary:
     raw_clay = pipeline.run_stage(
         rt.bin_dir, named("SC047ProtoInput").snapshot_bin,
         pipeline.normalize_proto("θánxōn"))
-    current = build_baseline(rt.corpus_tsv, rt.bin_dir / "old_english.bin")
+    current = build_baseline(rt.corpus_tsv, rt.bin_dir / "old_english.bin",
+                             check_legacy=False)
     frozen = read_baseline(baseline_dir / "cascade_baseline_outputs.tsv",
                            baseline_dir / "cascade_baseline_summary.json")
     previous = {r["row_id"]: r for r in frozen["records"]}

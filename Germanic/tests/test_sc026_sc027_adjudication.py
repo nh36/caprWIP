@@ -291,11 +291,11 @@ class NasalSpirantAdjudicationTests(unittest.TestCase):
         after_pgmc = self.stage("pgmc_nasal_loss_before_x", form)
         self.assertEqual(after_pgmc, ["*f*ū*x*s*t*i*z"],
                          "SC103 lengthens and deletes the nasal before *x")
-        # SC028 PNWGmcPreconsonantalXLoss then simplifies the *xst cluster
-        # that SC103 has just created; since the SC028 adjudication it does so
-        # in the northern West Germanic region, ahead of the Ingvaeonic law.
+        # The cluster survives to the threshold of SC028; final *z does not.
+        self.assertEqual(self.stage("pwgmc_syllabic_j", form),
+                         ["*f*ū*x*s*t*i"])
         self.assertEqual(self.stage("pnwgmc_preconsonantal_x_loss", form),
-                         ["*f*ū*s*t*i*z"],
+                         ["*f*ū*s*t*i"],
                          "SC028 deletes the *x of the *xst cluster")
         # Neither step of the North Sea Germanic law may touch it: the state
         # entering the law (after SC022 PNWGmcMnDissimilation, the stage

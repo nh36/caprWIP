@@ -63,8 +63,12 @@ unchanged:
   `test_lexical_editorial_publication.py`,
   `test_anglo_frisian_experiments.py` (released-state hash pins),
   `test_chronology_consistency.py` (registry text checks),
-  `tools/check_rename_gate.py`, `tools/check_reader_facing_semantics.py`
-  (fallback only).
+  `tools/check_reader_facing_semantics.py` (fallback only).
+
+The original single-cascade `tools/check_rename_gate.py` belongs to the
+historical rename campaign. Replay it at the corresponding pre-retirement
+revision, not against today's Model A `old_english.bin`. The active-model
+regressions compare both named compositions, outputs and traces.
 
 ### 1.3 Current-model runtime tests (unchanged)
 

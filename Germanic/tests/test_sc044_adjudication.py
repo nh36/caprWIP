@@ -209,24 +209,24 @@ def test_west_saxon_vowel_order_with_live_remainder(isolated_definitions, record
     result = experiment.capture(isolated_definitions, ROOT)
     assert result["endpoints"] == [["bielġ"], ["hliehhan"]]
     assert result["live"]["EAFBrightening"] == [
-        ["*b*æ*l*g*i"], ["*x*l*æ*x*x*j*a*n*ą"]]
+        ["*b*æ*l*g*i"], ["*x*l*æ*x*x*j*a*n"]]
     queries = result["queries"]
     assert queries["breaking"]["outputs"] == [
-        ["*b*ea*l*g*i"], ["*x*l*ea*x*x*j*a*n*ą"]]
+        ["*b*ea*l*g*i"], ["*x*l*ea*x*x*j*a*n"]]
     assert queries["breaking_then_mutation"]["outputs"] == [
-        ["*b*ie*l*g*i"], ["*x*l*ie*x*x*j*a*n*ą"]]
+        ["*b*ie*l*g*i"], ["*x*l*ie*x*x*j*a*n"]]
     assert queries["mutation"]["outputs"] == [
-        ["*b*e*l*g*i"], ["*x*l*e*x*x*j*a*n*ą"]]
+        ["*b*e*l*g*i"], ["*x*l*e*x*x*j*a*n"]]
     assert queries["mutation_then_breaking"]["outputs"] == [
-        ["*b*e*l*g*i"], ["*x*l*eo*x*x*j*a*n*ą"]]
+        ["*b*e*l*g*i"], ["*x*l*eo*x*x*j*a*n"]]
     assert result["live"]["OEVelarFricativePalatalization"][1] == [
-        "*x*l*ea*x*ç*j*a*n*ą"]
+        "*x*l*ea*x*ç*j*a*n"]
     assert queries["mutation_early:palatalization"]["outputs"][1] == [
-        "*x*l*eo*x*ç*j*a*n*ą"]
+        "*x*l*eo*x*ç*j*a*n"]
     assert queries["breaking_late:palatalization"]["outputs"][1] == [
-        "*x*l*æ*ç*ç*j*a*n*ą"]
+        "*x*l*æ*ç*ç*j*a*n"]
     assert queries["mutation_early:second_operation"]["outputs"] == [
-        ["*b*e*l*g*i"], ["*x*l*eo*x*x*j*a*n*ą"]]
+        ["*b*e*l*g*i"], ["*x*l*eo*x*x*j*a*n"]]
     assert queries["breaking_late:second_operation"]["outputs"] == [
         ["*b*e*l*ʝ*i"], ["*x*l*e*ç*ç*j*ą*n"]]
     for variant, laugh in (("mutation_early", "*x*l*eo*x*ç*j*ą*n"),
