@@ -8,12 +8,14 @@ DERIVATION_CLASS: regular
 ### The West Saxon past
 
 Old English *wundude* ‘wounded’ is a third-person singular preterite
-of weak *wundian* ‘wound’, not an infinitive or participle. In the
-*Pastoral Care* the treatment of the body is described with this
-finite form. The other written variants in the same early West Saxon
-tradition are evidence for the distribution of weak vowels, not
-interchangeable spellings of every cell
-[@BosworthToller1898, s.v. *wundian*; @StauslandJohnsen2015, pp. 20, 28--29].
+of weak *wundian* ‘wound’ in Stausland Johnsen's analysis. His
+published derivation supplies the selected comparison. The surgeon
+passage in the *Pastoral Care* does not independently attest this
+preterite: Hatton and Cotton have the present ‘wounds’. The study's
+participial spellings are evidence for the distribution of weak
+vowels, not interchangeable spellings of the selected cell. A primary
+locator for the exact preterite spelling remains to be established
+[@Sweet1871, pp. 186--187; @StauslandJohnsen2015, pp. 20, 28--29].
 
 ### The medial vowel
 

@@ -504,7 +504,8 @@
 - archive/packets/2138-net-nett.md -> ambiguous among 1943:beġinnan, 2057:hierfest
 - model_entries/2061-hay-hīeġ.model.md -> ambiguous among 2061:hīeġ, 2282:west
 - model_entries/2117-make-macian.source_ledger.md -> ambiguous among 2117:macian, 2282:west
-- model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2327:wundude
+- model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2111:loc, 2327:wundude
+- model_entries/2329-betray-lǣwan.source_ledger.md -> ambiguous among 2282:west, 2329:lǣwan
 - pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six, 2282:west
 - pgmc_integration/examples/2330-thought.md -> ambiguous among 1992:dor, 2301:word
 - pgmc_integration/schema-proposal.md -> ambiguous among 2072:help, 2194:six, 2301:word

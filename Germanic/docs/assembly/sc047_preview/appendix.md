@@ -4,29 +4,50 @@
 
 ## Active model outputs
 
-Both models use the same 396 selected inputs and targets. They derive
-all six common selections for net, hue, bed, kin, hedge and rest.
-A derives 387 of 396 active targets; B2 derives 388. Hay remains a direct
+All three orders use the same selected inputs and targets.
+<!-- active-model-totals -->
+
+A and B2 both derive the six common selections for net, hue, bed, kin,
+hedge and rest. Hay remains a direct
 comparison in both models, unmatched in A because short /e/ plus
 syllabic /i/ differs from the target's long nucleus plus /j/. The full stage orders,
 unmatched forms and unscored probes are published in the model
 companions; the 394-input benchmark remains separate from the active
 catalogue. Ordinary Old English derivation can use either model; A is
-the application default. The compatibility cascade is retained for
-replay and is not a third historical hypothesis.
+the application default. The current compatibility cascade preserves
+compatibility ordering with shared scientific updates; it is not the
+immutable original reference or a third historical hypothesis.
 
 For reproduction, start with the shared definitions and the two complete
 ordered stage lists in the companion derivations. The alternatives
 use the same input gate, lowering and lengthening, and put oral
 apocope and the resulting glide vocalization before gemination. A
 schedules nasal apocope and the corresponding glide vocalization before
-gemination, B2 after. Both still compose the fused compatibility
+gemination, B2 after. Both use the same nasal vocalization component,
+FNG, which vocalizes the palatal glide after a singleton
+\emph{w} but keeps it after a geminate \emph{ww}. The oral component
+FON uses the older FNU kernel at a different
+boundary. Both still compose the fused compatibility
 fragment for syllabic j, which leaves the selected forms and registered
 paradigm probes unchanged. The live capture binds the shared
 definitions, order and cell configurations, corpus and context metadata,
 historical benchmark, and implementation of order construction and
 trace evaluation. This freshness check does not rewrite an archived
-capture.
+capture. The alternative input gate makes additional final \emph{ōi}
+and \emph{ōmiz} cells runnable; it is not a historical operation.
+The early final \emph{ōi} contraction and late marked final
+\emph{i.i} fusion are shared by A and B2. The endingless \emph{aw}
+component accommodates the earlier loss of oral \emph{a}. The
+identically defined compatibility and alternative long-\emph{aw}
+proxies retain separate stage labels, not different sound laws.
+
+The shared early sequence applies u-lowering, final-r lengthening,
+long-ō raising and final z-loss in that order before early oral
+apocope. These placements keep the conditioning of lowering and the
+contrast in final-r lengthening while making apocope feed oral glide
+vocalization. The two alternatives do not differ on this sequence:
+their only relative-order difference is whether nasal apocope and its
+glide vocalization precede or follow gemination.
 
 The figures and traces in the following sections are historical
 experiment results, not the results of the active catalogue.

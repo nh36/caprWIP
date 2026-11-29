@@ -8,8 +8,24 @@ import subprocess
 
 import pytest
 
+import sc047_comparison as comparison
 import sc047_models as models
 from oe_pipeline import stages
+
+
+def test_active_comparison_keeps_selected_and_diagnostic_evidence_separate():
+    capture = comparison.load_capture()
+    rows = comparison.active_rows(capture)
+    comparisons = [(c["concept"], comparison.path_class((c, a, b)))
+                   for c, a, b in zip(*(rows[arm] for arm in comparison.ARMS), strict=True)]
+    assert [concept for concept, kind in comparisons if kind == "different outputs"] == ["hay"]
+    assert ("laugh", "same outputs, different changed-stage traces") in comparisons
+
+    panel = {(row[0], row[1]): row[2:8]
+             for row in comparison.panel_rows(comparison.paradigm_pairs(capture))}
+    assert panel["net", "acc.sg"] == (
+        "discriminator", "nátją", "nett", '["nete"]', '["nett"]', "different outputs")
+    assert panel["net", "dat.sg"][:5] == ("coherence", "nátjai", "nette", '["nette"]', '["nette"]')
 
 
 def test_active_models_share_one_inventory_and_differ_only_in_nasal_loss_order():

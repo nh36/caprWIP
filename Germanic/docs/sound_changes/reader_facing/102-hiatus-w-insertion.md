@@ -22,4 +22,12 @@ define EAFHiatusWInsertion [
 
 The rule is fed by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering), which creates the \emph{ā}-initial hiatus it repairs; [sḗaną]{.recon} 'to sow' passes through \emph{*sāaną} to \emph{*sāwaną} on its way to *sāwan* 'to sow'. Displaced before the lowering, the rule can never apply, since the root vowel is still \emph{*ē} and no hiatus after \emph{ā} exists, and the derivation loses its consonant altogether.
 
-Its output in turn feeds the blocking environment of [SC101 EAFLongAFronting](#rule-EAFLongAFronting): the inserted \emph{w} is precisely what shields the \emph{ā} of *sāwan* 'to sow' from fronting, as treated in that chapter. The corpus carries *sāwan* as the diagnostic witness of the class; *cnāwan* 'to know', *blāwan* 'to blow', *māwan* 'to mow', *wāwan* 'to blow (of wind)', and *þrāwan* 'to turn' instantiate the same derivation [@RingeTaylor2014, p. 151].
+Historically, the generalized \emph{w} put forms like *sāwan* 'to
+sow' in the blocking environment of
+[SC101 EAFLongAFronting](#rule-EAFLongAFronting). The current
+fronting definition also leaves open hiatus untouched, so the final
+output does not independently demonstrate the order of these two
+executable rules. The corpus carries *sāwan* as the diagnostic witness
+of the class; *cnāwan* 'to know', *blāwan* 'to blow', *māwan* 'to mow',
+*wāwan* 'to blow (of wind)', and *þrāwan* 'to turn' instantiate the
+same generalized pattern [@RingeTaylor2014, p. 151].

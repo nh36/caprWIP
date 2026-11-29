@@ -13,4 +13,15 @@ West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. Th
 
 The hard stop of *þicce* 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for the two environments. It does not infer a date from the earlier successful computational insertion. The singleton-fricative environment accepts the two executable articulations of the voiceless singleton, but not a voiced consonant, a geminate or a word edge [@RingeTaylor2014, pp. 49–50, 214–215].
 
-The whole simplex infinitive of ‘see’ reaches \texttt{*s*éo*x*w*ą*n} in the compatibility cascade; this rule yields \texttt{*s*éo*x*ą*n}. The later loss of the dorsal leaves hiatus: the current transducers give [*seoan*]{.pred}, not the attested *sēon* 'see'. The related ‘lend’ and ‘filter’ histories support the same separation. The selected *sēoh* 'strain!' has a final dorsal and no medial labial for this rule to remove; the model keeps that dorsal in [*sīoh*]{.pred}. In contrast, the derived *seohhe* 'strainer' preserves a geminate dorsal after the labial is lost. That family supports the distinction in dorsal quantity but does not independently date fricative-geminate delabialization. The geminate extension is not implemented [@RingeTaylor2014, pp. 49, 178–179; @Seebold1970, pp. 327–328, 389–390; @Campbell1959, p. 187].
+In all three orders the simplex infinitive of ‘see’ reaches
+\texttt{*s*éo*x*w*ą*n}; this rule yields \texttt{*s*éo*x*ą*n}.
+Dorsal loss then leaves hiatus, and [SC086 OEContraction](#rule-OEContraction)
+gives *sēon* 'see'. The endingless imperative *sēoh* 'strain!' is a
+nonapplication: it has a final dorsal and no labial for this rule
+to remove. Breaking gives \emph{*sīox}; [SC118 OEWsIoMerger](#rule-OEWsIoMerger)
+changes the nucleus without changing the dorsal. In contrast, the derived
+*seohhe* 'strainer' preserves a geminate dorsal after the labial is lost.
+That family distinguishes dorsal quantity but does not independently
+date fricative-geminate delabialization. The geminate extension is not
+implemented [@RingeTaylor2014, pp. 49, 178–179; @Seebold1970, pp. 327–328,
+389–390; @Campbell1959, p. 187].

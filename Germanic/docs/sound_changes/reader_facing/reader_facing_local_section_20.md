@@ -2816,7 +2816,15 @@ define EAFHiatusWInsertion [
 
 The rule is fed by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering), which creates the \emph{ā}-initial hiatus it repairs; [sḗaną]{.recon} 'to sow' passes through \emph{*sāaną} to \emph{*sāwaną} on its way to *sāwan* 'to sow'. Displaced before the lowering, the rule can never apply, since the root vowel is still \emph{*ē} and no hiatus after \emph{ā} exists, and the derivation loses its consonant altogether.
 
-Its output in turn feeds the blocking environment of [SC101 EAFLongAFronting](#rule-EAFLongAFronting): the inserted \emph{w} is precisely what shields the \emph{ā} of *sāwan* 'to sow' from fronting, as treated in that chapter. The corpus carries *sāwan* as the diagnostic witness of the class; *cnāwan* 'to know', *blāwan* 'to blow', *māwan* 'to mow', *wāwan* 'to blow (of wind)', and *þrāwan* 'to turn' instantiate the same derivation [@RingeTaylor2014, p. 151].
+Historically, the generalized \emph{w} put forms like *sāwan* 'to
+sow' in the blocking environment of
+[SC101 EAFLongAFronting](#rule-EAFLongAFronting). The current
+fronting definition also leaves open hiatus untouched, so the final
+output does not independently demonstrate the order of these two
+executable rules. The corpus carries *sāwan* as the diagnostic witness
+of the class; *cnāwan* 'to know', *blāwan* 'to blow', *māwan* 'to mow',
+*wāwan* 'to blow (of wind)', and *þrāwan* 'to turn' instantiate the
+same generalized pattern [@RingeTaylor2014, p. 151].
 
 ## North Sea Germanic nasalization of long \emph{ā} before a nasal
 
@@ -5908,7 +5916,18 @@ West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. Th
 
 The hard stop of *þicce* 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for the two environments. It does not infer a date from the earlier successful computational insertion. The singleton-fricative environment accepts the two executable articulations of the voiceless singleton, but not a voiced consonant, a geminate or a word edge [@RingeTaylor2014, pp. 49–50, 214–215].
 
-The whole simplex infinitive of ‘see’ reaches \texttt{*s*éo*x*w*ą*n} in the compatibility cascade; this rule yields \texttt{*s*éo*x*ą*n}. The later loss of the dorsal leaves hiatus: the current transducers give [*seoan*]{.pred}, not the attested *sēon* 'see'. The related ‘lend’ and ‘filter’ histories support the same separation. The selected *sēoh* 'strain!' has a final dorsal and no medial labial for this rule to remove; the model keeps that dorsal in [*sīoh*]{.pred}. In contrast, the derived *seohhe* 'strainer' preserves a geminate dorsal after the labial is lost. That family supports the distinction in dorsal quantity but does not independently date fricative-geminate delabialization. The geminate extension is not implemented [@RingeTaylor2014, pp. 49, 178–179; @Seebold1970, pp. 327–328, 389–390; @Campbell1959, p. 187].
+In all three orders the simplex infinitive of ‘see’ reaches
+\texttt{*s*éo*x*w*ą*n}; this rule yields \texttt{*s*éo*x*ą*n}.
+Dorsal loss then leaves hiatus, and [SC086 OEContraction](#rule-OEContraction)
+gives *sēon* 'see'. The endingless imperative *sēoh* 'strain!' is a
+nonapplication: it has a final dorsal and no labial for this rule
+to remove. Breaking gives \emph{*sīox}; [SC118 OEWsIoMerger](#rule-OEWsIoMerger)
+changes the nucleus without changing the dorsal. In contrast, the derived
+*seohhe* 'strainer' preserves a geminate dorsal after the labial is lost.
+That family distinguishes dorsal quantity but does not independently
+date fricative-geminate delabialization. The geminate extension is not
+implemented [@RingeTaylor2014, pp. 49, 178–179; @Seebold1970, pp. 327–328,
+389–390; @Campbell1959, p. 187].
 
 ## West Saxon palatal diphthongization
 

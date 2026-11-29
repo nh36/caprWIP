@@ -1,0 +1,10 @@
+model	row_id	concept	experiment_cell	experiment_input	experiment_target	experiment_outputs	active_input	active_target	active_outputs
+A	2069	hedge	f.nom.sg	xágjō	heġġ	"[""heġġ""]"	xágjō	heġġ	"[""heġġ""]"
+A	2138	net	dat.sg	nátjai	nette	"[""nette""]"	nátjai	nette	"[""nette""]"
+A	2152	rest	acc.sg	rástǭ	ræste	"[""ræste""]"	rástǭ	ræste	"[""ræste""]"
+A	2332	hue	gen.sg	xíwjas	hīewes	"[""hīewes""]"	xíwjas	hīewes	"[""hīewes""]"
+B2	2061	hay	acc.sg	xáwją	hīeġ	"[""hīeġ""]"	xáwją	hīeġ	"[""hīeġ""]"
+B2	2069	hedge	f.nom.sg	xágjō	heġġ	"[""heġġ""]"	xágjō	heġġ	"[""heġġ""]"
+B2	2138	net	acc.sg	nátją	nett	"[""nett""]"	nátjai	nette	"[""nette""]"
+B2	2152	rest	acc.sg	rástǭ	ræste	"[""ræste""]"	rástǭ	ræste	"[""ræste""]"
+B2	2332	hue	nom.sg	xíwją	hīew	"[""hīew""]"	xíwjas	hīewes	"[""hīewes""]"

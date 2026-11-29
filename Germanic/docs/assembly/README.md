@@ -14,9 +14,11 @@ the intermediate TeX for diagnosis. Inspect the rendered pages after changes.
 For portable versus strict validation, see [CI validation](../../../docs/CI_VALIDATION.md).
 
 The combined book prints both A and B2 lexical derivations from the verified
-[production model capture](../models/sc047/adoption.md#execution-and-publication).
-Its sound-change inventory uses the compatibility order as a reference, not as
-a third historical model.
+[production model capture](../models/sc047/captures/sc047-current.json.gz).
+Its sound-change inventory follows the current compatibility order, not
+the immutable original reference or a third historical model. The
+[model crosswalk and audit](../models/sc047/consolidation-audit.md)
+explain divergences and identify their companion treatments.
 
 The combined TeX is currently tracked. For a strict publication intended to
 preserve that artifact, use:
@@ -118,6 +120,9 @@ Standalone renderers remain supported:
   the sound-change reader, with its source-level checks.
 - `build_pilot_docker.sh` (or `.sh`): the eight-entry layout/citation fixture,
   not a production population or an unfinished mandatory rollout.
+
+`sound_change_volume_alpha_01` is the older report/scaffold assembly.
+It is not the standalone reader built from the current rule inventory.
 
 The Python builders implement those presentations; invoke the wrappers for
 publication so freshness is enforced.

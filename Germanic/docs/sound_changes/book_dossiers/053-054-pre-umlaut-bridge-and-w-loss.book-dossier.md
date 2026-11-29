@@ -1,5 +1,16 @@
 # SC053-SC054: Pre-umlaut Bridge and W-loss
 
+## Current authority
+
+The bridge below records earlier analyses, not the current definitions or
+chronology. [SC053's ordinary adjudication](../audits/sc053-adjudication.md)
+supersedes the ngw-only characterization: the singleton intervocalic
+voiceless-dorsal branch removes the labial in ‘see’, leaving the dorsal
+for SC085 and the hiatus for SC086. The fricative-geminate extension remains
+open. [SC054's adjudication](../audits/sc054-adjudication.md) supersedes
+the early pre-umlaut reading below. The adjacent reader treatments do not
+establish that the two historical operations were one development.
+
 ## Current bounded SC054 correction, 8 November 2026
 
 The earlier editorial bridge below remains historical discussion.

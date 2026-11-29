@@ -8657,12 +8657,14 @@ Outcome: wundude
 #### The West Saxon past
 
 Old English *wundude* ‘wounded’ is a third-person singular preterite
-of weak *wundian* ‘wound’, not an infinitive or participle. In the
-*Pastoral Care* the treatment of the body is described with this
-finite form. The other written variants in the same early West Saxon
-tradition are evidence for the distribution of weak vowels, not
-interchangeable spellings of every cell
-[@BosworthToller1898, s.v. *wundian*; @StauslandJohnsen2015, pp. 20, 28--29].
+of weak *wundian* ‘wound’ in Stausland Johnsen's analysis. His
+published derivation supplies the selected comparison. The surgeon
+passage in the *Pastoral Care* does not independently attest this
+preterite: Hatton and Cotton have the present ‘wounds’. The study's
+participial spellings are evidence for the distribution of weak
+vowels, not interchangeable spellings of the cell compared here. A primary
+locator for the exact preterite spelling remains to be established
+[@Sweet1871, pp. 186--187; @StauslandJohnsen2015, pp. 20, 28--29].
 
 #### The medial vowel
 
@@ -11807,6 +11809,19 @@ Fronting and mutation feed loss of the labial before the high front
 vowel, leaving root hiatus in all three orders; none resolves it
 to the West Saxon paradigm. The three outputs are *ġeceiþ*.
 The earlier compatibility prediction was *ġecēaiþ*.
+
+The fuller infinitive is an independent donor comparison.
+Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
+inherited labial gemination to a diphthong plus palatal glide, then
+fronting and mutation; this gives both a source of the long nucleus
+and a stem-final palatal. Here *ġ* continues the palatal element,
+not the reflex of a labial by contraction. Campbell's account of
+extension in the finite forms explains why the inherited singleton
+input need not produce the attested finite stem by sound change alone.
+Transmission of the palatal onset with the fuller stem is also
+possible; the prefixed spelling cannot distinguish that from an
+independently palatalized prefixed root
+[@Campbell1959, pp. 100, 328; @RingeTaylor2014, pp. 206, 247, 260].
 
 The first missing consonantal result is not just typesetting. The
 palatalization stage gives a palatal consonant in the prefix but

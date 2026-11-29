@@ -1,5 +1,12 @@
 # Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered}
 
+The main rule inventory describes the shared phonology in compatibility
+order. It is not a statement that either historical model applies every
+rule at the printed position. The following comparison explains the
+divergence; the technical appendix and companion derivations distinguish
+changes of historical order from changes in input representation and
+give the complete runnable stage sequences.
+
 CAPR implements two selectable historical reconstructions. Model A follows
 Ringe and Taylor's early loss of both short low vowels. Model B2 follows
 Dahl, Hogg and Fulk's split chronology and retains palatal conditioning

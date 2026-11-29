@@ -2,8 +2,6 @@
 from __future__ import annotations
 
 import csv
-import gzip
-import json
 import re
 import sys
 from collections import Counter, defaultdict
@@ -14,13 +12,12 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
 sys.path.insert(0, str(REPO_ROOT / "Germanic" / "tools"))
 from index_verborum_emission import build_emission_table, load_model_entry_headings, load_print_main
-from sc047_models import CURRENT_CAPTURE, verify_capture_inputs
+from sc047_comparison import load_capture, scores
 INTRO_PATH = SCRIPT_DIR / "capr_book_intro_alpha_01.md"
 CHRONOLOGY_PATH = REPO_ROOT / "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md"
 LEXICAL_PATH = SCRIPT_DIR / "lexical_volume_alpha_01.md"
 MODEL_APPENDIX_PATH = SCRIPT_DIR / "sc047_preview" / "appendix.md"
 MODEL_CHAPTER_PATH = SCRIPT_DIR / "sc047_preview" / "chronologies.md"
-MODEL_CAPTURE_PATH = CURRENT_CAPTURE
 PRINT_MAIN_PATH = REPO_ROOT / "Germanic/docs/book/index_verborum_print_main.tsv"
 LANGUAGE_REGISTRY_PATH = REPO_ROOT / "Germanic/docs/book/index_verborum_languages.tsv"
 MANIFEST_PATH = SCRIPT_DIR / "manifest_all_by_class.tsv"
@@ -218,10 +215,7 @@ def transform_chronology(text: str) -> str:
 _PART_HEADING_RE = re.compile(r"^## Part [IVX]+\.\s+(.+)$")
 
 
-def model_traces_by_heading() -> dict[str, list[str]]:
-    with gzip.open(MODEL_CAPTURE_PATH, "rt", encoding="utf-8") as stream:
-        capture = json.load(stream)
-    verify_capture_inputs(capture)
+def model_traces_by_heading(capture) -> dict[str, list[str]]:
     rows = {model: {row["row_id"]: row for row in capture["models"][model]["active_corpus"]}
             for model in ("A", "B2")}
     headings = {}
@@ -334,6 +328,10 @@ def transform_lexical(text: str, commands_by_ref: dict[str, list[str]],
 
 
 def build_book_markdown() -> str:
+    capture = load_capture()
+    totals = scores(capture)
+    summary = ", ".join(f"{label} {matched}/{total}"
+                        for label, (matched, total) in totals.items())
     commands_by_ref, line_commands, nonempty_languages = load_production_rows()
     intro = inject_line_commands(INTRO_PATH, line_commands)
     chronology = transform_chronology(inject_line_commands(CHRONOLOGY_PATH, line_commands))
@@ -341,7 +339,7 @@ def build_book_markdown() -> str:
     lexical = transform_lexical(
         strip_lexical_terminal_references(lexical_text),
         commands_by_ref,
-        model_traces_by_heading(),
+        model_traces_by_heading(capture),
     )
     index_parts = [r"\printindex[iv]"]
     parts = [
@@ -352,7 +350,8 @@ def build_book_markdown() -> str:
         MODEL_CHAPTER_PATH.read_text(encoding="utf-8").strip(),
         r"\part{Lexical derivations}",
         lexical,
-        MODEL_APPENDIX_PATH.read_text(encoding="utf-8").strip(),
+        MODEL_APPENDIX_PATH.read_text(encoding="utf-8").strip().replace(
+            "<!-- active-model-totals -->", f"Current selected matches: {summary}."),
         r"\backmatter",
         "# References",
         "",

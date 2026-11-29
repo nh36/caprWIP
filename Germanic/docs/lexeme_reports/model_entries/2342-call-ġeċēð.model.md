@@ -54,6 +54,19 @@ vowel, leaving root hiatus in all three orders; none resolves it
 to the West Saxon paradigm. The three outputs are *ġeceiþ*.
 The earlier compatibility prediction was *ġecēaiþ*.
 
+The fuller infinitive is an independent donor comparison.
+Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
+inherited labial gemination to a diphthong plus palatal glide, then
+fronting and mutation; this gives both a source of the long nucleus
+and a stem-final palatal. Here *ġ* continues the palatal element,
+not the reflex of a labial by contraction. Campbell's account of
+extension in the finite forms explains why the inherited singleton
+input need not produce the attested finite stem by sound change alone.
+Transmission of the palatal onset with the fuller stem is also
+possible; the prefixed spelling cannot distinguish that from an
+independently palatalized prefixed root
+[@Campbell1959, pp. 100, 328; @RingeTaylor2014, pp. 206, 247, 260].
+
 The first missing consonantal result is not just typesetting. The
 palatalization stage gives a palatal consonant in the prefix but
 still has a velar stop at the beginning of the root. The following

@@ -73,6 +73,7 @@ import oe_known_problems_report  # noqa: E402
 import pgmc_reconstruction_survey  # noqa: E402
 import rule_coverage_census  # noqa: E402
 import sc047_models  # noqa: E402
+import sc047_comparison  # noqa: E402
 from capr_runtime import (  # noqa: E402
     check_build_manifest,
     layout,
@@ -715,6 +716,9 @@ def nodes(*, mode: str = "full") -> tuple:
                  "shared FST and corpus through the selectable-model compiler",
                  _active_models_verify, _active_models_build,
                  lambda: [sc047_models.CURRENT_CAPTURE]),
+        _projection("active_model_comparison",
+                    "verified current capture, executable sequence and reader registry",
+                    sc047_comparison.render),
         _projection("book_draft",
                     "assembly sources via build_capr_book_draft",
                     _render_book_draft,

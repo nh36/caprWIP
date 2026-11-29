@@ -147,3 +147,10 @@ call, additional emitted network, live corpus sweep or concurrency
 was added to the test lane. The opt-in research run reused the full
 two-model build once and added 11 batched query inputs; see
 [results and provenance](results.md#lexical-expansion-capture).
+
+## Active comparison and consolidation
+
+The [consolidation audit](consolidation-audit.md) distinguishes the current
+compatibility cascade from frozen replay and the two historical alternatives.
+Its generated stage crosswalk, live selected traces and unscored chronology
+panel are refreshed through `adjudicate.py --refresh`.

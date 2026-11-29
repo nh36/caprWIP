@@ -16,11 +16,16 @@ continues that follow-up with singleton medial labiovelars and their
 lexical witnesses. The [SC086 adjudication](sound_changes/audits/sc086-adjudication.md)
 completes the contracted derivation of 'see'; the separate late
 [SC118 merger](sound_changes/audits/sc118-adjudication.md) completes
-'filter' while preserving its early broken nucleus. Both orders target
+'filter' while preserving its early broken nucleus. All three orders target
 West Saxon. The attested West Saxon target of 'call' is selected, but
 its derivation remains unresolved. The ordinary programme still resumes
 at SC050; early labial loss before *u* and early nucleus formation remain
 deferred.
+
+The [consolidation audit](models/sc047/consolidation-audit.md) separates
+the current compatibility order, the frozen references and the A/B2
+hypotheses. Its diagnostic panel is independent of the selected
+catalogue; equal scores or endpoints do not imply identical histories.
 
 The [SC047/SC048 research pass](sound_changes/audits/sc047-adjudication.md)
 distinguishes early low-vowel loss from its retained late nasal fragment,
