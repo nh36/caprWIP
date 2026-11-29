@@ -181,7 +181,8 @@ class WetherInputAdoptionTests(unittest.TestCase):
             with self.subTest(stage=stage):
                 self.assertEqual(selected["intermediates"][checkpoints[stage]]["variant"], [output])
                 label = stage if changes else stage + " [no-change]"
-                self.assertIn(f"\n{label}: {output}\n", trace)
+                live_output = "*w*é*θ*r*u" if stage == "PNWGmcILowering" else output
+                self.assertIn(f"\n{label}: {live_output}\n", trace)
         self.assertIn("\nOldEnglishRemoveStars: weþer\n", trace)
 
     def test_actual_full_trace_preserves_every_other_lexical_entry(self):

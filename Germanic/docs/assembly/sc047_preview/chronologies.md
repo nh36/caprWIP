@@ -1,11 +1,16 @@
 # Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered}
 
-The main rule inventory describes the shared phonology in compatibility
-order. It is not a statement that either historical model applies every
-rule at the printed position. The following comparison explains the
-divergence; the technical appendix and companion derivations distinguish
-changes of historical order from changes in input representation and
-give the complete runnable stage sequences.
+The main account follows Model A: after oral apocope, it places nasal
+apocope and its glide vocalization before gemination. B2 keeps the nasal
+vowel through gemination. A is the editorial organizing framework because
+its single relative ordering for oral and nasal loss makes the common
+account and the resulting paradigm-level obligations explicit. This is
+not proof that the two vowels fell together. B2 remains an active
+alternative: inherited direct neuter geminates are a stronger argument
+for it than any aggregate improvement in the selected catalogue.
+Neither order disposes of the evidence for analogy. The appendix and
+companion derivations give the exact alternate sequence and show which
+forms diagnose it.
 
 CAPR implements two selectable historical reconstructions. Model A follows
 Ringe and Taylor's early loss of both short low vowels. Model B2 follows

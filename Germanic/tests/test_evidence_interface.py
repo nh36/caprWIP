@@ -236,6 +236,7 @@ class ScEvidenceWorkerTests(unittest.TestCase):
                 patch.object(sc_evidence, "sha256_of", return_value="hash"), \
                 patch.object(sc_evidence, "validate_bin", return_value=(4096, 0)), \
                 patch.object(sc_evidence, "load_rows", return_value=rows), \
+                patch.object(sc_evidence, "report_b2"), \
                 patch.object(sc_evidence, "batch_apply_down",
                              side_effect=[before, after]) as batch, \
                 contextlib.redirect_stdout(io.StringIO()) as output:
@@ -263,18 +264,19 @@ class ScEvidenceWorkerTests(unittest.TestCase):
             bin_dir=Path("/nonexistent"), fsts_dir=Path("/nonexistent/fsts"),
             corpus_tsv=Path("/nonexistent/corpus.tsv"))
         with patch.object(sys, "argv", [
-                "sc_evidence.py", "EnglishProtoInput", "--min-mtime", "100",
+                "sc_evidence.py", "SC047ProtoInput", "--min-mtime", "100",
                 "--witnesses", "soul; rejected"]), \
                 patch.object(sc_evidence, "layout", return_value=runtime), \
                 patch.object(sc_evidence, "sha256_of", return_value="hash"), \
                 patch.object(sc_evidence, "validate_bin",
                              return_value=(4096, 100)) as validate, \
                 patch.object(sc_evidence, "load_rows", return_value=rows), \
+                patch.object(sc_evidence, "report_b2"), \
                 patch.object(sc_evidence, "batch_apply_down",
                              return_value=[["*s*ái*w*a*l*ō"], []]) as batch, \
                 contextlib.redirect_stdout(io.StringIO()) as output:
             self.assertEqual(sc_evidence.main(), 0)
-        index, _, target = sc_evidence.find_stage("EnglishProtoInput")
+        index, _, target = sc_evidence.find_stage("SC047ProtoInput")
         self.assertEqual(index, 0)
         validate.assert_called_once_with(runtime.bin_dir / target, 100)
         batch.assert_called_once_with(runtime.bin_dir / target, ["sáiwalō", "?"])

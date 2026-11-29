@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 
 import pytest
 
@@ -79,8 +80,14 @@ def test_context_lifting_preserves_the_other_segmental_rule_kernels():
     previous = oe_pipeline._define_bodies(oe_pipeline._strip_comments(old))
     current = {name: fact.body for name, fact in before_flask_adoption(
         parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())).items()}
+    retired_source = subprocess.check_output(
+        ["git", "show", "ab20881f:Germanic/fsts/germanic.txt"], cwd=ROOT, text=True)
+    with tempfile.TemporaryDirectory() as directory:
+        source = Path(directory) / "germanic.txt"
+        source.write_text(retired_source, encoding="utf-8")
+        stages = [stage for stage in oe_pipeline.parse_stages(source) if stage.kind == "named"]
     changed = set()
-    for stage in oe_pipeline.named_stages():
+    for stage in stages:
         name = stage.foma_identifier
         if name not in previous:
             assert name in (
@@ -105,7 +112,7 @@ def test_context_lifting_preserves_the_other_segmental_rule_kernels():
                        "OECompoundLinkingSyncope"} | (
                            (INTERVENTION_CHANGED | CONSOLIDATION_CHANGED |
                             FINAL_Z_QUANTITY_CHANGED | FINAL_NASAL_CHANGED) & {
-                               stage.foma_identifier for stage in oe_pipeline.named_stages()
+                               stage.foma_identifier for stage in stages
                                if stage.foma_identifier in previous})
     assert current["OEWsPalatalDiphthongization"].startswith("FootCtx(")
 

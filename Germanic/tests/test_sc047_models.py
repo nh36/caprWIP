@@ -8,16 +8,53 @@ import subprocess
 
 import pytest
 
+from adjudicate import check_a_adoption
 import sc047_comparison as comparison
 import sc047_models as models
 from oe_pipeline import stages
+
+ARCHIVED_ACTIVE = models.CELLS.parent / "captures" / "sc047-active-v2.json.gz"
+
+
+def test_compatibility_retirement_preserves_both_active_models():
+    archived = models.CURRENT_CAPTURE.with_name("sc047-pre-retirement.json.gz")
+    assert models.sha(archived) == "d2d940c32a3486c1b7b53d00505e025831b2d4cd6cffd902fcec1ca3cc148381"
+    with gzip.open(archived, "rt", encoding="utf-8") as stream:
+        before = json.load(stream)
+    current = comparison.load_capture()
+    assert comparison.scores(current) == {"A": (389, 399), "B2": (390, 399)}
+    for model in models.MODELS:
+        for field in ("order", "active_corpus", "paradigms", "queries"):
+            assert current["models"][model][field] == before["models"][model][field]
+        assert current["models"][model]["corpus"] == [
+            {key: value for key, value in row.items()
+             if key not in {"canonical_outputs", "canonical_trace"}}
+            for row in before["models"][model]["corpus"]
+        ]
+    path = models.DOCS / "sound_changes/cascade_baseline/cascade_baseline_outputs.tsv"
+    with path.open(encoding="utf-8") as stream:
+        migration_reference = {r["row_id"]: (r["fst_input"], r["counterpart"], r["outputs"])
+                               for r in csv.DictReader(stream, delimiter="\t")}
+    assert migration_reference == {
+        r["row_id"]: (r["fst_input"], r["counterpart"], "|".join(r["outputs"]))
+        for r in current["models"]["B2"]["active_corpus"]
+    }
+
+
+def test_model_a_migration_guard_uses_only_declared_cells():
+    previous = [{"row_id": "1", "outputs": ["hei"]}, {"row_id": "2", "outputs": ["nett"]}]
+    adopted = {"1": ["hīeġ"], "2": ["nett"]}
+    check_a_adoption(previous, adopted, {"changes": [{"row_id": "1"}]})
+    for approval in ({"changes": [{"row_id": "2"}]}, {"input_changes": [{"row_id": "1"}]}):
+        with pytest.raises(ValueError, match="unapproved Model A"):
+            check_a_adoption(previous, adopted, approval)
 
 
 def test_active_comparison_keeps_selected_and_diagnostic_evidence_separate():
     capture = comparison.load_capture()
     rows = comparison.active_rows(capture)
-    comparisons = [(c["concept"], comparison.path_class((c, a, b)))
-                   for c, a, b in zip(*(rows[arm] for arm in comparison.ARMS), strict=True)]
+    comparisons = [(a["concept"], comparison.path_class((a, b)))
+                   for a, b in zip(rows["A"], rows["B2"], strict=True)]
     assert [concept for concept, kind in comparisons if kind == "different outputs"] == ["hay"]
     assert ("laugh", "same outputs, different changed-stage traces") in comparisons
 
@@ -29,11 +66,11 @@ def test_active_comparison_keeps_selected_and_diagnostic_evidence_separate():
 
 
 def test_active_models_share_one_inventory_and_differ_only_in_nasal_loss_order():
-    plan = json.loads(models.PLAN.read_text(encoding="utf-8"))
-    orders = models.model_orders([stage.foma_identifier for stage in stages()], plan)
+    orders = models.model_orders([stage.foma_identifier for stage in stages()])
     assert set(orders) == {"A", "B2"}
     for order in orders.values():
-        shared = [models.LOWER, models.LENGTHEN, models.RAISE, models.Z_LOSS, models.ORAL, models.GEM]
+        shared = ["PNWGmcULowering", "PNWGmcMonosyllabicFinalRLengthening",
+                  "PNWGmcFinalLongORaising", "EAFFinalZDeletion", "PWGmcFinalBareALoss", models.GEM]
         assert [order.index(stage) for stage in shared] == sorted(order.index(stage) for stage in shared)
     assert orders["A"].index(models.NASAL) < orders["A"].index(models.GEM)
     assert orders["B2"].index(models.NASAL) > orders["B2"].index(models.GEM)
@@ -59,8 +96,7 @@ def test_only_attested_cells_overlay_the_same_394_diagnostic_rows():
 
 
 def test_recorded_active_build_preserves_controls_and_separates_inherited_and_selected_cells():
-    capture = models.CELLS.parent / "captures" / f"{models.VERSION}.json.gz"
-    with gzip.open(capture, "rt", encoding="utf-8") as stream:
+    with gzip.open(ARCHIVED_ACTIVE, "rt", encoding="utf-8") as stream:
         observations = json.load(stream)
     assert observations["runner_sha256"] == (
         "09a23d65b4c3f87e86c8dc67d1384b6e21a9523fda572e9768fa2f1457a7a201")
@@ -82,17 +118,18 @@ def test_recorded_active_build_preserves_controls_and_separates_inherited_and_se
         assert rows["2332"]["selected_outputs"] == (["hīewes"] if model == "A" else ["hīew"])
 
         def firing_set(trace):
-            return {key for key, row in rows.items() if models.LOWER in dict(row[trace])}
+            return {key for key, row in rows.items() if "PNWGmcULowering" in dict(row[trace])}
 
         assert len(firing_set("canonical_trace")) == 40
         assert firing_set("diagnostic_trace") == firing_set("canonical_trace")
-        before_lengthening = set(result["order"][:result["order"].index(models.LENGTHEN)])
+        lengthening = "PNWGmcMonosyllabicFinalRLengthening"
+        before_lengthening = set(result["order"][:result["order"].index(lengthening)])
         door = [outputs for stage, outputs in rows["1992"]["diagnostic_trace"]
                 if stage in before_lengthening]
         assert door[-1] == ["*d*ó*r*ą"]
         for key, outputs in {"1992": ["dor"], "2333": ["þǣr"], "2334": ["hwǣr"]}.items():
             assert rows[key]["diagnostic_outputs"] == outputs
-            assert (models.LENGTHEN in dict(rows[key]["diagnostic_trace"])) == (key != "1992")
+            assert (lengthening in dict(rows[key]["diagnostic_trace"])) == (key != "1992")
 
         probes = {(cell["lexeme"], cell["cell"]): cell for cell in result["paradigms"]}
         for lexeme, expected in {"rest": ("ræste", "rasta"), "gift": ("ġiefe", "ġiefa"),
@@ -100,16 +137,15 @@ def test_recorded_active_build_preserves_controls_and_separates_inherited_and_se
             gen = probes[lexeme, "gen.sg.bimoric"]
             dat = probes[lexeme, "dat.sg"]
             assert gen["outputs"] == dat["outputs"] == [expected[0]]
-            assert models.RAISE not in dict(gen["trace"])
-            assert models.DAT_MONO in dict(dat["trace"])
+            assert "PNWGmcFinalLongORaising" not in dict(gen["trace"])
+            assert "SC047FinalOi" in dict(dat["trace"])
             assert probes[lexeme, "gen.sg.trimoric"]["outputs"] == [expected[1]]
             assert probes[lexeme, "inst.pl"]["outputs"]
-        assert [models.DAT_MONO in dict(probe["trace"]) for probe in result["queries"]] == [True, False]
+        assert ["SC047FinalOi" in dict(probe["trace"]) for probe in result["queries"]] == [True, False]
 
 
 def test_light_neuter_paradigms_distinguish_loss_gemination_and_simplification():
-    capture = models.CELLS.parent / "captures" / f"{models.VERSION}.json.gz"
-    with gzip.open(capture, "rt", encoding="utf-8") as stream:
+    with gzip.open(ARCHIVED_ACTIVE, "rt", encoding="utf-8") as stream:
         results = json.load(stream)["models"]
 
     for model, result in results.items():
@@ -148,7 +184,7 @@ def test_light_neuter_paradigms_distinguish_loss_gemination_and_simplification()
             probe = probes[lexeme, "nom.sg"]
             trace = dict(probe["trace"])
             assert probe["outputs"] == [output]
-            assert models.ORAL in trace and models.GEM not in trace
+            assert "PWGmcFinalBareALoss" in trace and models.GEM not in trace
         assert dict(probes["retainer", "gen.sg"]["trace"])[models.GEM] == ["*s*á*g*g*j*a*s"]
         assert probes["searu", "direct"]["outputs"] == ["saru"]
         assert probes["searu", "gen.sg"]["outputs"] == ["searwes"]
@@ -156,7 +192,7 @@ def test_light_neuter_paradigms_distinguish_loss_gemination_and_simplification()
 
 def test_supplemental_capture_preserves_the_benchmark_and_records_new_probes():
     captures = models.CELLS.parent / "captures"
-    with gzip.open(captures / f"{models.VERSION}.json.gz", "rt", encoding="utf-8") as stream:
+    with gzip.open(ARCHIVED_ACTIVE, "rt", encoding="utf-8") as stream:
         baseline = json.load(stream)
     with gzip.open(captures / "sc047-lexical-expansion-v1.json.gz", "rt", encoding="utf-8") as stream:
         expanded = json.load(stream)
@@ -192,7 +228,7 @@ def test_supplemental_capture_preserves_the_benchmark_and_records_new_probes():
 
 def test_publisher_keeps_expansion_proposals_outside_scored_catalogues(tmp_path):
     source = models.CELLS.parent
-    with gzip.open(source / "captures" / f"{models.VERSION}.json.gz", "rt", encoding="utf-8") as stream:
+    with gzip.open(ARCHIVED_ACTIVE, "rt", encoding="utf-8") as stream:
         result = json.load(stream)
     runpy.run_path(str(source / "publish.py"))["publish"](result, tmp_path)
     for model, expected in {
@@ -272,7 +308,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert (hay["proto_norm"], hay["counterpart"]) == ("xáwją", "hīeġ")
         intermediate = dict(hay["trace"])
         if model == "A":
-            assert intermediate[models.W_LOSS] == ["*ç*e*i"]
+            assert intermediate["OEWLossBeforeI"] == ["*ç*e*i"]
             assert "SC047FinalIi" not in intermediate
         else:
             assert intermediate["OEIUmlaut"] == ["*ç*īe*j"]
@@ -283,7 +319,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         return (capture["compatibility_active_corpus"] if arm == "compatibility"
                 else capture["models"][arm]["active_corpus"])
 
-    for arm in ("compatibility", "A", "B2"):
+    for arm in ("A", "B2"):
         rows = corpus(result, arm)
         previous = {row["row_id"]: row for row in corpus(before_medial, arm)}
         assert len(previous) == 396
@@ -295,8 +331,9 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert {key for key, row in live.items() if row != accepted[key]} == {
             "2342", "2343", "2344",
         }
-        assert {key for key, row in live.items() if row["trace"] != accepted[key]["trace"]} == (
-            {"2342", "2343", "2344"} if arm == "compatibility" else {"2343", "2344"})
+        assert {key for key, row in live.items() if row["trace"] != accepted[key]["trace"]} == {
+            "2343", "2344",
+        }
         assert live["2342"]["outputs"] == ["ġeceiþ"]
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
@@ -346,7 +383,7 @@ for requested, model, expected in (
     response = client.post("/get-transducers", json={"name": "germanic.txt", **requested})
     assert response.status_code == 200, response.data
     assert response.json["model"] == model
-    assert f"regex CAPR{model};" in response.json["transducer"]
+    assert ("regex OldEnglish;" if model == "A" else "regex CAPRB2;") in response.json["transducer"]
     fst = model_bins(model, ["Old_English"])["Old_English"]
     for form, output in zip(("nátją", "bádją", "kúnją", "xáwją", "xíwją"), expected):
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
@@ -385,15 +422,12 @@ assert rows and any("xáwją" in row["new_reconstructions"][-1]
 response = client.post("/get-transducers", json={"name": "germanic.txt", "model": "B"})
 assert response.status_code == 400, response.data
 response = client.post("/get-transducers", json={"name": "germanic.txt", "model": "compatibility"})
-assert response.status_code == 200 and "regex OldEnglish;" in response.json["transducer"]
-compatibility_fst = model_bins("compatibility", ["Old_English"])["Old_English"]
-for form, output in (("gakáwiθi", "ġeceiþ"), ("séxwaną", "sēon"), ("sḯx", "sēoh")):
-    assert set(compatibility_fst.apply_down(form)) == {output}, (form, output)
+assert response.status_code == 400, response.data
 with TemporaryDirectory() as directory:
-    compatibility = germanic_models.MODEL_DIR / "old_english.bin"
+    fallback = germanic_models.MODEL_DIR / "old_english_A.bin"
     b2 = germanic_models.MODEL_DIR / "old_english_B2.bin"
     germanic_models.MODEL_DIR = Path(directory)
-    (germanic_models.MODEL_DIR / compatibility.name).symlink_to(compatibility)
+    (germanic_models.MODEL_DIR / "old_english.bin").symlink_to(fallback)
     response = client.post("/new-board", json={"dataPath": "germanic-aligned-final.tsv",
                                               "transducer": "internal", "model": "B2"})
     assert response.status_code == 503 and "Model B2" in response.json["message"], response.data
@@ -427,7 +461,9 @@ def test_shared_book_indexes_admitted_entries_and_comparative_evidence():
     hay, = [section for section in book.split("\n## ") if section.startswith("hay — OE ")]
     trace = hay.split("### Derivation trace", 1)[1].split("\n### ", 1)[0]
     assert any(line.startswith("Model A:") and line.endswith("`hei`") for line in trace.splitlines())
-    assert any(line.startswith("Model B2:") and line.endswith("`hīeġ`") for line in trace.splitlines())
+    assert "see [Model B2](#sc047-b2-selected)" in trace
+    alternatives = book.split("{#sc047-b2-selected}", 1)[1]
+    assert "A predicts `hei`; B2 predicts `hīeġ`." in alternatives
     with (docs / "book/index_verborum_print_main.tsv").open(encoding="utf-8") as stream:
         entries = {(row["language"], row["form"], row["form_role"])
                    for row in csv.DictReader(stream, delimiter="\t")}

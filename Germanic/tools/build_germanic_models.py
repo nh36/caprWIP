@@ -24,7 +24,7 @@ def main():
     with tempfile.TemporaryDirectory(dir=output) as temporary:
         directory = Path(temporary)
         result = run(models, CONTROLS, active=True, binaries=directory)
-        for name in ("english.bin", "german.bin", "dutch.bin", "old_english.bin"):
+        for name in ("english.bin", "german.bin", "dutch.bin"):
             os.replace(directory / name, output / name)
         for model in models:
             binary = directory / f"old_english_{model}.bin"

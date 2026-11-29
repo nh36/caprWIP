@@ -12,6 +12,7 @@ from pathlib import Path, PurePosixPath
 import cascade_baseline
 import oe_lexeme_report_coverage as coverage
 import pgmc_reconstruction_survey as survey
+import sc047_comparison
 
 ROOT = survey.ROOT
 DIRECTORY = Path("Germanic/docs/lexeme_reports/pgmc_integration")
@@ -188,6 +189,10 @@ def build(root: Path = ROOT, *, mode: str = "full") -> tuple[list[dict], list[di
         table(base / "approved_input_migrations.tsv"))
     legacy_ids = {row["row_id"] for row in legacy}
     runnable = {row_id for row_id, row in corpus.items() if row["runnable"] == "1"}
+    active = {model: unique(rows, "row_id", f"selected Model {model}")
+              for model, rows in sc047_comparison.active_rows(sc047_comparison.load_capture()).items()}
+    if any(set(rows) != runnable for rows in active.values()):
+        raise ValueError("active model captures and runnable audit IDs differ")
     if set(baseline) != runnable:
         raise ValueError("selected baseline and runnable audit IDs differ")
     for row_id in runnable:
@@ -247,7 +252,8 @@ def build(root: Path = ROOT, *, mode: str = "full") -> tuple[list[dict], list[di
             "input_variety": row["input_variety"], "stage_basis": row["stage_basis"],
             "word_stress": row["word_stress"], "phonological_finality": row["phonological_finality"],
             "derivation_class": row["derivation_class"],
-            "documented_outputs": baseline[row_id]["outputs"] if row_id in baseline else "",
+            "documented_outputs": "|".join(active["A"][row_id]["outputs"]) if row_id in runnable else "",
+            "B2_outputs": "|".join(active["B2"][row_id]["outputs"]) if row_id in runnable else "",
             "audit_alignment": core["alignment_status"], "audit_evidence_count": form_counts[row_id],
             "actual_source_reviews": review_counts[row_id],
             "old_policy_requires_report": int(report.requires_report) if report else 0,
@@ -303,7 +309,8 @@ def render(root: Path = ROOT, *, mode: str = "full") -> dict[Path, str]:
     summary = [
         "# Population reconciliation (GENERATED)", "",
         "Authority: live corpus/sidecars, validated audit, exact approved legacy migrations,",
-        "report manifest and class assembly manifest. Regenerate only with",
+        "verified A/B2 capture and lexical manifests. `documented_outputs` gives Model A;",
+        "`B2_outputs` gives B2. Regenerate only with",
         "`python3 Germanic/tools/adjudicate.py --refresh`.", "",
         "| Measure | Count |", "| --- | ---: |",
     ]

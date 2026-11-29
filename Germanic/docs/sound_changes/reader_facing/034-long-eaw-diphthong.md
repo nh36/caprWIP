@@ -44,8 +44,16 @@ gemination but does not resolve the different root histories
 [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) therefore remains
 a disclosed support proxy for the three selected show cells, not an
 established general singleton sound law or a newly dated West Saxon event.
+Both Old English models call the same relation through the stage label
+`SC047NarrowAw`; the label does not denote a second treatment.
 
-## SC034. Retained show long-diphthong proxy (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
+## SC034. Retained show long-diphthong stage (`SC047NarrowAw`) {#rule-SC047NarrowAw}
+
+```foma
+define SC047NarrowAw OEAwLongDiphthong;
+```
+
+## SC034. Shared show long-diphthong relation (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
 
 ```foma
 define OEAwLongDiphthong Ctx([

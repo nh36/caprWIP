@@ -116,6 +116,7 @@ from __future__ import annotations
 import json
 import re
 import shlex
+import subprocess
 import sys
 from pathlib import Path
 
@@ -603,7 +604,16 @@ def status() -> int:
     nxt = next_sc()
     print(f"  next pending historical change: {nxt or 'none'}")
 
-    print("== corpus and baseline (frozen summary) ==")
+    print("== active Old English model results ==")
+    from sc047_comparison import load_capture, scores
+    try:
+        for model, (matched, total) in scores(load_capture()).items():
+            print(f"  {model}: {matched}/{total}")
+    except (OSError, EOFError, ValueError, KeyError) as exc:
+        failures += 1
+        print(f"  active results unavailable: {exc}")
+
+    print("== Model B2 selected-output migration reference ==")
     summary = json.loads(BASELINE_SUMMARY.read_text(encoding="utf-8"))
     for key_ in ("total_lexemes", "accepted", "matched", "mismatched", "outputs_sha256"):
         if key_ in summary:
@@ -649,6 +659,17 @@ def status() -> int:
     return 1 if failures else 0
 
 
+def check_a_adoption(previous, candidate, approval):
+    """Keep A's unrelated selected outputs protected alongside the B2 ledger."""
+    declared = approval.get("changes", approval.get("additions", []))
+    allowed = {row["row_id"] for row in declared}
+    old = {row["row_id"]: row["outputs"] for row in previous}
+    if {key: value for key, value in old.items() if key not in allowed} != {
+        key: value for key, value in candidate.items() if key not in allowed
+    }:
+        raise ValueError("unapproved Model A output or population change")
+
+
 def main() -> int:
     args = sys.argv[1:]
     if len(args) in {2, 4} and args[1] in {
@@ -678,14 +699,16 @@ def main() -> int:
             return 2
         code = (
             "import sys,json;sys.path.insert(0,'tools');"
-            "from pathlib import Path;"
-            "from capr_runtime import layout,check_build_manifest;"
+            "from capr_runtime import layout;"
+            "from germanic_models import model_bin_path;"
             "from cascade_baseline import build_baseline;"
-            "import oe_pipeline;"
+            "from oe_pipeline import load_rows,evaluation_input;"
+            "from sound_change_order_sensitivity import batch_apply_down;"
             "rt=layout();"
-            "errors=check_build_manifest(oe_pipeline.expected_snapshot_bins()+['old_english.bin'],rt);\n"
-            "if errors: raise RuntimeError('; '.join(errors))\n"
-            "print(json.dumps(build_baseline(rt.corpus_tsv,rt.bin_dir/'old_english.bin')))"
+            "rows=load_rows(rt.corpus_tsv);"
+            "outputs=batch_apply_down(model_bin_path('A'),[evaluation_input(r) for r in rows]);"
+            "print(json.dumps({'A':{r['row_id']: sorted(set(out)) for r,out in zip(rows,outputs)},"
+            "'B2':build_baseline(rt.corpus_tsv,model_bin_path('B2'))}))"
         )
         result = run_in_runner("python3 -c " + shlex.quote(code),
                                capture_output=True, text=True)
@@ -693,15 +716,23 @@ def main() -> int:
             print("BASELINE FAILED: " + result.stderr.strip(), file=sys.stderr)
             return 1
         try:
+            import gzip
+            from sc047_models import CURRENT_CAPTURE
+
+            captured = subprocess.check_output(
+                ["git", "show", f"HEAD:{CURRENT_CAPTURE.relative_to(REPO_ROOT)}"], cwd=REPO_ROOT)
+            before = json.loads(gzip.decompress(captured))["models"]["A"]["active_corpus"]
+            candidate = json.loads(result.stdout)
+            check_a_adoption(before, candidate["A"], approval)
             adopter = (
                 cascade_baseline.adopt_expansion_baseline if expansion
                 else cascade_baseline.adopt_cell_baseline if cell_migration
                 else cascade_baseline.adopt_context_baseline
             )
             adopter(
-                json.loads(result.stdout), BASELINE_SUMMARY.parent, approval,
+                candidate["B2"], BASELINE_SUMMARY.parent, approval,
             )
-        except (OSError, ValueError, KeyError) as exc:
+        except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
             print("BASELINE FAILED: " + str(exc), file=sys.stderr)
             return 1
         print("Approved lexical expansion adopted; every prior record and legacy protection unchanged."

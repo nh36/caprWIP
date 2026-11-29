@@ -3710,11 +3710,12 @@ define OERMetathesis [
     {*r} {*á} -> {*á} {*r} || EnglishStarConsonant _ {*s} {*t}
 ];
 
-# Proto-Germanic → Old English pipeline.
+# Inherited preprocessing sequence for the Modern English export.
+# The active Old English model is composed separately below.
 # Stages: PGmc → PWGmc → NWGmc → Anglo-Frisian → OE
 # Note: pipeline order reflects FST composition dependencies, not strict chronology.
 # Some PWGmc changes (e.g. j-gemination) are placed later due to token visibility needs.
-define EnglishProtoToOE ( # capr:bundle
+define EnglishPreModernChanges (
     PGmcNasalLossBeforeX
     .o. RootNounNomZLoss
     .o. EarlyEnglishLineChanges
@@ -3766,7 +3767,10 @@ define EnglishProtoToOE ( # capr:bundle
     .o. OEWsPalatalDiphthongization
     .o. OEIUmlaut
     .o. OEWLossBeforeI
-    .o. OELatePalatalDiphthong
+);
+
+define EnglishLateShared [ # capr:bundle
+    OELatePalatalDiphthong
     .o. OEJClusterCoalescence
     .o. OEBackMutation
     .o. OEWsPalatalUmlaut
@@ -3803,7 +3807,7 @@ define EnglishProtoToOE ( # capr:bundle
     .o. OEHLoss
     .o. OEContraction
     .o. OERMetathesis
-);
+];
 
 define PGWeakTails [
     ō:{*ō} n:{*n} u:{*u} n:{*n} z:{*z} |
@@ -3858,9 +3862,10 @@ define EnglishProtoInput [
     _unambpart([[PGCellRaw.u - EnglishProtoNative.u] .o. PGCellRaw])
 ];
 
-define OldEnglishCore EnglishProtoInput # capr:bundle
+define EnglishPreModernCore EnglishProtoInput
     .o. EarlyGermanicConsonantPipeline
-    .o. EnglishProtoToOE;
+    .o. EnglishPreModernChanges
+    .o. EnglishLateShared;
 
 define EnglishOEToModern EnglishShortAFronting
     .o. EnglishProtoRhoticFronting
@@ -3878,12 +3883,111 @@ define EnglishOEToModern EnglishShortAFronting
     .o. EnglishOrthography
     .o. EnglishLongVowelRealisation;
 
-define EnglishReflexes OldEnglishCore
+define EnglishReflexes EnglishPreModernCore
     .o. EnglishOEToModern;
 
 define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 
-# Old English: stop after the Proto→OE layer and surface-filter the OE inventory.
+# Shared Old English model components. Keep the published stage labels
+# (especially SC047NarrowAw) so archived derivations remain comparable.
+define SC047NarrowAw OEAwLongDiphthong;
+define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
+define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
+define SC047ExtraCell [pgrmPrefix | 0] PGCellRoot PGCellStem*
+    ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}];
+define SC047ProtoInput [EnglishProtoInput |
+    _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];
+define FW PWGmcEndinglessAw .o. [
+    {*a} {*w} -> {*au} || _ .#.,
+    {*á} {*w} -> {*áu} || _ .#.
+];
+define FON Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
+    .o. Ctx([{*j} -> {*i} || OEAnyConsonant _ .#.])
+    .o. Ctx([{*w} -> {*u} || OEAnyConsonant _ .#.]);
+define FNG Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
+    .o. Ctx([{*j} -> {*i} || [OEAnyConsonant - {*w}] _ .#.])
+    .o. Ctx([{*j} -> {*i} || [EnglishStarVocalic | [OEAnyConsonant - {*w}]] {*w} _ .#.])
+    .o. Ctx([{*w} -> {*u} || OEAnyConsonant _ .#.]);
+
+# Canonical Old English composition: Model A. B2 swaps the adjacent
+# nasal-apocope/FNG block and j-gemination in the same inventory.
+define EnglishProtoToOE [ # capr:bundle
+    PGmcNasalLossBeforeX
+    .o. RootNounNomZLoss
+    .o. PNWGmcUnstressedAiMonophthongization
+    .o. SC047FinalOi
+    .o. PNWGmcAToUBeforeM
+    .o. PNWGmcLongELowering
+    .o. PNWGmcNStemNLoss
+    .o. PWGmcEarlyIApocope
+    .o. PWGmcFinalOrLowering
+    .o. PWGmcCoronalWAssimilation
+    .o. OEWWSimplification
+    .o. PWGmcIjContraction
+    .o. PNWGmcULowering
+    .o. PNWGmcMonosyllabicFinalRLengthening
+    .o. PNWGmcFinalLongORaising
+    .o. EAFFinalZDeletion
+    .o. PWGmcFinalBareALoss
+    .o. FON
+    .o. OEHeavySyllableNasalApocope
+    .o. FNG
+    .o. PWGmcJGemination
+    .o. PWGmcSyllabicJ
+    .o. PNWGmcPreconsonantalXLoss
+    .o. EAFLThVoicing
+    .o. PWGmcDentalHardening
+    .o. FW
+    .o. PNWGmcILowering
+    .o. PNWGmcStressedMonosyllableORaising
+    .o. PWGmcUnstressedWordFinalIApocope
+    .o. MonosyllabicFinalZLoss
+    .o. EAFRhotacism
+    .o. PNWGmcMnDissimilation
+    .o. EAFNasalSpirantLengthening
+    .o. EAFNasalSpirantLoss
+    .o. EAFHiatusWInsertion
+    .o. EAFLongANasalRounding
+    .o. EAFNasalizedLowRounding
+    .o. EAFLongAFronting
+    .o. OEStressFootContext
+    .o. EAFAiMonophthongization
+    .o. OEAwwjResolution
+    .o. OEAuBrightening
+    .o. OEEwLongDiphthong
+    .o. OEJWWSimplification
+    .o. OEJGlideIO
+    .o. OEDiphthongLeveling
+    .o. SC047NarrowAw
+    .o. OECompoundLinkingSyncope
+    .o. OEStripSecondaryStress
+    .o. OEInterStressRaising
+    .o. OEWICombinativeUUmlaut
+    .o. NWGmcInStemNLoss
+    .o. PWGmcSurvivingBimoricOUnrounding
+    .o. EAFBrighteningUnstressed
+    .o. EAFBrightening
+    .o. EAFBrighteningLongFinal
+    .o. OEBreaking
+    .o. OEVelarFricativePalatalization
+    .o. OEARestoration
+    .o. OESecondaryNasalization
+    .o. SieversLawSyncope
+    .o. OESkPalatalization
+    .o. OEVelarPalatalization
+    .o. OEPrefixAReduction
+    .o. OEPostVelarWLoss
+    .o. OEWsPalatalDiphthongization
+    .o. OEIUmlaut
+    .o. OEWLossBeforeI
+    .o. SC047FinalIi
+    .o. EnglishLateShared
+];
+
+define OldEnglishCore SC047ProtoInput # capr:bundle
+    .o. EarlyGermanicConsonantPipeline
+    .o. EnglishProtoToOE;
+
 define OldEnglishAfterEpenthesis OldEnglishCore # capr:bundle
     .o. OEEpentheticVowel;
 

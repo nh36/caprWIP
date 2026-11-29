@@ -154,7 +154,7 @@ def test_production_gate_is_generic_and_preserves_every_old_output():
     assert check_build_manifest(
         oe_pipeline.expected_snapshot_bins() + ["old_english.bin"], layout(),
     ) == []
-    gate = oe_pipeline.stage_for("EnglishProtoInput").snapshot_bin
+    gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     forms = [
         "érθa-kunðaizōz", "érθa-kùnðaizōz",
         "fúllaizōz", "fúllizōz",
@@ -179,6 +179,8 @@ def test_production_gate_is_generic_and_preserves_every_old_output():
         "sáiwalō": ["sāwl"], "wéstanē": ["westne"],
         "spénnilō": ["spinnelu"], "féxu": ["feou"],
         "fláskōn": ["flæsċe"], "márōn": ["mære"],
+        "xáwją": ["hei"],
+        "nátją": ["nete"], "xíwją": ["hī"], "déuzą": ["dēo"], "xágjaz": ["heġe"],
     }
     assert {row["fst_input"] for row in records
             if current[row["fst_input"]] != row["outputs"].split("|")} == set(counterfactuals)

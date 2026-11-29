@@ -1,10 +1,10 @@
 \appendix
 
-# CAPR Models A and B2: Technical Appendix {#sc047-technical-appendix}
+# Model B2: Split Low-Vowel Loss {#sc047-technical-appendix}
 
 ## Active model outputs
 
-All three orders use the same selected inputs and targets.
+A and B2 use the same selected inputs and targets.
 <!-- active-model-totals -->
 
 A and B2 both derive the six common selections for net, hue, bed, kin,
@@ -13,10 +13,8 @@ comparison in both models, unmatched in A because short /e/ plus
 syllabic /i/ differs from the target's long nucleus plus /j/. The full stage orders,
 unmatched forms and unscored probes are published in the model
 companions; the 394-input benchmark remains separate from the active
-catalogue. Ordinary Old English derivation can use either model; A is
-the application default. The current compatibility cascade preserves
-compatibility ordering with shared scientific updates; it is not the
-immutable original reference or a third historical hypothesis.
+catalogue. A is the organizing model of the main book. B2 is an active
+alternative, not an archived or less rigorously tested model.
 
 For reproduction, start with the shared definitions and the two complete
 ordered stage lists in the companion derivations. The alternatives
@@ -27,7 +25,7 @@ gemination, B2 after. Both use the same nasal vocalization component,
 FNG, which vocalizes the palatal glide after a singleton
 \emph{w} but keeps it after a geminate \emph{ww}. The oral component
 FON uses the older FNU kernel at a different
-boundary. Both still compose the fused compatibility
+boundary. Both still compose the inherited
 fragment for syllabic j, which leaves the selected forms and registered
 paradigm probes unchanged. The live capture binds the shared
 definitions, order and cell configurations, corpus and context metadata,
@@ -38,8 +36,8 @@ and \emph{ōmiz} cells runnable; it is not a historical operation.
 The early final \emph{ōi} contraction and late marked final
 \emph{i.i} fusion are shared by A and B2. The endingless \emph{aw}
 component accommodates the earlier loss of oral \emph{a}. The
-identically defined compatibility and alternative long-\emph{aw}
-proxies retain separate stage labels, not different sound laws.
+bounded long-\emph{aw} treatment [SC034](#rule-OEAwLongDiphthong)
+has one shared definition; its trace label is `SC047NarrowAw`.
 
 The shared early sequence applies u-lowering, final-r lengthening,
 long-ō raising and final z-loss in that order before early oral
@@ -47,7 +45,29 @@ apocope. These placements keep the conditioning of lowering and the
 contrast in final-r lengthening while making apocope feed oral glide
 vocalization. The two alternatives do not differ on this sequence:
 their only relative-order difference is whether nasal apocope and its
-glide vocalization precede or follow gemination.
+glide vocalization precede or follow gemination. Thus B2 uses
+gemination, [SC047 nasal apocope](#rule-OEHeavySyllableNasalApocope),
+then `FNG` where the main text uses the last two components before
+gemination. The rest of the sequence is shared.
+
+## Present-day implementation and unscored diagnostics
+
+These are firings on the selected catalogue, not counts of independent
+historical witnesses. The direct paradigm probes below use identical
+inputs in both models. They discriminate the two implementations
+conditionally: an attested endpoint may still reflect paradigmatic
+levelling. Protected obliques test whether both implementations retain
+the expected conditioning, but do not distinguish their order.
+
+<!-- current-order-diagnostics -->
+
+## Selected lexical derivations that differ in B2 {#sc047-b2-selected}
+
+When the two results agree below, the difference is in the recorded
+historical path, not in the fit to the target. For the unselected
+direct and protected cells, see the matched comparisons below.
+
+<!-- b2-selected-derivations -->
 
 The figures and traces in the following sections are historical
 experiment results, not the results of the active catalogue.

@@ -1,5 +1,10 @@
 # SC047–SC118 consolidation: what the selected results establish
 
+This is the pre-retirement audit. Its three-arm claims and the comparisons
+they cite refer to the Git tree identified in the
+[compatibility archive](compatibility-archive.md), not the active two-model
+projections that reuse the same filenames.
+
 ## Identity and question
 
 This audit starts from West Saxon production `e7c2985ef81f321f4827c8b8426f611bd5ad1a4a`.

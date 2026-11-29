@@ -47,4 +47,4 @@ Bosworth-Toller and Clark Hall both record [`bacan`]{.iv lang=oe sort=bacan} 'ba
 
 ### Development to Old English
 
-From [bákaną]{.iv .recon lang=pgmc sort=bakana} 'bake', Anglo-Frisian brightening first gives [bækaną]{.recon} 'bake'. A-restoration then returns the stem vowel to `a` before single `k` plus the back-vocalic infinitive suffix, and later apocope and weak-tail reduction yield [`bacan`]{.iv lang=oe sort=bacan} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana} > [`bacan`]{.iv lang=oe sort=bacan}.
+From [bákaną]{.iv .recon lang=pgmc sort=bakana} 'bake', nasal apocope leaves \emph{*bákan} in both models. Anglo-Frisian brightening gives [bækan]{.recon} 'bake'. A-restoration then returns the stem vowel to `a` before single `k` plus the back-vocalic infinitive suffix, and the remaining weak-tail adjustments yield [`bacan`]{.iv lang=oe sort=bacan} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana} > [`bacan`]{.iv lang=oe sort=bacan}.

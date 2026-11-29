@@ -78,11 +78,12 @@ class ContextAdoptionTests(unittest.TestCase):
         self.assertEqual(summary["OEEwLongDiphthong"], (1, ["hue"]))
         self.assertEqual(summary.get("OEJWWSimplification", (0, [])), (0, []))
         self.assertEqual(summary["OEJGlideIO"], (1, ["hue"]))
-        self.assertEqual(summary["OEDiphthongLeveling"][0], 34)
+        self.assertEqual(summary["OEDiphthongLeveling"][0], 33)
+        self.assertNotIn("hay", summary["OEDiphthongLeveling"][1])
         self.assertIn("livestock", summary["OEDiphthongLeveling"][1])
-        self.assertEqual(summary["OEAwLongDiphthong"],
+        self.assertEqual(summary["SC047NarrowAw"],
                          (3, ["show", "show (iptv.2sg)", "show (3sg)"]))
-        self.assertEqual(summary["PWGmcEndinglessAw"], (1, ["straw"]))
+        self.assertEqual(summary["FW"], (1, ["straw"]))
         for concept in ("four", "you"):
             block = text.split(f"--- {concept} ---\n", 1)[1].split("\n--- ", 1)[0]
             self.assertRegex(block, r"(?m)^PWGmcCoronalWAssimilation: .*")

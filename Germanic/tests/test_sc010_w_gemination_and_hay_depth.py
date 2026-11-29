@@ -36,6 +36,8 @@ Run: cd Germanic/tests && python3 -m unittest test_sc010_w_gemination_and_hay_de
 from __future__ import annotations
 
 import csv
+import gzip
+import json
 import re
 import unittest
 from pathlib import Path
@@ -49,6 +51,7 @@ REGISTRY = SC_DIR / "registry" / "sc_registry.tsv"
 EDGES = SC_DIR / "registry" / "chronology_edges.tsv"
 MEMO = SC_DIR / "audits" / "sc010-w-gemination-and-hay-depth-adjudication.md"
 TRACE = GERMANIC / "docs" / "debug_snapshots" / "oe_full_trace_report.txt"
+CAPTURE = GERMANIC / "docs" / "models" / "sc047" / "captures" / "sc047-current.json.gz"
 
 GEMINATION_ENV = "|| EnglishStarShortVowel _ {*j}"
 
@@ -151,8 +154,15 @@ class WGeminationRepairTests(unittest.TestCase):
         self.assertTrue(forms, f"concept {concept!r} missing from the corpus")
         return forms
 
-    def derivation(self, protoform: str) -> str:
+    def derivation(self, protoform: str, *, b2=False) -> str:
         """The trace block for one selected protoform."""
+        if b2:
+            with gzip.open(CAPTURE, "rt", encoding="utf-8") as handle:
+                rows = json.load(handle)["models"]["B2"]["active_corpus"]
+            matching, = [row for row in rows if row["proto"] == protoform]
+            return "\n".join(["OUTPUTS: " + ", ".join(matching["outputs"]),
+                              *(f"{stage}: {', '.join(outputs)}"
+                                for stage, outputs in matching["trace"])])
         start = self.trace.find(f"PROTO: {protoform}\n")
         self.assertNotEqual(start, -1,
                             f"no trace block for {protoform!r}; refresh the control plane")
@@ -308,7 +318,7 @@ class WGeminationRepairTests(unittest.TestCase):
         """
         for concept in AWJ_WITNESSES:
             for form in self.protoforms(concept):
-                block = self.derivation(form)
+                block = self.derivation(form, b2=True)
                 gemination = re.search(r"PWGmcJGemination: (\S+)", block)
                 self.assertIsNotNone(
                     gemination,
@@ -329,7 +339,7 @@ class WGeminationRepairTests(unittest.TestCase):
         """The repair corrects the history without moving any surface form."""
         for concept, expected in AWJ_WITNESSES.items():
             for form in self.protoforms(concept):
-                block = self.derivation(form)
+                block = self.derivation(form, b2=True)
                 self.assertIn(f"OUTPUTS: {expected}", block,
                               f"{concept} must still yield {expected}")
 
@@ -362,12 +372,15 @@ class WGeminationRepairTests(unittest.TestCase):
         the low-vowel word keeps its *j to the surface as orthographic g, and
         the front-vowel word keeps its *w.
         """
-        hay_block = self.derivation(next(iter(self.protoforms("hay"))))
-        hue_block = self.derivation(IWJ_WITNESS[1])
+        hay = next(iter(self.protoforms("hay")))
+        hay_block = self.derivation(hay, b2=True)
+        hue_block = self.derivation(IWJ_WITNESS[1], b2=True)
         for block in (hay_block, hue_block):
             self.assertRegex(block, r"PWGmcJGemination: \S*\*w\*w\*j")
         self.assertIn("OUTPUTS: hīeġ", hay_block)
         self.assertIn("OUTPUTS: hīewes", hue_block)
+        self.assertNotRegex(self.derivation(hay), r"PWGmcJGemination: \S*\*w\*w\*j")
+        self.assertIn("OUTPUTS: hei", self.derivation(hay))
 
     def test_negative_controls_do_not_geminate(self):
         """A broad *w branch must not create accidental geminates.

@@ -4,16 +4,18 @@ import csv
 import gzip
 import io
 import json
+from collections import Counter
 
 from oe_pipeline import parse_stages
-from sc047_models import CURRENT_CAPTURE, DOCS, MODELS, verify_capture_inputs
+from sc047_models import CURRENT_CAPTURE, DOCS, MODELS, model_orders, verify_capture_inputs
 
 MODEL_DIR = CURRENT_CAPTURE.parents[1]
-ARMS = ("compatibility", *MODELS)
-GATES = {"EnglishProtoInput", "SC047ProtoInput"}
+GATES = {"SC047ProtoInput"}
+B2_TRACE_NOTE = ("Model B2 takes a different path for this input. "
+                 "See the alternative derivation in the combined book's Model B2 appendix.")
 
-# Executable aliases are for alignment only; outputs preserve both names.
-ALIGN = {
+# Historical identities in the registry predate the active executable labels.
+REGISTRY_IDENT = {
     "SC047ProtoInput": "EnglishProtoInput",
     "SC047NarrowAw": "OEAwLongDiphthong",
     "FW": "PWGmcEndinglessAw",
@@ -26,18 +28,23 @@ DIFFERENCES = {
     "PNWGmcFinalLongORaising": ("chronology consequence", "In the early sequence, restored before final z-loss; not a new raising law."),
     "EAFFinalZDeletion": ("chronology consequence", "Moved with the early sequence; retains the same definition."),
     "PWGmcFinalBareALoss": ("shared historical chronology", "A/B2 put oral short-a loss before j-gemination."),
-    "FON": ("chronology consequence", "Earlier glide vocalization after oral loss; reuses FNU, not the nasal boundary."),
-    "OEHeavySyllableNasalApocope": ("competing historical chronology", "A puts nasal loss before j-gemination, B2 after; compatibility places it later."),
+    "FON": ("shared chronology consequence", "Glide vocalization after oral loss, using the relation formerly called FNU."),
+    "OEHeavySyllableNasalApocope": ("competing historical chronology", "A puts nasal loss before j-gemination, B2 after."),
     "FNG": ("chronology consequence", "Both active alternatives vocalize a stranded glide after nasal loss, including after singleton Vw, but retain j after ww; A applies this step before gemination, B2 after."),
     "PWGmcJGemination": ("competing historical chronology", "Same law; the nasal-loss and vocalization block crosses it."),
     "PWGmcEndinglessAw": ("chronology consequence", "FW also converts endingless aw exposed by early oral loss."),
     "PWGmcSyllabicJ": ("technical overlap", "Retained shared component; not evidence for a second historical vocalization."),
-    "OEAwLongDiphthong": ("duplicate definition", "Separate live stage label; same relation as SC047NarrowAw after the SC034 restriction, still a bounded proxy."),
+    "OEAwLongDiphthong": ("shared proxy", "SC047NarrowAw retains its trace label but aliases OEAwLongDiphthong, the bounded SC034 proxy."),
     "SC047FinalIi": ("shared historical treatment", "A/B2 fuse the specifically marked final stressed i.i sequence after w-loss; not general front-hiatus contraction."),
 }
 READER = DOCS / "sound_changes/registry/reader_manifest.tsv"
 REGISTRY = DOCS / "sound_changes/registry/sc_registry.tsv"
 PANEL = MODEL_DIR / "diagnostic-panel.tsv"
+OUTPUTS = tuple(MODEL_DIR / name for name in (
+    "current-stage-crosswalk.tsv", "current-selected-comparison.tsv",
+    "current-paradigm-comparison.tsv", "current-diagnostic-panel.tsv",
+    "current-vs-experimental-cells.tsv",
+))
 
 
 def load_capture():
@@ -48,14 +55,11 @@ def load_capture():
 
 
 def active_rows(capture):
-    rows = {
-        "compatibility": capture["compatibility_active_corpus"],
-        **{arm: capture["models"][arm]["active_corpus"] for arm in MODELS},
-    }
+    rows = {arm: capture["models"][arm]["active_corpus"] for arm in MODELS}
     def key(row):
         return row["row_id"], row["concept"], row["fst_input"], row["counterpart"]
 
-    expected = [key(row) for row in rows["compatibility"]]
+    expected = [key(row) for row in rows["A"]]
     if len({row[0] for row in expected}) != len(expected) or any(
         [key(row) for row in rows[arm]] != expected for arm in MODELS
     ):
@@ -94,16 +98,15 @@ def stage_rows(capture):
     canonical = parse_stages()
     if any(stage.kind != "named" for stage in canonical):
         raise ValueError("The model crosswalk must account for inline executable stages")
-    orders = {"compatibility": [s.foma_identifier for s in canonical],
-              **{arm: capture["models"][arm]["order"] for arm in MODELS}}
-    common = [[name for name in order if ALIGN.get(name, name) not in DIFFERENCES]
-              for order in orders.values()]
-    if any(order != common[0] for order in common[1:]):
-        raise ValueError("Unclassified change in the relative order of shared stages")
+    orders = model_orders([s.foma_identifier for s in canonical])
+    if any(capture["models"][arm]["order"] != order for arm, order in orders.items()):
+        raise ValueError("Captured model order differs from shared composition")
+    firings = {arm: Counter(stage for row in rows for stage, _ in row["trace"])
+               for arm, rows in active_rows(capture).items()}
     positions = {}
     for arm, stages in orders.items():
         for index, name in enumerate(stages, 1):
-            per_arm = positions.setdefault(ALIGN.get(name, name), {})
+            per_arm = positions.setdefault(name, {})
             if arm in per_arm:
                 raise ValueError(f"Repeated aligned stage in {arm}: {name}")
             per_arm[arm] = (index, name)
@@ -113,16 +116,14 @@ def stage_rows(capture):
             registry.setdefault(row["fst_identifier"], []).append(row)
     chapters = {row["fst_identifier"]: row["reader_file"] for row in read_tsv(READER)}
     for name, per_arm in positions.items():
-        kind, reason = DIFFERENCES.get(name, ("shared sequence", ""))
-        if kind == "shared sequence" and (
-            set(per_arm) != set(ARMS) or any(actual != name for _, actual in per_arm.values())
-        ):
-            raise ValueError(f"Unclassified stage difference: {name}")
-        entries = registry.get(name, [])
+        historical_name = REGISTRY_IDENT.get(name, name)
+        kind, reason = DIFFERENCES.get(historical_name, ("shared sequence", ""))
+        entries = registry.get(name, registry.get(historical_name, []))
         yield (name, ";".join(row["sc_id"] for row in entries),
                ";".join(dict.fromkeys(row["canonical_change_id"] for row in entries)),
-               chapters.get(name, ""),
-               *(value for arm in ARMS for value in per_arm.get(arm, ("", ""))),
+               chapters.get(name, chapters.get(historical_name, "")),
+               *(value for arm in MODELS for value in per_arm[arm]),
+               *(firings[arm][name] for arm in MODELS),
                kind, reason,
                "../../assembly/sc047_preview/appendix.md#active-model-outputs" if reason else "")
 
@@ -167,27 +168,27 @@ def render():
     rows = active_rows(capture)
     paradigms = list(paradigm_pairs(capture))
     return {
-        MODEL_DIR / "current-stage-crosswalk.tsv": tsv(
+        OUTPUTS[0]: tsv(
             ("aligned_stage", "sc_ids", "canonical_change_ids", "reader_file",
-             *(field for arm in ARMS for field in (f"{arm}_index", f"{arm}_stage")),
+             *(field for arm in MODELS for field in (f"{arm}_index", f"{arm}_stage")),
+             *(f"{arm}_selected_firings" for arm in MODELS),
              "interpretation", "reason", "alternative_treatment"), stage_rows(capture)),
-        MODEL_DIR / "current-selected-comparison.tsv": tsv(
-            ("row_id", "concept", "fst_input", "counterpart", "three_arm_comparison", "A_B2_comparison",
-             *(field for arm in ARMS for field in (f"{arm}_outputs", f"{arm}_trace"))),
-            ((c["row_id"], c["concept"], c["fst_input"], c["counterpart"],
-              path_class((c, a, b)), path_class((a, b)),
-              *(dump(row[field]) for row in (c, a, b) for field in ("outputs", "trace")))
-             for c, a, b in zip(*(rows[arm] for arm in ARMS), strict=True))),
-        MODEL_DIR / "current-paradigm-comparison.tsv": tsv(
+        OUTPUTS[1]: tsv(
+            ("row_id", "concept", "fst_input", "counterpart", "A_B2_comparison",
+             *(field for arm in MODELS for field in (f"{arm}_outputs", f"{arm}_trace"))),
+            ((a["row_id"], a["concept"], a["fst_input"], a["counterpart"], path_class((a, b)),
+              *(dump(row[field]) for row in (a, b) for field in ("outputs", "trace")))
+             for a, b in zip(*(rows[arm] for arm in MODELS), strict=True))),
+        OUTPUTS[2]: tsv(
             ("lexeme", "cell", "input", "target", "evidence", "A_B2_comparison",
              "A_outputs", "A_trace", "B2_outputs", "B2_trace"),
             ((a["lexeme"], a["cell"], a["input"], a["target"], a["evidence"], path_class((a, b)),
               dump(a["outputs"]), dump(a["trace"]), dump(b["outputs"]), dump(b["trace"]))
              for a, b in paradigms)),
-        MODEL_DIR / "current-diagnostic-panel.tsv": tsv(
+        OUTPUTS[3]: tsv(
             ("lexeme", "cell", "role", "input", "target", "A_outputs", "B2_outputs",
              "comparison", "interpretation"), panel_rows(paradigms)),
-        MODEL_DIR / "current-vs-experimental-cells.tsv": tsv(
+        OUTPUTS[4]: tsv(
             ("model", "row_id", "concept", "experiment_cell", "experiment_input",
              "experiment_target", "experiment_outputs", "active_input", "active_target",
              "active_outputs"),

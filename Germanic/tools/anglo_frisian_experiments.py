@@ -236,16 +236,26 @@ def load_recipes(path: Path) -> dict:
 def inserted_order(order: list[str], recipe: dict) -> list[str]:
     if not recipe["insert_rule"]:
         return list(order)
-    anchor, rule = recipe["insert_after"], recipe["insert_rule"]
+    anchor, rule = order_label(order, recipe["insert_after"]), recipe["insert_rule"]
     if order.count(anchor) != 1 or rule in order:
         raise ValueError(f"{recipe['id']}: insertion anchor must be unique and new rule absent")
     index = order.index(anchor) + 1
     result = order[:index] + [rule] + order[index:]
     for original, replacement in recipe["replace"].items():
+        original = order_label(order, original)
         if result.count(original) != 1 or replacement in result:
             raise ValueError(f"{recipe['id']}: replacement target must be unique and new name absent")
         result[result.index(original)] = replacement
     return result
+
+
+def order_label(order: list[str], stage: str) -> str:
+    alternate = {
+        "EnglishProtoInput": "SC047ProtoInput",
+        "OEAwLongDiphthong": "SC047NarrowAw",
+        "PWGmcEndinglessAw": "FW",
+    }.get(stage, stage)
+    return alternate if stage not in order and alternate in order else stage
 
 
 def corpus_rows(path: Path) -> list[dict[str, str]]:
@@ -324,16 +334,16 @@ def apply_context_overrides(rows: list[dict[str, str]], recipe: dict) -> list[di
     return result
 
 
-def complete_variant_order(recipe: dict) -> list[str]:
+def complete_variant_order(recipe: dict, source: Path | None = None) -> list[str]:
     original = [
         stage.inline_text if stage.kind == "inline" else stage.foma_identifier
-        for stage in oe_pipeline.stages()
+        for stage in (oe_pipeline.parse_stages(source) if source is not None else oe_pipeline.stages())
     ]
     order = inserted_order(original, recipe)
     if recipe.get("input_replacement"):
-        if order.count("EnglishProtoInput") != 1:
-            raise ValueError("input replacement target must occur exactly once")
-        order[order.index("EnglishProtoInput")] = recipe["input_replacement"]
+        if order[0] != original[0] or order.count(original[0]) != 1:
+            raise ValueError("input replacement target must occur exactly once at the entry")
+        order[0] = recipe["input_replacement"]
     return order
 
 
@@ -355,15 +365,15 @@ def context_lifted_order(recipe: dict, order: list[str]) -> tuple[list[str], str
     return lifted, "\n".join(definitions)
 
 
-def probe_appendix(recipe: dict, probes: list[dict]) -> tuple[str, dict[str, str]]:
-    order = complete_variant_order(recipe)
+def probe_appendix(recipe: dict, probes: list[dict], source: Path | None = None) -> tuple[str, dict[str, str]]:
+    order = complete_variant_order(recipe, source)
     rendered, _ = context_lifted_order(recipe, order)
     lines, bins = [], {}
     for number, probe in enumerate(probes):
         stage = probe["stage"]
         if stage == "$inserted":
             stage = recipe["insert_rule"] or "PWGmcCoronalWAssimilation"
-        stage = recipe["replace"].get(stage, stage)
+        stage = order_label(order, recipe["replace"].get(stage, stage))
         if order.count(stage) != 1:
             raise ValueError(f"probe stage missing or duplicated: {stage}")
         endpoint = order.index(stage) + (probe["side"] == "after")
@@ -376,8 +386,8 @@ def probe_appendix(recipe: dict, probes: list[dict]) -> tuple[str, dict[str, str
     return "\n".join(lines), bins
 
 
-def staged_appendix(recipe: dict) -> tuple[str, dict[str, str]]:
-    order = complete_variant_order(recipe)
+def staged_appendix(recipe: dict, source: Path | None = None) -> tuple[str, dict[str, str]]:
+    order = complete_variant_order(recipe, source)
     rendered, _ = context_lifted_order(recipe, order)
     lines, bins = [], {}
     compiled_suffixes = {}
@@ -533,8 +543,8 @@ def compile_isolated(
     source_text = source.read_text(encoding="utf-8")
     _validate_isolated_source(source_text)
     source_text = context_source_text(source_text, recipe)
-    probe_text, bins = ("", {}) if components_only else probe_appendix(recipe, probes)
-    staged_text, staged_bins = ("", {}) if components_only else staged_appendix(recipe)
+    probe_text, bins = ("", {}) if components_only else probe_appendix(recipe, probes, source)
+    staged_text, staged_bins = ("", {}) if components_only else staged_appendix(recipe, source)
     bins.update(staged_bins)
     component_lines = []
     components = sorted({check["component"] for check in recipe.get("component_checks", [])})
@@ -542,14 +552,17 @@ def compile_isolated(
         filename = f"af_component_{number:02d}.bin"
         component_lines.extend(["clear stack", f"regex {component};", f"save stack {filename}"])
         bins[f"component:{component}"] = filename
-    allowed_stages = set(context_lifted_order(recipe, complete_variant_order(recipe))[0])
+    complete, definitions = [], ""
+    if not components_only or diagnostic_stages or recipe.get("input_replacement"):
+        complete, definitions = context_lifted_order(
+            recipe, complete_variant_order(recipe, source))
+    allowed_stages = set(complete)
     for number, stage in enumerate(diagnostic_stages or []):
         if stage not in allowed_stages:
             raise ValueError(f"diagnostic stage is not in the derived candidate: {stage}")
         filename = f"af_diagnostic_{number:03d}.bin"
         component_lines.extend(["clear stack", f"regex {stage};", f"save stack {filename}"])
         bins[f"diagnostic:{number}"] = filename
-    complete, definitions = context_lifted_order(recipe, complete_variant_order(recipe))
     if components_only or not include_final:
         variant_text = definitions
     else:

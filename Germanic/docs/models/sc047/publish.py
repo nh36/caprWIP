@@ -287,9 +287,7 @@ def publish_active(result, directory, headings):
                   for key, cell in COMMON_CELLS.items()}
         summary[model] = {
             "frozen": {"matches": len(frozen) - len(frozen_missing), "rows": len(frozen),
-                       "unmatched": frozen_missing,
-                       "changed_outputs": {key: row["diagnostic_outputs"] for key, row in frozen.items()
-                                           if row["diagnostic_outputs"] != row["canonical_outputs"]}},
+                       "unmatched": frozen_missing},
             "active": {"matches": len(active) - len(missing), "rows": len(active), "unmatched": missing,
                        "changed_selections": changed, "removed": sorted(frozen.keys() - active.keys())},
             "common": {"matches": sum(item["target"] in item["outputs"] for item in common.values()),

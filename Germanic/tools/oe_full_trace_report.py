@@ -57,6 +57,7 @@ STAGES: List[Tuple[str, str]] = [
 # applies them late for chronological-interaction reasons.
 STAGE_HEADERS: Dict[str, str] = {
     "EnglishProtoInput": "## Section 1: Proto-Germanic consonant inheritance",
+    "SC047ProtoInput": "## Section 1: Proto-Germanic consonant inheritance",
     "PNWGmcUnstressedAiMonophthongization": "## Section 2: Northwest and West Germanic developments",
     "EAFAiMonophthongization": "## Section 3: Early Anglo-Frisian (North Sea Germanic)",
     "OEAwwjResolution": "## Section 4: Old English",

@@ -2,7 +2,7 @@
 
 ## Scope and orientation
 
-The sequence follows the executable reconstruction from its early Germanic developments through the Old English written surface.
+The sequence follows Model A from its early Germanic developments through the Old English written surface.
 
 Rhotacism, brightening, breaking, umlaut, and apocope alternate with narrowly conditioned changes whose relative order rests on particular witness words.
 
@@ -10,9 +10,9 @@ The evidence ranges from broadly attested sound laws to lexical constraints that
 
 ## Numbering note
 
-SC numbers remain stable legacy identifiers, not chronological positions. Each published entry has one authoritative source. The book automatically follows the individual stages of the canonical executable reconstruction; neither filenames nor chapter membership can override that order.
+SC numbers remain stable legacy identifiers, not chronological positions. Each published entry has one authoritative source. The book automatically follows the individual stages of Model A; neither filenames nor chapter membership can override that order.
 
-This is the order adopted by the executable reconstruction, not a claim that every pairwise historical chronology has been independently proved. Adjudication records distinguish demonstrated chronology, stage-entailed relations and computational serialization. Chapter boundaries and titles remain editorial; they divide the sequence without rearranging its entries.
+This is the main book's order, not a claim that every pairwise historical chronology has been independently proved. Adjudication records distinguish demonstrated chronology, stage-entailed relations and computational serialization. Chapter boundaries and titles remain editorial; they divide the sequence without rearranging its entries.
 
 Explicitly retained technical explanations are published at their executable positions without becoming adjudicated historical sound laws.
 
@@ -271,7 +271,8 @@ generalization of endingless nominatives through the athematic consonant
 stems, complete before Proto-West Germanic: none of the West Germanic
 daughters shows any ending in this class [@RingeTaylor2014, p. 118]. It is
 the earliest of the three historically distinct final-`*z` developments; the
-other two (SC020 and SC097) open Chapter 3.
+other two (SC020 and SC097) recur in Chapter 3, on either side of the
+low-vowel-loss and gemination sequence in Model A.
 
 Barrack's formal cascade covers the same final-syllable territory with a
 family of rules keyed to Campbell's paragraphs: rhotacism and the loss and
@@ -694,782 +695,6 @@ Only the \emph{*frijōnd-} etymon tests this contraction. If the rare \emph{*ij�
 
 That single contrast places [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction) before diphthong leveling but gives no lower boundary. It cannot establish a productive sound law beyond the \emph{*frijōnd-} etymon, precisely the reservation made by Ringe and Taylor.
 
-## West Germanic j-gemination
-
-### Historical discussion
-
-Fulk treats West Germanic consonant gemination before `*j` after a short vowel as a regular development and illustrates it with forms such as OE *settan* 'set' and *lecgan* 'lay' [@Fulk2018, p. 127, §6.15].
-
-The change applies specifically after a short vowel before \emph{*j}, not to geminate consonants generally.
-
-### SC010. West Germanic j-gemination (`PWGmcJGemination`) {#rule-PWGmcJGemination}
-
-```foma
-define PWGmcJGemination Ctx([
-    [
-    {*p} -> {*p} {*p} || EnglishStarShortVowel _ {*j},
-    {*b} -> {*b} {*b} || EnglishStarShortVowel _ {*j},
-    {*t} -> {*t} {*t} || EnglishStarShortVowel _ {*j},
-    {*d} -> {*d} {*d} || EnglishStarShortVowel _ {*j},
-    {*k} -> {*k} {*k} || EnglishStarShortVowel _ {*j},
-    {*g} -> {*g} {*g} || EnglishStarShortVowel _ {*j},
-    {*f} -> {*f} {*f} || EnglishStarShortVowel _ {*j},
-    {*s} -> {*s} {*s} || EnglishStarShortVowel _ {*j},
-    {*m} -> {*m} {*m} || EnglishStarShortVowel _ {*j},
-    {*n} -> {*n} {*n} || EnglishStarShortVowel _ {*j},
-    {*l} -> {*l} {*l} || EnglishStarShortVowel _ {*j},
-    {*ŋ} -> {*ŋ} {*ŋ} || EnglishStarShortVowel _ {*j},
-    {*x} -> {*x} {*x} || EnglishStarShortVowel _ {*j},
-    # *w is an ordinary member of the same law. Campbell §407 p. 167:
-    # "every consonant except r being affected after short syllables...
-    # The forms in which w is doubled are dealt with in §120.2."
-    # Ringe & Taylor p. 53: "it appears that that cluster too underwent
-    # gemination in PWGmc." The geminate this creates is the input that
-    # SC029 later resolves. Fulk §4.10 n. 1 dissents; see
-    # audits/sc010-w-gemination-and-hay-depth-adjudication.md.
-    {*w} -> {*w} {*w} || EnglishStarShortVowel _ {*j}
-]
-]);
-```
-
-OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
-
-The chronology is phonologically transparent: the consonant must geminate before \emph{*j} ceases to be consonantal. The witness establishes no earlier boundary.
-
-The same distinction matters with the labials. In both active models the selected genitive \emph{*xíwjas} gives *hīewes* 'of hue'; the ending protects the glide and the stem has inherited \emph{*i}, not \emph{*e}. In the direct singular of hay, B2 retains the short nasal ending through gemination and gives *hīeġ* 'hay', whereas A loses the ending, vocalizes the glide and does not geminate. This contrast depends on the order of nasal apocope, not on a change to the consonants eligible for gemination [@Campbell1959, p. 46, §120.2; @RingeTaylor2014, pp. 53, 246, 250].
-
-## Syllabic j after final-vowel loss
-
-### Historical discussion
-
-Ringe and Taylor state directly that after final unstressed `*a` and `*ą` were lost, postconsonantal `*j` became syllabic `*i`, with outcomes behind OE *here* 'army' and *rice* 'kingdom' [@RingeTaylor2014, p. 46].
-
-The sources establish the development, although the lexical evidence supplies
-little independent support for its position. Its scope is postconsonantal j,
-not high-vowel vocalization generally.
-
-### SC011. Syllabic \emph{*j} after final-vowel loss (`PWGmcSyllabicJ`) {#rule-PWGmcSyllabicJ}
-
-```foma
-define PWGmcSyllabicJ Ctx([
-    [
-    {*j} {*a} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.,
-    {*j} {*ą} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.
-]
-]);
-```
-
-The compatibility cascade uses this fused ending-loss and vocalization fragment after [SC010 PWGmcJGemination](#rule-PWGmcJGemination). Moving it before gemination yields [*nete*]{.pred} from PGmc [nátją]{.recon} ‘net’; a later displacement changes no endpoint in the compatibility test. Both active orders still compose the fragment, but it does not change any selected form or registered paradigm probe. Those derivations instead use separate apocope and vocalization stages: A gives direct [*nete*]{.pred}, B2 direct *nett*. The compatibility displacement is not independent evidence for dating either separate change.
-
-Comparative evidence establishes postconsonantal \emph{*j} to syllabic \emph{*i} after final unstressed \emph{*a} or \emph{*ą} loss, with *here* 'army' and *rice* 'kingdom' as outcomes. Both historical models allow oral loss to strand a glide before gemination; only A does so with the short nasal ending. A protected vowel, as in the shared dative of 'net', instead keeps the glide consonantal through gemination in both models.
-
-## Simplification of the cluster \emph{*xs} before a consonant
-
-### Historical discussion
-
-The change treated here is narrow. When \emph{*x} stood before \emph{*s} and
-that \emph{*s} was itself followed by a further consonant, the \emph{*x} was
-lost and the cluster was reduced. Campbell states the rule in exactly these
-terms, that when a consonant follows, \emph{*xs} becomes *s*, and he illustrates
-it with *wæstm* ‘growth’ and *wæsma* ‘growth’ beside *weaxan* ‘to grow’, and with
-Northumbrian *sesta* ‘sixth’ beside West Saxon *siexta*
-[@Campbell1959, p. 170, §417]. Brunner gives the same statement and adds that
-the following consonant may be *j* as well as a true obstruent, citing
-*nēosian* ‘to visit’, *þīsl* ‘pole’, *wæsma* and *wæstm*
-[@SieversBrunner1965, p. 184, §221.2]. Bülbring formulates it as a pre-English
-change and is careful to say that it held as a rule, with exceptions
-[@Bulbring1902, p. 215, §527].
-
-The cluster that the change requires is a specific one, and two neighbouring
-clusters show that the restriction is real. Where \emph{*xs} stood with no
-consonant after it, the \emph{*x} was not lost at all. It survived long enough
-to cause breaking and then hardened to the sound written *x*, that is [ks], as
-in *fox* ‘fox’, *siex* ‘six’, *weaxan*, *oxa* ‘ox’ and *fleax* ‘flax’
-[@Campbell1959, p. 170, §416]. Where \emph{*x} stood before a single consonant
-it was likewise kept. Campbell observes that once \emph{*xs} had become [ks],
-the only group in which \emph{*x} still stood before a voiceless consonant in
-earliest Old English was \emph{*xt}, and that this group remained, as in
-*feohtan* ‘to fight’, *miht* ‘might’, *niht* ‘night’ and *sōhte* ‘sought’
-[@Campbell1959, p. 186, §464]. The contrast is attested outside English as
-well. Old High German and Old Saxon *lastar* ‘reproach’ comes from
-\emph{*laxstra-} with the \emph{*x} lost before \emph{*st}, while Old English
-*leahtor* comes from \emph{*laxtra-} with the \emph{*x} kept before \emph{*t}
-[@Campbell1959, p. 170, §417].
-
-The change is not Proto-Germanic. Gothic keeps the \emph{*h} of this cluster in
-*bi-niuhsjan* ‘to spy out’ and *saihsta* ‘sixth’, so the loss must be later than
-the separation of Gothic [@RingeTaylor2014, pp. 157--158]. Campbell reports the
-loss from the whole West Germanic area and from North Germanic as well, citing
-Old Norse *ísl* ‘axle’ and *nýsa* ‘to investigate’, Old Saxon *weslon* ‘to exchange’, *wastum*
-‘growth’ and *niustan*, and Old High German *niusen* ‘to try’
-[@Campbell1959, p. 170, §417]. Ringe and Taylor set out the same comparative
-material and reach a more guarded conclusion. They derive Proto-Germanic
-\emph{*niuhsijaną} through Proto-West Germanic \emph{*niusjan} to Old English
-*nēosan* ‘to seek out, to visit’, and \emph{*sehstō} to Northumbrian *sesta*, and they take the Old
-Saxon agreement in *wastum*, *thisla* and *niusian* to show a shared northern
-West Germanic change. Against that they weigh the competition between *þixl* ‘pole’
-and *þīsl* ‘pole’ in early Mercian, the survival of \emph{*x} in *eaxl* ‘shoulder’ from
-\emph{*ahslu}, and the retention in Old High German *sehsto* and *dihsala*.
-Their conclusion is that the \emph{*h} was lost, possibly variably and possibly
-only in some dialects, when two or more consonants followed, and that the loss
-may have been in part a parallel development in the diverging Northwest Germanic
-dialects [@RingeTaylor2014, pp. 157--158]. The existence of the change is
-therefore secure while its exact date and extent are not, and the rating given
-here reflects that division.
-
-Two chronological anchors are available. Ringe and Taylor place the loss after
-the Proto-West Germanic syncope of \emph{*-CijV-}, since it is that syncope
-which brings the \emph{*s} and the \emph{*j} of \emph{*niuhsjan} together
-[@RingeTaylor2014, p. 157]. They place it before breaking, observing that the
-undiphthongized vowels of *wæstm* ‘growth’ and *þīsl* ‘pole’ can be accounted for only by
-supposing that these \emph{*h} were lost before breaking took place
-[@RingeTaylor2014, p. 158]. The rule is stated between those two points.
-
-One witness in this collection undergoes the change. Proto-Germanic
-\emph{*funxstiz} ‘fist’ reaches the rule as \emph{*fū́xstiz}, the long vowel
-having been produced by the Proto-Germanic loss of a nasal before \emph{*x}
-described in [SC103 PGmcNasalLossBeforeX](#rule-PGmcNasalLossBeforeX). The
-cluster \emph{*xst} is then reduced to \emph{*st}, and the word continues to Old
-English *fȳst* ‘fist’. The comparative set for this particular word is West
-Germanic throughout, with Old Frisian *fēst* ‘fist’, Old Saxon and Old High German
-*fūst* ‘fist’, Dutch *vuist* and German *Faust*
-[@Kroonen2013, p. 160; @Orel2003, p. 157]. Neither Gothic nor Old Norse
-preserves a reflex of it, so the word bears on the domain of the change rather
-than on its date.
-
-The word *thought* is the control. Proto-Germanic \emph{*θánxtē} also passes
-through [SC103 PGmcNasalLossBeforeX](#rule-PGmcNasalLossBeforeX), which leaves
-\emph{*θą̄xtē}, but the \emph{*x} there stands before a single \emph{*t} and not
-before \emph{*s}, so the present rule does not touch it and Old English has
-*þōhte* ‘thought’ with its *h* intact. The pair *fist* and *thought* reproduces
-within this collection the same contrast that *lastar* and *leahtor* show across
-the West Germanic languages.
-
-The relation between the two rules should not be overstated. The earlier rule
-does supply the cluster that this one simplifies, but the order of the two is
-established by their stages and not by any word in this collection. If the
-present rule were stated first, *fist* would still reach *fȳst* ‘fist’, because
-removing the \emph{*x} from \emph{*funxstiz} leaves a nasal before *s*, and that
-nasal is removed with compensatory lengthening by the North Sea Germanic
-nasal-spirant law. The outcome is overdetermined, and the chronology rests on
-Gothic *bi-niuhsjan* ‘to spy out’ and *saihsta* instead.
-
-### \CAPRRuleHeading{SC028. Simplification of \emph{*xs} before a consonant}{PNWGmcPreconsonantalXLoss} {#rule-PNWGmcPreconsonantalXLoss}
-
-```foma
-define PNWGmcPreconsonantalXLoss Ctx([
-    [
-    {*x} -> 0 || _ {*s} EnglishStarConsonant
-]
-]);
-```
-
-The \emph{*s} in the structural description carries the whole weight of the
-rule. Without it the rule would delete \emph{*x} before any two consonants, and
-it would then wrongly remove the first element of a geminate \emph{*xx} before
-\emph{*j}, where Old English in fact has *hliehhan* ‘to laugh’ with the geminate
-written *hh* [@Campbell1959, p. 186, §464]. The rule fires on *fist* and on no
-other word in this collection, and it leaves *fox*, *six*, *wax*, *flax* and
-*ox* untouched, as it must, along with *thought*, *fight*, *night*, *light*,
-*might*, *knight*, *fright* and *wight*.
-
-The implementation name retains an older description of the rule and will be
-brought into line in a separate pass.
-
-## \emph{lþ}-voicing
-
-### Historical discussion
-
-Ringe and Taylor treat word-internal \emph{*lþ} > \emph{*ld} as a regular sound change in northern West Germanic and illustrate it with forms such as *fealdan* 'fold', *beald* 'bold', *wuldor* 'glory', and *gylden* 'golden' [@RingeTaylor2014, pp. 170--171]. Campbell gives a similar West-Germanic-facing formulation with examples such as *fealdan*, *wuldor*, *beald*, *gold* 'gold', and *feld* 'field' [@Campbell1959, p. 169, §414].
-
-The comparative evidence supports \emph{lþ > ld} most clearly in northern West
-Germanic, not as an unqualified pan-PWGmc development.
-
-### SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing}
-
-```foma
-define EAFLThVoicing Ctx([
-    [
-    {*θ} -> {*d} || {*l} _
-]
-]);
-```
-
-The `field`, `fold`, `gold`, and `wold` families preserve \emph{*lþ} to \emph{*ld}, but none dates the change against a neighboring rule. Every output remains unchanged when the voicing is moved in either direction.
-
-Comparative reconstruction therefore establishes northern West Germanic \emph{lþ > ld}, but the witness forms fix no date. Neither a pan-PWGmc attribution nor an exact local placement follows from the evidence presented here.
-
-## Dental hardening
-
-### Historical discussion
-
-Ringe and Taylor state directly that in PWGmc voiced dental fricative `*ð` became stop `*d` in all positions [@RingeTaylor2014, p. 43].
-
-The change is systemic across early West Germanic and extends beyond any one
-lexical family.
-
-### SC013. Dental hardening (`PWGmcDentalHardening`) {#rule-PWGmcDentalHardening}
-
-```foma
-define PWGmcDentalHardening Ctx([
-    [
-    {*ð} -> {*d}
-]
-]);
-```
-
-Dental hardening has systemic scope: voiced fricative \emph{*ð} became stop \emph{*d} throughout early West Germanic. Moving [SC013 PWGmcDentalHardening](#rule-PWGmcDentalHardening) earlier or later changes no output.
-
-Comparative evidence establishes the sound law; the present lexicon leaves its exact position approximate.
-
-## Endingless \emph{aw}: the regular straw branch
-
-### Historical discussion
-
-The inherited nominative/accusative \emph{*stráwą} loses its final
-ending and vocalizes resulting final \emph{w}, giving \emph{*strau}.
-Ordinary English diphthong development then produces reconstructed
-\emph{*strēa}. Attested *strēaw* 'straw' instead combines that long
-diphthong with \emph{w} restored from inflected forms; the long nucleus
-also spreads into those forms. The regular free simplex and short
-obliques are explicitly unattested. The compound *strēaberige*
-'strawberry' preserves the endingless branch, but is not substituted
-for an attested free noun
-[@Campbell1959, pp. 46--47, 232--233;
-@SieversBrunner1965, pp. 49, 110, 204--205;
-@RingeTaylor2014, pp. 172--173, 387].
-
-The model keeps attested *strēaw* 'straw' as its comparison and produces
-regular reconstructed \emph{*strēa}: this is an explicit mismatch.
-The fragment below combines final-vowel loss and ensuing vocalization.
-Its narrow matcher does not make general final-vowel loss
-\emph{w}-conditioned.
-
-### SC111. Endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
-
-```foma
-define PWGmcEndinglessAw [
-    {*a} {*w} {*ą} -> {*au} || _ .#. ,
-    {*á} {*w} {*ą} -> {*áu} || _ .#.
-];
-```
-
-The ordinary \emph{au} product feeds
-[SC030 OEAuBrightening](#rule-OEAuBrightening) and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not the retained
-show proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
-The early holding site is compatible with the source's West Germanic
-history, not evidence for strict relative order against unrelated
-dental hardening [@RingeTaylor2014, pp. 172--173].
-
-An early-loss experiment can delete the ending first and then apply
-a separately tested final \emph{aw > au} companion at this same
-position. It restores reconstructed \emph{*strēa}, with no change to
-the selected target *strēaw* 'straw'. Matched suffixed, long-vowel and
-consonant-plus-w controls do not undergo that added operation.
-The old matcher is therefore an executable dependency, not an
-independent argument that historical apocope must follow this
-fragment. The companion is not installed while
-[SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
-retains its present production position; the regular-versus-analogical
-distinction remains the source's distinction
-[@RingeTaylor2014, pp. 172--173, 387].
-
-## Consonant-conditioned lowering of stressed short i
-
-### \CAPRRuleHeading{SC015. Consonant-conditioned lowering of stressed short \emph{*i}}{PNWGmcILowering} {#rule-PNWGmcILowering}
-
-#### A disputed Germanic correspondence
-
-Old English [nest]{.lex lang=oe} 'nest' and [wer]{.lex lang=oe} 'man'
-have long occupied a disproportionate place in the history of Germanic
-vowels. Their mid vowels appear to continue earlier short \emph{*i},
-yet many words with apparently comparable endings retain a high vowel.
-The question is not whether lowering occurred somewhere, but which
-conditions explain its distribution, and whether the relevant
-developments belonged to a common ancestor or separate daughter
-histories. Campbell identifies only these nouns and isolated
-[spec]{.lex lang=oe} 'bacon', beside [spic]{.lex lang=oe} 'bacon', as clear
-English evidence for the traditional formulation
-[@Campbell1959, pp. 43--44].
-
-The account adopted here lowers stressed short \emph{*i} immediately
-before inherited \emph{*r}, tautosyllabic \emph{*z}, or \emph{*st}.
-It follows Hill's consonant-conditioned proposal, not a general
-assimilation to the following vowel. This is a working reconstruction
-with unequal evidential support for its components: the rhotic
-environment is strongest; the sibilant environments are more difficult.
-Its value lies in relating positive correspondences to independently
-important negative evidence, not in making every inherited formation
-unproblematic [@Hill2017, pp. 153--158].
-
-#### The vowel-conditioned tradition
-
-Streitberg states a common-Germanic lowering before a following
-\emph{*a} or \emph{*ā}, blocked by intervening \emph{*j} or a nasal
-followed by another consonant. The latter qualification matters:
-a single nasal is not automatically a blocker. His presentation
-already acknowledges extensive analogical disturbance. Hirt likewise
-connects lowering with a following low or mid vowel, but qualifies
-its geographical unity and admits unknown conditions. Neither author
-offers an uncontested exceptionless distribution
-[@Streitberg1896, pp. 56--57; @Hirt1931, pp. 45--46].
-
-Luick is more guarded for English: lowering appears in only some
-formations and seems dependent on additional conditions not yet
-recovered. Campbell preserves the short statement while separating
-the much more regular lowering of \emph{*u} in
-[SC017 PNWGmcULowering](#rule-PNWGmcULowering).
-The apparent parallel between the two vowels is historically
-important, but parallel notation does not establish identical
-conditions or chronology. Fulk retains a serious role for
-vowel-conditioned lowering and subsequent levelling, particularly
-the elimination of lowered vowels from paradigms
-[@Luick1914, pp. 108--109; @Campbell1959, pp. 43--44;
-@Fulk2018, pp. 56--59].
-
-There was consequently no single traditional consensus subsequently
-overturned by one discovery. Lloyd's survey distinguishes authors
-who accepted a common change, those who restricted it to dialectal
-prehistories, and those who merely registered the forms or denied
-the law. That history cautions against treating every reconstructed
-\emph{*e} as an endorsement of the same vowel-harmony mechanism.
-The inference from a correspondence to a particular conditioner
-must be argued independently [@Lloyd1966, pp. 738--739].
-
-#### Why the following vowel is insufficient
-
-Class I strong-verb participles supply a major difficulty. Short
-\emph{*i} survives before a non-high participial vowel where the
-parallel class II formation commonly shows lowered \emph{*u}.
-The contrast cannot be removed simply by noting that participles
-belong to paradigms: a proposed restoration must identify the
-source of the restored vowel and explain its distribution.
-Lloyd challenges precisely those morphological premises, rather
-than denying that analogy exists
-[@Lloyd1966, pp. 739--740; @Hill2017, pp. 150--152].
-
-The uninflected adverbs are harder still. OHG [hina]{.lex lang=ohg}
-'hence', [hinana]{.lex lang=ohg} 'from here', and
-[nidana]{.lex lang=ohg} 'from below' retain high vowels before
-non-high continuations without an ordinary case paradigm from
-which \emph{*i} could be restored. Fish vocabulary supplies another
-independent class: PGmc \emph{*fiskaz} 'fish' and
-\emph{*wiskō} 'wisp' preserve \emph{*i} before \emph{*sk}.
-Changing their inflection after the event does not itself explain
-the inherited root vocalism
-[@Lloyd1966, pp. 741--742; @Hill2017, pp. 152, 154--155].
-
-#### Hock's defence of lowering
-
-Hock's detailed reply must nevertheless be distinguished from a mere
-assumption of analogy. He accepts an inherited contrast between
-\emph{*e} and \emph{*i} before \emph{*u} in Norse and English, and in
-certain monosyllables, while still defending lowering before low vowels.
-Complete phonemic merger and conditioned lowering are therefore different
-claims: rejecting the former does not refute the latter. His later
-raising before \emph{*u} is geographically restricted to the continental
-languages, not projected indiscriminately into their common ancestor
-[@Hock1973, pp. 328--329, 345--346].
-
-For class I participles, Hock identifies the *i*-timbre of the present,
-rather than simply the preterite plural, as the restoring model; he also
-appeals to differentiation from other strong classes. Hill directly
-challenges this account on quantity: the proposed present model has long
-\emph{*ī}, whereas the participles require short \emph{*i}. Selective
-restoration of timbre without quantity needs its own historical
-justification. Cercignani and Fulk nevertheless continue to allow
-present-stem influence, so the dispute is not settled by citing agreement
-on phonemic distinctness
-[@Hock1973, pp. 340--341; @Hill2017, pp. 151--152;
-@Cercignani1980, p. 130; @Fulk2018, pp. 58--59].
-
-Hock also confronts the adverbs, proposing different formative histories
-and subsequent levelling, and adducing OE [*heonan*]{.iv lang=oe sort=heonan role=comparison_form} 'hence' and [*neoðan*]{.iv lang=oe sort=neothan role=comparison_form}
-'from below' alongside the high-vowel forms. Those are comparative
-hypotheses, not evidence that every relevant suffix or restoration has
-been established. In particular, Ringe and Taylor note that Old English
-*eo* for expected *io* can result from a much later merger; Hill likewise
-distinguishes later Norse developments. The surface vowels alone cannot
-date a shared ancestral lowering
-[@Hock1973, p. 342; @RingeTaylor2014, p. 35, n. 17;
-@Hill2017, p. 152, n. 24].
-
-For 'fish', Hock proposes an original i-stem transferred to the a-stems
-only after lowered vowels had become phonemic. That is a specific
-alternative history, but the stem transfer and its date require
-independent support; Cercignani explicitly questions this explanation.
-Hock's final appeal to nominative/vocative syncretism likewise supplies
-a proposed mechanism for nominal doublets, not an independently fixed
-chronology. His own defence and the later objections are part of the
-case for evaluating particular histories rather than treating analogy
-as either universally available or universally excluded
-[@Hock1973, pp. 343--345, p. 349, n. 29;
-@Cercignani1979, pp. 77--78; @Cercignani1980, p. 131].
-
-Cercignani's defence of distinct \emph{*i} and \emph{*e} phonemes
-addresses a related but different proposition: phonemic opposition
-does not exclude a conditioned lowering. His criticism concerns
-the extension of one distribution and date across Germanic.
-In particular, the Norse restriction after preceding \emph{*k/g}
-cannot simply be transferred to West Germanic. Ringe and Taylor
-also separate the southern West Germanic lowering before labial
-and velar obstruents from the widely shared nest and man
-correspondences. An independent continental development therefore
-cannot be assumed to establish a general ancestral rule
-[@Cercignani1979, pp. 75--76, 82; @Cercignani1980, pp. 129--131;
-@RingeTaylor2014, pp. 33--36].
-
-#### Hill's consonantal environments
-
-Hill redirects attention to the immediately following consonant.
-Before tautosyllabic \emph{*z}, the principal comparisons include
-PGmc \emph{*iz} 'he', \emph{*hiz} 'this here', and
-\emph{*mizdōn} 'reward'. The last belongs with OE
-[meord]{.lex lang=oe} 'reward' and [mēd]{.lex lang=oe}
-'reward', whose consonants and quantities subsequently diverge.
-Their mid vowels need not have been induced by a later low vowel:
-the monosyllabic pronouns are especially significant because
-they remove that presumed determinant
-[@Hill2017, p. 153].
-
-Before \emph{*st}, \emph{*nistan} 'nest' supplies the central
-example. Its \emph{*e} is compatible with both accounts when a
-non-high ending is reconstructed, so it does not by itself choose
-the conditioner. The contrast with retained \emph{*sk} is more
-informative than nest alone. The comparative formation also
-supports an earlier high vowel: Kroonen relates the noun to the
-downward particle and the zero grade of 'sit'. Nevertheless,
-one exceptionally clear noun is a thin foundation for the full
-productivity of an \emph{*st} law
-[@Kroonen2013, p. 391; @Hill2017, pp. 153--155].
-
-Before \emph{*r}, early \emph{*wiraz} 'man' is compared with
-OE *wer*, ON [verr]{.lex lang=on} 'man', and Gothic *wair*
-'man'. Lloyd himself allows a special rhotic influence despite
-rejecting general a-umlaut. Howell's account of Gothic breaking
-adds phonetic plausibility: rhotics, especially coda rhotics,
-commonly lower neighbouring vowels. But recurrence of a natural
-phonetic process is not proof of a single inherited event.
-Gothic could have lowered independently, and its breaking can
-obscure an older distinction between high and mid inputs
-[@Lloyd1966, p. 744, n. 9; @Hill2017, p. 156;
-@Howell2024, pp. 81--82, 90--91].
-
-Gothic consequently has a double evidential role. Its
-distribution can illuminate the phonetic environment
-of lowering, while its own breaking makes some
-comparisons historically ambiguous. A Gothic mid-vowel
-reflex before a rhotic is compatible with an earlier
-lowered vowel, but it is also compatible with an
-inherited high vowel affected by Gothic breaking.
-The correspondence cannot choose between those
-histories without additional chronological evidence.
-Hill's proposal gains its force from combining the
-Gothic facts with West Germanic quantity and
-consonantal correspondences, not from treating
-Gothic spelling as a transparent record of one
-ancestral vowel. Conversely, the possibility of a
-Gothic innovation does not compel an independent
-innovation in every other daughter. A common
-development remains an explanatory hypothesis
-where its conditions and relative chronology
-can be defended. The inherited rhotic, the
-later rhotacized sibilant and the short versus
-long vowel must therefore be compared separately,
-rather than counted as interchangeable instances
-of the same environment
-[@Hill2017, pp. 149, 156--158; @Howell2024, pp. 81--82].
-
-Hill further proposes that later i-mutation conceals some earlier
-lowering. His lowered Northwest Germanic \emph{*nẹstijana}
-'to nest' and \emph{*lẹstiz} 'skill' can return to high vowels
-before a following high-front trigger. Here the later raising
-has a specific phonological cause; it is not an unspecified
-repair assigned separately to every exception. The same account
-must nevertheless establish that the trigger existed in the
-relevant historical formation. Identical final high vowels
-alone cannot demonstrate the two-stage history
-[@Hill2017, p. 153].
-
-#### Lowering and the length of 'here'
-
-The most consequential chronological proposal concerns
-OE [hēr]{.lex lang=oe} 'here'. Hill begins with early
-\emph{*hir}, parallel to the deictic adverbs 'where' and 'there',
-and argues for the sequence
-\emph{*hir} > \emph{*her} > \emph{*hēr}.
-His closer mid-vowel notation distinguishes the lowered result
-from an automatic identification with inherited \emph{*ē₁}.
-If monosyllabic lengthening had occurred first, an additional
-lowering of long \emph{*ī} would be needed, without the same
-independent support
-[@Hill2017, pp. 148--149, 156--158].
-
-On Hill's interpretation, lowering before \emph{*r} must
-therefore precede the lengthening. His broader argument treats
-West Germanic monosyllabic lengthening and aspects of Gothic
-breaking as potentially partly Proto-Germanic, making an early
-shared chronology a serious hypothesis. The conclusion is
-conditional, however: the source of the long vowel, the
-reconstruction of the short precursor and the identity of the
-lengthening must all be accepted. Ringe and Taylor discuss
-alternative ablaut and later-development interpretations.
-The modern correspondence does not uniquely force Hill's
-sequence [@Hill2017, pp. 149, 156--158;
-@RingeTaylor2014, pp. 36--37].
-
-Nor does the argument date every consonantal component.
-Even if \emph{*hir > her} is established before lengthening,
-neither \emph{*z} nor \emph{*st} participates in that derivation.
-Their absolute dates require their own evidence. Likewise
-inherited \emph{*r} is distinct from \emph{*r} subsequently
-created by rhotacism: a later surface rhotic cannot simply
-be projected backwards as the conditioner of an earlier law
-[@Hill2017, pp. 153--158; @Crist2002, pp. 3--6].
-
-#### Twine: a genuine difficulty for the sibilant condition
-
-OE [twīn]{.lex lang=oe} 'twine' and High German *zwirn-*
-present the sharpest difficulty. Orel reconstructs masculine
-\emph{*twiznaz}; Kluge--Seebold gives \emph{*twizna-}
-and distinguishes the early verbal and nominal attestations.
-The modern long vowel is not evidence for inherited long
-\emph{*ī}. A short-vowel formation containing \emph{*zn}
-is supported independently of the lowering hypothesis
-[@Orel2003, p. 414; @KlugeSeebold2011, p. 1021].
-
-Two familiar histories preserve its timbre:
-\emph{*twizna- > twirna-} by rhotacism, and
-\emph{*twizna- > twīna-} through loss and compensatory
-lengthening. De Vaan explicitly connects those treatments
-with assimilation as another outcome of \emph{*zn};
-Campbell groups *twīn* 'twine' with lengthening after sibilant loss.
-If early lowering instead produces \emph{*twezna-},
-neither rhotacism nor loss restores the high vowel:
-\emph{*twerna-} and \emph{*twēna-} remain different
-predictions. The conflict is not merely orthographical
-[@Campbell1959, p. 166, §404; @deVaan2016, unpaginated,
-paragraphs “Verwante vormen” and “Zowel”].
-
-Kilday offers a specific alternative: the English word may
-be borrowed, with a linen-related semantic history and
-possible verbal borrowing before nominal back-formation.
-That proposal is worth considering because it has an
-argument independent of the present rule. It is not thereby
-proved. Moreover, removing English from the inherited
-evidence would not explain away the High German high vowel.
-Crist's lowering-before-loss-before-rhotacism chronology
-makes the incompatibility particularly clear when applied
-to the same inherited \emph{*izn} sequence
-[@Kilday2024, pp. 1, 4--5; @Crist2002, pp. 3--6].
-
-Twine must therefore remain counterevidence, not be assigned
-a convenient exceptional exclusion. A syllable-sensitive
-account might distinguish some sequences, but the proposed
-syllabification would need independent historical support.
-The fact that a consonant follows \emph{*z} is not itself
-proof that this sibilant had precisely the tautosyllabic
-status required by Hill's phonetic generalization
-[@Hill2017, p. 153; @Orel2003, p. 414].
-
-#### Numeral adverbs: conditional rather than discharged
-
-OHG [zwiro]{.lex lang=ohg} 'twice',
-[zwiror]{.lex lang=ohg} 'twice', and
-[driror]{.lex lang=ohg} 'thrice' raise a related question.
-Their prehistory is less secure than that of twine.
-Kroonen gives \emph{*twis} and alternatives
-\emph{*twiswar ~ twizwar}; Orel also preserves different
-sibilant formations. Fulk starts from \emph{*twis-wōz}.
-These cannot be reduced to one certain bare
-\emph{*twiz} simply because a later form contains a rhotic
-[@Hirt1931, p. 116; @Kroonen2013, p. 530;
-@Orel2003, p. 414; @Fulk2018, p. 275].
-
-The etymological discussion of *driror* explains final
-\emph{-or} through comparative-adverbial remodelling and
-considers a \emph{*wa}-formation. That explains neither
-the root vowel nor automatically the first rhotic;
-its own \emph{*þrizwa-/twizwa-} retains a potentially
-relevant sibilant. A history with \emph{*sw}, one with
-intervocalic \emph{*z}, and one with coda \emph{*z}
-before \emph{*w} test different conditions. These adverbs
-are thus unresolved conditional controls, not three
-independent refutations and not three exceptions already
-disposed of by analogy
-[@LloydLuhrSpringer1998, col. 784, s.v. driror;
-@Noreen1923, p. 309; @Campbell1959, p. 287].
-
-#### The Norse participle and the disputed leather word
-
-The participle of ON [bíða]{.lex lang=on} 'await' is
-[beðinn]{.lex lang=on} 'awaited', also cited as
-[beðenn]{.lex lang=on} 'awaited', not an attested
-\emph{*biðinn} 'awaited'.
-Noreen considers a lowered ending and influence from
-the participle of 'bid'; Seebold allows regular lowering
-but prefers the latter connection. Fulk treats the
-lowering interpretation seriously and denies that the
-analogy has been demonstrated. This isolated low-vowel
-participle is therefore evidence the consonantal account
-must confront, but it does not establish a general
-inherited vowel-conditioned law for all class I
-participles [@Noreen1923, pp. 326, 332;
-@Seebold1970, pp. 94--95; @Fulk2018, pp. 58--59, 286].
-
-OHG [irh]{.lex lang=ohg} 'chamois leather' potentially
-contradicts lowering before \emph{*r}. Hill favours an
-existing loanword interpretation; Kroonen reconstructs
-\emph{*irha-} 'he-goat' within a wider comparative
-family. The alternatives concern lexical ancestry, not
-merely the operation of a vowel law. If the relevant
-formation is inherited, its high vowel needs an
-explanation. Borrowing cannot be declared certain
-solely because it would remove a counterexample
-[@Hill2017, p. 156, n. 30; @Kroonen2013, p. 270].
-
-#### Learn and the limits of paradigm reconstruction
-
-OE [leornian]{.lex lang=oe} 'learn' alternates with
-[liornian]{.lex lang=oe} 'learn'; OHG [lernēn]{.lex lang=ohg}
-'learn' likewise stands beside [lirnēn]{.lex lang=ohg} 'learn'.
-The comparative base is \emph{*lizn-}, but a single
-uncontroversial inherited paradigm has not been recovered.
-Jasanoff reconstructs a class III history and explicitly
-considers a lost third-singular \emph{*lizniþ} as a
-possible source of high-vowel forms. Hill instead
-emphasizes earlier lowering followed by mutation in
-appropriately extended stems. Both arguments depend
-on morphology not recoverable from the infinitive
-alone [@Kroonen2013, p. 340; @Orel2003, p. 247;
-@Jasanoff1973, pp. 865, 868; @Hill2017, p. 153, n. 25].
-
-The inherited high vowel and the later *io* spelling
-must be distinguished. Breaking can represent the
-continuation of a high vowel, but that high vowel
-could itself have resulted from mutation after an
-earlier lowering. Conversely, the existence of
-*leorn-* does not establish every reconstructed
-mutation trigger or levelling direction.
-Traditional dialect descriptions illuminate the
-distribution, not a simple opposition between
-conservative Northumbrian and innovative West Saxon:
-early West Saxon also has *liorn-*.
-Later weak-class remodelling further complicates
-the inherited cells [@Campbell1959, pp. 48, 59, 125;
-@Jasanoff1973, pp. 865, 868; @TarsiLaker2026, pp. 42--43].
-
-CAPR selects *leornian*, imperative
-[leorna]{.lex lang=oe} 'learn!', and third-singular
-[leornaþ]{.lex lang=oe} 'learns'. These have independent
-textual support: Ælfric's Treatise supplies an
-infinitive after *scealt*, Deuteronomy has the singular
-command, and Bede has *leornað* 'learns' with a singular
-'whoever' subject. The dental spelling in the last
-is normalized without changing its vowel or cell.
-These are selections among attested forms, not three
-independent etymologies or proof that every *liorn-*
-history has been explained
-[@Crawford1922, pp. 71, 351; @Miller1891, p. 380].
-
-#### Adoption and its chronological limits
-
-The evidential asymmetry is itself informative. A law whose
-only argument were the absence of exceptions in a small
-English sample would have little comparative force.
-Here the positive correspondences belong to several
-different formations: pronominal stems, a verbal family,
-a reward noun and the inherited nest word. Their
-consonantal overlap is more specific than the mere
-presence of a non-high vowel somewhere to the right.
-Conversely, the class I participles and the uninflected
-adverbs test the old following-vowel condition without
-automatically entering any of the proposed consonantal
-environments. The same examples thus have different
-diagnostic value under the two hypotheses
-[@Lloyd1966, pp. 739--745; @Hill2017, pp. 153--156].
-
-Later raising must be argued with corresponding precision.
-A visible high-front trigger can make a low intermediate
-compatible with a later high reflex; it does not prove
-that lowering happened. Once the trigger has been lost
-or transferred across a paradigm, morphological evidence
-must establish its former presence. That is why a
-mutation-masked derivative can be a useful compatibility
-control while the proposed learn paradigm remains
-uncertain. Neither should be treated as an unlimited
-mechanism for restoring the high vowel of every
-counterexample. The distinction preserves testable
-content in the consonantal hypothesis rather than
-immunizing it against comparison
-[@Hill2017, p. 153; @Jasanoff1973, pp. 865, 868].
-
-The unified rule is adopted because it relates important
-positive and negative correspondences without requiring
-general vowel-conditioned lowering and unspecified
-restoration in each resisting class. Its strongest
-historical foundation remains the rhotic component.
-The reward and pronoun families support the sibilant
-component, but twine remains a real difficulty;
-the productivity of the *st* component is less securely
-demonstrated beyond nest. Explanatory economy is not
-permission to erase those differences
-[@Hill2017, pp. 153--158; @Lloyd1966, pp. 739--745].
-
-```foma
-define PNWGmcILowering Ctx([
-    {*i} -> {*e} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}],
-    {*í} -> {*é} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}]
-]);
-```
-
-The definition affects the first short-vowel nucleus,
-with acute and unmarked forms treated in parallel;
-it does not lower long \emph{*ī}. Its following
-consonants, not the next vowel or the presence of an
-earlier velar, determine application. Preconsonantal
-or word-final \emph{*z} is an explicit approximation
-to tautosyllabicity. It must not be mistaken for
-independent evidence about every \emph{*zn} sequence.
-The Northwest Germanic placement is a qualified
-working reconstruction; the possible earlier date
-of the rhotic component remains separate.
-
-The selected reward dative \emph{*mízdai} is not the
-nominative \emph{*mizdōn}; their shared root is the
-relevant lowering witness. In *nest*, the inherited
-formation and *st* are central. Selected thistle
-lowers before *st* and later returns to a high vowel
-through mutation, illustrating a concealed intermediate
-without proving all proposed concealed histories.
-Masculine PGmc \emph{*weþruz} 'wether' already has
-\emph{*e} and therefore supplies no *i*-lowering
-evidence [@Hill2017, p. 153; @Kroonen2013, pp. 370, 391, 584;
-@Orel2003, pp. 459--460].
-
-Finally, *world* contains the inherited 'man' element:
-Ringe and Taylor's \emph{*weraldiz} already has
-\emph{*e}. An earlier-vowel compound representation
-cannot independently prove lowering before
-[SC036 OEInterStressRaising](#rule-OEInterStressRaising).
-The consonantal account has no following-vowel
-trigger for interstress raising to remove.
-The compound is compatible with the selected
-history, not a unique chronological discriminator.
-Neither it nor the conditional *hēr* 'here' argument
-establishes a total order for all three lowering
-environments [@RingeTaylor2014, p. 326;
-@Orel2003, p. 462; @Hill2017, pp. 156--158].
-
 ## Northwest Germanic u-lowering
 
 ### Historical discussion
@@ -1610,28 +835,57 @@ Ringe and Taylor, and Stiles, including the Runic evidence and the
 plausible but unproved nominative-generalization account of wool, is in
 [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising).
 
-## Stressed monosyllable \emph{*ō}-raising
+## Monosyllabic lengthening before final \emph{r}
 
-### Historical discussion
+The model admits Old English *þǣr* ‘there’ and *hwǣr* ‘where’ from
+source-supported short-*a* antecedents. Their quantity and the date of the
+lengthening remain qualified: the forms do not establish a Proto-Germanic
+date, and they do not determine the order of
+[SC015 PNWGmcILowering](#rule-PNWGmcILowering).
 
-Campbell treats the development of final accented \emph{ō} to \emph{ū} in stressed monosyllables directly, with the familiar outcomes behind *cū* ‘cow’, *hū* ‘how’, *tū* ‘two’, and *bū* ‘both’ [@Campbell1959, p. 47, §122].
-
-The change is historically secure, but the tested forms determine no close relative position for it.
-Its input is final \emph{*ō} in a stressed monosyllable.
-
-### \CAPRRuleHeading{SC018. Raising of final stressed monosyllabic \emph{*ō}}{PNWGmcStressedMonosyllableORaising} {#rule-PNWGmcStressedMonosyllableORaising}
+### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening}
 
 ```foma
-define PNWGmcStressedMonosyllableORaising Ctx([
+define PNWGmcMonosyllabicFinalRLengthening [
     [
-    {*ō} -> {*ū} || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* _ .#.
-]
-]);
+        {*á} -> {*ā},
+        {*é} -> {*ē},
+        {*í} -> {*ī},
+        {*ó} -> {*ō},
+        {*ú} -> {*ū}
+        || .#. EnglishStarConsonant* _ {*r} .#.
+    ]
+];
 ```
 
-Campbell's *cū* 'cow', *hū* 'how', and *tū* 'two' establish final stressed monosyllabic \emph{*ō} > \emph{*ū}.
+The early working placement preserves inherited final \emph{r} before
+rhotacism, so secondary \emph{r} does not trigger the rule. The guard also
+excludes disyllabic forms. This is a general formalization of the two
+admitted witnesses, not a lexical exception list or a claim of strict
+relative chronology against
+[SC015 PNWGmcILowering](#rule-PNWGmcILowering) or
+[SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering).
 
-Reversing [SC018 PNWGmcStressedMonosyllableORaising](#rule-PNWGmcStressedMonosyllableORaising) with neighboring changes leaves every output unchanged. The sound change is secure, but its exact position in the early history of long vowels rests on the handbooks.
+Hill's comparison of monosyllabic local with longer directional
+forms supplies a broader phonological argument than the two selected
+adverbs alone; the pan-Germanic extension additionally involves his
+Scandinavian levelling analysis. Ringe and Taylor allow deictic stress
+or reanalysis involving *hēr* 'here'. The long adverbs therefore
+motivate the working generalization without uniquely deciding its
+cause or date [@Hill2017, pp. 142--148;
+@RingeTaylor2014, p. 65; @Stiles2013, pp. 15--16].
+
+The short neuter *dor* 'door', compared with OS *dor* and OHG *tor*,
+is distinct from feminine *duru* 'door'; the selected direct cell
+must not be replaced by the latter paradigm
+[@Fulk2018, pp. 56--57, §4.3; @RingeTaylor2014, p. 385].
+In the controlled early-apocope experiment, placing this unchanged
+rule before [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
+makes it see still-suffixed \emph{*dorą}. No lengthening occurs,
+and subsequent loss gives short *dor*. The same two there/where
+applications survive, while z has not yet supplied secondary r.
+This establishes a viable executable prerequisite for that candidate,
+not a newly proved historical edge. The production order is unchanged.
 
 ## Raising of final unstressed long \emph{*ō}
 
@@ -1810,6 +1064,12 @@ Anglo-Frisian ancestor required by the model's historical tree. Its existence
 and the identification of its innovations are separate questions. Its inventory
 must be reconstructed from conditioned laws and daughter chronologies, not
 from the traditional subgroup label alone.
+
+The opening still includes the West Germanic apocope and gemination
+sequence. In Model A, final z-loss exposes oral apocope, and both low-vowel
+losses precede gemination. The following comparison explains why B2 places
+nasal loss after gemination; the chapter boundary itself supplies no dating
+evidence.
 
 ## A necessary terminological caution
 
@@ -2421,6 +1681,1063 @@ Before [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), PGmc [rá
 
 The [rástōz]{.recon} 'rest' derivation fixes the local relation to [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising). The distant boundary at [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering) shows only that word-final \emph{*z}-loss precedes the later weak-syllable sequence; its placement within that wider interval follows the handbook chronology after final \emph{*ō}-raising.
 
+## Final bare-\emph{a} loss
+
+### Historical discussion
+
+The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes the early loss of vowels which had already been absolutely final in Indo-European from the later loss of protected \emph{*a}; the latter includes the endings represented by nominative \emph{*stainaz} and accusative \emph{*stainam}. His subsequent reference to final loss introduces a separate discussion of prehistoric English medial syncope, not a new Old English date for the final loss [@Campbell1959, pp. 137--138, §331, especially §331.4 and n. 4; p. 143, §341].
+
+Ringe and Taylor reconstruct West Germanic loss of unstressed short oral \emph{*a} and nasal \emph{*ą}, word-finally or before final \emph{*z}. Fulk likewise distinguishes this loss from subsequent reductions and states that it was independent of the weight of the preceding syllable [@RingeTaylor2014, pp. 44--47, §3.1.2; @Fulk2018, p. 91, §5.6]. The conditioning is phonological and prosodic, not membership in a declension. Retention before final \emph{*s}, contrasted with loss in \emph{*-az}, is particularly important: a rule deleting a vowel before any final consonant would be too broad.
+
+Loss of \emph{*z} before apocope is the economical West Germanic analysis, not a logical consequence of an endingless descendant. Old Norse demonstrates the possibility of the opposite order. The West Germanic survival of vowels before \emph{*s} and \emph{*r} favors the \emph{*z}-first account, while the possible Matronae-name counterexamples have uncertain linguistic affiliation and different syllabic positions [@RingeTaylor2014, p. 46]. The Frienstedt comb inscription \emph{kaba} 'comb', interpreted as \emph{kamba} and dated approximately 250--300 CE, provides a more concrete local witness: on that interpretation, \emph{*z} has gone while \emph{*a} remains. Fulk expressly cautions against extending that date to completed \emph{*z}-loss throughout West Germanic [@Fulk2018, p. 25, n. 1]. Neither observation supplies an exact universal date for apocope; the runic and Latinized evidence remains qualified [@RingeTaylor2014, p. 45, n. 4].
+
+Loss of exposed unstressed short oral \emph{*a} could strand a glide, as in masculine nominative singulars of light ja-stems after final \emph{*z} loss. Both historical models place short oral loss before West Germanic j-gemination ([SC010 PWGmcJGemination](#rule-PWGmcJGemination)); they differ on short nasal loss. This historical distinction cannot be read off the compatibility cascade: its bare-vowel deletion fragment follows gemination and treats only the oral vowel [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
+
+### SC041. Loss of final bare \emph{*a} (`PWGmcFinalBareALoss`) {#rule-PWGmcFinalBareALoss}
+
+```foma
+define PWGmcFinalBareALoss Ctx([
+    {*a} -> 0 || _ .#.
+]);
+```
+
+This is a narrower proxy than the historical change. It deletes an unaccented, short, oral final \emph{*a}; it does not delete nasal \emph{*ą}, long \emph{*ā}, stressed \emph{*á}, or a vowel still protected by a consonant. Nasal endings have a separate executable treatment, including [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope); that division of labor does not establish an Old English date for their historical loss.
+
+The compatibility census contains seventy applications, all with selected inputs ending in \emph{*-az}. That agreement is a consequence of the inputs and preceding sound changes, not a grammatical condition on the rule. The inherited oblique used for *fyrhte* 'fright' is among them, so they are not simply seventy nominatives of one declension. The selected \emph{*stáinaz} gives *stān* 'stone'; an accusative discussed in the comparative literature is not silently substituted for this selected nominative. Nasal-final *horn* 'horn', the infinitive *bacan* 'bake', and consonant-protected *bannes* 'ban' do not undergo this particular operation.
+
+[SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion) exposes the final vowel in \emph{*bárdaz} and \emph{*kámbaz}, giving the immediately pre-loss forms \emph{*bárda} and \emph{*kámba}. The live rule removes their final vowel and eventually gives *beard* 'beard' and *camb* 'comb'. Moving it before the exposing loss instead gives [bearda]{.pred example-input="*bárdaz" example-stage=PGmc example-expected=beard} and [camba]{.pred example-input="*kámbaz" example-stage=PGmc example-expected=camb}. This is feeding across a broad computational interval, not evidence that the two historical changes were adjacent.
+
+The relationship to [SC046 OEARestoration](#rule-OEARestoration) is different. In the live order, apocope removes a potential back-vowel trigger before restoration can use it: loss therefore bleeds restoration. For *cræft* 'craft' and *dæġ* 'day', delaying loss leaves a trigger present and gives [craft]{.pred example-expected=cræft} and [dag]{.pred example-expected=dæġ}. This does not mean that restoration requires an environment created by apocope; it is the environment destroyed by apocope that matters. The source account of restoration independently requires a surviving back vowel after the relevant consonantal material [@RingeTaylor2014, pp. 189--190, §6.3.1].
+
+The selected fright derivation imposes another, explicitly computational requirement: loss exposes final \emph{*n} for [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss). That visibility dependency is not independent proof of adjacent historical dates. The later position in the compatibility reference is an implementation accommodation retained for replay. In A and B2 the operation runs before gemination, as described above. The compatibility census does not certify the earlier history of nasal endings, stranded glides, or every selected paradigm cell.
+
+## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered}
+
+The main account follows Model A: after oral apocope, it places nasal
+apocope and its glide vocalization before gemination. B2 keeps the nasal
+vowel through gemination. A is the editorial organizing framework because
+its single relative ordering for oral and nasal loss makes the common
+account and the resulting paradigm-level obligations explicit. This is
+not proof that the two vowels fell together. B2 remains an active
+alternative: inherited direct neuter geminates are a stronger argument
+for it than any aggregate improvement in the selected catalogue.
+Neither order disposes of the evidence for analogy. The appendix and
+companion derivations give the exact alternate sequence and show which
+forms diagnose it.
+
+CAPR implements two selectable historical reconstructions. Model A follows
+Ringe and Taylor's early loss of both short low vowels. Model B2 follows
+Dahl, Hogg and Fulk's split chronology and retains palatal conditioning
+on an already geminated labial. The original split-loss implementation
+with immediate labial glide vocalization is an archived computational
+control, not a third historical model.
+
+West Germanic gemination doubled a single consonant other than \emph{*r} between a short vowel and nonsyllabic \emph{*j}. In light ja-stems its application therefore depended on the fate of the vowel following the glide. The masculine nominative singular \emph{*-jaz} exposed oral \emph{*a} when final \emph{*z} fell; the masculine accusative and the neuter nominative and accusative singular had \emph{*-ją}, with short nasal \emph{*a}. A vowel in an ending such as dative \emph{*-jai} could protect the glide. When loss of a final vowel left \emph{*j} after a consonant, the glide could become syllabic; the resulting \emph{*i} no longer conditioned gemination. Later loss of high vowels after heavy syllables makes the distinction between a singleton with a final vowel and an endingless geminate particularly informative [@Fulk2018, pp. 126–130, §§6.15–6.16; @Campbell1959, pp. 229–232, §§576–582; @RingeTaylor2014, pp. 44–47; @HoggFulk2011, pp. 19–24, §§2.20–2.29].
+
+In the early-loss reconstruction adopted by Ringe and Taylor, both short low vowels fell before gemination. The direct singular of \emph{*natją} accordingly passed through \emph{*natj} and \emph{*nati} to reconstructed \emph{*nete}. The surviving vowel of the dative allowed gemination and gives *nette* ‘with a net’, attested in the Paris Psalter at 89.10. The same contrast is expected between the reconstructed direct \emph{*bede} and attested oblique *bedde* ‘in or from a bed’; the Paris Psalter at 40.3 has both accusative *bedd* and oblique *bedde*. On this account the attested direct forms *nett* ‘net’ and *bedd* ‘bed’ continue remodelled stems, not the regular outcomes of their inherited endings. The model has the merit of using one relative ordering for both endings. That economy is purchased at the cost of a substantive claim about the prehistory of the English paradigms [@RingeTaylor2014, pp. 44–47, 173–174; @Campbell1959, pp. 229–230, §576; @BosworthToller1898, s.vv. *nett*, *bedd*].
+
+In the reconstruction argued by Dahl and adopted by Hogg and Fulk, oral apocope preceded gemination but nasal apocope followed it. The masculine nominative \emph{*sagjaz} thus gives \emph{*sagi}, as in the early-loss reconstruction; the accusative \emph{*sagją}, however, passes through \emph{*saggją} and \emph{*saggi}. An inherited geminate accusative provides a model for remodelling the nominative of *seċġ* ‘retainer’. Hogg’s \emph{*hyle}, an earlier nominative of *hyll* ‘hill’, and Dahl’s \emph{*hyss}, an earlier accusative of *hyse* ‘young man’, are reconstructed, not observed stages. In the neuter, both direct cases of the singular retain the nasal vowel through gemination. The resulting \emph{*natti} loses final \emph{*i} after a heavy syllable, giving *nett* regularly; the analysis extends to *bedd*, *wedd* ‘pledge’ and the doubled stem of *cynn* ‘kin’, whose final nasal is subject to subsequent simplification. The split account does not require transfer from the neuter oblique stem. It does require that the short nasal vowel survive the oral vowel; Dahl leaves the geographical relation between this later loss and gemination open rather than inferring a uniform West Germanic schedule [@Dahl1938, pp. 81–86, especially p. 85; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23].
+
+The oral-ending control *ende* ‘end’ has a heavy stem; the vocalization of \emph{*-ij} yields long \emph{*ī} before subsequent shortening and lowering. Its behaviour must not be equated with that of short \emph{*i*} in a light neuter. It is compatible with both reconstructions. Boutkan instead places gemination before both low-vowel losses. This allows doubled northern masculine nominatives without transfer; for the south he proposes that an exposed final geminate yielded a singleton and a high vowel, with the double subsequently restored in some paradigms. Gemination-first alone does not yield the southern forms: the late development, or a separate transfer involving the high-vowel endings of heavy stems, must be supported independently. Continental and Frisian evidence permits differences in the timing of final-consonant loss and vowel reduction: the retention of a vowel after the disappearance of final \emph{*z}, and the regional interpretation of Frisian runic spellings, cannot by themselves establish English nasal apocope relative to gemination [@HoggFulk2011, pp. 19–22, §§2.20–2.24; @Boutkan1995, pp. 209–213, 435–436; @Versloot2019, pp. 78–92, especially pp. 79, 86–87].
+
+The strongest Continental challenge to a uniform split order is the singleton-plus-vowel evidence for ‘bed’. The gloss in Munich, Bayerische Staatsbibliothek, Clm 18550a, fol. 154v, line 22, reads *p&i* with an *et* ligature, edited *peti*; it glosses accusative Latin *stratum*. The gloss hand is dated to the second quarter of the ninth century. Frankish *bedi* glosses accusative Latin *culcitram* in the apparatus to Paul the Deacon, *Historia Langobardorum* V.2. The two witnesses increase confidence in the form, but they do not constitute evidence from two independent paradigms. Latin case identifies the glossing context, not necessarily a vernacular inflection separately marked in the manuscript. Doubled *betti/bette* in the Tatian tradition establishes the competing stem shape. The geographical reach, inheritance rather than remodelling of the singleton, and the independence of any further example determine the weight of this evidence. The reported *weti* cannot presently carry comparable weight without a located and checked singleton witness [@SteinmeyerSievers1882, p. 221, line 60; @Paulus1878, p. 144, line 4, apparatus p; @Kroonen2013, p. 564; @Boutkan1995, p. 201; @HoggFulk2011, pp. 19–21].
+
+The Old English evidence establishes more about the possibility of restructuring than about its direction. The Vespasian Psalter has accusative plural *mettas* ‘foods’ and prepositional singular *from mete* ‘from food’ on the same line, Hymn 6.37 (Habakkuk 3:17). Independently an inherited i-stem, *mete* does not supply the missing light neuter ja-stem direct witness. In the relevant eligible light i-stem group, Adamczyk finds gemination in 86 per cent of plural forms and 4 per cent of singular forms. The contrast shows that restructuring was productive and that a doubled plural could coexist with a predominantly singleton singular; the figures cannot be applied to a different declension. The *Maldon* tradition supplies nominative *hyse* ‘young man’, genitive *hysses* and plurals *hyssas* and *hysas*, but its manuscript is lost and the inherited classification is uncertain. The Corpus Glossary’s *dili* ‘dill’, fol. 8v, left column, preserves the two letters the early-loss theory would lead one to look for; neither its inherited English class nor the case of the gloss is independently secured by that spelling [@Sweet1885, pp. 247, 282, 409; @Adamczyk2018, p. 150; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, §3.41; @Lindsay1921, A571].
+
+An early-loss treatment of the neuters can appeal to the extension of an existing stem to both direct cases, rather than to separate replacements of each case in each word. In some paradigms a doubled direct plural may already have provided the appropriate bare form; otherwise transfer must posit a productive doubled stem and account for the loss or absence of the direct vowel. Obliques such as *nette*, *beddes*, *weddes* and *cynnes* establish a source of stem material. They do not date its transfer or demonstrate that it extended into the direct singular. In the split treatment of masculine ja-stems, nominative–accusative syncretism supplies a more specific motivation: the replacement can copy the entire endingless accusative. That motivation does not independently establish that the transfer ran from accusative to nominative. Neither account should treat all analogical replacements as interchangeable or infer direction merely from the resulting uniform paradigm [@Dahl1938, pp. 81–86; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23; @Adamczyk2018, pp. 148–151].
+
+The regular reflex of a reconstructed cell need not be the surviving citation form, and even a correct citation form may belong to a different formation. The masculine *hege* ‘hedge’ belongs with the masculine \emph{*hagja-} type (compare ON *heggr* ‘bird cherry’); charter datives such as *of þām hege* establish its gender. The feminine *heċġ* ‘hedge’ belongs rather with \emph{*hagjō-}, compare OHG *heckia, heggia* and the accusative *in þā hegce*. The longer feminine ending protects the glide in both orders. The masculine oral nominative gives *hege* regularly in both: pairing that input with the feminine headword does not make its output a failure of nasal apocope [@Orel2003, p. 150; @Kroonen2013, p. 198; @BosworthToller1898, s.vv. *hege*, *hecg*, and Supplement, p. 528].
+
+For feminine *ræst* ‘rest’, *sēo ræst* and *tō ræste* occur in the same *Boethius* passage (ch. 25, Fox 88.29–32). The latter is dative, not evidence of a genitive. The distinct inherited dative \emph{*-ōi} is reconstructed to yield West Germanic \emph{*-ē}; it never requires loss of final \emph{*z*}. The accusative in *þā ēcean ræste* (*Blickling Homilies* 101.26) is independently attested and has a long nasal ending. The active models place raising of unprotected final long \emph{*ō} before final \emph{*z}-loss: reversing that order in the archived experiments wrongly exposed bimoric \emph{*-ōz} to raising. Fulk's trimoric \emph{*-ôz} is an alternative reconstruction and is tested separately. Neither quantity depends on the relative order of short nasal loss and gemination [@Kroonen2013, p. 405; @Ringe2017, p. 225; @RingeTaylor2014, pp. 61, 299–300; @Fulk2018, pp. 155–156; @BosworthToller1898, s.v. *ræst*].
+
+The inherited dative and instrumental plurals in \emph{*-ōmaz} and
+\emph{*-ōmiz} converge in the cascade. Both lose their last vowel
+and leave \emph{*-ōm}; the executable shortening and fronting give
+\emph{*-em}, not the usual Old English dative plural *-um*. This
+probe leaves open the respective contributions of phonology and
+paradigm restructuring to the plural ending. It does not weaken
+the independent contrast between the bimoric genitive and the dative
+singular [@Ringe2017, p. 312; @RingeTaylor2014, pp. 57–58, 115].
+
+The two labial stems each require a direct and a protected account. For *hīeġ* ‘hay’, A gives \emph{*hawj → hawi → hæwi}; its later umlaut and labial loss leave short /e/ plus syllabic /i/. Reading *heig* or *heg* as a variant of the resulting \emph{*hei} would require independent evidence for that pronunciation. The familiar long West Saxon nucleus plus /j/ comes from B2's geminated direct stem without transfer; protected stems reach the same nucleus in both orders. The English oblique *mid hig* (*Colloquy* 20.1) has no overt ending. Neither predicted \emph{*hīeġes} nor a case-secure protected plural has been verified. In Old High German Ringe and Taylor specifically identify *hewi* as inherited in the direct singular and *houwi* as levelled from the obliques. This supports the possibility of English transfer under A without identifying its donor or establishing its direction from English attestations alone [@Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 173, 246; @HoggGrammar2011, §§2.76, 3.18].
+
+For *hīew* ‘appearance’, the early account produces hiatus after \emph{*w}-loss; fusion of short stressed and unstressed \emph{*i} gives the modelled \emph{*hī}, not *hīew*. B2 retains the conditioning of the doubled labial and gives *hīew* directly. In A the proposed donor is independently attested: *hwites hiewes* in the Cotton text of the *Pastoral Care*, against Hatton *hwites hiwes*, at Sweet 86–87. The witness establishes availability of the *hiew-* stem, not transfer or its date. The i-vocalism used in both models follows Ringe and Taylor’s discussion; earlier e-vocalism and a different derivational history are proposed elsewhere [@Sweet1871, pp. 86–87, 133; @Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 250, 257–261; @Orel2003, pp. 171–172; @Kroonen2013, p. 224].
+
+*Searu* ‘device’ gives a less equivocal example of transfer. Loss of the direct ending made \emph{*w} syllabic, so that the direct stem lacked the consonantal \emph{*rw} before which the oblique broke. Attested *searwes* supplies the vowel of *searu*, without supplying its ending. Ringe and Taylor contrast *glīġ* ‘glee’ and *glīowes* ‘of glee’, but the independently located forms include genitive *gliwes* (*Maxims I* 172), dative *glige/gligge* (*Pastoral Care* 183.25), and nominative *gleo* (*Beowulf* 2105). These show competing stem shapes, not a securely paired and subsequently levelled paradigm. The two comparisons establish different amounts of evidence for stem transfer; neither is an instance of nonlabial gemination [@Campbell1959, pp. 230–232, §§579–582; @HoggGrammar1992, §5.32(4); @HoggFulk2011, pp. 22–26; @RingeTaylor2014, p. 53; @Sweet1871, p. 183].
+
+Two shared lexical selections follow from this evidence, not from the scores. The feminine nominative \emph{*xágjō} derives the existing normalized *heġġ* ‘hedge’ directly in both orders. The attested masculine genitive *heges* ‘of a hedge’ and dative *hege* ‘to a hedge’ still require a separate account; extension of the masculine singleton nominative is possible, not demonstrated. The accusative \emph{*rástǭ} gives *ræste* ‘rest’ directly in both orders and matches the case in the *Blickling Homilies*. This does not decide whether the fronted stem of nominative *ræst* ‘rest’ spread from the oblique. Nor does oral loss require final \emph{*z} to precede the earlier raising of final long \emph{*ō*}: the two dependencies must be distinguished [@Ringe2017, pp. 225, 312; @RingeTaylor2014, §§2.1.1, 3.1.1–2].
+
+Both model catalogues select dative *nette* ‘to a net’ and *bedde* ‘to a bed’, genitive *hīewes* ‘of hue’ (Cotton *hiewes*) and *cynnes* ‘of stock’, feminine nominative *heġġ* ‘hedge’, and accusative *ræste* ‘rest’. The inherited direct forms remain separate diagnostics; hay alone retains the direct comparison among these light neuter ja-stems without a verified protected selection. Both models preserve palatal conditioning wherever they independently create a doubled labial. Ringe and Taylor explicitly leave open the phonemic analysis of the still-palatalizing semivowel in ‘hue’; preserving a symbol during computation is not evidence that an independent \emph{*j} segment survived. Campbell and Hogg distinguish the outcomes with a surviving palatal after low-vowel sequences and a surviving labial after high-vowel sequences. Fulk disputes the consonantal-\emph{*w} starting point in cases such as ‘strew’; the attested Anglian palatal does not independently resolve its early structure or date English nasal loss [@Campbell1959, p. 46, §120.2; @HoggGrammar1992, §§3.18–3.19; @RingeTaylor2014, pp. 246–250; @Fulk2018, pp. 71–72, §4.10].
+
+The Continental ‘bed’ forms favour early nasal loss where their singleton is inherited. They are consistent with common early loss, but cannot distinguish it from a Continental innovation; a secondary origin for the singleton would remove their force as evidence for early loss. The English neuter direct forms are more economically derived under split loss if they are inherited. The masculine geminate accusative is a prediction of that chronology, not independent evidence for it. The sources establish neither a securely inherited singleton-plus-vowel direct English neuter nor the proposed direction of neuter stem replacement. A geographical distinction remains possible but cannot simply be inferred from the mismatch between the Continental and English records. CAPR therefore keeps both accounts explicit: neither the compatibility cascade nor the scores on the shared selections settle the historical question.
+
+## Final short nasal low-vowel apocope
+
+### Early low-vowel loss and its nasal fragment
+
+The nasal deletion represented here belongs with
+[SC041 PWGmcFinalBareALoss](#rule-PWGmcFinalBareALoss), not with a
+separately established heavy-syllable Old English apocope. Ringe and
+Taylor treat oral and nasal short-final low-vowel loss together as a
+West Germanic development. Their comparative evidence includes *horn*
+'horn' and the vocalization of glides stranded by vowel loss. Fulk
+explicitly distinguishes this weight-independent loss from later,
+quantitatively conditioned high-vowel loss
+[@RingeTaylor2014, pp. 44--47, §§3.1.2--3.1.3;
+@Fulk2018, pp. 79--81, 91--92, §§5.2, 5.6].
+
+Campbell's discussion of protected endings and Hogg's account of earlier
+final-consonant and vowel losses provide the surrounding history
+[@Campbell1959, pp. 137--140, §331;
+@HoggGrammar2011, pp. 62--64, §§3.27--3.32].
+Campbell's separate discussion of nasal loss before fricatives does not
+date this apocope or secondary vowel nasalization
+[@Campbell1959, p. 166, §403].
+The later back-mutation discussion concerns a different interaction
+[@Campbell1959, pp. 85--86, §§205--206;
+@RingeTaylor2014, pp. 319--327, §6.9.4].
+
+### \CAPRRuleHeading{SC047. Final short nasal low-vowel apocope}{OEHeavySyllableNasalApocope} {#rule-OEHeavySyllableNasalApocope}
+
+```foma
+define OEHeavySyllableNasalApocope Ctx([
+    {*ą} -> 0 || OEAnyConsonant _ .#.
+]);
+```
+
+The retained identifier contains an obsolete heavy-syllable description.
+The operation has no weight restriction: both the light stem of *þæc*
+'roof' and the heavy stem of *horn* undergo loss. Its consonant class
+also includes the glides. That does not reconstruct their entire history:
+Ringe and Taylor derive \emph{*sarwą > *saru} and
+\emph{*rīkiją > *rīkī}, continued by *searu* 'device' and *rīce*
+'kingdom'. Their *mettas* 'foods' beside *mete* 'food' and OHG
+*beti* 'bed' support low-vowel loss and glide vocalization before
+j-gemination; the familiar geminate citation forms often reflect
+extension from other paradigm cells
+[@RingeTaylor2014, pp. 46--47].
+
+The long final vowel in \emph{*rīkī} matters: the source derives it
+from \emph{ij}, not from a single stranded \emph{j}. Staged
+nuclearization recovers this form and subsequently *rīċe*, while a
+surviving medial j still conditions gemination. It does not complete
+every derivation. Early \emph{*sarwą > *saru} loses the consonantal
+environment for breaking; the present restoration then gives
+\emph{*saru}, not *searu*. An oral-ending parallel likewise recovers
+\emph{*gelu} but not the complete history of *ġeolu* 'yellow'.
+The isolated direct branches are incomplete, but the history of *searu*
+is not unexplained: *searwes* 'of a device' preserves the environment for breaking,
+and Campbell, Hogg, and Hogg and Fulk explicitly extend its diphthong
+into the direct cases. This is positive evidence for analogy, not a
+repair inferred merely from a failed output. Ball and Stiles likewise
+derive the broken root of *ġeolu* from w-bearing forms; the direct
+\emph{*gelu} branch instead has a different regular continuation.
+The model has no paradigm-transfer operation
+[@Campbell1959, pp. 230--232, §§579--582;
+@HoggGrammar2011, p. 92, §5.32(4);
+@HoggFulk2011, pp. 22--26, §§2.27--2.33;
+@BallStiles1983, pp. 15--18, §4].
+
+The chronology itself has a published alternative. Hogg and Fulk
+prefer oral nominative loss before gemination but nasal accusative
+loss afterwards; their alternative, following Campbell and Dal,
+loses both early and extends geminates from other cells. Boutkan also
+prefers gemination before low apocope. These accounts must be compared
+as histories of paradigms, not chosen by the fit of citation forms
+[@HoggFulk2011, pp. 20--21, §2.23;
+@Boutkan1995, pp. 209--213, 435--436].
+
+The shared fragment deletes short final nasal \emph{*ą} after
+a consonant without testing syllable weight. Both models put oral loss
+before gemination; A applies nasal loss there too, whereas B2 retains
+the nasal ending through gemination. In archived displacement
+experiments, moving the nasal fragment alone
+removes triggers visible to u-lowering and exposes final consonants
+at a different point. These dependencies constrain implementation
+rather than date the historical changes. The secondary final
+n of *dōn* 'do' must likewise be exposed only after
+[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) has ceased to operate.
+
+Prior lowering is independently compatible with early loss:
+Ringe and Taylor contrast the lowering environments of a-stems and
+root nouns, and explicitly accommodate lowering before low-vowel
+apocope. Fulk's lowering discussion is §4.3; his preceding §4.2
+concerns closed-syllable shortening, not this ordering
+[@RingeTaylor2014, pp. 27--29, 44--47, §§2.3.1(i), 3.1.2--3.1.3;
+@Fulk2018, pp. 55--57, §§4.2--4.3, especially p. 57 n. 1].
+Moving [SC017 PNWGmcULowering](#rule-PNWGmcULowering) before the
+experimental early loss preserves all forty lowering applications and
+recovers the twelve changed root-vowel outputs. Three other endpoint
+differences remain: *dēor* 'deer' loses z instead of rhotacizing it,
+*dor* 'door' acquires length when final r is exposed too soon, and
+straw loses its endingless-diphthong input. Loss after ordinary final-z
+deletion still gives predicted \emph{*dōr}; that is a separate
+lengthening dependency, not a failure to restore lowering.
+Moving unchanged [SC112 PNWGmcMonosyllabicFinalRLengthening](#rule-PNWGmcMonosyllabicFinalRLengthening)
+before the experimental loss restores short *dor*, preserving exactly
+the two original lengthening applications. This is an executable
+prerequisite of that candidate, not an independent historical date.
+A thirteenth lost lowering, in *ġeoc* 'yoke', is hidden at the endpoint
+by the later palatal-glide treatment. Endpoint agreement alone therefore
+does not establish an unchanged derivation.
+
+The old lower-bound test depended on the superseded straw proxy:
+moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
+gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
+The adopted regular endingless branch now reaches reconstructed
+\emph{*strēa} through
+[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw), before this apocope.
+The attested target retains analogically restored \emph{w} and explicitly
+mismatches the regular output. That older failure does not independently
+place nasal apocope after a universal singleton long-diphthong law
+[@Campbell1959, pp. 46--47, 232--233;
+@RingeTaylor2014, pp. 172--173, 387].
+
+For the retained final-n implementation,
+[SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) must see
+the n exposed by loss. Inverting the two operations gives predicted
+\emph{*bacen} for *bacan* 'bake' and \emph{*binden} for *bindan* 'bind'.
+This demonstrates a feeding relation between the two representations;
+the same reversal recorded from both directions is not two independent
+historical dates.
+
+The direct-case *r* of *dēor* 'deer' is likewise not independently established
+by the late executable derivation. Under the early-loss account it
+comes from inflected cells with internal z. The supplied dictionary
+dative resolves to Northumbrian *deare* 'animal' (dative singular), not
+a diplomatic West Saxon *dēore* 'animal' token; West Saxon *deora*
+'animals', the genitive plural in
+Ohthere's account, provides a secure independent oblique. Its
+reconstruction \emph{*deuzôⁿ} regularly retains internal z, whereas
+the direct cell exposes it to northern final-z loss. The genitive
+plural is now the shared scored selection: CAPR represents
+\emph{*déuzôⁿ} as \emph{*déuzô}, derives *dēora* 'of deer', and retains *dēor*
+as the headword. The direct singular remains an unscored diagnostic
+[@KembleHardwick1858, p. 19, capitulum LXXIX;
+@Bosworth1859, p. 20, lines 25--27;
+@RingeTaylor2014, pp. 86--87, 174; @Fulk2018, pp. 148--149, §7.8].
+
+In the compatibility reference, the original apocope position is
+retained. The archived relocation beside oral loss was
+endpoint-equivalent; the early package improved the stranded-glide
+intermediates but changed direct hay, net and hue. In the active
+comparison, A loses the nasal ending before gemination and B2
+retains it through gemination. Both select the same protected
+cells for net, hue, bed and kin. Hay retains the direct comparison:
+B2 gives *hīeġ* 'hay', while A yields short /e/ plus unstressed /i/, not a
+spelling of the long nucleus plus /j/. The
+same-site endingless-aw companion to
+[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) separately restores
+regular reconstructed \emph{*strēa}; it does not derive attested
+*strēaw* 'straw'. That companion experiment does not establish a
+relative historical date for apocope.
+
+## West Germanic j-gemination
+
+### Historical discussion
+
+Fulk treats West Germanic consonant gemination before `*j` after a short vowel as a regular development and illustrates it with forms such as OE *settan* 'set' and *lecgan* 'lay' [@Fulk2018, p. 127, §6.15].
+
+The change applies specifically after a short vowel before \emph{*j}, not to geminate consonants generally.
+
+### SC010. West Germanic j-gemination (`PWGmcJGemination`) {#rule-PWGmcJGemination}
+
+```foma
+define PWGmcJGemination Ctx([
+    [
+    {*p} -> {*p} {*p} || EnglishStarShortVowel _ {*j},
+    {*b} -> {*b} {*b} || EnglishStarShortVowel _ {*j},
+    {*t} -> {*t} {*t} || EnglishStarShortVowel _ {*j},
+    {*d} -> {*d} {*d} || EnglishStarShortVowel _ {*j},
+    {*k} -> {*k} {*k} || EnglishStarShortVowel _ {*j},
+    {*g} -> {*g} {*g} || EnglishStarShortVowel _ {*j},
+    {*f} -> {*f} {*f} || EnglishStarShortVowel _ {*j},
+    {*s} -> {*s} {*s} || EnglishStarShortVowel _ {*j},
+    {*m} -> {*m} {*m} || EnglishStarShortVowel _ {*j},
+    {*n} -> {*n} {*n} || EnglishStarShortVowel _ {*j},
+    {*l} -> {*l} {*l} || EnglishStarShortVowel _ {*j},
+    {*ŋ} -> {*ŋ} {*ŋ} || EnglishStarShortVowel _ {*j},
+    {*x} -> {*x} {*x} || EnglishStarShortVowel _ {*j},
+    # *w is an ordinary member of the same law. Campbell §407 p. 167:
+    # "every consonant except r being affected after short syllables...
+    # The forms in which w is doubled are dealt with in §120.2."
+    # Ringe & Taylor p. 53: "it appears that that cluster too underwent
+    # gemination in PWGmc." The geminate this creates is the input that
+    # SC029 later resolves. Fulk §4.10 n. 1 dissents; see
+    # audits/sc010-w-gemination-and-hay-depth-adjudication.md.
+    {*w} -> {*w} {*w} || EnglishStarShortVowel _ {*j}
+]
+]);
+```
+
+OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
+
+The chronology is phonologically transparent: the consonant must geminate before \emph{*j} ceases to be consonantal. The witness establishes no earlier boundary.
+
+The same distinction matters with the labials. In both active models the selected genitive \emph{*xíwjas} gives *hīewes* 'of hue'; the ending protects the glide and the stem has inherited \emph{*i}, not \emph{*e}. In the direct singular of hay, B2 retains the short nasal ending through gemination and gives *hīeġ* 'hay', whereas A loses the ending, vocalizes the glide and does not geminate. This contrast depends on the order of nasal apocope, not on a change to the consonants eligible for gemination [@Campbell1959, p. 46, §120.2; @RingeTaylor2014, pp. 53, 246, 250].
+
+## Syllabic j after final-vowel loss
+
+### Historical discussion
+
+Ringe and Taylor state directly that after final unstressed `*a` and `*ą` were lost, postconsonantal `*j` became syllabic `*i`, with outcomes behind OE *here* 'army' and *rice* 'kingdom' [@RingeTaylor2014, p. 46].
+
+The sources establish the development, although the lexical evidence supplies
+little independent support for its position. Its scope is postconsonantal j,
+not high-vowel vocalization generally.
+
+### SC011. Syllabic \emph{*j} after final-vowel loss (`PWGmcSyllabicJ`) {#rule-PWGmcSyllabicJ}
+
+```foma
+define PWGmcSyllabicJ Ctx([
+    [
+    {*j} {*a} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.,
+    {*j} {*ą} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.
+]
+]);
+```
+
+The compatibility cascade uses this fused ending-loss and vocalization fragment after [SC010 PWGmcJGemination](#rule-PWGmcJGemination). Moving it before gemination yields [*nete*]{.pred} from PGmc [nátją]{.recon} ‘net’; a later displacement changes no endpoint in the compatibility test. Both active orders still compose the fragment, but it does not change any selected form or registered paradigm probe. Those derivations instead use separate apocope and vocalization stages: A gives direct [*nete*]{.pred}, B2 direct *nett*. The compatibility displacement is not independent evidence for dating either separate change.
+
+Comparative evidence establishes postconsonantal \emph{*j} to syllabic \emph{*i} after final unstressed \emph{*a} or \emph{*ą} loss, with *here* 'army' and *rice* 'kingdom' as outcomes. Both historical models allow oral loss to strand a glide before gemination; only A does so with the short nasal ending. A protected vowel, as in the shared dative of 'net', instead keeps the glide consonantal through gemination in both models.
+
+## Simplification of the cluster \emph{*xs} before a consonant
+
+### Historical discussion
+
+The change treated here is narrow. When \emph{*x} stood before \emph{*s} and
+that \emph{*s} was itself followed by a further consonant, the \emph{*x} was
+lost and the cluster was reduced. Campbell states the rule in exactly these
+terms, that when a consonant follows, \emph{*xs} becomes *s*, and he illustrates
+it with *wæstm* ‘growth’ and *wæsma* ‘growth’ beside *weaxan* ‘to grow’, and with
+Northumbrian *sesta* ‘sixth’ beside West Saxon *siexta*
+[@Campbell1959, p. 170, §417]. Brunner gives the same statement and adds that
+the following consonant may be *j* as well as a true obstruent, citing
+*nēosian* ‘to visit’, *þīsl* ‘pole’, *wæsma* and *wæstm*
+[@SieversBrunner1965, p. 184, §221.2]. Bülbring formulates it as a pre-English
+change and is careful to say that it held as a rule, with exceptions
+[@Bulbring1902, p. 215, §527].
+
+The cluster that the change requires is a specific one, and two neighbouring
+clusters show that the restriction is real. Where \emph{*xs} stood with no
+consonant after it, the \emph{*x} was not lost at all. It survived long enough
+to cause breaking and then hardened to the sound written *x*, that is [ks], as
+in *fox* ‘fox’, *siex* ‘six’, *weaxan*, *oxa* ‘ox’ and *fleax* ‘flax’
+[@Campbell1959, p. 170, §416]. Where \emph{*x} stood before a single consonant
+it was likewise kept. Campbell observes that once \emph{*xs} had become [ks],
+the only group in which \emph{*x} still stood before a voiceless consonant in
+earliest Old English was \emph{*xt}, and that this group remained, as in
+*feohtan* ‘to fight’, *miht* ‘might’, *niht* ‘night’ and *sōhte* ‘sought’
+[@Campbell1959, p. 186, §464]. The contrast is attested outside English as
+well. Old High German and Old Saxon *lastar* ‘reproach’ comes from
+\emph{*laxstra-} with the \emph{*x} lost before \emph{*st}, while Old English
+*leahtor* comes from \emph{*laxtra-} with the \emph{*x} kept before \emph{*t}
+[@Campbell1959, p. 170, §417].
+
+The change is not Proto-Germanic. Gothic keeps the \emph{*h} of this cluster in
+*bi-niuhsjan* ‘to spy out’ and *saihsta* ‘sixth’, so the loss must be later than
+the separation of Gothic [@RingeTaylor2014, pp. 157--158]. Campbell reports the
+loss from the whole West Germanic area and from North Germanic as well, citing
+Old Norse *ísl* ‘axle’ and *nýsa* ‘to investigate’, Old Saxon *weslon* ‘to exchange’, *wastum*
+‘growth’ and *niustan*, and Old High German *niusen* ‘to try’
+[@Campbell1959, p. 170, §417]. Ringe and Taylor set out the same comparative
+material and reach a more guarded conclusion. They derive Proto-Germanic
+\emph{*niuhsijaną} through Proto-West Germanic \emph{*niusjan} to Old English
+*nēosan* ‘to seek out, to visit’, and \emph{*sehstō} to Northumbrian *sesta*, and they take the Old
+Saxon agreement in *wastum*, *thisla* and *niusian* to show a shared northern
+West Germanic change. Against that they weigh the competition between *þixl* ‘pole’
+and *þīsl* ‘pole’ in early Mercian, the survival of \emph{*x} in *eaxl* ‘shoulder’ from
+\emph{*ahslu}, and the retention in Old High German *sehsto* and *dihsala*.
+Their conclusion is that the \emph{*h} was lost, possibly variably and possibly
+only in some dialects, when two or more consonants followed, and that the loss
+may have been in part a parallel development in the diverging Northwest Germanic
+dialects [@RingeTaylor2014, pp. 157--158]. The existence of the change is
+therefore secure while its exact date and extent are not, and the rating given
+here reflects that division.
+
+Two chronological anchors are available. Ringe and Taylor place the loss after
+the Proto-West Germanic syncope of \emph{*-CijV-}, since it is that syncope
+which brings the \emph{*s} and the \emph{*j} of \emph{*niuhsjan} together
+[@RingeTaylor2014, p. 157]. They place it before breaking, observing that the
+undiphthongized vowels of *wæstm* ‘growth’ and *þīsl* ‘pole’ can be accounted for only by
+supposing that these \emph{*h} were lost before breaking took place
+[@RingeTaylor2014, p. 158]. The rule is stated between those two points.
+
+One witness in this collection undergoes the change. Proto-Germanic
+\emph{*funxstiz} ‘fist’ reaches the rule as \emph{*fū́xstiz}, the long vowel
+having been produced by the Proto-Germanic loss of a nasal before \emph{*x}
+described in [SC103 PGmcNasalLossBeforeX](#rule-PGmcNasalLossBeforeX). The
+cluster \emph{*xst} is then reduced to \emph{*st}, and the word continues to Old
+English *fȳst* ‘fist’. The comparative set for this particular word is West
+Germanic throughout, with Old Frisian *fēst* ‘fist’, Old Saxon and Old High German
+*fūst* ‘fist’, Dutch *vuist* and German *Faust*
+[@Kroonen2013, p. 160; @Orel2003, p. 157]. Neither Gothic nor Old Norse
+preserves a reflex of it, so the word bears on the domain of the change rather
+than on its date.
+
+The word *thought* is the control. Proto-Germanic \emph{*θánxtē} also passes
+through [SC103 PGmcNasalLossBeforeX](#rule-PGmcNasalLossBeforeX), which leaves
+\emph{*θą̄xtē}, but the \emph{*x} there stands before a single \emph{*t} and not
+before \emph{*s}, so the present rule does not touch it and Old English has
+*þōhte* ‘thought’ with its *h* intact. The pair *fist* and *thought* reproduces
+within this collection the same contrast that *lastar* and *leahtor* show across
+the West Germanic languages.
+
+The relation between the two rules should not be overstated. The earlier rule
+does supply the cluster that this one simplifies, but the order of the two is
+established by their stages and not by any word in this collection. If the
+present rule were stated first, *fist* would still reach *fȳst* ‘fist’, because
+removing the \emph{*x} from \emph{*funxstiz} leaves a nasal before *s*, and that
+nasal is removed with compensatory lengthening by the North Sea Germanic
+nasal-spirant law. The outcome is overdetermined, and the chronology rests on
+Gothic *bi-niuhsjan* ‘to spy out’ and *saihsta* instead.
+
+### \CAPRRuleHeading{SC028. Simplification of \emph{*xs} before a consonant}{PNWGmcPreconsonantalXLoss} {#rule-PNWGmcPreconsonantalXLoss}
+
+```foma
+define PNWGmcPreconsonantalXLoss Ctx([
+    [
+    {*x} -> 0 || _ {*s} EnglishStarConsonant
+]
+]);
+```
+
+The \emph{*s} in the structural description carries the whole weight of the
+rule. Without it the rule would delete \emph{*x} before any two consonants, and
+it would then wrongly remove the first element of a geminate \emph{*xx} before
+\emph{*j}, where Old English in fact has *hliehhan* ‘to laugh’ with the geminate
+written *hh* [@Campbell1959, p. 186, §464]. The rule fires on *fist* and on no
+other word in this collection, and it leaves *fox*, *six*, *wax*, *flax* and
+*ox* untouched, as it must, along with *thought*, *fight*, *night*, *light*,
+*might*, *knight*, *fright* and *wight*.
+
+The implementation name retains an older description of the rule and will be
+brought into line in a separate pass.
+
+## \emph{lþ}-voicing
+
+### Historical discussion
+
+Ringe and Taylor treat word-internal \emph{*lþ} > \emph{*ld} as a regular sound change in northern West Germanic and illustrate it with forms such as *fealdan* 'fold', *beald* 'bold', *wuldor* 'glory', and *gylden* 'golden' [@RingeTaylor2014, pp. 170--171]. Campbell gives a similar West-Germanic-facing formulation with examples such as *fealdan*, *wuldor*, *beald*, *gold* 'gold', and *feld* 'field' [@Campbell1959, p. 169, §414].
+
+The comparative evidence supports \emph{lþ > ld} most clearly in northern West
+Germanic, not as an unqualified pan-PWGmc development.
+
+### SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing}
+
+```foma
+define EAFLThVoicing Ctx([
+    [
+    {*θ} -> {*d} || {*l} _
+]
+]);
+```
+
+The `field`, `fold`, `gold`, and `wold` families preserve \emph{*lþ} to \emph{*ld}, but none dates the change against a neighboring rule. Every output remains unchanged when the voicing is moved in either direction.
+
+Comparative reconstruction therefore establishes northern West Germanic \emph{lþ > ld}, but the witness forms fix no date. Neither a pan-PWGmc attribution nor an exact local placement follows from the evidence presented here.
+
+## Dental hardening
+
+### Historical discussion
+
+Ringe and Taylor state directly that in PWGmc voiced dental fricative `*ð` became stop `*d` in all positions [@RingeTaylor2014, p. 43].
+
+The change is systemic across early West Germanic and extends beyond any one
+lexical family.
+
+### SC013. Dental hardening (`PWGmcDentalHardening`) {#rule-PWGmcDentalHardening}
+
+```foma
+define PWGmcDentalHardening Ctx([
+    [
+    {*ð} -> {*d}
+]
+]);
+```
+
+Dental hardening has systemic scope: voiced fricative \emph{*ð} became stop \emph{*d} throughout early West Germanic. Moving [SC013 PWGmcDentalHardening](#rule-PWGmcDentalHardening) earlier or later changes no output.
+
+Comparative evidence establishes the sound law; the present lexicon leaves its exact position approximate.
+
+## Endingless \emph{aw}: the regular straw branch
+
+### Historical discussion
+
+The inherited nominative/accusative \emph{*stráwą} loses its final
+ending and vocalizes resulting final \emph{w}, giving \emph{*strau}.
+Ordinary English diphthong development then produces reconstructed
+\emph{*strēa}. Attested *strēaw* 'straw' instead combines that long
+diphthong with \emph{w} restored from inflected forms; the long nucleus
+also spreads into those forms. The regular free simplex and short
+obliques are explicitly unattested. The compound *strēaberige*
+'strawberry' preserves the endingless branch, but is not substituted
+for an attested free noun
+[@Campbell1959, pp. 46--47, 232--233;
+@SieversBrunner1965, pp. 49, 110, 204--205;
+@RingeTaylor2014, pp. 172--173, 387].
+
+The model keeps attested *strēaw* 'straw' as its comparison and produces
+regular reconstructed \emph{*strēa}: this is an explicit mismatch.
+The fragment below combines final-vowel loss and ensuing vocalization.
+Its narrow matcher does not make general final-vowel loss
+\emph{w}-conditioned.
+
+### SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW}
+
+```foma
+define FW PWGmcEndinglessAw .o. [
+    {*a} {*w} -> {*au} || _ .#.,
+    {*á} {*w} -> {*áu} || _ .#.
+];
+```
+
+### SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
+
+```foma
+define PWGmcEndinglessAw [
+    {*a} {*w} {*ą} -> {*au} || _ .#. ,
+    {*á} {*w} {*ą} -> {*áu} || _ .#.
+];
+```
+
+The ordinary \emph{au} product feeds
+[SC030 OEAuBrightening](#rule-OEAuBrightening) and
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not the retained
+show proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
+The early holding site is compatible with the source's West Germanic
+history, not evidence for strict relative order against unrelated
+dental hardening [@RingeTaylor2014, pp. 172--173].
+
+Both active models compose this fragment in `FW`, followed by
+final \emph{aw > au} for forms whose ending has already been lost.
+That sequence preserves reconstructed \emph{*strēa}, with no change to
+the selected target *strēaw* 'straw'. Matched suffixed, long-vowel and
+consonant-plus-w controls do not undergo that added operation.
+The old matcher is therefore an executable dependency, not an
+independent argument that historical apocope must follow this
+fragment. The regular-versus-analogical distinction remains the
+source's distinction
+[@RingeTaylor2014, pp. 172--173, 387].
+
+## Consonant-conditioned lowering of stressed short i
+
+### \CAPRRuleHeading{SC015. Consonant-conditioned lowering of stressed short \emph{*i}}{PNWGmcILowering} {#rule-PNWGmcILowering}
+
+#### A disputed Germanic correspondence
+
+Old English [nest]{.lex lang=oe} 'nest' and [wer]{.lex lang=oe} 'man'
+have long occupied a disproportionate place in the history of Germanic
+vowels. Their mid vowels appear to continue earlier short \emph{*i},
+yet many words with apparently comparable endings retain a high vowel.
+The question is not whether lowering occurred somewhere, but which
+conditions explain its distribution, and whether the relevant
+developments belonged to a common ancestor or separate daughter
+histories. Campbell identifies only these nouns and isolated
+[spec]{.lex lang=oe} 'bacon', beside [spic]{.lex lang=oe} 'bacon', as clear
+English evidence for the traditional formulation
+[@Campbell1959, pp. 43--44].
+
+The account adopted here lowers stressed short \emph{*i} immediately
+before inherited \emph{*r}, tautosyllabic \emph{*z}, or \emph{*st}.
+It follows Hill's consonant-conditioned proposal, not a general
+assimilation to the following vowel. This is a working reconstruction
+with unequal evidential support for its components: the rhotic
+environment is strongest; the sibilant environments are more difficult.
+Its value lies in relating positive correspondences to independently
+important negative evidence, not in making every inherited formation
+unproblematic [@Hill2017, pp. 153--158].
+
+#### The vowel-conditioned tradition
+
+Streitberg states a common-Germanic lowering before a following
+\emph{*a} or \emph{*ā}, blocked by intervening \emph{*j} or a nasal
+followed by another consonant. The latter qualification matters:
+a single nasal is not automatically a blocker. His presentation
+already acknowledges extensive analogical disturbance. Hirt likewise
+connects lowering with a following low or mid vowel, but qualifies
+its geographical unity and admits unknown conditions. Neither author
+offers an uncontested exceptionless distribution
+[@Streitberg1896, pp. 56--57; @Hirt1931, pp. 45--46].
+
+Luick is more guarded for English: lowering appears in only some
+formations and seems dependent on additional conditions not yet
+recovered. Campbell preserves the short statement while separating
+the much more regular lowering of \emph{*u} in
+[SC017 PNWGmcULowering](#rule-PNWGmcULowering).
+The apparent parallel between the two vowels is historically
+important, but parallel notation does not establish identical
+conditions or chronology. Fulk retains a serious role for
+vowel-conditioned lowering and subsequent levelling, particularly
+the elimination of lowered vowels from paradigms
+[@Luick1914, pp. 108--109; @Campbell1959, pp. 43--44;
+@Fulk2018, pp. 56--59].
+
+There was consequently no single traditional consensus subsequently
+overturned by one discovery. Lloyd's survey distinguishes authors
+who accepted a common change, those who restricted it to dialectal
+prehistories, and those who merely registered the forms or denied
+the law. That history cautions against treating every reconstructed
+\emph{*e} as an endorsement of the same vowel-harmony mechanism.
+The inference from a correspondence to a particular conditioner
+must be argued independently [@Lloyd1966, pp. 738--739].
+
+#### Why the following vowel is insufficient
+
+Class I strong-verb participles supply a major difficulty. Short
+\emph{*i} survives before a non-high participial vowel where the
+parallel class II formation commonly shows lowered \emph{*u}.
+The contrast cannot be removed simply by noting that participles
+belong to paradigms: a proposed restoration must identify the
+source of the restored vowel and explain its distribution.
+Lloyd challenges precisely those morphological premises, rather
+than denying that analogy exists
+[@Lloyd1966, pp. 739--740; @Hill2017, pp. 150--152].
+
+The uninflected adverbs are harder still. OHG [hina]{.lex lang=ohg}
+'hence', [hinana]{.lex lang=ohg} 'from here', and
+[nidana]{.lex lang=ohg} 'from below' retain high vowels before
+non-high continuations without an ordinary case paradigm from
+which \emph{*i} could be restored. Fish vocabulary supplies another
+independent class: PGmc \emph{*fiskaz} 'fish' and
+\emph{*wiskō} 'wisp' preserve \emph{*i} before \emph{*sk}.
+Changing their inflection after the event does not itself explain
+the inherited root vocalism
+[@Lloyd1966, pp. 741--742; @Hill2017, pp. 152, 154--155].
+
+#### Hock's defence of lowering
+
+Hock's detailed reply must nevertheless be distinguished from a mere
+assumption of analogy. He accepts an inherited contrast between
+\emph{*e} and \emph{*i} before \emph{*u} in Norse and English, and in
+certain monosyllables, while still defending lowering before low vowels.
+Complete phonemic merger and conditioned lowering are therefore different
+claims: rejecting the former does not refute the latter. His later
+raising before \emph{*u} is geographically restricted to the continental
+languages, not projected indiscriminately into their common ancestor
+[@Hock1973, pp. 328--329, 345--346].
+
+For class I participles, Hock identifies the *i*-timbre of the present,
+rather than simply the preterite plural, as the restoring model; he also
+appeals to differentiation from other strong classes. Hill directly
+challenges this account on quantity: the proposed present model has long
+\emph{*ī}, whereas the participles require short \emph{*i}. Selective
+restoration of timbre without quantity needs its own historical
+justification. Cercignani and Fulk nevertheless continue to allow
+present-stem influence, so the dispute is not settled by citing agreement
+on phonemic distinctness
+[@Hock1973, pp. 340--341; @Hill2017, pp. 151--152;
+@Cercignani1980, p. 130; @Fulk2018, pp. 58--59].
+
+Hock also confronts the adverbs, proposing different formative histories
+and subsequent levelling, and adducing OE [*heonan*]{.iv lang=oe sort=heonan role=comparison_form} 'hence' and [*neoðan*]{.iv lang=oe sort=neothan role=comparison_form}
+'from below' alongside the high-vowel forms. Those are comparative
+hypotheses, not evidence that every relevant suffix or restoration has
+been established. In particular, Ringe and Taylor note that Old English
+*eo* for expected *io* can result from a much later merger; Hill likewise
+distinguishes later Norse developments. The surface vowels alone cannot
+date a shared ancestral lowering
+[@Hock1973, p. 342; @RingeTaylor2014, p. 35, n. 17;
+@Hill2017, p. 152, n. 24].
+
+For 'fish', Hock proposes an original i-stem transferred to the a-stems
+only after lowered vowels had become phonemic. That is a specific
+alternative history, but the stem transfer and its date require
+independent support; Cercignani explicitly questions this explanation.
+Hock's final appeal to nominative/vocative syncretism likewise supplies
+a proposed mechanism for nominal doublets, not an independently fixed
+chronology. His own defence and the later objections are part of the
+case for evaluating particular histories rather than treating analogy
+as either universally available or universally excluded
+[@Hock1973, pp. 343--345, p. 349, n. 29;
+@Cercignani1979, pp. 77--78; @Cercignani1980, p. 131].
+
+Cercignani's defence of distinct \emph{*i} and \emph{*e} phonemes
+addresses a related but different proposition: phonemic opposition
+does not exclude a conditioned lowering. His criticism concerns
+the extension of one distribution and date across Germanic.
+In particular, the Norse restriction after preceding \emph{*k/g}
+cannot simply be transferred to West Germanic. Ringe and Taylor
+also separate the southern West Germanic lowering before labial
+and velar obstruents from the widely shared nest and man
+correspondences. An independent continental development therefore
+cannot be assumed to establish a general ancestral rule
+[@Cercignani1979, pp. 75--76, 82; @Cercignani1980, pp. 129--131;
+@RingeTaylor2014, pp. 33--36].
+
+#### Hill's consonantal environments
+
+Hill redirects attention to the immediately following consonant.
+Before tautosyllabic \emph{*z}, the principal comparisons include
+PGmc \emph{*iz} 'he', \emph{*hiz} 'this here', and
+\emph{*mizdōn} 'reward'. The last belongs with OE
+[meord]{.lex lang=oe} 'reward' and [mēd]{.lex lang=oe}
+'reward', whose consonants and quantities subsequently diverge.
+Their mid vowels need not have been induced by a later low vowel:
+the monosyllabic pronouns are especially significant because
+they remove that presumed determinant
+[@Hill2017, p. 153].
+
+Before \emph{*st}, \emph{*nistan} 'nest' supplies the central
+example. Its \emph{*e} is compatible with both accounts when a
+non-high ending is reconstructed, so it does not by itself choose
+the conditioner. The contrast with retained \emph{*sk} is more
+informative than nest alone. The comparative formation also
+supports an earlier high vowel: Kroonen relates the noun to the
+downward particle and the zero grade of 'sit'. Nevertheless,
+one exceptionally clear noun is a thin foundation for the full
+productivity of an \emph{*st} law
+[@Kroonen2013, p. 391; @Hill2017, pp. 153--155].
+
+Before \emph{*r}, early \emph{*wiraz} 'man' is compared with
+OE *wer*, ON [verr]{.lex lang=on} 'man', and Gothic *wair*
+'man'. Lloyd himself allows a special rhotic influence despite
+rejecting general a-umlaut. Howell's account of Gothic breaking
+adds phonetic plausibility: rhotics, especially coda rhotics,
+commonly lower neighbouring vowels. But recurrence of a natural
+phonetic process is not proof of a single inherited event.
+Gothic could have lowered independently, and its breaking can
+obscure an older distinction between high and mid inputs
+[@Lloyd1966, p. 744, n. 9; @Hill2017, p. 156;
+@Howell2024, pp. 81--82, 90--91].
+
+Gothic consequently has a double evidential role. Its
+distribution can illuminate the phonetic environment
+of lowering, while its own breaking makes some
+comparisons historically ambiguous. A Gothic mid-vowel
+reflex before a rhotic is compatible with an earlier
+lowered vowel, but it is also compatible with an
+inherited high vowel affected by Gothic breaking.
+The correspondence cannot choose between those
+histories without additional chronological evidence.
+Hill's proposal gains its force from combining the
+Gothic facts with West Germanic quantity and
+consonantal correspondences, not from treating
+Gothic spelling as a transparent record of one
+ancestral vowel. Conversely, the possibility of a
+Gothic innovation does not compel an independent
+innovation in every other daughter. A common
+development remains an explanatory hypothesis
+where its conditions and relative chronology
+can be defended. The inherited rhotic, the
+later rhotacized sibilant and the short versus
+long vowel must therefore be compared separately,
+rather than counted as interchangeable instances
+of the same environment
+[@Hill2017, pp. 149, 156--158; @Howell2024, pp. 81--82].
+
+Hill further proposes that later i-mutation conceals some earlier
+lowering. His lowered Northwest Germanic \emph{*nẹstijana}
+'to nest' and \emph{*lẹstiz} 'skill' can return to high vowels
+before a following high-front trigger. Here the later raising
+has a specific phonological cause; it is not an unspecified
+repair assigned separately to every exception. The same account
+must nevertheless establish that the trigger existed in the
+relevant historical formation. Identical final high vowels
+alone cannot demonstrate the two-stage history
+[@Hill2017, p. 153].
+
+#### Lowering and the length of 'here'
+
+The most consequential chronological proposal concerns
+OE [hēr]{.lex lang=oe} 'here'. Hill begins with early
+\emph{*hir}, parallel to the deictic adverbs 'where' and 'there',
+and argues for the sequence
+\emph{*hir} > \emph{*her} > \emph{*hēr}.
+His closer mid-vowel notation distinguishes the lowered result
+from an automatic identification with inherited \emph{*ē₁}.
+If monosyllabic lengthening had occurred first, an additional
+lowering of long \emph{*ī} would be needed, without the same
+independent support
+[@Hill2017, pp. 148--149, 156--158].
+
+On Hill's interpretation, lowering before \emph{*r} must
+therefore precede the lengthening. His broader argument treats
+West Germanic monosyllabic lengthening and aspects of Gothic
+breaking as potentially partly Proto-Germanic, making an early
+shared chronology a serious hypothesis. The conclusion is
+conditional, however: the source of the long vowel, the
+reconstruction of the short precursor and the identity of the
+lengthening must all be accepted. Ringe and Taylor discuss
+alternative ablaut and later-development interpretations.
+The modern correspondence does not uniquely force Hill's
+sequence [@Hill2017, pp. 149, 156--158;
+@RingeTaylor2014, pp. 36--37].
+
+Nor does the argument date every consonantal component.
+Even if \emph{*hir > her} is established before lengthening,
+neither \emph{*z} nor \emph{*st} participates in that derivation.
+Their absolute dates require their own evidence. Likewise
+inherited \emph{*r} is distinct from \emph{*r} subsequently
+created by rhotacism: a later surface rhotic cannot simply
+be projected backwards as the conditioner of an earlier law
+[@Hill2017, pp. 153--158; @Crist2002, pp. 3--6].
+
+#### Twine: a genuine difficulty for the sibilant condition
+
+OE [twīn]{.lex lang=oe} 'twine' and High German *zwirn-*
+present the sharpest difficulty. Orel reconstructs masculine
+\emph{*twiznaz}; Kluge--Seebold gives \emph{*twizna-}
+and distinguishes the early verbal and nominal attestations.
+The modern long vowel is not evidence for inherited long
+\emph{*ī}. A short-vowel formation containing \emph{*zn}
+is supported independently of the lowering hypothesis
+[@Orel2003, p. 414; @KlugeSeebold2011, p. 1021].
+
+Two familiar histories preserve its timbre:
+\emph{*twizna- > twirna-} by rhotacism, and
+\emph{*twizna- > twīna-} through loss and compensatory
+lengthening. De Vaan explicitly connects those treatments
+with assimilation as another outcome of \emph{*zn};
+Campbell groups *twīn* 'twine' with lengthening after sibilant loss.
+If early lowering instead produces \emph{*twezna-},
+neither rhotacism nor loss restores the high vowel:
+\emph{*twerna-} and \emph{*twēna-} remain different
+predictions. The conflict is not merely orthographical
+[@Campbell1959, p. 166, §404; @deVaan2016, unpaginated,
+paragraphs “Verwante vormen” and “Zowel”].
+
+Kilday offers a specific alternative: the English word may
+be borrowed, with a linen-related semantic history and
+possible verbal borrowing before nominal back-formation.
+That proposal is worth considering because it has an
+argument independent of the present rule. It is not thereby
+proved. Moreover, removing English from the inherited
+evidence would not explain away the High German high vowel.
+Crist's lowering-before-loss-before-rhotacism chronology
+makes the incompatibility particularly clear when applied
+to the same inherited \emph{*izn} sequence
+[@Kilday2024, pp. 1, 4--5; @Crist2002, pp. 3--6].
+
+Twine must therefore remain counterevidence, not be assigned
+a convenient exceptional exclusion. A syllable-sensitive
+account might distinguish some sequences, but the proposed
+syllabification would need independent historical support.
+The fact that a consonant follows \emph{*z} is not itself
+proof that this sibilant had precisely the tautosyllabic
+status required by Hill's phonetic generalization
+[@Hill2017, p. 153; @Orel2003, p. 414].
+
+#### Numeral adverbs: conditional rather than discharged
+
+OHG [zwiro]{.lex lang=ohg} 'twice',
+[zwiror]{.lex lang=ohg} 'twice', and
+[driror]{.lex lang=ohg} 'thrice' raise a related question.
+Their prehistory is less secure than that of twine.
+Kroonen gives \emph{*twis} and alternatives
+\emph{*twiswar ~ twizwar}; Orel also preserves different
+sibilant formations. Fulk starts from \emph{*twis-wōz}.
+These cannot be reduced to one certain bare
+\emph{*twiz} simply because a later form contains a rhotic
+[@Hirt1931, p. 116; @Kroonen2013, p. 530;
+@Orel2003, p. 414; @Fulk2018, p. 275].
+
+The etymological discussion of *driror* explains final
+\emph{-or} through comparative-adverbial remodelling and
+considers a \emph{*wa}-formation. That explains neither
+the root vowel nor automatically the first rhotic;
+its own \emph{*þrizwa-/twizwa-} retains a potentially
+relevant sibilant. A history with \emph{*sw}, one with
+intervocalic \emph{*z}, and one with coda \emph{*z}
+before \emph{*w} test different conditions. These adverbs
+are thus unresolved conditional controls, not three
+independent refutations and not three exceptions already
+disposed of by analogy
+[@LloydLuhrSpringer1998, col. 784, s.v. driror;
+@Noreen1923, p. 309; @Campbell1959, p. 287].
+
+#### The Norse participle and the disputed leather word
+
+The participle of ON [bíða]{.lex lang=on} 'await' is
+[beðinn]{.lex lang=on} 'awaited', also cited as
+[beðenn]{.lex lang=on} 'awaited', not an attested
+\emph{*biðinn} 'awaited'.
+Noreen considers a lowered ending and influence from
+the participle of 'bid'; Seebold allows regular lowering
+but prefers the latter connection. Fulk treats the
+lowering interpretation seriously and denies that the
+analogy has been demonstrated. This isolated low-vowel
+participle is therefore evidence the consonantal account
+must confront, but it does not establish a general
+inherited vowel-conditioned law for all class I
+participles [@Noreen1923, pp. 326, 332;
+@Seebold1970, pp. 94--95; @Fulk2018, pp. 58--59, 286].
+
+OHG [irh]{.lex lang=ohg} 'chamois leather' potentially
+contradicts lowering before \emph{*r}. Hill favours an
+existing loanword interpretation; Kroonen reconstructs
+\emph{*irha-} 'he-goat' within a wider comparative
+family. The alternatives concern lexical ancestry, not
+merely the operation of a vowel law. If the relevant
+formation is inherited, its high vowel needs an
+explanation. Borrowing cannot be declared certain
+solely because it would remove a counterexample
+[@Hill2017, p. 156, n. 30; @Kroonen2013, p. 270].
+
+#### Learn and the limits of paradigm reconstruction
+
+OE [leornian]{.lex lang=oe} 'learn' alternates with
+[liornian]{.lex lang=oe} 'learn'; OHG [lernēn]{.lex lang=ohg}
+'learn' likewise stands beside [lirnēn]{.lex lang=ohg} 'learn'.
+The comparative base is \emph{*lizn-}, but a single
+uncontroversial inherited paradigm has not been recovered.
+Jasanoff reconstructs a class III history and explicitly
+considers a lost third-singular \emph{*lizniþ} as a
+possible source of high-vowel forms. Hill instead
+emphasizes earlier lowering followed by mutation in
+appropriately extended stems. Both arguments depend
+on morphology not recoverable from the infinitive
+alone [@Kroonen2013, p. 340; @Orel2003, p. 247;
+@Jasanoff1973, pp. 865, 868; @Hill2017, p. 153, n. 25].
+
+The inherited high vowel and the later *io* spelling
+must be distinguished. Breaking can represent the
+continuation of a high vowel, but that high vowel
+could itself have resulted from mutation after an
+earlier lowering. Conversely, the existence of
+*leorn-* does not establish every reconstructed
+mutation trigger or levelling direction.
+Traditional dialect descriptions illuminate the
+distribution, not a simple opposition between
+conservative Northumbrian and innovative West Saxon:
+early West Saxon also has *liorn-*.
+Later weak-class remodelling further complicates
+the inherited cells [@Campbell1959, pp. 48, 59, 125;
+@Jasanoff1973, pp. 865, 868; @TarsiLaker2026, pp. 42--43].
+
+CAPR selects *leornian*, imperative
+[leorna]{.lex lang=oe} 'learn!', and third-singular
+[leornaþ]{.lex lang=oe} 'learns'. These have independent
+textual support: Ælfric's Treatise supplies an
+infinitive after *scealt*, Deuteronomy has the singular
+command, and Bede has *leornað* 'learns' with a singular
+'whoever' subject. The dental spelling in the last
+is normalized without changing its vowel or cell.
+These are selections among attested forms, not three
+independent etymologies or proof that every *liorn-*
+history has been explained
+[@Crawford1922, pp. 71, 351; @Miller1891, p. 380].
+
+#### Adoption and its chronological limits
+
+The evidential asymmetry is itself informative. A law whose
+only argument were the absence of exceptions in a small
+English sample would have little comparative force.
+Here the positive correspondences belong to several
+different formations: pronominal stems, a verbal family,
+a reward noun and the inherited nest word. Their
+consonantal overlap is more specific than the mere
+presence of a non-high vowel somewhere to the right.
+Conversely, the class I participles and the uninflected
+adverbs test the old following-vowel condition without
+automatically entering any of the proposed consonantal
+environments. The same examples thus have different
+diagnostic value under the two hypotheses
+[@Lloyd1966, pp. 739--745; @Hill2017, pp. 153--156].
+
+Later raising must be argued with corresponding precision.
+A visible high-front trigger can make a low intermediate
+compatible with a later high reflex; it does not prove
+that lowering happened. Once the trigger has been lost
+or transferred across a paradigm, morphological evidence
+must establish its former presence. That is why a
+mutation-masked derivative can be a useful compatibility
+control while the proposed learn paradigm remains
+uncertain. Neither should be treated as an unlimited
+mechanism for restoring the high vowel of every
+counterexample. The distinction preserves testable
+content in the consonantal hypothesis rather than
+immunizing it against comparison
+[@Hill2017, p. 153; @Jasanoff1973, pp. 865, 868].
+
+The unified rule is adopted because it relates important
+positive and negative correspondences without requiring
+general vowel-conditioned lowering and unspecified
+restoration in each resisting class. Its strongest
+historical foundation remains the rhotic component.
+The reward and pronoun families support the sibilant
+component, but twine remains a real difficulty;
+the productivity of the *st* component is less securely
+demonstrated beyond nest. Explanatory economy is not
+permission to erase those differences
+[@Hill2017, pp. 153--158; @Lloyd1966, pp. 739--745].
+
+```foma
+define PNWGmcILowering Ctx([
+    {*i} -> {*e} ||
+        .#. EnglishStarConsonant* _
+        [{*z} [EnglishStarConsonant | .#.]
+         | {*s} {*t}
+         | {*r}],
+    {*í} -> {*é} ||
+        .#. EnglishStarConsonant* _
+        [{*z} [EnglishStarConsonant | .#.]
+         | {*s} {*t}
+         | {*r}]
+]);
+```
+
+The definition affects the first short-vowel nucleus,
+with acute and unmarked forms treated in parallel;
+it does not lower long \emph{*ī}. Its following
+consonants, not the next vowel or the presence of an
+earlier velar, determine application. Preconsonantal
+or word-final \emph{*z} is an explicit approximation
+to tautosyllabicity. It must not be mistaken for
+independent evidence about every \emph{*zn} sequence.
+The Northwest Germanic placement is a qualified
+working reconstruction; the possible earlier date
+of the rhotic component remains separate.
+
+The selected reward dative \emph{*mízdai} is not the
+nominative \emph{*mizdōn}; their shared root is the
+relevant lowering witness. In *nest*, the inherited
+formation and *st* are central. Selected thistle
+lowers before *st* and later returns to a high vowel
+through mutation, illustrating a concealed intermediate
+without proving all proposed concealed histories.
+Masculine PGmc \emph{*weþruz} 'wether' already has
+\emph{*e} and therefore supplies no *i*-lowering
+evidence [@Hill2017, p. 153; @Kroonen2013, pp. 370, 391, 584;
+@Orel2003, pp. 459--460].
+
+Finally, *world* contains the inherited 'man' element:
+Ringe and Taylor's \emph{*weraldiz} already has
+\emph{*e}. An earlier-vowel compound representation
+cannot independently prove lowering before
+[SC036 OEInterStressRaising](#rule-OEInterStressRaising).
+The consonantal account has no following-vowel
+trigger for interstress raising to remove.
+The compound is compatible with the selected
+history, not a unique chronological discriminator.
+Neither it nor the conditional *hēr* 'here' argument
+establishes a total order for all three lowering
+environments [@RingeTaylor2014, p. 326;
+@Orel2003, p. 462; @Hill2017, pp. 156--158].
+
+## Stressed monosyllable \emph{*ō}-raising
+
+### Historical discussion
+
+Campbell treats the development of final accented \emph{ō} to \emph{ū} in stressed monosyllables directly, with the familiar outcomes behind *cū* ‘cow’, *hū* ‘how’, *tū* ‘two’, and *bū* ‘both’ [@Campbell1959, p. 47, §122].
+
+The change is historically secure, but the tested forms determine no close relative position for it.
+Its input is final \emph{*ō} in a stressed monosyllable.
+
+### \CAPRRuleHeading{SC018. Raising of final stressed monosyllabic \emph{*ō}}{PNWGmcStressedMonosyllableORaising} {#rule-PNWGmcStressedMonosyllableORaising}
+
+```foma
+define PNWGmcStressedMonosyllableORaising Ctx([
+    [
+    {*ō} -> {*ū} || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* _ .#.
+]
+]);
+```
+
+Campbell's *cū* 'cow', *hū* 'how', and *tū* 'two' establish final stressed monosyllabic \emph{*ō} > \emph{*ū}.
+
+Reversing [SC018 PNWGmcStressedMonosyllableORaising](#rule-PNWGmcStressedMonosyllableORaising) with neighboring changes leaves every output unchanged. The sound change is secure, but its exact position in the early history of long vowels rests on the handbooks.
+
 ## Early apocope in unstressed words
 
 ### Historical discussion
@@ -2534,58 +2851,6 @@ final-r reflex alone cannot establish English retention
 [@RingeTaylor2014, pp. 86--87, 174;
 @Stiles2013, pp. 15--16; @Fulk2018, pp. 129--130, §6.16;
 @Bosworth1859, p. 20, lines 25--27].
-
-## Monosyllabic lengthening before final \emph{r}
-
-The model admits Old English *þǣr* ‘there’ and *hwǣr* ‘where’ from
-source-supported short-*a* antecedents. Their quantity and the date of the
-lengthening remain qualified: the forms do not establish a Proto-Germanic
-date, and they do not determine the order of
-[SC015 PNWGmcILowering](#rule-PNWGmcILowering).
-
-### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening}
-
-```foma
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
-```
-
-The early working placement preserves inherited final \emph{r} before
-rhotacism, so secondary \emph{r} does not trigger the rule. The guard also
-excludes disyllabic forms. This is a general formalization of the two
-admitted witnesses, not a lexical exception list or a claim of strict
-relative chronology against
-[SC015 PNWGmcILowering](#rule-PNWGmcILowering) or
-[SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering).
-
-Hill's comparison of monosyllabic local with longer directional
-forms supplies a broader phonological argument than the two selected
-adverbs alone; the pan-Germanic extension additionally involves his
-Scandinavian levelling analysis. Ringe and Taylor allow deictic stress
-or reanalysis involving *hēr* 'here'. The long adverbs therefore
-motivate the working generalization without uniquely deciding its
-cause or date [@Hill2017, pp. 142--148;
-@RingeTaylor2014, p. 65; @Stiles2013, pp. 15--16].
-
-The short neuter *dor* 'door', compared with OS *dor* and OHG *tor*,
-is distinct from feminine *duru* 'door'; the selected direct cell
-must not be replaced by the latter paradigm
-[@Fulk2018, pp. 56--57, §4.3; @RingeTaylor2014, p. 385].
-In the controlled early-apocope experiment, placing this unchanged
-rule before [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
-makes it see still-suffixed \emph{*dorą}. No lengthening occurs,
-and subsequent loss gives short *dor*. The same two there/where
-applications survive, while z has not yet supplied secondary r.
-This establishes a viable executable prerequisite for that candidate,
-not a newly proved historical edge. The production order is unchanged.
 
 ## West Germanic rhotacism
 
@@ -4057,8 +4322,16 @@ gemination but does not resolve the different root histories
 [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) therefore remains
 a disclosed support proxy for the three selected show cells, not an
 established general singleton sound law or a newly dated West Saxon event.
+Both Old English models call the same relation through the stage label
+`SC047NarrowAw`; the label does not denote a second treatment.
 
-### SC034. Retained show long-diphthong proxy (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
+### SC034. Retained show long-diphthong stage (`SC047NarrowAw`) {#rule-SC047NarrowAw}
+
+```foma
+define SC047NarrowAw OEAwLongDiphthong;
+```
+
+### SC034. Shared show long-diphthong relation (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
 
 ```foma
 define OEAwLongDiphthong Ctx([
@@ -4356,36 +4629,6 @@ that inference. Bülbring's account places a two-step development around
 steps or a new ordering against ordinary back umlaut
 [@Barrack1975, pp. 63--65, rules 210, 212, 218, 220;
 @Bulbring1902, pp. 106--107, §264; @HoggGrammar2011, pp. 162--163, §5.112].
-
-## Final bare-\emph{a} loss
-
-### Historical discussion
-
-The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes the early loss of vowels which had already been absolutely final in Indo-European from the later loss of protected \emph{*a}; the latter includes the endings represented by nominative \emph{*stainaz} and accusative \emph{*stainam}. His subsequent reference to final loss introduces a separate discussion of prehistoric English medial syncope, not a new Old English date for the final loss [@Campbell1959, pp. 137--138, §331, especially §331.4 and n. 4; p. 143, §341].
-
-Ringe and Taylor reconstruct West Germanic loss of unstressed short oral \emph{*a} and nasal \emph{*ą}, word-finally or before final \emph{*z}. Fulk likewise distinguishes this loss from subsequent reductions and states that it was independent of the weight of the preceding syllable [@RingeTaylor2014, pp. 44--47, §3.1.2; @Fulk2018, p. 91, §5.6]. The conditioning is phonological and prosodic, not membership in a declension. Retention before final \emph{*s}, contrasted with loss in \emph{*-az}, is particularly important: a rule deleting a vowel before any final consonant would be too broad.
-
-Loss of \emph{*z} before apocope is the economical West Germanic analysis, not a logical consequence of an endingless descendant. Old Norse demonstrates the possibility of the opposite order. The West Germanic survival of vowels before \emph{*s} and \emph{*r} favors the \emph{*z}-first account, while the possible Matronae-name counterexamples have uncertain linguistic affiliation and different syllabic positions [@RingeTaylor2014, p. 46]. The Frienstedt comb inscription \emph{kaba} 'comb', interpreted as \emph{kamba} and dated approximately 250--300 CE, provides a more concrete local witness: on that interpretation, \emph{*z} has gone while \emph{*a} remains. Fulk expressly cautions against extending that date to completed \emph{*z}-loss throughout West Germanic [@Fulk2018, p. 25, n. 1]. Neither observation supplies an exact universal date for apocope; the runic and Latinized evidence remains qualified [@RingeTaylor2014, p. 45, n. 4].
-
-Loss of exposed unstressed short oral \emph{*a} could strand a glide, as in masculine nominative singulars of light ja-stems after final \emph{*z} loss. Both historical models place short oral loss before West Germanic j-gemination ([SC010 PWGmcJGemination](#rule-PWGmcJGemination)); they differ on short nasal loss. This historical distinction cannot be read off the compatibility cascade: its bare-vowel deletion fragment follows gemination and treats only the oral vowel [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
-
-### SC041. Loss of final bare \emph{*a} (`PWGmcFinalBareALoss`) {#rule-PWGmcFinalBareALoss}
-
-```foma
-define PWGmcFinalBareALoss Ctx([
-    {*a} -> 0 || _ .#.
-]);
-```
-
-This is a narrower proxy than the historical change. It deletes an unaccented, short, oral final \emph{*a}; it does not delete nasal \emph{*ą}, long \emph{*ā}, stressed \emph{*á}, or a vowel still protected by a consonant. Nasal endings have a separate executable treatment, including [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope); that division of labor does not establish an Old English date for their historical loss.
-
-The compatibility census contains seventy applications, all with selected inputs ending in \emph{*-az}. That agreement is a consequence of the inputs and preceding sound changes, not a grammatical condition on the rule. The inherited oblique used for *fyrhte* 'fright' is among them, so they are not simply seventy nominatives of one declension. The selected \emph{*stáinaz} gives *stān* 'stone'; an accusative discussed in the comparative literature is not silently substituted for this selected nominative. Nasal-final *horn* 'horn', the infinitive *bacan* 'bake', and consonant-protected *bannes* 'ban' do not undergo this particular operation.
-
-[SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion) exposes the final vowel in \emph{*bárdaz} and \emph{*kámbaz}, giving the immediately pre-loss forms \emph{*bárda} and \emph{*kámba}. The live rule removes their final vowel and eventually gives *beard* 'beard' and *camb* 'comb'. Moving it before the exposing loss instead gives [bearda]{.pred example-input="*bárdaz" example-stage=PGmc example-expected=beard} and [camba]{.pred example-input="*kámbaz" example-stage=PGmc example-expected=camb}. This is feeding across a broad computational interval, not evidence that the two historical changes were adjacent.
-
-The relationship to [SC046 OEARestoration](#rule-OEARestoration) is different. In the live order, apocope removes a potential back-vowel trigger before restoration can use it: loss therefore bleeds restoration. For *cræft* 'craft' and *dæġ* 'day', delaying loss leaves a trigger present and gives [craft]{.pred example-expected=cræft} and [dag]{.pred example-expected=dæġ}. This does not mean that restoration requires an environment created by apocope; it is the environment destroyed by apocope that matters. The source account of restoration independently requires a surviving back vowel after the relevant consonantal material [@RingeTaylor2014, pp. 189--190, §6.3.1].
-
-The selected fright derivation imposes another, explicitly computational requirement: loss exposes final \emph{*n} for [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss). That visibility dependency is not independent proof of adjacent historical dates. The later position in the compatibility reference is an implementation accommodation retained for replay. In A and B2 the operation runs before gemination, as described above. The compatibility census does not certify the earlier history of nasal endings, stranded glides, or every selected paradigm cell.
 
 ## Stem-final n-loss after long i
 
@@ -5043,168 +5286,6 @@ historical date of stress loss [@PurnellRaimySalmons2019, pp. e461--e463;
 Ringe and Taylor's unstressed-vowel argument from *hegtis* 'witch'
 remains relevant, with its explicitly qualified syncope history
 [@RingeTaylor2014, p. 192].
-
-## Final short nasal low-vowel apocope
-
-### Early low-vowel loss and its nasal fragment
-
-The nasal deletion represented here belongs with
-[SC041 PWGmcFinalBareALoss](#rule-PWGmcFinalBareALoss), not with a
-separately established heavy-syllable Old English apocope. Ringe and
-Taylor treat oral and nasal short-final low-vowel loss together as a
-West Germanic development. Their comparative evidence includes *horn*
-'horn' and the vocalization of glides stranded by vowel loss. Fulk
-explicitly distinguishes this weight-independent loss from later,
-quantitatively conditioned high-vowel loss
-[@RingeTaylor2014, pp. 44--47, §§3.1.2--3.1.3;
-@Fulk2018, pp. 79--81, 91--92, §§5.2, 5.6].
-
-Campbell's discussion of protected endings and Hogg's account of earlier
-final-consonant and vowel losses provide the surrounding history
-[@Campbell1959, pp. 137--140, §331;
-@HoggGrammar2011, pp. 62--64, §§3.27--3.32].
-Campbell's separate discussion of nasal loss before fricatives does not
-date this apocope or secondary vowel nasalization
-[@Campbell1959, p. 166, §403].
-The later back-mutation discussion concerns a different interaction
-[@Campbell1959, pp. 85--86, §§205--206;
-@RingeTaylor2014, pp. 319--327, §6.9.4].
-
-### \CAPRRuleHeading{SC047. Final short nasal low-vowel apocope}{OEHeavySyllableNasalApocope} {#rule-OEHeavySyllableNasalApocope}
-
-```foma
-define OEHeavySyllableNasalApocope Ctx([
-    {*ą} -> 0 || OEAnyConsonant _ .#.
-]);
-```
-
-The retained identifier contains an obsolete heavy-syllable description.
-The operation has no weight restriction: both the light stem of *þæc*
-'roof' and the heavy stem of *horn* undergo loss. Its consonant class
-also includes the glides. That does not reconstruct their entire history:
-Ringe and Taylor derive \emph{*sarwą > *saru} and
-\emph{*rīkiją > *rīkī}, continued by *searu* 'device' and *rīce*
-'kingdom'. Their *mettas* 'foods' beside *mete* 'food' and OHG
-*beti* 'bed' support low-vowel loss and glide vocalization before
-j-gemination; the familiar geminate citation forms often reflect
-extension from other paradigm cells
-[@RingeTaylor2014, pp. 46--47].
-
-The long final vowel in \emph{*rīkī} matters: the source derives it
-from \emph{ij}, not from a single stranded \emph{j}. Staged
-nuclearization recovers this form and subsequently *rīċe*, while a
-surviving medial j still conditions gemination. It does not complete
-every derivation. Early \emph{*sarwą > *saru} loses the consonantal
-environment for breaking; the present restoration then gives
-\emph{*saru}, not *searu*. An oral-ending parallel likewise recovers
-\emph{*gelu} but not the complete history of *ġeolu* 'yellow'.
-The isolated direct branches are incomplete, but the history of *searu*
-is not unexplained: *searwes* 'of a device' preserves the environment for breaking,
-and Campbell, Hogg, and Hogg and Fulk explicitly extend its diphthong
-into the direct cases. This is positive evidence for analogy, not a
-repair inferred merely from a failed output. Ball and Stiles likewise
-derive the broken root of *ġeolu* from w-bearing forms; the direct
-\emph{*gelu} branch instead has a different regular continuation.
-The model has no paradigm-transfer operation
-[@Campbell1959, pp. 230--232, §§579--582;
-@HoggGrammar2011, p. 92, §5.32(4);
-@HoggFulk2011, pp. 22--26, §§2.27--2.33;
-@BallStiles1983, pp. 15--18, §4].
-
-The chronology itself has a published alternative. Hogg and Fulk
-prefer oral nominative loss before gemination but nasal accusative
-loss afterwards; their alternative, following Campbell and Dal,
-loses both early and extends geminates from other cells. Boutkan also
-prefers gemination before low apocope. These accounts must be compared
-as histories of paradigms, not chosen by the fit of citation forms
-[@HoggFulk2011, pp. 20--21, §2.23;
-@Boutkan1995, pp. 209--213, 435--436].
-
-The compatibility fragment deletes short final nasal \emph{*ą} after
-a consonant without testing syllable weight. It follows gemination,
-as does the oral fragment, and therefore does not implement the
-published split chronology. The two historical models put oral loss
-before gemination; A moves nasal loss there too, whereas B2 retains
-the nasal ending through gemination. Moving the nasal fragment alone
-removes triggers visible to u-lowering and exposes final consonants
-at a different point. These dependencies constrain implementation
-rather than date the historical changes. The secondary final
-n of *dōn* 'do' must likewise be exposed only after
-[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) has ceased to operate.
-
-Prior lowering is independently compatible with early loss:
-Ringe and Taylor contrast the lowering environments of a-stems and
-root nouns, and explicitly accommodate lowering before low-vowel
-apocope. Fulk's lowering discussion is §4.3; his preceding §4.2
-concerns closed-syllable shortening, not this ordering
-[@RingeTaylor2014, pp. 27--29, 44--47, §§2.3.1(i), 3.1.2--3.1.3;
-@Fulk2018, pp. 55--57, §§4.2--4.3, especially p. 57 n. 1].
-Moving [SC017 PNWGmcULowering](#rule-PNWGmcULowering) before the
-experimental early loss preserves all forty lowering applications and
-recovers the twelve changed root-vowel outputs. Three other endpoint
-differences remain: *dēor* 'deer' loses z instead of rhotacizing it,
-*dor* 'door' acquires length when final r is exposed too soon, and
-straw loses its endingless-diphthong input. Loss after ordinary final-z
-deletion still gives predicted \emph{*dōr}; that is a separate
-lengthening dependency, not a failure to restore lowering.
-Moving unchanged [SC112 PNWGmcMonosyllabicFinalRLengthening](#rule-PNWGmcMonosyllabicFinalRLengthening)
-before the experimental loss restores short *dor*, preserving exactly
-the two original lengthening applications. This is an executable
-prerequisite of that candidate, not an independent historical date.
-A thirteenth lost lowering, in *ġeoc* 'yoke', is hidden at the endpoint
-by the later palatal-glide treatment. Endpoint agreement alone therefore
-does not establish an unchanged derivation.
-
-The old lower-bound test depended on the superseded straw proxy:
-moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
-gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
-The adopted regular endingless branch now reaches reconstructed
-\emph{*strēa} through
-[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw), before this apocope.
-The attested target retains analogically restored \emph{w} and explicitly
-mismatches the regular output. That older failure does not independently
-place nasal apocope after a universal singleton long-diphthong law
-[@Campbell1959, pp. 46--47, 232--233;
-@RingeTaylor2014, pp. 172--173, 387].
-
-For the retained final-n implementation,
-[SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) must see
-the n exposed by loss. Inverting the two operations gives predicted
-\emph{*bacen} for *bacan* 'bake' and \emph{*binden} for *bindan* 'bind'.
-This demonstrates a feeding relation between the two representations;
-the same reversal recorded from both directions is not two independent
-historical dates.
-
-The direct-case *r* of *dēor* 'deer' is likewise not independently established
-by the late executable derivation. Under the early-loss account it
-comes from inflected cells with internal z. The supplied dictionary
-dative resolves to Northumbrian *deare* 'animal' (dative singular), not
-a diplomatic West Saxon *dēore* 'animal' token; West Saxon *deora*
-'animals', the genitive plural in
-Ohthere's account, provides a secure independent oblique. Its
-reconstruction \emph{*deuzôⁿ} regularly retains internal z, whereas
-the direct cell exposes it to northern final-z loss. The genitive
-plural is now the shared scored selection: CAPR represents
-\emph{*déuzôⁿ} as \emph{*déuzô}, derives *dēora* 'of deer', and retains *dēor*
-as the headword. The direct singular remains an unscored diagnostic
-[@KembleHardwick1858, p. 19, capitulum LXXIX;
-@Bosworth1859, p. 20, lines 25--27;
-@RingeTaylor2014, pp. 86--87, 174; @Fulk2018, pp. 148--149, §7.8].
-
-In the compatibility reference, the original apocope position is
-retained. The archived relocation beside oral loss was
-endpoint-equivalent; the early package improved the stranded-glide
-intermediates but changed direct hay, net and hue. In the active
-comparison, A loses the nasal ending before gemination and B2
-retains it through gemination. Both select the same protected
-cells for net, hue, bed and kin. Hay retains the direct comparison:
-B2 gives *hīeġ* 'hay', while A yields short /e/ plus unstressed /i/, not a
-spelling of the long nucleus plus /j/. The
-same-site endingless-aw companion to
-[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) separately restores
-regular reconstructed \emph{*strēa}; it does not derive attested
-*strēaw* 'straw'. That companion experiment does not establish a
-relative historical date for apocope.
 
 ## Coda nasalization and the final-n proxy
 

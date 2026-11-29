@@ -137,7 +137,7 @@ ARCHIVE_PATHS = tuple(
         "order_tests/chronology_cards/chronology_card_index.tsv",
         "order_tests/chronology_cards/chronology_graph_nodes.tsv",
         "audits/sc001-sc020-chronology-audit.tsv",
-    ))
+    )) + (sc047_models.CURRENT_CAPTURE.with_name("sc047-pre-retirement.json.gz"),)
 
 
 class GraphError(RuntimeError):
@@ -241,16 +241,16 @@ def _render_lexeme_publication() -> dict:
 
 
 def _render_known_problems() -> dict:
-    import cascade_baseline
-    baseline = cascade_baseline.read_baseline(
-        BASELINE_DIR / "cascade_baseline_outputs.tsv",
-        BASELINE_DIR / "cascade_baseline_summary.json",
-    )
-    mismatches = oe_known_problems_report.baseline_mismatches(baseline["records"])
     ledger = oe_known_problems_report.load_ledger(
         REPO_ROOT / "Germanic/data/oe_known_problems.tsv")
+    sections = []
+    for model, rows in sc047_comparison.active_rows(sc047_comparison.load_capture()).items():
+        records = [dict(row, outputs="|".join(row["outputs"]),
+                        match=str(int(row["counterpart"] in row["outputs"]))) for row in rows]
+        mismatches = oe_known_problems_report.baseline_mismatches(records)
+        sections.append(f"MODEL {model}\n\n" + oe_known_problems_report.render_report(mismatches, ledger))
     return {FULL_TRACE.with_name("oe_known_problems_report.txt"):
-            oe_known_problems_report.render_report(mismatches, ledger)}
+            "\n".join(sections)}
 
 
 def _pgmc_lexical_integration_outputs() -> list:
@@ -268,7 +268,7 @@ def _lexical_outputs() -> list:
 
 
 def _lexical_input_hashes() -> dict:
-    inputs = [layout().corpus_tsv, SANDBOX_FST, FULL_TRACE,
+    inputs = [layout().corpus_tsv, SANDBOX_FST, FULL_TRACE, sc047_models.CURRENT_CAPTURE,
               REPO_ROOT / "Germanic/data/entry_stage_metadata.tsv",
               REPO_ROOT / "Germanic/data/entry_context_metadata.tsv",
               REPO_ROOT / "backend/oe_input_context.py",
@@ -277,6 +277,7 @@ def _lexical_input_hashes() -> dict:
               ASSEMBLY / "build_class_manifests.py",
               ASSEMBLY / "lexical_editorial_order.tsv",
               ASSEMBLY / "build_full_lexical_volume.py",
+              TOOLS / "sc047_comparison.py",
               TOOLS / "oe_derivation_class_trace_report.py",
               TOOLS / "oe_full_trace_report.py", TOOLS / "compact_trace_report.py",
               TOOLS / "artifact_graph.py"] + sorted(
@@ -523,7 +524,7 @@ def _active_models_verify() -> list:
             data = json.load(stream)
         sc047_models.verify_capture_inputs(data)
         if (set(data["models"]) != set(sc047_models.MODELS)
-                or "compatibility_active_corpus" not in data
+                or data.get("version") != sc047_models.VERSION
                 or any(tuple(probe["input"] for probe in record["queries"]) != MODEL_CONTROLS
                        for record in data["models"].values())):
             return ["current model capture is missing an application arm or control"]
@@ -534,7 +535,7 @@ def _active_models_verify() -> list:
                     or receipt["runner_sha256"] != data["runner_sha256"]
                     or receipt["bin_sha256"] != sc047_models.sha(binary)):
                 return [f"stale application binary for Model {model}"]
-        for name in ("old_english.bin", "english.bin", "german.bin", "dutch.bin"):
+        for name in ("english.bin", "german.bin", "dutch.bin"):
             if not (directory / name).is_file():
                 return [f"missing shared application binary: {name}"]
     except (OSError, EOFError, ValueError, KeyError) as exc:
@@ -677,6 +678,10 @@ def nodes(*, mode: str = "full") -> tuple:
                  "container oe_full_trace_report.py --all over fresh bins",
                  _trace_verify, _trace_build,
                  lambda: [FULL_TRACE]),
+        _runtime("active_models",
+                 "shared FST and corpus through the selectable-model compiler",
+                 _active_models_verify, _active_models_build,
+                 lambda: [sc047_models.CURRENT_CAPTURE]),
         _projection("registry_views",
                     "registry SOURCE TSVs via generate_registry_views",
                     generate_registry_views.build_all),
@@ -684,9 +689,6 @@ def nodes(*, mode: str = "full") -> tuple:
                     "committed full trace + registry via rule_coverage_census",
                     _render_census,
                     outputs=lambda: [rule_coverage_census.OUTPUT]),
-        _projection("known_problems",
-                    "adopted cascade baseline + known-problems ledger",
-                    _render_known_problems),
         _projection("reader_book",
                     "reader SOURCE files + reader_manifest.tsv via "
                     "build_reader_book",
@@ -712,13 +714,14 @@ def nodes(*, mode: str = "full") -> tuple:
                             "oe_derivation_class_trace_report.with_lexeme_reports" + suffix)
                           for suffix in (".md", ".audit.md", ".publish.md",
                                          ".publish.missing_reports.md")]]),
-        _runtime("active_models",
-                 "shared FST and corpus through the selectable-model compiler",
-                 _active_models_verify, _active_models_build,
-                 lambda: [sc047_models.CURRENT_CAPTURE]),
+        _projection("known_problems",
+                    "verified A/B2 capture + known-problems ledger",
+                    _render_known_problems,
+                    outputs=lambda: [FULL_TRACE.with_name("oe_known_problems_report.txt")]),
         _projection("active_model_comparison",
                     "verified current capture, executable sequence and reader registry",
-                    sc047_comparison.render),
+                    sc047_comparison.render,
+                    outputs=lambda: list(sc047_comparison.OUTPUTS)),
         _projection("book_draft",
                     "assembly sources via build_capr_book_draft",
                     _render_book_draft,

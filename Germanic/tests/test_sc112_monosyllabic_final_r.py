@@ -74,10 +74,10 @@ class Sc112Tests(unittest.TestCase):
             GERMANIC / "docs/sound_changes/cascade_baseline/cascade_order_manifest.tsv"
         )
         positions = {row["foma_identifier"]: int(row["position"]) for row in manifest}
-        self.assertEqual(
-            positions["PNWGmcMonosyllabicFinalRLengthening"] + 1,
-            positions["EAFRhotacism"],
-        )
+        lengthening = positions["PNWGmcMonosyllabicFinalRLengthening"]
+        self.assertEqual(positions["PNWGmcULowering"] + 1, lengthening)
+        self.assertEqual(lengthening + 1, positions["PNWGmcFinalLongORaising"])
+        self.assertLess(lengthening, positions["EAFRhotacism"])
         census_lines = [
             line for line in (
                 GERMANIC / "docs/sound_changes/cascade_baseline/rule_coverage_census.tsv"
@@ -120,7 +120,8 @@ class Sc112Tests(unittest.TestCase):
         self.assertEqual(outputs["xwár"], ["hwǣr"])
         self.assertEqual(
             {row_id: outputs[row["fst_input"]][0] for row_id, row in self.current.items()},
-            {row_id: row["outputs"] for row_id, row in self.current.items()},
+            {row_id: "hei" if row_id == "2061" else row["outputs"]
+             for row_id, row in self.current.items()},
         )
         controls = run_in_runner(
             "flookup -i old_english.bin",
@@ -136,7 +137,7 @@ class Sc112Tests(unittest.TestCase):
             if line.strip()
             for source, output in [line.split("\t", 1)]
         }
-        self.assertEqual(control_outputs, {"θárą": "þær", "bázą": "bær", "dúrą": "dor"})
+        self.assertEqual(control_outputs, {"θárą": "þær", "bázą": "bā", "dúrą": "dor"})
 
     def test_original_population_preserves_approved_identity_context_and_outputs(self):
         fields = ("concept", "proto", "proto_norm", "fst_input", "word_stress",

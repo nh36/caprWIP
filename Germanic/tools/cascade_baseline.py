@@ -599,20 +599,26 @@ def write_outputs(baseline: dict[str, object], out_dir: Path) -> None:
 
 
 def main() -> int:
+    from capr_runtime import layout
+    runtime = layout()
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tsv", type=Path, default=Path("data/germanic-aligned-final.tsv"),
-                        help="Aligned dataset TSV (default: %(default)s, resolved in CWD)")
-    parser.add_argument("--bin", type=Path, default=Path("old_english.bin"),
-                        help="Compiled OE transducer bin (default: %(default)s)")
-    parser.add_argument("--out-dir", type=Path,
-                        default=Path("docs/sound_changes/cascade_baseline"),
-                        help="Directory for baseline artifacts (default: %(default)s)")
+    parser.add_argument("--tsv", type=Path, default=runtime.corpus_tsv)
+    network = parser.add_mutually_exclusive_group()
+    network.add_argument("--model", choices=("A", "B2"), default="A")
+    network.add_argument("--bin", type=Path, help="Explicit experimental binary")
+    parser.add_argument("--out-dir", type=Path, help="Scratch directory for diagnostic artifacts")
     parser.add_argument("--print-summary", action="store_true",
                         help="Print the summary JSON to stdout without writing files")
     args = parser.parse_args()
 
+    protected = (runtime.docs_dir / "sound_changes/cascade_baseline").resolve()
+    if args.out_dir and args.out_dir.resolve().is_relative_to(protected):
+        parser.error("protected baselines can change only through approved adjudication adoption")
+    if args.bin is None:
+        from germanic_models import model_bin_path
+        args.bin = model_bin_path(args.model)
     baseline = build_baseline(args.tsv, args.bin)
-    if args.print_summary:
+    if args.print_summary or args.out_dir is None:
         print(json.dumps(baseline["summary"], indent=2, ensure_ascii=False))
     else:
         write_outputs(baseline, args.out_dir)

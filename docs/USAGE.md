@@ -26,10 +26,10 @@ Choose **A (Ringe–Taylor)** or **B2 (Dahl–Hogg–Fulk)** in the Old English
 model menu, then load the board. A is the interface default. The selector
 also controls internal refishing; edited FST text takes precedence when
 **Use new FST?** is enabled. **Compare A and B2** compares the installed
-networks without compiling editor text. **Compatibility (historical)**
-selects the previous cascade explicitly. See the
-[adoption report](../Germanic/docs/models/sc047/adoption.md) for API,
-publication and benchmark commands.
+networks without compiling editor text. The former compatibility cascade
+is [reproducible from its archive](../Germanic/docs/models/sc047/compatibility-archive.md),
+not selectable. See the [model guide](../Germanic/docs/models/sc047/README.md)
+for build and publication commands.
 
 Reload `germanic-aligned-final.tsv` after adopting the glide/apocope update.
 Previously saved boards lack the new `inputContext` metadata and explicitly

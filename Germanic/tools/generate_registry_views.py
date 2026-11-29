@@ -69,7 +69,6 @@ DECLARED_INPUTS = (SC_REGISTRY, INVENTORY_NOTES, EDGE_REGISTRY,
                    READER_CHAPTERS)
 
 ANNOTATIONS = REGISTRY_DIR / "sc_inventory_annotations.tsv"  # now GENERATED
-BASELINE_OUTPUTS = SC_DIR / "cascade_baseline/cascade_baseline_outputs.tsv"
 
 RULE_SOURCE_PATH = executable_facts.FST_REL
 # literature_status is the inventory vocabulary for the registry's
@@ -282,10 +281,11 @@ def load_harness_witnesses():
 
 
 def load_corpus_concepts():
-    """The selected corpus, from the cascade baseline outputs."""
-    if not BASELINE_OUTPUTS.is_file():
+    """The shared selected population, independent of any model's outputs."""
+    corpus = oe_pipeline.layout().corpus_tsv
+    if not corpus.is_file():
         return None
-    return {r["concept"] for r in read_tsv(BASELINE_OUTPUTS)}
+    return {r["concept"] for r in oe_pipeline.load_rows(corpus)}
 
 
 # Order-valued columns that once lived in sc_registry.tsv. Executable order is

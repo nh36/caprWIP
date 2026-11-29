@@ -1,7 +1,8 @@
 # Population reconciliation (GENERATED)
 
 Authority: live corpus/sidecars, validated audit, exact approved legacy migrations,
-report manifest and class assembly manifest. Regenerate only with
+verified A/B2 capture and lexical manifests. `documented_outputs` gives Model A;
+`B2_outputs` gives B2. Regenerate only with
 `python3 Germanic/tools/adjudicate.py --refresh`.
 
 | Measure | Count |

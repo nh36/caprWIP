@@ -166,7 +166,7 @@ with tempfile.TemporaryDirectory(prefix="capr_clay_fringe_") as temporary:
             rt.bin_dir, named(stop).snapshot_bin, pipeline.evaluation_input(toe)))
         for key, stop in clay_stops.items()}
     raw_clay = pipeline.run_stage(
-        rt.bin_dir, named("EnglishProtoInput").snapshot_bin,
+        rt.bin_dir, named("SC047ProtoInput").snapshot_bin,
         pipeline.normalize_proto("θánxōn"))
     current = build_baseline(rt.corpus_tsv, rt.bin_dir / "old_english.bin")
     frozen = read_baseline(baseline_dir / "cascade_baseline_outputs.tsv",
@@ -176,8 +176,12 @@ with tempfile.TemporaryDirectory(prefix="capr_clay_fringe_") as temporary:
         {"row_id": r["row_id"], "concept": r["concept"],
          "before": previous[r["row_id"]]["outputs"], "after": r["outputs"]}
         for r in current["records"] if r["outputs"] != previous[r["row_id"]]["outputs"]]
-    assert current == frozen, (
-        "accepted corpus no longer matches protected baseline", corpus_delta)
+    assert corpus_delta == [
+        {"row_id": "2061", "concept": "hay", "before": "hīeġ", "after": "hei"}]
+    assert [{k: v for k, v in row.items() if k not in {"outputs", "match"}}
+            for row in current["records"]] == [
+        {k: v for k, v in row.items() if k not in {"outputs", "match"}}
+        for row in frozen["records"]]
     assert not {r["concept"] for r in current["records"]} & {"clay", "fringe"}
 after = {str(p): hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in protected}
 assert before == after, "stage assays mutated canonical runtime or baselines"

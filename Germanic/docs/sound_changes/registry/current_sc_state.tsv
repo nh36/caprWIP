@@ -7,117 +7,121 @@
 # (prelude or written-surface block); an empty exec_index means the SC has
 # no executable stage.
 sc_id	fst_identifier	entry_type	pipeline_stage	display_name	hist_stage	hist_scope	confidence	adjudication_status	verdict	exec_index	cascade_position
-SC001	EnglishProtoInput	support_stage	Proto-Germanic consonant inheritance	Proto Input				adjudicated	REFORMULATE/RESTRICT	1	
+SC001	SC047ProtoInput	support_stage	Proto-Germanic consonant inheritance	Proto Input				adjudicated	REFORMULATE/RESTRICT	1	
 SC002	PGmcGmSimplification	historical_sound_change	Proto-Germanic consonant inheritance	Gm Simplification				unadjudicated		2	
 SC103	PGmcNasalLossBeforeX	historical_sound_change	Proto-Germanic	Proto-Germanic nasal loss before *x	pgmc	pan_germanic	A	adjudicated	SPLIT/REORDER	3	1
 SC096	RootNounNomZLoss	historical_sound_change	Northwest Germanic developments	Root-noun nominative *-z* loss	pnwgmc	pan_pnwgmc	B	unadjudicated		4	2
 SC014	PNWGmcUnstressedAiMonophthongization	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Unstressed Ai Monophthongization	pnwgmc	pan_pnwgmc	A	unadjudicated		5	3
-SC005	PNWGmcAToUBeforeM	historical_sound_change	Proto-West Germanic developments	Proto-Northwest Germanic A To U Before M	pnwgmc	pan_pnwgmc	A	unadjudicated		6	4
-SC024	PNWGmcLongELowering	historical_sound_change	Northwest Germanic developments	NWGmc Long E1 Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT/REFORMULATE/REORDER	7	5
-SC023	PNWGmcNStemNLoss	historical_sound_change	Before early i-apocope	Proto-Germanic Word-Final N Loss	pgmc	pan_germanic	A	adjudicated	REFORMULATE/RETAIN/REORDER	8	6
-SC006	PWGmcEarlyIApocope	historical_sound_change	Proto-West Germanic developments	PWGmc Early I Apocope	pwgmc	pan_wgmc	A	unadjudicated		9	7
-SC007	PWGmcFinalOrLowering	historical_sound_change	Proto-West Germanic developments	PWGmc Final Or Lowering	pwgmc	pan_wgmc	A	unadjudicated		10	8
-SC008	PWGmcCoronalWAssimilation	historical_sound_change	Proto-West Germanic developments	PWGmc Coronal W Assimilation	pwgmc	pan_wgmc	A	unadjudicated		11	9
-SC031	OEWWSimplification	historical_sound_change	West Germanic	Inherited short-Vww reanalysis	pwgmc	pan_wgmc	A	adjudicated	SPLIT/REORDER	12	10
-SC009	PWGmcIjContraction	historical_sound_change	Proto-West Germanic developments	PWGmc Ij Contraction	pwgmc	pan_wgmc	A	unadjudicated		13	11
-SC010	PWGmcJGemination	historical_sound_change	Proto-West Germanic developments	PWGmc J Gemination	pwgmc	pan_wgmc	A	unadjudicated		14	12
-SC011	PWGmcSyllabicJ	historical_sound_change	Proto-West Germanic developments	PWGmc Syllabic J	pwgmc	pan_wgmc	A	unadjudicated		15	13
-SC028	PNWGmcPreconsonantalXLoss	historical_sound_change	Northern West Germanic	Northern West Germanic *xs-Cluster Simplification	pwgmc	north_wgmc	B	adjudicated	RETAIN/REORDER	16	14
-SC012	EAFLThVoicing	historical_sound_change	Northern West Germanic	Northern West Germanic *lþ*-voicing	eaf	north_wgmc	B	unadjudicated		17	15
-SC013	PWGmcDentalHardening	historical_sound_change	Proto-West Germanic developments	PWGmc Dental Hardening	pwgmc	pan_wgmc	A	unadjudicated		18	16
-SC111	PWGmcEndinglessAw	support_stage	Proto-West Germanic developments	Endingless-aw regular-branch fragment				unadjudicated		19	17
-SC015	PNWGmcILowering	historical_sound_change	Northwest Germanic developments	Northwest Germanic consonant-conditioned I Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	REFORMULATE	20	18
-SC017	PNWGmcULowering	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic U Lowering	pnwgmc	pan_pnwgmc	A	adjudicated	REFORMULATE/RETAIN	21	19
-SC018	PNWGmcStressedMonosyllableORaising	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Stressed Monosyllable O Raising	pnwgmc	pan_pnwgmc	B	unadjudicated		22	20
-SC019	PNWGmcFinalLongORaising	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Final Long O Raising	pnwgmc	pan_pnwgmc	A	adjudicated	REFORMULATE/RETAIN	23	21
-SC020	EAFFinalZDeletion	historical_sound_change	West Germanic	West Germanic final *z*-deletion	pwgmc	pan_wgmc	B	adjudicated	SPLIT	24	22
-SC098	PWGmcUnstressedWordFinalIApocope	historical_sound_change	West Germanic	Early apocope in unstressed words	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE	25	23
-SC097	MonosyllabicFinalZLoss	historical_sound_change	Early Anglo-Frisian	Northern West Germanic monosyllabic final *z*-loss	eaf	north_wgmc	B	unadjudicated		26	24
-SC112	PNWGmcMonosyllabicFinalRLengthening	historical_sound_change	West Germanic developments	Stressed monosyllabic lengthening before inherited r	wgmc	pan_wgmc	B	adjudicated	RETAIN	27	25
-SC003	EAFRhotacism	historical_sound_change	West Germanic	West Germanic rhotacism	eaf	pan_wgmc	A	unadjudicated		28	26
-SC022	PNWGmcMnDissimilation	historical_sound_change	SC018-SC025 editorial holding zone	Common Germanic Mn Dissimilation	pgmc	pan_germanic	B	adjudicated	REFORMULATE/RETAIN	29	27
-SC026	EAFNasalSpirantLengthening	historical_sound_change	Northwest Germanic developments	North Sea Germanic nasal-spirant law (step 1: nasalization and compensatory lengthening)	eaf	north_sea_germanic	A	adjudicated	SPLIT/RESTRICT/REFORMULATE	30	28
-SC027	EAFNasalSpirantLoss	historical_sound_change	Northwest Germanic developments	North Sea Germanic nasal-spirant law (step 2: loss of the nasal)	eaf	north_sea_germanic	A	adjudicated	SPLIT/RESTRICT/REFORMULATE	31	29
-SC102	EAFHiatusWInsertion	historical_sound_change	Early Anglo-Frisian	EAF Generalization of Hiatus-Breaking W	eaf	anglo_frisian	A	adjudicated	SPLIT	32	30
-SC025	EAFLongANasalRounding	historical_sound_change	Early Anglo-Frisian	North Sea Germanic nasalization of long a before a nasal	eaf	north_sea_germanic	B	adjudicated	SPLIT/REFORMULATE	33	31
-SC104	EAFNasalizedLowRounding	historical_sound_change	Early Anglo-Frisian	Anglo-Frisian rounding of the long nasalized low vowel	eaf	anglo_frisian	A	adjudicated	SPLIT	34	32
-SC101	EAFLongAFronting	historical_sound_change	Early Anglo-Frisian	EAF Long A Fronting	eaf	north_sea_germanic	B	adjudicated	SPLIT/RESTRICT	35	33
-SC113	OEStressFootContext	support_stage	Old English	Positive pretonic stress-foot annotation				unadjudicated		36	34
-SC004	EAFAiMonophthongization	historical_sound_change	Old English	English stressed ai contraction	preoe	english_specific	B	adjudicated	REFORMULATE	37	35
-SC029	OEAwwjResolution	historical_sound_change	Old English	Pre-OE resolution of *awj to *auj	preoe	english_specific	B	adjudicated	RETAIN	38	36
-SC030	OEAuBrightening	historical_sound_change	Old English	English brightening of *au to *æu	preoe	english_specific	A	adjudicated	RETAIN	39	37
-SC033	OEEwLongDiphthong	support_stage	Old English	J-created palatalized-glide reanalysis				adjudicated	REFORMULATE/SPLIT	40	38
-SC106	OEJWWSimplification	support_stage	Old English	Retained j-created glide compatibility				unadjudicated		41	39
-SC110	OEJGlideIO	support_stage	Old English	Palatalized-glide long-io realization				unadjudicated		42	40
-SC032	OEDiphthongLeveling	historical_sound_change	Old English	Quantity-distinct English diphthong realization	oe	english_specific	A	adjudicated	REFORMULATE	43	41
-SC034	OEAwLongDiphthong	support_stage	Old English	Retained show long-diphthong proxy				adjudicated	REFORMULATE/DEFER	44	42
-SC037	OECompoundLinkingSyncope	support_stage	Old English	Former compound-syncope trace anchor				adjudicated	REFORMULATE/REORDER	45	43
-SC038	OEStripSecondaryStress	technical_marker	Old English	OE Strip Secondary Stress				unadjudicated		46	44
-SC036	OEInterStressRaising	historical_sound_change	Old English	OE weak medial vocalism	oe	english_specific	C	adjudicated	REFORMULATE	47	45
-SC039	OEWICombinativeUUmlaut	historical_sound_change	Old English	OE WI Combinative U Umlaut	oe	english_specific	B	adjudicated	DEFER	48	46
-SC041	PWGmcFinalBareALoss	historical_sound_change	Old English	PWGmc Final Bare A Loss	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	49	47
-SC064	NWGmcInStemNLoss	historical_sound_change	Pre-Old English	Early final n-loss after unstressed ī	preoe	english_specific	A	adjudicated	REFORMULATE/REORDER	50	48
-SC042	PWGmcSurvivingBimoricOUnrounding	historical_sound_change	Old English	PWGmc Surviving Bimoric O Unrounding	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	51	49
-SC107	EAFBrighteningUnstressed	support_stage	Old English	Retained early unstressed fronting component				unadjudicated		52	50
-SC043	EAFBrightening	historical_sound_change	Old English	Ordinary English stressed a-fronting	preoe	english_specific	A	adjudicated	REFORMULATE/SPLIT	53	51
-SC108	EAFBrighteningLongFinal	support_stage	Old English	Retained final-vowel quantity component				unadjudicated		54	52
-SC044	OEBreaking	historical_sound_change	Old English	OE Breaking	oe	english_specific	A	adjudicated	REFORMULATE/RESTRICT	55	53
-SC045	OEVelarFricativePalatalization	historical_sound_change	Old English	Voiceless velar-fricative palatal articulation	oe	english_specific	A	adjudicated	RESTRICT/SPLIT	56	54
-SC046	OEARestoration	historical_sound_change	Old English	OE A Restoration	oe	english_specific	A	adjudicated	RESTRICT	57	55
-SC047	OEHeavySyllableNasalApocope	historical_sound_change	Old English	Final short nasal low-vowel apocope	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	58	56
-SC048	OESecondaryNasalization	historical_sound_change	Old English	Coda nasalization: final-n proxy	eaf	north_sea_germanic	B	adjudicated	REFORMULATE/RETAIN	59	57
-SC050	SieversLawSyncope	historical_sound_change	Old English	Sievers Law Syncope	pwgmc	pan_wgmc	B	unadjudicated		60	58
-SC051	OESkPalatalization	historical_sound_change	Old English	OE Sk Palatalization	oe	english_specific	A	unadjudicated		61	59
-SC052	OEVelarPalatalization	historical_sound_change	Old English	Class-distinct English velar palatalization	preoe	english_specific	A	adjudicated	REFORMULATE/SPLIT	62	60
-SC035	OEPrefixAReduction	historical_sound_change	Old English	Pretonic front-vowel raising after a palatal fricative	preoe	english_specific	B	adjudicated	RETAIN	63	61
-SC053	OEPostVelarWLoss	historical_sound_change	Old English	Postvelar labial loss	oe	english_specific	A	adjudicated	REFORMULATE	64	62
-SC056	OEWsPalatalDiphthongization	historical_sound_change	Old English	Ordinary West Saxon palatal diphthongization	ws_oe	west_saxon	A	adjudicated	REFORMULATE	65	63
-SC055	OEIUmlaut	historical_sound_change	Old English	OE I Umlaut	oe	english_specific	A	unadjudicated		66	64
-SC054	OEWLossBeforeI	historical_sound_change	Old English	Noninitial w-loss before unstressed i/ī	oe	english_specific	A	adjudicated	REFORMULATE/REORDER	67	65
-SC105	OELatePalatalDiphthong	support_stage	Old English	Retained late palatal approximation				unadjudicated		68	66
-SC057	OEJClusterCoalescence	historical_sound_change	Old English	OE J Cluster Coalescence	oe	english_specific	A	unadjudicated		69	67
-SC059	OEBackMutation	historical_sound_change	Old English	OE Back Mutation	oe	english_specific	A	adjudicated	RESTRICT	70	68
-SC060	OEWsPalatalUmlaut	historical_sound_change	Old English	OE Ws Palatal Umlaut	ws_oe	west_saxon	A	unadjudicated		71	69
-SC061	OEWeakTailNasalLoss	historical_sound_change	Old English	OE Weak Tail Nasal Loss	oe	english_specific	A	unadjudicated		72	70
-SC062	OEWeightMarkers	technical_marker	Old English	OE Weight Markers				unadjudicated		73	71
-SC114	OENonHighSyn	historical_sound_change	Old English	Ordinary nonhigh medial syncope	oe	english_specific	B	adjudicated	REFORMULATE	74	72
-SC049	PGmcBAllophony	historical_sound_change	Old English	Inherited labial positional realization	pgmc	pan_germanic	A	adjudicated	REFORMULATE/REORDER	75	73
-SC117	OEMedLongShort	support_stage	Old English	Early medial unstressed shortening component				unadjudicated		76	74
-SC063	OEHighVowelApocope	historical_sound_change	Old English	Quantitative high-vowel deletion	oe	english_specific	A	adjudicated	REFORMULATE	77	75
-SC065	OEMedialSyncope	support_stage	Old English	Former general-syncope trace anchor				adjudicated	REFORMULATE	78	76
-SC115	OEHighLinkSyncope	support_stage	Old English	Early weak-front-vowel unrounding component				unadjudicated		79	77
-SC066	OELAdjacentSyncope	historical_sound_change	Old English	Later light-syllable pre-l syncope	oe	english_specific	A	adjudicated	RESTRICT	80	78
-SC116	OEHighStressDecode	support_stage	Old English	Secondary high-marker decoding				unadjudicated		81	79
-SC067	OEDentalAssimilation	historical_sound_change	Old English	OE Dental Assimilation	oe	english_specific	A	unadjudicated		82	80
-SC068	OEPreconsonantalDegemination	historical_sound_change	Old English	Preconsonantal degemination before sonorants	oe	english_specific	A	adjudicated	RETAIN	83	81
-SC069	OEEarlyOShortening	historical_sound_change	Old English	OE Early O Shortening	oe	english_specific	A	adjudicated	RESTRICT	84	82
-SC070	OEUnstressedFrontingEarly	historical_sound_change	Old English	OE Unstressed Fronting Early	oe	english_specific	A	unadjudicated		85	83
-SC071	OELateOShortening	historical_sound_change	Old English	OE Late O Shortening	oe	english_specific	A	unadjudicated		86	84
-SC099	OEMedUnstressedORaising	historical_sound_change	Old English	OE medial unstressed *o*-raising	oe	west_saxon	A	unadjudicated		87	85
-SC100	OEFinalUnstressedOLowering	historical_sound_change	Old English	OE final unstressed *o*-lowering	oe	english_specific	A	unadjudicated		88	86
-SC072	OEUnstressedLongVowelShortening	historical_sound_change	Old English	OE Unstressed Long Vowel Shortening	oe	english_specific	A	unadjudicated		89	87
-SC073	OEUnstressedAEMerger	historical_sound_change	Old English	OE Unstressed AE Merger	oe	english_specific	A	adjudicated	REFORMULATE	90	88
-SC074	OEMedUnstressedILowering1	historical_sound_change	Old English	Later medial weak-i lowering	oe	english_specific	A	adjudicated	REFORMULATE	91	89
-SC075	OEMedUnstressedILowering	historical_sound_change	Old English	OE Med Unstressed I Lowering	oe	english_specific	A	unadjudicated		92	90
-SC040	OEMedUnstressedULowering	historical_sound_change	Old English	OE Med Unstressed U Lowering	oe	english_specific	A	adjudicated	REFORMULATE/RETAIN	93	91
-SC076	OEPrefixIReduction	historical_sound_change	Old English	Pretonic i-lowering	oe	english_specific	A	adjudicated	REFORMULATE	94	92
-SC078	OEWeakTailReduction	historical_sound_change	Old English	OE Weak Tail Reduction	oe	english_specific	A	unadjudicated		95	93
-SC079	OEJLossAfterHeavy	historical_sound_change	Old English	OE J Loss After Heavy	oe	english_specific	A	unadjudicated		96	94
-SC080	OEFinalGeminateSimplification	historical_sound_change	Old English	OE Final Geminate Simplification	oe	english_specific	A	unadjudicated		97	95
-SC081	OEJStrengtheningAfterFrontDiphthong	historical_sound_change	Old English	OE J Strengthening After Front Diphthong	oe	english_specific	A	unadjudicated		98	96
-SC082	OEIntervocalicJVocalization	historical_sound_change	Old English	Bounded inherited-j normalization	oe	english_specific	B	adjudicated	RESTRICT/REFORMULATE	99	97
-SC083	OEUnstressedEIContraction	historical_sound_change	Old English	OE Unstressed EI Contraction	oe	english_specific	A	adjudicated	RESTRICT	100	98
-SC084	OEWeightCleanup	technical_marker	Old English	OE Weight Cleanup				unadjudicated		101	99
-SC085	OEHLoss	historical_sound_change	Old English	OE H Loss	oe	english_specific	A	adjudicated	REFORMULATE/RESTRICT	102	100
-SC086	OEContraction	historical_sound_change	Old English	OE Contraction	oe	english_specific	A	adjudicated	REFORMULATE	103	101
-SC087	OERMetathesis	historical_sound_change	Old English	OE R Metathesis	oe	english_specific	A	adjudicated	RETAIN	104	102
-SC088	OEEpentheticVowel	historical_sound_change	Old English	OE Epenthetic Vowel				unadjudicated		105	103
-SC089	OELateUnstressedAgSuffix	historical_sound_change	Old English	Late unstressed ag-suffix raising	oe	english_specific	B	adjudicated	REFORMULATE	106	104
-SC109	OEPalatalFricativeMerger	support_stage	Old English	Postmutation palatal-fricative merger serialization				unadjudicated		107	105
-SC090	OECjCleanup	orthography_surface	Old English	OE Cj Cleanup				unadjudicated		108	106
-SC091	OEXsMerge	orthography_surface	Old English	OE Xs Merge				unadjudicated		109	107
-SC118	OEWsIoMerger	historical_sound_change	Old English	West Saxon io and eo merger	ws_oe	west_saxon	A	adjudicated	RETAIN	110	108
-SC092	OldEnglishOrthography	orthography_surface	Orthography & surface	Old English Orthography				adjudicated	REFORMULATE	111	109
-SC016	OEWsPalatalGlide	orthography_surface	Orthography & surface	OE Ws Palatal Glide	oe_ws	west_saxon	A	adjudicated	REFORMULATE/REORDER	112	110
-SC094	OldEnglishRemoveStars	orthography_surface	Orthography & surface	Old English Remove Stars				unadjudicated		113	111
-SC095	OldEnglishSurface	support_stage	Orthography & surface	Old English Surface				unadjudicated		114	
+SC119	SC047FinalOi	support_stage	Proto-West Germanic developments	Final dative contraction				unadjudicated		6	4
+SC005	PNWGmcAToUBeforeM	historical_sound_change	Proto-West Germanic developments	Proto-Northwest Germanic A To U Before M	pnwgmc	pan_pnwgmc	A	unadjudicated		7	5
+SC024	PNWGmcLongELowering	historical_sound_change	Northwest Germanic developments	NWGmc Long E1 Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT/REFORMULATE/REORDER	8	6
+SC023	PNWGmcNStemNLoss	historical_sound_change	Before early i-apocope	Proto-Germanic Word-Final N Loss	pgmc	pan_germanic	A	adjudicated	REFORMULATE/RETAIN/REORDER	9	7
+SC006	PWGmcEarlyIApocope	historical_sound_change	Proto-West Germanic developments	PWGmc Early I Apocope	pwgmc	pan_wgmc	A	unadjudicated		10	8
+SC007	PWGmcFinalOrLowering	historical_sound_change	Proto-West Germanic developments	PWGmc Final Or Lowering	pwgmc	pan_wgmc	A	unadjudicated		11	9
+SC008	PWGmcCoronalWAssimilation	historical_sound_change	Proto-West Germanic developments	PWGmc Coronal W Assimilation	pwgmc	pan_wgmc	A	unadjudicated		12	10
+SC031	OEWWSimplification	historical_sound_change	West Germanic	Inherited short-Vww reanalysis	pwgmc	pan_wgmc	A	adjudicated	SPLIT/REORDER	13	11
+SC009	PWGmcIjContraction	historical_sound_change	Proto-West Germanic developments	PWGmc Ij Contraction	pwgmc	pan_wgmc	A	unadjudicated		14	12
+SC017	PNWGmcULowering	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic U Lowering	pnwgmc	pan_pnwgmc	A	adjudicated	REFORMULATE/RETAIN	15	13
+SC112	PNWGmcMonosyllabicFinalRLengthening	historical_sound_change	West Germanic developments	Stressed monosyllabic lengthening before inherited r	wgmc	pan_wgmc	B	adjudicated	RETAIN	16	14
+SC019	PNWGmcFinalLongORaising	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Final Long O Raising	pnwgmc	pan_pnwgmc	A	adjudicated	REFORMULATE/RETAIN	17	15
+SC020	EAFFinalZDeletion	historical_sound_change	West Germanic	West Germanic final *z*-deletion	pwgmc	pan_wgmc	B	adjudicated	SPLIT	18	16
+SC041	PWGmcFinalBareALoss	historical_sound_change	Old English	PWGmc Final Bare A Loss	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	19	17
+SC120	FON	support_stage	Proto-West Germanic developments	Post-oral-apocope glide vocalization				unadjudicated		20	18
+SC047	OEHeavySyllableNasalApocope	historical_sound_change	Old English	Final short nasal low-vowel apocope	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	21	19
+SC121	FNG	support_stage	Proto-West Germanic developments	Post-nasal-apocope glide vocalization				unadjudicated		22	20
+SC010	PWGmcJGemination	historical_sound_change	Proto-West Germanic developments	PWGmc J Gemination	pwgmc	pan_wgmc	A	unadjudicated		23	21
+SC011	PWGmcSyllabicJ	historical_sound_change	Proto-West Germanic developments	PWGmc Syllabic J	pwgmc	pan_wgmc	A	unadjudicated		24	22
+SC028	PNWGmcPreconsonantalXLoss	historical_sound_change	Northern West Germanic	Northern West Germanic *xs-Cluster Simplification	pwgmc	north_wgmc	B	adjudicated	RETAIN/REORDER	25	23
+SC012	EAFLThVoicing	historical_sound_change	Northern West Germanic	Northern West Germanic *lþ*-voicing	eaf	north_wgmc	B	unadjudicated		26	24
+SC013	PWGmcDentalHardening	historical_sound_change	Proto-West Germanic developments	PWGmc Dental Hardening	pwgmc	pan_wgmc	A	unadjudicated		27	25
+SC111	FW	support_stage	Proto-West Germanic developments	Endingless-aw regular-branch fragment				unadjudicated		28	26
+SC015	PNWGmcILowering	historical_sound_change	Northwest Germanic developments	Northwest Germanic consonant-conditioned I Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	REFORMULATE	29	27
+SC018	PNWGmcStressedMonosyllableORaising	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Stressed Monosyllable O Raising	pnwgmc	pan_pnwgmc	B	unadjudicated		30	28
+SC098	PWGmcUnstressedWordFinalIApocope	historical_sound_change	West Germanic	Early apocope in unstressed words	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE	31	29
+SC097	MonosyllabicFinalZLoss	historical_sound_change	Early Anglo-Frisian	Northern West Germanic monosyllabic final *z*-loss	eaf	north_wgmc	B	unadjudicated		32	30
+SC003	EAFRhotacism	historical_sound_change	West Germanic	West Germanic rhotacism	eaf	pan_wgmc	A	unadjudicated		33	31
+SC022	PNWGmcMnDissimilation	historical_sound_change	SC018-SC025 editorial holding zone	Common Germanic Mn Dissimilation	pgmc	pan_germanic	B	adjudicated	REFORMULATE/RETAIN	34	32
+SC026	EAFNasalSpirantLengthening	historical_sound_change	Northwest Germanic developments	North Sea Germanic nasal-spirant law (step 1: nasalization and compensatory lengthening)	eaf	north_sea_germanic	A	adjudicated	SPLIT/RESTRICT/REFORMULATE	35	33
+SC027	EAFNasalSpirantLoss	historical_sound_change	Northwest Germanic developments	North Sea Germanic nasal-spirant law (step 2: loss of the nasal)	eaf	north_sea_germanic	A	adjudicated	SPLIT/RESTRICT/REFORMULATE	36	34
+SC102	EAFHiatusWInsertion	historical_sound_change	Early Anglo-Frisian	EAF Generalization of Hiatus-Breaking W	eaf	anglo_frisian	A	adjudicated	SPLIT	37	35
+SC025	EAFLongANasalRounding	historical_sound_change	Early Anglo-Frisian	North Sea Germanic nasalization of long a before a nasal	eaf	north_sea_germanic	B	adjudicated	SPLIT/REFORMULATE	38	36
+SC104	EAFNasalizedLowRounding	historical_sound_change	Early Anglo-Frisian	Anglo-Frisian rounding of the long nasalized low vowel	eaf	anglo_frisian	A	adjudicated	SPLIT	39	37
+SC101	EAFLongAFronting	historical_sound_change	Early Anglo-Frisian	EAF Long A Fronting	eaf	north_sea_germanic	B	adjudicated	SPLIT/RESTRICT	40	38
+SC113	OEStressFootContext	support_stage	Old English	Positive pretonic stress-foot annotation				unadjudicated		41	39
+SC004	EAFAiMonophthongization	historical_sound_change	Old English	English stressed ai contraction	preoe	english_specific	B	adjudicated	REFORMULATE	42	40
+SC029	OEAwwjResolution	historical_sound_change	Old English	Pre-OE resolution of *awj to *auj	preoe	english_specific	B	adjudicated	RETAIN	43	41
+SC030	OEAuBrightening	historical_sound_change	Old English	English brightening of *au to *æu	preoe	english_specific	A	adjudicated	RETAIN	44	42
+SC033	OEEwLongDiphthong	support_stage	Old English	J-created palatalized-glide reanalysis				adjudicated	REFORMULATE/SPLIT	45	43
+SC106	OEJWWSimplification	support_stage	Old English	Retained j-created glide compatibility				unadjudicated		46	44
+SC110	OEJGlideIO	support_stage	Old English	Palatalized-glide long-io realization				unadjudicated		47	45
+SC032	OEDiphthongLeveling	historical_sound_change	Old English	Quantity-distinct English diphthong realization	oe	english_specific	A	adjudicated	REFORMULATE	48	46
+SC034	SC047NarrowAw	support_stage	Old English	Retained show long-diphthong proxy				adjudicated	REFORMULATE/DEFER	49	47
+SC037	OECompoundLinkingSyncope	support_stage	Old English	Former compound-syncope trace anchor				adjudicated	REFORMULATE/REORDER	50	48
+SC038	OEStripSecondaryStress	technical_marker	Old English	OE Strip Secondary Stress				unadjudicated		51	49
+SC036	OEInterStressRaising	historical_sound_change	Old English	OE weak medial vocalism	oe	english_specific	C	adjudicated	REFORMULATE	52	50
+SC039	OEWICombinativeUUmlaut	historical_sound_change	Old English	OE WI Combinative U Umlaut	oe	english_specific	B	adjudicated	DEFER	53	51
+SC064	NWGmcInStemNLoss	historical_sound_change	Pre-Old English	Early final n-loss after unstressed ī	preoe	english_specific	A	adjudicated	REFORMULATE/REORDER	54	52
+SC042	PWGmcSurvivingBimoricOUnrounding	historical_sound_change	Old English	PWGmc Surviving Bimoric O Unrounding	pwgmc	pan_wgmc	B	adjudicated	REFORMULATE/RETAIN	55	53
+SC107	EAFBrighteningUnstressed	support_stage	Old English	Retained early unstressed fronting component				unadjudicated		56	54
+SC043	EAFBrightening	historical_sound_change	Old English	Ordinary English stressed a-fronting	preoe	english_specific	A	adjudicated	REFORMULATE/SPLIT	57	55
+SC108	EAFBrighteningLongFinal	support_stage	Old English	Retained final-vowel quantity component				unadjudicated		58	56
+SC044	OEBreaking	historical_sound_change	Old English	OE Breaking	oe	english_specific	A	adjudicated	REFORMULATE/RESTRICT	59	57
+SC045	OEVelarFricativePalatalization	historical_sound_change	Old English	Voiceless velar-fricative palatal articulation	oe	english_specific	A	adjudicated	RESTRICT/SPLIT	60	58
+SC046	OEARestoration	historical_sound_change	Old English	OE A Restoration	oe	english_specific	A	adjudicated	RESTRICT	61	59
+SC048	OESecondaryNasalization	historical_sound_change	Old English	Coda nasalization: final-n proxy	eaf	north_sea_germanic	B	adjudicated	REFORMULATE/RETAIN	62	60
+SC050	SieversLawSyncope	historical_sound_change	Old English	Sievers Law Syncope	pwgmc	pan_wgmc	B	unadjudicated		63	61
+SC051	OESkPalatalization	historical_sound_change	Old English	OE Sk Palatalization	oe	english_specific	A	unadjudicated		64	62
+SC052	OEVelarPalatalization	historical_sound_change	Old English	Class-distinct English velar palatalization	preoe	english_specific	A	adjudicated	REFORMULATE/SPLIT	65	63
+SC035	OEPrefixAReduction	historical_sound_change	Old English	Pretonic front-vowel raising after a palatal fricative	preoe	english_specific	B	adjudicated	RETAIN	66	64
+SC053	OEPostVelarWLoss	historical_sound_change	Old English	Postvelar labial loss	oe	english_specific	A	adjudicated	REFORMULATE	67	65
+SC056	OEWsPalatalDiphthongization	historical_sound_change	Old English	Ordinary West Saxon palatal diphthongization	ws_oe	west_saxon	A	adjudicated	REFORMULATE	68	66
+SC055	OEIUmlaut	historical_sound_change	Old English	OE I Umlaut	oe	english_specific	A	unadjudicated		69	67
+SC054	OEWLossBeforeI	historical_sound_change	Old English	Noninitial w-loss before unstressed i/ī	oe	english_specific	A	adjudicated	REFORMULATE/REORDER	70	68
+SC122	SC047FinalIi	support_stage	Old English	Final stressed i.i fusion				unadjudicated		71	69
+SC105	OELatePalatalDiphthong	support_stage	Old English	Retained late palatal approximation				unadjudicated		72	70
+SC057	OEJClusterCoalescence	historical_sound_change	Old English	OE J Cluster Coalescence	oe	english_specific	A	unadjudicated		73	71
+SC059	OEBackMutation	historical_sound_change	Old English	OE Back Mutation	oe	english_specific	A	adjudicated	RESTRICT	74	72
+SC060	OEWsPalatalUmlaut	historical_sound_change	Old English	OE Ws Palatal Umlaut	ws_oe	west_saxon	A	unadjudicated		75	73
+SC061	OEWeakTailNasalLoss	historical_sound_change	Old English	OE Weak Tail Nasal Loss	oe	english_specific	A	unadjudicated		76	74
+SC062	OEWeightMarkers	technical_marker	Old English	OE Weight Markers				unadjudicated		77	75
+SC114	OENonHighSyn	historical_sound_change	Old English	Ordinary nonhigh medial syncope	oe	english_specific	B	adjudicated	REFORMULATE	78	76
+SC049	PGmcBAllophony	historical_sound_change	Old English	Inherited labial positional realization	pgmc	pan_germanic	A	adjudicated	REFORMULATE/REORDER	79	77
+SC117	OEMedLongShort	support_stage	Old English	Early medial unstressed shortening component				unadjudicated		80	78
+SC063	OEHighVowelApocope	historical_sound_change	Old English	Quantitative high-vowel deletion	oe	english_specific	A	adjudicated	REFORMULATE	81	79
+SC065	OEMedialSyncope	support_stage	Old English	Former general-syncope trace anchor				adjudicated	REFORMULATE	82	80
+SC115	OEHighLinkSyncope	support_stage	Old English	Early weak-front-vowel unrounding component				unadjudicated		83	81
+SC066	OELAdjacentSyncope	historical_sound_change	Old English	Later light-syllable pre-l syncope	oe	english_specific	A	adjudicated	RESTRICT	84	82
+SC116	OEHighStressDecode	support_stage	Old English	Secondary high-marker decoding				unadjudicated		85	83
+SC067	OEDentalAssimilation	historical_sound_change	Old English	OE Dental Assimilation	oe	english_specific	A	unadjudicated		86	84
+SC068	OEPreconsonantalDegemination	historical_sound_change	Old English	Preconsonantal degemination before sonorants	oe	english_specific	A	adjudicated	RETAIN	87	85
+SC069	OEEarlyOShortening	historical_sound_change	Old English	OE Early O Shortening	oe	english_specific	A	adjudicated	RESTRICT	88	86
+SC070	OEUnstressedFrontingEarly	historical_sound_change	Old English	OE Unstressed Fronting Early	oe	english_specific	A	unadjudicated		89	87
+SC071	OELateOShortening	historical_sound_change	Old English	OE Late O Shortening	oe	english_specific	A	unadjudicated		90	88
+SC099	OEMedUnstressedORaising	historical_sound_change	Old English	OE medial unstressed *o*-raising	oe	west_saxon	A	unadjudicated		91	89
+SC100	OEFinalUnstressedOLowering	historical_sound_change	Old English	OE final unstressed *o*-lowering	oe	english_specific	A	unadjudicated		92	90
+SC072	OEUnstressedLongVowelShortening	historical_sound_change	Old English	OE Unstressed Long Vowel Shortening	oe	english_specific	A	unadjudicated		93	91
+SC073	OEUnstressedAEMerger	historical_sound_change	Old English	OE Unstressed AE Merger	oe	english_specific	A	adjudicated	REFORMULATE	94	92
+SC074	OEMedUnstressedILowering1	historical_sound_change	Old English	Later medial weak-i lowering	oe	english_specific	A	adjudicated	REFORMULATE	95	93
+SC075	OEMedUnstressedILowering	historical_sound_change	Old English	OE Med Unstressed I Lowering	oe	english_specific	A	unadjudicated		96	94
+SC040	OEMedUnstressedULowering	historical_sound_change	Old English	OE Med Unstressed U Lowering	oe	english_specific	A	adjudicated	REFORMULATE/RETAIN	97	95
+SC076	OEPrefixIReduction	historical_sound_change	Old English	Pretonic i-lowering	oe	english_specific	A	adjudicated	REFORMULATE	98	96
+SC078	OEWeakTailReduction	historical_sound_change	Old English	OE Weak Tail Reduction	oe	english_specific	A	unadjudicated		99	97
+SC079	OEJLossAfterHeavy	historical_sound_change	Old English	OE J Loss After Heavy	oe	english_specific	A	unadjudicated		100	98
+SC080	OEFinalGeminateSimplification	historical_sound_change	Old English	OE Final Geminate Simplification	oe	english_specific	A	unadjudicated		101	99
+SC081	OEJStrengtheningAfterFrontDiphthong	historical_sound_change	Old English	OE J Strengthening After Front Diphthong	oe	english_specific	A	unadjudicated		102	100
+SC082	OEIntervocalicJVocalization	historical_sound_change	Old English	Bounded inherited-j normalization	oe	english_specific	B	adjudicated	RESTRICT/REFORMULATE	103	101
+SC083	OEUnstressedEIContraction	historical_sound_change	Old English	OE Unstressed EI Contraction	oe	english_specific	A	adjudicated	RESTRICT	104	102
+SC084	OEWeightCleanup	technical_marker	Old English	OE Weight Cleanup				unadjudicated		105	103
+SC085	OEHLoss	historical_sound_change	Old English	OE H Loss	oe	english_specific	A	adjudicated	REFORMULATE/RESTRICT	106	104
+SC086	OEContraction	historical_sound_change	Old English	OE Contraction	oe	english_specific	A	adjudicated	REFORMULATE	107	105
+SC087	OERMetathesis	historical_sound_change	Old English	OE R Metathesis	oe	english_specific	A	adjudicated	RETAIN	108	106
+SC088	OEEpentheticVowel	historical_sound_change	Old English	OE Epenthetic Vowel				unadjudicated		109	107
+SC089	OELateUnstressedAgSuffix	historical_sound_change	Old English	Late unstressed ag-suffix raising	oe	english_specific	B	adjudicated	REFORMULATE	110	108
+SC109	OEPalatalFricativeMerger	support_stage	Old English	Postmutation palatal-fricative merger serialization				unadjudicated		111	109
+SC090	OECjCleanup	orthography_surface	Old English	OE Cj Cleanup				unadjudicated		112	110
+SC091	OEXsMerge	orthography_surface	Old English	OE Xs Merge				unadjudicated		113	111
+SC118	OEWsIoMerger	historical_sound_change	Old English	West Saxon io and eo merger	ws_oe	west_saxon	A	adjudicated	RETAIN	114	112
+SC092	OldEnglishOrthography	orthography_surface	Orthography & surface	Old English Orthography				adjudicated	REFORMULATE	115	113
+SC016	OEWsPalatalGlide	orthography_surface	Orthography & surface	OE Ws Palatal Glide	oe_ws	west_saxon	A	adjudicated	REFORMULATE/REORDER	116	114
+SC094	OldEnglishRemoveStars	orthography_surface	Orthography & surface	Old English Remove Stars				unadjudicated		117	115
+SC095	OldEnglishSurface	support_stage	Orthography & surface	Old English Surface				unadjudicated		118	

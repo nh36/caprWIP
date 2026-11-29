@@ -309,7 +309,6 @@ $: if (files) {
 					<select bind:value={germanicModel}>
 						<option value="A">A (Ringe–Taylor; default)</option>
 						<option value="B2">B2 (Dahl–Hogg–Fulk)</option>
-						<option value="compatibility">Compatibility (historical)</option>
 					</select>
 				</label>
 			{/if}

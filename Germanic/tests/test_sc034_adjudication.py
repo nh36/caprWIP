@@ -23,7 +23,7 @@ from oe_full_trace_report import trace_provenance_problems  # noqa: E402
 SC = GERMANIC / "docs/sound_changes"
 RESEARCH_COMMIT = "812cc437ea467296a056c04618fa792df2e2c139"
 EXPECTED = {
-    "2186": ("*s*k*á*w*ō*j*a*n*ą", "*s*k*ḗa*w*ō*j*a*n*ą"),
+    "2186": ("*s*k*á*w*ō*j*a*n", "*s*k*ḗa*w*ō*j*a*n"),
     "2317": ("*s*k*á*w*ô", "*s*k*ḗa*w*ô"),
     "2318": ("*s*k*á*w*ō*θ", "*s*k*ḗa*w*ō*θ"),
 }
@@ -43,11 +43,11 @@ class SC034AdjudicationTests(unittest.TestCase):
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
         for identifier in ("2333", "2334", "2342"):
             forms = self.records[identifier][2]
-            self.assertEqual(forms["OEDiphthongLeveling"], forms["OEAwLongDiphthong"])
+            self.assertEqual(forms["OEDiphthongLeveling"], forms["SC047NarrowAw"])
         actual = {}
         for identifier, (_, _, forms) in self.records.items():
             before = forms["OEDiphthongLeveling"]
-            after = forms["OEAwLongDiphthong"]
+            after = forms["SC047NarrowAw"]
             if before != after:
                 actual[identifier] = before, after
         self.assertEqual(actual, EXPECTED)
@@ -55,21 +55,21 @@ class SC034AdjudicationTests(unittest.TestCase):
     def test_dew_and_hew_have_already_completed_the_inherited_geminate_path(self):
         for identifier, reanalysis, realization in (
             ("1989", "*d*áu*w*ō", "*d*ēa*w*u"),
-            ("2074", "*x*áu*w*a*n*ą", "*x*ēa*w*a*n*ą"),
+            ("2074", "*x*áu*w*a*n*ą", "*x*ēa*w*a*n"),
         ):
             with self.subTest(row=identifier):
                 forms = self.records[identifier][2]
                 self.assertEqual(forms["OEWWSimplification"], reanalysis)
                 self.assertEqual(forms["OEDiphthongLeveling"], realization)
-                self.assertEqual(forms["OEAwLongDiphthong"], realization)
+                self.assertEqual(forms["SC047NarrowAw"], realization)
 
     def test_straws_regular_branch_retains_attested_target_as_mismatch(self):
         forms = self.records["2224"][2]
-        self.assertEqual(forms["PWGmcEndinglessAw"], "*s*t*r*áu")
+        self.assertEqual(forms["FW"], "*s*t*r*áu")
         self.assertEqual(forms["OEAuBrightening"], "*s*t*r*áeu")
         self.assertEqual(forms["OEDiphthongLeveling"], "*s*t*r*ēa")
-        self.assertEqual(forms["OEAwLongDiphthong"], "*s*t*r*ēa")
-        self.assertEqual(forms["OEHeavySyllableNasalApocope"], "*s*t*r*ēa")
+        self.assertEqual(forms["SC047NarrowAw"], "*s*t*r*ēa")
+        self.assertEqual(forms["OEHeavySyllableNasalApocope"], "*s*t*r*á*w")
         with (SC / "cascade_baseline/cascade_baseline_outputs.tsv").open() as handle:
             row = next(row for row in csv.DictReader(handle, delimiter="\t")
                        if row["row_id"] == "2224")
@@ -148,7 +148,7 @@ class SC034AdjudicationTests(unittest.TestCase):
                     if (row["source_change_id"], row["target_change_id"])
                     == ("SC047", "SC034"))
         self.assertEqual((edge["relation_type"], edge["evidence_basis"]),
-                         ("technical_computational", "technical"))
+                         ("superseded_experiment", "archived_experiment"))
 
     def test_historical_post_sc034_assay_preserves_all_finals_and_eight_mismatches(self):
         directory = SC / "literature_dossiers/anglo_frisian"

@@ -9,7 +9,7 @@ from oe_input_context import CITATION_CONTEXT, lexical_apply_down, lexical_apply
 
 ROOT = Path(__file__).resolve().parent
 MODEL_DIR = ROOT / "germanic-model-bins"
-MODELS = ("A", "B2", "compatibility")
+MODELS = ("A", "B2")
 DEFAULT_MODEL = "A"
 
 
@@ -60,12 +60,29 @@ def model_name(value):
     if value is None:
         return DEFAULT_MODEL
     if value not in MODELS:
-        raise UnknownModel("Germanic model must be A, B2, or compatibility")
+        raise UnknownModel("Germanic model must be A or B2")
     return value
 
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def model_bin_path(model):
+    model = model_name(model)
+    path = MODEL_DIR / f"old_english_{model}.bin"
+    try:
+        receipt = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
+        if (receipt["fst_sha256"] != digest(ROOT / "fsts/germanic.txt")
+                or receipt["runner_sha256"] != digest(ROOT / "tools/sc047_models.py")
+                or receipt["bin_sha256"] != digest(path)):
+            raise ValueError("Stale binary")
+    except (OSError, ValueError, KeyError) as exc:
+        raise ModelUnavailable(
+            f"Model {model} binaries are missing or stale; run "
+            "docker compose exec -T backend python3 tools/build_germanic_models.py"
+        ) from exc
+    return path
 
 
 def model_bins(model, doculects):
@@ -77,21 +94,8 @@ def model_bins(model, doculects):
         if doculect not in names:
             continue
         path = MODEL_DIR / (names[doculect] + ".bin")
-        if doculect == "Old_English" and model != "compatibility":
-            path = MODEL_DIR / f"old_english_{model}.bin"
-            try:
-                receipt = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
-                if (receipt["fst_sha256"] != digest(ROOT / "fsts/germanic.txt")
-                        or receipt["runner_sha256"] != digest(ROOT / "tools/sc047_models.py")
-                        or receipt["bin_sha256"] != digest(path)):
-                    raise ValueError("Stale binary")
-            except (OSError, ValueError, KeyError) as exc:
-                raise ModelUnavailable(
-                    f"Model {model} binaries are missing or stale; run "
-                    "docker compose exec -T backend python3 tools/build_germanic_models.py"
-                ) from exc
+        if doculect == "Old_English":
+            path = model_bin_path(model)
         if path.is_file():
             results[doculect] = PublishedGermanicFST(FST.load(str(path)), doculect)
-        elif doculect == "Old_English":
-            raise ModelUnavailable("The compatibility Old English binary has not been built")
     return results

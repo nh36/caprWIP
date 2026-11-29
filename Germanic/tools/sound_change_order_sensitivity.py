@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
 import shutil
 import subprocess
@@ -62,6 +63,12 @@ EXPANDED_PWGMC_ORDER_PROFILE = "expanded-pwgmc"
 # oe_pipeline; no hand-maintained component list exists here.
 PWGMC_BUNDLE = "EarlyEnglishLineChanges"
 EXPERIMENT_ROOT = "EnglishProtoToOE"
+MODEL_SUPPORT = {
+    "SC047FinalOi": ("", "Shared final ōi contraction"),
+    "FON": ("SC041", "Post-oral-apocope glide vocalization"),
+    "FNG": ("SC047", "Post-nasal-apocope glide vocalization"),
+    "SC047FinalIi": ("", "Shared marked final i.i fusion"),
+}
 
 
 @dataclass(frozen=True)
@@ -124,13 +131,14 @@ def parse_args() -> argparse.Namespace:
         choices=("baseline", "identity-variant", "adjacent-pilot", "first-break", "validate-batch"),
     )
     parser.add_argument("--change", help="Target change_id for adjacent-pilot or first-break mode (e.g. SC043)")
+    parser.add_argument("--model", choices=("A", "B2"), default="A")
     parser.add_argument("--direction", choices=("earlier", "later", "both"), default="both")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument(
         "--order-profile",
         choices=(DEFAULT_ORDER_PROFILE, EXPANDED_PWGMC_ORDER_PROFILE),
         default=DEFAULT_ORDER_PROFILE,
-        help="Order profile for --mode first-break; default keeps bundled EarlyEnglishLineChanges.",
+        help="The expanded-pwgmc profile is for archived sources with that bundle.",
     )
     parser.add_argument(
         "--dry-run-order",
@@ -141,20 +149,31 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--germanic", default=str(defaults["germanic_txt"]))
     parser.add_argument("--sandbox", default=str(defaults["sandbox_txt"]))
     parser.add_argument("--tsv", default=str(defaults["aligned_tsv"]))
-    parser.add_argument("--bin", default=str(defaults["live_bin"]))
-    parser.add_argument("--baseline-output", default=str(defaults["baseline_tsv"]))
-    parser.add_argument("--identity-output", default=str(defaults["identity_tsv"]))
-    parser.add_argument("--summary-output", default=str(defaults["adjacent_tsv"]))
-    parser.add_argument("--changes-output", default=str(defaults["adjacent_changes_tsv"]))
-    parser.add_argument("--first-break-output", default=str(defaults["first_break_tsv"]))
-    parser.add_argument("--first-break-changes-output", default=str(defaults["first_break_changes_tsv"]))
-    parser.add_argument("--first-break-failures-output", default=str(defaults["first_break_failures_tsv"]))
+    parser.add_argument("--bin")
+    outputs = {
+        "baseline_output": "baseline_tsv", "identity_output": "identity_tsv",
+        "summary_output": "adjacent_tsv", "changes_output": "adjacent_changes_tsv",
+        "first_break_output": "first_break_tsv", "first_break_changes_output": "first_break_changes_tsv",
+        "first_break_failures_output": "first_break_failures_tsv",
+    }
+    for option in outputs:
+        parser.add_argument("--" + option.replace("_", "-"))
     parser.add_argument(
         "--allow-stale-bin",
         action="store_true",
         help="Debug only: skip the build-manifest freshness check for the canonical runtime bin.",
     )
     args = parser.parse_args()
+    runtime = layout()
+    directory = runtime.bin_dir / ".capr-work" / "order" / args.model
+    for option, archived_path in outputs.items():
+        if getattr(args, option) is None:
+            setattr(args, option, str(directory / defaults[archived_path].name))
+        elif Path(getattr(args, option)).resolve().parent == defaults[archived_path].parent.resolve():
+            parser.error(f"--{option.replace('_', '-')} cannot write into the archived summaries")
+    if args.bin is None:
+        args.bin = str(defaults["live_bin"] if args.model == "A" else
+                       runtime.bin_dir / "germanic-model-bins/old_english_B2.bin")
     if args.mode in {"adjacent-pilot", "first-break"} and not args.change:
         parser.error("--change is required for --mode adjacent-pilot and --mode first-break")
     if args.order_profile != DEFAULT_ORDER_PROFILE and args.mode != "first-break":
@@ -261,6 +280,8 @@ def inventory_rule_lookup(ordered: Sequence[ChangeInfo]) -> Dict[str, NeighborIn
             lookup[rule_name] = NeighborInfo(
                 row["sc_id"], row["display_name"], None, rule_name,
                 row["entry_type"])
+    for rule_name, (sc_id, name) in MODEL_SUPPORT.items():
+        lookup.setdefault(rule_name, NeighborInfo(sc_id, name, None, rule_name, "support_stage"))
     return lookup
 
 
@@ -282,13 +303,14 @@ def neighbors_for_change(change_id: str, ordered: Sequence[ChangeInfo]) -> Tuple
 
 
 def parse_english_proto_to_oe_order(germanic_path: Path) -> List[str]:
-    """Live experiment order: the raw member sequence of the production
-    EnglishProtoToOE composition, from the shared executable model."""
+    """Live experiment order, expanding the common tail for single-rule displacement."""
     order = oe_pipeline.composition_members_of(EXPERIMENT_ROOT, germanic_path)
     if not order:
         raise RuntimeError(
             f"{EXPERIMENT_ROOT} in {germanic_path} parsed to an empty rule list")
-    return order
+    return [component for member in order
+            for component in (oe_pipeline.composition_members_of(member, germanic_path)
+                              if member == "EnglishLateShared" else (member,))]
 
 
 def pwgmc_bundle_components(germanic_path: Path) -> List[str]:
@@ -305,7 +327,8 @@ def validate_expanded_pwgmc_components(germanic_path: Path) -> None:
     """The bundle's components must be consecutive named stages of the
     executable model, so expanding it in place is order-preserving."""
     components = pwgmc_bundle_components(germanic_path)
-    stage_names = [s.foma_identifier for s in oe_pipeline.named_stages()]
+    stage_names = [s.foma_identifier for s in oe_pipeline.parse_stages(germanic_path)
+                   if s.kind == "named"]
     try:
         start = stage_names.index(components[0])
     except ValueError as exc:
@@ -344,6 +367,8 @@ def resolve_first_break_order_profile(
     if order_profile == DEFAULT_ORDER_PROFILE:
         return list(live_order)
     if order_profile == EXPANDED_PWGMC_ORDER_PROFILE:
+        if PWGMC_BUNDLE not in live_order:
+            return list(live_order)
         return expand_pwgmc_changes(live_order, germanic_path)
     raise ValueError(f"Unknown order profile: {order_profile}")
 
@@ -1425,11 +1450,13 @@ def run_identity_variant(
     }
 
 
-def ensure_canonical_bin_fresh(bin_path: Path, allow_stale: bool) -> None:
+def ensure_canonical_bin_fresh(bin_path: Path, allow_stale: bool, model: str = "A") -> None:
     """Fail closed when the canonical runtime bin does not correspond to the
     current sources (build manifest contract). Explicit noncanonical --bin
     overrides are permitted but flagged as noncanonical provenance."""
-    canonical = repo_paths()["live_bin"].resolve()
+    runtime = layout()
+    canonical = (runtime.bin_dir / "germanic-model-bins/old_english_B2.bin"
+                 if model == "B2" else repo_paths()["live_bin"]).resolve()
     if bin_path != canonical:
         print(f"NONCANONICAL BIN: {bin_path} is not the canonical runtime bin "
               f"({canonical}); results have debug provenance only.",
@@ -1439,8 +1466,18 @@ def ensure_canonical_bin_fresh(bin_path: Path, allow_stale: bool) -> None:
         print("WARNING: --allow-stale-bin set; skipping build-manifest "
               "freshness check (debug provenance only).", file=sys.stderr)
         return
-    problems = check_build_manifest(
-        oe_pipeline.expected_snapshot_bins() + ["old_english.bin"])
+    if model == "B2":
+        from sc047_models import sha
+        try:
+            receipt = json.loads(bin_path.with_suffix(".json").read_text(encoding="utf-8"))
+            if (receipt["fst_sha256"] != sha(runtime.germanic_fst)
+                    or receipt["runner_sha256"] != sha(runtime.tools_dir / "sc047_models.py")
+                    or receipt["bin_sha256"] != sha(bin_path)):
+                raise ValueError("receipt digest mismatch")
+        except (OSError, ValueError, KeyError) as exc:
+            raise SystemExit(f"stale Model B2 application bin: {exc}; run the control-plane refresh")
+        return
+    problems = check_build_manifest(oe_pipeline.expected_snapshot_bins() + ["old_english.bin"])
     if problems:
         for problem in problems:
             print(f"STALE RUNTIME BINS: {problem}", file=sys.stderr)
@@ -1489,6 +1526,9 @@ def main() -> None:
         return info
 
     live_order = parse_english_proto_to_oe_order(germanic_path)
+    if args.model == "B2":
+        from sc047_models import model_orders
+        live_order = model_orders(live_order)["B2"]
     first_break_order = resolve_first_break_order_profile(live_order, args.order_profile, germanic_path)
 
     if args.mode == "first-break" and args.dry_run_order:
@@ -1496,7 +1536,7 @@ def main() -> None:
         print_order_profile(first_break_order, args.order_profile, change, ordered_inventory)
         return
 
-    ensure_canonical_bin_fresh(bin_path, args.allow_stale_bin)
+    ensure_canonical_bin_fresh(bin_path, args.allow_stale_bin, args.model)
 
     if args.mode == "validate-batch":
         rows = load_rows(tsv_path)

@@ -64,9 +64,14 @@ def test_all_foma_blocks_citations_and_semantic_tags_reach_both_books():
     chapters = registry.read_reader_sources()
     sources = [(book.READER_ROOT / r["reader_file"]).read_text() for r in manifest]
     sources += [(book.READER_ROOT / c["intro_file"]).read_text() for c in chapters]
+    sources.append((GERMANIC / "docs/assembly/sc047_preview/chronologies.md").read_text())
     reader = book.render()[book.OUT_MD]
     combined = (GERMANIC / "docs/assembly/capr_book_draft_alpha_01.md").read_text()
     combined = re.sub(r' (?:source_ref|occ_id)="[^"]+"', "", combined)
+    for text in (reader, combined):
+        discussion = "{#sc047-competing-chronologies .unnumbered}"
+        assert text.count(discussion) == 1
+        assert text.index(discussion) < text.index("{#rule-OEHeavySyllableNasalApocope}")
     for pattern in (r"```foma\n([\s\S]*?)```", r"@([A-Za-z][A-Za-z0-9_-]*)",
                     r"\{[^}\n]*\.(?:iv|lex|recon|pred)\b[^}\n]*\}"):
         expected = collections.Counter(x for text in sources for x in re.findall(pattern, text))

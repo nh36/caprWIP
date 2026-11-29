@@ -34,7 +34,7 @@ low rather than high front vowel it blocks
 [SC101 EAFLongAFronting](#rule-EAFLongAFronting). Compare *lǣwan*
 ‘betray’, in which inherited \emph{w} before a high front vowel
 does not block fronting. A and B2 change the end of the word before
-SC102 EAFHiatusWInsertion; the compatibility order does so after it.
-All preserve the relevant vowel context and yield *sāwan*.
+SC102 EAFHiatusWInsertion; the archived compatibility order did so after it.
+Both active models preserve the relevant vowel context and yield *sāwan*.
 The match demonstrates the protection, not direct phonetic insertion
 between the two low vowels [@RingeTaylor2014, pp. 150--152].

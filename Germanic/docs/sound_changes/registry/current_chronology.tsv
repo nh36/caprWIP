@@ -11,153 +11,153 @@
 # Physical exec_index also resolves stages outside the legacy numbered span.
 source_change_id	target_change_id	relation_type	direction_basis	evidence_basis	witness_role	source_cascade_position	target_cascade_position	source_exec_index	target_exec_index	order_check
 SC014	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		3		5		nonordering_observation
-SC014	SC087	no_break_search_boundary	later_boundary	boundary_observation		3	102	5	104	nonordering_observation
-SC015	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		18		20		nonordering_observation
-SC016	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		110		112		nonordering_observation
-SC016	SC017	superseded_experiment	later_boundary	archived_experiment	displacement_witness	110	19	112	21	superseded_experiment
-SC017	SC016	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	19	110	21	112	superseded_experiment
-SC017	SC016	one_sided_chronology	later_boundary	stage_entailed	feeding	19	110	21	112	consistent
-SC017	SC019	technical_computational	later_boundary	boundary_observation	displacement_witness	19	21	21	23	nonordering_observation
-SC018	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		20		22		nonordering_observation
-SC018	SC087	no_break_search_boundary	later_boundary	boundary_observation		20	102	22	104	nonordering_observation
-SC019	SC017	technical_computational	earlier_boundary	boundary_observation	displacement_witness	21	19	23	21	nonordering_observation
-SC019	SC020	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	21	22	23	24	consistent
-SC020	SC019	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	22	21	24	23	consistent
-SC020	SC040	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	22	91	24	93	consistent
-SC022	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		27		29		nonordering_observation
-SC022	SC087	no_break_search_boundary	later_boundary	boundary_observation		27	102	29	104	nonordering_observation
-SC023	PWGmcChanges	superseded_experiment	earlier_boundary	archived_experiment		6		8		superseded_experiment
-SC023	SC006	one_sided_chronology	later_boundary	stage_entailed	counterfeeding_negative	6	7	8	9	consistent
-SC023	SC047	broad_far_chronology	later_boundary	independently_demonstrated	counterfeeding_negative	6	56	8	58	consistent
-SC024	EarlyEnglishLineChanges	runner_limited_boundary	earlier_boundary	boundary_observation		5		7		nonordering_observation
-SC024	SC025	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	5	31	7	33	consistent
-SC024	SC101	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	5	33	7	35	consistent
-SC024	SC102	one_sided_chronology	later_boundary	independently_demonstrated	feeding	5	30	7	32	consistent
-SC102	SC101	no_break_search_boundary	later_boundary	boundary_observation		30	33	32	35	nonordering_observation
-SC025	SC004	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	31	35	33	37	consistent
-SC025	SC104	technical_computational	later_boundary	technical	feeding	31	32	33	34	consistent
-SC026	SC104	technical_computational	later_boundary	technical	feeding	28	32	30	34	consistent
-SC103	SC104	one_sided_chronology	later_boundary	independently_demonstrated	feeding	1	32	3	34	consistent
-SC103	SC028	one_sided_chronology	later_boundary	stage_entailed	feeding	1	14	3	16	consistent
-SC101	SC004	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	33	35	35	37	consistent
-SC101	SC056	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	33	63	35	65	consistent
-SC026	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		28		30		nonordering_observation
-SC026	SC027	technical_computational	later_boundary	technical	feeding	28	29	30	31	consistent
-SC027	SC026	technical_computational	earlier_boundary	technical	feeding	29	28	31	30	consistent
-SC027	SC087	no_break_search_boundary	later_boundary	boundary_observation		29	102	31	104	nonordering_observation
-SC010	SC029	one_sided_chronology	later_boundary	independently_demonstrated	feeding	12	36	14	38	consistent
-SC029	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		36		38		nonordering_observation
-SC029	SC030	reciprocal_chronology	later_boundary	independently_demonstrated	feeding	36	37	38	39	consistent
-SC030	SC029	reciprocal_chronology	earlier_boundary	independently_demonstrated	feeding	37	36	39	38	consistent
-SC030	SC032	reciprocal_chronology	later_boundary	independently_demonstrated	feeding	37	41	39	43	consistent
-SC008	SC031	one_sided_chronology	later_boundary	independently_demonstrated	feeding	9	10	11	12	consistent
-SC032	SC030	reciprocal_chronology	earlier_boundary	independently_demonstrated	feeding	41	37	43	39	consistent
-SC032	SC040	technical_computational	later_boundary	technical	displacement_witness	41	91	43	93	consistent
-SC031	SC032	one_sided_chronology	later_boundary	independently_demonstrated	feeding	10	41	12	43	consistent
-SC036	SC004	superseded_experiment	earlier_boundary	archived_experiment	feeding	45	35	47	37	superseded_experiment
-SC036	SC019	superseded_experiment	earlier_boundary	archived_experiment	feeding	45	21	47	23	superseded_experiment
-SC036	SC040	technical_computational	later_boundary	technical	feeding	45	91	47	93	consistent
-SC036	SC038	technical_computational	earlier_boundary	technical	feeding	45	44	47	46	consistent
-SC036	SC107	technical_computational	later_boundary	technical	bleeding	45	50	47	52	consistent
-SC036	SC059	technical_computational	later_boundary	technical	feeding	45	68	47	70	consistent
-SC037	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		43		45		nonordering_observation
-SC037	SC038	superseded_experiment	later_boundary	archived_experiment		43	44	45	46	superseded_experiment
-SC039	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		46		48		nonordering_observation
-SC039	SC040	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	46	91	48	93	consistent
-SC040	SC039	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	91	46	93	48	superseded_experiment
-SC040	SC072	superseded_experiment	later_boundary	archived_experiment	displacement_witness	91	87	93	89	superseded_experiment
-SC072	SC040	one_sided_chronology	later_boundary	stage_entailed	stage_entailed	87	91	89	93	consistent
-SC041	SC020	broad_far_chronology	earlier_boundary	independently_demonstrated	feeding	47	22	49	24	consistent
-SC041	SC046	one_sided_chronology	later_boundary	independently_demonstrated	bleeding	47	55	49	57	consistent
-SC042	SC020	one_sided_chronology	earlier_boundary	independently_demonstrated	feeding	49	22	51	24	consistent
-SC042	SC108	technical_computational	later_boundary	technical	feeding	49	52	51	54	consistent
-SC108	SC042	technical_computational	earlier_boundary	technical	feeding	52	49	54	51	consistent
-SC043	SC044	one_sided_chronology	later_boundary	independently_demonstrated	feeding	51	53	53	55	consistent
-SC044	SC043	technical_computational	earlier_boundary	technical	feeding	53	51	55	53	consistent
-SC044	SC045	one_sided_chronology	later_boundary	independently_demonstrated	bleeding	53	54	55	56	consistent
-SC044	SC055	one_sided_chronology	later_boundary	independently_demonstrated	feeding	53	64	55	66	consistent
-SC045	SC044	technical_computational	earlier_boundary	technical	counterbleeding_negative	54	53	56	55	consistent
-SC045	SC060	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	54	69	56	71	consistent
-SC046	SC043	technical_computational	earlier_boundary	technical	displacement_witness	55	51	57	53	consistent
-SC046	SC048	technical_computational	later_boundary	technical	displacement_witness	55	57	57	59	consistent
-SC047	SC034	technical_computational	earlier_boundary	technical	displacement_witness	56	42	58	44	consistent
-SC047	SC048	technical_computational	later_boundary	technical	displacement_witness	56	57	58	59	consistent
-SC048	SC047	technical_computational	earlier_boundary	technical	displacement_witness	57	56	59	58	consistent
-SC048	SC059	technical_computational	later_boundary	technical	displacement_witness	57	68	59	70	consistent
-SC049	SC037	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	73	43	75	45	superseded_experiment
-SC049	SC087	no_break_search_boundary	later_boundary	boundary_observation		73	102	75	104	nonordering_observation
-SC050	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		58		60		nonordering_observation
-SC050	SC052	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	58	60	60	62	consistent
-SC051	SC046	technical_computational	earlier_boundary	technical	displacement_witness	59	55	61	57	consistent
-SC051	SC056	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	59	63	61	65	consistent
-SC052	SC050	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	60	58	62	60	consistent
-SC052	SC055	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	60	64	62	66	consistent
-SC053	PWGmcChanges	superseded_experiment	earlier_boundary	archived_experiment		62		64		superseded_experiment
-SC053	SC087	superseded_experiment	later_boundary	archived_experiment		62	102	64	104	superseded_experiment
-SC053	SC085	one_sided_chronology	later_boundary	stage_entailed	feeding	62	100	64	102	consistent
-SC054	SC020	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	65	22	67	24	consistent
-SC054	SC063	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	65	75	67	77	consistent
-SC055	SC052	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	64	60	66	62	consistent
-SC057	SC052	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	67	60	69	62	consistent
-SC057	SC087	no_break_search_boundary	later_boundary	boundary_observation		67	102	69	104	nonordering_observation
+SC014	SC087	no_break_search_boundary	later_boundary	boundary_observation		3	106	5	108	nonordering_observation
+SC015	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		27		29		nonordering_observation
+SC016	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		114		116		nonordering_observation
+SC016	SC017	superseded_experiment	later_boundary	archived_experiment	displacement_witness	114	13	116	15	superseded_experiment
+SC017	SC016	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	13	114	15	116	superseded_experiment
+SC017	SC016	one_sided_chronology	later_boundary	stage_entailed	feeding	13	114	15	116	consistent
+SC017	SC019	technical_computational	later_boundary	boundary_observation	displacement_witness	13	15	15	17	nonordering_observation
+SC018	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		28		30		nonordering_observation
+SC018	SC087	no_break_search_boundary	later_boundary	boundary_observation		28	106	30	108	nonordering_observation
+SC019	SC017	technical_computational	earlier_boundary	boundary_observation	displacement_witness	15	13	17	15	nonordering_observation
+SC019	SC020	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	15	16	17	18	consistent
+SC020	SC019	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	16	15	18	17	consistent
+SC020	SC040	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	16	95	18	97	consistent
+SC022	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		32		34		nonordering_observation
+SC022	SC087	no_break_search_boundary	later_boundary	boundary_observation		32	106	34	108	nonordering_observation
+SC023	PWGmcChanges	superseded_experiment	earlier_boundary	archived_experiment		7		9		superseded_experiment
+SC023	SC006	one_sided_chronology	later_boundary	stage_entailed	counterfeeding_negative	7	8	9	10	consistent
+SC023	SC047	broad_far_chronology	later_boundary	independently_demonstrated	counterfeeding_negative	7	19	9	21	consistent
+SC024	EarlyEnglishLineChanges	runner_limited_boundary	earlier_boundary	boundary_observation		6		8		nonordering_observation
+SC024	SC025	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	6	36	8	38	consistent
+SC024	SC101	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	6	38	8	40	consistent
+SC024	SC102	one_sided_chronology	later_boundary	independently_demonstrated	feeding	6	35	8	37	consistent
+SC102	SC101	no_break_search_boundary	later_boundary	boundary_observation		35	38	37	40	nonordering_observation
+SC025	SC004	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	36	40	38	42	consistent
+SC025	SC104	technical_computational	later_boundary	technical	feeding	36	37	38	39	consistent
+SC026	SC104	technical_computational	later_boundary	technical	feeding	33	37	35	39	consistent
+SC103	SC104	one_sided_chronology	later_boundary	independently_demonstrated	feeding	1	37	3	39	consistent
+SC103	SC028	one_sided_chronology	later_boundary	stage_entailed	feeding	1	23	3	25	consistent
+SC101	SC004	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	38	40	40	42	consistent
+SC101	SC056	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	38	66	40	68	consistent
+SC026	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		33		35		nonordering_observation
+SC026	SC027	technical_computational	later_boundary	technical	feeding	33	34	35	36	consistent
+SC027	SC026	technical_computational	earlier_boundary	technical	feeding	34	33	36	35	consistent
+SC027	SC087	no_break_search_boundary	later_boundary	boundary_observation		34	106	36	108	nonordering_observation
+SC010	SC029	one_sided_chronology	later_boundary	independently_demonstrated	feeding	21	41	23	43	consistent
+SC029	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		41		43		nonordering_observation
+SC029	SC030	reciprocal_chronology	later_boundary	independently_demonstrated	feeding	41	42	43	44	consistent
+SC030	SC029	reciprocal_chronology	earlier_boundary	independently_demonstrated	feeding	42	41	44	43	consistent
+SC030	SC032	reciprocal_chronology	later_boundary	independently_demonstrated	feeding	42	46	44	48	consistent
+SC008	SC031	one_sided_chronology	later_boundary	independently_demonstrated	feeding	10	11	12	13	consistent
+SC032	SC030	reciprocal_chronology	earlier_boundary	independently_demonstrated	feeding	46	42	48	44	consistent
+SC032	SC040	technical_computational	later_boundary	technical	displacement_witness	46	95	48	97	consistent
+SC031	SC032	one_sided_chronology	later_boundary	independently_demonstrated	feeding	11	46	13	48	consistent
+SC036	SC004	superseded_experiment	earlier_boundary	archived_experiment	feeding	50	40	52	42	superseded_experiment
+SC036	SC019	superseded_experiment	earlier_boundary	archived_experiment	feeding	50	15	52	17	superseded_experiment
+SC036	SC040	technical_computational	later_boundary	technical	feeding	50	95	52	97	consistent
+SC036	SC038	technical_computational	earlier_boundary	technical	feeding	50	49	52	51	consistent
+SC036	SC107	technical_computational	later_boundary	technical	bleeding	50	54	52	56	consistent
+SC036	SC059	technical_computational	later_boundary	technical	feeding	50	72	52	74	consistent
+SC037	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		48		50		nonordering_observation
+SC037	SC038	superseded_experiment	later_boundary	archived_experiment		48	49	50	51	superseded_experiment
+SC039	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		51		53		nonordering_observation
+SC039	SC040	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	51	95	53	97	consistent
+SC040	SC039	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	95	51	97	53	superseded_experiment
+SC040	SC072	superseded_experiment	later_boundary	archived_experiment	displacement_witness	95	91	97	93	superseded_experiment
+SC072	SC040	one_sided_chronology	later_boundary	stage_entailed	stage_entailed	91	95	93	97	consistent
+SC041	SC020	broad_far_chronology	earlier_boundary	independently_demonstrated	feeding	17	16	19	18	consistent
+SC041	SC046	one_sided_chronology	later_boundary	independently_demonstrated	bleeding	17	59	19	61	consistent
+SC042	SC020	one_sided_chronology	earlier_boundary	independently_demonstrated	feeding	53	16	55	18	consistent
+SC042	SC108	technical_computational	later_boundary	technical	feeding	53	56	55	58	consistent
+SC108	SC042	technical_computational	earlier_boundary	technical	feeding	56	53	58	55	consistent
+SC043	SC044	one_sided_chronology	later_boundary	independently_demonstrated	feeding	55	57	57	59	consistent
+SC044	SC043	technical_computational	earlier_boundary	technical	feeding	57	55	59	57	consistent
+SC044	SC045	one_sided_chronology	later_boundary	independently_demonstrated	bleeding	57	58	59	60	consistent
+SC044	SC055	one_sided_chronology	later_boundary	independently_demonstrated	feeding	57	67	59	69	consistent
+SC045	SC044	technical_computational	earlier_boundary	technical	counterbleeding_negative	58	57	60	59	consistent
+SC045	SC060	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	58	73	60	75	consistent
+SC046	SC043	technical_computational	earlier_boundary	technical	displacement_witness	59	55	61	57	consistent
+SC046	SC048	technical_computational	later_boundary	technical	displacement_witness	59	60	61	62	consistent
+SC047	SC034	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	19	47	21	49	superseded_experiment
+SC047	SC048	technical_computational	later_boundary	technical	displacement_witness	19	60	21	62	consistent
+SC048	SC047	technical_computational	earlier_boundary	technical	displacement_witness	60	19	62	21	consistent
+SC048	SC059	technical_computational	later_boundary	technical	displacement_witness	60	72	62	74	consistent
+SC049	SC037	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	77	48	79	50	superseded_experiment
+SC049	SC087	no_break_search_boundary	later_boundary	boundary_observation		77	106	79	108	nonordering_observation
+SC050	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		61		63		nonordering_observation
+SC050	SC052	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	61	63	63	65	consistent
+SC051	SC046	technical_computational	earlier_boundary	technical	displacement_witness	62	59	64	61	consistent
+SC051	SC056	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	62	66	64	68	consistent
+SC052	SC050	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	63	61	65	63	consistent
+SC052	SC055	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	63	67	65	69	consistent
+SC053	PWGmcChanges	superseded_experiment	earlier_boundary	archived_experiment		65		67		superseded_experiment
+SC053	SC087	superseded_experiment	later_boundary	archived_experiment		65	106	67	108	superseded_experiment
+SC053	SC085	one_sided_chronology	later_boundary	stage_entailed	feeding	65	104	67	106	consistent
+SC054	SC020	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	68	16	70	18	consistent
+SC054	SC063	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	68	79	70	81	consistent
+SC055	SC052	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	67	63	69	65	consistent
+SC057	SC052	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	71	63	73	65	consistent
+SC057	SC087	no_break_search_boundary	later_boundary	boundary_observation		71	106	73	108	nonordering_observation
 SC058	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation						nonordering_observation
-SC058	SC087	no_break_search_boundary	later_boundary	boundary_observation			102		104	nonordering_observation
-SC059	SC048	technical_computational	earlier_boundary	technical	displacement_witness	68	57	70	59	consistent
-SC059	SC078	technical_computational	later_boundary	technical	displacement_witness	68	93	70	95	consistent
-SC060	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	69	64	71	66	consistent
-SC060	SC087	no_break_search_boundary	later_boundary	boundary_observation		69	102	71	104	nonordering_observation
-SC061	SC023	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	70	6	72	8	consistent
-SC061	SC087	no_break_search_boundary	later_boundary	boundary_observation		70	102	72	104	nonordering_observation
-SC063	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	75	64	77	66	consistent
-SC063	SC072	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	75	87	77	89	consistent
-SC064	SC041	technical_computational	earlier_boundary	technical	feeding	48	47	50	49	consistent
-SC064	SC072	technical_computational	later_boundary	technical	feeding	48	87	50	89	consistent
-SC065	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		76		78		nonordering_observation
-SC065	SC055	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	76	64	78	66	superseded_experiment
-SC065	SC087	no_break_search_boundary	later_boundary	boundary_observation		76	102	78	104	nonordering_observation
-SC066	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	78	64	80	66	consistent
-SC066	SC068	superseded_experiment	later_boundary	archived_experiment	displacement_witness	78	81	80	83	superseded_experiment
-SC067	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		80		82		nonordering_observation
-SC067	SC087	no_break_search_boundary	later_boundary	boundary_observation		80	102	82	104	nonordering_observation
-SC068	SC066	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	81	78	83	80	superseded_experiment
-SC068	SC087	no_break_search_boundary	later_boundary	boundary_observation		81	102	83	104	nonordering_observation
-SC069	SC023	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	82	6	84	8	superseded_experiment
-SC069	SC087	no_break_search_boundary	later_boundary	boundary_observation		82	102	84	104	nonordering_observation
-SC070	SC052	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	83	60	85	62	consistent
-SC070	SC071	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	83	84	85	86	consistent
-SC071	SC070	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	84	83	86	85	consistent
-SC071	SC087	no_break_search_boundary	later_boundary	boundary_observation		84	102	86	104	nonordering_observation
-SC072	SC064	technical_computational	earlier_boundary	technical	feeding	87	48	89	50	consistent
-SC072	SC073	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	87	88	89	90	consistent
-SC073	SC072	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	88	87	90	89	consistent
-SC073	SC085	technical_computational	later_boundary	boundary_observation	displacement_witness	88	100	90	102	nonordering_observation
-SC074	SC072	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	89	87	91	89	consistent
-SC074	SC075	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	89	90	91	92	consistent
-SC075	SC074	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	90	89	92	91	consistent
-SC075	SC087	no_break_search_boundary	later_boundary	boundary_observation		90	102	92	104	nonordering_observation
-SC076	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		92		94		nonordering_observation
-SC076	SC087	no_break_search_boundary	later_boundary	boundary_observation		92	102	94	104	nonordering_observation
-SC078	SC070	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	93	83	95	85	consistent
-SC078	SC086	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	93	101	95	103	consistent
-SC079	SC055	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	94	64	96	66	consistent
-SC079	SC080	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	94	95	96	97	consistent
-SC080	SC079	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	95	94	97	96	consistent
-SC080	SC087	no_break_search_boundary	later_boundary	boundary_observation		95	102	97	104	nonordering_observation
-SC081	SC055	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	96	64	98	66	consistent
-SC081	SC082	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	96	97	98	99	consistent
-SC082	SC081	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	97	96	99	98	consistent
-SC082	SC083	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	97	98	99	100	consistent
-SC083	SC082	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	98	97	100	99	consistent
-SC083	SC087	no_break_search_boundary	later_boundary	boundary_observation		98	102	100	104	nonordering_observation
-SC085	SC073	technical_computational	earlier_boundary	boundary_observation	displacement_witness	100	88	102	90	nonordering_observation
-SC085	SC086	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	100	101	102	103	consistent
-SC086	SC085	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	101	100	103	102	consistent
-SC086	SC087	no_break_search_boundary	later_boundary	boundary_observation		101	102	103	104	nonordering_observation
-SC087	SC044	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	102	53	104	55	consistent
-SC087	RUNNER_LIMIT	runner_limited_boundary	later_boundary	boundary_observation		102		104		nonordering_observation
-SC056	SC055	one_sided_chronology	later_boundary	independently_demonstrated	feeding	63	64	65	66	consistent
-SC035	SC107	technical_computational	earlier_boundary	technical	feeding	61	50	63	52	consistent
-SC035	SC052	technical_computational	earlier_boundary	technical	feeding	61	60	63	62	consistent
-SC065	SC068	superseded_experiment	later_boundary	archived_experiment	feeding	76	81	78	83	superseded_experiment
-SC063	SC068	one_sided_chronology	later_boundary	independently_demonstrated	feeding	75	81	77	83	consistent
-SC055	SC054	one_sided_chronology	later_boundary	stage_entailed	source_witness	64	65	66	67	consistent
+SC058	SC087	no_break_search_boundary	later_boundary	boundary_observation			106		108	nonordering_observation
+SC059	SC048	technical_computational	earlier_boundary	technical	displacement_witness	72	60	74	62	consistent
+SC059	SC078	technical_computational	later_boundary	technical	displacement_witness	72	97	74	99	consistent
+SC060	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	73	67	75	69	consistent
+SC060	SC087	no_break_search_boundary	later_boundary	boundary_observation		73	106	75	108	nonordering_observation
+SC061	SC023	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	74	7	76	9	consistent
+SC061	SC087	no_break_search_boundary	later_boundary	boundary_observation		74	106	76	108	nonordering_observation
+SC063	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	79	67	81	69	consistent
+SC063	SC072	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	79	91	81	93	consistent
+SC064	SC041	technical_computational	earlier_boundary	technical	feeding	52	17	54	19	consistent
+SC064	SC072	technical_computational	later_boundary	technical	feeding	52	91	54	93	consistent
+SC065	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		80		82		nonordering_observation
+SC065	SC055	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	80	67	82	69	superseded_experiment
+SC065	SC087	no_break_search_boundary	later_boundary	boundary_observation		80	106	82	108	nonordering_observation
+SC066	SC055	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	82	67	84	69	consistent
+SC066	SC068	superseded_experiment	later_boundary	archived_experiment	displacement_witness	82	85	84	87	superseded_experiment
+SC067	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		84		86		nonordering_observation
+SC067	SC087	no_break_search_boundary	later_boundary	boundary_observation		84	106	86	108	nonordering_observation
+SC068	SC066	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	85	82	87	84	superseded_experiment
+SC068	SC087	no_break_search_boundary	later_boundary	boundary_observation		85	106	87	108	nonordering_observation
+SC069	SC023	superseded_experiment	earlier_boundary	archived_experiment	displacement_witness	86	7	88	9	superseded_experiment
+SC069	SC087	no_break_search_boundary	later_boundary	boundary_observation		86	106	88	108	nonordering_observation
+SC070	SC052	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	87	63	89	65	consistent
+SC070	SC071	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	87	88	89	90	consistent
+SC071	SC070	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	88	87	90	89	consistent
+SC071	SC087	no_break_search_boundary	later_boundary	boundary_observation		88	106	90	108	nonordering_observation
+SC072	SC064	technical_computational	earlier_boundary	technical	feeding	91	52	93	54	consistent
+SC072	SC073	broad_far_chronology	later_boundary	independently_demonstrated	displacement_witness	91	92	93	94	consistent
+SC073	SC072	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	92	91	94	93	consistent
+SC073	SC085	technical_computational	later_boundary	boundary_observation	displacement_witness	92	104	94	106	nonordering_observation
+SC074	SC072	one_sided_chronology	earlier_boundary	independently_demonstrated	displacement_witness	93	91	95	93	consistent
+SC074	SC075	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	93	94	95	96	consistent
+SC075	SC074	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	94	93	96	95	consistent
+SC075	SC087	no_break_search_boundary	later_boundary	boundary_observation		94	106	96	108	nonordering_observation
+SC076	PWGmcChanges	runner_limited_boundary	earlier_boundary	boundary_observation		96		98		nonordering_observation
+SC076	SC087	no_break_search_boundary	later_boundary	boundary_observation		96	106	98	108	nonordering_observation
+SC078	SC070	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	97	87	99	89	consistent
+SC078	SC086	one_sided_chronology	later_boundary	independently_demonstrated	displacement_witness	97	105	99	107	consistent
+SC079	SC055	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	98	67	100	69	consistent
+SC079	SC080	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	98	99	100	101	consistent
+SC080	SC079	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	99	98	101	100	consistent
+SC080	SC087	no_break_search_boundary	later_boundary	boundary_observation		99	106	101	108	nonordering_observation
+SC081	SC055	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	100	67	102	69	consistent
+SC081	SC082	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	100	101	102	103	consistent
+SC082	SC081	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	101	100	103	102	consistent
+SC082	SC083	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	101	102	103	104	consistent
+SC083	SC082	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	102	101	104	103	consistent
+SC083	SC087	no_break_search_boundary	later_boundary	boundary_observation		102	106	104	108	nonordering_observation
+SC085	SC073	technical_computational	earlier_boundary	boundary_observation	displacement_witness	104	92	106	94	nonordering_observation
+SC085	SC086	reciprocal_chronology	later_boundary	independently_demonstrated	displacement_witness	104	105	106	107	consistent
+SC086	SC085	reciprocal_chronology	earlier_boundary	independently_demonstrated	displacement_witness	105	104	107	106	consistent
+SC086	SC087	no_break_search_boundary	later_boundary	boundary_observation		105	106	107	108	nonordering_observation
+SC087	SC044	broad_far_chronology	earlier_boundary	independently_demonstrated	displacement_witness	106	57	108	59	consistent
+SC087	RUNNER_LIMIT	runner_limited_boundary	later_boundary	boundary_observation		106		108		nonordering_observation
+SC056	SC055	one_sided_chronology	later_boundary	independently_demonstrated	feeding	66	67	68	69	consistent
+SC035	SC107	technical_computational	earlier_boundary	technical	feeding	64	54	66	56	consistent
+SC035	SC052	technical_computational	earlier_boundary	technical	feeding	64	63	66	65	consistent
+SC065	SC068	superseded_experiment	later_boundary	archived_experiment	feeding	80	85	82	87	superseded_experiment
+SC063	SC068	one_sided_chronology	later_boundary	independently_demonstrated	feeding	79	85	81	87	consistent
+SC055	SC054	one_sided_chronology	later_boundary	stage_entailed	source_witness	67	68	69	70	consistent

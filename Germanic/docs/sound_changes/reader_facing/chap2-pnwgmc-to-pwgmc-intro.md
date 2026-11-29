@@ -33,7 +33,8 @@ generalization of endingless nominatives through the athematic consonant
 stems, complete before Proto-West Germanic: none of the West Germanic
 daughters shows any ending in this class [@RingeTaylor2014, p. 118]. It is
 the earliest of the three historically distinct final-`*z` developments; the
-other two (SC020 and SC097) open Chapter 3.
+other two (SC020 and SC097) recur in Chapter 3, on either side of the
+low-vowel-loss and gemination sequence in Model A.
 
 Barrack's formal cascade covers the same final-syllable territory with a
 family of rules keyed to Campbell's paragraphs: rhotacism and the loss and

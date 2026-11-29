@@ -53,15 +53,15 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 300
+- `diagnostic_comparator`: 301
 - `example_input`: 58
 - `expected_output`: 56
-- `model_stage`: 126
-- `notation_or_segment`: 1093
+- `model_stage`: 137
+- `notation_or_segment`: 1136
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 591
-- Reader-facing include_in_example_index=no: 1093
+- Reader-facing include_in_example_index=yes: 603
+- Reader-facing include_in_example_index=no: 1136
 
 ## Print-unique entry audit
 
@@ -160,23 +160,23 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 300
+- `diagnostic_comparator`: 301
 - `example_input`: 58
 - `expected_output`: 56
-- `model_stage`: 126
+- `model_stage`: 137
 - `yielded_output`: 51
 
 ### Included rows by inferred language
 
-- `unknown`: 176
+- `unknown`: 185
 - `german`: 1
 - `goth`: 18
 - `lat`: 1
 - `nsgmc`: 4
-- `oe`: 113
+- `oe`: 114
 - `ofris`: 4
-- `ohg`: 9
-- `on`: 14
+- `ohg`: 10
+- `on`: 15
 - `os`: 3
 - `pgmc`: 141
 - `pie`: 5
@@ -186,11 +186,11 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 434
-- `yes`: 157
+- `no`: 444
+- `yes`: 159
 
-- Included whole-form rows with asterisks: 417
-- Included whole-form rows without asterisks: 174
+- Included whole-form rows with asterisks: 428
+- Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
 
@@ -234,10 +234,10 @@ _None._
 ## Reader-facing example rows (sample)
 
 - `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1021)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1044)
-- `*i` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1056)
-- `*fiskaz` (pgmc, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1057)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1071)
-- `hence` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1088)
-- `*e` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1110)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1012)
+- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1019)
+- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
+- `*z` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
+- `*rast` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1040)
+- `*ǭ` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1043)

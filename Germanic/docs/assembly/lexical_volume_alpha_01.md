@@ -23,7 +23,7 @@ The result is a lexical catalogue rather than a separate report on citation meth
 
 ## Transducer and derivation method
 
-Four objects must be distinguished in every derivation: the citation reconstruction, the selected input, the transducer outcome, and the Old English target. The summary identifies them where they differ; the boxed trace then divides the changes into Earlier Germanic and Old English stages. This standalone edition uses the compatibility cascade and its editorial classes; the combined book and model companions give the active A and B2 traces.
+Four objects must be distinguished in every derivation: the citation reconstruction, the selected input, the transducer outcome, and the Old English target. The summary identifies them where they differ; the boxed Model A trace then divides the changes into Earlier Germanic and Old English stages. The combined book's Model B2 appendix explains the alternative derivations.
 
 ## Derivation classes
 
@@ -152,7 +152,7 @@ Proto input: _\*bákaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -160,7 +160,9 @@ Proto input: _\*bákaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*bákan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -173,9 +175,8 @@ Proto input: _\*bákaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*bækaną} \\
-\mbox{OE A Restoration} & \emph{*bakaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*bakan} \\
+\mbox{EAF Brightening} & \emph{*bækan} \\
+\mbox{OE A Restoration} & \emph{*bakan} \\
 \mbox{OE Secondary Nasalization} & \emph{*bakąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*bakan} \\
 \end{tabularx}
@@ -219,7 +220,7 @@ Bosworth-Toller and Clark Hall both record [_bacan_]{.iv lang=oe sort=bacan sour
 
 #### Development to Old English
 
-From [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:1"} 'bake', Anglo-Frisian brightening first gives [bækaną]{.recon} 'bake'. A-restoration then returns the stem vowel to _a_ before single _k_ plus the back-vocalic infinitive suffix, and later apocope and weak-tail reduction yield [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:2"} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:3"} > [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:4"}.
+From [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:1"} 'bake', nasal apocope leaves \emph{*bákan} in both models. Anglo-Frisian brightening gives [bækan]{.recon} 'bake'. A-restoration then returns the stem vowel to _a_ before single _k_ plus the back-vocalic infinitive suffix, and the remaining weak-tail adjustments yield [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:2"} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:3"} > [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:4"}.
 
 ### bed — OE _bedd_
 
@@ -357,8 +358,8 @@ Proto input: _\*bigínnaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -366,7 +367,9 @@ Proto input: _\*bigínnaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*bigínnan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -378,8 +381,7 @@ Proto input: _\*bigínnaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*bigínnan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
 \mbox{OE Secondary Nasalization} & \emph{*bigínnąn} \\
 \mbox{OE Velar Palatalization} & \emph{*biʝínnąn} \\
 \mbox{OE Prefix I Reduction} & \emph{*beʝínnąn} \\
@@ -424,7 +426,7 @@ Proto input: _\*lḗwijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -432,9 +434,10 @@ Proto input: _\*lḗwijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*lāwijaną} \\
-\mbox{EAF Long A Fronting} & \emph{*lǣwijaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*lāwijan} \\
+\mbox{EAF Long A Fronting} & \emph{*lǣwijan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -448,7 +451,6 @@ Proto input: _\*lḗwijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*lǣwijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*lǣwijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*lǣwjąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*lǣwjan} \\
@@ -632,7 +634,7 @@ Proto input: _\*báiną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -640,13 +642,15 @@ Proto input: _\*báiną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*báin} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Ai Monophthongization} & \emph{*bāną} \\
+\mbox{EAF Ai Monophthongization} & \emph{*bān} \\
 \end{tabularx}
 \end{minipage}
 &
@@ -654,9 +658,7 @@ Proto input: _\*báiną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*bān} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -784,7 +786,7 @@ Proto input: _\*búrōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -792,8 +794,9 @@ Proto input: _\*búrōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*bórōjaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*bórōjan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -807,7 +810,6 @@ Proto input: _\*búrōjaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*bórōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*bórōjąn} \\
 \mbox{OE I Umlaut} & \emph{*bórējąn} \\
 \mbox{OE Med Long Short} & \emph{*bórejąn} \\
@@ -942,7 +944,7 @@ Proto input: _\*báugijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -950,7 +952,9 @@ Proto input: _\*báugijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*báugijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -962,10 +966,9 @@ Proto input: _\*báugijaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Au Brightening} & \emph{*báeugijaną} \\
-\mbox{OE Diphthong Leveling} & \emph{*bēagijaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*bēagijan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Au Brightening} & \emph{*báeugijan} \\
+\mbox{OE Diphthong Leveling} & \emph{*bēagijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*bēagijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*bēagjąn} \\
 \mbox{OE Velar Palatalization} & \emph{*bēaʝjąn} \\
@@ -1069,7 +1072,7 @@ Proto input: _\*kálbaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1079,6 +1082,7 @@ Proto input: _\*kálbaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*kálba} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*kálb} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1092,7 +1096,6 @@ Proto input: _\*kálbaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*kálb} \\
 \mbox{EAF Brightening} & \emph{*kælb} \\
 \mbox{OE Breaking} & \emph{*kealb} \\
 \mbox{OE Velar Palatalization} & \emph{*ʧealb} \\
@@ -1132,7 +1135,7 @@ Proto input: _\*rúkkaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1143,6 +1146,7 @@ Proto input: _\*rúkkaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*rókkaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*rókka} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*rókk} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1155,9 +1159,7 @@ Proto input: _\*rúkkaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*rókk} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -1196,7 +1198,7 @@ Proto input: _\*kúrną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1206,6 +1208,7 @@ Proto input: _\*kúrną_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*kórną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*kórn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1218,9 +1221,7 @@ Proto input: _\*kúrną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*kórn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -1255,7 +1256,7 @@ Proto input: _\*skútilaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1263,8 +1264,9 @@ Proto input: _\*skútilaz_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*skútila} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*skútil} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1278,7 +1280,6 @@ Proto input: _\*skútilaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*skútil} \\
 \mbox{OE Sk Palatalization} & \emph{*ʃútil} \\
 \mbox{OE I Umlaut} & \emph{*ʃytil} \\
 OE Med Unstressed I Lowering1 & \emph{*ʃytel} \\
@@ -1541,7 +1542,7 @@ Proto input: _\*dúrą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1551,6 +1552,7 @@ Proto input: _\*dúrą_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*dórą} \\
+OE Heavy Syllable Nasal Apocope & \emph{*dór} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1563,9 +1565,7 @@ Proto input: _\*dúrą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*dór} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -1600,7 +1600,7 @@ Proto input: _\*fáraną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1608,7 +1608,9 @@ Proto input: _\*fáraną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*fáran} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -1621,9 +1623,8 @@ Proto input: _\*fáraną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*færaną} \\
-\mbox{OE A Restoration} & \emph{*faraną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*faran} \\
+\mbox{EAF Brightening} & \emph{*færan} \\
+\mbox{OE A Restoration} & \emph{*faran} \\
 \mbox{OE Secondary Nasalization} & \emph{*farąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*faran} \\
 \end{tabularx}
@@ -1661,7 +1662,7 @@ Proto input: _\*féllą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -1669,7 +1670,9 @@ Proto input: _\*féllą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*féll} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -1681,9 +1684,7 @@ Proto input: _\*féllą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*féll} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -1728,6 +1729,7 @@ Proto input: _\*fárnaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*fárna} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*fárn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -1741,7 +1743,6 @@ Proto input: _\*fárnaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*fárn} \\
 \mbox{EAF Brightening} & \emph{*færn} \\
 \mbox{OE Breaking} & \emph{*fearn} \\
 \end{tabularx}
@@ -1788,8 +1789,8 @@ Proto input: _\*félθuz_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAFL Th Voicing} & \emph{*félduz} \\
-\mbox{EAF Final Z Deletion} & \emph{*féldu} \\
+\mbox{EAF Final Z Deletion} & \emph{*félθu} \\
+\mbox{EAFL Th Voicing} & \emph{*féldu} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -2506,7 +2507,7 @@ Proto input: _\*fléuganą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -2514,7 +2515,9 @@ Proto input: _\*fléuganą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*fléugan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -2526,9 +2529,8 @@ Proto input: _\*fléuganą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Diphthong Leveling} & \emph{*flēoganą} \\
-OE Heavy Syllable Nasal Apocope & \emph{*flēogan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*flēogan} \\
 \mbox{OE Secondary Nasalization} & \emph{*flēogąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*flēogan} \\
 \end{tabularx}
@@ -2570,7 +2572,7 @@ Proto input: _\*léusaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -2578,7 +2580,9 @@ Proto input: _\*léusaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*léusan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -2590,9 +2594,8 @@ Proto input: _\*léusaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Diphthong Leveling} & \emph{*lēosaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*lēosan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*lēosan} \\
 \mbox{OE Secondary Nasalization} & \emph{*lēosąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*lēosan} \\
 \end{tabularx}
@@ -2704,7 +2707,7 @@ Proto input: _\*gángaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -2714,6 +2717,7 @@ Proto input: _\*gángaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*gánga} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*gáng} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -2726,9 +2730,7 @@ Proto input: _\*gángaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*gáng} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -3040,7 +3042,7 @@ Proto input: _\*gébaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3048,7 +3050,9 @@ Proto input: _\*gébaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*géban} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -3061,7 +3065,6 @@ Proto input: _\*gébaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*géban} \\
 \mbox{OE Secondary Nasalization} & \emph{*gébąn} \\
 \mbox{OE Velar Palatalization} & \emph{*ʝébąn} \\
 OE Ws Palatal Diphthongization & \emph{*ʝíebąn} \\
@@ -3112,7 +3115,7 @@ Proto input: _\*gúlθą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3121,8 +3124,9 @@ Proto input: _\*gúlθą_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAFL Th Voicing} & \emph{*gúldą} \\
-\mbox{PNWGmc U Lowering} & \emph{*góldą} \\
+\mbox{PNWGmc U Lowering} & \emph{*gólθą} \\
+OE Heavy Syllable Nasal Apocope & \emph{*gólθ} \\
+\mbox{EAFL Th Voicing} & \emph{*góld} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3135,9 +3139,7 @@ Proto input: _\*gúlθą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*góld} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -3268,7 +3270,7 @@ Proto input: _\*grábaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3276,7 +3278,9 @@ Proto input: _\*grábaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*grában} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -3288,10 +3292,9 @@ Proto input: _\*grábaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*græbaną} \\
-\mbox{OE A Restoration} & \emph{*grabaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*graban} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*græban} \\
+\mbox{OE A Restoration} & \emph{*graban} \\
 \mbox{OE Secondary Nasalization} & \emph{*grabąn} \\
 \mbox{PGmc B Allophony} & \emph{*graβąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*graβan} \\
@@ -3417,7 +3420,8 @@ Proto input: _\*xḗrą_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*xārą} \\
-\mbox{EAF Long A Fronting} & \emph{*xǣrą} \\
+OE Heavy Syllable Nasal Apocope & \emph{*xār} \\
+\mbox{EAF Long A Fronting} & \emph{*xǣr} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3431,8 +3435,7 @@ Proto input: _\*xḗrą_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Velar Fricative Palatalization & \emph{*çǣrą} \\
-OE Heavy Syllable Nasal Apocope & \emph{*çǣr} \\
+OE Velar Fricative Palatalization & \emph{*çǣr} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -3472,7 +3475,7 @@ Proto input: _\*xándlōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3480,7 +3483,9 @@ Proto input: _\*xándlōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xándlōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -3493,7 +3498,6 @@ Proto input: _\*xándlōjaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*xándlōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*xándlōjąn} \\
 \mbox{OE I Umlaut} & \emph{*xándlējąn} \\
 \mbox{OE Med Long Short} & \emph{*xándlejąn} \\
@@ -3518,7 +3522,7 @@ Orel reconstructs [xandlōjanan]{.recon} ‘handle’ and derives it from a nomi
 
 #### Selected derivation
 
-CAPR uses \emph{*xándlōjaną} > *handlian* in compatibility and in both selectable models. This input follows Orel's compact verbal stem and represents the class-II ending from the start. In the models the weak suffix passes through an *e.i* sequence before SC083 deletes the first vowel, leaving *i* before the infinitival continuation. This is a representation of weak-suffix development, not evidence that the earlier West Germanic stem lacked *u*. The derivation is regular from the derivational input; the earlier comparative reconstruction and possible morphological remodelling remain separate questions [@RingeTaylor2014, pp. 228, 269].
+Both models derive \emph{*xándlōjaną} > *handlian*. This input follows Orel's compact verbal stem and represents the class-II ending from the start. In the models the weak suffix passes through an *e.i* sequence before SC083 deletes the first vowel, leaving *i* before the infinitival continuation. This is a representation of weak-suffix development, not evidence that the earlier West Germanic stem lacked *u*. The derivation is regular from the derivational input; the earlier comparative reconstruction and possible morphological remodelling remain separate questions [@RingeTaylor2014, pp. 228, 269].
 
 ### harvest — OE _hierfest_
 
@@ -3591,7 +3595,7 @@ The Old English form here, _hierfest_, represents the regular native West Saxon 
 
 ### hay — OE _hīeġ_
 
-Derivation: _\*xáwją_ > _hīeġ_ (regular).
+Derivation: _\*xáwją_ yields [hei]{.recon form_role=regular_output} in Model A; Model B2 derives the selected Old English form _hīeġ_.
 
 #### Derivation trace
 
@@ -3602,7 +3606,7 @@ Proto input: _\*xáwją_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3610,8 +3614,9 @@ Proto input: _\*xáwją_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc J Gemination} & \emph{*xáwwją} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xáwj} \\
+Post-Nasal-Apocope Vocalization & \emph{*xáwi} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3625,12 +3630,10 @@ Proto input: _\*xáwją_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Awwj Resolution} & \emph{*xáują} \\
-\mbox{OE Au Brightening} & \emph{*xáeują} \\
-\mbox{OE Diphthong Leveling} & \emph{*xēają} \\
-OE Velar Fricative Palatalization & \emph{*çēają} \\
-OE Heavy Syllable Nasal Apocope & \emph{*çēaj} \\
-\mbox{OE I Umlaut} & \emph{*çīej} \\
+\mbox{EAF Brightening} & \emph{*xæwi} \\
+OE Velar Fricative Palatalization & \emph{*çæwi} \\
+\mbox{OE I Umlaut} & \emph{*çewi} \\
+\mbox{OE W Loss Before I} & \emph{*çei} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -3638,6 +3641,8 @@ OE Heavy Syllable Nasal Apocope & \emph{*çēaj} \\
 \end{minipage}%
 }
 \endgroup
+
+Regular outcome: [hei]{.recon form_role=regular_output}
 
 Old English form: _hīeġ_
 
@@ -3658,6 +3663,8 @@ Hogg's phonology likewise keeps both glides through vowel development and umlaut
 Wright proposes that inherited intervocalic *j* was lost after a long vowel or diphthong and a new glide later arose between vowels. On his account the direct singular takes its final *g* from inflected forms; his *hīeges* and *hīege* illustrate the paradigm, not separately cited manuscript tokens. That proposal concerns the source of the consonant after a long nucleus. It does not supply a development from A's short /e.i/ [@Wright1914, pp. 135–136, §270 and note; §357].
 
 Both models produce the geminated stem in protected cells. No independently attested suffix-bearing genitive or dative, or securely identified protected plural, warrants replacing the selected direct singular. A needs stem transfer or an independently supported further development to reach the long nucleus plus /j/; the comparative evidence supports transfer, but the surviving English spellings do not demonstrate its donor or timing. B2 derives the direct target without transfer. The mismatch in A is a segmental and syllabic difference under the implemented rules, not an orthographic penalty.
+
+Model B2 takes a different path for this input. See the alternative derivation in the combined book's Model B2 appendix.
 
 ### hedge — OE _heġġ_
 
@@ -3681,8 +3688,8 @@ Proto input: _\*xágjō_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc J Gemination} & \emph{*xággjō} \\
-\mbox{PNWGmc Final Long O Raising} & \emph{*xággju} \\
+\mbox{PNWGmc Final Long O Raising} & \emph{*xágju} \\
+\mbox{PWGmc J Gemination} & \emph{*xággju} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3746,7 +3753,7 @@ Proto input: _\*xélmaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3756,6 +3763,7 @@ Proto input: _\*xélmaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*xélma} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*xélm} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3769,7 +3777,6 @@ Proto input: _\*xélmaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*xélm} \\
 OE Velar Fricative Palatalization & \emph{*çélm} \\
 \end{tabularx}
 \end{minipage}
@@ -3810,7 +3817,7 @@ Proto input: _\*xélpaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3818,7 +3825,9 @@ Proto input: _\*xélpaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xélpan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -3830,9 +3839,8 @@ Proto input: _\*xélpaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-OE Velar Fricative Palatalization & \emph{*çélpaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*çélpan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Velar Fricative Palatalization & \emph{*çélpan} \\
 \mbox{OE Secondary Nasalization} & \emph{*çélpąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*çélpan} \\
 \end{tabularx}
@@ -3873,8 +3881,8 @@ Proto input: _\*xáwwaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -3882,8 +3890,9 @@ Proto input: _\*xáwwaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{OE WW Simplification} & \emph{*xáuwaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*xáuwan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -3896,11 +3905,10 @@ Proto input: _\*xáwwaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Au Brightening} & \emph{*xáeuwaną} \\
-\mbox{OE Diphthong Leveling} & \emph{*xēawaną} \\
-OE Velar Fricative Palatalization & \emph{*çēawaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*çēawan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Au Brightening} & \emph{*xáeuwan} \\
+\mbox{OE Diphthong Leveling} & \emph{*xēawan} \\
+OE Velar Fricative Palatalization & \emph{*çēawan} \\
 \mbox{OE Secondary Nasalization} & \emph{*çēawąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*çēawan} \\
 \end{tabularx}
@@ -4010,8 +4018,8 @@ Proto input: _\*xáldaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -4019,7 +4027,9 @@ Proto input: _\*xáldaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xáldan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -4031,11 +4041,10 @@ Proto input: _\*xáldaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*xældaną} \\
-\mbox{OE Breaking} & \emph{*xealdaną} \\
-OE Velar Fricative Palatalization & \emph{*çealdaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*çealdan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*xældan} \\
+\mbox{OE Breaking} & \emph{*xealdan} \\
+OE Velar Fricative Palatalization & \emph{*çealdan} \\
 \mbox{OE Secondary Nasalization} & \emph{*çealdąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*çealdan} \\
 \end{tabularx}
@@ -4077,7 +4086,7 @@ Proto input: _\*xúrną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -4087,6 +4096,7 @@ Proto input: _\*xúrną_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*xórną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*xórn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -4099,9 +4109,7 @@ Proto input: _\*xúrną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*xórn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -4290,7 +4298,7 @@ Cotton [hiewes]{.iv lang=oe sort=hiewes role=comparison_form source_ref="Germani
 
 #### Development to Old English
 
-The genitive [xíwjas]{.recon} ‘of a hue’ protects *j* in both histories, giving \emph{*xíwwjas}. Offglide formation, long-diphthong realization, mutation and glide loss give *hīewes* while the genitive ending survives. The table illustrates the inherited direct form under B2, not the selected derivation or the compatibility order. In the direct form A instead loses nasal *ą* before doubling; the singleton route gives *hī*. The protected double provides a possible donor but does not establish transfer.
+The genitive [xíwjas]{.recon} ‘of a hue’ protects *j* in both histories, giving \emph{*xíwwjas}. Offglide formation, long-diphthong realization, mutation and glide loss give *hīewes* while the genitive ending survives. The table illustrates the inherited direct form under B2, not the selected derivation. In the direct form A instead loses nasal *ą* before doubling; the singleton route gives *hī*. The protected double provides a possible donor but does not establish transfer.
 
 Campbell's decisive class contrast is that awj and iwj share gemination
 but thereafter lose different glides: the low-vowel type yields the
@@ -4438,13 +4446,15 @@ Proto input: _\*láidijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*láidijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Ai Monophthongization} & \emph{*lādijaną} \\
+\mbox{EAF Ai Monophthongization} & \emph{*lādijan} \\
 \end{tabularx}
 \end{minipage}
 &
@@ -4453,7 +4463,6 @@ Proto input: _\*láidijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*lādijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*lādijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*lādjąn} \\
 \mbox{OE I Umlaut} & \emph{*lǣdjąn} \\
@@ -4502,9 +4511,10 @@ Proto input: _\*líznōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{PNWGmc I Lowering} & \emph{*léznōjaną} \\
-\mbox{EAF Rhotacism} & \emph{*lérnōjaną} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*líznōjan} \\
+\mbox{PNWGmc I Lowering} & \emph{*léznōjan} \\
+\mbox{EAF Rhotacism} & \emph{*lérnōjan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -4517,9 +4527,8 @@ Proto input: _\*líznōjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Breaking} & \emph{*léornōjaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*léornōjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Breaking} & \emph{*léornōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*léornōjąn} \\
 \mbox{OE I Umlaut} & \emph{*léornējąn} \\
 \mbox{OE Med Long Short} & \emph{*léornejąn} \\
@@ -4669,7 +4678,7 @@ Proto input: _\*líkkōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -4677,7 +4686,9 @@ Proto input: _\*líkkōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*líkkōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -4690,7 +4701,6 @@ Proto input: _\*líkkōjaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*líkkōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*líkkōjąn} \\
 \mbox{OE I Umlaut} & \emph{*líkkējąn} \\
 \mbox{OE Med Long Short} & \emph{*líkkejąn} \\
@@ -4730,7 +4740,7 @@ Proto input: _\*xlídą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -4738,7 +4748,9 @@ Proto input: _\*xlídą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xlíd} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -4750,9 +4762,7 @@ Proto input: _\*xlídą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*xlíd} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -4791,7 +4801,7 @@ Proto input: _\*léuxtijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -4799,7 +4809,9 @@ Proto input: _\*léuxtijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*léuxtijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -4811,9 +4823,8 @@ Proto input: _\*léuxtijaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Diphthong Leveling} & \emph{*lēoxtijaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*lēoxtijan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*lēoxtijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*lēoxtijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*lēoxtjąn} \\
 \mbox{OE I Umlaut} & \emph{*līextjąn} \\
@@ -5524,8 +5535,8 @@ Proto input: _\*mákōjaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -5533,7 +5544,9 @@ Proto input: _\*mákōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*mákōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -5545,10 +5558,9 @@ Proto input: _\*mákōjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*mækōjaną} \\
-\mbox{OE A Restoration} & \emph{*makōjaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*makōjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*mækōjan} \\
+\mbox{OE A Restoration} & \emph{*makōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*makōjąn} \\
 \mbox{OE I Umlaut} & \emph{*makējąn} \\
 \mbox{OE Med Long Short} & \emph{*makejąn} \\
@@ -5788,7 +5800,7 @@ Proto input: _\*nístą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -5797,7 +5809,8 @@ Proto input: _\*nístą_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PNWGmc I Lowering} & \emph{*néstą} \\
+OE Heavy Syllable Nasal Apocope & \emph{*níst} \\
+\mbox{PNWGmc I Lowering} & \emph{*nést} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -5810,9 +5823,7 @@ Proto input: _\*nístą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*nést} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -6248,8 +6259,8 @@ Proto input: _\*séxwaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6257,7 +6268,9 @@ Proto input: _\*séxwaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*séxwan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -6269,9 +6282,8 @@ Proto input: _\*séxwaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Breaking} & \emph{*séoxwaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*séoxwan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Breaking} & \emph{*séoxwan} \\
 \mbox{OE Secondary Nasalization} & \emph{*séoxwąn} \\
 \mbox{OE Post Velar W Loss} & \emph{*séoxąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*séoxan} \\
@@ -6332,7 +6344,7 @@ Proto input: _\*skḗpą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6342,7 +6354,8 @@ Proto input: _\*skḗpą_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*skāpą} \\
-\mbox{EAF Long A Fronting} & \emph{*skǣpą} \\
+OE Heavy Syllable Nasal Apocope & \emph{*skāp} \\
+\mbox{EAF Long A Fronting} & \emph{*skǣp} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -6356,7 +6369,6 @@ Proto input: _\*skḗpą_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*skǣp} \\
 \mbox{OE Sk Palatalization} & \emph{*ʃǣp} \\
 OE Ws Palatal Diphthongization & \emph{*ʃēap} \\
 \end{tabularx}
@@ -6398,7 +6410,7 @@ Proto input: _\*skíllingaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6408,6 +6420,7 @@ Proto input: _\*skíllingaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*skíllinga} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*skílling} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -6420,8 +6433,7 @@ Proto input: _\*skíllingaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*skílling} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{OE Sk Palatalization} & \emph{*ʃílling} \\
 OE Med Unstressed I Lowering1 & \emph{*ʃílleng} \\
 \mbox{OE Med Unstressed I Lowering} & \emph{*ʃílling} \\
@@ -6531,7 +6543,7 @@ Proto input: _\*skáwōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6539,7 +6551,9 @@ Proto input: _\*skáwōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*skáwōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -6551,9 +6565,8 @@ Proto input: _\*skáwōjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Aw Long Diphthong} & \emph{*skḗawōjaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*skḗawōjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+Retained Show Long-Diphthong Proxy & \emph{*skḗawōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*skḗawōjąn} \\
 \mbox{OE Sk Palatalization} & \emph{*ʃḗawōjąn} \\
 \mbox{OE I Umlaut} & \emph{*ʃḗawējąn} \\
@@ -6602,7 +6615,7 @@ Proto input: _\*slḗpaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6610,9 +6623,10 @@ Proto input: _\*slḗpaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*slāpaną} \\
-\mbox{EAF Long A Fronting} & \emph{*slǣpaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*slāpan} \\
+\mbox{EAF Long A Fronting} & \emph{*slǣpan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -6626,7 +6640,6 @@ Proto input: _\*slḗpaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*slǣpan} \\
 \mbox{OE Secondary Nasalization} & \emph{*slǣpąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*slǣpan} \\
 \end{tabularx}
@@ -6668,7 +6681,7 @@ Proto input: _\*smérwijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6676,7 +6689,9 @@ Proto input: _\*smérwijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*smérwijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -6689,8 +6704,7 @@ Proto input: _\*smérwijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Breaking} & \emph{*sméorwijaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*sméorwijan} \\
+\mbox{OE Breaking} & \emph{*sméorwijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*sméorwijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*sméorwjąn} \\
 \mbox{OE I Umlaut} & \emph{*smíerwjąn} \\
@@ -6933,7 +6947,7 @@ Proto input: _\*sḗaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -6941,9 +6955,10 @@ Proto input: _\*sḗaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*sāaną} \\
-\mbox{EAF Hiatus W Insertion} & \emph{*sāwaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*sāan} \\
+\mbox{EAF Hiatus W Insertion} & \emph{*sāwan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -6957,7 +6972,6 @@ Proto input: _\*sḗaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*sāwan} \\
 \mbox{OE Secondary Nasalization} & \emph{*sāwąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*sāwan} \\
 \end{tabularx}
@@ -6999,8 +7013,8 @@ low rather than high front vowel it blocks
 [SC101 EAFLongAFronting](#rule-EAFLongAFronting). Compare *lǣwan*
 ‘betray’, in which inherited \emph{w} before a high front vowel
 does not block fronting. A and B2 change the end of the word before
-SC102 EAFHiatusWInsertion; the compatibility order does so after it.
-All preserve the relevant vowel context and yield *sāwan*.
+SC102 EAFHiatusWInsertion; the archived compatibility order did so after it.
+Both active models preserve the relevant vowel context and yield *sāwan*.
 The match demonstrates the protection, not direct phonetic insertion
 between the two low vowels [@RingeTaylor2014, pp. 150--152].
 
@@ -7017,7 +7031,7 @@ Proto input: _\*spánnaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7025,7 +7039,9 @@ Proto input: _\*spánnaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*spánnan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -7038,7 +7054,6 @@ Proto input: _\*spánnaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*spánnan} \\
 \mbox{OE Secondary Nasalization} & \emph{*spánnąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*spánnan} \\
 \end{tabularx}
@@ -7268,8 +7283,8 @@ Proto input: _\*stéllijaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7277,7 +7292,9 @@ Proto input: _\*stéllijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*stéllijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -7290,7 +7307,6 @@ Proto input: _\*stéllijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*stéllijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*stéllijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*stélljąn} \\
 \mbox{OE I Umlaut} & \emph{*stilljąn} \\
@@ -7335,7 +7351,7 @@ Proto input: _\*súmaraz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7343,8 +7359,9 @@ Proto input: _\*súmaraz_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*súmara} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*súmar} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -7358,7 +7375,6 @@ Proto input: _\*súmaraz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*súmar} \\
 \mbox{EAF Brightening Unstressed} & \emph{*súmær} \\
 \mbox{OE Unstressed AE Merger} & \emph{*súmer} \\
 \end{tabularx}
@@ -7400,7 +7416,7 @@ Proto input: _\*súndrōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7408,7 +7424,9 @@ Proto input: _\*súndrōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*súndrōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -7421,7 +7439,6 @@ Proto input: _\*súndrōjaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*súndrōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*súndrōjąn} \\
 \mbox{OE I Umlaut} & \emph{*súndrējąn} \\
 \mbox{OE Med Long Short} & \emph{*súndrejąn} \\
@@ -7533,7 +7550,7 @@ Proto input: _\*swī́ną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7541,7 +7558,9 @@ Proto input: _\*swī́ną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*swī́n} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -7553,9 +7572,7 @@ Proto input: _\*swī́ną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*swī́n} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -7696,7 +7713,7 @@ Proto input: _\*θánkijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7704,7 +7721,9 @@ Proto input: _\*θánkijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*θánkijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -7717,7 +7736,6 @@ Proto input: _\*θánkijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*θánkijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*θánkijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*θánkjąn} \\
 \mbox{OE Velar Palatalization} & \emph{*θánʧjąn} \\
@@ -7763,7 +7781,7 @@ Proto input: _\*θúrnaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7774,6 +7792,7 @@ Proto input: _\*θúrnaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*θórnaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*θórna} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*θórn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -7786,9 +7805,7 @@ Proto input: _\*θúrnaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*θórn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -7980,7 +7997,7 @@ Proto input: _\*táikną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -7988,13 +8005,15 @@ Proto input: _\*táikną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*táikn} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Ai Monophthongization} & \emph{*tākną} \\
+\mbox{EAF Ai Monophthongization} & \emph{*tākn} \\
 \end{tabularx}
 \end{minipage}
 &
@@ -8002,9 +8021,7 @@ Proto input: _\*táikną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*tākn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -8043,7 +8060,7 @@ Proto input: _\*tūną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8051,7 +8068,9 @@ Proto input: _\*tūną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*tūn} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8063,9 +8082,7 @@ Proto input: _\*tūną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*tūn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -8104,7 +8121,7 @@ Proto input: _\*wádaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8112,7 +8129,9 @@ Proto input: _\*wádaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wádan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8125,9 +8144,8 @@ Proto input: _\*wádaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*wædaną} \\
-\mbox{OE A Restoration} & \emph{*wadaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*wadan} \\
+\mbox{EAF Brightening} & \emph{*wædan} \\
+\mbox{OE A Restoration} & \emph{*wadan} \\
 \mbox{OE Secondary Nasalization} & \emph{*wadąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*wadan} \\
 \end{tabularx}
@@ -8169,7 +8187,7 @@ Proto input: _\*wérpaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8177,7 +8195,9 @@ Proto input: _\*wérpaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wérpan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8189,9 +8209,8 @@ Proto input: _\*wérpaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Breaking} & \emph{*wéorpaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*wéorpan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Breaking} & \emph{*wéorpan} \\
 \mbox{OE Secondary Nasalization} & \emph{*wéorpąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*wéorpan} \\
 \end{tabularx}
@@ -8233,7 +8252,7 @@ Proto input: _\*wáskaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8241,7 +8260,9 @@ Proto input: _\*wáskaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wáskan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8253,10 +8274,9 @@ Proto input: _\*wáskaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*wæskaną} \\
-\mbox{OE A Restoration} & \emph{*waskaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*waskan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*wæskan} \\
+\mbox{OE A Restoration} & \emph{*waskan} \\
 \mbox{OE Secondary Nasalization} & \emph{*waskąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*waskan} \\
 \end{tabularx}
@@ -8297,8 +8317,8 @@ Proto input: _\*wáxsaną_
 \setlength{\fboxsep}{6pt}
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8306,7 +8326,9 @@ Proto input: _\*wáxsaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wáxsan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8318,10 +8340,9 @@ Proto input: _\*wáxsaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*wæxsaną} \\
-\mbox{OE Breaking} & \emph{*weaxsaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*weaxsan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*wæxsan} \\
+\mbox{OE Breaking} & \emph{*weaxsan} \\
 \mbox{OE Secondary Nasalization} & \emph{*weaxsąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*weaxsan} \\
 \mbox{OE Xs Merge} & \emph{*weaXSan} \\
@@ -8364,7 +8385,7 @@ Proto input: _\*wégaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8374,6 +8395,7 @@ Proto input: _\*wégaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*wéga} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*wég} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -8387,7 +8409,6 @@ Proto input: _\*wégaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*wég} \\
 \mbox{OE Velar Palatalization} & \emph{*wéʝ} \\
 \mbox{OE Palatal Fricative Merger} & \emph{*wéj} \\
 \end{tabularx}
@@ -8429,7 +8450,7 @@ Proto input: _\*wḗpną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8439,7 +8460,8 @@ Proto input: _\*wḗpną_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*wāpną} \\
-\mbox{EAF Long A Fronting} & \emph{*wǣpną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*wāpn} \\
+\mbox{EAF Long A Fronting} & \emph{*wǣpn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -8452,9 +8474,7 @@ Proto input: _\*wḗpną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*wǣpn} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -8502,7 +8522,7 @@ Proto input: _\*wéstą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8510,7 +8530,9 @@ Proto input: _\*wéstą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wést} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8522,9 +8544,7 @@ Proto input: _\*wéstą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*wést} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -8945,7 +8965,7 @@ Proto input: _\*wíndaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -8953,7 +8973,9 @@ Proto input: _\*wíndaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wíndan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -8966,7 +8988,6 @@ Proto input: _\*wíndaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*wíndan} \\
 \mbox{OE Secondary Nasalization} & \emph{*wíndąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*wíndan} \\
 \end{tabularx}
@@ -9017,8 +9038,8 @@ Proto input: _\*wálθuz_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAFL Th Voicing} & \emph{*wálduz} \\
-\mbox{EAF Final Z Deletion} & \emph{*wáldu} \\
+\mbox{EAF Final Z Deletion} & \emph{*wálθu} \\
+\mbox{EAFL Th Voicing} & \emph{*wáldu} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -9084,8 +9105,8 @@ Proto input: _\*wíràldiz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{PWGmc Early I Apocope} & \emph{*wíràldz} \\
-\mbox{PNWGmc I Lowering} & \emph{*wéràldz} \\
-\mbox{EAF Final Z Deletion} & \emph{*wéràld} \\
+\mbox{EAF Final Z Deletion} & \emph{*wíràld} \\
+\mbox{PNWGmc I Lowering} & \emph{*wéràld} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -9419,7 +9440,7 @@ Proto input: _\*gárną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -9427,7 +9448,9 @@ Proto input: _\*gárną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*gárn} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -9440,9 +9463,8 @@ Proto input: _\*gárną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*gærną} \\
-\mbox{OE Breaking} & \emph{*gearną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*gearn} \\
+\mbox{EAF Brightening} & \emph{*gærn} \\
+\mbox{OE Breaking} & \emph{*gearn} \\
 \mbox{OE Velar Palatalization} & \emph{*ʝearn} \\
 \mbox{OE Palatal Fricative Merger} & \emph{*jearn} \\
 \end{tabularx}
@@ -9616,8 +9638,8 @@ Proto input: _\*kwéðuz_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Dental Hardening} & \emph{*kwéduz} \\
-\mbox{EAF Final Z Deletion} & \emph{*kwédu} \\
+\mbox{EAF Final Z Deletion} & \emph{*kwéðu} \\
+\mbox{PWGmc Dental Hardening} & \emph{*kwédu} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -10026,7 +10048,7 @@ Proto input: _\*xámaraz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -10034,8 +10056,9 @@ Proto input: _\*xámaraz_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*xámara} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*xámar} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -10049,7 +10072,6 @@ Proto input: _\*xámaraz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*xámar} \\
 \mbox{EAF Brightening Unstressed} & \emph{*xámær} \\
 \mbox{OE Unstressed AE Merger} & \emph{*xámer} \\
 \end{tabularx}
@@ -10315,7 +10337,7 @@ Proto input: _\*wábsaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -10325,6 +10347,7 @@ Proto input: _\*wábsaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*wábsa} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*wábs} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -10338,7 +10361,6 @@ Proto input: _\*wábsaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*wábs} \\
 \mbox{EAF Brightening} & \emph{*wæbs} \\
 \mbox{PGmc B Allophony} & \emph{*wæβs} \\
 \end{tabularx}
@@ -10419,7 +10441,7 @@ Proto input: _\*búttmaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -10430,6 +10452,7 @@ Proto input: _\*búttmaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*bóttmaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*bóttma} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*bóttm} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -10443,7 +10466,6 @@ Proto input: _\*búttmaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*bóttm} \\
 OE Preconsonantal Degemination & \emph{*bótm} \\
 \end{tabularx}
 \end{minipage}
@@ -10585,7 +10607,7 @@ Proto input: _\*bréustą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -10593,7 +10615,9 @@ Proto input: _\*bréustą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*bréust} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -10605,9 +10629,8 @@ Proto input: _\*bréustą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Diphthong Leveling} & \emph{*brēostą} \\
-OE Heavy Syllable Nasal Apocope & \emph{*brēost} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*brēost} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -10686,6 +10709,7 @@ Proto input: _\*kráftaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*kráfta} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*kráft} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -10699,7 +10723,6 @@ Proto input: _\*kráftaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*kráft} \\
 \mbox{EAF Brightening} & \emph{*kræft} \\
 \end{tabularx}
 \end{minipage}
@@ -10851,7 +10874,7 @@ Proto input: _\*fástijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -10859,7 +10882,9 @@ Proto input: _\*fástijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*fástijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -10871,9 +10896,8 @@ Proto input: _\*fástijaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*fæstijaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*fæstijan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*fæstijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*fæstijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*fæstjąn} \\
 \mbox{OE I Umlaut} & \emph{*festjąn} \\
@@ -11050,7 +11074,7 @@ Proto input: _\*fúlgijaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -11058,7 +11082,9 @@ Proto input: _\*fúlgijaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*fúlgijan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -11071,7 +11097,6 @@ Proto input: _\*fúlgijaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*fúlgijan} \\
 \mbox{OE Secondary Nasalization} & \emph{*fúlgijąn} \\
 \mbox{Sievers Law Syncope} & \emph{*fúlgjąn} \\
 \mbox{OE Velar Palatalization} & \emph{*fúlʝjąn} \\
@@ -11448,7 +11473,7 @@ Proto input: _\*knéxtaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -11456,8 +11481,9 @@ Proto input: _\*knéxtaz_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*knéxta} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*knéxt} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -11471,7 +11497,6 @@ Proto input: _\*knéxtaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*knéxt} \\
 \mbox{OE Breaking} & \emph{*knéoxt} \\
 \mbox{OE Ws Palatal Umlaut} & \emph{*knixt} \\
 \end{tabularx}
@@ -11538,7 +11563,7 @@ Proto input: _\*xláðaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -11546,8 +11571,9 @@ Proto input: _\*xláðaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Dental Hardening} & \emph{*xládaną} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xláðan} \\
+\mbox{PWGmc Dental Hardening} & \emph{*xládan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -11560,10 +11586,9 @@ Proto input: _\*xláðaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*xlædaną} \\
-\mbox{OE A Restoration} & \emph{*xladaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*xladan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*xlædan} \\
+\mbox{OE A Restoration} & \emph{*xladan} \\
 \mbox{OE Secondary Nasalization} & \emph{*xladąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*xladan} \\
 \end{tabularx}
@@ -11725,8 +11750,9 @@ Proto input: _\*xláxjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc J Gemination} & \emph{*xláxxjaną} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xláxjan} \\
+\mbox{PWGmc J Gemination} & \emph{*xláxxjan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -11739,11 +11765,10 @@ Proto input: _\*xláxjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*xlæxxjaną} \\
-\mbox{OE Breaking} & \emph{*xleaxxjaną} \\
-OE Velar Fricative Palatalization & \emph{*xleaxçjaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*xleaxçjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*xlæxxjan} \\
+\mbox{OE Breaking} & \emph{*xleaxxjan} \\
+OE Velar Fricative Palatalization & \emph{*xleaxçjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*xleaxçjąn} \\
 \mbox{OE I Umlaut} & \emph{*xliexçjąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*xliexçjan} \\
@@ -11809,6 +11834,8 @@ the j-present branch actually reflected in Old English.
 | selected j-present branch | *xláxjaną | regular output: _hliehhan_ | _hliehhan_ | exact match between branch and attested OE lemma |
 | attested OE variants | same OE verb line | _hlæhhan_, _hlehhan_ | _hlæhhan_ / _hlehhan_ | genuine variant evidence, but secondary to the form compared here |
 
+Model B2 takes a different path for this input. See the alternative derivation in the combined book's Model B2 appendix.
+
 ### loam — OE _lām_
 
 Derivation: citation reconstruction _\*laimōn_; form followed here _\*láimą_ > _lām_ (early analogy).
@@ -11822,7 +11849,7 @@ Proto input: _\*láimą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -11830,13 +11857,15 @@ Proto input: _\*láimą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*láim} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Ai Monophthongization} & \emph{*lāmą} \\
+\mbox{EAF Ai Monophthongization} & \emph{*lām} \\
 \end{tabularx}
 \end{minipage}
 &
@@ -11844,9 +11873,7 @@ Proto input: _\*láimą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*lām} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -11914,8 +11941,8 @@ Proto input: _\*lúnganjō_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc J Gemination} & \emph{*lúngannjō} \\
-\mbox{PNWGmc Final Long O Raising} & \emph{*lúngannju} \\
+\mbox{PNWGmc Final Long O Raising} & \emph{*lúnganju} \\
+\mbox{PWGmc J Gemination} & \emph{*lúngannju} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -12187,8 +12214,8 @@ Proto input: _\*nḗðlō_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc Long E Lowering} & \emph{*nāðlō} \\
-\mbox{PWGmc Dental Hardening} & \emph{*nādlō} \\
-\mbox{PNWGmc Final Long O Raising} & \emph{*nādlu} \\
+\mbox{PNWGmc Final Long O Raising} & \emph{*nāðlu} \\
+\mbox{PWGmc Dental Hardening} & \emph{*nādlu} \\
 \mbox{EAF Long A Fronting} & \emph{*nǣdlu} \\
 \end{tabularx}
 \vspace{0.6em}
@@ -12368,7 +12395,7 @@ Proto input: _\*sápą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -12376,7 +12403,9 @@ Proto input: _\*sápą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*sáp} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -12389,8 +12418,7 @@ Proto input: _\*sápą_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*sæpą} \\
-OE Heavy Syllable Nasal Apocope & \emph{*sæp} \\
+\mbox{EAF Brightening} & \emph{*sæp} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -12627,7 +12655,7 @@ Proto input: _\*spárōjaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -12635,7 +12663,9 @@ Proto input: _\*spárōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*spárōjan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -12647,10 +12677,9 @@ Proto input: _\*spárōjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*spærōjaną} \\
-\mbox{OE A Restoration} & \emph{*sparōjaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*sparōjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*spærōjan} \\
+\mbox{OE A Restoration} & \emph{*sparōjan} \\
 \mbox{OE Secondary Nasalization} & \emph{*sparōjąn} \\
 \mbox{OE I Umlaut} & \emph{*sparējąn} \\
 \mbox{OE Med Long Short} & \emph{*sparejąn} \\
@@ -12722,7 +12751,7 @@ Proto input: _\*stábaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -12732,6 +12761,7 @@ Proto input: _\*stábaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*stába} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*stáb} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -12745,7 +12775,6 @@ Proto input: _\*stábaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*stáb} \\
 \mbox{EAF Brightening} & \emph{*stæb} \\
 \mbox{PGmc B Allophony} & \emph{*stæβ} \\
 \end{tabularx}
@@ -13140,7 +13169,7 @@ Proto input: _\*tímbrą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -13148,7 +13177,9 @@ Proto input: _\*tímbrą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*tímbr} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -13160,8 +13191,7 @@ Proto input: _\*tímbrą_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*tímbr} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
 \mbox{OE Epenthetic Vowel} & \emph{*tímber} \\
 \end{tabularx}
 \end{minipage}
@@ -13218,7 +13248,7 @@ Proto input: _\*wákaną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -13226,7 +13256,9 @@ Proto input: _\*wákaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wákan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -13239,9 +13271,8 @@ Proto input: _\*wákaną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening} & \emph{*wækaną} \\
-\mbox{OE A Restoration} & \emph{*wakaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*wakan} \\
+\mbox{EAF Brightening} & \emph{*wækan} \\
+\mbox{OE A Restoration} & \emph{*wakan} \\
 \mbox{OE Secondary Nasalization} & \emph{*wakąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*wakan} \\
 \end{tabularx}
@@ -13402,6 +13433,7 @@ Proto input: _\*xwálaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*xwála} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*xwál} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -13415,7 +13447,6 @@ Proto input: _\*xwálaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*xwál} \\
 \mbox{EAF Brightening} & \emph{*xwæl} \\
 \end{tabularx}
 \end{minipage}
@@ -13482,7 +13513,7 @@ Proto input: _\*xwī́naną_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -13490,7 +13521,9 @@ Proto input: _\*xwī́naną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*xwī́nan} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -13503,7 +13536,6 @@ Proto input: _\*xwī́naną_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*xwī́nan} \\
 \mbox{OE Secondary Nasalization} & \emph{*xwī́nąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*xwī́nan} \\
 \end{tabularx}
@@ -13577,7 +13609,7 @@ Proto input: _\*wī́θagą_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.339\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.630\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -13585,7 +13617,9 @@ Proto input: _\*wī́θagą_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\raggedright [no change]\par
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*wī́θag} \\
+\end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
 \raggedright
@@ -13598,8 +13632,7 @@ Proto input: _\*wī́θagą_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{EAF Brightening Unstressed} & \emph{*wī́θægą} \\
-OE Heavy Syllable Nasal Apocope & \emph{*wī́θæg} \\
+\mbox{EAF Brightening Unstressed} & \emph{*wī́θæg} \\
 \mbox{OE Velar Palatalization} & \emph{*wī́θæʝ} \\
 \mbox{OE Unstressed AE Merger} & \emph{*wī́θeʝ} \\
 \mbox{OE Late Unstressed Ag Suffix} & \emph{*wī́θiʝ} \\
@@ -14452,7 +14485,7 @@ Proto input: _\*fúrxtīnaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -14462,6 +14495,7 @@ Proto input: _\*fúrxtīnaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*fúrxtīna} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*fúrxtīn} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -14474,8 +14508,7 @@ Proto input: _\*fúrxtīnaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*fúrxtīn} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{NWGmc In Stem N Loss} & \emph{*fúrxtī} \\
 \mbox{OE I Umlaut} & \emph{*fyrxtī} \\
 OE Unstressed Long Vowel Shortening & \emph{*fyrxti} \\
@@ -15819,7 +15852,7 @@ The direct object [þā ēcean ræste]{.ex} ‘the eternal rest’ in *Blickling
 
 The accusative long nasal ending does not undergo final short nasal apocope or the raising of final oral long *ō*. Its front-vocalic ending in the English derivation preserves root fronting and becomes *-e*, giving [_ræste_]{.iv lang=oe sort=raeste role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:1"} ‘rest’. The reconstructed dative takes a different route, Proto-Germanic [rástōi]{.iv .recon lang=pgmc sort=rastoi role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:2"} ‘to rest’ to West Germanic [rástē]{.iv .recon lang=pwgmc sort=raste role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:3"} ‘to rest’; both active models admit the earlier input and implement the monophthongization. In the separate bimoric genitive [rástōz]{.iv .recon lang=pgmc sort=rastoz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:4"} ‘of rest’, final *z* protects the oral vowel through raising in both models. Only the archived reversed order exposes the genitive ending prematurely [@RingeTaylor2014, pp. 61, 299–300].
 
-The citation nominative [rastō]{.recon} ‘rest’ gives reconstructed \emph{*rast} in the compatibility cascade. The attested *ræst* can be explained by extension of the independently attested front-vocalic oblique stem into the nominative. This is a hypothesis about the lemma’s paradigm, not an analogy required to derive the selected accusative in either A or B2. The _late_analogy_ classification explains the choice of an independently attested accusative; it does not describe that cell's regular derivation.
+The archived compatibility cascade gave reconstructed \emph{*rast} for the citation nominative [rastō]{.recon} ‘rest’. The attested *ræst* can be explained by extension of the independently attested front-vocalic oblique stem into the nominative. This is a hypothesis about the lemma’s paradigm, not an analogy required to derive the selected accusative in either A or B2. The _late_analogy_ classification explains the choice of an independently attested accusative; it does not describe that cell's regular derivation.
 
 ### shoulder — OE _sċuldrum_
 
@@ -16024,7 +16057,7 @@ Proto input: _\*skáwōθi_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Aw Long Diphthong} & \emph{*skḗawōθ} \\
+Retained Show Long-Diphthong Proxy & \emph{*skḗawōθ} \\
 \mbox{OE Sk Palatalization} & \emph{*ʃḗawōθ} \\
 \mbox{OE Late O Shortening} & \emph{*ʃḗawoθ} \\
 OE Final Unstressed O Lowering & \emph{*ʃḗawaθ} \\
@@ -16100,7 +16133,7 @@ Proto input: _\*skáwô_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Aw Long Diphthong} & \emph{*skḗawô} \\
+Retained Show Long-Diphthong Proxy & \emph{*skḗawô} \\
 \mbox{OE Sk Palatalization} & \emph{*ʃḗawô} \\
 OE Unstressed Long Vowel Shortening & \emph{*ʃḗawa} \\
 \end{tabularx}
@@ -16240,7 +16273,8 @@ Proto input: _\*stráwą_
 \raggedright
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Endingless Aw} & \emph{*stráu} \\
+OE Heavy Syllable Nasal Apocope & \emph{*stráw} \\
+\mbox{Endingless Aw Vocalization} & \emph{*stráu} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -16492,7 +16526,7 @@ Proto input: _\*ráukaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -16502,6 +16536,7 @@ Proto input: _\*ráukaz_
 \vspace{0.2em}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{EAF Final Z Deletion} & \emph{*ráuka} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*ráuk} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -16515,9 +16550,8 @@ Proto input: _\*ráukaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Au Brightening} & \emph{*ráeuka} \\
-\mbox{OE Diphthong Leveling} & \emph{*rēaka} \\
-\mbox{PWGmc Final Bare A Loss} & \emph{*rēak} \\
+\mbox{OE Au Brightening} & \emph{*ráeuk} \\
+\mbox{OE Diphthong Leveling} & \emph{*rēak} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -16580,8 +16614,9 @@ Proto input: _\*stráwjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc J Gemination} & \emph{*stráwwjaną} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.22\linewidth}@{\hspace{0.25em}}}
+OE Heavy Syllable Nasal Apocope & \emph{*stráwjan} \\
+\mbox{PWGmc J Gemination} & \emph{*stráwwjan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -16594,11 +16629,10 @@ Proto input: _\*stráwjaną_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Awwj Resolution} & \emph{*stráujaną} \\
-\mbox{OE Au Brightening} & \emph{*stráeujaną} \\
-\mbox{OE Diphthong Leveling} & \emph{*strēajaną} \\
-OE Heavy Syllable Nasal Apocope & \emph{*strēajan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Awwj Resolution} & \emph{*stráujan} \\
+\mbox{OE Au Brightening} & \emph{*stráeujan} \\
+\mbox{OE Diphthong Leveling} & \emph{*strēajan} \\
 \mbox{OE Secondary Nasalization} & \emph{*strēająn} \\
 \mbox{OE I Umlaut} & \emph{*strīejąn} \\
 \mbox{OE Weak Tail Reduction} & \emph{*strīejan} \\
@@ -16660,6 +16694,8 @@ verb has already been remodelled into class II [@Fulk2018, §4.10 n. 1;
 | [_strēgan_]{.iv lang=oe variety=angl sort=stregan role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:63" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:63:1"} 'strew' | attested Anglian inherited class-I form | proves that the inherited verb survived into Old English |
 | [strīeġan]{.iv .recon lang=oe sort=striegan role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:64" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:64:1"} 'strew' | reconstructed West Saxon inherited class-I form; trace-supported | Old English form here |
 | [_strewian_]{.iv lang=oe sort=strewian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:1"} / [_streowian_]{.iv lang=oe sort=streowian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:2"} 'strew' / [_strēawian_]{.iv lang=oe sort=streawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:3"} | attested remodelled West Saxon class-II forms | genuine OE evidence, but not the inherited branch modeled here |
+
+Model B2 takes a different path for this input. See the alternative derivation in the combined book's Model B2 appendix.
 
 \clearpage
 
@@ -16768,12 +16804,11 @@ different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
 
 The derivational input \emph{*gakáwiθi} keeps the inherited unstressed
 prefix and root accent. A and B2 exclude this high-front environment
-from the retained long-diphthong proxy. With the same restriction,
-the compatibility order no longer makes a long diphthong here.
+from the retained long-diphthong proxy.
 Fronting and mutation feed loss of the labial before the high front
-vowel, leaving root hiatus in all three orders; none resolves it
-to the West Saxon paradigm. The three outputs are *ġeceiþ*.
-The earlier compatibility prediction was *ġecēaiþ*.
+vowel, leaving root hiatus in both models; neither resolves it
+to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
+compatibility cascade. Its earlier prediction was *ġecēaiþ*.
 
 The fuller infinitive is an independent donor comparison.
 Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
@@ -17021,7 +17056,7 @@ Proto input: _\*búkkaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -17032,6 +17067,7 @@ Proto input: _\*búkkaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*bókkaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*bókka} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*bókk} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -17044,9 +17080,7 @@ Proto input: _\*búkkaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*bókk} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -17107,7 +17141,7 @@ Proto input: _\*fúglaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -17118,6 +17152,7 @@ Proto input: _\*fúglaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*fóglaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*fógla} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*fógl} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -17131,7 +17166,6 @@ Proto input: _\*fúglaz_
 \vspace{0.35em}
 \raggedright
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*fógl} \\
 \mbox{OE Epenthetic Vowel} & \emph{*fógol} \\
 \end{tabularx}
 \end{minipage}
@@ -17211,7 +17245,7 @@ Proto input: _\*rústaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -17222,6 +17256,7 @@ Proto input: _\*rústaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*róstaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*rósta} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*róst} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -17234,9 +17269,7 @@ Proto input: _\*rústaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*róst} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}
@@ -17329,7 +17362,7 @@ Proto input: _\*wúlfaz_
 \noindent\fbox{%
 \begin{minipage}{0.97\linewidth}
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.582\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.388\linewidth}@{}}
 \begin{minipage}[t]{\linewidth}
 \centering\textbf{Earlier Germanic changes}\par
 \vspace{0.35em}
@@ -17340,6 +17373,7 @@ Proto input: _\*wúlfaz_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 \mbox{PNWGmc U Lowering} & \emph{*wólfaz} \\
 \mbox{EAF Final Z Deletion} & \emph{*wólfa} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*wólf} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -17352,9 +17386,7 @@ Proto input: _\*wúlfaz_
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Final Bare A Loss} & \emph{*wólf} \\
-\end{tabularx}
+\raggedright [no change]\par
 \end{minipage}
 \\
 \end{tabular}

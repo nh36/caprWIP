@@ -248,7 +248,8 @@ class ProductionCascadeTests(unittest.TestCase):
             r"\s*\.o\. EAFLongAFronting\b.*\n(?:\s*#.*\n)*"
             r"\s*\.o\. OEStressFootContext\b.*\n(?:\s*#.*\n)*"
             r"\s*\.o\. EAFAiMonophthongization\b")
-        self.assertEqual(len(pat.findall(self.src)), 1)
+        canonical = self.src.split("define EnglishProtoToOE [", 1)[1].split("];", 1)[0]
+        self.assertEqual(len(pat.findall(canonical)), 1)
 
     def test_alias_is_not_composed(self):
         self.assertNotIn(".o. PWGmcAiMonophthongization", self.src)

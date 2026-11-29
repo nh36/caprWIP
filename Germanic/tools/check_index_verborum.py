@@ -652,8 +652,8 @@ def assert_already_indexed_nearby_bucket() -> None:
 def assert_intermediate_trace_forms_excluded() -> None:
     rows = build_production_rows()
     excluded = excluded_intermediate_trace_forms()
-    assert any(entry["form"] == "*bækaną" for entry in excluded)
-    assert not any(row.form == "*bækaną" and row.source_scope == "trace_stage" for row in rows)
+    assert any(entry["form"] == "*bækan" for entry in excluded)
+    assert not any(row.form == "*bækan" and row.source_scope == "trace_stage" for row in rows)
 
 
 def assert_generated_consistency() -> None:

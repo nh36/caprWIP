@@ -13,12 +13,15 @@ rendering. It fails rather than publishing stale inputs. Outputs are
 the intermediate TeX for diagnosis. Inspect the rendered pages after changes.
 For portable versus strict validation, see [CI validation](../../../docs/CI_VALIDATION.md).
 
-The combined book prints both A and B2 lexical derivations from the verified
+The combined book follows Model A in both halves. At nasal apocope it
+compares the two chronologies; the B2 appendix gives alternative
+derivations from the same
 [production model capture](../models/sc047/captures/sc047-current.json.gz).
-Its sound-change inventory follows the current compatibility order, not
-the immutable original reference or a third historical model. The
-[model crosswalk and audit](../models/sc047/consolidation-audit.md)
-explain divergences and identify their companion treatments.
+Both models remain active. The
+[current crosswalk](../models/sc047/current-stage-crosswalk.tsv) connects
+the executable stages to historical identities and reader treatments.
+The former compatibility order is
+[archived separately](../models/sc047/compatibility-archive.md).
 
 The combined TeX is currently tracked. For a strict publication intended to
 preserve that artifact, use:

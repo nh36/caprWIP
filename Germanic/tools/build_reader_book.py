@@ -45,7 +45,7 @@ parts_front: list[str] = [
     "",
     "## Scope and orientation",
     "",
-    "The sequence follows the executable reconstruction from its early Germanic"
+    "The sequence follows Model A from its early Germanic"
     " developments through the Old English written surface.",
     "",
     "Rhotacism, brightening, breaking, umlaut, and apocope alternate with narrowly"
@@ -58,10 +58,10 @@ parts_front: list[str] = [
     "",
     "SC numbers remain stable legacy identifiers, not chronological positions."
     " Each published entry has one authoritative source. The book automatically"
-    " follows the individual stages of the canonical executable reconstruction;"
+    " follows the individual stages of Model A;"
     " neither filenames nor chapter membership can override that order.",
     "",
-    "This is the order adopted by the executable reconstruction, not a claim"
+    "This is the main book's order, not a claim"
     " that every pairwise historical chronology has been independently proved."
     " Adjudication records distinguish demonstrated chronology, stage-entailed"
     " relations and computational serialization. Chapter boundaries and titles"
@@ -199,6 +199,10 @@ def render() -> dict[Path, str]:
                 chapter_id, chapter["title"], chapter["intro_file"]))
             prev_chapter = chapter_id
         parts.append("")
+        if row["sc_id"] == "SC047":
+            discussion = (READER_ROOT.parents[1] / "assembly/sc047_preview/chronologies.md")
+            parts.append("#" + discussion.read_text(encoding="utf-8").rstrip())
+            parts.append("")
         chapter_text = resolve_links(
             (READER_ROOT / name).read_text(encoding="utf-8").rstrip())
         parts.append(nest_entry_headings(wrap_long_rule_headings(chapter_text)))

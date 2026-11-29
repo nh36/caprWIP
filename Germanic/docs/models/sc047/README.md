@@ -16,24 +16,34 @@ remain separate immutable records.
 Germanic j-gemination. **B2 (Dahl–Hogg–Fulk)** loses oral *a* before
 gemination but nasal *ą* afterwards. The labels specify their apocope
 chronologies, not adoption of every reconstruction in those authors.
-The original B is archived, not selectable. Neither model changes
-the historical compatibility order or rewrites the original 394-input
-experiment.
+The original B and the last certified
+[compatibility cascade](compatibility-archive.md) are archived, not
+selectable. The original 394-input experiment is unchanged.
 
 ## Source and build
 
-`sc047_models.py` compiles the shared production definitions and executes
-two explicitly ordered cascades. It first reproduces the canonical
-394-row endpoints by sequential stage lookup on the original FST.
-`--active` also evaluates the shared live corpus in compatibility, A
-and B2, and compares each complete composition with its stage lookups.
-Each selectable arm runs
+`germanic.txt` owns the shared definitions and the Model A composition.
+`sc047_models.py` constructs B2 by moving j-gemination across the
+adjacent nasal-apocope and `FNG` block. Neither arm is built from the
+archived cascade. The Modern English export still uses its inherited
+preprocessing order internally; that sequence is not an Old English
+model or a source for either active chronology. `sc047_models.py --active`
+evaluates A and B2 and, with `--build-bins`, compares each composition
+with its stage lookups. Each selectable arm runs
 the identical frozen inputs, the model-specific selections, and the
 paradigm controls. Every changed stage is recorded: a missing stage in a
 trace means identity at that stage. The shared compilation and all
 lookups are isolated, disposable and opt-in; ordinary CI does not gain
 any Foma runs. The historical files and their hashes are inputs, not
 outputs. An individual arm can run with `--model A` or `--model B2`.
+The main book and standalone volumes follow A; the combined book's
+B2 appendix describes the alternative chronology and gives the
+selected derivations where the paths differ. Registry IDs SC119–SC122
+identify the existing final dative contraction, the two glide
+vocalizations, and final i.i fusion. These support entries point to
+the appendix and do not constitute new sound-change adjudications.
+
+## Archived 394-input experiment
 
 To run an independent replay against the original FST from the warmed
 historical checkout:
@@ -123,7 +133,7 @@ quantity and dative probes. The archived replay checks still test historical
 artifacts; they cannot validate the new selections. Ordinary test runs add no Foma process, rebuilt fixture, corpus runtime sweep
 or concurrency. The SC083 controls reuse the current capture; the refresh
 now owns the previously manual selectable-app build, and the same component
-image serves the extra compatibility paths and two prefixed ‘call’ forms.
+image serves both active paths and the admission controls.
 The explicit research build uses one disposable common image and one
 component compile for both variants, then performs batched lookups.
 Neither it nor the PDF render writes production bins or generated
@@ -150,7 +160,9 @@ two-model build once and added 11 batched query inputs; see
 
 ## Active comparison and consolidation
 
-The [consolidation audit](consolidation-audit.md) distinguishes the current
-compatibility cascade from frozen replay and the two historical alternatives.
-Its generated stage crosswalk, live selected traces and unscored chronology
-panel are refreshed through `adjudicate.py --refresh`.
+The [consolidation audit](consolidation-audit.md) describes the last
+three-arm state before retirement. The current two-model stage crosswalk,
+selected traces and unscored chronology panel are refreshed through
+`adjudicate.py --refresh`. `sound_change_order_sensitivity.py --model A`
+and `--model B2` distinguish active displacement experiments and keep
+their default outputs out of the historical summaries.

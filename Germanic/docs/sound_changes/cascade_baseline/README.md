@@ -1,9 +1,10 @@
 # Germanic cascade baseline (Phase 1)
 
-This directory freezes a reproducible baseline of the current Old English
-cascade, so that the historical-cascade-order reorder can later be proven
-output-equivalent. It is descriptive only: it records what the cascade does
-today and encodes no historical stage judgement.
+This directory preserves the original compatibility-era snapshots and the
+protected selected-output migration ledger. The last selected ledger
+transfers unchanged to Model B2, which produces exactly the same selected
+outputs. Model A's current output and trace evidence is in the shared
+[A/B2 capture](../../models/sc047/captures/sc047-current.json.gz).
 
 ## Why an output baseline (not a bin checksum)
 
@@ -22,30 +23,30 @@ byte-different bins but the **same** `outputs_sha256`.
   normalised proto input, acceptance, the full order-independent output set,
   output multiplicity, and whether the attested counterpart is produced.
 - `cascade_baseline_summary.json` — aggregate counts plus `outputs_sha256`.
-- `cascade_order_manifest.tsv` — the actual executable rule order flattened from
-  the `EnglishProtoToOE` composition in `germanic.txt` (with the `PWGmcChanges`
-  block expanded inline). Descriptive record of the current order only.
+- `cascade_order_manifest.tsv` — the flattened current Model A order.
+  The [model crosswalk](../../models/sc047/current-stage-crosswalk.tsv)
+  records both complete orders and their firing counts.
 
-## Regenerating
+## Evaluating the active models
 
 ```bash
 bash Germanic/tools/build_cascade_baseline_docker.sh
 ```
 
-This recompiles the production cascade in the backend container, recaptures the
-output baseline, and regenerates the order manifest. `cascade_baseline_summary.json`
-must be unchanged across runs; if `outputs_sha256` changes, the cascade behaviour
-changed and that must be explained, not silently accepted.
+This refreshes generated artifacts through the canonical graph and prints
+the current model summaries. It never writes the protected migration
+ledger. To replay the compatibility cascade, use the
+[pinned archive](../../models/sc047/compatibility-archive.md).
 
 The host-runnable invariants (`Germanic/tests/test_cascade_baseline.py`) verify
 the artifacts are internally consistent and that the order manifest is an exact,
 current projection of `germanic.txt`. The output-hash reproducibility contract is
 exercised by the Docker wrapper because it requires the transducer.
 
-## Current baseline snapshot
+## Historical baseline snapshots
 
-The original snapshot below is historical. The current selected corpus has
-387 deterministic outputs, 380 matches and seven existing mismatches.
+One early selected snapshot had 387 deterministic outputs, 380 matches
+and seven mismatches.
 Approved gift, context, knee-cell and hue-input transitions preserve their
 separate before-baselines and the immutable original380 archive.
 

@@ -339,7 +339,7 @@ class NoIndependentOrderParserTests(unittest.TestCase):
     def test_model_matches_bundle_membership(self):
         # The shared parser is the one authority for bundle components:
         # components must be consecutive named stages of the model.
-        comps = oe_pipeline.composition_members_of("EarlyEnglishLineChanges")
+        comps = oe_pipeline.composition_members_of("EnglishLateShared")
         names = [s.foma_identifier for s in oe_pipeline.named_stages()]
         start = names.index(comps[0])
         self.assertEqual(names[start:start + len(comps)], comps)
@@ -874,8 +874,7 @@ class ScosRegistryIdentityTests(unittest.TestCase):
                 SC_DIR / "registry/archival_orders.tsv"))
         lookup = self.scos.inventory_rule_lookup(ordered)
         bundle = self.scos.PWGMC_BUNDLE
-        default = oe_pipeline.composition_members_of(
-            self.scos.EXPERIMENT_ROOT)
+        default = self.scos.parse_english_proto_to_oe_order(self.scos.repo_paths()["germanic_txt"])
         expanded = [m for r in default for m in
                     (oe_pipeline.composition_members_of(r)
                      if r == bundle else [r])]

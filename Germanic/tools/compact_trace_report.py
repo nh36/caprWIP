@@ -37,6 +37,15 @@ NW_WGMC_HEADER = "### Northwest and West Germanic developments"
 EAF_HEADER = "### Early Anglo-Frisian (North Sea Germanic)"
 OE_HEADER = "### Old English"
 ORTHOGRAPHY_HEADER = "### Orthography & surface"
+DISPLAY_LABELS = {
+    "SC047ProtoInput": "English Proto Input",
+    "SC047FinalOi": "Final ōi Contraction",
+    "FON": "Post-Oral-Apocope Vocalization",
+    "FNG": "Post-Nasal-Apocope Vocalization",
+    "FW": "Endingless Aw Vocalization",
+    "SC047NarrowAw": "Retained Show Long-Diphthong Proxy",
+    "SC047FinalIi": "Marked Final i.i Fusion",
+}
 
 
 def split_camel(name: str) -> str:
@@ -71,7 +80,7 @@ def compact_line(line: str) -> str:
         label = stage.group(1)
         # Skip a hard-coded set of single-word labels we don't want split.
         if label not in {"PROTO", "EXPECTED", "OUTPUTS", "NOTE", "Outcome"}:
-            spaced = split_camel(label)
+            spaced = DISPLAY_LABELS.get(label) or split_camel(label)
             if spaced != label:
                 line = spaced + line[len(label):]
     return line

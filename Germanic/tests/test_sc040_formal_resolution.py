@@ -90,6 +90,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
     from test_sc044_adjudication import before_sc044_adoption
     from test_rainbow_stress_domains import before_joint_adoption
     from executable_facts import parse_defines
+    from oe_pipeline import parse_stages
 
     with tarfile.open(EVIDENCE / "production-closure.tar.gz") as archive:
         receipt = json.load(archive.extractfile("receipt.json"))
@@ -111,7 +112,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         if name == "EnglishStarShortVowel":
             expected = "[" + expected + " | {*ǽ}]"
         assert compact(current[name].body) == compact(expected), name
-    pipeline = current["EnglishProtoToOE"].body
+    pipeline = [stage.foma_identifier for stage in parse_stages()]
     assert pipeline.index("OEBreaking") < pipeline.index("OEMedUnstressedULowering")
     assert "{*ǽ}->{*æ}" in compact(before_joint_adoption(current)["OEBreaking"].body)
     assert pipeline.index("OENonHighSyn") < pipeline.index("OEMedUnstressedULowering")

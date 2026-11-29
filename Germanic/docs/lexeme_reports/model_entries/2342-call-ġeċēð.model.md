@@ -47,12 +47,11 @@ different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
 
 The selected input \emph{*gakáwiθi} keeps the inherited unstressed
 prefix and root accent. A and B2 exclude this high-front environment
-from the retained long-diphthong proxy. With the same restriction,
-the compatibility order no longer makes a long diphthong here.
+from the retained long-diphthong proxy.
 Fronting and mutation feed loss of the labial before the high front
-vowel, leaving root hiatus in all three orders; none resolves it
-to the West Saxon paradigm. The three outputs are *ġeceiþ*.
-The earlier compatibility prediction was *ġecēaiþ*.
+vowel, leaving root hiatus in both models; neither resolves it
+to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
+compatibility cascade. Its earlier prediction was *ġecēaiþ*.
 
 The fuller infinitive is an independent donor comparison.
 Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of

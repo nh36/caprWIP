@@ -42,8 +42,8 @@ chronology constraints.
 | `one_sided_chronology` | 38 |
 | `reciprocal_chronology` | 20 |
 | `runner_limited_boundary` | 16 |
-| `superseded_experiment` | 16 |
-| `technical_computational` | 31 |
+| `superseded_experiment` | 17 |
+| `technical_computational` | 30 |
 
 ## Chronology edges
 
@@ -158,7 +158,7 @@ chronology constraints.
 1. `SC045 -> SC044` (technical_computational)
 1. `SC046 -> SC043` (technical_computational)
 1. `SC046 -> SC048` (technical_computational)
-1. `SC047 -> SC034` (technical_computational)
+1. `SC047 -> SC034` (superseded_experiment)
 1. `SC047 -> SC048` (technical_computational)
 1. `SC048 -> SC047` (technical_computational)
 1. `SC048 -> SC059` (technical_computational)

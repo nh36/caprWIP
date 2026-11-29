@@ -181,6 +181,15 @@ once with `docker compose exec -T backend python3 tools/build_germanic_models.py
 before the strict lanes. The application regression uses those same
 verified binaries and does not compile them again in pytest.
 
+The A/B2 transition adds an exact comparison with the frozen
+pre-retirement capture in `test_sc047_models.py`: both orders and all
+selected derivations, paradigm probes and admission controls. This check
+reads the committed captures only; it adds no Foma compilation, runtime
+fixture, subprocess sweep or concurrency change to either strict lane.
+Fresh application binaries and their component-trace capture share one
+definition build.
+Independent compatibility replay is archival, not a routine CI lane.
+
 Level C validates the **current** scientific state. Five historical-replay
 tests (listed below) report as explicitly skipped here by design; they are an
 independent reproducibility lane, not part of current-state correctness.

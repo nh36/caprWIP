@@ -12,12 +12,11 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
 sys.path.insert(0, str(REPO_ROOT / "Germanic" / "tools"))
 from index_verborum_emission import build_emission_table, load_model_entry_headings, load_print_main
-from sc047_comparison import load_capture, scores
+from sc047_comparison import B2_TRACE_NOTE, active_rows, load_capture, panel_rows, paradigm_pairs, scores
 INTRO_PATH = SCRIPT_DIR / "capr_book_intro_alpha_01.md"
 CHRONOLOGY_PATH = REPO_ROOT / "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md"
 LEXICAL_PATH = SCRIPT_DIR / "lexical_volume_alpha_01.md"
 MODEL_APPENDIX_PATH = SCRIPT_DIR / "sc047_preview" / "appendix.md"
-MODEL_CHAPTER_PATH = SCRIPT_DIR / "sc047_preview" / "chronologies.md"
 PRINT_MAIN_PATH = REPO_ROOT / "Germanic/docs/book/index_verborum_print_main.tsv"
 LANGUAGE_REGISTRY_PATH = REPO_ROOT / "Germanic/docs/book/index_verborum_languages.tsv"
 MANIFEST_PATH = SCRIPT_DIR / "manifest_all_by_class.tsv"
@@ -200,10 +199,6 @@ def transform_chronology(text: str) -> str:
             seen_chapter = True
             out.append("# " + m.group(1))
         elif not seen_chapter:
-            line = line.replace(
-                "The book automatically follows the individual stages of the canonical executable reconstruction;",
-                "The rule inventory follows the stages of the compatibility cascade for reference;",
-            )
             # Still accumulating preamble
             preamble.append(line)
         else:
@@ -216,8 +211,8 @@ _PART_HEADING_RE = re.compile(r"^## Part [IVX]+\.\s+(.+)$")
 
 
 def model_traces_by_heading(capture) -> dict[str, list[str]]:
-    rows = {model: {row["row_id"]: row for row in capture["models"][model]["active_corpus"]}
-            for model in ("A", "B2")}
+    rows = {model: {row["row_id"]: row for row in values}
+            for model, values in active_rows(capture).items()}
     headings = {}
     with MANIFEST_PATH.open(encoding="utf-8") as stream:
         for entry in csv.DictReader(stream, delimiter="\t"):
@@ -227,16 +222,14 @@ def model_traces_by_heading(capture) -> dict[str, list[str]]:
                                               entry["derivation_class"]))
             row_id = entry["row_id"]
             a, b2 = rows["A"][row_id], rows["B2"][row_id]
-            sequences = [("A and B2", a)] if a["trace"] == b2["trace"] else [("A", a), ("B2", b2)]
-            lines = []
-            for label, row in sequences:
-                # Input tokenization and final orthography are still visible in the full companions.
-                changes = [row["proto_norm"]]
-                for _, outputs in row["trace"]:
-                    form = " / ".join(output.replace("*", "") for output in outputs) or "∅"
-                    if form != changes[-1]:
-                        changes.append(form)
-                lines.extend((f"Model {label}: " + " → ".join(f"`{form}`" for form in changes), ""))
+            changes = [a["proto_norm"]]
+            for _, outputs in a["trace"]:
+                form = " / ".join(output.replace("*", "") for output in outputs) or "∅"
+                if form != changes[-1]:
+                    changes.append(form)
+            lines = ["Model A: " + " → ".join(f"`{form}`" for form in changes), ""]
+            if a["trace"] != b2["trace"]:
+                lines.extend(("For the alternative derivation, see [Model B2](#sc047-b2-selected).", ""))
             if ref in headings:
                 raise ValueError(f"Ambiguous model trace heading: {ref}")
             headings[ref] = lines
@@ -260,7 +253,7 @@ def transform_lexical(text: str, commands_by_ref: dict[str, list[str]],
     preamble: list[str] = []
     seen_part = False
     ref = ""
-    skip_compatibility = False
+    skip_source_trace = False
 
     lines = strip_title_block(text).splitlines()
     if lines and lines[0].startswith("_Alpha 01"):
@@ -269,10 +262,12 @@ def transform_lexical(text: str, commands_by_ref: dict[str, list[str]],
             lines = lines[1:]
 
     for line in lines:
-        if skip_compatibility:
+        if line == B2_TRACE_NOTE:
+            continue
+        if skip_source_trace:
             if not line.startswith(("#### ", "### ", "## ")):
                 continue
-            skip_compatibility = False
+            skip_source_trace = False
         m_part = _PART_HEADING_RE.match(line)
         if m_part:
             if not seen_part and preamble:
@@ -281,10 +276,9 @@ def transform_lexical(text: str, commands_by_ref: dict[str, list[str]],
                 for p in preamble:
                     if p.startswith("Four objects must be distinguished in every derivation:"):
                         p = ("The citation reconstruction, selected input, predicted outcome and Old English "
-                             "target can differ. The traces print the changed forms for each active model, "
-                             "combining the two when their recorded traces agree. The catalogue retains "
-                             "the shared editorial arrangement, not separate model scores. In particular, "
-                             "hay is regular only in B2, as its individual derivation shows.")
+                             "target can differ. Model A supplies the ordinary derivations; entries with "
+                             "a different path in B2 point to the appendix. The catalogue retains the "
+                             "shared editorial arrangement, not separate model scores.")
                     if p.startswith("## ") and not p.rstrip().endswith("{.unnumbered}"):
                         out.append(p.rstrip() + " {.unnumbered}")
                     else:
@@ -313,18 +307,46 @@ def transform_lexical(text: str, commands_by_ref: dict[str, list[str]],
             if ref not in model_traces:
                 raise ValueError(f"No active model trace for {ref}")
             out.extend(("### Derivation trace", "", *model_traces[ref]))
-            skip_compatibility = True
+            skip_source_trace = True
         elif line.startswith("#### "):
             # Entry subsection (Derivation trace, Reconstruction...) → ###
             out.append("###" + line[4:])
-        elif ref.startswith("hay — OE ") and line.startswith("Derivation: "):
-            out.append(line.replace("(regular).", "(regular in B2; A predicts short /e/ plus syllabic /i/)."))
         elif line.startswith("##### "):
             out.append("####" + line[5:])
         else:
             out.append(line)
 
     return "\n".join(out).rstrip()
+
+
+def b2_selected_derivations(capture) -> str:
+    rows = active_rows(capture)
+    lines = []
+    for a, b2 in zip(rows["A"], rows["B2"], strict=True):
+        if a["trace"] == b2["trace"]:
+            continue
+        lines.extend((f"### {b2['concept'].capitalize()}", "",
+                      f"Selected input: `{b2['proto_norm']}`. "
+                      f"A predicts `{' / '.join(a['outputs'])}`; "
+                      f"B2 predicts `{' / '.join(b2['outputs'])}`.", "",
+                      " → ".join(f"`{' / '.join(out)}` ({stage})" for stage, out in b2["trace"]),
+                      ""))
+    return "\n".join(lines)
+
+
+def current_order_diagnostics(capture) -> str:
+    rows = active_rows(capture)
+    lines = ["| Executable stage | A selected firings | B2 selected firings |", "|---|---:|---:|"]
+    stage_counts = {model: Counter(stage for row in values for stage, _ in row["trace"])
+                    for model, values in rows.items()}
+    for stage in ("PWGmcJGemination", "OEHeavySyllableNasalApocope", "FNG"):
+        lines.append(f"| `{stage}` | {stage_counts['A'][stage]} | {stage_counts['B2'][stage]} |")
+    lines.extend(("", "| Unscored comparison | Cell | Common input | A | B2 |",
+                  "|---|---|---|---|---|"))
+    for lexeme, cell, role, form, _, a, b, _, _ in panel_rows(paradigm_pairs(capture)):
+        if role == "discriminator":
+            lines.append(f"| {lexeme} | {cell} | `{form}` | `{a}` | `{b}` |")
+    return "\n".join(lines)
 
 
 def build_book_markdown() -> str:
@@ -347,11 +369,12 @@ def build_book_markdown() -> str:
         intro,
         r"\part{Sound changes, formalization, and relative chronology}",
         chronology,
-        MODEL_CHAPTER_PATH.read_text(encoding="utf-8").strip(),
         r"\part{Lexical derivations}",
         lexical,
         MODEL_APPENDIX_PATH.read_text(encoding="utf-8").strip().replace(
-            "<!-- active-model-totals -->", f"Current selected matches: {summary}."),
+            "<!-- active-model-totals -->", f"Current selected matches: {summary}.").replace(
+            "<!-- b2-selected-derivations -->", b2_selected_derivations(capture)).replace(
+            "<!-- current-order-diagnostics -->", current_order_diagnostics(capture)),
         r"\backmatter",
         "# References",
         "",

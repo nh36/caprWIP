@@ -23,22 +23,12 @@ FROZEN = BASE / "comparative_followup/parallel/observations.json.gz"
 PLAN = BASE / "labial_review/plan.json"
 CELLS = DOCS / "models/sc047/cells.tsv"
 CURRENT_CAPTURE = CELLS.parent / "captures/sc047-current.json.gz"
-MODELS = {"A": "early", "B2": "split_geminate_only"}
-VERSION = "sc047-active-v2"
+MODELS = ("A", "B2")
+VERSION = "sc047-active-v3"
 FROZEN_SHA = "f2962dde3a9f0e1771c6de1bab6cbd2b18f0f844bbddfcb6807b7dab81e43060"
-PLAN_SHA = "71b0bf5b33e9ee8196964245b6f0050ea3a200a71f7ba10065f3379f9ca155d5"
 PROPOSAL = "399c50ad1dd339df4d235dda53334b39fb5fec14"
-RAISE = "PNWGmcFinalLongORaising"
-LOWER = "PNWGmcULowering"
-LENGTHEN = "PNWGmcMonosyllabicFinalRLengthening"
-Z_LOSS = "EAFFinalZDeletion"
-ORAL = "PWGmcFinalBareALoss"
 NASAL = "OEHeavySyllableNasalApocope"
 GEM = "PWGmcJGemination"
-W_LOSS = "OEWLossBeforeI"
-INPUT = "EnglishProtoInput"
-ACTIVE_INPUT = "SC047ProtoInput"
-DAT_MONO = "SC047FinalOi"
 
 
 def sha(path):
@@ -69,29 +59,11 @@ def verify_capture_inputs(capture):
             raise ValueError(f"Active model capture is stale for {path.name}")
 
 
-def model_orders(canonical, plan):
-    orders = {}
-    for model, archived in MODELS.items():
-        order = list(canonical)
-        for op in plan["configurations"][archived]:
-            if "replace" in op:
-                order[order.index(op["replace"])] = op["with"]
-            else:
-                stage = op.get("move") or op["insert"]
-                if "move" in op:
-                    order.remove(stage)
-                order.insert(order.index(op["after"]) + 1, stage)
-        # Restore SC019 before SC020 without sacrificing the lowering and door controls.
-        order.remove(RAISE)
-        order.insert(order.index(LENGTHEN) + 1, RAISE)
-        order[order.index(INPUT)] = ACTIVE_INPUT
-        order.insert(order.index("PNWGmcUnstressedAiMonophthongization") + 1, DAT_MONO)
-        if model == "A":
-            order[order.index("FNU")] = "FNG"
-        order[order.index("OEAwLongDiphthong")] = "SC047NarrowAw"
-        order.insert(order.index(W_LOSS) + 1, "SC047FinalIi")
-        orders[model] = order
-    return orders
+def model_orders(a):
+    index = a.index(NASAL)
+    if a[index:index + 3] != [NASAL, "FNG", GEM]:
+        raise ValueError("Model A must place nasal apocope and FNG directly before gemination")
+    return {"A": a, "B2": a[:index] + [GEM, NASAL, "FNG"] + a[index + 3:]}
 
 
 def read_cells():
@@ -146,28 +118,6 @@ def trace(order, paths, inputs):
     return previous, changes
 
 
-def model_sources(source):
-    if sha(PLAN) != PLAN_SHA:
-        raise ValueError("SC047 configuration does not match the reviewed plan")
-    canonical = [stage.foma_identifier for stage in parse_stages(source)]
-    plan = json.loads(PLAN.read_text(encoding="utf-8"))
-    orders = model_orders(canonical, plan)
-    definitions = [plan["definitions"][name] for name in ("FW", "FNU", "FON", "FNG")]
-    definitions.extend((
-        """define SC047NarrowAw Ctx([
-            {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
-            {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
-        ]);""",
-        "define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);",
-        """define SC047ExtraCell [pgrmPrefix | 0] PGCellRoot PGCellStem*
-            ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}];
-        define SC047ProtoInput [EnglishProtoInput |
-            _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];""",
-        "define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);",
-    ))
-    return canonical, orders, "\n".join(definitions)
-
-
 def composition(model, order):
     return f"define CAPR{model} " + "\n    .o. ".join(order) + ";\n"
 
@@ -175,11 +125,13 @@ def composition(model, order):
 def editor_source(model):
     source = layout().germanic_fst
     text = source.read_text(encoding="utf-8")
-    _, orders, definitions = model_sources(source)
+    if model == "A":
+        return text + "\nquit\n"
+    orders = model_orders([stage.foma_identifier for stage in parse_stages(source)])
     export = "regex OldEnglish;\nsave stack old_english.bin"
     if text.count(export) != 1:
         raise ValueError("Expected exactly one Old English export")
-    return text.replace(export, definitions + "\n" + composition(model, orders[model])
+    return text.replace(export, composition(model, orders[model])
                         + f"regex CAPR{model};\nsave stack old_english.bin") + "\nquit\n"
 
 
@@ -187,27 +139,25 @@ def run(models, forms=(), *, active=False, binaries=None):
     source = layout().germanic_fst
     inputs = capture_inputs()
     hashes = {label: sha(path) for label, path in inputs.items()}
-    if hashes["frozen_sha256"] != FROZEN_SHA or hashes["plan_sha256"] != PLAN_SHA:
+    if hashes["frozen_sha256"] != FROZEN_SHA:
         raise ValueError("SC047 historical input digest does not match the pinned archive")
     with gzip.open(FROZEN, "rt", encoding="utf-8") as stream:
         frozen = json.load(stream)
-    historical_source = hashes["fst_sha256"] == frozen["inputs_sha256"]["germanic.txt"]
-    if not active and not historical_source:
-        raise ValueError("Historical replay requires its archived FST; use --active for current models")
-    expected = {row["row_id"]: row for row in frozen["corpus"]}
+    if not active:
+        raise ValueError("Historical replay uses the archived checkout; pass --active for current models")
     fields = ("row_id", "concept", "proto", "proto_norm", "fst_input", "word_stress",
               "phonological_finality", "counterpart")
     rows = [{key: row[key] for key in fields} for row in frozen["corpus"]]
-    live_rows = load_rows(layout().corpus_tsv) if active else []
+    live_rows = load_rows(layout().corpus_tsv)
     if len({row["row_id"] for row in live_rows}) != len(live_rows):
         raise ValueError("Duplicate active lexical identity")
 
-    canonical, orders, definitions = model_sources(source)
+    orders = model_orders([stage.foma_identifier for stage in parse_stages(source)])
     cells = read_cells()
-    components = set(canonical).union(*(orders[model] for model in models))
-    exports = ("\n".join(composition(model, orders[model]) +
-                         f"clear stack\nregex CAPR{model};\nsave stack old_english_{model}.bin"
-                         for model in models) if binaries is not None else "")
+    components = set(orders["A"])
+    exports = (composition("B2", orders["B2"]) +
+               "clear stack\nregex CAPRB2;\nsave stack old_english_B2.bin"
+               if binaries is not None and "B2" in models else "")
     queries = {f"query:{i}": form for i, form in enumerate(forms)}
     results = {}
     with tempfile.TemporaryDirectory(prefix="capr-sc047-active-") as tmp:
@@ -217,22 +167,12 @@ def run(models, forms=(), *, active=False, binaries=None):
             raise RuntimeError("Unable to prepare the common definition image")
         with patch.dict(os.environ, {"CAPR_FOMA_DEFINITION_IMAGE": str(image)}):
             paths = compiler.compile_isolated(source, {
-                "definitions": definitions + "\n" + exports, "replace": {},
+                "definitions": exports, "replace": {},
                 "insert_rule": None, "insert_after": None,
                 "component_checks": [{"component": stage} for stage in sorted(components)],
             }, [], work, components_only=True)
         diag = {f"row:{row['row_id']}": row["fst_input"] for row in rows}
         live = {f"active:{row['row_id']}": row["fst_input"] for row in live_rows}
-        canonical_inputs = diag | live | (queries if active else {})
-        canonical_outputs, canonical_traces = trace(canonical, paths, canonical_inputs)
-        if binaries is not None:
-            composed = batch_apply_down(work / "old_english.bin", list(canonical_inputs.values()))
-            for key, output in zip(canonical_inputs, composed):
-                if sorted(set(output)) != canonical_outputs[key]:
-                    raise RuntimeError(f"Compatibility composed output disagrees with trace: {key}")
-        for row in rows:
-            if historical_source and canonical_outputs[f"row:{row['row_id']}"] != expected[row["row_id"]]["identity"]:
-                raise RuntimeError(f"Stage evaluation disagrees with canonical composition: {row['row_id']}")
         for model in models:
             overrides = selections(rows, cells, model)
             probes = {f"cell:{cell['lexeme']}:{cell['cell']}": CITATION_CONTEXT.encode(cell["input"])
@@ -241,7 +181,7 @@ def run(models, forms=(), *, active=False, binaries=None):
                         for row_id, override in overrides.items() if override}
             endpoints, traces = trace(orders[model], paths, diag | probes | selected | queries | live)
             if binaries is not None:
-                path = work / f"old_english_{model}.bin"
+                path = work / ("old_english.bin" if model == "A" else "old_english_B2.bin")
                 inputs_to_verify = diag | probes | selected | queries | live
                 composed = batch_apply_down(path, list(inputs_to_verify.values()))
                 for key, output in zip(inputs_to_verify, composed):
@@ -255,8 +195,6 @@ def run(models, forms=(), *, active=False, binaries=None):
                 corpus.append({
                     **row,
                     "diagnostic_outputs": endpoints[diag_key],
-                    "canonical_outputs": canonical_outputs[diag_key],
-                    "canonical_trace": canonical_traces[diag_key],
                     "selected_cell": None,
                     "selection_status": ("unresolved comparison" if model == "A" and row_id == "2061"
                                          else "explicit cell" if overrides[row_id] else "retained"),
@@ -273,37 +211,25 @@ def run(models, forms=(), *, active=False, binaries=None):
                               for cell, key in zip(cells, probes)],
                 "queries": [{"input": form, "outputs": endpoints[key], "trace": traces[key]}
                             for key, form in queries.items()],
-            }
-            if active:
-                results[model]["active_corpus"] = [
+                "active_corpus": [
                     {**row, "outputs": endpoints[f"active:{row['row_id']}"],
                      "trace": traces[f"active:{row['row_id']}"]}
                     for row in live_rows
-                ]
+                ],
+            }
         if any(sha(path) != hashes[label] for label, path in inputs.items()):
             raise RuntimeError("An input changed while evaluating the SC047 model")
         if binaries is not None:
             binaries.mkdir(parents=True, exist_ok=True)
             files = [f"old_english_{model}.bin" for model in models]
-            files.extend(("english.bin", "german.bin", "dutch.bin", "old_english.bin"))
+            files.extend(("english.bin", "german.bin", "dutch.bin"))
             for name in files:
-                path = work / name
+                path = work / ("old_english.bin" if name == "old_english_A.bin" else name)
                 with tempfile.NamedTemporaryFile(dir=binaries, delete=False) as tmp_bin:
                     tmp_bin.write(path.read_bytes())
                     temp_path = Path(tmp_bin.name)
                 os.replace(temp_path, binaries / name)
-    result = {"version": VERSION, "lexical_proposal": PROPOSAL, **hashes, "models": results}
-    if active:
-        result["compatibility_active_corpus"] = [
-            {**row, "outputs": canonical_outputs[f"active:{row['row_id']}"],
-             "trace": canonical_traces[f"active:{row['row_id']}"]}
-            for row in live_rows
-        ]
-        result["compatibility_queries"] = [
-            {"input": form, "outputs": canonical_outputs[key], "trace": canonical_traces[key]}
-            for key, form in queries.items()
-        ]
-    return result
+    return {"version": VERSION, "lexical_proposal": PROPOSAL, **hashes, "models": results}
 
 
 def main():

@@ -114,13 +114,15 @@ class HueAdoptionTests(unittest.TestCase):
                 baseline.adopt_cell_baseline(self.current, target, self.approval)
 
     def test_explicit_receipt_selection_and_unsafe_filenames(self):
-        result = SimpleNamespace(returncode=0, stdout=json.dumps(self.current), stderr="")
+        result = SimpleNamespace(returncode=0, stdout=json.dumps({"A": {}, "B2": self.current}), stderr="")
         with patch.object(sys, "argv", [
             "adjudicate.py", "SC033", "--adopt-cell-baseline", "--approval",
             "approved_hue_input_migration.json",
         ]), patch.object(adjudicate, "run_in_runner", return_value=result), \
+                patch.object(adjudicate, "check_a_adoption") as check_a, \
                 patch.object(baseline, "adopt_cell_baseline") as adopter:
             self.assertEqual(adjudicate.main(), 0)
+            check_a.assert_called_once()
             adopter.assert_called_once_with(self.current, BASE, self.approval)
         for filename in ("../approved_hue_input_migration.json", "/tmp/approval.json", "bad.json"):
             with self.subTest(filename=filename), patch.object(sys, "argv", [

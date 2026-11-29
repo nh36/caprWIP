@@ -11,6 +11,8 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
+sys.path.insert(0, str(REPO_ROOT / "Germanic" / "tools"))
+from sc047_comparison import B2_TRACE_NOTE, active_rows, load_capture  # noqa: E402
 MANIFEST_PATH = SCRIPT_DIR / "manifest_all_by_class.tsv"
 INTRO_PATH = SCRIPT_DIR / "section_introductions_draft.md"
 TRACE_REPORT_PATH = REPO_ROOT / "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.compact.md"
@@ -510,6 +512,11 @@ def derivation_summary(model: dict[str, object], trace_entry: dict[str, str] | N
 
     output = trace_entry["outcome"]
     display_output = regular_output_markup(metadata, output)
+    if output != target and metadata.get("COUNTERPART") == "hīeġ" and selected == "*xáwją":
+        return (
+            f"Derivation: {italicize_form(selected)} yields {display_output} in Model A; "
+            f"Model B2 derives the selected Old English form {italicize_form(display_target)}."
+        )
     if citation == selected and output == target:
         return f"Derivation: {italicize_form(selected)} {arrow} {italicize_form(display_target)} ({label})."
     if citation != selected and output == target:
@@ -1072,7 +1079,7 @@ def build_front_matter(
     method_paragraph = (
         "Regular entries use the compact book-prose layer, while the remaining derivation classes retain their fuller entry prose. Each entry keeps a derivational summary and a boxed trace divided between Earlier Germanic and Old English developments."
         if compact_regular_active
-        else "Four objects must be distinguished in every derivation: the citation reconstruction, the selected input, the transducer outcome, and the Old English target. The summary identifies them where they differ; the boxed trace then divides the changes into Earlier Germanic and Old English stages. This standalone edition uses the compatibility cascade and its editorial classes; the combined book and model companions give the active A and B2 traces."
+        else "Four objects must be distinguished in every derivation: the citation reconstruction, the selected input, the transducer outcome, and the Old English target. The summary identifies them where they differ; the boxed Model A trace then divides the changes into Earlier Germanic and Old English stages. The combined book's Model B2 appendix explains the alternative derivations."
     )
     lines = [
         "# Germanic Lexeme Reports: Lexical Derivation Volume",
@@ -1151,6 +1158,11 @@ def main() -> int:
         manifest_rows = list(csv.DictReader(handle, delimiter="\t"))
 
     counts = Counter(row["class_bucket"] for row in manifest_rows)
+    model_rows = active_rows(load_capture())
+    alternative_ids = {
+        a["row_id"] for a, b2 in zip(model_rows["A"], model_rows["B2"], strict=True)
+        if a["trace"] != b2["trace"]
+    }
     parts: list[str] = build_front_matter(counts, intro_sections, regular_book_prose_dir=REGULAR_BOOK_PROSE_DIR)
 
     rows_by_bucket: dict[str, list[dict[str, str]]] = {}
@@ -1194,6 +1206,8 @@ def main() -> int:
                     ),
                 ]
             )
+            if row["row_id"] in alternative_ids:
+                parts.extend(("", B2_TRACE_NOTE))
 
     append_references_scaffold(parts)
     assembled = normalize_print_text("\n".join(parts).rstrip())

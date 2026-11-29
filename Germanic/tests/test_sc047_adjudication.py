@@ -33,9 +33,27 @@ def west_saxon_sources():
                        "56d42581e06c2ca5c8e2b36593083c7ba635b965"))
 
 
+def before_compatibility_retirement(current):
+    """Keep the original source guards on the last compatibility tree."""
+    previous = parse_defines(subprocess.check_output(
+        ["git", "show", "ab20881f795d3a8687d6a5ec90a448818ea48376:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    added = {"EnglishPreModernChanges", "EnglishLateShared", "EnglishPreModernCore",
+             "SC047NarrowAw", "SC047FinalOi", "SC047FinalIi", "SC047ExtraCell",
+             "SC047ProtoInput", "FW", "FON", "FNG"}
+    wrapped = {"EnglishProtoToOE", "OldEnglishCore", "EnglishReflexes"}
+    assert current.keys() - previous.keys() == added
+    assert not previous.keys() - current.keys()
+    compact = lambda body: "".join(body.split())
+    for name in previous.keys() - wrapped:
+        assert compact(current[name].body) == compact(previous[name].body), name
+    return previous
+
+
 def before_sc047_adoption(current):
     """Authenticate the current narrow deltas before applying older exact guards."""
     from test_sc059_clause_separation import before_sc059_separation
+    current = before_compatibility_retirement(current)
     before_ws, adopted_ws = west_saxon_sources()
     compact = lambda body: "".join(body.split())
     assert adopted_ws.keys() - before_ws.keys() == {"OEWsIoMerger"}
@@ -161,11 +179,11 @@ def test_current_census_deletes_short_nasal_a_without_a_weight_or_class_filter()
                 assert before[0].endswith("*a*n")
                 assert after == (before[0][:-4] + "*ą*n",)
     expected = report()["census"]
-    assert nasal == {r["concept"] for r in expected["SC047"]} - {"deer", "net", "hue"} | {"see"}
+    assert nasal == {r["concept"] for r in expected["SC047"]} - {"deer", "net", "hue"} | {"see", "straw"}
     assert secondary == {r["concept"] for r in expected["SC048"]} | {"see"}
     assert {"thatch", "horn", "bake", "bind", "hay"} <= nasal
     assert {"bake", "bind", "sow", "betray"} <= secondary
-    assert not {"flask", "straw", "rainbow", "earthly"} & nasal
+    assert not {"flask", "rainbow", "earthly"} & nasal
     assert not {"thatch", "horn", "bast", "do", "flask"} & secondary
 
 
@@ -214,7 +232,7 @@ def test_live_gate_accepts_unselected_source_cells_without_repairing_their_histo
     assert check_build_manifest(
         oe_pipeline.expected_snapshot_bins() + ["old_english.bin"], layout()) == []
     forms = ["gúmanų", "gúmamaz", "gúmammaz", "gúmonmiz", "gúmonų", "gúmaniz"]
-    gate = oe_pipeline.stage_for("EnglishProtoInput").snapshot_bin
+    gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     result = run_in_runner(
         "flookup -i " + gate, input="\n".join(forms) + "\n",
         text=True, capture_output=True, check=True, timeout=120)

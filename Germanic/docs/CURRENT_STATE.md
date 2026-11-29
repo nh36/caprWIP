@@ -5,10 +5,10 @@ in the canonical registry; do not duplicate them here.
 
 ## Current phase
 
-The [SC047 integration](models/sc047/integration-record.md) provides A
-and B2 as selectable Old English transducers against one lexical
-catalogue. The compatibility cascade remains available for replay
-and rule-inventory evidence, not as a third historical model.
+The only maintained Old English models are A and B2, against one lexical
+catalogue. A supplies the main book's phonology and lexical derivations;
+B2 is an active alternative presented in an appendix. The
+[compatibility cascade](models/sc047/compatibility-archive.md) is archived.
 The scoped [SC083 adjudication](sound_changes/audits/sc083-adjudication.md)
 follows that integration to assess the common weak-vowel proxy in all
 three cascades. The scoped [SC053 adjudication](sound_changes/audits/sc053-adjudication.md)
@@ -16,15 +16,15 @@ continues that follow-up with singleton medial labiovelars and their
 lexical witnesses. The [SC086 adjudication](sound_changes/audits/sc086-adjudication.md)
 completes the contracted derivation of 'see'; the separate late
 [SC118 merger](sound_changes/audits/sc118-adjudication.md) completes
-'filter' while preserving its early broken nucleus. All three orders target
+'filter' while preserving its early broken nucleus. Both models target
 West Saxon. The attested West Saxon target of 'call' is selected, but
 its derivation remains unresolved. The ordinary programme still resumes
 at SC050; early labial loss before *u* and early nucleus formation remain
 deferred.
 
-The [consolidation audit](models/sc047/consolidation-audit.md) separates
-the current compatibility order, the frozen references and the A/B2
-hypotheses. Its diagnostic panel is independent of the selected
+The [consolidation audit](models/sc047/consolidation-audit.md) documents
+the accepted pre-retirement state. The [current diagnostic panel](models/sc047/diagnostic-panel.tsv)
+is independent of the selected
 catalogue; equal scores or endpoints do not imply identical histories.
 
 The [SC047/SC048 research pass](sound_changes/audits/sc047-adjudication.md)

@@ -38,7 +38,7 @@ English Proto Input: *bákaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bækaną<br>OE A Restoration: *bakaną<br>OE Heavy Syllable Nasal Apocope: *bakan<br>OE Secondary Nasalization: *bakąn<br>OE Weak Tail Reduction: *bakan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bákan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bækan<br>OE A Restoration: *bakan<br>OE Secondary Nasalization: *bakąn<br>OE Weak Tail Reduction: *bakan |
 
 
 
@@ -63,7 +63,7 @@ English Proto Input: *bérgą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *béorgą<br>OE Heavy Syllable Nasal Apocope: *béorg |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bérg<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *béorg |
 
 
 
@@ -86,7 +86,7 @@ English Proto Input: *bástą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bæstą<br>OE Heavy Syllable Nasal Apocope: *bæst |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bást<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bæst |
 
 
 
@@ -109,7 +109,7 @@ English Proto Input: *báθą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bæθą<br>OE Heavy Syllable Nasal Apocope: *bæθ |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *báθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bæθ |
 
 
 
@@ -133,7 +133,7 @@ English Proto Input: *bárdaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *bárda<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *bárd<br>EAF Brightening: *bærd<br>OE Breaking: *beard |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *bárda<br>PWGmc Final Bare A Loss: *bárd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *bærd<br>OE Breaking: *beard |
 
 
 
@@ -229,7 +229,7 @@ English Proto Input: *bigínnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bigínnan<br>OE Secondary Nasalization: *bigínnąn<br>OE Velar Palatalization: *biʝínnąn<br>OE Prefix I Reduction: *beʝínnąn<br>OE Weak Tail Reduction: *beʝínnan<br>OE Palatal Fricative Merger: *bejínnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bigínnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *bigínnąn<br>OE Velar Palatalization: *biʝínnąn<br>OE Prefix I Reduction: *beʝínnąn<br>OE Weak Tail Reduction: *beʝínnan<br>OE Palatal Fricative Merger: *bejínnan |
 
 
 
@@ -255,7 +255,7 @@ English Proto Input: *galáubijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *galáeubijaną<br>OE Diphthong Leveling: *galēabijaną<br>EAF Brightening Unstressed: *gælēabijaną<br>OE Heavy Syllable Nasal Apocope: *gælēabijan<br>OE Secondary Nasalization: *gælēabijąn<br>Sievers Law Syncope: *gælēabjąn<br>OE Velar Palatalization: *ʝælēabjąn<br>OE Prefix A Reduction: *ʝilēabjąn<br>OE I Umlaut: *ʝilīebjąn<br>PGmc B Allophony: *ʝilīeβjąn<br>OE Prefix I Reduction: *ʝelīeβjąn<br>OE Weak Tail Reduction: *ʝelīeβjan<br>OE J Loss After Heavy: *ʝelīeβan<br>OE Palatal Fricative Merger: *jelīeβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *galáubijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *galáeubijan<br>OE Diphthong Leveling: *galēabijan<br>EAF Brightening Unstressed: *gælēabijan<br>OE Secondary Nasalization: *gælēabijąn<br>Sievers Law Syncope: *gælēabjąn<br>OE Velar Palatalization: *ʝælēabjąn<br>OE Prefix A Reduction: *ʝilēabjąn<br>OE I Umlaut: *ʝilīebjąn<br>PGmc B Allophony: *ʝilīeβjąn<br>OE Prefix I Reduction: *ʝelīeβjąn<br>OE Weak Tail Reduction: *ʝelīeβjan<br>OE J Loss After Heavy: *ʝelīeβan<br>OE Palatal Fricative Merger: *jelīeβan |
 
 
 
@@ -303,7 +303,7 @@ English Proto Input: *lḗwijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *lāwijaną<br>EAF Long A Fronting: *lǣwijaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lǣwijan<br>OE Secondary Nasalization: *lǣwijąn<br>Sievers Law Syncope: *lǣwjąn<br>OE Weak Tail Reduction: *lǣwjan<br>OE J Loss After Heavy: *lǣwan |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *lāwijaną<br>OE Heavy Syllable Nasal Apocope: *lāwijan<br>EAF Long A Fronting: *lǣwijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *lǣwijąn<br>Sievers Law Syncope: *lǣwjąn<br>OE Weak Tail Reduction: *lǣwjan<br>OE J Loss After Heavy: *lǣwan |
 
 
 
@@ -353,7 +353,7 @@ English Proto Input: *bíndaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bíndan<br>OE Secondary Nasalization: *bíndąn<br>OE Weak Tail Reduction: *bíndan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bíndan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *bíndąn<br>OE Weak Tail Reduction: *bíndan |
 
 
 
@@ -401,7 +401,7 @@ English Proto Input: *blōdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *blōd |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *blōd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -424,7 +424,7 @@ English Proto Input: *búrdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bórdą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bórd |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bórdą<br>OE Heavy Syllable Nasal Apocope: *bórd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -447,7 +447,7 @@ English Proto Input: *báiną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *bāną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bān |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *báin<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *bān | **Old English**<br>[no change] |
 
 
 
@@ -496,7 +496,7 @@ English Proto Input: *búrōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bórōjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bórōjan<br>OE Secondary Nasalization: *bórōjąn<br>OE I Umlaut: *bórējąn<br>OE Med Long Short: *bórejąn<br>OE Weak Tail Reduction: *bórejan<br>OE Intervocalic J Vocalization: *bóreian<br>OE Unstressed EI Contraction: *bórian |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bórōjaną<br>OE Heavy Syllable Nasal Apocope: *bórōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *bórōjąn<br>OE I Umlaut: *bórējąn<br>OE Med Long Short: *bórejąn<br>OE Weak Tail Reduction: *bórejan<br>OE Intervocalic J Vocalization: *bóreian<br>OE Unstressed EI Contraction: *bórian |
 
 
 
@@ -519,7 +519,7 @@ English Proto Input: *bōsmaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *bōsma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *bōsm |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *bōsma<br>PWGmc Final Bare A Loss: *bōsm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -590,7 +590,7 @@ English Proto Input: *báugijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *báeugijaną<br>OE Diphthong Leveling: *bēagijaną<br>OE Heavy Syllable Nasal Apocope: *bēagijan<br>OE Secondary Nasalization: *bēagijąn<br>Sievers Law Syncope: *bēagjąn<br>OE Velar Palatalization: *bēaʝjąn<br>OE I Umlaut: *bīeʝjąn<br>OE Weak Tail Reduction: *bīeʝjan<br>OE J Loss After Heavy: *bīeʝan<br>OE Palatal Fricative Merger: *bīejan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *báugijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *báeugijan<br>OE Diphthong Leveling: *bēagijan<br>OE Secondary Nasalization: *bēagijąn<br>Sievers Law Syncope: *bēagjąn<br>OE Velar Palatalization: *bēaʝjąn<br>OE I Umlaut: *bīeʝjąn<br>OE Weak Tail Reduction: *bīeʝjan<br>OE J Loss After Heavy: *bīeʝan<br>OE Palatal Fricative Merger: *bīejan |
 
 
 
@@ -639,7 +639,7 @@ English Proto Input: *būrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *būr |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *būr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -662,7 +662,7 @@ English Proto Input: *bráudą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *bráeudą<br>OE Diphthong Leveling: *brēadą<br>OE Heavy Syllable Nasal Apocope: *brēad |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bráud<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *bráeud<br>OE Diphthong Leveling: *brēad |
 
 
 
@@ -685,7 +685,7 @@ English Proto Input: *brékaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *brékan<br>OE Secondary Nasalization: *brékąn<br>OE Weak Tail Reduction: *brékan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *brékan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *brékąn<br>OE Weak Tail Reduction: *brékan |
 
 
 
@@ -757,7 +757,7 @@ English Proto Input: *brínganą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bríngan<br>OE Secondary Nasalization: *bríngąn<br>OE Weak Tail Reduction: *bríngan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bríngan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *bríngąn<br>OE Weak Tail Reduction: *bríngan |
 
 
 
@@ -780,7 +780,7 @@ English Proto Input: *brūkaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *brūkan<br>OE Secondary Nasalization: *brūkąn<br>OE Weak Tail Reduction: *brūkan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *brūkan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *brūkąn<br>OE Weak Tail Reduction: *brūkan |
 
 
 
@@ -803,7 +803,7 @@ English Proto Input: *bréstaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *bréstan<br>OE Secondary Nasalization: *bréstąn<br>OE Weak Tail Reduction: *bréstan<br>OE R Metathesis: *bérstan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bréstan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *bréstąn<br>OE Weak Tail Reduction: *bréstan<br>OE R Metathesis: *bérstan |
 
 
 
@@ -826,7 +826,7 @@ English Proto Input: *kálbaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kálba<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *kálb<br>EAF Brightening: *kælb<br>OE Breaking: *kealb<br>OE Velar Palatalization: *ʧealb<br>PGmc B Allophony: *ʧealβ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kálba<br>PWGmc Final Bare A Loss: *kálb<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *kælb<br>OE Breaking: *kealb<br>OE Velar Palatalization: *ʧealb<br>PGmc B Allophony: *ʧealβ |
 
 
 
@@ -852,7 +852,7 @@ English Proto Input: *kéwwaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE WW Simplification: *kéuwaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *kēowaną<br>OE Heavy Syllable Nasal Apocope: *kēowan<br>OE Secondary Nasalization: *kēowąn<br>OE Velar Palatalization: *ʧēowąn<br>OE Weak Tail Reduction: *ʧēowan |
+| **Northwest and West Germanic**<br>OE WW Simplification: *kéuwaną<br>OE Heavy Syllable Nasal Apocope: *kéuwan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *kēowan<br>OE Secondary Nasalization: *kēowąn<br>OE Velar Palatalization: *ʧēowąn<br>OE Weak Tail Reduction: *ʧēowan |
 
 
 
@@ -876,7 +876,7 @@ English Proto Input: *klímbaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *klímban<br>OE Secondary Nasalization: *klímbąn<br>OE Weak Tail Reduction: *klímban |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *klímban<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *klímbąn<br>OE Weak Tail Reduction: *klímban |
 
 
 
@@ -899,7 +899,7 @@ English Proto Input: *rúkkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *rókkaz<br>EAF Final Z Deletion: *rókka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *rókk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *rókkaz<br>EAF Final Z Deletion: *rókka<br>PWGmc Final Bare A Loss: *rókk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -924,7 +924,7 @@ English Proto Input: *kámbaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kámba<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *kámb |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kámba<br>PWGmc Final Bare A Loss: *kámb<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -947,7 +947,7 @@ English Proto Input: *kúrną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *kórną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *kórn |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *kórną<br>OE Heavy Syllable Nasal Apocope: *kórn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -972,7 +972,7 @@ English Proto Input: *krúppaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *króppaz<br>EAF Final Z Deletion: *króppa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *krópp |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *króppaz<br>EAF Final Z Deletion: *króppa<br>PWGmc Final Bare A Loss: *krópp<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -995,7 +995,7 @@ English Proto Input: *dálaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dála<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *dál<br>EAF Brightening: *dæl |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dála<br>PWGmc Final Bare A Loss: *dál<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *dæl |
 
 
 
@@ -1018,7 +1018,7 @@ English Proto Input: *skútilaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *skútila<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *skútil<br>OE Sk Palatalization: *ʃútil<br>OE I Umlaut: *ʃytil<br>OE Med Unstressed I Lowering1: *ʃytel |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *skútila<br>PWGmc Final Bare A Loss: *skútil<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃútil<br>OE I Umlaut: *ʃytil<br>OE Med Unstressed I Lowering1: *ʃytel |
 
 
 
@@ -1044,7 +1044,7 @@ English Proto Input: *dágaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dága<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *dág<br>EAF Brightening: *dæg<br>OE Velar Palatalization: *dæʝ<br>OE Palatal Fricative Merger: *dæj |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dága<br>PWGmc Final Bare A Loss: *dág<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *dæg<br>OE Velar Palatalization: *dæʝ<br>OE Palatal Fricative Merger: *dæj |
 
 
 
@@ -1162,7 +1162,7 @@ English Proto Input: *dōną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *dōn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *dōn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -1185,7 +1185,7 @@ English Proto Input: *dúrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *dórą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *dór |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *dórą<br>OE Heavy Syllable Nasal Apocope: *dór<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -1210,7 +1210,7 @@ English Proto Input: *dáigaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dáiga<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *dāga | **Old English**<br>PWGmc Final Bare A Loss: *dāg |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dáiga<br>PWGmc Final Bare A Loss: *dáig<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *dāg | **Old English**<br>[no change] |
 
 
 
@@ -1234,7 +1234,7 @@ PGmc Gm Simplification: *dráumaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dráuma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *dráeuma<br>OE Diphthong Leveling: *drēama<br>PWGmc Final Bare A Loss: *drēam |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *dráuma<br>PWGmc Final Bare A Loss: *dráum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *dráeum<br>OE Diphthong Leveling: *drēam |
 
 
 
@@ -1281,7 +1281,7 @@ English Proto Input: *drínkaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *drínkan<br>OE Secondary Nasalization: *drínkąn<br>OE Weak Tail Reduction: *drínkan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *drínkan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *drínkąn<br>OE Weak Tail Reduction: *drínkan |
 
 
 
@@ -1304,7 +1304,7 @@ English Proto Input: *drḯbaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *drḯban<br>OE Secondary Nasalization: *drḯbąn<br>PGmc B Allophony: *drḯβąn<br>OE Weak Tail Reduction: *drḯβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *drḯban<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *drḯbąn<br>PGmc B Allophony: *drḯβąn<br>OE Weak Tail Reduction: *drḯβan |
 
 
 
@@ -1351,7 +1351,7 @@ English Proto Input: *étaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *étan<br>OE Secondary Nasalization: *étąn<br>OE Weak Tail Reduction: *étan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *étan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *étąn<br>OE Weak Tail Reduction: *étan |
 
 
 
@@ -1374,7 +1374,7 @@ English Proto Input: *ḗlaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *ālaz<br>EAF Final Z Deletion: *āla<br>EAF Long A Fronting: *ǣla<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *ǣl |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *ālaz<br>EAF Final Z Deletion: *āla<br>PWGmc Final Bare A Loss: *āl<br>EAF Long A Fronting: *ǣl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -1397,7 +1397,7 @@ English Proto Input: *fállaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fællaną<br>OE Breaking: *feallaną<br>OE Heavy Syllable Nasal Apocope: *feallan<br>OE Secondary Nasalization: *fealląn<br>OE Weak Tail Reduction: *feallan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fállan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fællan<br>OE Breaking: *feallan<br>OE Secondary Nasalization: *fealląn<br>OE Weak Tail Reduction: *feallan |
 
 
 
@@ -1420,7 +1420,7 @@ English Proto Input: *fáraną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *færaną<br>OE A Restoration: *faraną<br>OE Heavy Syllable Nasal Apocope: *faran<br>OE Secondary Nasalization: *farąn<br>OE Weak Tail Reduction: *faran |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fáran<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *færan<br>OE A Restoration: *faran<br>OE Secondary Nasalization: *farąn<br>OE Weak Tail Reduction: *faran |
 
 
 
@@ -1468,7 +1468,7 @@ English Proto Input: *féllą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *féll |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *féll<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -1493,7 +1493,7 @@ English Proto Input: *fárnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fárna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *fárn<br>EAF Brightening: *færn<br>OE Breaking: *fearn |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fárna<br>PWGmc Final Bare A Loss: *fárn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *færn<br>OE Breaking: *fearn |
 
 
 
@@ -1518,7 +1518,7 @@ English Proto Input: *félθuz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAFL Th Voicing: *félduz<br>EAF Final Z Deletion: *féldu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE High Vowel Apocope: *féld |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *félθu<br>EAFL Th Voicing: *féldu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE High Vowel Apocope: *féld |
 
 
 
@@ -1543,7 +1543,7 @@ English Proto Input: *féxtaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *féoxtaną<br>OE Heavy Syllable Nasal Apocope: *féoxtan<br>OE Secondary Nasalization: *féoxtąn<br>OE Weak Tail Reduction: *féoxtan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *féxtan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *féoxtan<br>OE Secondary Nasalization: *féoxtąn<br>OE Weak Tail Reduction: *féoxtan |
 
 
 
@@ -1619,7 +1619,7 @@ English Proto Input: *fíngraz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fíngra<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *fíngr<br>OE Epenthetic Vowel: *fínger |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fíngra<br>PWGmc Final Bare A Loss: *fíngr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *fínger |
 
 
 
@@ -1642,7 +1642,7 @@ English Proto Input: *fískaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *físka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *físk<br>OE Sk Palatalization: *fíʃ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *físka<br>PWGmc Final Bare A Loss: *físk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *fíʃ |
 
 
 
@@ -1667,7 +1667,7 @@ PGmc Nasal Loss Before X: *fūxstiz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Preconsonantal X Loss: *fūstiz<br>EAF Final Z Deletion: *fūsti<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE I Umlaut: *fȳsti<br>OE High Vowel Apocope: *fȳst |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fūxsti<br>PNWGmc Preconsonantal X Loss: *fūsti<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE I Umlaut: *fȳsti<br>OE High Vowel Apocope: *fȳst |
 
 
 
@@ -1715,7 +1715,7 @@ English Proto Input: *fláxsą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *flæxsą<br>OE Breaking: *fleaxsą<br>OE Heavy Syllable Nasal Apocope: *fleaxs<br>OE Xs Merge: *fleaXS |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fláxs<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *flæxs<br>OE Breaking: *fleaxs<br>OE Xs Merge: *fleaXS |
 
 
 
@@ -1763,7 +1763,7 @@ English Proto Input: *fléuxaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *flēoxaną<br>OE Heavy Syllable Nasal Apocope: *flēoxan<br>OE Secondary Nasalization: *flēoxąn<br>OE Weak Tail Reduction: *flēoxan<br>OE H Loss: *flēoan<br>OE Contraction: *flēon |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fléuxan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *flēoxan<br>OE Secondary Nasalization: *flēoxąn<br>OE Weak Tail Reduction: *flēoxan<br>OE H Loss: *flēoan<br>OE Contraction: *flēon |
 
 
 
@@ -1833,7 +1833,7 @@ English Proto Input: *fléuganą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *flēoganą<br>OE Heavy Syllable Nasal Apocope: *flēogan<br>OE Secondary Nasalization: *flēogąn<br>OE Weak Tail Reduction: *flēogan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fléugan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *flēogan<br>OE Secondary Nasalization: *flēogąn<br>OE Weak Tail Reduction: *flēogan |
 
 
 
@@ -1881,7 +1881,7 @@ English Proto Input: *fōdrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *fōdr<br>OE Epenthetic Vowel: *fōdor |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fōdr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *fōdor |
 
 
 
@@ -1904,7 +1904,7 @@ English Proto Input: *fálθaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAFL Th Voicing: *fáldaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fældaną<br>OE Breaking: *fealdaną<br>OE Heavy Syllable Nasal Apocope: *fealdan<br>OE Secondary Nasalization: *fealdąn<br>OE Weak Tail Reduction: *fealdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fálθan<br>EAFL Th Voicing: *fáldan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fældan<br>OE Breaking: *fealdan<br>OE Secondary Nasalization: *fealdąn<br>OE Weak Tail Reduction: *fealdan |
 
 
 
@@ -1927,7 +1927,7 @@ English Proto Input: *fúlką
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fólką<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *fólk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fólką<br>OE Heavy Syllable Nasal Apocope: *fólk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -1950,7 +1950,7 @@ English Proto Input: *léusaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *lēosaną<br>OE Heavy Syllable Nasal Apocope: *lēosan<br>OE Secondary Nasalization: *lēosąn<br>OE Weak Tail Reduction: *lēosan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *léusan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *lēosan<br>OE Secondary Nasalization: *lēosąn<br>OE Weak Tail Reduction: *lēosan |
 
 
 
@@ -1998,7 +1998,7 @@ English Proto Input: *fúxsaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fóxsaz<br>EAF Final Z Deletion: *fóxsa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *fóxs<br>OE Xs Merge: *fóXS |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fóxsaz<br>EAF Final Z Deletion: *fóxsa<br>PWGmc Final Bare A Loss: *fóxs<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Xs Merge: *fóXS |
 
 
 
@@ -2021,7 +2021,7 @@ English Proto Input: *fréusaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frēosaną<br>OE Heavy Syllable Nasal Apocope: *frēosan<br>OE Secondary Nasalization: *frēosąn<br>OE Weak Tail Reduction: *frēosan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fréusan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frēosan<br>OE Secondary Nasalization: *frēosąn<br>OE Weak Tail Reduction: *frēosan |
 
 
 
@@ -2067,7 +2067,7 @@ English Proto Input: *frústą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fróstą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *fróst<br>OE R Metathesis: *fórst |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fróstą<br>OE Heavy Syllable Nasal Apocope: *fróst<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE R Metathesis: *fórst |
 
 
 
@@ -2114,7 +2114,7 @@ English Proto Input: *gángaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *gánga<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *gáng |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *gánga<br>PWGmc Final Bare A Loss: *gáng<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -2139,7 +2139,7 @@ English Proto Input: *gáistaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *gáista<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *gāsta | **Old English**<br>PWGmc Final Bare A Loss: *gāst |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *gáista<br>PWGmc Final Bare A Loss: *gáist<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *gāst | **Old English**<br>[no change] |
 
 
 
@@ -2188,7 +2188,7 @@ English Proto Input: *gébaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *géban<br>OE Secondary Nasalization: *gébąn<br>OE Velar Palatalization: *ʝébąn<br>OE Ws Palatal Diphthongization: *ʝíebąn<br>PGmc B Allophony: *ʝíeβąn<br>OE Weak Tail Reduction: *ʝíeβan<br>OE Palatal Fricative Merger: *jíeβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *géban<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *gébąn<br>OE Velar Palatalization: *ʝébąn<br>OE Ws Palatal Diphthongization: *ʝíebąn<br>PGmc B Allophony: *ʝíeβąn<br>OE Weak Tail Reduction: *ʝíeβan<br>OE Palatal Fricative Merger: *jíeβan |
 
 
 
@@ -2214,7 +2214,7 @@ English Proto Input: *gúdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *gódą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *gód |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *gódą<br>OE Heavy Syllable Nasal Apocope: *gód<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -2237,7 +2237,7 @@ English Proto Input: *gúlθą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAFL Th Voicing: *gúldą<br>PNWGmc U Lowering: *góldą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *góld |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *gólθą<br>OE Heavy Syllable Nasal Apocope: *gólθ<br>EAFL Th Voicing: *góld<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -2286,7 +2286,7 @@ English Proto Input: *grásą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *græsą<br>OE Heavy Syllable Nasal Apocope: *græs |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *grás<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *græs |
 
 
 
@@ -2309,7 +2309,7 @@ English Proto Input: *grábaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *græbaną<br>OE A Restoration: *grabaną<br>OE Heavy Syllable Nasal Apocope: *graban<br>OE Secondary Nasalization: *grabąn<br>PGmc B Allophony: *graβąn<br>OE Weak Tail Reduction: *graβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *grában<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *græban<br>OE A Restoration: *graban<br>OE Secondary Nasalization: *grabąn<br>PGmc B Allophony: *graβąn<br>OE Weak Tail Reduction: *graβan |
 
 
 
@@ -2334,7 +2334,7 @@ English Proto Input: *grḯpaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *grḯpan<br>OE Secondary Nasalization: *grḯpąn<br>OE Weak Tail Reduction: *grḯpan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *grḯpan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *grḯpąn<br>OE Weak Tail Reduction: *grḯpan |
 
 
 
@@ -2406,7 +2406,7 @@ English Proto Input: *xáglą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæglą<br>OE Velar Fricative Palatalization: *çæglą<br>OE Heavy Syllable Nasal Apocope: *çægl<br>OE Velar Palatalization: *çæʝl<br>OE Palatal Fricative Merger: *çæjl |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xágl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xægl<br>OE Velar Fricative Palatalization: *çægl<br>OE Velar Palatalization: *çæʝl<br>OE Palatal Fricative Merger: *çæjl |
 
 
 
@@ -2430,7 +2430,7 @@ English Proto Input: *xḗrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *xārą<br>EAF Long A Fronting: *xǣrą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Fricative Palatalization: *çǣrą<br>OE Heavy Syllable Nasal Apocope: *çǣr |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *xārą<br>OE Heavy Syllable Nasal Apocope: *xār<br>EAF Long A Fronting: *xǣr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Fricative Palatalization: *çǣr |
 
 
 
@@ -2504,7 +2504,7 @@ English Proto Input: *xándlōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xándlōjan<br>OE Secondary Nasalization: *xándlōjąn<br>OE I Umlaut: *xándlējąn<br>OE Med Long Short: *xándlejąn<br>OE Weak Tail Reduction: *xándlejan<br>OE Intervocalic J Vocalization: *xándleian<br>OE Unstressed EI Contraction: *xándlian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xándlōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *xándlōjąn<br>OE I Umlaut: *xándlējąn<br>OE Med Long Short: *xándlejąn<br>OE Weak Tail Reduction: *xándlejan<br>OE Intervocalic J Vocalization: *xándleian<br>OE Unstressed EI Contraction: *xándlian |
 
 
 
@@ -2530,7 +2530,7 @@ English Proto Input: *xármaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xárma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xárm<br>EAF Brightening: *xærm<br>OE Breaking: *xearm<br>OE Velar Fricative Palatalization: *çearm |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xárma<br>PWGmc Final Bare A Loss: *xárm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xærm<br>OE Breaking: *xearm<br>OE Velar Fricative Palatalization: *çearm |
 
 
 
@@ -2604,7 +2604,7 @@ English Proto Input: *xábukaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xábuka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xábuk<br>EAF Brightening: *xæbuk<br>OE Velar Fricative Palatalization: *çæbuk<br>OE A Restoration: *çabuk<br>PGmc B Allophony: *çaβuk<br>OE Med Unstressed U Lowering: *çaβok |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xábuka<br>PWGmc Final Bare A Loss: *xábuk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæbuk<br>OE Velar Fricative Palatalization: *çæbuk<br>OE A Restoration: *çabuk<br>PGmc B Allophony: *çaβuk<br>OE Med Unstressed U Lowering: *çaβok |
 
 
 
@@ -2618,7 +2618,7 @@ Outcome: hafoc
 # hay
 PROTO: *xáwją
 EXPECTED: hīeġ
-OUTPUTS: hīeġ
+OUTPUTS: hei
 
 
 
@@ -2628,14 +2628,14 @@ English Proto Input: *xáwją
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *xáwwją<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Awwj Resolution: *xáują<br>OE Au Brightening: *xáeują<br>OE Diphthong Leveling: *xēają<br>OE Velar Fricative Palatalization: *çēają<br>OE Heavy Syllable Nasal Apocope: *çēaj<br>OE I Umlaut: *çīej |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xáwj<br>Post-Nasal-Apocope Vocalization: *xáwi<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæwi<br>OE Velar Fricative Palatalization: *çæwi<br>OE I Umlaut: *çewi<br>OE W Loss Before I: *çei |
 
 
 
 ### Orthography & surface
 
-Old English Orthography: h*īeġ
-Outcome: hīeġ
+Old English Orthography: h*ei
+Outcome: hei
 
 
 
@@ -2652,7 +2652,7 @@ English Proto Input: *xáslaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xásla<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xásl<br>EAF Brightening: *xæsl<br>OE Velar Fricative Palatalization: *çæsl |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xásla<br>PWGmc Final Bare A Loss: *xásl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæsl<br>OE Velar Fricative Palatalization: *çæsl |
 
 
 
@@ -2676,7 +2676,7 @@ English Proto Input: *xáubudą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *xáeubudą<br>OE Diphthong Leveling: *xēabudą<br>OE Velar Fricative Palatalization: *çēabudą<br>OE Heavy Syllable Nasal Apocope: *çēabud<br>PGmc B Allophony: *çēaβud<br>OE Med Unstressed U Lowering: *çēaβod |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xáubud<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *xáeubud<br>OE Diphthong Leveling: *xēabud<br>OE Velar Fricative Palatalization: *çēabud<br>PGmc B Allophony: *çēaβud<br>OE Med Unstressed U Lowering: *çēaβod |
 
 
 
@@ -2700,7 +2700,7 @@ English Proto Input: *xáilijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *xālijaną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xālijan<br>OE Secondary Nasalization: *xālijąn<br>Sievers Law Syncope: *xāljąn<br>OE I Umlaut: *xǣljąn<br>OE Weak Tail Reduction: *xǣljan<br>OE J Loss After Heavy: *xǣlan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xáilijan<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *xālijan | **Old English**<br>OE Secondary Nasalization: *xālijąn<br>Sievers Law Syncope: *xāljąn<br>OE I Umlaut: *xǣljąn<br>OE Weak Tail Reduction: *xǣljan<br>OE J Loss After Heavy: *xǣlan |
 
 
 
@@ -2748,7 +2748,7 @@ English Proto Input: *xérθaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xérθa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xérθ<br>OE Breaking: *xéorθ<br>OE Velar Fricative Palatalization: *çéorθ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xérθa<br>PWGmc Final Bare A Loss: *xérθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *xéorθ<br>OE Velar Fricative Palatalization: *çéorθ |
 
 
 
@@ -2796,7 +2796,7 @@ English Proto Input: *xágjō
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *xággjō<br>PNWGmc Final Long O Raising: *xággju<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæggju<br>OE Velar Fricative Palatalization: *çæggju<br>OE Velar Palatalization: *çæʤʤju<br>OE I Umlaut: *çeʤʤju<br>OE High Vowel Apocope: *çeʤʤj<br>OE J Loss After Heavy: *çeʤʤ |
+| **Northwest and West Germanic**<br>PNWGmc Final Long O Raising: *xágju<br>PWGmc J Gemination: *xággju<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xæggju<br>OE Velar Fricative Palatalization: *çæggju<br>OE Velar Palatalization: *çæʤʤju<br>OE I Umlaut: *çeʤʤju<br>OE High Vowel Apocope: *çeʤʤj<br>OE J Loss After Heavy: *çeʤʤ |
 
 
 
@@ -2822,7 +2822,7 @@ English Proto Input: *xélmaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xélma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xélm<br>OE Velar Fricative Palatalization: *çélm |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xélma<br>PWGmc Final Bare A Loss: *xélm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Fricative Palatalization: *çélm |
 
 
 
@@ -2848,7 +2848,7 @@ English Proto Input: *xélpaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Fricative Palatalization: *çélpaną<br>OE Heavy Syllable Nasal Apocope: *çélpan<br>OE Secondary Nasalization: *çélpąn<br>OE Weak Tail Reduction: *çélpan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xélpan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Fricative Palatalization: *çélpan<br>OE Secondary Nasalization: *çélpąn<br>OE Weak Tail Reduction: *çélpan |
 
 
 
@@ -2922,7 +2922,7 @@ English Proto Input: *xáwwaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE WW Simplification: *xáuwaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *xáeuwaną<br>OE Diphthong Leveling: *xēawaną<br>OE Velar Fricative Palatalization: *çēawaną<br>OE Heavy Syllable Nasal Apocope: *çēawan<br>OE Secondary Nasalization: *çēawąn<br>OE Weak Tail Reduction: *çēawan |
+| **Northwest and West Germanic**<br>OE WW Simplification: *xáuwaną<br>OE Heavy Syllable Nasal Apocope: *xáuwan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *xáeuwan<br>OE Diphthong Leveling: *xēawan<br>OE Velar Fricative Palatalization: *çēawan<br>OE Secondary Nasalization: *çēawąn<br>OE Weak Tail Reduction: *çēawan |
 
 
 
@@ -2972,7 +2972,7 @@ English Proto Input: *xúzdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *xózdą<br>EAF Rhotacism: *xórdą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xórd |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *xózdą<br>OE Heavy Syllable Nasal Apocope: *xózd<br>EAF Rhotacism: *xórd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -2996,7 +2996,7 @@ English Proto Input: *xáldaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xældaną<br>OE Breaking: *xealdaną<br>OE Velar Fricative Palatalization: *çealdaną<br>OE Heavy Syllable Nasal Apocope: *çealdan<br>OE Secondary Nasalization: *çealdąn<br>OE Weak Tail Reduction: *çealdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xáldan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xældan<br>OE Breaking: *xealdan<br>OE Velar Fricative Palatalization: *çealdan<br>OE Secondary Nasalization: *çealdąn<br>OE Weak Tail Reduction: *çealdan |
 
 
 
@@ -3022,7 +3022,7 @@ English Proto Input: *xáimaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xáima<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *xāma | **Old English**<br>PWGmc Final Bare A Loss: *xām |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xáima<br>PWGmc Final Bare A Loss: *xáim<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *xām | **Old English**<br>[no change] |
 
 
 
@@ -3046,7 +3046,7 @@ English Proto Input: *xúnagą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *xúnægą<br>OE Heavy Syllable Nasal Apocope: *xúnæg<br>OE Velar Palatalization: *xúnæʝ<br>OE Unstressed AE Merger: *xúneʝ<br>OE Late Unstressed Ag Suffix: *xúniʝ<br>OE Palatal Fricative Merger: *xúnij |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xúnag<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *xúnæg<br>OE Velar Palatalization: *xúnæʝ<br>OE Unstressed AE Merger: *xúneʝ<br>OE Late Unstressed Ag Suffix: *xúniʝ<br>OE Palatal Fricative Merger: *xúnij |
 
 
 
@@ -3070,7 +3070,7 @@ English Proto Input: *xōdaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xōda<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xōd |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xōda<br>PWGmc Final Bare A Loss: *xōd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3094,7 +3094,7 @@ English Proto Input: *xōfaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xōfa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xōf |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xōfa<br>PWGmc Final Bare A Loss: *xōf<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3118,7 +3118,7 @@ English Proto Input: *xúrną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *xórną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xórn |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *xórną<br>OE Heavy Syllable Nasal Apocope: *xórn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3144,7 +3144,7 @@ English Proto Input: *xúndaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xúnda<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xúnd |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xúnda<br>PWGmc Final Bare A Loss: *xúnd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3219,7 +3219,7 @@ English Proto Input: *knédaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *knédan<br>OE Secondary Nasalization: *knédąn<br>OE Weak Tail Reduction: *knédan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *knédan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *knédąn<br>OE Weak Tail Reduction: *knédan |
 
 
 
@@ -3242,7 +3242,7 @@ English Proto Input: *lándą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lánd |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *lánd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3265,7 +3265,7 @@ English Proto Input: *láistijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lāstijaną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lāstijan<br>OE Secondary Nasalization: *lāstijąn<br>Sievers Law Syncope: *lāstjąn<br>OE I Umlaut: *lǣstjąn<br>OE Weak Tail Reduction: *lǣstjan<br>OE J Loss After Heavy: *lǣstan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *láistijan<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lāstijan | **Old English**<br>OE Secondary Nasalization: *lāstijąn<br>Sievers Law Syncope: *lāstjąn<br>OE I Umlaut: *lǣstjąn<br>OE Weak Tail Reduction: *lǣstjan<br>OE J Loss After Heavy: *lǣstan |
 
 
 
@@ -3288,7 +3288,7 @@ English Proto Input: *láidijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lādijaną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lādijan<br>OE Secondary Nasalization: *lādijąn<br>Sievers Law Syncope: *lādjąn<br>OE I Umlaut: *lǣdjąn<br>OE Weak Tail Reduction: *lǣdjan<br>OE J Loss After Heavy: *lǣdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *láidijan<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lādijan | **Old English**<br>OE Secondary Nasalization: *lādijąn<br>Sievers Law Syncope: *lādjąn<br>OE I Umlaut: *lǣdjąn<br>OE Weak Tail Reduction: *lǣdjan<br>OE J Loss After Heavy: *lǣdan |
 
 
 
@@ -3313,7 +3313,7 @@ English Proto Input: *láubą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *láeubą<br>OE Diphthong Leveling: *lēabą<br>OE Heavy Syllable Nasal Apocope: *lēab<br>PGmc B Allophony: *lēaβ |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *láub<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *láeub<br>OE Diphthong Leveling: *lēab<br>PGmc B Allophony: *lēaβ |
 
 
 
@@ -3336,7 +3336,7 @@ English Proto Input: *líznōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc I Lowering: *léznōjaną<br>EAF Rhotacism: *lérnōjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *léornōjaną<br>OE Heavy Syllable Nasal Apocope: *léornōjan<br>OE Secondary Nasalization: *léornōjąn<br>OE I Umlaut: *léornējąn<br>OE Med Long Short: *léornejąn<br>OE Weak Tail Reduction: *léornejan<br>OE Intervocalic J Vocalization: *léorneian<br>OE Unstressed EI Contraction: *léornian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *líznōjan<br>PNWGmc I Lowering: *léznōjan<br>EAF Rhotacism: *lérnōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *léornōjan<br>OE Secondary Nasalization: *léornōjąn<br>OE I Umlaut: *léornējąn<br>OE Med Long Short: *léornejąn<br>OE Weak Tail Reduction: *léornejan<br>OE Intervocalic J Vocalization: *léorneian<br>OE Unstressed EI Contraction: *léornian |
 
 
 
@@ -3361,7 +3361,7 @@ English Proto Input: *léθrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *léθr<br>OE Epenthetic Vowel: *léθer |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *léθr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *léθer |
 
 
 
@@ -3385,7 +3385,7 @@ English Proto Input: *láukaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *láuka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *láeuka<br>OE Diphthong Leveling: *lēaka<br>PWGmc Final Bare A Loss: *lēak |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *láuka<br>PWGmc Final Bare A Loss: *láuk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *láeuk<br>OE Diphthong Leveling: *lēak |
 
 
 
@@ -3408,7 +3408,7 @@ English Proto Input: *lḗtaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *lātaną<br>EAF Long A Fronting: *lǣtaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lǣtan<br>OE Secondary Nasalization: *lǣtąn<br>OE Weak Tail Reduction: *lǣtan |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *lātaną<br>OE Heavy Syllable Nasal Apocope: *lātan<br>EAF Long A Fronting: *lǣtan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *lǣtąn<br>OE Weak Tail Reduction: *lǣtan |
 
 
 
@@ -3431,7 +3431,7 @@ English Proto Input: *líkkōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *líkkōjan<br>OE Secondary Nasalization: *líkkōjąn<br>OE I Umlaut: *líkkējąn<br>OE Med Long Short: *líkkejąn<br>OE Weak Tail Reduction: *líkkejan<br>OE Intervocalic J Vocalization: *líkkeian<br>OE Unstressed EI Contraction: *líkkian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *líkkōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *líkkōjąn<br>OE I Umlaut: *líkkējąn<br>OE Med Long Short: *líkkejąn<br>OE Weak Tail Reduction: *líkkejan<br>OE Intervocalic J Vocalization: *líkkeian<br>OE Unstressed EI Contraction: *líkkian |
 
 
 
@@ -3454,7 +3454,7 @@ English Proto Input: *xlídą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xlíd |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xlíd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3480,7 +3480,7 @@ English Proto Input: *lḯbą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lḯb<br>PGmc B Allophony: *lḯβ |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *lḯb<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PGmc B Allophony: *lḯβ |
 
 
 
@@ -3503,7 +3503,7 @@ English Proto Input: *léuxtijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *lēoxtijaną<br>OE Heavy Syllable Nasal Apocope: *lēoxtijan<br>OE Secondary Nasalization: *lēoxtijąn<br>Sievers Law Syncope: *lēoxtjąn<br>OE I Umlaut: *līextjąn<br>OE Weak Tail Reduction: *līextjan<br>OE J Loss After Heavy: *līextan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *léuxtijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *lēoxtijan<br>OE Secondary Nasalization: *lēoxtijąn<br>Sievers Law Syncope: *lēoxtjąn<br>OE I Umlaut: *līextjąn<br>OE Weak Tail Reduction: *līextjan<br>OE J Loss After Heavy: *līextan |
 
 
 
@@ -3529,7 +3529,7 @@ English Proto Input: *lḯmą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lḯm |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *lḯm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3696,7 +3696,7 @@ English Proto Input: *láiθaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *láiθa<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lāθa | **Old English**<br>PWGmc Final Bare A Loss: *lāθ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *láiθa<br>PWGmc Final Bare A Loss: *láiθ<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lāθ | **Old English**<br>[no change] |
 
 
 
@@ -3720,7 +3720,7 @@ English Proto Input: *lúką
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *lóką<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lók |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *lóką<br>OE Heavy Syllable Nasal Apocope: *lók<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3743,7 +3743,7 @@ English Proto Input: *lúkkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *lókkaz<br>EAF Final Z Deletion: *lókka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *lókk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *lókkaz<br>EAF Final Z Deletion: *lókka<br>PWGmc Final Bare A Loss: *lókk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3836,7 +3836,7 @@ English Proto Input: *mákōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *mækōjaną<br>OE A Restoration: *makōjaną<br>OE Heavy Syllable Nasal Apocope: *makōjan<br>OE Secondary Nasalization: *makōjąn<br>OE I Umlaut: *makējąn<br>OE Med Long Short: *makejąn<br>OE Weak Tail Reduction: *makejan<br>OE Intervocalic J Vocalization: *makeian<br>OE Unstressed EI Contraction: *makian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *mákōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *mækōjan<br>OE A Restoration: *makōjan<br>OE Secondary Nasalization: *makōjąn<br>OE I Umlaut: *makējąn<br>OE Med Long Short: *makejąn<br>OE Weak Tail Reduction: *makejan<br>OE Intervocalic J Vocalization: *makeian<br>OE Unstressed EI Contraction: *makian |
 
 
 
@@ -3859,7 +3859,7 @@ English Proto Input: *máltaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *málta<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *mált<br>EAF Brightening: *mælt<br>OE Breaking: *mealt |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *málta<br>PWGmc Final Bare A Loss: *mált<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *mælt<br>OE Breaking: *mealt |
 
 
 
@@ -3907,7 +3907,7 @@ English Proto Input: *mástaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *másta<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *mást<br>EAF Brightening: *mæst |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *másta<br>PWGmc Final Bare A Loss: *mást<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *mæst |
 
 
 
@@ -3930,7 +3930,7 @@ English Proto Input: *mḗlą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *mālą<br>EAF Long A Fronting: *mǣlą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *mǣl |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *mālą<br>OE Heavy Syllable Nasal Apocope: *māl<br>EAF Long A Fronting: *mǣl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -3953,7 +3953,7 @@ English Proto Input: *máinijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *mānijaną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *mānijan<br>OE Secondary Nasalization: *mānijąn<br>Sievers Law Syncope: *mānjąn<br>OE I Umlaut: *mǣnjąn<br>OE Weak Tail Reduction: *mǣnjan<br>OE J Loss After Heavy: *mǣnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *máinijan<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *mānijan | **Old English**<br>OE Secondary Nasalization: *mānijąn<br>Sievers Law Syncope: *mānjąn<br>OE I Umlaut: *mǣnjąn<br>OE Weak Tail Reduction: *mǣnjan<br>OE J Loss After Heavy: *mǣnan |
 
 
 
@@ -4049,7 +4049,7 @@ English Proto Input: *mōdaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *mōda<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *mōd |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *mōda<br>PWGmc Final Bare A Loss: *mōd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -4097,7 +4097,7 @@ English Proto Input: *náglaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *nágla<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *nágl<br>EAF Brightening: *nægl<br>OE Velar Palatalization: *næʝl<br>OE Palatal Fricative Merger: *næjl |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *nágla<br>PWGmc Final Bare A Loss: *nágl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *nægl<br>OE Velar Palatalization: *næʝl<br>OE Palatal Fricative Merger: *næjl |
 
 
 
@@ -4190,7 +4190,7 @@ English Proto Input: *nístą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc I Lowering: *néstą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *nést |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *níst<br>PNWGmc I Lowering: *nést<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -4309,7 +4309,7 @@ English Proto Input: *áinaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *áina<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *āna | **Old English**<br>PWGmc Final Bare A Loss: *ān |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *áina<br>PWGmc Final Bare A Loss: *áin<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *ān | **Old English**<br>[no change] |
 
 
 
@@ -4332,7 +4332,7 @@ English Proto Input: *úfnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *ófnaz<br>EAF Final Z Deletion: *ófna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *ófn |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *ófnaz<br>EAF Final Z Deletion: *ófna<br>PWGmc Final Bare A Loss: *ófn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -4378,7 +4378,7 @@ English Proto Input: *régną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *régn<br>OE Velar Palatalization: *réʝn<br>OE Palatal Fricative Merger: *réjn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *régn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Palatalization: *réʝn<br>OE Palatal Fricative Merger: *réjn |
 
 
 
@@ -4426,7 +4426,7 @@ English Proto Input: *xrábnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xrábna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xrábn<br>EAF Brightening: *xræbn<br>PGmc B Allophony: *xræβn |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xrábna<br>PWGmc Final Bare A Loss: *xrábn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xræbn<br>PGmc B Allophony: *xræβn |
 
 
 
@@ -4450,7 +4450,7 @@ English Proto Input: *rḗdaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *rādaną<br>EAF Long A Fronting: *rǣdaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *rǣdan<br>OE Secondary Nasalization: *rǣdąn<br>OE Weak Tail Reduction: *rǣdan |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *rādaną<br>OE Heavy Syllable Nasal Apocope: *rādan<br>EAF Long A Fronting: *rǣdan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *rǣdąn<br>OE Weak Tail Reduction: *rǣdan |
 
 
 
@@ -4473,7 +4473,7 @@ English Proto Input: *rḯdaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *rḯdan<br>OE Secondary Nasalization: *rḯdąn<br>OE Weak Tail Reduction: *rḯdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *rḯdan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *rḯdąn<br>OE Weak Tail Reduction: *rḯdan |
 
 
 
@@ -4542,7 +4542,7 @@ English Proto Input: *rūmą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *rūm |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *rūm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -4565,7 +4565,7 @@ English Proto Input: *ráipą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *rāpą | **Old English**<br>OE Heavy Syllable Nasal Apocope: *rāp |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *ráip<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *rāp | **Old English**<br>[no change] |
 
 
 
@@ -4588,7 +4588,7 @@ English Proto Input: *rōθraz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *rōθra<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *rōθr<br>OE Epenthetic Vowel: *rōθor |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *rōθra<br>PWGmc Final Bare A Loss: *rōθr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *rōθor |
 
 
 
@@ -4612,7 +4612,7 @@ English Proto Input: *rínnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *rínnan<br>OE Secondary Nasalization: *rínnąn<br>OE Weak Tail Reduction: *rínnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *rínnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *rínnąn<br>OE Weak Tail Reduction: *rínnan |
 
 
 
@@ -4659,7 +4659,7 @@ English Proto Input: *séglą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *ségl<br>OE Velar Palatalization: *séʝl<br>OE Palatal Fricative Merger: *séjl |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *ségl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Palatalization: *séʝl<br>OE Palatal Fricative Merger: *séjl |
 
 
 
@@ -4706,7 +4706,7 @@ English Proto Input: *sáltą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sæltą<br>OE Breaking: *sealtą<br>OE Heavy Syllable Nasal Apocope: *sealt |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sált<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sælt<br>OE Breaking: *sealt |
 
 
 
@@ -4752,7 +4752,7 @@ English Proto Input: *sáumaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *sáuma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *sáeuma<br>OE Diphthong Leveling: *sēama<br>PWGmc Final Bare A Loss: *sēam |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *sáuma<br>PWGmc Final Bare A Loss: *sáum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *sáeum<br>OE Diphthong Leveling: *sēam |
 
 
 
@@ -4775,7 +4775,7 @@ English Proto Input: *séxwaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *séoxwaną<br>OE Heavy Syllable Nasal Apocope: *séoxwan<br>OE Secondary Nasalization: *séoxwąn<br>OE Post Velar W Loss: *séoxąn<br>OE Weak Tail Reduction: *séoxan<br>OE H Loss: *séoan<br>OE Contraction: *sḗon |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *séxwan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *séoxwan<br>OE Secondary Nasalization: *séoxwąn<br>OE Post Velar W Loss: *séoxąn<br>OE Weak Tail Reduction: *séoxan<br>OE H Loss: *séoan<br>OE Contraction: *sḗon |
 
 
 
@@ -4800,7 +4800,7 @@ English Proto Input: *sōkijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sōkijan<br>OE Secondary Nasalization: *sōkijąn<br>Sievers Law Syncope: *sōkjąn<br>OE Velar Palatalization: *sōʧjąn<br>OE I Umlaut: *sēʧjąn<br>OE Weak Tail Reduction: *sēʧjan<br>OE J Loss After Heavy: *sēʧan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sōkijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *sōkijąn<br>Sievers Law Syncope: *sōkjąn<br>OE Velar Palatalization: *sōʧjąn<br>OE I Umlaut: *sēʧjąn<br>OE Weak Tail Reduction: *sēʧjan<br>OE J Loss After Heavy: *sēʧan |
 
 
 
@@ -4824,7 +4824,7 @@ English Proto Input: *sándijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sándijan<br>OE Secondary Nasalization: *sándijąn<br>Sievers Law Syncope: *sándjąn<br>OE I Umlaut: *sendjąn<br>OE Weak Tail Reduction: *sendjan<br>OE J Loss After Heavy: *sendan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sándijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *sándijąn<br>Sievers Law Syncope: *sándjąn<br>OE I Umlaut: *sendjąn<br>OE Weak Tail Reduction: *sendjan<br>OE J Loss After Heavy: *sendan |
 
 
 
@@ -4847,7 +4847,7 @@ English Proto Input: *sátjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *sáttjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sættjaną<br>OE Heavy Syllable Nasal Apocope: *sættjan<br>OE Secondary Nasalization: *sættjąn<br>OE I Umlaut: *settjąn<br>OE Weak Tail Reduction: *settjan<br>OE J Loss After Heavy: *settan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sátjan<br>PWGmc J Gemination: *sáttjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sættjan<br>OE Secondary Nasalization: *sættjąn<br>OE I Umlaut: *settjąn<br>OE Weak Tail Reduction: *settjan<br>OE J Loss After Heavy: *settan |
 
 
 
@@ -4893,7 +4893,7 @@ English Proto Input: *skáftą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *skæftą<br>OE Heavy Syllable Nasal Apocope: *skæft<br>OE Sk Palatalization: *ʃæft<br>OE Ws Palatal Diphthongization: *ʃeaft |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skáft<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *skæft<br>OE Sk Palatalization: *ʃæft<br>OE Ws Palatal Diphthongization: *ʃeaft |
 
 
 
@@ -4941,7 +4941,7 @@ English Proto Input: *skéraną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *skéran<br>OE Secondary Nasalization: *skérąn<br>OE Sk Palatalization: *ʃérąn<br>OE Ws Palatal Diphthongization: *ʃíerąn<br>OE Weak Tail Reduction: *ʃíeran |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skéran<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *skérąn<br>OE Sk Palatalization: *ʃérąn<br>OE Ws Palatal Diphthongization: *ʃíerąn<br>OE Weak Tail Reduction: *ʃíeran |
 
 
 
@@ -4989,7 +4989,7 @@ English Proto Input: *skḗpą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *skāpą<br>EAF Long A Fronting: *skǣpą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *skǣp<br>OE Sk Palatalization: *ʃǣp<br>OE Ws Palatal Diphthongization: *ʃēap |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *skāpą<br>OE Heavy Syllable Nasal Apocope: *skāp<br>EAF Long A Fronting: *skǣp<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃǣp<br>OE Ws Palatal Diphthongization: *ʃēap |
 
 
 
@@ -5039,7 +5039,7 @@ English Proto Input: *skíllingaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *skíllinga<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *skílling<br>OE Sk Palatalization: *ʃílling<br>OE Med Unstressed I Lowering1: *ʃílleng<br>OE Med Unstressed I Lowering: *ʃílling |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *skíllinga<br>PWGmc Final Bare A Loss: *skílling<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃílling<br>OE Med Unstressed I Lowering1: *ʃílleng<br>OE Med Unstressed I Lowering: *ʃílling |
 
 
 
@@ -5065,7 +5065,7 @@ English Proto Input: *skḯnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *skḯnan<br>OE Secondary Nasalization: *skḯnąn<br>OE Sk Palatalization: *ʃḯnąn<br>OE Weak Tail Reduction: *ʃḯnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skḯnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *skḯnąn<br>OE Sk Palatalization: *ʃḯnąn<br>OE Weak Tail Reduction: *ʃḯnan |
 
 
 
@@ -5113,7 +5113,7 @@ English Proto Input: *skáwōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Aw Long Diphthong: *skḗawōjaną<br>OE Heavy Syllable Nasal Apocope: *skḗawōjan<br>OE Secondary Nasalization: *skḗawōjąn<br>OE Sk Palatalization: *ʃḗawōjąn<br>OE I Umlaut: *ʃḗawējąn<br>OE Med Long Short: *ʃḗawejąn<br>OE Weak Tail Reduction: *ʃḗawejan<br>OE Intervocalic J Vocalization: *ʃḗaweian<br>OE Unstressed EI Contraction: *ʃḗawian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skáwōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōjan<br>OE Secondary Nasalization: *skḗawōjąn<br>OE Sk Palatalization: *ʃḗawōjąn<br>OE I Umlaut: *ʃḗawējąn<br>OE Med Long Short: *ʃḗawejąn<br>OE Weak Tail Reduction: *ʃḗawejan<br>OE Intervocalic J Vocalization: *ʃḗaweian<br>OE Unstressed EI Contraction: *ʃḗawian |
 
 
 
@@ -5186,7 +5186,7 @@ English Proto Input: *síngwaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *síngwan<br>OE Secondary Nasalization: *síngwąn<br>OE Post Velar W Loss: *síngąn<br>OE Weak Tail Reduction: *síngan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *síngwan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *síngwąn<br>OE Post Velar W Loss: *síngąn<br>OE Weak Tail Reduction: *síngan |
 
 
 
@@ -5209,7 +5209,7 @@ English Proto Input: *sángijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sángijan<br>OE Secondary Nasalization: *sángijąn<br>Sievers Law Syncope: *sángjąn<br>OE Velar Palatalization: *sánʤjąn<br>OE I Umlaut: *senʤjąn<br>OE Weak Tail Reduction: *senʤjan<br>OE J Loss After Heavy: *senʤan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sángijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *sángijąn<br>Sievers Law Syncope: *sángjąn<br>OE Velar Palatalization: *sánʤjąn<br>OE I Umlaut: *senʤjąn<br>OE Weak Tail Reduction: *senʤjan<br>OE J Loss After Heavy: *senʤan |
 
 
 
@@ -5256,7 +5256,7 @@ English Proto Input: *sétjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *séttjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *séttjan<br>OE Secondary Nasalization: *séttjąn<br>OE I Umlaut: *sittjąn<br>OE Weak Tail Reduction: *sittjan<br>OE J Loss After Heavy: *sittan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sétjan<br>PWGmc J Gemination: *séttjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *séttjąn<br>OE I Umlaut: *sittjąn<br>OE Weak Tail Reduction: *sittjan<br>OE J Loss After Heavy: *sittan |
 
 
 
@@ -5302,7 +5302,7 @@ English Proto Input: *sláxaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *slæxaną<br>OE Breaking: *sleaxaną<br>OE Heavy Syllable Nasal Apocope: *sleaxan<br>OE Secondary Nasalization: *sleaxąn<br>OE Weak Tail Reduction: *sleaxan<br>OE H Loss: *sleaan<br>OE Contraction: *slēan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sláxan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *slæxan<br>OE Breaking: *sleaxan<br>OE Secondary Nasalization: *sleaxąn<br>OE Weak Tail Reduction: *sleaxan<br>OE H Loss: *sleaan<br>OE Contraction: *slēan |
 
 
 
@@ -5325,7 +5325,7 @@ English Proto Input: *slḗpaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *slāpaną<br>EAF Long A Fronting: *slǣpaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *slǣpan<br>OE Secondary Nasalization: *slǣpąn<br>OE Weak Tail Reduction: *slǣpan |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *slāpaną<br>OE Heavy Syllable Nasal Apocope: *slāpan<br>EAF Long A Fronting: *slǣpan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *slǣpąn<br>OE Weak Tail Reduction: *slǣpan |
 
 
 
@@ -5350,7 +5350,7 @@ English Proto Input: *slḯmą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *slḯm |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *slḯm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5373,7 +5373,7 @@ English Proto Input: *smérwijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *sméorwijaną<br>OE Heavy Syllable Nasal Apocope: *sméorwijan<br>OE Secondary Nasalization: *sméorwijąn<br>Sievers Law Syncope: *sméorwjąn<br>OE I Umlaut: *smíerwjąn<br>OE Weak Tail Reduction: *smíerwjan<br>OE J Loss After Heavy: *smíerwan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *smérwijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *sméorwijan<br>OE Secondary Nasalization: *sméorwijąn<br>Sievers Law Syncope: *sméorwjąn<br>OE I Umlaut: *smíerwjąn<br>OE Weak Tail Reduction: *smíerwjan<br>OE J Loss After Heavy: *smíerwan |
 
 
 
@@ -5398,7 +5398,7 @@ English Proto Input: *snáiwaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *snáiwa<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *snāwa | **Old English**<br>PWGmc Final Bare A Loss: *snāw |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *snáiwa<br>PWGmc Final Bare A Loss: *snáiw<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *snāw | **Old English**<br>[no change] |
 
 
 
@@ -5469,7 +5469,7 @@ English Proto Input: *sḗaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *sāaną<br>EAF Hiatus W Insertion: *sāwaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sāwan<br>OE Secondary Nasalization: *sāwąn<br>OE Weak Tail Reduction: *sāwan |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *sāaną<br>OE Heavy Syllable Nasal Apocope: *sāan<br>EAF Hiatus W Insertion: *sāwan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *sāwąn<br>OE Weak Tail Reduction: *sāwan |
 
 
 
@@ -5494,7 +5494,7 @@ English Proto Input: *spánnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *spánnan<br>OE Secondary Nasalization: *spánnąn<br>OE Weak Tail Reduction: *spánnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *spánnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *spánnąn<br>OE Weak Tail Reduction: *spánnan |
 
 
 
@@ -5567,7 +5567,7 @@ English Proto Input: *spínnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *spínnan<br>OE Secondary Nasalization: *spínnąn<br>OE Weak Tail Reduction: *spínnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *spínnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *spínnąn<br>OE Weak Tail Reduction: *spínnan |
 
 
 
@@ -5638,7 +5638,7 @@ English Proto Input: *spráidijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *sprādijaną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sprādijan<br>OE Secondary Nasalization: *sprādijąn<br>Sievers Law Syncope: *sprādjąn<br>OE I Umlaut: *sprǣdjąn<br>OE Weak Tail Reduction: *sprǣdjan<br>OE J Loss After Heavy: *sprǣdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *spráidijan<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *sprādijan | **Old English**<br>OE Secondary Nasalization: *sprādijąn<br>Sievers Law Syncope: *sprādjąn<br>OE I Umlaut: *sprǣdjąn<br>OE Weak Tail Reduction: *sprǣdjan<br>OE J Loss After Heavy: *sprǣdan |
 
 
 
@@ -5684,7 +5684,7 @@ English Proto Input: *stúrtijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *stúrtijan<br>OE Secondary Nasalization: *stúrtijąn<br>Sievers Law Syncope: *stúrtjąn<br>OE I Umlaut: *styrtjąn<br>OE Weak Tail Reduction: *styrtjan<br>OE J Loss After Heavy: *styrtan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stúrtijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *stúrtijąn<br>Sievers Law Syncope: *stúrtjąn<br>OE I Umlaut: *styrtjąn<br>OE Weak Tail Reduction: *styrtjan<br>OE J Loss After Heavy: *styrtan |
 
 
 
@@ -5707,7 +5707,7 @@ English Proto Input: *stérbaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *stéorbaną<br>OE Heavy Syllable Nasal Apocope: *stéorban<br>OE Secondary Nasalization: *stéorbąn<br>PGmc B Allophony: *stéorβąn<br>OE Weak Tail Reduction: *stéorβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stérban<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *stéorban<br>OE Secondary Nasalization: *stéorbąn<br>PGmc B Allophony: *stéorβąn<br>OE Weak Tail Reduction: *stéorβan |
 
 
 
@@ -5730,7 +5730,7 @@ English Proto Input: *stélaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *stélan<br>OE Secondary Nasalization: *stéląn<br>OE Weak Tail Reduction: *stélan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stélan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *stéląn<br>OE Weak Tail Reduction: *stélan |
 
 
 
@@ -5753,7 +5753,7 @@ English Proto Input: *stéllijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *stéllijan<br>OE Secondary Nasalization: *stéllijąn<br>Sievers Law Syncope: *stélljąn<br>OE I Umlaut: *stilljąn<br>OE Weak Tail Reduction: *stilljan<br>OE J Loss After Heavy: *stillan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stéllijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *stéllijąn<br>Sievers Law Syncope: *stélljąn<br>OE I Umlaut: *stilljąn<br>OE Weak Tail Reduction: *stilljan<br>OE J Loss After Heavy: *stillan |
 
 
 
@@ -5778,7 +5778,7 @@ English Proto Input: *stúkkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stókkaz<br>EAF Final Z Deletion: *stókka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *stókk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stókkaz<br>EAF Final Z Deletion: *stókka<br>PWGmc Final Bare A Loss: *stókk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5801,7 +5801,7 @@ English Proto Input: *stáinaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stáina<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *stāna | **Old English**<br>PWGmc Final Bare A Loss: *stān |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stáina<br>PWGmc Final Bare A Loss: *stáin<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *stān | **Old English**<br>[no change] |
 
 
 
@@ -5824,7 +5824,7 @@ English Proto Input: *stōlaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stōla<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *stōl |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stōla<br>PWGmc Final Bare A Loss: *stōl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5847,7 +5847,7 @@ English Proto Input: *stúrkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stórkaz<br>EAF Final Z Deletion: *stórka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *stórk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stórkaz<br>EAF Final Z Deletion: *stórka<br>PWGmc Final Bare A Loss: *stórk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5870,7 +5870,7 @@ English Proto Input: *stúrmaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stórmaz<br>EAF Final Z Deletion: *stórma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *stórm |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *stórmaz<br>EAF Final Z Deletion: *stórma<br>PWGmc Final Bare A Loss: *stórm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5893,7 +5893,7 @@ English Proto Input: *stráumaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stráuma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeuma<br>OE Diphthong Leveling: *strēama<br>PWGmc Final Bare A Loss: *strēam |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stráuma<br>PWGmc Final Bare A Loss: *stráum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeum<br>OE Diphthong Leveling: *strēam |
 
 
 
@@ -5916,7 +5916,7 @@ English Proto Input: *strákkijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *strækkijaną<br>OE Heavy Syllable Nasal Apocope: *strækkijan<br>OE Secondary Nasalization: *strækkijąn<br>Sievers Law Syncope: *strækkjąn<br>OE Velar Palatalization: *stræʧʧjąn<br>OE I Umlaut: *streʧʧjąn<br>OE Weak Tail Reduction: *streʧʧjan<br>OE J Loss After Heavy: *streʧʧan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *strákkijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *strækkijan<br>OE Secondary Nasalization: *strækkijąn<br>Sievers Law Syncope: *strækkjąn<br>OE Velar Palatalization: *stræʧʧjąn<br>OE I Umlaut: *streʧʧjąn<br>OE Weak Tail Reduction: *streʧʧjan<br>OE J Loss After Heavy: *streʧʧan |
 
 
 
@@ -5964,7 +5964,7 @@ English Proto Input: *stōdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *stōd |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stōd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -5987,7 +5987,7 @@ English Proto Input: *súmaraz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *súmara<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *súmar<br>EAF Brightening Unstressed: *súmær<br>OE Unstressed AE Merger: *súmer |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *súmara<br>PWGmc Final Bare A Loss: *súmar<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *súmær<br>OE Unstressed AE Merger: *súmer |
 
 
 
@@ -6035,7 +6035,7 @@ English Proto Input: *súndrōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *súndrōjan<br>OE Secondary Nasalization: *súndrōjąn<br>OE I Umlaut: *súndrējąn<br>OE Med Long Short: *súndrejąn<br>OE Weak Tail Reduction: *súndrejan<br>OE Intervocalic J Vocalization: *súndreian<br>OE Unstressed EI Contraction: *súndrian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *súndrōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *súndrōjąn<br>OE I Umlaut: *súndrējąn<br>OE Med Long Short: *súndrejąn<br>OE Weak Tail Reduction: *súndrejan<br>OE Intervocalic J Vocalization: *súndreian<br>OE Unstressed EI Contraction: *súndrian |
 
 
 
@@ -6060,7 +6060,7 @@ English Proto Input: *sūpaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *sūpan<br>OE Secondary Nasalization: *sūpąn<br>OE Weak Tail Reduction: *sūpan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sūpan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *sūpąn<br>OE Weak Tail Reduction: *sūpan |
 
 
 
@@ -6108,7 +6108,7 @@ English Proto Input: *swéllaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *swéllan<br>OE Secondary Nasalization: *swélląn<br>OE Weak Tail Reduction: *swéllan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *swéllan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *swélląn<br>OE Weak Tail Reduction: *swéllan |
 
 
 
@@ -6131,7 +6131,7 @@ English Proto Input: *swímmaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *swímman<br>OE Secondary Nasalization: *swímmąn<br>OE Weak Tail Reduction: *swímman |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *swímman<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *swímmąn<br>OE Weak Tail Reduction: *swímman |
 
 
 
@@ -6154,7 +6154,7 @@ English Proto Input: *swḯną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *swḯn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *swḯn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6179,7 +6179,7 @@ English Proto Input: *swérdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *swéordą<br>OE Heavy Syllable Nasal Apocope: *swéord |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *swérd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *swéord |
 
 
 
@@ -6203,7 +6203,7 @@ PGmc Gm Simplification: *táumaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *táuma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *táeuma<br>OE Diphthong Leveling: *tēama<br>PWGmc Final Bare A Loss: *tēam |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *táuma<br>PWGmc Final Bare A Loss: *táum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *táeum<br>OE Diphthong Leveling: *tēam |
 
 
 
@@ -6226,7 +6226,7 @@ English Proto Input: *θégnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θégna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *θégn<br>OE Velar Palatalization: *θéʝn<br>OE Palatal Fricative Merger: *θéjn |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θégna<br>PWGmc Final Bare A Loss: *θégn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Palatalization: *θéʝn<br>OE Palatal Fricative Merger: *θéjn |
 
 
 
@@ -6250,7 +6250,7 @@ English Proto Input: *θánkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θánka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *θánk |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θánka<br>PWGmc Final Bare A Loss: *θánk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6274,7 +6274,7 @@ English Proto Input: *θáką
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *θæką<br>OE Heavy Syllable Nasal Apocope: *θæk |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *θák<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *θæk |
 
 
 
@@ -6324,7 +6324,7 @@ English Proto Input: *θéubaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θéuba<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *θēoba<br>PWGmc Final Bare A Loss: *θēob<br>PGmc B Allophony: *θēoβ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θéuba<br>PWGmc Final Bare A Loss: *θéub<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *θēob<br>PGmc B Allophony: *θēoβ |
 
 
 
@@ -6348,7 +6348,7 @@ English Proto Input: *θíngą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *θíng |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *θíng<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6372,7 +6372,7 @@ English Proto Input: *θánkijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *θánkijan<br>OE Secondary Nasalization: *θánkijąn<br>Sievers Law Syncope: *θánkjąn<br>OE Velar Palatalization: *θánʧjąn<br>OE I Umlaut: *θenʧjąn<br>OE Weak Tail Reduction: *θenʧjan<br>OE J Loss After Heavy: *θenʧan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *θánkijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *θánkijąn<br>Sievers Law Syncope: *θánkjąn<br>OE Velar Palatalization: *θánʧjąn<br>OE I Umlaut: *θenʧjąn<br>OE Weak Tail Reduction: *θenʧjan<br>OE J Loss After Heavy: *θenʧan |
 
 
 
@@ -6422,7 +6422,7 @@ English Proto Input: *θúrnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *θórnaz<br>EAF Final Z Deletion: *θórna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *θórn |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *θórnaz<br>EAF Final Z Deletion: *θórna<br>PWGmc Final Bare A Loss: *θórn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6475,7 +6475,7 @@ English Proto Input: *θréskaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *θréskan<br>OE Secondary Nasalization: *θréskąn<br>OE Sk Palatalization: *θréʃąn<br>OE Weak Tail Reduction: *θréʃan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *θréskan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *θréskąn<br>OE Sk Palatalization: *θréʃąn<br>OE Weak Tail Reduction: *θréʃan |
 
 
 
@@ -6499,7 +6499,7 @@ English Proto Input: *θúnraz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θúnra<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *θúnr<br>OE Epenthetic Vowel: *θúnor |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θúnra<br>PWGmc Final Bare A Loss: *θúnr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *θúnor |
 
 
 
@@ -6594,7 +6594,7 @@ English Proto Input: *táikną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *tākną | **Old English**<br>OE Heavy Syllable Nasal Apocope: *tākn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *táikn<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *tākn | **Old English**<br>[no change] |
 
 
 
@@ -6665,7 +6665,7 @@ English Proto Input: *tūną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *tūn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *tūn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6690,7 +6690,7 @@ English Proto Input: *trédaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *trédan<br>OE Secondary Nasalization: *trédąn<br>OE Weak Tail Reduction: *trédan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *trédan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *trédąn<br>OE Weak Tail Reduction: *trédan |
 
 
 
@@ -6713,7 +6713,7 @@ English Proto Input: *trúgą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *trógą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *tróg |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *trógą<br>OE Heavy Syllable Nasal Apocope: *tróg<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -6736,7 +6736,7 @@ English Proto Input: *wádaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wædaną<br>OE A Restoration: *wadaną<br>OE Heavy Syllable Nasal Apocope: *wadan<br>OE Secondary Nasalization: *wadąn<br>OE Weak Tail Reduction: *wadan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wádan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wædan<br>OE A Restoration: *wadan<br>OE Secondary Nasalization: *wadąn<br>OE Weak Tail Reduction: *wadan |
 
 
 
@@ -6761,7 +6761,7 @@ English Proto Input: *wágnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wágna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *wágn<br>EAF Brightening: *wægn<br>OE Velar Palatalization: *wæʝn<br>OE Palatal Fricative Merger: *wæjn |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wágna<br>PWGmc Final Bare A Loss: *wágn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wægn<br>OE Velar Palatalization: *wæʝn<br>OE Palatal Fricative Merger: *wæjn |
 
 
 
@@ -6785,7 +6785,7 @@ English Proto Input: *wárpą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wærpą<br>OE Breaking: *wearpą<br>OE Heavy Syllable Nasal Apocope: *wearp |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wárp<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wærp<br>OE Breaking: *wearp |
 
 
 
@@ -6808,7 +6808,7 @@ English Proto Input: *wérpaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *wéorpaną<br>OE Heavy Syllable Nasal Apocope: *wéorpan<br>OE Secondary Nasalization: *wéorpąn<br>OE Weak Tail Reduction: *wéorpan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wérpan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *wéorpan<br>OE Secondary Nasalization: *wéorpąn<br>OE Weak Tail Reduction: *wéorpan |
 
 
 
@@ -6856,7 +6856,7 @@ English Proto Input: *wáskaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæskaną<br>OE A Restoration: *waskaną<br>OE Heavy Syllable Nasal Apocope: *waskan<br>OE Secondary Nasalization: *waskąn<br>OE Weak Tail Reduction: *waskan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wáskan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæskan<br>OE A Restoration: *waskan<br>OE Secondary Nasalization: *waskąn<br>OE Weak Tail Reduction: *waskan |
 
 
 
@@ -6881,7 +6881,7 @@ English Proto Input: *wáxsą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæxsą<br>OE Breaking: *weaxsą<br>OE Heavy Syllable Nasal Apocope: *weaxs<br>OE Xs Merge: *weaXS |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wáxs<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæxs<br>OE Breaking: *weaxs<br>OE Xs Merge: *weaXS |
 
 
 
@@ -6904,7 +6904,7 @@ English Proto Input: *wáxsaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæxsaną<br>OE Breaking: *weaxsaną<br>OE Heavy Syllable Nasal Apocope: *weaxsan<br>OE Secondary Nasalization: *weaxsąn<br>OE Weak Tail Reduction: *weaxsan<br>OE Xs Merge: *weaXSan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wáxsan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæxsan<br>OE Breaking: *weaxsan<br>OE Secondary Nasalization: *weaxsąn<br>OE Weak Tail Reduction: *weaxsan<br>OE Xs Merge: *weaXSan |
 
 
 
@@ -6929,7 +6929,7 @@ English Proto Input: *wégaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wéga<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *wég<br>OE Velar Palatalization: *wéʝ<br>OE Palatal Fricative Merger: *wéj |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wéga<br>PWGmc Final Bare A Loss: *wég<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Velar Palatalization: *wéʝ<br>OE Palatal Fricative Merger: *wéj |
 
 
 
@@ -6955,7 +6955,7 @@ English Proto Input: *wḗpną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *wāpną<br>EAF Long A Fronting: *wǣpną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wǣpn |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *wāpną<br>OE Heavy Syllable Nasal Apocope: *wāpn<br>EAF Long A Fronting: *wǣpn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -7003,7 +7003,7 @@ English Proto Input: *wédrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wédr<br>OE Epenthetic Vowel: *wéder |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wédr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *wéder |
 
 
 
@@ -7026,7 +7026,7 @@ English Proto Input: *wébaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wéban<br>OE Secondary Nasalization: *wébąn<br>PGmc B Allophony: *wéβąn<br>OE Weak Tail Reduction: *wéβan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wéban<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *wébąn<br>PGmc B Allophony: *wéβąn<br>OE Weak Tail Reduction: *wéβan |
 
 
 
@@ -7049,7 +7049,7 @@ English Proto Input: *wéstą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wést |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wést<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -7221,7 +7221,7 @@ English Proto Input: *wáldaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wældaną<br>OE Breaking: *wealdaną<br>OE Heavy Syllable Nasal Apocope: *wealdan<br>OE Secondary Nasalization: *wealdąn<br>OE Weak Tail Reduction: *wealdan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wáldan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wældan<br>OE Breaking: *wealdan<br>OE Secondary Nasalization: *wealdąn<br>OE Weak Tail Reduction: *wealdan |
 
 
 
@@ -7244,7 +7244,7 @@ English Proto Input: *wḯbą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wḯb<br>PGmc B Allophony: *wḯβ |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wḯb<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PGmc B Allophony: *wḯβ |
 
 
 
@@ -7291,7 +7291,7 @@ English Proto Input: *wéljaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *wélljaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wélljan<br>OE Secondary Nasalization: *wélljąn<br>OE I Umlaut: *willjąn<br>OE Weak Tail Reduction: *willjan<br>OE J Loss After Heavy: *willan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wéljan<br>PWGmc J Gemination: *wélljan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *wélljąn<br>OE I Umlaut: *willjąn<br>OE Weak Tail Reduction: *willjan<br>OE J Loss After Heavy: *willan |
 
 
 
@@ -7339,7 +7339,7 @@ English Proto Input: *wíndaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wíndan<br>OE Secondary Nasalization: *wíndąn<br>OE Weak Tail Reduction: *wíndan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wíndan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *wíndąn<br>OE Weak Tail Reduction: *wíndan |
 
 
 
@@ -7387,7 +7387,7 @@ English Proto Input: *wálθuz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAFL Th Voicing: *wálduz<br>EAF Final Z Deletion: *wáldu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wældu<br>OE Breaking: *wealdu<br>OE High Vowel Apocope: *weald |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wálθu<br>EAFL Th Voicing: *wáldu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wældu<br>OE Breaking: *wealdu<br>OE High Vowel Apocope: *weald |
 
 
 
@@ -7412,7 +7412,7 @@ English Proto Input: *wúndrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wúndr<br>OE Epenthetic Vowel: *wúndor |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wúndr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *wúndor |
 
 
 
@@ -7435,7 +7435,7 @@ English Proto Input: *wúrdą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *wórdą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wórd |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *wórdą<br>OE Heavy Syllable Nasal Apocope: *wórd<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -7458,7 +7458,7 @@ English Proto Input: *wíràldiz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *wíràldz<br>PNWGmc I Lowering: *wéràldz<br>EAF Final Z Deletion: *wéràld<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Inter Stress Raising: *wéruld<br>OE Back Mutation: *wéoruld<br>OE Med Unstressed U Lowering: *wéorold |
+| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *wíràldz<br>EAF Final Z Deletion: *wíràld<br>PNWGmc I Lowering: *wéràld<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Inter Stress Raising: *wéruld<br>OE Back Mutation: *wéoruld<br>OE Med Unstressed U Lowering: *wéorold |
 
 
 
@@ -7531,7 +7531,7 @@ English Proto Input: *wrínganą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *wríngan<br>OE Secondary Nasalization: *wríngąn<br>OE Weak Tail Reduction: *wríngan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wríngan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *wríngąn<br>OE Weak Tail Reduction: *wríngan |
 
 
 
@@ -7554,7 +7554,7 @@ English Proto Input: *gárną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *gærną<br>OE Breaking: *gearną<br>OE Heavy Syllable Nasal Apocope: *gearn<br>OE Velar Palatalization: *ʝearn<br>OE Palatal Fricative Merger: *jearn |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *gárn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *gærn<br>OE Breaking: *gearn<br>OE Velar Palatalization: *ʝearn<br>OE Palatal Fricative Merger: *jearn |
 
 
 
@@ -7580,7 +7580,7 @@ English Proto Input: *jḗrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *jārą<br>EAF Long A Fronting: *jǣrą<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *jǣr<br>OE Ws Palatal Diphthongization: *jēar |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *jārą<br>OE Heavy Syllable Nasal Apocope: *jār<br>EAF Long A Fronting: *jǣr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Ws Palatal Diphthongization: *jēar |
 
 
 
@@ -7604,7 +7604,7 @@ English Proto Input: *júką
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *jóką<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *jók |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *jóką<br>OE Heavy Syllable Nasal Apocope: *jók<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -7658,7 +7658,7 @@ English Proto Input: *búttmaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bóttmaz<br>EAF Final Z Deletion: *bóttma<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *bóttm<br>OE Preconsonantal Degemination: *bótm |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bóttmaz<br>EAF Final Z Deletion: *bóttma<br>PWGmc Final Bare A Loss: *bóttm<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Preconsonantal Degemination: *bótm |
 
 
 
@@ -7706,7 +7706,7 @@ English Proto Input: *bréustą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *brēostą<br>OE Heavy Syllable Nasal Apocope: *brēost |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *bréust<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *brēost |
 
 
 
@@ -7729,7 +7729,7 @@ English Proto Input: *kráftaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kráfta<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *kráft<br>EAF Brightening: *kræft |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kráfta<br>PWGmc Final Bare A Loss: *kráft<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *kræft |
 
 
 
@@ -7779,7 +7779,7 @@ English Proto Input: *fástijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fæstijaną<br>OE Heavy Syllable Nasal Apocope: *fæstijan<br>OE Secondary Nasalization: *fæstijąn<br>Sievers Law Syncope: *fæstjąn<br>OE I Umlaut: *festjąn<br>OE Weak Tail Reduction: *festjan<br>OE J Loss After Heavy: *festan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fástijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *fæstijan<br>OE Secondary Nasalization: *fæstijąn<br>Sievers Law Syncope: *fæstjąn<br>OE I Umlaut: *festjąn<br>OE Weak Tail Reduction: *festjan<br>OE J Loss After Heavy: *festan |
 
 
 
@@ -7828,7 +7828,7 @@ English Proto Input: *fúlgijaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *fúlgijan<br>OE Secondary Nasalization: *fúlgijąn<br>Sievers Law Syncope: *fúlgjąn<br>OE Velar Palatalization: *fúlʝjąn<br>OE I Umlaut: *fylʝjąn<br>OE Weak Tail Reduction: *fylʝjan<br>OE J Loss After Heavy: *fylʝan<br>OE Palatal Fricative Merger: *fyljan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *fúlgijan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *fúlgijąn<br>Sievers Law Syncope: *fúlgjąn<br>OE Velar Palatalization: *fúlʝjąn<br>OE I Umlaut: *fylʝjąn<br>OE Weak Tail Reduction: *fylʝjan<br>OE J Loss After Heavy: *fylʝan<br>OE Palatal Fricative Merger: *fyljan |
 
 
 
@@ -7904,7 +7904,7 @@ English Proto Input: *knéxtaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *knéxta<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *knéxt<br>OE Breaking: *knéoxt<br>OE Ws Palatal Umlaut: *knixt |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *knéxta<br>PWGmc Final Bare A Loss: *knéxt<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Breaking: *knéoxt<br>OE Ws Palatal Umlaut: *knixt |
 
 
 
@@ -7930,7 +7930,7 @@ English Proto Input: *xláðaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Dental Hardening: *xládaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xlædaną<br>OE A Restoration: *xladaną<br>OE Heavy Syllable Nasal Apocope: *xladan<br>OE Secondary Nasalization: *xladąn<br>OE Weak Tail Reduction: *xladan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xláðan<br>PWGmc Dental Hardening: *xládan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xlædan<br>OE A Restoration: *xladan<br>OE Secondary Nasalization: *xladąn<br>OE Weak Tail Reduction: *xladan |
 
 
 
@@ -7979,7 +7979,7 @@ English Proto Input: *xláxjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *xláxxjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xlæxxjaną<br>OE Breaking: *xleaxxjaną<br>OE Velar Fricative Palatalization: *xleaxçjaną<br>OE Heavy Syllable Nasal Apocope: *xleaxçjan<br>OE Secondary Nasalization: *xleaxçjąn<br>OE I Umlaut: *xliexçjąn<br>OE Weak Tail Reduction: *xliexçjan<br>OE J Loss After Heavy: *xliexçan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xláxjan<br>PWGmc J Gemination: *xláxxjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xlæxxjan<br>OE Breaking: *xleaxxjan<br>OE Velar Fricative Palatalization: *xleaxçjan<br>OE Secondary Nasalization: *xleaxçjąn<br>OE I Umlaut: *xliexçjąn<br>OE Weak Tail Reduction: *xliexçjan<br>OE J Loss After Heavy: *xliexçan |
 
 
 
@@ -8005,7 +8005,7 @@ English Proto Input: *láimą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lāmą | **Old English**<br>OE Heavy Syllable Nasal Apocope: *lām |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *láim<br><br>**Early Anglo-Frisian**<br>EAF Ai Monophthongization: *lām | **Old English**<br>[no change] |
 
 
 
@@ -8028,7 +8028,7 @@ English Proto Input: *lúnganjō
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *lúngannjō<br>PNWGmc Final Long O Raising: *lúngannju<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE I Umlaut: *lúngennju<br>OE High Vowel Apocope: *lúngennj<br>OE J Loss After Heavy: *lúngenn<br>OE Final Geminate Simplification: *lúngen |
+| **Northwest and West Germanic**<br>PNWGmc Final Long O Raising: *lúnganju<br>PWGmc J Gemination: *lúngannju<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE I Umlaut: *lúngennju<br>OE High Vowel Apocope: *lúngennj<br>OE J Loss After Heavy: *lúngenn<br>OE Final Geminate Simplification: *lúngen |
 
 
 
@@ -8102,7 +8102,7 @@ English Proto Input: *nḗðlō
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *nāðlō<br>PWGmc Dental Hardening: *nādlō<br>PNWGmc Final Long O Raising: *nādlu<br>EAF Long A Fronting: *nǣdlu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE High Vowel Apocope: *nǣdl |
+| **Northwest and West Germanic**<br>PNWGmc Long E Lowering: *nāðlō<br>PNWGmc Final Long O Raising: *nāðlu<br>PWGmc Dental Hardening: *nādlu<br>EAF Long A Fronting: *nǣdlu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE High Vowel Apocope: *nǣdl |
 
 
 
@@ -8150,7 +8150,7 @@ English Proto Input: *sápą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sæpą<br>OE Heavy Syllable Nasal Apocope: *sæp |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *sáp<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *sæp |
 
 
 
@@ -8223,7 +8223,7 @@ English Proto Input: *spárōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *spærōjaną<br>OE A Restoration: *sparōjaną<br>OE Heavy Syllable Nasal Apocope: *sparōjan<br>OE Secondary Nasalization: *sparōjąn<br>OE I Umlaut: *sparējąn<br>OE Med Long Short: *sparejąn<br>OE Weak Tail Reduction: *sparejan<br>OE Intervocalic J Vocalization: *spareian<br>OE Unstressed EI Contraction: *sparian |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *spárōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *spærōjan<br>OE A Restoration: *sparōjan<br>OE Secondary Nasalization: *sparōjąn<br>OE I Umlaut: *sparējąn<br>OE Med Long Short: *sparejąn<br>OE Weak Tail Reduction: *sparejan<br>OE Intervocalic J Vocalization: *spareian<br>OE Unstressed EI Contraction: *sparian |
 
 
 
@@ -8248,7 +8248,7 @@ English Proto Input: *stábaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stába<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *stáb<br>EAF Brightening: *stæb<br>PGmc B Allophony: *stæβ |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *stába<br>PWGmc Final Bare A Loss: *stáb<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *stæb<br>PGmc B Allophony: *stæβ |
 
 
 
@@ -8347,7 +8347,7 @@ English Proto Input: *tímbrą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *tímbr<br>OE Epenthetic Vowel: *tímber |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *tímbr<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *tímber |
 
 
 
@@ -8372,7 +8372,7 @@ English Proto Input: *wákaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wækaną<br>OE A Restoration: *wakaną<br>OE Heavy Syllable Nasal Apocope: *wakan<br>OE Secondary Nasalization: *wakąn<br>OE Weak Tail Reduction: *wakan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wákan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wækan<br>OE A Restoration: *wakan<br>OE Secondary Nasalization: *wakąn<br>OE Weak Tail Reduction: *wakan |
 
 
 
@@ -8422,7 +8422,7 @@ English Proto Input: *xwálaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xwála<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xwál<br>EAF Brightening: *xwæl |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xwála<br>PWGmc Final Bare A Loss: *xwál<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *xwæl |
 
 
 
@@ -8448,7 +8448,7 @@ English Proto Input: *xwḯnaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Heavy Syllable Nasal Apocope: *xwḯnan<br>OE Secondary Nasalization: *xwḯnąn<br>OE Weak Tail Reduction: *xwḯnan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *xwḯnan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Secondary Nasalization: *xwḯnąn<br>OE Weak Tail Reduction: *xwḯnan |
 
 
 
@@ -8472,7 +8472,7 @@ English Proto Input: *wḯθagą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *wḯθægą<br>OE Heavy Syllable Nasal Apocope: *wḯθæg<br>OE Velar Palatalization: *wḯθæʝ<br>OE Unstressed AE Merger: *wḯθeʝ<br>OE Late Unstressed Ag Suffix: *wḯθiʝ<br>OE Palatal Fricative Merger: *wḯθij |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *wḯθag<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *wḯθæg<br>OE Velar Palatalization: *wḯθæʝ<br>OE Unstressed AE Merger: *wḯθeʝ<br>OE Late Unstressed Ag Suffix: *wḯθiʝ<br>OE Palatal Fricative Merger: *wḯθij |
 
 
 
@@ -8706,7 +8706,7 @@ English Proto Input: *fúrxtīnaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fúrxtīna<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *fúrxtīn<br>NWGmc In Stem N Loss: *fúrxtī<br>OE I Umlaut: *fyrxtī<br>OE Unstressed Long Vowel Shortening: *fyrxti<br>OE Med Unstressed I Lowering1: *fyrxte |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *fúrxtīna<br>PWGmc Final Bare A Loss: *fúrxtīn<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>NWGmc In Stem N Loss: *fúrxtī<br>OE I Umlaut: *fyrxtī<br>OE Unstressed Long Vowel Shortening: *fyrxti<br>OE Med Unstressed I Lowering1: *fyrxte |
 
 
 
@@ -9115,7 +9115,7 @@ English Proto Input: *skáwōθi
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Aw Long Diphthong: *skḗawōθ<br>OE Sk Palatalization: *ʃḗawōθ<br>OE Late O Shortening: *ʃḗawoθ<br>OE Final Unstressed O Lowering: *ʃḗawaθ |
+| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōθ<br>OE Sk Palatalization: *ʃḗawōθ<br>OE Late O Shortening: *ʃḗawoθ<br>OE Final Unstressed O Lowering: *ʃḗawaθ |
 
 
 
@@ -9141,7 +9141,7 @@ English Proto Input: *skáwô
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Aw Long Diphthong: *skḗawô<br>OE Sk Palatalization: *ʃḗawô<br>OE Unstressed Long Vowel Shortening: *ʃḗawa |
+| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawô<br>OE Sk Palatalization: *ʃḗawô<br>OE Unstressed Long Vowel Shortening: *ʃḗawa |
 
 
 
@@ -9192,7 +9192,7 @@ English Proto Input: *stráwą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Endingless Aw: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráw<br>Endingless Aw Vocalization: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
 
 
 
@@ -9247,7 +9247,7 @@ English Proto Input: *kwéðuz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Dental Hardening: *kwéduz<br>EAF Final Z Deletion: *kwédu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *kwéðu<br>PWGmc Dental Hardening: *kwédu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -9298,7 +9298,7 @@ English Proto Input: *xámaraz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xámara<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *xámar<br>EAF Brightening Unstressed: *xámær<br>OE Unstressed AE Merger: *xámer |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *xámara<br>PWGmc Final Bare A Loss: *xámar<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening Unstressed: *xámær<br>OE Unstressed AE Merger: *xámer |
 
 
 
@@ -9375,7 +9375,7 @@ English Proto Input: *wábsaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wábsa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *wábs<br>EAF Brightening: *wæbs<br>PGmc B Allophony: *wæβs |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *wábsa<br>PWGmc Final Bare A Loss: *wábs<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *wæbs<br>PGmc B Allophony: *wæβs |
 
 
 
@@ -9429,7 +9429,7 @@ English Proto Input: *ráukaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>EAF Final Z Deletion: *ráuka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *ráeuka<br>OE Diphthong Leveling: *rēaka<br>PWGmc Final Bare A Loss: *rēak |
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *ráuka<br>PWGmc Final Bare A Loss: *ráuk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *ráeuk<br>OE Diphthong Leveling: *rēak |
 
 
 
@@ -9454,7 +9454,7 @@ English Proto Input: *stráwjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc J Gemination: *stráwwjaną<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Awwj Resolution: *stráujaną<br>OE Au Brightening: *stráeujaną<br>OE Diphthong Leveling: *strēajaną<br>OE Heavy Syllable Nasal Apocope: *strēajan<br>OE Secondary Nasalization: *strēająn<br>OE I Umlaut: *strīejąn<br>OE Weak Tail Reduction: *strīejan<br>OE J Strengthening After Front Diphthong: *strīeʒan |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráwjan<br>PWGmc J Gemination: *stráwwjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Awwj Resolution: *stráujan<br>OE Au Brightening: *stráeujan<br>OE Diphthong Leveling: *strēajan<br>OE Secondary Nasalization: *strēająn<br>OE I Umlaut: *strīejąn<br>OE Weak Tail Reduction: *strīejan<br>OE J Strengthening After Front Diphthong: *strīeʒan |
 
 
 
@@ -9564,7 +9564,7 @@ English Proto Input: *búkkaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bókkaz<br>EAF Final Z Deletion: *bókka<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *bókk |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *bókkaz<br>EAF Final Z Deletion: *bókka<br>PWGmc Final Bare A Loss: *bókk<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -9589,7 +9589,7 @@ English Proto Input: *fúglaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fóglaz<br>EAF Final Z Deletion: *fógla<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *fógl<br>OE Epenthetic Vowel: *fógol |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *fóglaz<br>EAF Final Z Deletion: *fógla<br>PWGmc Final Bare A Loss: *fógl<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Epenthetic Vowel: *fógol |
 
 
 
@@ -9614,7 +9614,7 @@ English Proto Input: *rústaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *róstaz<br>EAF Final Z Deletion: *rósta<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *róst |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *róstaz<br>EAF Final Z Deletion: *rósta<br>PWGmc Final Bare A Loss: *róst<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 
@@ -9639,7 +9639,7 @@ English Proto Input: *wúlfaz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc U Lowering: *wólfaz<br>EAF Final Z Deletion: *wólfa<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>PWGmc Final Bare A Loss: *wólf |
+| **Northwest and West Germanic**<br>PNWGmc U Lowering: *wólfaz<br>EAF Final Z Deletion: *wólfa<br>PWGmc Final Bare A Loss: *wólf<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>[no change] |
 
 
 

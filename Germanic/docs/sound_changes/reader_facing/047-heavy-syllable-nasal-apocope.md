@@ -74,12 +74,11 @@ as histories of paradigms, not chosen by the fit of citation forms
 [@HoggFulk2011, pp. 20--21, §2.23;
 @Boutkan1995, pp. 209--213, 435--436].
 
-The compatibility fragment deletes short final nasal \emph{*ą} after
-a consonant without testing syllable weight. It follows gemination,
-as does the oral fragment, and therefore does not implement the
-published split chronology. The two historical models put oral loss
-before gemination; A moves nasal loss there too, whereas B2 retains
-the nasal ending through gemination. Moving the nasal fragment alone
+The shared fragment deletes short final nasal \emph{*ą} after
+a consonant without testing syllable weight. Both models put oral loss
+before gemination; A applies nasal loss there too, whereas B2 retains
+the nasal ending through gemination. In archived displacement
+experiments, moving the nasal fragment alone
 removes triggers visible to u-lowering and exposes final consonants
 at a different point. These dependencies constrain implementation
 rather than date the historical changes. The secondary final

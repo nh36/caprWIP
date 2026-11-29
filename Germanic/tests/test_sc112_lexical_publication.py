@@ -187,7 +187,7 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
                     self.assertIn("PNWGmc Monosyllabic Final R Lengthening", entry)
                 else:
                     forms = " → ".join(f"`{form}`" for form in (proto[1:], lengthened, fronted, target))
-                    self.assertIn(f"Model A and B2: {forms}\n", entry)
+                    self.assertIn(f"Model A: {forms}\n", entry)
 
     def test_publication_index_delta_has_only_exact_new_provenance(self):
         path = semantics.ALLOWLIST_TSV

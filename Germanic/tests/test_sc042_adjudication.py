@@ -46,8 +46,8 @@ def test_candidate_receipts_authenticate_the_five_way_ablation_and_stable_replay
 def test_complete_live_census_merges_only_final_bimoric_vowels():
     controls = {
         "water": "*w*á*t*a*r", "four": "*f*ēo*w*a*r", "gift": "*g*í*f*t*i",
-        "name": "*n*á*m*ô", "who": "*x*w*ā", "horn": "*x*ó*r*n*ą",
-        "bake": "*b*á*k*a*n*ą",
+        "name": "*n*á*m*ô", "who": "*x*w*ā", "horn": "*x*ó*r*n",
+        "bake": "*b*á*k*a*n",
         "flask": "*f*l*á*s*k*ō*n",
     }
     firings, checked = {}, set()

@@ -34,6 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import oe_pipeline  # noqa: E402
 from capr_runtime import MIN_BIN_BYTES, layout, sha256_of  # noqa: E402
 from oe_pipeline import display_form, evaluation_input, load_rows  # noqa: E402
+from sc047_comparison import load_capture  # noqa: E402
 from sound_change_order_sensitivity import batch_apply_down  # noqa: E402
 
 # Stage truth comes from the shared executable model (oe_pipeline), which
@@ -78,6 +79,56 @@ def validate_bin(path, min_mtime):
     return size, mtime
 
 
+def report_population(rows, before_outputs, after_outputs, witnesses):
+    if not len(rows) == len(before_outputs) == len(after_outputs):
+        raise ValueError("Firing census lookup returned the wrong number of rows")
+    firings = []
+    witness_lines = []
+    for row, before, after in zip(rows, before_outputs, after_outputs):
+        line = (f"{row['concept']}\t{row['proto']}\t"
+                f"{' | '.join(display_form(form) for form in before) or '(no output)'}\t"
+                f"{' | '.join(display_form(form) for form in after) or '(no output)'}\t"
+                f"attested: {row['counterpart']}")
+        if before != after:
+            firings.append(line)
+        if row["concept"] in witnesses:
+            status = "CHANGED" if before != after else "unchanged"
+            witness_lines.append(f"[{status}] {line}")
+
+    print(f"=== LIVE FIRING CENSUS ({len(firings)} of {len(rows)} selected "
+          "corpus rows changed) ===")
+    print("concept\tprotoform\tbefore rule\tafter rule\tattested")
+    for line in firings:
+        print(line)
+    if witnesses:
+        print()
+        print("=== CHRONOLOGY WITNESS PRE/POST ===")
+        for line in witness_lines:
+            print(line)
+        for missing in sorted(witnesses - {row["concept"] for row in rows}):
+            print(f"[NOT IN SELECTED CORPUS] {missing}")
+
+
+def report_b2(stage, rows, witnesses):
+    model = load_capture()["models"]["B2"]
+    recorded = model["active_corpus"]
+    if [(row["row_id"], row["fst_input"], row["counterpart"]) for row in recorded] != [
+        (row["row_id"], row["fst_input"], row["counterpart"]) for row in rows
+    ]:
+        raise ValueError("B2 capture does not cover the same selected population")
+    index = model["order"].index(stage)
+    earlier = set(model["order"][:index])
+    before_outputs, after_outputs = [], []
+    for row in recorded:
+        changed = dict(row["trace"])
+        before = next((out for name, out in reversed(row["trace"]) if name in earlier),
+                      [row["fst_input"]])
+        before_outputs.append(before)
+        after_outputs.append(changed.get(stage, before))
+    print("\n=== MODEL B2 (verified component capture) ===")
+    report_population(rows, before_outputs, after_outputs, witnesses)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("fst_identifier",
@@ -105,6 +156,7 @@ def main():
     stage_bins = (target_bin,) if prev_bin is None else (prev_bin, target_bin)
 
     print("=== SC EVIDENCE CENSUS ===")
+    print("model: A (fresh sandbox)")
     print(f"rule: {args.fst_identifier} (tracer stage: {tracer_name}, "
           f"stage {index} of {len(STAGES) - 1})")
     print(f"previous stage: {prev_name}")
@@ -128,36 +180,12 @@ def main():
 
     rows = load_rows(tsv_path)
     witnesses = {w.strip() for w in args.witnesses.split(";") if w.strip()}
-    firings = []
-    witness_lines = []
     forms = [evaluation_input(row) for row in rows]
     before_outputs = ([[form] for form in forms] if prev_bin is None
                       else batch_apply_down(prev_bin, forms))
     after_outputs = batch_apply_down(target_bin, forms)
-    for row, before, after in zip(rows, before_outputs, after_outputs):
-        line = (f"{row['concept']}\t{row['proto']}\t"
-                f"{' | '.join(display_form(form) for form in before) or '(no output)'}\t"
-                f"{' | '.join(display_form(form) for form in after) or '(no output)'}\t"
-                f"attested: {row['counterpart']}")
-        if before != after:
-            firings.append(line)
-        if row["concept"] in witnesses:
-            status = "CHANGED" if before != after else "unchanged"
-            witness_lines.append(f"[{status}] {line}")
-
-    print(f"=== LIVE FIRING CENSUS ({len(firings)} of {len(rows)} selected "
-          "corpus rows changed) ===")
-    print("concept\tprotoform\tbefore rule\tafter rule\tattested")
-    for line in firings:
-        print(line)
-    if witnesses:
-        print()
-        print("=== CHRONOLOGY WITNESS PRE/POST ===")
-        found = {line.split("\t")[0].split("] ", 1)[-1] for line in witness_lines}
-        for line in witness_lines:
-            print(line)
-        for missing in sorted(witnesses - found):
-            print(f"[NOT IN SELECTED CORPUS] {missing}")
+    report_population(rows, before_outputs, after_outputs, witnesses)
+    report_b2(args.fst_identifier, rows, witnesses)
     return 0
 
 

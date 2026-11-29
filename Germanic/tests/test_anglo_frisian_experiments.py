@@ -489,7 +489,7 @@ class ExperimentTests(unittest.TestCase):
         probes = [{"id": "tap", "stage": "OEWWSimplification", "side": "before"}]
         plain, _ = experiments.probe_appendix(identity, probes)
         variant, _ = experiments.probe_appendix(modified, probes)
-        self.assertIn("EnglishProtoInput", plain)
+        self.assertIn("SC047ProtoInput", plain)
         self.assertIn("PGmcGmSimplification", plain)
         self.assertNotIn("AFVww", plain)
         self.assertIn("AFVww", variant)
@@ -507,14 +507,13 @@ class ExperimentTests(unittest.TestCase):
             appendix, bins = experiments.probe_appendix(recipe, self.data["probes"])
             self.assertEqual(set(bins), set(probes))
             self.assertEqual(len(bins), len(set(bins.values())))
-            self.assertIn("EnglishProtoInput", appendix)
+            self.assertIn("SC047ProtoInput", appendix)
 
     def test_complete_parent_wrappers_are_reused(self):
         original = experiments.parse_english_proto_to_oe_order(layout().germanic_fst)
-        expanded = experiments.expand_pwgmc_changes(original, layout().germanic_fst)
-        appendix = experiments.build_variant_appendix(expanded, layout().germanic_fst)
+        appendix = experiments.build_variant_appendix(original, layout().germanic_fst)
         self.assertIn("regex VariantOldEnglish;", appendix)
-        self.assertIn("EnglishProtoInput", appendix)
+        self.assertIn("SC047ProtoInput", appendix)
         self.assertIn("EarlyGermanicConsonantPipeline", appendix)
         self.assertIn("OldEnglishSurface", appendix)
         self.assertIn("PWGmcCoronalWAssimilation", appendix)
@@ -785,7 +784,9 @@ class DefinitionImageTests(unittest.TestCase):
                     for line in text.splitlines():
                         if line.startswith("save stack "):
                             (cwd / line.removeprefix("save stack ")).write_bytes(b"compiled")
-                with patch.object(experiments, "_compile_foma", side_effect=compile_stub):
+                with patch.object(experiments, "_compile_foma", side_effect=compile_stub), \
+                        patch.object(experiments.oe_pipeline, "parse_stages",
+                                     return_value=experiments.oe_pipeline.stages()):
                     bins = experiments.compile_isolated(
                         source, recipe, [], directory, use_definition_image=False, **options)
                 self.assertEqual(set(bins), expected)

@@ -88,7 +88,7 @@ def lookup(bin_name, words):
 def test_actual_canonical_parser_rejects_empty_roots_and_conserves_selected_analyses():
     assert check_build_manifest(oe_pipeline.expected_snapshot_bins() + ["old_english.bin"], layout()) == []
     records = json.loads(frozen("outputs/selected391.json"))
-    gate = oe_pipeline.stage_for("EnglishProtoInput").snapshot_bin
+    gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     expected = {row["fst_input"]: row["analysis"] for row in records}
     actual = lookup(gate, list(expected) + ["", "p", "s", "-"])
     assert {word: actual[word] for word in expected} == expected
@@ -107,7 +107,7 @@ def test_actual_surviving_gamma_projection_and_unchanged_selected_finals():
     # before final-a deletion; regular secondary fronting now gives ae.
     assert controls["à"] == []
     assert json.loads(frozen("outputs/controls.json"))["parser"]["à"] == ["*à"]
-    gate = oe_pipeline.stage_for("EnglishProtoInput").snapshot_bin
+    gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     assert lookup(gate, ["à"]) == {"à": ["*à"]}
     current_controls = {**controls, "é-ìwi": ["eī"], "à": ["æ"]}
     assert expected["spénnilō"] == ["spinl"]
@@ -118,7 +118,8 @@ def test_actual_surviving_gamma_projection_and_unchanged_selected_finals():
     assert expected["márōn"] == ["mare"]
     expected.update({
         "spénnilō": ["spinnelu"], "fūliθō": ["fȳleþu"], "féxu": ["feou"],
-        "fláskōn": ["flæsċe"], "márōn": ["mære"],
+        "fláskōn": ["flæsċe"], "márōn": ["mære"], "xáwją": ["hei"],
+        "nátją": ["nete"], "xíwją": ["hī"], "déuzą": ["dēo"], "xágjaz": ["heġe"],
     })
     actual = lookup("old_english.bin", list(dict.fromkeys([*expected, *controls])))
     assert {word: actual[word] for word in expected} == expected

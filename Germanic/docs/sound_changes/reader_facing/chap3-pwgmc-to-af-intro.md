@@ -10,6 +10,12 @@ and the identification of its innovations are separate questions. Its inventory
 must be reconstructed from conditioned laws and daughter chronologies, not
 from the traditional subgroup label alone.
 
+The opening still includes the West Germanic apocope and gemination
+sequence. In Model A, final z-loss exposes oral apocope, and both low-vowel
+losses precede gemination. The following comparison explains why B2 places
+nasal loss after gemination; the chapter boundary itself supplies no dating
+evidence.
+
 ## A necessary terminological caution
 
 The title of this chapter uses "Anglo-Frisian" as an organizing historical

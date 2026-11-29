@@ -81,14 +81,12 @@ def list_inputs():
 @app.route("/get-transducers", methods=["POST"])
 @with_json("name")
 def get_transducer(json_body):
-    model = None
     if json_body["name"] == "germanic.txt":
         model = model_name(request.json.get("model"))
-        if model != "compatibility":
-            tool_path()
-            from sc047_models import editor_source
-            return {"name": json_body["name"], "model": model,
-                    "transducer": editor_source(model)}
+        tool_path()
+        from sc047_models import editor_source
+        return {"name": json_body["name"], "model": model,
+                "transducer": editor_source(model)}
     files = [f.split("/")[-1] for f in glob.glob("/usr/app/fsts/*.txt")]
     
     new_transducer = ""
@@ -96,9 +94,6 @@ def get_transducer(json_body):
         new_transducer = ""
         with open(os.path.join("/usr/app/fsts/", json_body["name"]), encoding="utf-8") as fst_file:
             new_transducer = fst_file.read()
-    if model is not None:
-        return {"name": json_body["name"], "model": model,
-                "transducer": new_transducer + "\nquit\n" if new_transducer else ""}
     return {
         "name": json_body["name"],
         "transducer": new_transducer

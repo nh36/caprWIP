@@ -86,14 +86,14 @@ The shared selected forms are dative *nette* ‘to a net’, genitive *hīewes* 
 
 Continental *peti* ‘bed’ and *bedi* ‘mattress’ support an ungeminated stem with a vowel, but a Latin gloss does not by itself identify a vernacular case. Old Saxon [feni]{.iv lang=os sort=feni role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:1"} ‘fen’ and the Old Frisian contrast [fene]{.iv lang=ofris sort=fene role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:2"} ‘pasture’ beside [fenne]{.iv lang=ofris sort=fenne role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:3"} ‘in the pasture’ and plural [fennem]{.iv lang=ofris sort=fennem role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:4"} ‘pastures’ likewise support the possibility of a regional singleton beside protected doubling. The Frisian direct form is masculine, not an independently attested inherited neuter. Neither comparison fixes English chronology [@Hofmann1970, pp. 95--98, 104--108]. Old English [wicg]{.iv lang=oe sort=wicg role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:5"} ‘horse’ in *Elene* 1196, with [wicge]{.iv lang=oe sort=wicge role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:6"} ‘horse’ and [wicga]{.iv lang=oe sort=wicga role=comparison_form source_ref="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85" occ_id="Germanic/docs/assembly/capr_book_intro_alpha_01.md:85:7"} ‘of horses’ in *Beowulf*, checks gemination before palatalization without supplying a second selected comparison [@RingeTaylor2014, p. 213].
 
-The lexical traces below are from A and B2 against the same selected inputs. Where the changed forms coincide, the traces are printed together; the model companions retain each executable order and every changed checkpoint. The protected selections for net, bed, kin and hue match in both models, although the inherited direct singulars have different predictions. The direct singular of hay is selected in both: B2 derives the selected target without stem replacement; A's vocalic ending is a phonological mismatch. Current ordering and firing summaries in the rule chapters follow the compatibility cascade unless a model is named. Dated movement experiments describe their own test populations, not necessarily today's cascade. Compatibility is not a third adopted chronology, and the archived identity arm and original A/B results do not describe the current lexical catalogue.
+Model A governs the ordering and ordinary lexical derivations of the main book. The B2 appendix follows the alternative paths from the same selected inputs. The protected selections for net, bed, kin and hue match in both models, although the inherited direct singulars have different predictions. The direct singular of hay is selected in both: B2 derives the target without stem replacement; A's vocalic ending is a phonological mismatch. The model companions retain each complete executable order and every changed checkpoint. Dated movement experiments, the former compatibility cascade and the original A/B results are archival evidence, not descriptions of the current lexical catalogue.
 
 \part{Sound changes, formalization, and relative chronology}
 
 # Sound-change overview {.unnumbered}
 ## Scope and orientation {.unnumbered}
 
-The sequence follows the executable reconstruction from its early Germanic developments through the Old English written surface.
+The sequence follows Model A from its early Germanic developments through the Old English written surface.
 
 Rhotacism, brightening, breaking, umlaut, and apocope alternate with narrowly conditioned changes whose relative order rests on particular witness words.
 
@@ -101,9 +101,9 @@ The evidence ranges from broadly attested sound laws to lexical constraints that
 
 ## Numbering note {.unnumbered}
 
-SC numbers remain stable legacy identifiers, not chronological positions. Each published entry has one authoritative source. The rule inventory follows the stages of the compatibility cascade for reference; neither filenames nor chapter membership can override that order.
+SC numbers remain stable legacy identifiers, not chronological positions. Each published entry has one authoritative source. The book automatically follows the individual stages of Model A; neither filenames nor chapter membership can override that order.
 
-This is the order adopted by the executable reconstruction, not a claim that every pairwise historical chronology has been independently proved. Adjudication records distinguish demonstrated chronology, stage-entailed relations and computational serialization. Chapter boundaries and titles remain editorial; they divide the sequence without rearranging its entries.
+This is the main book's order, not a claim that every pairwise historical chronology has been independently proved. Adjudication records distinguish demonstrated chronology, stage-entailed relations and computational serialization. Chapter boundaries and titles remain editorial; they divide the sequence without rearranging its entries.
 
 Explicitly retained technical explanations are published at their executable positions without becoming adjudicated historical sound laws.
 
@@ -363,7 +363,8 @@ generalization of endingless nominatives through the athematic consonant
 stems, complete before Proto-West Germanic: none of the West Germanic
 daughters shows any ending in this class [@RingeTaylor2014, p. 118]. It is
 the earliest of the three historically distinct final-`*z` developments; the
-other two (SC020 and SC097) open Chapter 3.
+other two (SC020 and SC097) recur in Chapter 3, on either side of the
+low-vowel-loss and gemination sequence in Model A.
 
 Barrack's formal cascade covers the same final-syllable territory with a
 family of rules keyed to Campbell's paragraphs: rhotacism and the loss and
@@ -542,7 +543,7 @@ define PNWGmcUnstressedAiMonophthongization Ctx([
 ]);
 ```
 
-The dative-singular endings span [spánnai]{.recon} 'span' and meed [mízdai]{.recon} 'meed' carry this change; both give a final \emph{*ē}. If [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) is delayed until after [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), the \emph{*ē} is no longer present for shortening, so PGmc [spánnai]{.recon} 'span' yields [*spannē*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:453" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:453:1"} rather than expected OE *spanne* 'span'. This shows that [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) must come before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) in the modeled sequence.
+The dative-singular endings span [spánnai]{.recon} 'span' and meed [mízdai]{.recon} 'meed' carry this change; both give a final \emph{*ē}. If [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) is delayed until after [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), the \emph{*ē} is no longer present for shortening, so PGmc [spánnai]{.recon} 'span' yields [*spannē*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:454" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:454:1"} rather than expected OE *spanne* 'span'. This shows that [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) must come before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) in the modeled sequence.
 
 ## Unstressed \emph{*a}-raising before final \emph{*m}
 
@@ -563,7 +564,7 @@ define PNWGmcAToUBeforeM Ctx([
 ]);
 ```
 
-Here the witness word and the comparative evidence serve different purposes. If raising is delayed until after [SC017 PNWGmcULowering](#rule-PNWGmcULowering), PGmc [skúldramiz]{.recon} 'shoulders' yields [*sċoldrum*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:1"} rather than expected OE *sċuldrum* 'shoulders'; earlier placements converge on the expected output. The scope of the change is established by inflectional evidence across multiple paradigm types: a-stem dative plural ON [*dǫgum*]{.iv lang=on sort=dogum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:2"} 'days', OE [*dagum*]{.iv lang=oe sort=dagum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:3"} 'days', OS [*dagun*]{.iv lang=os sort=dagun role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:4"} 'days', OHG [*tagum*]{.iv lang=ohg sort=tagum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:5"} 'days', beside Gothic [*dagam*]{.iv lang=goth sort=dagam role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:6"} 'days'; strong-adjective dative singular ON [*góðum*]{.iv lang=on sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:7"} 'good', OE [*gōdum*]{.iv lang=oe sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:8"} 'good', OS [*gōdum*]{.iv lang=os sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:9"} 'good', beside Gothic [*godamma*]{.iv lang=goth sort=godamma role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:10"} 'good' (OS also shows variant forms gōdumu and -un); and first-plural present ON [*berum*]{.iv lang=on sort=berum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:11"} 'we carry', OHG [*berumēs*]{.iv lang=ohg sort=berumes role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:12"} 'we carry', beside Gothic [*baíram*]{.iv lang=goth sort=bairam role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:474:13"} 'we carry'. Across these sets, North/West Germanic shows unstressed \emph{-um} where Gothic preserves \emph{-am}. The derivation of *sċuldrum* 'shoulders' supplies a CAPR ordering witness for the relative chronology, but the cognate set for 'shoulder' does not contribute comparative evidence for the rule's historical scope.
+Here the witness word and the comparative evidence serve different purposes. If raising is delayed until after [SC017 PNWGmcULowering](#rule-PNWGmcULowering), PGmc [skúldramiz]{.recon} 'shoulders' yields [*sċoldrum*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:1"} rather than expected OE *sċuldrum* 'shoulders'; earlier placements converge on the expected output. The scope of the change is established by inflectional evidence across multiple paradigm types: a-stem dative plural ON [*dǫgum*]{.iv lang=on sort=dogum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:2"} 'days', OE [*dagum*]{.iv lang=oe sort=dagum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:3"} 'days', OS [*dagun*]{.iv lang=os sort=dagun role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:4"} 'days', OHG [*tagum*]{.iv lang=ohg sort=tagum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:5"} 'days', beside Gothic [*dagam*]{.iv lang=goth sort=dagam role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:6"} 'days'; strong-adjective dative singular ON [*góðum*]{.iv lang=on sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:7"} 'good', OE [*gōdum*]{.iv lang=oe sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:8"} 'good', OS [*gōdum*]{.iv lang=os sort=godum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:9"} 'good', beside Gothic [*godamma*]{.iv lang=goth sort=godamma role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:10"} 'good' (OS also shows variant forms gōdumu and -un); and first-plural present ON [*berum*]{.iv lang=on sort=berum role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:11"} 'we carry', OHG [*berumēs*]{.iv lang=ohg sort=berumes role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:12"} 'we carry', beside Gothic [*baíram*]{.iv lang=goth sort=bairam role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475:13"} 'we carry'. Across these sets, North/West Germanic shows unstressed \emph{-um} where Gothic preserves \emph{-am}. The derivation of *sċuldrum* 'shoulders' supplies a CAPR ordering witness for the relative chronology, but the cognate set for 'shoulder' does not contribute comparative evidence for the rule's historical scope.
 
 ## Northwest Germanic lowering of long \emph{ē}
 
@@ -587,7 +588,7 @@ define PNWGmcLongELowering Ctx([
 
 The rule reads the stressed tier \emph{*ḗ} only, in keeping with the stress restriction; unstressed \emph{*ē}, as in \emph{*fadēr} 'father', is left for the unstressed-shortening rules of the Old English stage and never lowers. No segmental environment is imposed: nasal forms such as [mḗnōþz]{.recon} 'month' and [spḗnuz]{.recon} 'spoon' pass through \emph{*mānōþ-} and \emph{*spānuz} on their way to *mōnaþ* 'month' and *spōn* 'spoon', exactly as reconstructed by Ringe and Taylor [@RingeTaylor2014, p. 11].
 
-The rule stands near the head of the cascade, before the genuinely West Germanic innovations such as early \emph{i}-apocope, \emph{*ij}-contraction, and \emph{j}-gemination — the placement follows from the dating: the second-century runic evidence puts the lowering among the earliest Northwest Germanic developments, well before the changes that separate West Germanic from Norse. Its output \emph{*ā} is consumed much later in the cascade by [SC102 EAFHiatusWInsertion](#rule-EAFHiatusWInsertion), [SC025 EAFLongANasalRounding](#rule-EAFLongANasalRounding), and [SC101 EAFLongAFronting](#rule-EAFLongAFronting): if the lowering is instead displaced after those rules, [mḗnōθz]{.recon} 'month' yields [*mānaþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:498" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:498:1"} rather than OE *mōnaþ* 'month', [skḗpą]{.recon} 'sheep' yields [*sċāp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:498" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:498:2"} rather than *sċēap* 'sheep', and [sḗaną]{.recon} 'to sow' never acquires the hiatus-filling \emph{w} of *sāwan* 'to sow'. Within the cascade no earlier boundary has been demonstrated; the second-century runic attestation supplies the absolute dating.
+The rule stands near the head of the cascade, before the genuinely West Germanic innovations such as early \emph{i}-apocope, \emph{*ij}-contraction, and \emph{j}-gemination — the placement follows from the dating: the second-century runic evidence puts the lowering among the earliest Northwest Germanic developments, well before the changes that separate West Germanic from Norse. Its output \emph{*ā} is consumed much later in the cascade by [SC102 EAFHiatusWInsertion](#rule-EAFHiatusWInsertion), [SC025 EAFLongANasalRounding](#rule-EAFLongANasalRounding), and [SC101 EAFLongAFronting](#rule-EAFLongAFronting): if the lowering is instead displaced after those rules, [mḗnōθz]{.recon} 'month' yields [*mānaþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:499" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:499:1"} rather than OE *mōnaþ* 'month', [skḗpą]{.recon} 'sheep' yields [*sċāp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:499" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:499:2"} rather than *sċēap* 'sheep', and [sḗaną]{.recon} 'to sow' never acquires the hiatus-filling \emph{w} of *sāwan* 'to sow'. Within the cascade no earlier boundary has been demonstrated; the second-century runic attestation supplies the absolute dating.
 
 ## Word-final \emph{n}-loss
 
@@ -639,7 +640,7 @@ define PWGmcEarlyIApocope Ctx([
 ]);
 ```
 
-The absence of umlaut in *geoguþ* ‘youth’ provides the historical argument for early deletion. The ordered derivation supplies a different test: if apocope is delayed until after [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong), PGmc [skáwōθi]{.recon} ‘shows’ yields [*sċēaweþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:550" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:550:1"} rather than expected OE *sċēawaþ* 'shows'.
+The absence of umlaut in *geoguþ* ‘youth’ provides the historical argument for early deletion. The ordered derivation supplies a different test: if apocope is delayed until after [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong), PGmc [skáwōθi]{.recon} ‘shows’ yields [*sċēaweþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:551" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:551:1"} rather than expected OE *sċēawaþ* 'shows'.
 
 Early i-apocope must therefore precede the long-diphthong development. Moving it earlier within the tested range leaves every output unchanged; its early date rests on the anti-umlaut evidence, not on a lower boundary supplied by the witness words.
 
@@ -647,7 +648,7 @@ Early i-apocope must therefore precede the long-diphthong development. Moving it
 
 ### Historical discussion
 
-Ringe and Taylor separate two points here: a broader shortening of vowels before word-final \emph{*r} in unstressed syllables (for which kinship \emph{*r}-stems such as PGmc \emph{*fadér} > PWGmc \emph{*fader} are a key diagnostic), and the specific \emph{*ō}-before-\emph{*r} development needed here [@RingeTaylor2014, pp. 58--59]. The direct lexical witnesses for \emph{*ō} in that environment are two independent etyma: PGmc [fedwōr]{.recon .iv lang=pgmc sort=fedwor role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:1"} 'four' with WGmc reflexes OE [*fēower*]{.iv lang=oe sort=feower role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:2"} 'four', OFris [*fiuwer*]{.iv lang=ofris sort=fiuwer role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:3"} 'four', OS [*fiuwar*]{.iv lang=os sort=fiuwar role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:4"} 'four'; and PGmc [watōr]{.recon .iv lang=pgmc sort=wator role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:5"} 'water' with OE [*wæter*]{.iv lang=oe sort=waeter role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:558:6"} 'water'.
+Ringe and Taylor separate two points here: a broader shortening of vowels before word-final \emph{*r} in unstressed syllables (for which kinship \emph{*r}-stems such as PGmc \emph{*fadér} > PWGmc \emph{*fader} are a key diagnostic), and the specific \emph{*ō}-before-\emph{*r} development needed here [@RingeTaylor2014, pp. 58--59]. The direct lexical witnesses for \emph{*ō} in that environment are two independent etyma: PGmc [fedwōr]{.recon .iv lang=pgmc sort=fedwor role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:1"} 'four' with WGmc reflexes OE [*fēower*]{.iv lang=oe sort=feower role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:2"} 'four', OFris [*fiuwer*]{.iv lang=ofris sort=fiuwer role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:3"} 'four', OS [*fiuwar*]{.iv lang=os sort=fiuwar role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:4"} 'four'; and PGmc [watōr]{.recon .iv lang=pgmc sort=wator role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:5"} 'water' with OE [*wæter*]{.iv lang=oe sort=waeter role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559:6"} 'water'.
 
 The rule is historically secure but narrow: final or pre-final \emph{*ō} before word-final \emph{*r}. The clearest evidence remains concentrated in the `four` and `water` material.
 No broader environment for \emph{*ō} is attested.
@@ -662,9 +663,9 @@ define PWGmcFinalOrLowering Ctx([
 ]);
 ```
 
-OE *wæter* ‘water’ reveals why lowering must precede [SC043 EAFBrightening](#rule-EAFBrightening). If [SC007 PWGmcFinalOrLowering](#rule-PWGmcFinalOrLowering) is delayed until afterwards, PGmc [wátōr]{.recon} ‘water’ yields [*water*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:573" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:573:1"} rather than expected OE *wæter* ‘water’: brightening can affect the vowel only after lowering has created its input. Moving the change earlier within the tested range alters no output.
+OE *wæter* ‘water’ reveals why lowering must precede [SC043 EAFBrightening](#rule-EAFBrightening). If [SC007 PWGmcFinalOrLowering](#rule-PWGmcFinalOrLowering) is delayed until afterwards, PGmc [wátōr]{.recon} ‘water’ yields [*water*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:574" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:574:1"} rather than expected OE *wæter* ‘water’: brightening can affect the vowel only after lowering has created its input. Moving the change earlier within the tested range alters no output.
 
-The witness thus supplies a terminus ante quem at brightening but no earlier boundary. Comparative support for the \emph{*ō}-before-\emph{*r} rule comes from the two lexical witnesses [fedwōr]{.recon .iv lang=pgmc sort=fedwor role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575:1"} 'four' and [watōr]{.recon .iv lang=pgmc sort=wator role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575:2"} 'water' and their WGmc reflexes; kinship \emph{*r}-stems belong to the broader pre-\emph{*r} shortening context, not to a direct \emph{*ō} > \emph{*a} control. Within CAPR, [*wæter*]{.iv lang=oe sort=waeter role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:575:3"} 'water' is the form that establishes ordering before brightening. No broader lowering of \emph{*ō} is attested.
+The witness thus supplies a terminus ante quem at brightening but no earlier boundary. Comparative support for the \emph{*ō}-before-\emph{*r} rule comes from the two lexical witnesses [fedwōr]{.recon .iv lang=pgmc sort=fedwor role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576:1"} 'four' and [watōr]{.recon .iv lang=pgmc sort=wator role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576:2"} 'water' and their WGmc reflexes; kinship \emph{*r}-stems belong to the broader pre-\emph{*r} shortening context, not to a direct \emph{*ō} > \emph{*a} control. Within CAPR, [*wæter*]{.iv lang=oe sort=waeter role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576:3"} 'water' is the form that establishes ordering before brightening. No broader lowering of \emph{*ō} is attested.
 
 ## Coronal-w assimilation
 
@@ -687,7 +688,7 @@ define PWGmcCoronalWAssimilation Ctx([
 
 OE *fēower* ‘four’ exposes a feeding relation: coronal assimilation creates the \emph{*ww} input of the early reanalysis in [SC031 OEWWSimplification](#rule-OEWWSimplification), yielding the diphthongal intermediate before later English realization. Ringe and Taylor explicitly give the coronal-assimilation and glide-reanalysis sequence [@RingeTaylor2014, pp. 41--42]. The earlier displacement result belonged to the superseded late \emph{*ww}-deletion proxy and does not by itself predict the result of displacing the reformulated early operation.
 
-The numeral fixes that relative order. The pronoun now fixes a second one: assimilation must precede rhotacism ([SC003 EAFRhotacism](#rule-EAFRhotacism)). The \emph{*z} of \emph{*izwiz} stands between vowel and \emph{*w}; had rhotacism applied first, it would have produced [*irwiz*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:598" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:598:1"}, from which OE *ēow* 'you' can never be derived. The executable cascade composes the assimilation well before rhotacism, and the corpus derivation of *ēow* 'you' fails if the two are reversed. 'Four' remains the sole \emph{*dw} witness and the sole source of the coronal-assimilation → *ww*-simplification ordering constraint. The earlier boundary of the assimilation remains undetermined.
+The numeral fixes that relative order. The pronoun now fixes a second one: assimilation must precede rhotacism ([SC003 EAFRhotacism](#rule-EAFRhotacism)). The \emph{*z} of \emph{*izwiz} stands between vowel and \emph{*w}; had rhotacism applied first, it would have produced [*irwiz*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:599" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:599:1"}, from which OE *ēow* 'you' can never be derived. The executable cascade composes the assimilation well before rhotacism, and the corpus derivation of *ēow* 'you' fails if the two are reversed. 'Four' remains the sole \emph{*dw} witness and the sole source of the coronal-assimilation → *ww*-simplification ordering constraint. The earlier boundary of the assimilation remains undetermined.
 
 ## Inherited short-vowel-plus-geminate-glide reanalysis
 
@@ -782,9 +783,1246 @@ define PWGmcIjContraction Ctx([
 ]);
 ```
 
-Only the \emph{*frijōnd-} etymon tests this contraction. If the rare \emph{*ijō} sequence survives until after [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), PGmc [fríjōndz]{.recon} ‘friend’ yields [*friund*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:693" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:693:1"} rather than expected OE *frēond* 'friend'; moving contraction earlier within the tested range changes no output.
+Only the \emph{*frijōnd-} etymon tests this contraction. If the rare \emph{*ijō} sequence survives until after [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), PGmc [fríjōndz]{.recon} ‘friend’ yields [*friund*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:694" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:694:1"} rather than expected OE *frēond* 'friend'; moving contraction earlier within the tested range changes no output.
 
 That single contrast places [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction) before diphthong leveling but gives no lower boundary. It cannot establish a productive sound law beyond the \emph{*frijōnd-} etymon, precisely the reservation made by Ringe and Taylor.
+
+## Northwest Germanic u-lowering
+
+### Historical discussion
+
+Northwest Germanic lowered \emph{*u} to \emph{*o} when the following
+syllable contained a non-high vowel. Campbell describes the change and
+lists *ġeoc* 'yoke' among its regular outcomes [@Campbell1959, pp. 42--43,
+§115]; Fulk gives the same word as a standard example — "OIcel. ok, OE
+geoc, OHG joh beside juh and OS juk" — and notes the paradigmatic
+alternation between lowered and unlowered stems that the conditioning
+produced [@Fulk2018, p. 56, §4.3]. A word-initial \emph{*j} does not block
+the change: the blocking effect of \emph{j} concerns only a consonantal
+\emph{j} standing between the target vowel and the conditioning vowel, as
+in the class I weak verbs of the *cnyssan* 'strike' type
+[@Fulk2018, p. 56, §4.3]. Ringe and Taylor accordingly reconstruct the
+Proto-West Germanic paradigm of 'yoke' with the lowering applied
+[@RingeTaylor2014, p. 129].
+
+Regular corpus witnesses include [ġeoc]{.iv lang=oe sort=geoc role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:716" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:716:1"} 'yoke', *nosu* 'nose',
+*sċofl* 'shovel', and *sorg* 'sorrow'. Where the following syllable kept a
+high vowel the lowering did not apply, as in *ġeoguþ* 'youth', whose root \emph{u}
+survived [@SieversBrunner1965, pp. 64--65, §92.1].
+
+Regular lowering does not imply that every attested inherited word preserves
+the lowered vowel. The masculine noun
+[rust]{.iv lang=oe sort=rust role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:723" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:723:1"} 'rust' is a lexical residue:
+selected PGmc [rústaz]{.recon} 'rust' regularly predicts
+[rost]{.recon form_role=regular_output} 'rust'. Orel's alternative
+[rustō]{.recon} 'rust' gives the same lowered root; his masculine alternative
+is independently supported by Ringe [@Orel2003, p. 309;
+@Ringe2017, pp. 247--248]. Since [frústą]{.recon} 'frost' regularly gives
+[forst]{.iv lang=oe sort=forst role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:729" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:729:1"} 'frost', a general
+_-st-_ exemption is unwarranted. The retained *u* remains unexplained,
+alongside the other retained-*u* cases such as *bucc* 'buck', *fugol*
+'bird', *wulf* 'wolf' and *wulle* 'wool'; their consonantal environments
+do not establish a general replacement law [@Campbell1959, p. 43, §115;
+@RingeTaylor2014, pp. 27--34]. The lowering law is retained; its non-high
+conditioning class includes nasalized long \emph{*ǭ}, not just oral
+\emph{*ō}. The independently reconstructed accusative \emph{*wullǭ}
+therefore lowers just as the nominative \emph{*wullō} does under the
+preferred chronology [@Ringe2017, pp. 242--243]. This does not merge either
+ending with trimoric \emph{*ô}. The
+[rust lexical discussion](#rust-oe-rust) distinguishes the selected
+masculine citation, Orel's alternative and diagnostic paradigm constructions.
+
+#### The second root of rainbow
+
+The independent noun *boga* 'bow' supplies an important comparison.
+Its short \emph{o} continues inherited \emph{u} lowered before a
+following non-high vowel; Kroonen identifies the noun as a masculine
+n-stem derived from 'bend'. Colman explicitly gives this early explanation
+of *boga*, while Ringe and Taylor include its ancestor among the lowering
+examples [@Kroonen2013, p. 82; @Colman2011, pp. 95--96;
+@RingeTaylor2014, pp. 27--29].
+
+CAPR extends the same assimilation to the subordinate-stressed root in
+\emph{*régna-bùgô} 'rainbow'. The reconstruction retains primary
+accent on 'rain' and subordinate accent on 'bow'; these are reconstructed
+prosodic properties, not manuscript accent marks. The proposed development
+begins \emph{*régna-bùgô > *régna-bògô > *régnabogô},
+followed by palatalization of the first velar and the ordinary ending
+developments to *reġnboga* 'rainbow'. The early non-high ending still
+conditions lowering. The resulting \emph{ò} is decoded by the existing
+technical stress operation; the first-member vowel survives until
+[SC114 OENonHighSyn](#rule-OENonHighSyn), giving \emph{*réʝnbogô}.
+Positional realization of underlying \emph{b} is computed after that loss,
+without a new late fricative-to-stop sound law.
+Neither early lowering nor syncope requires an optional rewrite.
+
+The general early change is source-backed; its extension to this precise
+compound and its reconstructed secondary accent is CAPR's phonological
+inference. The authorities do not print the complete accented derivation
+[@Campbell1959, p. 43, §§115--116;
+@HoggGrammar2011, pp. 54--55, §§3.10--3.11;
+@Fulk2018, pp. 56--57, §4.3]. Analogy from the independent noun is
+conceivable but is not independently demonstrated here. The significant
+consequence is chronological: *rainbow* already has \emph{o} before
+[SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering).
+It therefore cannot establish that secondary stress had to disappear
+before that late lowering.
+
+Colman's moneyer-name evidence remains a genuine qualification.
+*Buga* beside *Boga*, including coin spellings with both vowels, cannot
+be dismissed by exempting names from sound change. Transmission to
+die-cutters and the interpretation of individual spellings complicate
+phonological and dialect attribution. The ordinary noun's regular early
+history does not by itself resolve the name's retained vowel
+[@Colman2011, pp. 95--98].
+
+### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering}
+
+```foma
+define PNWGmcULowering [Ctx([
+    [
+    {*u} -> {*o}
+        || .#. EnglishStarConsonant* _
+           [EnglishStarConsonantNoJ - EnglishStarNasal]
+           EnglishStarConsonantNoJ* EnglishStarNonHighVowel,
+    {*ú} -> {*ó}
+        || .#. EnglishStarConsonant* _
+           [EnglishStarConsonantNoJ - EnglishStarNasal]
+           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
+    ]
+]) .o. Ctx([
+    {*ù} -> {*ò}
+        || _
+           [EnglishStarConsonantNoJ - EnglishStarNasal]
+           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
+])];
+```
+
+The plain and acute clauses lower the first nucleus; the grave clause
+recognizes subordinate root stress without lowering ordinary unstressed
+medial \emph{u}. Each uses a consonantal interval without \emph{*j};
+the immediately following consonant must not be nasal.
+This literal guard is not a claim that every nasal anywhere in the interval
+blocks the historical process. Fulk distinguishes tautosyllabic and
+heterosyllabic nasal environments [@Fulk2018, p. 56].
+
+The lowering feeds the much later West Saxon palatal-glide spelling
+([SC016 OEWsPalatalGlide](#rule-OEWsPalatalGlide)): the \emph{o} that the
+scribes wrote in *ġeoc* 'yoke' is the output of this change, so PGmc
+[júką]{.recon} 'yoke' passes through \emph{*joką} on its way to the
+attested spelling [@Fulk2018, p. 56, §4.3; @RingeTaylor2014, p. 129].
+If lowering is placed after
+[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), selected
+[núsō]{.recon} 'nose' yields [*nusu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:824" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:824:1"} rather than expected *nosu*,
+PGmc [skúflō]{.recon} 'shovel' yields [*sċufl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:825" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:825:1"} rather than expected
+*sċofl* 'shovel', and PGmc [súrgō]{.recon} 'sorrow' yields [*surg*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:826" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:826:1"} rather
+than expected *sorg*. These are conditional computational consequences,
+not independent proof that those paradigms underwent no levelling.
+CAPR provisionally prefers lowering before final raising because it
+regularly accounts for these low-root forms without additional,
+individually unproved analogical generalizations. Nose already involves
+earlier stem remodelling, and the retained high vowels of wool and love
+remain a genuine cost of that preference. The main comparison of Fulk,
+Ringe and Taylor, and Stiles, including the Runic evidence and the
+plausible but unproved nominative-generalization account of wool, is in
+[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising).
+
+## Monosyllabic lengthening before final \emph{r}
+
+The model admits Old English *þǣr* ‘there’ and *hwǣr* ‘where’ from
+source-supported short-*a* antecedents. Their quantity and the date of the
+lengthening remain qualified: the forms do not establish a Proto-Germanic
+date, and they do not determine the order of
+[SC015 PNWGmcILowering](#rule-PNWGmcILowering).
+
+### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening}
+
+```foma
+define PNWGmcMonosyllabicFinalRLengthening [
+    [
+        {*á} -> {*ā},
+        {*é} -> {*ē},
+        {*í} -> {*ī},
+        {*ó} -> {*ō},
+        {*ú} -> {*ū}
+        || .#. EnglishStarConsonant* _ {*r} .#.
+    ]
+];
+```
+
+The early working placement preserves inherited final \emph{r} before
+rhotacism, so secondary \emph{r} does not trigger the rule. The guard also
+excludes disyllabic forms. This is a general formalization of the two
+admitted witnesses, not a lexical exception list or a claim of strict
+relative chronology against
+[SC015 PNWGmcILowering](#rule-PNWGmcILowering) or
+[SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering).
+
+Hill's comparison of monosyllabic local with longer directional
+forms supplies a broader phonological argument than the two selected
+adverbs alone; the pan-Germanic extension additionally involves his
+Scandinavian levelling analysis. Ringe and Taylor allow deictic stress
+or reanalysis involving *hēr* 'here'. The long adverbs therefore
+motivate the working generalization without uniquely deciding its
+cause or date [@Hill2017, pp. 142--148;
+@RingeTaylor2014, p. 65; @Stiles2013, pp. 15--16].
+
+The short neuter *dor* 'door', compared with OS *dor* and OHG *tor*,
+is distinct from feminine *duru* 'door'; the selected direct cell
+must not be replaced by the latter paradigm
+[@Fulk2018, pp. 56--57, §4.3; @RingeTaylor2014, p. 385].
+In the controlled early-apocope experiment, placing this unchanged
+rule before [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
+makes it see still-suffixed \emph{*dorą}. No lengthening occurs,
+and subsequent loss gives short *dor*. The same two there/where
+applications survive, while z has not yet supplied secondary r.
+This establishes a viable executable prerequisite for that candidate,
+not a newly proved historical edge. The production order is unchanged.
+
+## Raising of final unstressed long \emph{*ō}
+
+### Historical discussion
+
+Final unstressed oral bimoric \emph{*ō} became short \emph{*u} in Northwest
+Germanic. The qualification matters: oral \emph{*ō}, nasalized \emph{*ǭ}
+and trimoric \emph{*ô} were not interchangeable endings. Ringe and Taylor
+distinguish the first two developments explicitly; Fulk also distinguishes
+the quantities when reconstructing the endings [@RingeTaylor2014,
+pp. 15--16, 58--60; @Fulk2018, pp. 82--86, 155--156].
+
+The nominative singular \emph{*wullō} 'wool' and accusative singular
+\emph{*wullǭ} are independently reconstructed by Ringe. Their distinct
+endings must survive the comparison even when a later paradigm levels
+the root vowel [@Ringe2017, pp. 242--243]. Likewise, an oral vowel
+followed by \emph{*z} was not yet word-final. These distinctions explain
+both the scope of raising and its interaction with later loss.
+
+### \CAPRRuleHeading{SC019. Raising of final unstressed long \emph{*ō}}{PNWGmcFinalLongORaising} {#rule-PNWGmcFinalLongORaising}
+
+```foma
+define PNWGmcFinalLongORaising Ctx([
+    [
+    {*ō} -> {*u}
+        || EnglishStarVocalic
+           [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    ]
+]);
+```
+
+The preceding vowel and consonants select a polysyllabic input. The
+distinct stressed-monosyllable development is retained separately in
+[SC018 PNWGmcStressedMonosyllableORaising](#rule-PNWGmcStressedMonosyllableORaising);
+it is not absorbed into this unstressed ending law.
+
+#### Lowering before raising: the preferred account
+
+Fulk argues that *scolu* 'troop, shoal', from \emph{*skulō}, requires
+lowering of the root before final \emph{*ō} became \emph{*u}. If raising
+had already removed the non-high conditioner, an unchanged nominative
+would retain root \emph{*u} [@Fulk2018, p. 56]. CAPR provisionally follows
+this order:
+[SC017 PNWGmcULowering](#rule-PNWGmcULowering), then final oral raising.
+It regularly gives the low roots of *nosu* 'nose', *sċofl* 'shovel' and
+*sorg* 'sorrow', rather than requiring a later root-vowel generalization
+for each selected form.
+
+This is an argument from explanatory economy, not from the number of
+matching outputs. Fulk supplies the direct *scolu* argument; the comparison
+of its explanatory costs with the other selected paradigms is CAPR's
+assessment. The witnesses are not equally independent. *Nosu* already
+depends on an earlier remodeled zero-grade stem beside the comparative
+\emph{*nasō-}; it is not an untouched inherited nominative
+[@Kroonen2013, p. 383; @Campbell1959, p. 43, §115]. For *sċofl* 'shovel', Luick
+also infers an earlier high-root doublet, \emph{*scufel}, beside
+*scofel* 'shovel'; that inference makes an alternating paradigm credible
+but does not establish its direction of levelling [@Luick1914,
+pp. 105--106, §78]. The comparative formations of shovel and sorrow
+support the selected short-vowel stems, not a directly attested early
+English levelling operation [@Orel2003, p. 347; @Kroonen2013, p. 493].
+The preferred sequence avoids those additional operations, but it does
+not thereby explain every retained high vowel.
+
+#### Raising before lowering: a coherent alternative
+
+Stiles expressly places final \emph{*ō} raising before a-umlaut of
+\emph{*u} [@Stiles2012, p. 45]. Ringe and Taylor explain how *wull*
+'wool' and *lufu* 'love' could preserve a nominative root \emph{*u} by
+generalizing it through a paradigm whose other cells had lowered
+\emph{*o}; they also leave open genuine exceptions [@RingeTaylor2014,
+p. 32]. With the nasal accusative correctly recognized, the alternative
+has the following regular consequences. The table gives reconstructed
+sound-law predictions, not unattested forms promoted to attestations.
+
+| Paradigm | Lowering before raising | Raising before lowering |
+| --- | --- | --- |
+| Wool: nominative / accusative | \emph{*woll} / \emph{*wolle} | \emph{*wull} / \emph{*wolle} |
+| Love: nominative / accusative | \emph{*lofu} / \emph{*lofe} | \emph{*lufu} / \emph{*lofe} |
+| Shoal: nominative / accusative | \emph{*sċolu} / \emph{*sċole} | \emph{*sċulu} / \emph{*sċole} |
+
+The inherited ending opposition follows Ringe's reconstructed paradigm
+and the independently described ō-stem inflections; it is not a special
+ending invented to rescue wool [@Ringe2017, pp. 242--243;
+@Fulk2018, pp. 154--156]. Under earlier raising, nominative-to-oblique
+generalization can account for attested *wull* and *lufu/lufe* 'love'.
+Conversely, generalization of the lowered oblique root can account for
+*scolu* without replacing its nominative ending. The same possibility
+exists for nose, shovel and sorrow. Neither particular direction is
+directly witnessed in the reconstructed early English paradigms.
+
+There is independent evidence that levelling occurred: Ringe and Taylor
+discuss early *Holtijaz* and the daughter and ox paradigms, while Stiles
+distinguishes conditioned Runic forms from analogical generalizations
+[@RingeTaylor2014, pp. 33--34; @Stiles2012, pp. 47--48]. That establishes
+the mechanism's credibility, not its occurrence in every inconvenient
+lexeme. Continental *skola* is not an untouched nominative control
+either: Fulk describes accusative-ending generalization into the
+nominative in Old Saxon and Old High German [@Fulk2018, pp. 154--155].
+Thus his *scolu* argument is strong only conditional on the inherited
+nominative root not having been remodeled. It does not refute Ringe
+and Taylor's phonologically coherent wool account.
+
+There is a further lexical caution: Fulk elsewhere calls *scolu* 'host'
+a loan from Latin *schola* 'school', whereas his chronology argument
+expressly starts from inherited \emph{*skulō} [@Fulk2018, pp. 47, n. 1,
+56]. These analyses cannot silently supply independent confirmation of
+one another. The comparison here evaluates his inherited analysis.
+
+The balance nevertheless favors retaining lowering first as a working
+account: several independently selected low-root forms follow without
+additional, individually unproved levelling. Wool and love remain its
+real explanatory cost. Ringe and Taylor's alternative is plausible but
+unproved, not a demonstrated error. Analogy belongs to the separately
+argued history of a paradigm, not to the exceptionless sound laws.
+
+#### What the Runic evidence dates
+
+Fulk cites *horna* 'horn' on the Gallehus horn, about 400, for lowering
+and *waritu* 'I write' on the Järsberg stone, about 450, for final oral
+raising [@Fulk2018, pp. 56, 82]. These are separate positive chronological
+bounds. An occurrence of raising around 450 does not establish that it
+began after 400. Nor does a written final *o* in another inflection
+establish retention of oral bimoric \emph{*ō}: nasalization, quantity
+and a following consonant must first be identified. Stiles's treatment
+of the Runic distribution also requires distinguishing conditioned
+realization, phonemicization and analogical extension [@Stiles2012,
+pp. 47--48, 54--60]. No new general revaluation law follows from those
+distinctions.
+
+Fulk's note cites Ringe and Taylor on lowering and final \emph{*-az}
+loss, not as an explicit rebuttal of their wool explanation
+[@Fulk2018, p. 57, n. 1; @RingeTaylor2014, pp. 27--34]. Stiles predates
+their book. Luick discusses alternation and rejects a proposed labial
+protection law using regular low-root counterexamples; Campbell and
+Bülbring list retained-high-vowel cases [@Luick1914, pp. 104--106,
+§§77--79; @Campbell1959, p. 43, §115; @Bulbring1902, pp. 45--46,
+§116]. None of these checked passages supplies our exact comparative
+economy argument. No specific later criticism or defence was verified
+in the bounded literature search; this is not a claim of novelty or
+of its absence from all scholarship. The Campbell and Bülbring passages
+remain text-checked rather than newly certified against original images.
+
+#### Final consonants and later ending reduction
+
+In \emph{*rástōz} 'rest', \emph{*z} protects oral \emph{*ō} from this
+raising. After [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion), the
+newly final long vowel can undergo
+[SC042 PWGmcSurvivingBimoricOUnrounding](#rule-PWGmcSurvivingBimoricOUnrounding)
+and later fronting and shortening, yielding *ræste* 'rest'.
+Moving raising after final consonant loss wrongly exposes that vowel
+and gives \emph{*rast} instead. This relation is retained separately;
+qualifying the lowering/raising comparison does not weaken it.
+
+Nasal \emph{*ǭ} does not raise here. Its later reduction yields the
+accusative ending in \emph{*wolle}; the current serialization carries
+the nasal symbol to that reduction rather than claiming that nasality
+historically lasted until then. The genitive alternatives must also
+remain distinct: Ringe and Taylor reconstruct bimoric \emph{*-ōz},
+where Fulk argues for trimoric \emph{*-ôz} [@RingeTaylor2014,
+pp. 59, 299; @Fulk2018, p. 155]. The trimoric genitive's complete
+pathway remains unmodeled; it is not silently replaced by a bimoric
+genitive or covered by the present nasal-vowel repair.
+
+\newpage
+
+# From Proto-West Germanic to Anglo-Frisian
+
+
+## Historical interval
+
+This chapter covers the sound changes that occurred after the Proto-West Germanic
+period and before, or during the emergence of, the specifically English line. The
+starting reconstruction is Proto-West Germanic; the end point is the
+Anglo-Frisian ancestor required by the model's historical tree. Its existence
+and the identification of its innovations are separate questions. Its inventory
+must be reconstructed from conditioned laws and daughter chronologies, not
+from the traditional subgroup label alone.
+
+The opening still includes the West Germanic apocope and gemination
+sequence. In Model A, final z-loss exposes oral apocope, and both low-vowel
+losses precede gemination. The following comparison explains why B2 places
+nasal loss after gemination; the chapter boundary itself supplies no dating
+evidence.
+
+## A necessary terminological caution
+
+The title of this chapter uses "Anglo-Frisian" as an organizing historical
+concept. That choice requires an explicit qualification.
+
+The scholarly literature uses several overlapping terms for this developmental
+period:
+
+* North Sea Germanic and Ingvaeonic: labels used by some scholars for a
+  proposed subgroup comprising Old English, Old Frisian, and Old Saxon (or more
+  narrowly, Old English and Old Frisian only). The innovations associated with
+  this label — especially the nasal spirant changes and certain vowel
+  developments — are sometimes described as diffusion rather than shared
+  inheritance [@Bremmer2009, pp. 24–27, 126–128].
+* Anglo-Frisian: a label used specifically for the Old English / Old Frisian
+  branch, or for innovations shared between the two languages. Its use presupposes
+  a tighter relationship between English and Frisian than between either and
+  Old Saxon.
+* Proto-Anglo-Frisian (PAF): the strongest interpretation, positing a discrete
+  reconstructed common ancestor for Old English and Old Frisian specifically.
+  This is the position of Ringe and Taylor, who reconstruct a PAF stage between
+  Proto-West Germanic and Proto-Old-English [@RingeTaylor2014, pp. 54--68].
+
+CAPR requires a discrete Anglo-Frisian ancestral node. This does not guarantee
+that every traditionally associated innovation is inherited from it, or exclusive
+to English and Frisian. A broader innovation can already be present in its
+input; similar daughter outcomes can also result from independent events.
+Authors' diffusion interpretations remain accurately attributed, but they
+cannot resolve an incompatible chronology within CAPR's ordered tree
+[@Versloot2017, pp. 302--319; @Bremmer2008, pp. 284, 292--293].
+
+## A worked historical tree test
+
+If a supposed shared innovation obligatorily follows a daughter-only change
+in Frisian which English never underwent, it cannot occupy the common stem
+under those premises. Either the ordering or scope premise must change,
+the innovation happened independently, or the apparently identical events
+are historically different. The required ancestor is not removed.
+
+Campbell reconstructs Frisian au contraction before ordinary fronting;
+Goblirsch instead proposes a shared diphthong followed by Frisian stress shift
+and contraction [@Campbell1939, pp. 91, 104; @Goblirsch1991, pp. 17, 20--21].
+The daughter-only event is a predecessor in the first account and a follower
+in the second. The second is compatible with sharing, but does not attest
+the reconstructed Frisian intermediate. Surface agreement, compatibility
+with inheritance, compelled parallelism under premises, and unresolved history
+must therefore remain distinct judgments.
+
+## The working account and why it is used
+
+The English reconstruction adopted as a working scaffold is the conventional
+account developed by Campbell and critically refined by Ringe and Taylor.
+It distinguishes inherited long vowels from the long vowels produced by
+diphthong contraction, and it treats fronting, breaking, restoration and
+mutation as conditioned phonological developments. That scaffold is useful
+because it specifies contrasting inputs and intermediate states, not because
+one author's authority decides the history
+[@Campbell1959, pp. 52–53, 60–72; @RingeTaylor2014, pp. 170–173, 215–237].
+
+The comparative specialists test particular load-bearing premises.
+Campbell's argument about English and Frisian fronting, Versloot's runic
+interpretations and Goblirsch's proposed lost Frisian diphthong do not form
+one automatically compatible package
+[@Campbell1939, pp. 90–91, 104; @Versloot2017, pp. 295–297, 318;
+@Goblirsch1991, pp. 17–21]. Where an alternative changes the inherited
+inventory or the identity of an event, it must be evaluated as that
+alternative, not inserted into the conventional chain without its premises.
+
+CAPR implements regular sound laws. Prosodic and phonological conditions
+may distinguish environments, but lexical diffusion, grammatical categories
+and individually selected exceptions cannot repair a contradiction.
+Paradigm remodeling and borrowing may affect which historical form a
+lexical entry represents; they are not thereby conditions on a sound law.
+This methodological choice is distinct from faithfully reporting an author's
+different theoretical account.
+
+Barrack's West Saxon cascade supplies a formal generative restatement of
+parts of this interval. He states the Ingvaeonic nasal-spirant development
+as rule 121, locating it in the Old English/Old Frisian area with Old Saxon
+retaining free variation, with \emph{ōþer} 'other' among his witnesses
+[@Barrack1975, p. 44]; the fronting-and-rounding complex appears as rules
+130a--c [@Barrack1975, pp. 47--48]; and a loss of \emph{*i} after \emph{*w}
+is marked "apparently Anglo-Frisian" as rule 406 [@Barrack1975, p. 104].
+Two cautions from the Barrack dossier apply throughout. First, his changes
+are modelled as windows of free variation with overlapping phases — his
+worked example is precisely the retraction/breaking overlap of rules
+143a--b yielding attested \emph{æll}/\emph{all}/\emph{eall} variation
+[@Barrack1975, pp. 21--23, 53--54] — so his rule boundaries do not map
+one-to-one onto CAPR's categorical laws. Second, his orderings are formal,
+not chronological [@Barrack1975, p. 34], and cannot by themselves settle the
+stem-versus-daughter placement questions this chapter has just outlined.
+
+## Long vowels, diphthongs and the ancestral inventory
+
+The inherited-long contrast is central. On the conventional reconstruction,
+inherited oral long \emph{*ā} has already acquired a front quality when
+English stressed \emph{*ai} completes its development to a new back
+\emph{*ā}. Otherwise the new vowel should share the inherited vowel's
+fronting. Ringe and Taylor formulate this as a relation between temporal
+milestones: inherited-long fronting must be well under way before
+contraction completes. They allow overlap; a serial implementation is not
+proof that the changes occupied disjoint periods
+[@Campbell1939, p. 90; @RingeTaylor2014, p. 170].
+
+The inherited vowel itself is disputed. Fulk's retained-front reconstruction
+does not require precisely the same earlier backing and re-fronting as
+Ringe and Taylor's account. That is a disagreement about the input
+inventory, not a small adjustment to the position of an otherwise identical
+rule [@Fulk2018, pp. 60–61; @RingeTaylor2014, pp. 10–13].
+Nielsen also proposes a different causal relation between contraction and
+long-vowel restructuring, allowing co-occurrence rather than imposing the
+conventional strict sequence [@Nielsen2001, pp. 514–516, 521].
+
+Luick's proposed fronted-ai path is a further alternative, not an observed
+intermediate series. His conjecture is \emph{*æe > *æə > *æa > *ā};
+the middle offglide is schwa. Campbell rejects that explanation, but the
+rejection is not an independent observation that such a phonetic path is
+impossible [@Luick1914, pp. 132–133; @Campbell1939, p. 90, n. 3].
+The inherited-long and secondary-long histories must consequently remain
+separate even where later mutation makes their final vowels converge.
+
+Nasal environments require another distinction. Nasalization, loss of a
+nasal with compensatory lengthening, rounding and eventual merger are not
+one event. The nasalized input can escape an oral-fronting law before its
+later rounded outcome is established. A shared final vowel therefore does
+not place every substep at the same ancestral node
+[@Bremmer2009, pp. 24–27; @RingeTaylor2014, pp. 142–146].
+
+The following table specifies the relevant inventory questions at a
+conservative ancestral cut. It is a working reconstruction, not a newly
+adjudicated full phoneme inventory. Earlier West Germanic developments can
+be inherited at this cut without being exclusively Anglo-Frisian innovations.
+
+| Input class | Conservative working ancestral state | English daughter consequence | Remaining premise |
+|---|---|---|---|
+| Inherited oral long vowel | Front long vowel under the conventional account | Subsequent dialectal and palatal treatment | Earlier back versus retained-front input |
+| Nasal long vowel | Distinguished from the oral long vowel | Rounding and merger must be dated separately | Which nasal substeps precede the cut |
+| Stressed ai | Retained diphthong before completed English contraction | Secondary back long vowel, eligible for later mutation | Runic interpretation and any limited ancestral onset |
+| Ordinary short non-nasal a | Unfronted at this conservative cut | Ordinary English fronting | Daughter contraction before fronting |
+| Inherited au | Not identified with completed English or Frisian outcome | English front element and later offglide development | Identity with ordinary short fronting |
+| Supported inherited Vww classes | Adopted West Germanic a/e/i-ww reanalysis; separate homorganic uww quantity | Later English diphthong realization, not inherited English surface vowels | Qualified long-u shadow account; j-created classes remain separate |
+| Velars and palatal tendencies | No blanket completed assibilation is stipulated | Class-specific daughter histories | Articulation, cutoff and merger are distinct |
+
+The evidence underlying these qualifications is component-specific
+[@RingeTaylor2014, pp. 41–42, 65–66, 170–173;
+@Versloot2017, pp. 295–297, 318; @Laker2007, pp. 167–184].
+The table does not assign inherited-short fronting to the stem merely
+because the node is called Anglo-Frisian.
+
+The inherited-glide component is now implemented rather than left as a
+possible future decomposition.
+[SC031 OEWWSimplification](#rule-OEWWSimplification) belongs to the earlier
+West Germanic account discussed in Chapter 2: short nonhomorganic
+\emph{*Vww} gives \emph{*Vuw}, with retained consonantal \emph{*w};
+homorganic \emph{*uww} separately gives long \emph{*ūw}.
+The latter follows Ringe and Taylor's preferred but qualified shadow
+analysis. These earlier products can be inherited at the Anglo-Frisian
+node without placing the later English long diphthongs there.
+The selected sentence context for early apocope is independent of the
+segmental reconstruction and of lexical accent
+[@RingeTaylor2014, pp. 41--42, 55, 57--58, 65--66, 171--175;
+@Fulk2018, p. 117].
+
+## Weak paradigms after early apocope {#weak-n-paradigms-after-apocope}
+
+Early apocope exposes a class-wide question which a nominative citation
+form alone cannot answer. Ringe reconstructs feminine \emph{*tungōniz}
+'tongues' for the nominative plural, with the same ending in the genitive
+singular, beside accusative singular \emph{*tungōnų}, dative singular
+\emph{*tungōni} and dative plural \emph{*tungōmaz}
+[@Ringe2017, pp. 312--313]. After loss of final \emph{*i} and \emph{*z},
+the resulting final \emph{*n} is secondary. It must not be consumed as
+though it were the old nominative nasal lost in
+[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss). The survival of a
+secondary nasal and the subsequent vowel outcome are separate questions.
+
+The daughter paradigms disagree in ways that prevent simply reading
+Old English \emph{-an} back into every inherited cell. Ringe and Taylor
+give the following contrasts [@RingeTaylor2014, pp. 117--118, 163--164].
+
+| Cell | Old English | Old Frisian | Old Saxon | Old High German |
+|---|---|---|---|---|
+| Masculine nominative singular | *nama* 'name' | *noma* | *namo* | *namo* |
+| Masculine accusative singular | *naman* | *noma* | *namon*, *-an* | *namon*, *-un* |
+| Feminine nominative singular | *tunge* 'tongue' | *tunge* | *tunga* | *zunga* |
+| Feminine accusative singular | *tungan* | *tunga* | *tungun* | *zungūn* |
+| Feminine nominative–accusative plural | *tungan* | *tunga* | *tungun* | *zungūn* |
+| Feminine dative plural | *tungum* | *tungum* | *tungon* | *zungōm* |
+
+The Old English masculine *nama : naman* paradigm is not an inherited
+Proto-Germanic masculine paradigm: Ringe's earlier 'name' paradigm is
+neuter, \emph{*namô : *naminiz : *namini}. Its gender history must be
+distinguished from the genuinely inherited masculine \emph{*gumô}
+'man' class [@Ringe2017, pp. 312--313; @RingeTaylor2014, p. 117].
+Likewise, Northumbrian *foldu* and *eorðu* 'earth' are accusative-singular
+relics, not nominatives or evidence that every weak cell ended in
+\emph{-u} [@RingeTaylor2014, p. 164;
+@HoggGrammar2011, pp. 65, 298--299, §§3.34, 7.98].
+
+Three accounts remain distinguishable. First, inherited
+\emph{*-ōn > *-ūn}, followed by redistribution of masculine
+\emph{*-an}, can explain the northern feminine endings; the relics
+then preserve part of the unlevelled development. Second, the same
+raising account can start with an earlier replacement of masculine
+genitive–dative \emph{*-ini} by \emph{*-ani}, changing the basis for
+generalization. Third, northern \emph{*-ōn > -an} can be regular, with
+feminine endings subsequently spreading into the other genders.
+Ringe and Taylor explicitly leave the complete solution open
+[@RingeTaylor2014, p. 164]. Fulk's raising discussion and Hogg's
+account connect the accusatives and dative plurals with conditioned
+raising; Fulk describes northern masculine conformity in the feminine,
+without declaring the competing reconstructions settled
+[@Fulk2018, pp. 88--90, 171--172, §§5.5--5.6, 7.32--7.33;
+@HoggGrammar2011, pp. 64--65, §§3.32--3.34].
+
+The northern relics constrain raising before the later loss of final
+\emph{*n}, not the date of the old loss in
+[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss). Hogg identifies
+*foldu* 'earth' in Cædmon's Hymn and *eorðu* 'earth' in the Leiden Riddle as early
+Northumbrian accusatives; the same texts also retain final \emph{-n}
+[@HoggGrammar2011, pp. 298--299, §§7.98--7.100].
+Their \emph{-u} supports a raising history, but does not choose the
+quantity and nasalization history of the secondary-nasal plural.
+
+CAPR adopts the third, regular northern ending history for the selected
+Flask nominative plural, while retaining the other accounts as
+historical alternatives. Hill argues specifically for common West
+Germanic raising before tautosyllabic \emph{n}, with redistribution
+in English and Frisian; his later North Germanic raising is a separate
+development [@Hill2010, pp. 433--443]. The northern following-\emph{u}
+accusatives do not independently date raising in every newly final
+\emph{*-ōn} cell.
+
+The adopted derivation retains \emph{*ō} in nominative plural
+\emph{*fláskōniz} and dative singular \emph{*fláskōni}. Old n-loss
+precedes apocope, so the newly exposed final nasal survives. Root
+fronting and restoration give \emph{*flæskōn > *flaskōn};
+[SC069 OEEarlyOShortening](#rule-OEEarlyOShortening) now applies before
+\emph{m} and nonfinal \emph{n}, not before final \emph{n}. The long
+vowel therefore survives unstressed fronting and follows the existing
+late route, \emph{*flaskōn > *flaskon > *flaskan}, under
+[SC071 OELateOShortening](#rule-OELateOShortening) and
+[SC100 OEFinalUnstressedOLowering](#rule-OEFinalUnstressedOLowering).
+Both attested cells give *flascan* through normal entry; the nominative
+plural is selected, not an identically spelled singular substituted
+for it [@Hecht1900, C p. 141, line 27; p. 142, lines 2--4].
+The parallel plural gives *tungan*, while inherited nominative
+singular \emph{*túngōn} still gives *tunge*.
+
+Campbell and Hogg support late shortening of retained long vowels;
+Stausland Johnsen supplies the late medial/final split
+[@Campbell1959, pp. 147--148, §355;
+@HoggGrammar2011, pp. 227--228, §§6.27--6.28;
+@StauslandJohnsen2015, pp. 28--31]. His corpus test concerns West
+Saxon class-II verbs, not a separately demonstrated history of every
+noun ending [@StauslandJohnsen2015, p. 36]. Retention of \emph{*ō}
+in these secondary-final-n cells is the adopted synthesis of these
+analyses and Ringe and Taylor's third account, not a new inference
+from output agreement alone.
+
+Earlier experiments distinguished other possible mechanisms. If inherited \emph{*ō}
+remains before the retained nasal, it can feed
+[SC046 OEARestoration](#rule-OEARestoration). If it then shortens only
+after [SC048 OESecondaryNasalization](#rule-OESecondaryNasalization),
+the newly short vowel can still front under
+[SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly),
+giving predicted \emph{-en}. Earlier shortening before nasalization,
+or an independently justified earlier unrounding, offers a different
+route to \emph{-an}. Both routes derive *flascan* 'flasks' and
+*tungan* from the full inherited inputs through an experimental
+normal-entry relation admitting the independently reconstructed weak
+endings. A conditional ashes plural gives *ascan* 'ashes'; it is not
+an additional case-secure textual witness. Protecting the secondary
+nasal without either vowel change under the former unrestricted early shortening instead gave predicted
+[flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348:1"}, [tungen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348:2"} and [ascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1348:3"}.
+These are alternative histories to evaluate against the entire
+paradigm, not grammatical conditions on a sound law. They differ before
+another vowel: early shortening of accusative \emph{*tungōnų} feeds
+syncope and gives predicted [tungn]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1352" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1352:1"}, whereas final-only unrounding
+leaves predicted [tungunu]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1353" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1353:1"}. Neither result completes the raising
+and ending history. In particular,
+the inherited dative-plural route must also account for attested
+*tungum*, rather than predicted [tungem]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1356" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1356:1"}. The adopted admission and late-final-n route remove the input-coverage
+and selected-plural obstacles, not these accusative and pre-\emph{m}
+raising problems. They do not purport to regularize the whole paradigm.
+
+### The genitive plural is a separate test
+
+The genitive plural does not have the nominative plural's
+\emph{*-ōniz}. Ringe's inherited feminine *tunge* 'tongue' class has
+the stem \emph{*tungōn-}, whereas inherited masculine *guma* 'man'
+has \emph{*guman-}; both take a nasal trimoric genitive-plural final
+[@Ringe2017, pp. 312--313]. After denasalization, Ringe and Taylor
+give \emph{*tungōnō} beside masculine \emph{*gumanō}.
+They explicitly explain the feminine genitive's stem syllable by
+levelling from the masculine [@RingeTaylor2014, pp. 59, 153--154].
+The contextual *flascena* 'flasks', with parallel *flaxena*, in
+Gregory's *Dialogues* is therefore a useful independent cell, not a
+genitive-singular substitute for the nominative [@Hecht1900, p. 141,
+lines 28--29].
+
+The comparison distinguishes the medial stem vowel from the final
+vowel's quantity. Quantity-preserving diagnostic histories give
+feminine [flascona]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1377" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1377:1"} and [tungona]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1377" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1377:2"}, but masculine-source
+*flascena* 'flasks' and *tungena* 'tongues', alongside masculine
+*gumena* 'men'. These are named-boundary diagnostics: the full
+inherited nasal-trimoric forms are not admitted by the normal input
+relation. More importantly, the apparent masculine-source success
+depends on the diagnostic carrier escaping ordinary syncope's
+immediately following-vowel class. Recognizing that carrier instead
+gives predicted [flascna]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1384" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1384:1"}, *tungna* 'tongues' and
+[gumna]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1385" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1385:1"}, without changing any selected-corpus output.
+The expected medial e cannot therefore be credited to a completed
+regular inherited derivation simply because the first replay fits.
+
+This distinction agrees with the need to examine the ending's history
+in layers. Ringe and Taylor cite early West Saxon *tungna* 'tongues'
+and poetic syncopated forms, then restored \emph{-ana} and its later
+development to \emph{-ena} [@RingeTaylor2014, pp. 153--154].
+Campbell places \emph{-ena} beside older \emph{-ana} in a wider
+medial-vowel process [@Campbell1959, pp. 158--159, §385].
+Supplying restored \emph{-ana} before syncope still loses its vowel;
+supplying it after syncope gives *flascena* 'flasks', *tungena*
+'tongues' and *gumena* 'men' in the downstream experiment.
+That result explicitly presupposes morphological restoration.
+It does not date the later vowel process, justify a new transponent,
+or prove that the nominative's root vowel was levelled. The cell
+supports a class-wide ending comparison while leaving the separate
+root and consonant histories open.
+
+Root-vowel levelling is a further, not identical, issue. Campbell and
+Luick derive singular *flasce* 'flask' from the oblique or plural
+root, as with *asce* 'ash' beside *ascan*
+[@Campbell1959, p. 61, §158; @Luick1914, pp. 152--153, §161].
+Wright and Wright instead motivate a retention formulation before
+an originally back vowel, including \emph{*sk} and \emph{*st}
+[@Wright1908, pp. 37--38, §57]. Their account does not independently
+establish a narrow \emph{*sk}-only condition or date the following-vowel
+clause of [SC051 OESkPalatalization](#rule-OESkPalatalization) before
+final \emph{*ā}-fronting. Versloot motivates comparing restricted
+fronting, but not that particular combination of conditions
+[@Versloot2025, pp. 122--124]. The lexeme discussion therefore compares
+regular alternatives with the explicit levelling account, without
+treating either the existing output or the formation label as proof.
+CAPR declines to adopt retention; the historical possibility remains
+open. The working singular account is root-vowel extension from the
+inflected paradigm, as explained under
+[SC043 EAFBrightening](#rule-EAFBrightening). That decision does not
+settle which ending history produced the plural.
+
+## Alternative cuts and their tree consequences
+
+A more expansive common-stem reconstruction is possible only with different
+premises. In Luick's account, participation of the diphthong nucleus in
+fronting can coexist with a conjectured later Frisian development.
+In Goblirsch's account, a common fronted au diphthong precedes Frisian
+stress shift and contraction. Both require historical intermediates whose
+existence must be argued, not obtained from the name of the subgroup
+[@Luick1914, pp. 130–133; @Goblirsch1991, pp. 17, 20–21].
+
+| Proposed common-stem content | Required premise | Conditional consequence |
+|---|---|---|
+| Inherited-long restructuring, but retained ai and short a | Completed English contraction is later | Compatible conservative cut |
+| Ordinary short fronting | Its secure predecessors can also occur before the split | Excluded if daughter-only English contraction obligatorily precedes it |
+| Shared fronted-au development | Frisian stress shift/contraction follows that development | Compatible in Goblirsch's account, not proof of inheritance |
+| Shared consonantal palatalization | Corresponding consonant classes and necessary predecessors are genuinely identical | Unresolved; apparent similarities do not settle all layers |
+
+Campbell's English chain makes the second row especially consequential:
+if completed contraction is English-only and ordinary fronting must follow
+it, the latter cannot be inherited from the common stem. The corresponding
+English and Frisian frontings are then parallel under those premises.
+Changing a disputed premise can change that conclusion, but cannot remove
+the required ancestor [@Campbell1939, pp. 90–91;
+@Versloot2017, pp. 295–297, 318].
+
+## Palatalization is not a single subgroup character
+
+A palatal articulation can precede phonemic contrast, and the productive
+cutoff of a conditioning process can precede its eventual assibilated
+reflex. Fricative-g merger with j is different again. Geminate and
+postnasal stops, singleton fricatives, k, h and sk must not be treated as
+one dated change simply because later spellings look palatal
+[@Hogg1979, pp. 100–111; @Laker2007, pp. 167–168, 175–184].
+
+The shared-palatalization hypothesis must therefore identify which layer
+is inherited. A daughter-specific predecessor can exclude a completed
+component from the stem without excluding every earlier articulatory
+tendency. Conversely, removing an argument against sharing establishes
+compatibility, not that one common event actually occurred
+[@Laker2007, pp. 175–184].
+The vowel diphthongization following initial palatals is another event;
+Luick explicitly distinguishes the similar Frisian and English outcomes
+[@Luick1914, pp. 162–163].
+
+The English implementation now distinguishes singleton palatal fricatives
+from gg/ng stops and adopts postmutation fricative merger as a working
+account [@RingeTaylor2014, pp. 203–204; @Fulk2018, pp. 130–132].
+Hogg's objection remains explicit [@Hogg1979, pp. 102–111].
+This daughter account does not select a complete ancestral inventory,
+exclude every shared early articulatory tendency, or date stop affrication
+from an eventual written reflex.
+
+## What the runes date
+
+An inscription dates a written object. A sound-change terminus additionally
+requires the reading, etymology, linguistic affiliation and relation of the
+grapheme to phonetic or phonemic structure. The interpretation of the
+Caistor inscription as retaining ai and the interpretation of Frisian
+retention are consequential but conditional
+[@Versloot2017, pp. 295–297, 318].
+Waxenberger likewise distinguishes early allophonic mutation from later
+phonemicization and lacks immediate runic evidence for every short-vowel
+split [@Waxenberger2019, pp. 63–74].
+
+No one calendar date is therefore attached here to every change described
+as Anglo-Frisian. The English discussion that follows starts from the
+working inventory and makes its necessary daughter developments explicit.
+Canonical classification, preferred reconstruction and an unresolved
+component are kept distinct until individual adjudication.
+
+## Major changes and their historical basis
+
+### West Germanic rhotacism (SC003)
+
+The medial change of `*z` to `*r` in environments such as [déuzaz]{.recon .iv lang=pgmc sort=deuzaz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1498" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1498:1"} 'deer',
+[xúrdaz]{.recon .iv lang=pgmc sort=xurdaz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1499" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1499:1"} 'hoard', and
+[líznōjaną]{.recon .iv lang=pgmc sort=liznojana source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1500" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1500:1"} 'learn' is historically a
+post-Proto-West-Germanic development. Ringe and Taylor argue that rhotacism was
+not inherited from Proto-Northwest Germanic and was not uniform within West
+Germanic [@RingeTaylor2014, pp. 52, 98, 102]. Crist separates this change
+explicitly from the deletion of word-final `*z` and argues that rhotacism must
+follow the deletion rules [@Crist2001, pp. 104--106; @Crist2002, pp. 1, 4].
+Bammesberger gives the standard Old English–facing summary: `*z` yielded `*r` in
+intervocalic position but was generally lost in final position
+[@Bammesberger1992, p. 39].
+
+The executable identifier `EAFRhotacism` is retained for stability, not as
+independent evidence of historical stage or scope. The preceding source
+discussion motivates the post-Proto-West-Germanic account; the chapter's
+placement follows the adopted executable sequence.
+
+### Word-final `*z` deletion (SC020) and the three final-`*z` developments
+
+The loss of word-final `*z` is not one process but three historically
+distinct developments, and this chapter contains two of them. The central
+one, SC020, is the Proto-West Germanic loss of `*z` in unstressed syllables,
+seen in forms such as [rástōz]{.recon .iv lang=pgmc sort=rastoz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1520" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1520:1"} 'rest
+(nom.sg.)' and stated for the whole branch by Ringe and Taylor
+[@RingeTaylor2014, pp. 44--45]; Crist's analysis distinguishes it both from
+the earlier NWGmc changes and from the later narrower Ingvaeonic deletion
+rules [@Crist2002, pp. 1, 4]. Earlier still, the consonant-stem root nouns
+had generalized endingless nominatives before Proto-West Germanic (SC096,
+Chapter 2). Later, and only in the north, `*z` was lost in stressed
+monosyllables with compensatory lengthening (SC097, this chapter); the
+southern dialects instead retained and rhotacized it. The standard handbooks
+confirm the West Germanic deletion in general terms: Bammesberger gives a clean
+statement that Germanic `*z` is generally lost in final position
+[@Bammesberger1992, p. 39]; the three-way division refines those summaries rather
+than contradicting them.
+
+The CAPR rule for the unstressed loss is still named `EAFFinalZDeletion`,
+an identifier that predates the restaging of the change to Proto-West
+Germanic; the name is retained as a stable identifier pending a global
+renaming pass, and the historical stage recorded in the staging metadata
+takes priority over the name prefix. SC020 and rhotacism jointly account for
+the fate of the remaining `*z`, but their sections are separated by
+intervening executable stages. Their thematic connection does not determine
+their publication positions.
+
+### Completed English ai contraction (SC004, treated in Chapter 4)
+
+The English outcome of stressed/root \emph{*ai} is \emph{*ā}. Versloot
+distinguishes an early velar-conditioned Frisian contraction from later
+non-velar treatment, with mutation and delabialization intervening
+[@Versloot2017, pp. 302--309, 316]. His wave account is an author's
+interpretation, not CAPR's own genealogy. CAPR now places completed English
+contraction on the daughter branch, while preserving the distinct possibility
+of a narrower conditioned ancestral onset
+[@Campbell1939, pp. 90–91; @Versloot2017, pp. 295–297, 318].
+This local decision does not select every component of the ancestral inventory.
+
+The current [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization)
+models English contraction after
+[SC101 EAFLongAFronting](#rule-EAFLongAFronting). The new ai-derived
+\emph{*ā} escaped the earlier fronting of inherited oral \emph{*ā};
+Campbell states that inference and Ringe and Taylor retain it
+[@Campbell1959, pp. 52--53, §132; @RingeTaylor2014, pp. 169--170].
+Soul provides another implementation boundary at interstress raising, not
+the sole historical argument or proof of inherited contraction.
+
+Fulk offers a materially different reconstruction. He allows fronting of the
+nucleus before contraction and prefers a surviving \emph{*æi}, with
+back-vowel restoration and subsequent English generalization of an unfronted
+paradigmatic alternant yielding \emph{*ā}. Paradigms with consistent
+\emph{*j} conditioning need not participate in that restoration
+[@Fulk1998, pp. 143--145]. This is not Campbell's completed-contraction
+argument in different terminology: it preserves a different intermediate
+and invokes paradigmatic levelling. Ringe and Taylor's warning that
+diphthong nuclei need not behave like the plain short vowel likewise
+qualifies, rather than independently proves, Campbell's ordering
+[@RingeTaylor2014, pp. 170--175]. CAPR retains the conventional regular
+phonological scaffold; adopting Fulk's alternative would require a separate
+assessment of its conditioned alternations and the evidence for levelling.
+
+Fulk's reconstruction demonstrates that several objections to shared
+Anglo-Frisian developments are not decisive under his premises, not that
+those developments have been proved inherited. His final displayed sequence
+is specifically Northumbrian, with qualifications for other English dialects,
+and is not a complete West Saxon chronology [@Fulk1998, p. 153]. He
+explicitly calls his reconstruction biased toward the Anglo-Frisian
+hypothesis, finds no compelling reason for placing palatalization so early
+apart from that interpretation, and states that the hypothesis is not proved
+[@Fulk1998, p. 154]. Those reservations are part of his conclusion,
+not objections supplied only by later critics.
+
+The unstressed development `*ai > *ē` (in final and nonfinal syllables) is a
+separate and earlier Proto-Northwest Germanic change (SC014), discussed in
+Chapter 2; its corpus witnesses are the dative-singular endings of `span`
+([spánnai]{.recon} 'span' > *spanne* 'span') and `meed` ([mízdai]{.recon}
+'meed' > *meorde* 'meed').
+
+### Anglo-Frisian brightening (SC043, treated in Chapter 4)
+
+The fronting of low \emph{*a} to \emph{*æ} outside nasal environments is
+traditionally called Anglo-Frisian brightening. The name does not establish
+one inherited event. It executes later in the cascade than the changes of
+this chapter, so its full section appears in Chapter 4; it is introduced here
+because it anchors the "Anglo-Frisian" label that names this period. Campbell
+gives the classical statement: "By a very early change Prim. Gmc. `a > æ` in
+OE and OFris. when not followed by a nasal consonant"
+[@Campbell1959, p. 52, §131].
+The traditional name also appears in modern comparative treatments; it
+does not independently establish a shared event [@Fulk2018, pp. 72–73].
+
+The change is notable for what follows it: OE Breaking presupposes the fronted
+input; OE a-Restoration partially undoes it in back-vowel environments. The
+three-change sequence is the conventional English working account, but its
+components and conditioning remain individually arguable. Versloot proposes
+restricted early fronting and late e-breaking; final forms can coincide under
+front-and-restore and never-front histories
+[@Versloot2025, pp. 123, 125--128, 131--135].
+
+Campbell notes that English and Frisian may not simply reflect one
+undifferentiated shared prehistoric event, and Ringe and Taylor leave open
+whether the wider spread of fronted outcomes happened mainly on the continent
+or in Britain [@RingeTaylor2014, pp. 60--62]. CAPR's implementation treats the
+stressed English component separately from the retained unstressed and
+final-vowel representations.
+
+The completed ordinary stressed component is now characterized on the
+English daughter under Campbell's conventional working chain
+[@Campbell1939, pp. 90--91; @Campbell1959, pp. 52--53].
+Ringe and Taylor's diphthong-nucleus objection remains explicit
+[@RingeTaylor2014, pp. 170--175]; earlier restricted ancestral tendencies
+are not excluded. English plain-a/au process identity is distinct from
+inherited stem identity, and their current serialization is retained.
+The unstressed and final-vowel contributions are not assigned the same
+date from this argument. This local adoption does not select the complete
+ancestral inventory.
+
+## Cascade vs. historical order in this chapter
+
+The sections follow executable serialization so that derivations are inspectable.
+That order is not an independently demonstrated total historical chronology.
+The broader final-z loss, later northern loss and rhotacism are distinguished
+by their actual environments [@RingeTaylor2014, pp. 44--45;
+@Crist2002, pp. 1, 4].
+
+Earlier-stage proxies remain in this editorial corridor. The cluster change
+represented by [SC022 PNWGmcMnDissimilation](#rule-PNWGmcMnDissimilation)
+and final-n loss represented by
+[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) are classified as
+Common Germanic/Proto-Germanic despite retained name prefixes
+[@Fulk2018, p. 121; @Ringe2017, pp. 101--103].
+The retired unstressed-o raising is not an active member. Book order,
+computational position and historical stage must remain separate.
+
+
+## West Germanic final \emph{*z}-deletion
+
+### Historical discussion
+
+Word-final \emph{*z} in unstressed syllables was lost in Proto-West Germanic. Ringe and Taylor state the change for the whole branch and illustrate it with the nominative plural \emph{*dagōz} > \emph{*dagō} and the consonant-stem nominative \emph{*fadurz} > \emph{*fadur}, noting that the ending is lost after consonants as well as after vowels [@RingeTaylor2014, pp. 44--45, §3.1.1]. Crist's handout formulates the same development and its Ingvaeonic sequels [@Crist2002, p. 2, §§5--6]. The change is pan-West-Germanic, not specifically Ingvaeonic: every West Germanic daughter shows the loss, and the Frienstedt comb inscription \emph{kaba} < \emph{*kambaz} 'comb' (c. 250--300 CE) supplies early epigraphic confirmation [@Fulk2018, p. 25, n. 1].
+
+The conditioning segment is specifically the voiced sibilant \emph{*z}, never \emph{*s}: Ringe and Taylor's near-minimal pair of nominative singular \emph{*dagaz} > \emph{*dag} beside genitive singular \emph{*dagas}, which keeps its sibilant into Old English \emph{dæġes}, shows that the change reads the Verner voicing distinction [@RingeTaylor2014, p. 212, §6.1]. Where the handbooks disagree about whether a given ending had \emph{*-s} or \emph{*-z} — as for the nominative plural \emph{*-ōz} — the disagreement matters directly to whether this rule applies [@RingeTaylor2014, pp. 115--116, §4.2.1].
+
+This is the middle of three historically distinct final-\emph{*z} developments, and Ringe and Taylor explicitly separate it from the later loss in stressed monosyllables, citing Crist's demonstration that they are two changes [@RingeTaylor2014, pp. 44--45, §3.1.1]. Earlier, the consonant-stem (root-noun) nominatives of monosyllables had already generalized endinglessness before Proto-West Germanic ([SC096 RootNounNomZLoss](#rule-RootNounNomZLoss)), so forms like \emph{*bōkz} 'book' never reach this rule with their marker intact. Later, and only in the north, \emph{*z} was lost in stressed monosyllables with compensatory lengthening ([SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss)); the present rule leaves stressed monosyllables untouched. Older accounts that grouped all of these under one loss of final \emph{*z}, such as Campbell's, are superseded by this three-way division [@Campbell1959, p. 166]. Barrack's cascade stands closer to the older grouping: his rules 404a--e treat rhotacism and the losses and retentions of \emph{*z}/R as one West Germanic family [@Barrack1975, pp. 101--102], with the deletion of R after a vowel as rule 404c [@Barrack1975, p. 102], and he states final \emph{*a} syncope separately as West Germanic rule 331.4b [@Barrack1975, p. 78]. His subdivision thus cuts the material differently from the three-way division adopted here; since his rule numbers are Campbell paragraph anchors and his orderings formal rather than chronological [@Barrack1975, pp. 21, 34], the difference is one of analysis, not of additional evidence against the Ringe--Taylor--Crist sequence.
+
+At the boundary with Chapter 2's Northwest Germanic sequence, the derivation of *ræste* 'rest' shows that final \emph{*ō}-raising ([SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising)) must precede this rule: raising applies to \emph{*-ō} but not to \emph{*-ōz}, whose final vowel is still sheltered by the sibilant when raising runs [@RingeTaylor2014, pp. 15--16, 24]. On the later side, Ringe and Taylor order the loss of \emph{*z} before the loss of word-final bare \emph{*-a}, since \emph{*dagaz} first becomes \emph{*daga} and only then \emph{*dag} [@RingeTaylor2014, pp. 45--46, §3.1.2].
+
+### SC020. West Germanic final \emph{*z}-deletion (`EAFFinalZDeletion`) {#rule-EAFFinalZDeletion}
+
+```foma
+define EAFFinalZDeletion Ctx([
+    [{*z} -> 0 ||
+    .#. ?* EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
+    .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+]);
+```
+
+The rule deletes word-final \emph{*z} in unstressed syllables, stated through two environments. The first clause covers polysyllables, where the final syllable of these corpus forms is unstressed: this is the ordinary case, with 110 corpus derivations, such as PGmc [bárdaz]{.recon} 'beard' on its way to OE *beard* 'beard' and [rástōz]{.recon} 'rest' on its way to *ræste* 'rest'. The second clause covers post-consonantal \emph{*z} in monosyllables. By the time this rule runs, [SC096 RootNounNomZLoss](#rule-RootNounNomZLoss) has already removed the genuine root-noun nominative endings, so the only form reaching the second clause is [fríjōndz]{.recon} 'friend', contracted to monosyllabic \emph{*fríundz} by [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction); its ending, like that of \emph{*fadurz}, stood in an unstressed syllable when the Proto-West Germanic change applied and so belongs here rather than to the root-noun development [@RingeTaylor2014, pp. 44--45, §3.1.1]. Stressed monosyllables ending in vowel plus \emph{*z} meet neither clause and are left for [SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss).
+
+The polysyllabic environment counts trimoric vowels as nuclei as well as bimoric vowels. Ringe and Taylor's contrast between the trimoric nominative plural ending in \emph{*gebō̄z} and the bimoric genitive singular ending in \emph{*gebōz} requires loss of \emph{*z} in both, without merging their quantities: the former leads to OE *ġiefa* 'gifts', the latter to *ġiefe* 'of a gift' [@RingeTaylor2014, p. 59]. The extra trimoric symbol in the first environment represents this quantity distinction; it does not extend the rule to stressed monosyllables.
+
+The chronology of word-final \emph{*z}-loss is unusually well delimited: *ræste* 'rest' supplies its early boundary, while later weak syllables supply its late boundary.
+
+Before [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), PGmc [rástōz]{.recon} 'rest' yields [*rast*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680:1"} rather than expected OE *ræste* 'rest'. After [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering), PGmc [bébruz]{.recon} 'beaver' yields [*befro*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680:2"} rather than expected *befer* 'beaver', PGmc [kwéðuz]{.recon} 'cud' yields [*cwedo*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680:3"} rather than expected *cwedu* 'cud', and PGmc [félθuz]{.recon} 'field' yields [*feldo*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680:4"} rather than expected *feld* 'field', alongside eight other newly failing rows. Final \emph{z}-loss therefore follows [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising) and precedes [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering).
+
+The [rástōz]{.recon} 'rest' derivation fixes the local relation to [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising). The distant boundary at [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering) shows only that word-final \emph{*z}-loss precedes the later weak-syllable sequence; its placement within that wider interval follows the handbook chronology after final \emph{*ō}-raising.
+
+## Final bare-\emph{a} loss
+
+### Historical discussion
+
+The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes the early loss of vowels which had already been absolutely final in Indo-European from the later loss of protected \emph{*a}; the latter includes the endings represented by nominative \emph{*stainaz} and accusative \emph{*stainam}. His subsequent reference to final loss introduces a separate discussion of prehistoric English medial syncope, not a new Old English date for the final loss [@Campbell1959, pp. 137--138, §331, especially §331.4 and n. 4; p. 143, §341].
+
+Ringe and Taylor reconstruct West Germanic loss of unstressed short oral \emph{*a} and nasal \emph{*ą}, word-finally or before final \emph{*z}. Fulk likewise distinguishes this loss from subsequent reductions and states that it was independent of the weight of the preceding syllable [@RingeTaylor2014, pp. 44--47, §3.1.2; @Fulk2018, p. 91, §5.6]. The conditioning is phonological and prosodic, not membership in a declension. Retention before final \emph{*s}, contrasted with loss in \emph{*-az}, is particularly important: a rule deleting a vowel before any final consonant would be too broad.
+
+Loss of \emph{*z} before apocope is the economical West Germanic analysis, not a logical consequence of an endingless descendant. Old Norse demonstrates the possibility of the opposite order. The West Germanic survival of vowels before \emph{*s} and \emph{*r} favors the \emph{*z}-first account, while the possible Matronae-name counterexamples have uncertain linguistic affiliation and different syllabic positions [@RingeTaylor2014, p. 46]. The Frienstedt comb inscription \emph{kaba} 'comb', interpreted as \emph{kamba} and dated approximately 250--300 CE, provides a more concrete local witness: on that interpretation, \emph{*z} has gone while \emph{*a} remains. Fulk expressly cautions against extending that date to completed \emph{*z}-loss throughout West Germanic [@Fulk2018, p. 25, n. 1]. Neither observation supplies an exact universal date for apocope; the runic and Latinized evidence remains qualified [@RingeTaylor2014, p. 45, n. 4].
+
+Loss of exposed unstressed short oral \emph{*a} could strand a glide, as in masculine nominative singulars of light ja-stems after final \emph{*z} loss. Both historical models place short oral loss before West Germanic j-gemination ([SC010 PWGmcJGemination](#rule-PWGmcJGemination)); they differ on short nasal loss. This historical distinction cannot be read off the compatibility cascade: its bare-vowel deletion fragment follows gemination and treats only the oral vowel [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
+
+### SC041. Loss of final bare \emph{*a} (`PWGmcFinalBareALoss`) {#rule-PWGmcFinalBareALoss}
+
+```foma
+define PWGmcFinalBareALoss Ctx([
+    {*a} -> 0 || _ .#.
+]);
+```
+
+This is a narrower proxy than the historical change. It deletes an unaccented, short, oral final \emph{*a}; it does not delete nasal \emph{*ą}, long \emph{*ā}, stressed \emph{*á}, or a vowel still protected by a consonant. Nasal endings have a separate executable treatment, including [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope); that division of labor does not establish an Old English date for their historical loss.
+
+The compatibility census contains seventy applications, all with selected inputs ending in \emph{*-az}. That agreement is a consequence of the inputs and preceding sound changes, not a grammatical condition on the rule. The inherited oblique used for *fyrhte* 'fright' is among them, so they are not simply seventy nominatives of one declension. The selected \emph{*stáinaz} gives *stān* 'stone'; an accusative discussed in the comparative literature is not silently substituted for this selected nominative. Nasal-final *horn* 'horn', the infinitive *bacan* 'bake', and consonant-protected *bannes* 'ban' do not undergo this particular operation.
+
+[SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion) exposes the final vowel in \emph{*bárdaz} and \emph{*kámbaz}, giving the immediately pre-loss forms \emph{*bárda} and \emph{*kámba}. The live rule removes their final vowel and eventually gives *beard* 'beard' and *camb* 'comb'. Moving it before the exposing loss instead gives [bearda]{.pred example-input="*bárdaz" example-stage=PGmc example-expected=beard source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1708" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1708:1"} and [camba]{.pred example-input="*kámbaz" example-stage=PGmc example-expected=camb source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1708" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1708:2"}. This is feeding across a broad computational interval, not evidence that the two historical changes were adjacent.
+
+The relationship to [SC046 OEARestoration](#rule-OEARestoration) is different. In the live order, apocope removes a potential back-vowel trigger before restoration can use it: loss therefore bleeds restoration. For *cræft* 'craft' and *dæġ* 'day', delaying loss leaves a trigger present and gives [craft]{.pred example-expected=cræft source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1710" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1710:1"} and [dag]{.pred example-expected=dæġ source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1710" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1710:2"}. This does not mean that restoration requires an environment created by apocope; it is the environment destroyed by apocope that matters. The source account of restoration independently requires a surviving back vowel after the relevant consonantal material [@RingeTaylor2014, pp. 189--190, §6.3.1].
+
+The selected fright derivation imposes another, explicitly computational requirement: loss exposes final \emph{*n} for [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss). That visibility dependency is not independent proof of adjacent historical dates. The later position in the compatibility reference is an implementation accommodation retained for replay. In A and B2 the operation runs before gemination, as described above. The compatibility census does not certify the earlier history of nasal endings, stranded glides, or every selected paradigm cell.
+
+## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered}
+
+The main account follows Model A: after oral apocope, it places nasal
+apocope and its glide vocalization before gemination. B2 keeps the nasal
+vowel through gemination. A is the editorial organizing framework because
+its single relative ordering for oral and nasal loss makes the common
+account and the resulting paradigm-level obligations explicit. This is
+not proof that the two vowels fell together. B2 remains an active
+alternative: inherited direct neuter geminates are a stronger argument
+for it than any aggregate improvement in the selected catalogue.
+Neither order disposes of the evidence for analogy. The appendix and
+companion derivations give the exact alternate sequence and show which
+forms diagnose it.
+
+CAPR implements two selectable historical reconstructions. Model A follows
+Ringe and Taylor's early loss of both short low vowels. Model B2 follows
+Dahl, Hogg and Fulk's split chronology and retains palatal conditioning
+on an already geminated labial. The original split-loss implementation
+with immediate labial glide vocalization is an archived computational
+control, not a third historical model.
+
+West Germanic gemination doubled a single consonant other than \emph{*r} between a short vowel and nonsyllabic \emph{*j}. In light ja-stems its application therefore depended on the fate of the vowel following the glide. The masculine nominative singular \emph{*-jaz} exposed oral \emph{*a} when final \emph{*z} fell; the masculine accusative and the neuter nominative and accusative singular had \emph{*-ją}, with short nasal \emph{*a}. A vowel in an ending such as dative \emph{*-jai} could protect the glide. When loss of a final vowel left \emph{*j} after a consonant, the glide could become syllabic; the resulting \emph{*i} no longer conditioned gemination. Later loss of high vowels after heavy syllables makes the distinction between a singleton with a final vowel and an endingless geminate particularly informative [@Fulk2018, pp. 126–130, §§6.15–6.16; @Campbell1959, pp. 229–232, §§576–582; @RingeTaylor2014, pp. 44–47; @HoggFulk2011, pp. 19–24, §§2.20–2.29].
+
+In the early-loss reconstruction adopted by Ringe and Taylor, both short low vowels fell before gemination. The direct singular of \emph{*natją} accordingly passed through \emph{*natj} and \emph{*nati} to reconstructed \emph{*nete}. The surviving vowel of the dative allowed gemination and gives *nette* ‘with a net’, attested in the Paris Psalter at 89.10. The same contrast is expected between the reconstructed direct \emph{*bede} and attested oblique *bedde* ‘in or from a bed’; the Paris Psalter at 40.3 has both accusative *bedd* and oblique *bedde*. On this account the attested direct forms *nett* ‘net’ and *bedd* ‘bed’ continue remodelled stems, not the regular outcomes of their inherited endings. The model has the merit of using one relative ordering for both endings. That economy is purchased at the cost of a substantive claim about the prehistory of the English paradigms [@RingeTaylor2014, pp. 44–47, 173–174; @Campbell1959, pp. 229–230, §576; @BosworthToller1898, s.vv. *nett*, *bedd*].
+
+In the reconstruction argued by Dahl and adopted by Hogg and Fulk, oral apocope preceded gemination but nasal apocope followed it. The masculine nominative \emph{*sagjaz} thus gives \emph{*sagi}, as in the early-loss reconstruction; the accusative \emph{*sagją}, however, passes through \emph{*saggją} and \emph{*saggi}. An inherited geminate accusative provides a model for remodelling the nominative of *seċġ* ‘retainer’. Hogg’s \emph{*hyle}, an earlier nominative of *hyll* ‘hill’, and Dahl’s \emph{*hyss}, an earlier accusative of *hyse* ‘young man’, are reconstructed, not observed stages. In the neuter, both direct cases of the singular retain the nasal vowel through gemination. The resulting \emph{*natti} loses final \emph{*i} after a heavy syllable, giving *nett* regularly; the analysis extends to *bedd*, *wedd* ‘pledge’ and the doubled stem of *cynn* ‘kin’, whose final nasal is subject to subsequent simplification. The split account does not require transfer from the neuter oblique stem. It does require that the short nasal vowel survive the oral vowel; Dahl leaves the geographical relation between this later loss and gemination open rather than inferring a uniform West Germanic schedule [@Dahl1938, pp. 81–86, especially p. 85; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23].
+
+The oral-ending control *ende* ‘end’ has a heavy stem; the vocalization of \emph{*-ij} yields long \emph{*ī} before subsequent shortening and lowering. Its behaviour must not be equated with that of short \emph{*i*} in a light neuter. It is compatible with both reconstructions. Boutkan instead places gemination before both low-vowel losses. This allows doubled northern masculine nominatives without transfer; for the south he proposes that an exposed final geminate yielded a singleton and a high vowel, with the double subsequently restored in some paradigms. Gemination-first alone does not yield the southern forms: the late development, or a separate transfer involving the high-vowel endings of heavy stems, must be supported independently. Continental and Frisian evidence permits differences in the timing of final-consonant loss and vowel reduction: the retention of a vowel after the disappearance of final \emph{*z}, and the regional interpretation of Frisian runic spellings, cannot by themselves establish English nasal apocope relative to gemination [@HoggFulk2011, pp. 19–22, §§2.20–2.24; @Boutkan1995, pp. 209–213, 435–436; @Versloot2019, pp. 78–92, especially pp. 79, 86–87].
+
+The strongest Continental challenge to a uniform split order is the singleton-plus-vowel evidence for ‘bed’. The gloss in Munich, Bayerische Staatsbibliothek, Clm 18550a, fol. 154v, line 22, reads *p&i* with an *et* ligature, edited *peti*; it glosses accusative Latin *stratum*. The gloss hand is dated to the second quarter of the ninth century. Frankish *bedi* glosses accusative Latin *culcitram* in the apparatus to Paul the Deacon, *Historia Langobardorum* V.2. The two witnesses increase confidence in the form, but they do not constitute evidence from two independent paradigms. Latin case identifies the glossing context, not necessarily a vernacular inflection separately marked in the manuscript. Doubled *betti/bette* in the Tatian tradition establishes the competing stem shape. The geographical reach, inheritance rather than remodelling of the singleton, and the independence of any further example determine the weight of this evidence. The reported *weti* cannot presently carry comparable weight without a located and checked singleton witness [@SteinmeyerSievers1882, p. 221, line 60; @Paulus1878, p. 144, line 4, apparatus p; @Kroonen2013, p. 564; @Boutkan1995, p. 201; @HoggFulk2011, pp. 19–21].
+
+The Old English evidence establishes more about the possibility of restructuring than about its direction. The Vespasian Psalter has accusative plural *mettas* ‘foods’ and prepositional singular *from mete* ‘from food’ on the same line, Hymn 6.37 (Habakkuk 3:17). Independently an inherited i-stem, *mete* does not supply the missing light neuter ja-stem direct witness. In the relevant eligible light i-stem group, Adamczyk finds gemination in 86 per cent of plural forms and 4 per cent of singular forms. The contrast shows that restructuring was productive and that a doubled plural could coexist with a predominantly singleton singular; the figures cannot be applied to a different declension. The *Maldon* tradition supplies nominative *hyse* ‘young man’, genitive *hysses* and plurals *hyssas* and *hysas*, but its manuscript is lost and the inherited classification is uncertain. The Corpus Glossary’s *dili* ‘dill’, fol. 8v, left column, preserves the two letters the early-loss theory would lead one to look for; neither its inherited English class nor the case of the gloss is independently secured by that spelling [@Sweet1885, pp. 247, 282, 409; @Adamczyk2018, p. 150; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, §3.41; @Lindsay1921, A571].
+
+An early-loss treatment of the neuters can appeal to the extension of an existing stem to both direct cases, rather than to separate replacements of each case in each word. In some paradigms a doubled direct plural may already have provided the appropriate bare form; otherwise transfer must posit a productive doubled stem and account for the loss or absence of the direct vowel. Obliques such as *nette*, *beddes*, *weddes* and *cynnes* establish a source of stem material. They do not date its transfer or demonstrate that it extended into the direct singular. In the split treatment of masculine ja-stems, nominative–accusative syncretism supplies a more specific motivation: the replacement can copy the entire endingless accusative. That motivation does not independently establish that the transfer ran from accusative to nominative. Neither account should treat all analogical replacements as interchangeable or infer direction merely from the resulting uniform paradigm [@Dahl1938, pp. 81–86; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23; @Adamczyk2018, pp. 148–151].
+
+The regular reflex of a reconstructed cell need not be the surviving citation form, and even a correct citation form may belong to a different formation. The masculine *hege* ‘hedge’ belongs with the masculine \emph{*hagja-} type (compare ON *heggr* ‘bird cherry’); charter datives such as *of þām hege* establish its gender. The feminine *heċġ* ‘hedge’ belongs rather with \emph{*hagjō-}, compare OHG *heckia, heggia* and the accusative *in þā hegce*. The longer feminine ending protects the glide in both orders. The masculine oral nominative gives *hege* regularly in both: pairing that input with the feminine headword does not make its output a failure of nasal apocope [@Orel2003, p. 150; @Kroonen2013, p. 198; @BosworthToller1898, s.vv. *hege*, *hecg*, and Supplement, p. 528].
+
+For feminine *ræst* ‘rest’, *sēo ræst* and *tō ræste* occur in the same *Boethius* passage (ch. 25, Fox 88.29–32). The latter is dative, not evidence of a genitive. The distinct inherited dative \emph{*-ōi} is reconstructed to yield West Germanic \emph{*-ē}; it never requires loss of final \emph{*z*}. The accusative in *þā ēcean ræste* (*Blickling Homilies* 101.26) is independently attested and has a long nasal ending. The active models place raising of unprotected final long \emph{*ō} before final \emph{*z}-loss: reversing that order in the archived experiments wrongly exposed bimoric \emph{*-ōz} to raising. Fulk's trimoric \emph{*-ôz} is an alternative reconstruction and is tested separately. Neither quantity depends on the relative order of short nasal loss and gemination [@Kroonen2013, p. 405; @Ringe2017, p. 225; @RingeTaylor2014, pp. 61, 299–300; @Fulk2018, pp. 155–156; @BosworthToller1898, s.v. *ræst*].
+
+The inherited dative and instrumental plurals in \emph{*-ōmaz} and
+\emph{*-ōmiz} converge in the cascade. Both lose their last vowel
+and leave \emph{*-ōm}; the executable shortening and fronting give
+\emph{*-em}, not the usual Old English dative plural *-um*. This
+probe leaves open the respective contributions of phonology and
+paradigm restructuring to the plural ending. It does not weaken
+the independent contrast between the bimoric genitive and the dative
+singular [@Ringe2017, p. 312; @RingeTaylor2014, pp. 57–58, 115].
+
+The two labial stems each require a direct and a protected account. For *hīeġ* ‘hay’, A gives \emph{*hawj → hawi → hæwi}; its later umlaut and labial loss leave short /e/ plus syllabic /i/. Reading *heig* or *heg* as a variant of the resulting \emph{*hei} would require independent evidence for that pronunciation. The familiar long West Saxon nucleus plus /j/ comes from B2's geminated direct stem without transfer; protected stems reach the same nucleus in both orders. The English oblique *mid hig* (*Colloquy* 20.1) has no overt ending. Neither predicted \emph{*hīeġes} nor a case-secure protected plural has been verified. In Old High German Ringe and Taylor specifically identify *hewi* as inherited in the direct singular and *houwi* as levelled from the obliques. This supports the possibility of English transfer under A without identifying its donor or establishing its direction from English attestations alone [@Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 173, 246; @HoggGrammar2011, §§2.76, 3.18].
+
+For *hīew* ‘appearance’, the early account produces hiatus after \emph{*w}-loss; fusion of short stressed and unstressed \emph{*i} gives the modelled \emph{*hī}, not *hīew*. B2 retains the conditioning of the doubled labial and gives *hīew* directly. In A the proposed donor is independently attested: *hwites hiewes* in the Cotton text of the *Pastoral Care*, against Hatton *hwites hiwes*, at Sweet 86–87. The witness establishes availability of the *hiew-* stem, not transfer or its date. The i-vocalism used in both models follows Ringe and Taylor’s discussion; earlier e-vocalism and a different derivational history are proposed elsewhere [@Sweet1871, pp. 86–87, 133; @Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 250, 257–261; @Orel2003, pp. 171–172; @Kroonen2013, p. 224].
+
+*Searu* ‘device’ gives a less equivocal example of transfer. Loss of the direct ending made \emph{*w} syllabic, so that the direct stem lacked the consonantal \emph{*rw} before which the oblique broke. Attested *searwes* supplies the vowel of *searu*, without supplying its ending. Ringe and Taylor contrast *glīġ* ‘glee’ and *glīowes* ‘of glee’, but the independently located forms include genitive *gliwes* (*Maxims I* 172), dative *glige/gligge* (*Pastoral Care* 183.25), and nominative *gleo* (*Beowulf* 2105). These show competing stem shapes, not a securely paired and subsequently levelled paradigm. The two comparisons establish different amounts of evidence for stem transfer; neither is an instance of nonlabial gemination [@Campbell1959, pp. 230–232, §§579–582; @HoggGrammar1992, §5.32(4); @HoggFulk2011, pp. 22–26; @RingeTaylor2014, p. 53; @Sweet1871, p. 183].
+
+Two shared lexical selections follow from this evidence, not from the scores. The feminine nominative \emph{*xágjō} derives the existing normalized *heġġ* ‘hedge’ directly in both orders. The attested masculine genitive *heges* ‘of a hedge’ and dative *hege* ‘to a hedge’ still require a separate account; extension of the masculine singleton nominative is possible, not demonstrated. The accusative \emph{*rástǭ} gives *ræste* ‘rest’ directly in both orders and matches the case in the *Blickling Homilies*. This does not decide whether the fronted stem of nominative *ræst* ‘rest’ spread from the oblique. Nor does oral loss require final \emph{*z} to precede the earlier raising of final long \emph{*ō*}: the two dependencies must be distinguished [@Ringe2017, pp. 225, 312; @RingeTaylor2014, §§2.1.1, 3.1.1–2].
+
+Both model catalogues select dative *nette* ‘to a net’ and *bedde* ‘to a bed’, genitive *hīewes* ‘of hue’ (Cotton *hiewes*) and *cynnes* ‘of stock’, feminine nominative *heġġ* ‘hedge’, and accusative *ræste* ‘rest’. The inherited direct forms remain separate diagnostics; hay alone retains the direct comparison among these light neuter ja-stems without a verified protected selection. Both models preserve palatal conditioning wherever they independently create a doubled labial. Ringe and Taylor explicitly leave open the phonemic analysis of the still-palatalizing semivowel in ‘hue’; preserving a symbol during computation is not evidence that an independent \emph{*j} segment survived. Campbell and Hogg distinguish the outcomes with a surviving palatal after low-vowel sequences and a surviving labial after high-vowel sequences. Fulk disputes the consonantal-\emph{*w} starting point in cases such as ‘strew’; the attested Anglian palatal does not independently resolve its early structure or date English nasal loss [@Campbell1959, p. 46, §120.2; @HoggGrammar1992, §§3.18–3.19; @RingeTaylor2014, pp. 246–250; @Fulk2018, pp. 71–72, §4.10].
+
+The Continental ‘bed’ forms favour early nasal loss where their singleton is inherited. They are consistent with common early loss, but cannot distinguish it from a Continental innovation; a secondary origin for the singleton would remove their force as evidence for early loss. The English neuter direct forms are more economically derived under split loss if they are inherited. The masculine geminate accusative is a prediction of that chronology, not independent evidence for it. The sources establish neither a securely inherited singleton-plus-vowel direct English neuter nor the proposed direction of neuter stem replacement. A geographical distinction remains possible but cannot simply be inferred from the mismatch between the Continental and English records. CAPR therefore keeps both accounts explicit: neither the compatibility cascade nor the scores on the shared selections settle the historical question.
+
+## Final short nasal low-vowel apocope
+
+### Early low-vowel loss and its nasal fragment
+
+The nasal deletion represented here belongs with
+[SC041 PWGmcFinalBareALoss](#rule-PWGmcFinalBareALoss), not with a
+separately established heavy-syllable Old English apocope. Ringe and
+Taylor treat oral and nasal short-final low-vowel loss together as a
+West Germanic development. Their comparative evidence includes *horn*
+'horn' and the vocalization of glides stranded by vowel loss. Fulk
+explicitly distinguishes this weight-independent loss from later,
+quantitatively conditioned high-vowel loss
+[@RingeTaylor2014, pp. 44--47, §§3.1.2--3.1.3;
+@Fulk2018, pp. 79--81, 91--92, §§5.2, 5.6].
+
+Campbell's discussion of protected endings and Hogg's account of earlier
+final-consonant and vowel losses provide the surrounding history
+[@Campbell1959, pp. 137--140, §331;
+@HoggGrammar2011, pp. 62--64, §§3.27--3.32].
+Campbell's separate discussion of nasal loss before fricatives does not
+date this apocope or secondary vowel nasalization
+[@Campbell1959, p. 166, §403].
+The later back-mutation discussion concerns a different interaction
+[@Campbell1959, pp. 85--86, §§205--206;
+@RingeTaylor2014, pp. 319--327, §6.9.4].
+
+### \CAPRRuleHeading{SC047. Final short nasal low-vowel apocope}{OEHeavySyllableNasalApocope} {#rule-OEHeavySyllableNasalApocope}
+
+```foma
+define OEHeavySyllableNasalApocope Ctx([
+    {*ą} -> 0 || OEAnyConsonant _ .#.
+]);
+```
+
+The retained identifier contains an obsolete heavy-syllable description.
+The operation has no weight restriction: both the light stem of *þæc*
+'roof' and the heavy stem of *horn* undergo loss. Its consonant class
+also includes the glides. That does not reconstruct their entire history:
+Ringe and Taylor derive \emph{*sarwą > *saru} and
+\emph{*rīkiją > *rīkī}, continued by *searu* 'device' and *rīce*
+'kingdom'. Their *mettas* 'foods' beside *mete* 'food' and OHG
+*beti* 'bed' support low-vowel loss and glide vocalization before
+j-gemination; the familiar geminate citation forms often reflect
+extension from other paradigm cells
+[@RingeTaylor2014, pp. 46--47].
+
+The long final vowel in \emph{*rīkī} matters: the source derives it
+from \emph{ij}, not from a single stranded \emph{j}. Staged
+nuclearization recovers this form and subsequently *rīċe*, while a
+surviving medial j still conditions gemination. It does not complete
+every derivation. Early \emph{*sarwą > *saru} loses the consonantal
+environment for breaking; the present restoration then gives
+\emph{*saru}, not *searu*. An oral-ending parallel likewise recovers
+\emph{*gelu} but not the complete history of *ġeolu* 'yellow'.
+The isolated direct branches are incomplete, but the history of *searu*
+is not unexplained: *searwes* 'of a device' preserves the environment for breaking,
+and Campbell, Hogg, and Hogg and Fulk explicitly extend its diphthong
+into the direct cases. This is positive evidence for analogy, not a
+repair inferred merely from a failed output. Ball and Stiles likewise
+derive the broken root of *ġeolu* from w-bearing forms; the direct
+\emph{*gelu} branch instead has a different regular continuation.
+The model has no paradigm-transfer operation
+[@Campbell1959, pp. 230--232, §§579--582;
+@HoggGrammar2011, p. 92, §5.32(4);
+@HoggFulk2011, pp. 22--26, §§2.27--2.33;
+@BallStiles1983, pp. 15--18, §4].
+
+The chronology itself has a published alternative. Hogg and Fulk
+prefer oral nominative loss before gemination but nasal accusative
+loss afterwards; their alternative, following Campbell and Dal,
+loses both early and extends geminates from other cells. Boutkan also
+prefers gemination before low apocope. These accounts must be compared
+as histories of paradigms, not chosen by the fit of citation forms
+[@HoggFulk2011, pp. 20--21, §2.23;
+@Boutkan1995, pp. 209--213, 435--436].
+
+The shared fragment deletes short final nasal \emph{*ą} after
+a consonant without testing syllable weight. Both models put oral loss
+before gemination; A applies nasal loss there too, whereas B2 retains
+the nasal ending through gemination. In archived displacement
+experiments, moving the nasal fragment alone
+removes triggers visible to u-lowering and exposes final consonants
+at a different point. These dependencies constrain implementation
+rather than date the historical changes. The secondary final
+n of *dōn* 'do' must likewise be exposed only after
+[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) has ceased to operate.
+
+Prior lowering is independently compatible with early loss:
+Ringe and Taylor contrast the lowering environments of a-stems and
+root nouns, and explicitly accommodate lowering before low-vowel
+apocope. Fulk's lowering discussion is §4.3; his preceding §4.2
+concerns closed-syllable shortening, not this ordering
+[@RingeTaylor2014, pp. 27--29, 44--47, §§2.3.1(i), 3.1.2--3.1.3;
+@Fulk2018, pp. 55--57, §§4.2--4.3, especially p. 57 n. 1].
+Moving [SC017 PNWGmcULowering](#rule-PNWGmcULowering) before the
+experimental early loss preserves all forty lowering applications and
+recovers the twelve changed root-vowel outputs. Three other endpoint
+differences remain: *dēor* 'deer' loses z instead of rhotacizing it,
+*dor* 'door' acquires length when final r is exposed too soon, and
+straw loses its endingless-diphthong input. Loss after ordinary final-z
+deletion still gives predicted \emph{*dōr}; that is a separate
+lengthening dependency, not a failure to restore lowering.
+Moving unchanged [SC112 PNWGmcMonosyllabicFinalRLengthening](#rule-PNWGmcMonosyllabicFinalRLengthening)
+before the experimental loss restores short *dor*, preserving exactly
+the two original lengthening applications. This is an executable
+prerequisite of that candidate, not an independent historical date.
+A thirteenth lost lowering, in *ġeoc* 'yoke', is hidden at the endpoint
+by the later palatal-glide treatment. Endpoint agreement alone therefore
+does not establish an unchanged derivation.
+
+The old lower-bound test depended on the superseded straw proxy:
+moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
+gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
+The adopted regular endingless branch now reaches reconstructed
+\emph{*strēa} through
+[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw), before this apocope.
+The attested target retains analogically restored \emph{w} and explicitly
+mismatches the regular output. That older failure does not independently
+place nasal apocope after a universal singleton long-diphthong law
+[@Campbell1959, pp. 46--47, 232--233;
+@RingeTaylor2014, pp. 172--173, 387].
+
+For the retained final-n implementation,
+[SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) must see
+the n exposed by loss. Inverting the two operations gives predicted
+\emph{*bacen} for *bacan* 'bake' and \emph{*binden} for *bindan* 'bind'.
+This demonstrates a feeding relation between the two representations;
+the same reversal recorded from both directions is not two independent
+historical dates.
+
+The direct-case *r* of *dēor* 'deer' is likewise not independently established
+by the late executable derivation. Under the early-loss account it
+comes from inflected cells with internal z. The supplied dictionary
+dative resolves to Northumbrian *deare* 'animal' (dative singular), not
+a diplomatic West Saxon *dēore* 'animal' token; West Saxon *deora*
+'animals', the genitive plural in
+Ohthere's account, provides a secure independent oblique. Its
+reconstruction \emph{*deuzôⁿ} regularly retains internal z, whereas
+the direct cell exposes it to northern final-z loss. The genitive
+plural is now the shared scored selection: CAPR represents
+\emph{*déuzôⁿ} as \emph{*déuzô}, derives *dēora* 'of deer', and retains *dēor*
+as the headword. The direct singular remains an unscored diagnostic
+[@KembleHardwick1858, p. 19, capitulum LXXIX;
+@Bosworth1859, p. 20, lines 25--27;
+@RingeTaylor2014, pp. 86--87, 174; @Fulk2018, pp. 148--149, §7.8].
+
+In the compatibility reference, the original apocope position is
+retained. The archived relocation beside oral loss was
+endpoint-equivalent; the early package improved the stranded-glide
+intermediates but changed direct hay, net and hue. In the active
+comparison, A loses the nasal ending before gemination and B2
+retains it through gemination. Both select the same protected
+cells for net, hue, bed and kin. Hay retains the direct comparison:
+B2 gives *hīeġ* 'hay', while A yields short /e/ plus unstressed /i/, not a
+spelling of the long nucleus plus /j/. The
+same-site endingless-aw companion to
+[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) separately restores
+regular reconstructed \emph{*strēa}; it does not derive attested
+*strēaw* 'straw'. That companion experiment does not establish a
+relative historical date for apocope.
 
 ## West Germanic j-gemination
 
@@ -824,7 +2062,7 @@ define PWGmcJGemination Ctx([
 ]);
 ```
 
-OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:735" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:735:1"}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
+OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1973" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1973:1"}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
 
 The chronology is phonologically transparent: the consonant must geminate before \emph{*j} ceases to be consonantal. The witness establishes no earlier boundary.
 
@@ -851,7 +2089,7 @@ define PWGmcSyllabicJ Ctx([
 ]);
 ```
 
-The compatibility cascade uses this fused ending-loss and vocalization fragment after [SC010 PWGmcJGemination](#rule-PWGmcJGemination). Moving it before gemination yields [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:762" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:762:1"} from PGmc [nátją]{.recon} ‘net’; a later displacement changes no endpoint in the compatibility test. Both active orders still compose the fragment, but it does not change any selected form or registered paradigm probe. Those derivations instead use separate apocope and vocalization stages: A gives direct [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:762" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:762:2"}, B2 direct *nett*. The compatibility displacement is not independent evidence for dating either separate change.
+The compatibility cascade uses this fused ending-loss and vocalization fragment after [SC010 PWGmcJGemination](#rule-PWGmcJGemination). Moving it before gemination yields [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2000" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2000:1"} from PGmc [nátją]{.recon} ‘net’; a later displacement changes no endpoint in the compatibility test. Both active orders still compose the fragment, but it does not change any selected form or registered paradigm probe. Those derivations instead use separate apocope and vocalization stages: A gives direct [*nete*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2000" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2000:2"}, B2 direct *nett*. The compatibility displacement is not independent evidence for dating either separate change.
 
 Comparative evidence establishes postconsonantal \emph{*j} to syllabic \emph{*i} after final unstressed \emph{*a} or \emph{*ą} loss, with *here* 'army' and *rice* 'kingdom' as outcomes. Both historical models allow oral loss to strand a glide before gemination; only A does so with the short nasal ending. A protected vowel, as in the shared dative of 'net', instead keeps the glide consonantal through gemination in both models.
 
@@ -1037,7 +2275,16 @@ The fragment below combines final-vowel loss and ensuing vocalization.
 Its narrow matcher does not make general final-vowel loss
 \emph{w}-conditioned.
 
-### SC111. Endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
+### SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW}
+
+```foma
+define FW PWGmcEndinglessAw .o. [
+    {*a} {*w} -> {*au} || _ .#.,
+    {*á} {*w} -> {*áu} || _ .#.
+];
+```
+
+### SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
 
 ```foma
 define PWGmcEndinglessAw [
@@ -1054,17 +2301,15 @@ The early holding site is compatible with the source's West Germanic
 history, not evidence for strict relative order against unrelated
 dental hardening [@RingeTaylor2014, pp. 172--173].
 
-An early-loss experiment can delete the ending first and then apply
-a separately tested final \emph{aw > au} companion at this same
-position. It restores reconstructed \emph{*strēa}, with no change to
+Both active models compose this fragment in `FW`, followed by
+final \emph{aw > au} for forms whose ending has already been lost.
+That sequence preserves reconstructed \emph{*strēa}, with no change to
 the selected target *strēaw* 'straw'. Matched suffixed, long-vowel and
 consonant-plus-w controls do not undergo that added operation.
 The old matcher is therefore an executable dependency, not an
 independent argument that historical apocope must follow this
-fragment. The companion is not installed while
-[SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
-retains its present production position; the regular-versus-analogical
-distinction remains the source's distinction
+fragment. The regular-versus-analogical distinction remains the
+source's distinction
 [@RingeTaylor2014, pp. 172--173, 387].
 
 ## Consonant-conditioned lowering of stressed short i
@@ -1177,7 +2422,7 @@ on phonemic distinctness
 @Cercignani1980, p. 130; @Fulk2018, pp. 58--59].
 
 Hock also confronts the adverbs, proposing different formative histories
-and subsequent levelling, and adducing OE [*heonan*]{.iv lang=oe sort=heonan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1088" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1088:1"} 'hence' and [*neoðan*]{.iv lang=oe sort=neothan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1088" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1088:2"}
+and subsequent levelling, and adducing OE [*heonan*]{.iv lang=oe sort=heonan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2333" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2333:1"} 'hence' and [*neoðan*]{.iv lang=oe sort=neothan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2333" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2333:2"}
 'from below' alongside the high-vowel forms. Those are comparative
 hypotheses, not evidence that every relevant suffix or restoration has
 been established. In particular, Ringe and Taylor note that Old English
@@ -1562,146 +2807,6 @@ establishes a total order for all three lowering
 environments [@RingeTaylor2014, p. 326;
 @Orel2003, p. 462; @Hill2017, pp. 156--158].
 
-## Northwest Germanic u-lowering
-
-### Historical discussion
-
-Northwest Germanic lowered \emph{*u} to \emph{*o} when the following
-syllable contained a non-high vowel. Campbell describes the change and
-lists *ġeoc* 'yoke' among its regular outcomes [@Campbell1959, pp. 42--43,
-§115]; Fulk gives the same word as a standard example — "OIcel. ok, OE
-geoc, OHG joh beside juh and OS juk" — and notes the paradigmatic
-alternation between lowered and unlowered stems that the conditioning
-produced [@Fulk2018, p. 56, §4.3]. A word-initial \emph{*j} does not block
-the change: the blocking effect of \emph{j} concerns only a consonantal
-\emph{j} standing between the target vowel and the conditioning vowel, as
-in the class I weak verbs of the *cnyssan* 'strike' type
-[@Fulk2018, p. 56, §4.3]. Ringe and Taylor accordingly reconstruct the
-Proto-West Germanic paradigm of 'yoke' with the lowering applied
-[@RingeTaylor2014, p. 129].
-
-Regular corpus witnesses include [ġeoc]{.iv lang=oe sort=geoc role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1491" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1491:1"} 'yoke', *nosu* 'nose',
-*sċofl* 'shovel', and *sorg* 'sorrow'. Where the following syllable kept a
-high vowel the lowering did not apply, as in *ġeoguþ* 'youth', whose root \emph{u}
-survived [@SieversBrunner1965, pp. 64--65, §92.1].
-
-Regular lowering does not imply that every attested inherited word preserves
-the lowered vowel. The masculine noun
-[rust]{.iv lang=oe sort=rust role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1498" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1498:1"} 'rust' is a lexical residue:
-selected PGmc [rústaz]{.recon} 'rust' regularly predicts
-[rost]{.recon form_role=regular_output} 'rust'. Orel's alternative
-[rustō]{.recon} 'rust' gives the same lowered root; his masculine alternative
-is independently supported by Ringe [@Orel2003, p. 309;
-@Ringe2017, pp. 247--248]. Since [frústą]{.recon} 'frost' regularly gives
-[forst]{.iv lang=oe sort=forst role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1504" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1504:1"} 'frost', a general
-_-st-_ exemption is unwarranted. The retained *u* remains unexplained,
-alongside the other retained-*u* cases such as *bucc* 'buck', *fugol*
-'bird', *wulf* 'wolf' and *wulle* 'wool'; their consonantal environments
-do not establish a general replacement law [@Campbell1959, p. 43, §115;
-@RingeTaylor2014, pp. 27--34]. The lowering law is retained; its non-high
-conditioning class includes nasalized long \emph{*ǭ}, not just oral
-\emph{*ō}. The independently reconstructed accusative \emph{*wullǭ}
-therefore lowers just as the nominative \emph{*wullō} does under the
-preferred chronology [@Ringe2017, pp. 242--243]. This does not merge either
-ending with trimoric \emph{*ô}. The
-[rust lexical discussion](#rust-oe-rust) distinguishes the selected
-masculine citation, Orel's alternative and diagnostic paradigm constructions.
-
-#### The second root of rainbow
-
-The independent noun *boga* 'bow' supplies an important comparison.
-Its short \emph{o} continues inherited \emph{u} lowered before a
-following non-high vowel; Kroonen identifies the noun as a masculine
-n-stem derived from 'bend'. Colman explicitly gives this early explanation
-of *boga*, while Ringe and Taylor include its ancestor among the lowering
-examples [@Kroonen2013, p. 82; @Colman2011, pp. 95--96;
-@RingeTaylor2014, pp. 27--29].
-
-CAPR extends the same assimilation to the subordinate-stressed root in
-\emph{*régna-bùgô} 'rainbow'. The reconstruction retains primary
-accent on 'rain' and subordinate accent on 'bow'; these are reconstructed
-prosodic properties, not manuscript accent marks. The proposed development
-begins \emph{*régna-bùgô > *régna-bògô > *régnabogô},
-followed by palatalization of the first velar and the ordinary ending
-developments to *reġnboga* 'rainbow'. The early non-high ending still
-conditions lowering. The resulting \emph{ò} is decoded by the existing
-technical stress operation; the first-member vowel survives until
-[SC114 OENonHighSyn](#rule-OENonHighSyn), giving \emph{*réʝnbogô}.
-Positional realization of underlying \emph{b} is computed after that loss,
-without a new late fricative-to-stop sound law.
-Neither early lowering nor syncope requires an optional rewrite.
-
-The general early change is source-backed; its extension to this precise
-compound and its reconstructed secondary accent is CAPR's phonological
-inference. The authorities do not print the complete accented derivation
-[@Campbell1959, p. 43, §§115--116;
-@HoggGrammar2011, pp. 54--55, §§3.10--3.11;
-@Fulk2018, pp. 56--57, §4.3]. Analogy from the independent noun is
-conceivable but is not independently demonstrated here. The significant
-consequence is chronological: *rainbow* already has \emph{o} before
-[SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering).
-It therefore cannot establish that secondary stress had to disappear
-before that late lowering.
-
-Colman's moneyer-name evidence remains a genuine qualification.
-*Buga* beside *Boga*, including coin spellings with both vowels, cannot
-be dismissed by exempting names from sound change. Transmission to
-die-cutters and the interpretation of individual spellings complicate
-phonological and dialect attribution. The ordinary noun's regular early
-history does not by itself resolve the name's retained vowel
-[@Colman2011, pp. 95--98].
-
-### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering}
-
-```foma
-define PNWGmcULowering [Ctx([
-    [
-    {*u} -> {*o}
-        || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel,
-    {*ú} -> {*ó}
-        || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
-    ]
-]) .o. Ctx([
-    {*ù} -> {*ò}
-        || _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
-])];
-```
-
-The plain and acute clauses lower the first nucleus; the grave clause
-recognizes subordinate root stress without lowering ordinary unstressed
-medial \emph{u}. Each uses a consonantal interval without \emph{*j};
-the immediately following consonant must not be nasal.
-This literal guard is not a claim that every nasal anywhere in the interval
-blocks the historical process. Fulk distinguishes tautosyllabic and
-heterosyllabic nasal environments [@Fulk2018, p. 56].
-
-The lowering feeds the much later West Saxon palatal-glide spelling
-([SC016 OEWsPalatalGlide](#rule-OEWsPalatalGlide)): the \emph{o} that the
-scribes wrote in *ġeoc* 'yoke' is the output of this change, so PGmc
-[júką]{.recon} 'yoke' passes through \emph{*joką} on its way to the
-attested spelling [@Fulk2018, p. 56, §4.3; @RingeTaylor2014, p. 129].
-If lowering is placed after
-[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), selected
-[núsō]{.recon} 'nose' yields [*nusu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1599" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1599:1"} rather than expected *nosu*,
-PGmc [skúflō]{.recon} 'shovel' yields [*sċufl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1600" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1600:1"} rather than expected
-*sċofl* 'shovel', and PGmc [súrgō]{.recon} 'sorrow' yields [*surg*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1601" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1601:1"} rather
-than expected *sorg*. These are conditional computational consequences,
-not independent proof that those paradigms underwent no levelling.
-CAPR provisionally prefers lowering before final raising because it
-regularly accounts for these low-root forms without additional,
-individually unproved analogical generalizations. Nose already involves
-earlier stem remodelling, and the retained high vowels of wool and love
-remain a genuine cost of that preference. The main comparison of Fulk,
-Ringe and Taylor, and Stiles, including the Runic evidence and the
-plausible but unproved nominative-generalization account of wool, is in
-[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising).
-
 ## Stressed monosyllable \emph{*ō}-raising
 
 ### Historical discussion
@@ -1724,794 +2829,6 @@ define PNWGmcStressedMonosyllableORaising Ctx([
 Campbell's *cū* 'cow', *hū* 'how', and *tū* 'two' establish final stressed monosyllabic \emph{*ō} > \emph{*ū}.
 
 Reversing [SC018 PNWGmcStressedMonosyllableORaising](#rule-PNWGmcStressedMonosyllableORaising) with neighboring changes leaves every output unchanged. The sound change is secure, but its exact position in the early history of long vowels rests on the handbooks.
-
-## Raising of final unstressed long \emph{*ō}
-
-### Historical discussion
-
-Final unstressed oral bimoric \emph{*ō} became short \emph{*u} in Northwest
-Germanic. The qualification matters: oral \emph{*ō}, nasalized \emph{*ǭ}
-and trimoric \emph{*ô} were not interchangeable endings. Ringe and Taylor
-distinguish the first two developments explicitly; Fulk also distinguishes
-the quantities when reconstructing the endings [@RingeTaylor2014,
-pp. 15--16, 58--60; @Fulk2018, pp. 82--86, 155--156].
-
-The nominative singular \emph{*wullō} 'wool' and accusative singular
-\emph{*wullǭ} are independently reconstructed by Ringe. Their distinct
-endings must survive the comparison even when a later paradigm levels
-the root vowel [@Ringe2017, pp. 242--243]. Likewise, an oral vowel
-followed by \emph{*z} was not yet word-final. These distinctions explain
-both the scope of raising and its interaction with later loss.
-
-### \CAPRRuleHeading{SC019. Raising of final unstressed long \emph{*ō}}{PNWGmcFinalLongORaising} {#rule-PNWGmcFinalLongORaising}
-
-```foma
-define PNWGmcFinalLongORaising Ctx([
-    [
-    {*ō} -> {*u}
-        || EnglishStarVocalic
-           [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
-    ]
-]);
-```
-
-The preceding vowel and consonants select a polysyllabic input. The
-distinct stressed-monosyllable development is retained separately in
-[SC018 PNWGmcStressedMonosyllableORaising](#rule-PNWGmcStressedMonosyllableORaising);
-it is not absorbed into this unstressed ending law.
-
-#### Lowering before raising: the preferred account
-
-Fulk argues that *scolu* 'troop, shoal', from \emph{*skulō}, requires
-lowering of the root before final \emph{*ō} became \emph{*u}. If raising
-had already removed the non-high conditioner, an unchanged nominative
-would retain root \emph{*u} [@Fulk2018, p. 56]. CAPR provisionally follows
-this order:
-[SC017 PNWGmcULowering](#rule-PNWGmcULowering), then final oral raising.
-It regularly gives the low roots of *nosu* 'nose', *sċofl* 'shovel' and
-*sorg* 'sorrow', rather than requiring a later root-vowel generalization
-for each selected form.
-
-This is an argument from explanatory economy, not from the number of
-matching outputs. Fulk supplies the direct *scolu* argument; the comparison
-of its explanatory costs with the other selected paradigms is CAPR's
-assessment. The witnesses are not equally independent. *Nosu* already
-depends on an earlier remodeled zero-grade stem beside the comparative
-\emph{*nasō-}; it is not an untouched inherited nominative
-[@Kroonen2013, p. 383; @Campbell1959, p. 43, §115]. For *sċofl* 'shovel', Luick
-also infers an earlier high-root doublet, \emph{*scufel}, beside
-*scofel* 'shovel'; that inference makes an alternating paradigm credible
-but does not establish its direction of levelling [@Luick1914,
-pp. 105--106, §78]. The comparative formations of shovel and sorrow
-support the selected short-vowel stems, not a directly attested early
-English levelling operation [@Orel2003, p. 347; @Kroonen2013, p. 493].
-The preferred sequence avoids those additional operations, but it does
-not thereby explain every retained high vowel.
-
-#### Raising before lowering: a coherent alternative
-
-Stiles expressly places final \emph{*ō} raising before a-umlaut of
-\emph{*u} [@Stiles2012, p. 45]. Ringe and Taylor explain how *wull*
-'wool' and *lufu* 'love' could preserve a nominative root \emph{*u} by
-generalizing it through a paradigm whose other cells had lowered
-\emph{*o}; they also leave open genuine exceptions [@RingeTaylor2014,
-p. 32]. With the nasal accusative correctly recognized, the alternative
-has the following regular consequences. The table gives reconstructed
-sound-law predictions, not unattested forms promoted to attestations.
-
-| Paradigm | Lowering before raising | Raising before lowering |
-| --- | --- | --- |
-| Wool: nominative / accusative | \emph{*woll} / \emph{*wolle} | \emph{*wull} / \emph{*wolle} |
-| Love: nominative / accusative | \emph{*lofu} / \emph{*lofe} | \emph{*lufu} / \emph{*lofe} |
-| Shoal: nominative / accusative | \emph{*sċolu} / \emph{*sċole} | \emph{*sċulu} / \emph{*sċole} |
-
-The inherited ending opposition follows Ringe's reconstructed paradigm
-and the independently described ō-stem inflections; it is not a special
-ending invented to rescue wool [@Ringe2017, pp. 242--243;
-@Fulk2018, pp. 154--156]. Under earlier raising, nominative-to-oblique
-generalization can account for attested *wull* and *lufu/lufe* 'love'.
-Conversely, generalization of the lowered oblique root can account for
-*scolu* without replacing its nominative ending. The same possibility
-exists for nose, shovel and sorrow. Neither particular direction is
-directly witnessed in the reconstructed early English paradigms.
-
-There is independent evidence that levelling occurred: Ringe and Taylor
-discuss early *Holtijaz* and the daughter and ox paradigms, while Stiles
-distinguishes conditioned Runic forms from analogical generalizations
-[@RingeTaylor2014, pp. 33--34; @Stiles2012, pp. 47--48]. That establishes
-the mechanism's credibility, not its occurrence in every inconvenient
-lexeme. Continental *skola* is not an untouched nominative control
-either: Fulk describes accusative-ending generalization into the
-nominative in Old Saxon and Old High German [@Fulk2018, pp. 154--155].
-Thus his *scolu* argument is strong only conditional on the inherited
-nominative root not having been remodeled. It does not refute Ringe
-and Taylor's phonologically coherent wool account.
-
-There is a further lexical caution: Fulk elsewhere calls *scolu* 'host'
-a loan from Latin *schola* 'school', whereas his chronology argument
-expressly starts from inherited \emph{*skulō} [@Fulk2018, pp. 47, n. 1,
-56]. These analyses cannot silently supply independent confirmation of
-one another. The comparison here evaluates his inherited analysis.
-
-The balance nevertheless favors retaining lowering first as a working
-account: several independently selected low-root forms follow without
-additional, individually unproved levelling. Wool and love remain its
-real explanatory cost. Ringe and Taylor's alternative is plausible but
-unproved, not a demonstrated error. Analogy belongs to the separately
-argued history of a paradigm, not to the exceptionless sound laws.
-
-#### What the Runic evidence dates
-
-Fulk cites *horna* 'horn' on the Gallehus horn, about 400, for lowering
-and *waritu* 'I write' on the Järsberg stone, about 450, for final oral
-raising [@Fulk2018, pp. 56, 82]. These are separate positive chronological
-bounds. An occurrence of raising around 450 does not establish that it
-began after 400. Nor does a written final *o* in another inflection
-establish retention of oral bimoric \emph{*ō}: nasalization, quantity
-and a following consonant must first be identified. Stiles's treatment
-of the Runic distribution also requires distinguishing conditioned
-realization, phonemicization and analogical extension [@Stiles2012,
-pp. 47--48, 54--60]. No new general revaluation law follows from those
-distinctions.
-
-Fulk's note cites Ringe and Taylor on lowering and final \emph{*-az}
-loss, not as an explicit rebuttal of their wool explanation
-[@Fulk2018, p. 57, n. 1; @RingeTaylor2014, pp. 27--34]. Stiles predates
-their book. Luick discusses alternation and rejects a proposed labial
-protection law using regular low-root counterexamples; Campbell and
-Bülbring list retained-high-vowel cases [@Luick1914, pp. 104--106,
-§§77--79; @Campbell1959, p. 43, §115; @Bulbring1902, pp. 45--46,
-§116]. None of these checked passages supplies our exact comparative
-economy argument. No specific later criticism or defence was verified
-in the bounded literature search; this is not a claim of novelty or
-of its absence from all scholarship. The Campbell and Bülbring passages
-remain text-checked rather than newly certified against original images.
-
-#### Final consonants and later ending reduction
-
-In \emph{*rástōz} 'rest', \emph{*z} protects oral \emph{*ō} from this
-raising. After [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion), the
-newly final long vowel can undergo
-[SC042 PWGmcSurvivingBimoricOUnrounding](#rule-PWGmcSurvivingBimoricOUnrounding)
-and later fronting and shortening, yielding *ræste* 'rest'.
-Moving raising after final consonant loss wrongly exposes that vowel
-and gives \emph{*rast} instead. This relation is retained separately;
-qualifying the lowering/raising comparison does not weaken it.
-
-Nasal \emph{*ǭ} does not raise here. Its later reduction yields the
-accusative ending in \emph{*wolle}; the current serialization carries
-the nasal symbol to that reduction rather than claiming that nasality
-historically lasted until then. The genitive alternatives must also
-remain distinct: Ringe and Taylor reconstruct bimoric \emph{*-ōz},
-where Fulk argues for trimoric \emph{*-ôz} [@RingeTaylor2014,
-pp. 59, 299; @Fulk2018, p. 155]. The trimoric genitive's complete
-pathway remains unmodeled; it is not silently replaced by a bimoric
-genitive or covered by the present nasal-vowel repair.
-
-\newpage
-
-# From Proto-West Germanic to Anglo-Frisian
-
-
-## Historical interval
-
-This chapter covers the sound changes that occurred after the Proto-West Germanic
-period and before, or during the emergence of, the specifically English line. The
-starting reconstruction is Proto-West Germanic; the end point is the
-Anglo-Frisian ancestor required by the model's historical tree. Its existence
-and the identification of its innovations are separate questions. Its inventory
-must be reconstructed from conditioned laws and daughter chronologies, not
-from the traditional subgroup label alone.
-
-## A necessary terminological caution
-
-The title of this chapter uses "Anglo-Frisian" as an organizing historical
-concept. That choice requires an explicit qualification.
-
-The scholarly literature uses several overlapping terms for this developmental
-period:
-
-* North Sea Germanic and Ingvaeonic: labels used by some scholars for a
-  proposed subgroup comprising Old English, Old Frisian, and Old Saxon (or more
-  narrowly, Old English and Old Frisian only). The innovations associated with
-  this label — especially the nasal spirant changes and certain vowel
-  developments — are sometimes described as diffusion rather than shared
-  inheritance [@Bremmer2009, pp. 24–27, 126–128].
-* Anglo-Frisian: a label used specifically for the Old English / Old Frisian
-  branch, or for innovations shared between the two languages. Its use presupposes
-  a tighter relationship between English and Frisian than between either and
-  Old Saxon.
-* Proto-Anglo-Frisian (PAF): the strongest interpretation, positing a discrete
-  reconstructed common ancestor for Old English and Old Frisian specifically.
-  This is the position of Ringe and Taylor, who reconstruct a PAF stage between
-  Proto-West Germanic and Proto-Old-English [@RingeTaylor2014, pp. 54--68].
-
-CAPR requires a discrete Anglo-Frisian ancestral node. This does not guarantee
-that every traditionally associated innovation is inherited from it, or exclusive
-to English and Frisian. A broader innovation can already be present in its
-input; similar daughter outcomes can also result from independent events.
-Authors' diffusion interpretations remain accurately attributed, but they
-cannot resolve an incompatible chronology within CAPR's ordered tree
-[@Versloot2017, pp. 302--319; @Bremmer2008, pp. 284, 292--293].
-
-## A worked historical tree test
-
-If a supposed shared innovation obligatorily follows a daughter-only change
-in Frisian which English never underwent, it cannot occupy the common stem
-under those premises. Either the ordering or scope premise must change,
-the innovation happened independently, or the apparently identical events
-are historically different. The required ancestor is not removed.
-
-Campbell reconstructs Frisian au contraction before ordinary fronting;
-Goblirsch instead proposes a shared diphthong followed by Frisian stress shift
-and contraction [@Campbell1939, pp. 91, 104; @Goblirsch1991, pp. 17, 20--21].
-The daughter-only event is a predecessor in the first account and a follower
-in the second. The second is compatible with sharing, but does not attest
-the reconstructed Frisian intermediate. Surface agreement, compatibility
-with inheritance, compelled parallelism under premises, and unresolved history
-must therefore remain distinct judgments.
-
-## The working account and why it is used
-
-The English reconstruction adopted as a working scaffold is the conventional
-account developed by Campbell and critically refined by Ringe and Taylor.
-It distinguishes inherited long vowels from the long vowels produced by
-diphthong contraction, and it treats fronting, breaking, restoration and
-mutation as conditioned phonological developments. That scaffold is useful
-because it specifies contrasting inputs and intermediate states, not because
-one author's authority decides the history
-[@Campbell1959, pp. 52–53, 60–72; @RingeTaylor2014, pp. 170–173, 215–237].
-
-The comparative specialists test particular load-bearing premises.
-Campbell's argument about English and Frisian fronting, Versloot's runic
-interpretations and Goblirsch's proposed lost Frisian diphthong do not form
-one automatically compatible package
-[@Campbell1939, pp. 90–91, 104; @Versloot2017, pp. 295–297, 318;
-@Goblirsch1991, pp. 17–21]. Where an alternative changes the inherited
-inventory or the identity of an event, it must be evaluated as that
-alternative, not inserted into the conventional chain without its premises.
-
-CAPR implements regular sound laws. Prosodic and phonological conditions
-may distinguish environments, but lexical diffusion, grammatical categories
-and individually selected exceptions cannot repair a contradiction.
-Paradigm remodeling and borrowing may affect which historical form a
-lexical entry represents; they are not thereby conditions on a sound law.
-This methodological choice is distinct from faithfully reporting an author's
-different theoretical account.
-
-Barrack's West Saxon cascade supplies a formal generative restatement of
-parts of this interval. He states the Ingvaeonic nasal-spirant development
-as rule 121, locating it in the Old English/Old Frisian area with Old Saxon
-retaining free variation, with \emph{ōþer} 'other' among his witnesses
-[@Barrack1975, p. 44]; the fronting-and-rounding complex appears as rules
-130a--c [@Barrack1975, pp. 47--48]; and a loss of \emph{*i} after \emph{*w}
-is marked "apparently Anglo-Frisian" as rule 406 [@Barrack1975, p. 104].
-Two cautions from the Barrack dossier apply throughout. First, his changes
-are modelled as windows of free variation with overlapping phases — his
-worked example is precisely the retraction/breaking overlap of rules
-143a--b yielding attested \emph{æll}/\emph{all}/\emph{eall} variation
-[@Barrack1975, pp. 21--23, 53--54] — so his rule boundaries do not map
-one-to-one onto CAPR's categorical laws. Second, his orderings are formal,
-not chronological [@Barrack1975, p. 34], and cannot by themselves settle the
-stem-versus-daughter placement questions this chapter has just outlined.
-
-## Long vowels, diphthongs and the ancestral inventory
-
-The inherited-long contrast is central. On the conventional reconstruction,
-inherited oral long \emph{*ā} has already acquired a front quality when
-English stressed \emph{*ai} completes its development to a new back
-\emph{*ā}. Otherwise the new vowel should share the inherited vowel's
-fronting. Ringe and Taylor formulate this as a relation between temporal
-milestones: inherited-long fronting must be well under way before
-contraction completes. They allow overlap; a serial implementation is not
-proof that the changes occupied disjoint periods
-[@Campbell1939, p. 90; @RingeTaylor2014, p. 170].
-
-The inherited vowel itself is disputed. Fulk's retained-front reconstruction
-does not require precisely the same earlier backing and re-fronting as
-Ringe and Taylor's account. That is a disagreement about the input
-inventory, not a small adjustment to the position of an otherwise identical
-rule [@Fulk2018, pp. 60–61; @RingeTaylor2014, pp. 10–13].
-Nielsen also proposes a different causal relation between contraction and
-long-vowel restructuring, allowing co-occurrence rather than imposing the
-conventional strict sequence [@Nielsen2001, pp. 514–516, 521].
-
-Luick's proposed fronted-ai path is a further alternative, not an observed
-intermediate series. His conjecture is \emph{*æe > *æə > *æa > *ā};
-the middle offglide is schwa. Campbell rejects that explanation, but the
-rejection is not an independent observation that such a phonetic path is
-impossible [@Luick1914, pp. 132–133; @Campbell1939, p. 90, n. 3].
-The inherited-long and secondary-long histories must consequently remain
-separate even where later mutation makes their final vowels converge.
-
-Nasal environments require another distinction. Nasalization, loss of a
-nasal with compensatory lengthening, rounding and eventual merger are not
-one event. The nasalized input can escape an oral-fronting law before its
-later rounded outcome is established. A shared final vowel therefore does
-not place every substep at the same ancestral node
-[@Bremmer2009, pp. 24–27; @RingeTaylor2014, pp. 142–146].
-
-The following table specifies the relevant inventory questions at a
-conservative ancestral cut. It is a working reconstruction, not a newly
-adjudicated full phoneme inventory. Earlier West Germanic developments can
-be inherited at this cut without being exclusively Anglo-Frisian innovations.
-
-| Input class | Conservative working ancestral state | English daughter consequence | Remaining premise |
-|---|---|---|---|
-| Inherited oral long vowel | Front long vowel under the conventional account | Subsequent dialectal and palatal treatment | Earlier back versus retained-front input |
-| Nasal long vowel | Distinguished from the oral long vowel | Rounding and merger must be dated separately | Which nasal substeps precede the cut |
-| Stressed ai | Retained diphthong before completed English contraction | Secondary back long vowel, eligible for later mutation | Runic interpretation and any limited ancestral onset |
-| Ordinary short non-nasal a | Unfronted at this conservative cut | Ordinary English fronting | Daughter contraction before fronting |
-| Inherited au | Not identified with completed English or Frisian outcome | English front element and later offglide development | Identity with ordinary short fronting |
-| Supported inherited Vww classes | Adopted West Germanic a/e/i-ww reanalysis; separate homorganic uww quantity | Later English diphthong realization, not inherited English surface vowels | Qualified long-u shadow account; j-created classes remain separate |
-| Velars and palatal tendencies | No blanket completed assibilation is stipulated | Class-specific daughter histories | Articulation, cutoff and merger are distinct |
-
-The evidence underlying these qualifications is component-specific
-[@RingeTaylor2014, pp. 41–42, 65–66, 170–173;
-@Versloot2017, pp. 295–297, 318; @Laker2007, pp. 167–184].
-The table does not assign inherited-short fronting to the stem merely
-because the node is called Anglo-Frisian.
-
-The inherited-glide component is now implemented rather than left as a
-possible future decomposition.
-[SC031 OEWWSimplification](#rule-OEWWSimplification) belongs to the earlier
-West Germanic account discussed in Chapter 2: short nonhomorganic
-\emph{*Vww} gives \emph{*Vuw}, with retained consonantal \emph{*w};
-homorganic \emph{*uww} separately gives long \emph{*ūw}.
-The latter follows Ringe and Taylor's preferred but qualified shadow
-analysis. These earlier products can be inherited at the Anglo-Frisian
-node without placing the later English long diphthongs there.
-The selected sentence context for early apocope is independent of the
-segmental reconstruction and of lexical accent
-[@RingeTaylor2014, pp. 41--42, 55, 57--58, 65--66, 171--175;
-@Fulk2018, p. 117].
-
-## Weak paradigms after early apocope {#weak-n-paradigms-after-apocope}
-
-Early apocope exposes a class-wide question which a nominative citation
-form alone cannot answer. Ringe reconstructs feminine \emph{*tungōniz}
-'tongues' for the nominative plural, with the same ending in the genitive
-singular, beside accusative singular \emph{*tungōnų}, dative singular
-\emph{*tungōni} and dative plural \emph{*tungōmaz}
-[@Ringe2017, pp. 312--313]. After loss of final \emph{*i} and \emph{*z},
-the resulting final \emph{*n} is secondary. It must not be consumed as
-though it were the old nominative nasal lost in
-[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss). The survival of a
-secondary nasal and the subsequent vowel outcome are separate questions.
-
-The daughter paradigms disagree in ways that prevent simply reading
-Old English \emph{-an} back into every inherited cell. Ringe and Taylor
-give the following contrasts [@RingeTaylor2014, pp. 117--118, 163--164].
-
-| Cell | Old English | Old Frisian | Old Saxon | Old High German |
-|---|---|---|---|---|
-| Masculine nominative singular | *nama* 'name' | *noma* | *namo* | *namo* |
-| Masculine accusative singular | *naman* | *noma* | *namon*, *-an* | *namon*, *-un* |
-| Feminine nominative singular | *tunge* 'tongue' | *tunge* | *tunga* | *zunga* |
-| Feminine accusative singular | *tungan* | *tunga* | *tungun* | *zungūn* |
-| Feminine nominative–accusative plural | *tungan* | *tunga* | *tungun* | *zungūn* |
-| Feminine dative plural | *tungum* | *tungum* | *tungon* | *zungōm* |
-
-The Old English masculine *nama : naman* paradigm is not an inherited
-Proto-Germanic masculine paradigm: Ringe's earlier 'name' paradigm is
-neuter, \emph{*namô : *naminiz : *namini}. Its gender history must be
-distinguished from the genuinely inherited masculine \emph{*gumô}
-'man' class [@Ringe2017, pp. 312--313; @RingeTaylor2014, p. 117].
-Likewise, Northumbrian *foldu* and *eorðu* 'earth' are accusative-singular
-relics, not nominatives or evidence that every weak cell ended in
-\emph{-u} [@RingeTaylor2014, p. 164;
-@HoggGrammar2011, pp. 65, 298--299, §§3.34, 7.98].
-
-Three accounts remain distinguishable. First, inherited
-\emph{*-ōn > *-ūn}, followed by redistribution of masculine
-\emph{*-an}, can explain the northern feminine endings; the relics
-then preserve part of the unlevelled development. Second, the same
-raising account can start with an earlier replacement of masculine
-genitive–dative \emph{*-ini} by \emph{*-ani}, changing the basis for
-generalization. Third, northern \emph{*-ōn > -an} can be regular, with
-feminine endings subsequently spreading into the other genders.
-Ringe and Taylor explicitly leave the complete solution open
-[@RingeTaylor2014, p. 164]. Fulk's raising discussion and Hogg's
-account connect the accusatives and dative plurals with conditioned
-raising; Fulk describes northern masculine conformity in the feminine,
-without declaring the competing reconstructions settled
-[@Fulk2018, pp. 88--90, 171--172, §§5.5--5.6, 7.32--7.33;
-@HoggGrammar2011, pp. 64--65, §§3.32--3.34].
-
-The northern relics constrain raising before the later loss of final
-\emph{*n}, not the date of the old loss in
-[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss). Hogg identifies
-*foldu* 'earth' in Cædmon's Hymn and *eorðu* 'earth' in the Leiden Riddle as early
-Northumbrian accusatives; the same texts also retain final \emph{-n}
-[@HoggGrammar2011, pp. 298--299, §§7.98--7.100].
-Their \emph{-u} supports a raising history, but does not choose the
-quantity and nasalization history of the secondary-nasal plural.
-
-CAPR adopts the third, regular northern ending history for the selected
-Flask nominative plural, while retaining the other accounts as
-historical alternatives. Hill argues specifically for common West
-Germanic raising before tautosyllabic \emph{n}, with redistribution
-in English and Frisian; his later North Germanic raising is a separate
-development [@Hill2010, pp. 433--443]. The northern following-\emph{u}
-accusatives do not independently date raising in every newly final
-\emph{*-ōn} cell.
-
-The adopted derivation retains \emph{*ō} in nominative plural
-\emph{*fláskōniz} and dative singular \emph{*fláskōni}. Old n-loss
-precedes apocope, so the newly exposed final nasal survives. Root
-fronting and restoration give \emph{*flæskōn > *flaskōn};
-[SC069 OEEarlyOShortening](#rule-OEEarlyOShortening) now applies before
-\emph{m} and nonfinal \emph{n}, not before final \emph{n}. The long
-vowel therefore survives unstressed fronting and follows the existing
-late route, \emph{*flaskōn > *flaskon > *flaskan}, under
-[SC071 OELateOShortening](#rule-OELateOShortening) and
-[SC100 OEFinalUnstressedOLowering](#rule-OEFinalUnstressedOLowering).
-Both attested cells give *flascan* through normal entry; the nominative
-plural is selected, not an identically spelled singular substituted
-for it [@Hecht1900, C p. 141, line 27; p. 142, lines 2--4].
-The parallel plural gives *tungan*, while inherited nominative
-singular \emph{*túngōn} still gives *tunge*.
-
-Campbell and Hogg support late shortening of retained long vowels;
-Stausland Johnsen supplies the late medial/final split
-[@Campbell1959, pp. 147--148, §355;
-@HoggGrammar2011, pp. 227--228, §§6.27--6.28;
-@StauslandJohnsen2015, pp. 28--31]. His corpus test concerns West
-Saxon class-II verbs, not a separately demonstrated history of every
-noun ending [@StauslandJohnsen2015, p. 36]. Retention of \emph{*ō}
-in these secondary-final-n cells is the adopted synthesis of these
-analyses and Ringe and Taylor's third account, not a new inference
-from output agreement alone.
-
-Earlier experiments distinguished other possible mechanisms. If inherited \emph{*ō}
-remains before the retained nasal, it can feed
-[SC046 OEARestoration](#rule-OEARestoration). If it then shortens only
-after [SC048 OESecondaryNasalization](#rule-OESecondaryNasalization),
-the newly short vowel can still front under
-[SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly),
-giving predicted \emph{-en}. Earlier shortening before nasalization,
-or an independently justified earlier unrounding, offers a different
-route to \emph{-an}. Both routes derive *flascan* 'flasks' and
-*tungan* from the full inherited inputs through an experimental
-normal-entry relation admitting the independently reconstructed weak
-endings. A conditional ashes plural gives *ascan* 'ashes'; it is not
-an additional case-secure textual witness. Protecting the secondary
-nasal without either vowel change under the former unrestricted early shortening instead gave predicted
-[flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088:1"}, [tungen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088:2"} and [ascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2088:3"}.
-These are alternative histories to evaluate against the entire
-paradigm, not grammatical conditions on a sound law. They differ before
-another vowel: early shortening of accusative \emph{*tungōnų} feeds
-syncope and gives predicted [tungn]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2092" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2092:1"}, whereas final-only unrounding
-leaves predicted [tungunu]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2093" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2093:1"}. Neither result completes the raising
-and ending history. In particular,
-the inherited dative-plural route must also account for attested
-*tungum*, rather than predicted [tungem]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2096" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2096:1"}. The adopted admission and late-final-n route remove the input-coverage
-and selected-plural obstacles, not these accusative and pre-\emph{m}
-raising problems. They do not purport to regularize the whole paradigm.
-
-### The genitive plural is a separate test
-
-The genitive plural does not have the nominative plural's
-\emph{*-ōniz}. Ringe's inherited feminine *tunge* 'tongue' class has
-the stem \emph{*tungōn-}, whereas inherited masculine *guma* 'man'
-has \emph{*guman-}; both take a nasal trimoric genitive-plural final
-[@Ringe2017, pp. 312--313]. After denasalization, Ringe and Taylor
-give \emph{*tungōnō} beside masculine \emph{*gumanō}.
-They explicitly explain the feminine genitive's stem syllable by
-levelling from the masculine [@RingeTaylor2014, pp. 59, 153--154].
-The contextual *flascena* 'flasks', with parallel *flaxena*, in
-Gregory's *Dialogues* is therefore a useful independent cell, not a
-genitive-singular substitute for the nominative [@Hecht1900, p. 141,
-lines 28--29].
-
-The comparison distinguishes the medial stem vowel from the final
-vowel's quantity. Quantity-preserving diagnostic histories give
-feminine [flascona]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2117" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2117:1"} and [tungona]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2117" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2117:2"}, but masculine-source
-*flascena* 'flasks' and *tungena* 'tongues', alongside masculine
-*gumena* 'men'. These are named-boundary diagnostics: the full
-inherited nasal-trimoric forms are not admitted by the normal input
-relation. More importantly, the apparent masculine-source success
-depends on the diagnostic carrier escaping ordinary syncope's
-immediately following-vowel class. Recognizing that carrier instead
-gives predicted [flascna]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2124" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2124:1"}, *tungna* 'tongues' and
-[gumna]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2125" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2125:1"}, without changing any selected-corpus output.
-The expected medial e cannot therefore be credited to a completed
-regular inherited derivation simply because the first replay fits.
-
-This distinction agrees with the need to examine the ending's history
-in layers. Ringe and Taylor cite early West Saxon *tungna* 'tongues'
-and poetic syncopated forms, then restored \emph{-ana} and its later
-development to \emph{-ena} [@RingeTaylor2014, pp. 153--154].
-Campbell places \emph{-ena} beside older \emph{-ana} in a wider
-medial-vowel process [@Campbell1959, pp. 158--159, §385].
-Supplying restored \emph{-ana} before syncope still loses its vowel;
-supplying it after syncope gives *flascena* 'flasks', *tungena*
-'tongues' and *gumena* 'men' in the downstream experiment.
-That result explicitly presupposes morphological restoration.
-It does not date the later vowel process, justify a new transponent,
-or prove that the nominative's root vowel was levelled. The cell
-supports a class-wide ending comparison while leaving the separate
-root and consonant histories open.
-
-Root-vowel levelling is a further, not identical, issue. Campbell and
-Luick derive singular *flasce* 'flask' from the oblique or plural
-root, as with *asce* 'ash' beside *ascan*
-[@Campbell1959, p. 61, §158; @Luick1914, pp. 152--153, §161].
-Wright and Wright instead motivate a retention formulation before
-an originally back vowel, including \emph{*sk} and \emph{*st}
-[@Wright1908, pp. 37--38, §57]. Their account does not independently
-establish a narrow \emph{*sk}-only condition or date the following-vowel
-clause of [SC051 OESkPalatalization](#rule-OESkPalatalization) before
-final \emph{*ā}-fronting. Versloot motivates comparing restricted
-fronting, but not that particular combination of conditions
-[@Versloot2025, pp. 122--124]. The lexeme discussion therefore compares
-regular alternatives with the explicit levelling account, without
-treating either the existing output or the formation label as proof.
-CAPR declines to adopt retention; the historical possibility remains
-open. The working singular account is root-vowel extension from the
-inflected paradigm, as explained under
-[SC043 EAFBrightening](#rule-EAFBrightening). That decision does not
-settle which ending history produced the plural.
-
-## Alternative cuts and their tree consequences
-
-A more expansive common-stem reconstruction is possible only with different
-premises. In Luick's account, participation of the diphthong nucleus in
-fronting can coexist with a conjectured later Frisian development.
-In Goblirsch's account, a common fronted au diphthong precedes Frisian
-stress shift and contraction. Both require historical intermediates whose
-existence must be argued, not obtained from the name of the subgroup
-[@Luick1914, pp. 130–133; @Goblirsch1991, pp. 17, 20–21].
-
-| Proposed common-stem content | Required premise | Conditional consequence |
-|---|---|---|
-| Inherited-long restructuring, but retained ai and short a | Completed English contraction is later | Compatible conservative cut |
-| Ordinary short fronting | Its secure predecessors can also occur before the split | Excluded if daughter-only English contraction obligatorily precedes it |
-| Shared fronted-au development | Frisian stress shift/contraction follows that development | Compatible in Goblirsch's account, not proof of inheritance |
-| Shared consonantal palatalization | Corresponding consonant classes and necessary predecessors are genuinely identical | Unresolved; apparent similarities do not settle all layers |
-
-Campbell's English chain makes the second row especially consequential:
-if completed contraction is English-only and ordinary fronting must follow
-it, the latter cannot be inherited from the common stem. The corresponding
-English and Frisian frontings are then parallel under those premises.
-Changing a disputed premise can change that conclusion, but cannot remove
-the required ancestor [@Campbell1939, pp. 90–91;
-@Versloot2017, pp. 295–297, 318].
-
-## Palatalization is not a single subgroup character
-
-A palatal articulation can precede phonemic contrast, and the productive
-cutoff of a conditioning process can precede its eventual assibilated
-reflex. Fricative-g merger with j is different again. Geminate and
-postnasal stops, singleton fricatives, k, h and sk must not be treated as
-one dated change simply because later spellings look palatal
-[@Hogg1979, pp. 100–111; @Laker2007, pp. 167–168, 175–184].
-
-The shared-palatalization hypothesis must therefore identify which layer
-is inherited. A daughter-specific predecessor can exclude a completed
-component from the stem without excluding every earlier articulatory
-tendency. Conversely, removing an argument against sharing establishes
-compatibility, not that one common event actually occurred
-[@Laker2007, pp. 175–184].
-The vowel diphthongization following initial palatals is another event;
-Luick explicitly distinguishes the similar Frisian and English outcomes
-[@Luick1914, pp. 162–163].
-
-The English implementation now distinguishes singleton palatal fricatives
-from gg/ng stops and adopts postmutation fricative merger as a working
-account [@RingeTaylor2014, pp. 203–204; @Fulk2018, pp. 130–132].
-Hogg's objection remains explicit [@Hogg1979, pp. 102–111].
-This daughter account does not select a complete ancestral inventory,
-exclude every shared early articulatory tendency, or date stop affrication
-from an eventual written reflex.
-
-## What the runes date
-
-An inscription dates a written object. A sound-change terminus additionally
-requires the reading, etymology, linguistic affiliation and relation of the
-grapheme to phonetic or phonemic structure. The interpretation of the
-Caistor inscription as retaining ai and the interpretation of Frisian
-retention are consequential but conditional
-[@Versloot2017, pp. 295–297, 318].
-Waxenberger likewise distinguishes early allophonic mutation from later
-phonemicization and lacks immediate runic evidence for every short-vowel
-split [@Waxenberger2019, pp. 63–74].
-
-No one calendar date is therefore attached here to every change described
-as Anglo-Frisian. The English discussion that follows starts from the
-working inventory and makes its necessary daughter developments explicit.
-Canonical classification, preferred reconstruction and an unresolved
-component are kept distinct until individual adjudication.
-
-## Major changes and their historical basis
-
-### West Germanic rhotacism (SC003)
-
-The medial change of `*z` to `*r` in environments such as [déuzaz]{.recon .iv lang=pgmc sort=deuzaz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2238" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2238:1"} 'deer',
-[xúrdaz]{.recon .iv lang=pgmc sort=xurdaz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2239" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2239:1"} 'hoard', and
-[líznōjaną]{.recon .iv lang=pgmc sort=liznojana source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2240" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2240:1"} 'learn' is historically a
-post-Proto-West-Germanic development. Ringe and Taylor argue that rhotacism was
-not inherited from Proto-Northwest Germanic and was not uniform within West
-Germanic [@RingeTaylor2014, pp. 52, 98, 102]. Crist separates this change
-explicitly from the deletion of word-final `*z` and argues that rhotacism must
-follow the deletion rules [@Crist2001, pp. 104--106; @Crist2002, pp. 1, 4].
-Bammesberger gives the standard Old English–facing summary: `*z` yielded `*r` in
-intervocalic position but was generally lost in final position
-[@Bammesberger1992, p. 39].
-
-The executable identifier `EAFRhotacism` is retained for stability, not as
-independent evidence of historical stage or scope. The preceding source
-discussion motivates the post-Proto-West-Germanic account; the chapter's
-placement follows the adopted executable sequence.
-
-### Word-final `*z` deletion (SC020) and the three final-`*z` developments
-
-The loss of word-final `*z` is not one process but three historically
-distinct developments, and this chapter contains two of them. The central
-one, SC020, is the Proto-West Germanic loss of `*z` in unstressed syllables,
-seen in forms such as [rástōz]{.recon .iv lang=pgmc sort=rastoz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2260" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2260:1"} 'rest
-(nom.sg.)' and stated for the whole branch by Ringe and Taylor
-[@RingeTaylor2014, pp. 44--45]; Crist's analysis distinguishes it both from
-the earlier NWGmc changes and from the later narrower Ingvaeonic deletion
-rules [@Crist2002, pp. 1, 4]. Earlier still, the consonant-stem root nouns
-had generalized endingless nominatives before Proto-West Germanic (SC096,
-Chapter 2). Later, and only in the north, `*z` was lost in stressed
-monosyllables with compensatory lengthening (SC097, this chapter); the
-southern dialects instead retained and rhotacized it. The standard handbooks
-confirm the West Germanic deletion in general terms: Bammesberger gives a clean
-statement that Germanic `*z` is generally lost in final position
-[@Bammesberger1992, p. 39]; the three-way division refines those summaries rather
-than contradicting them.
-
-The CAPR rule for the unstressed loss is still named `EAFFinalZDeletion`,
-an identifier that predates the restaging of the change to Proto-West
-Germanic; the name is retained as a stable identifier pending a global
-renaming pass, and the historical stage recorded in the staging metadata
-takes priority over the name prefix. SC020 and rhotacism jointly account for
-the fate of the remaining `*z`, but their sections are separated by
-intervening executable stages. Their thematic connection does not determine
-their publication positions.
-
-### Completed English ai contraction (SC004, treated in Chapter 4)
-
-The English outcome of stressed/root \emph{*ai} is \emph{*ā}. Versloot
-distinguishes an early velar-conditioned Frisian contraction from later
-non-velar treatment, with mutation and delabialization intervening
-[@Versloot2017, pp. 302--309, 316]. His wave account is an author's
-interpretation, not CAPR's own genealogy. CAPR now places completed English
-contraction on the daughter branch, while preserving the distinct possibility
-of a narrower conditioned ancestral onset
-[@Campbell1939, pp. 90–91; @Versloot2017, pp. 295–297, 318].
-This local decision does not select every component of the ancestral inventory.
-
-The current [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization)
-models English contraction after
-[SC101 EAFLongAFronting](#rule-EAFLongAFronting). The new ai-derived
-\emph{*ā} escaped the earlier fronting of inherited oral \emph{*ā};
-Campbell states that inference and Ringe and Taylor retain it
-[@Campbell1959, pp. 52--53, §132; @RingeTaylor2014, pp. 169--170].
-Soul provides another implementation boundary at interstress raising, not
-the sole historical argument or proof of inherited contraction.
-
-Fulk offers a materially different reconstruction. He allows fronting of the
-nucleus before contraction and prefers a surviving \emph{*æi}, with
-back-vowel restoration and subsequent English generalization of an unfronted
-paradigmatic alternant yielding \emph{*ā}. Paradigms with consistent
-\emph{*j} conditioning need not participate in that restoration
-[@Fulk1998, pp. 143--145]. This is not Campbell's completed-contraction
-argument in different terminology: it preserves a different intermediate
-and invokes paradigmatic levelling. Ringe and Taylor's warning that
-diphthong nuclei need not behave like the plain short vowel likewise
-qualifies, rather than independently proves, Campbell's ordering
-[@RingeTaylor2014, pp. 170--175]. CAPR retains the conventional regular
-phonological scaffold; adopting Fulk's alternative would require a separate
-assessment of its conditioned alternations and the evidence for levelling.
-
-Fulk's reconstruction demonstrates that several objections to shared
-Anglo-Frisian developments are not decisive under his premises, not that
-those developments have been proved inherited. His final displayed sequence
-is specifically Northumbrian, with qualifications for other English dialects,
-and is not a complete West Saxon chronology [@Fulk1998, p. 153]. He
-explicitly calls his reconstruction biased toward the Anglo-Frisian
-hypothesis, finds no compelling reason for placing palatalization so early
-apart from that interpretation, and states that the hypothesis is not proved
-[@Fulk1998, p. 154]. Those reservations are part of his conclusion,
-not objections supplied only by later critics.
-
-The unstressed development `*ai > *ē` (in final and nonfinal syllables) is a
-separate and earlier Proto-Northwest Germanic change (SC014), discussed in
-Chapter 2; its corpus witnesses are the dative-singular endings of `span`
-([spánnai]{.recon} 'span' > *spanne* 'span') and `meed` ([mízdai]{.recon}
-'meed' > *meorde* 'meed').
-
-### Anglo-Frisian brightening (SC043, treated in Chapter 4)
-
-The fronting of low \emph{*a} to \emph{*æ} outside nasal environments is
-traditionally called Anglo-Frisian brightening. The name does not establish
-one inherited event. It executes later in the cascade than the changes of
-this chapter, so its full section appears in Chapter 4; it is introduced here
-because it anchors the "Anglo-Frisian" label that names this period. Campbell
-gives the classical statement: "By a very early change Prim. Gmc. `a > æ` in
-OE and OFris. when not followed by a nasal consonant"
-[@Campbell1959, p. 52, §131].
-The traditional name also appears in modern comparative treatments; it
-does not independently establish a shared event [@Fulk2018, pp. 72–73].
-
-The change is notable for what follows it: OE Breaking presupposes the fronted
-input; OE a-Restoration partially undoes it in back-vowel environments. The
-three-change sequence is the conventional English working account, but its
-components and conditioning remain individually arguable. Versloot proposes
-restricted early fronting and late e-breaking; final forms can coincide under
-front-and-restore and never-front histories
-[@Versloot2025, pp. 123, 125--128, 131--135].
-
-Campbell notes that English and Frisian may not simply reflect one
-undifferentiated shared prehistoric event, and Ringe and Taylor leave open
-whether the wider spread of fronted outcomes happened mainly on the continent
-or in Britain [@RingeTaylor2014, pp. 60--62]. CAPR's implementation treats the
-stressed English component separately from the retained unstressed and
-final-vowel representations.
-
-The completed ordinary stressed component is now characterized on the
-English daughter under Campbell's conventional working chain
-[@Campbell1939, pp. 90--91; @Campbell1959, pp. 52--53].
-Ringe and Taylor's diphthong-nucleus objection remains explicit
-[@RingeTaylor2014, pp. 170--175]; earlier restricted ancestral tendencies
-are not excluded. English plain-a/au process identity is distinct from
-inherited stem identity, and their current serialization is retained.
-The unstressed and final-vowel contributions are not assigned the same
-date from this argument. This local adoption does not select the complete
-ancestral inventory.
-
-## Cascade vs. historical order in this chapter
-
-The sections follow executable serialization so that derivations are inspectable.
-That order is not an independently demonstrated total historical chronology.
-The broader final-z loss, later northern loss and rhotacism are distinguished
-by their actual environments [@RingeTaylor2014, pp. 44--45;
-@Crist2002, pp. 1, 4].
-
-Earlier-stage proxies remain in this editorial corridor. The cluster change
-represented by [SC022 PNWGmcMnDissimilation](#rule-PNWGmcMnDissimilation)
-and final-n loss represented by
-[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) are classified as
-Common Germanic/Proto-Germanic despite retained name prefixes
-[@Fulk2018, p. 121; @Ringe2017, pp. 101--103].
-The retired unstressed-o raising is not an active member. Book order,
-computational position and historical stage must remain separate.
-
-
-## West Germanic final \emph{*z}-deletion
-
-### Historical discussion
-
-Word-final \emph{*z} in unstressed syllables was lost in Proto-West Germanic. Ringe and Taylor state the change for the whole branch and illustrate it with the nominative plural \emph{*dagōz} > \emph{*dagō} and the consonant-stem nominative \emph{*fadurz} > \emph{*fadur}, noting that the ending is lost after consonants as well as after vowels [@RingeTaylor2014, pp. 44--45, §3.1.1]. Crist's handout formulates the same development and its Ingvaeonic sequels [@Crist2002, p. 2, §§5--6]. The change is pan-West-Germanic, not specifically Ingvaeonic: every West Germanic daughter shows the loss, and the Frienstedt comb inscription \emph{kaba} < \emph{*kambaz} 'comb' (c. 250--300 CE) supplies early epigraphic confirmation [@Fulk2018, p. 25, n. 1].
-
-The conditioning segment is specifically the voiced sibilant \emph{*z}, never \emph{*s}: Ringe and Taylor's near-minimal pair of nominative singular \emph{*dagaz} > \emph{*dag} beside genitive singular \emph{*dagas}, which keeps its sibilant into Old English \emph{dæġes}, shows that the change reads the Verner voicing distinction [@RingeTaylor2014, p. 212, §6.1]. Where the handbooks disagree about whether a given ending had \emph{*-s} or \emph{*-z} — as for the nominative plural \emph{*-ōz} — the disagreement matters directly to whether this rule applies [@RingeTaylor2014, pp. 115--116, §4.2.1].
-
-This is the middle of three historically distinct final-\emph{*z} developments, and Ringe and Taylor explicitly separate it from the later loss in stressed monosyllables, citing Crist's demonstration that they are two changes [@RingeTaylor2014, pp. 44--45, §3.1.1]. Earlier, the consonant-stem (root-noun) nominatives of monosyllables had already generalized endinglessness before Proto-West Germanic ([SC096 RootNounNomZLoss](#rule-RootNounNomZLoss)), so forms like \emph{*bōkz} 'book' never reach this rule with their marker intact. Later, and only in the north, \emph{*z} was lost in stressed monosyllables with compensatory lengthening ([SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss)); the present rule leaves stressed monosyllables untouched. Older accounts that grouped all of these under one loss of final \emph{*z}, such as Campbell's, are superseded by this three-way division [@Campbell1959, p. 166]. Barrack's cascade stands closer to the older grouping: his rules 404a--e treat rhotacism and the losses and retentions of \emph{*z}/R as one West Germanic family [@Barrack1975, pp. 101--102], with the deletion of R after a vowel as rule 404c [@Barrack1975, p. 102], and he states final \emph{*a} syncope separately as West Germanic rule 331.4b [@Barrack1975, p. 78]. His subdivision thus cuts the material differently from the three-way division adopted here; since his rule numbers are Campbell paragraph anchors and his orderings formal rather than chronological [@Barrack1975, pp. 21, 34], the difference is one of analysis, not of additional evidence against the Ringe--Taylor--Crist sequence.
-
-At the boundary with Chapter 2's Northwest Germanic sequence, the derivation of *ræste* 'rest' shows that final \emph{*ō}-raising ([SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising)) must precede this rule: raising applies to \emph{*-ō} but not to \emph{*-ōz}, whose final vowel is still sheltered by the sibilant when raising runs [@RingeTaylor2014, pp. 15--16, 24]. On the later side, Ringe and Taylor order the loss of \emph{*z} before the loss of word-final bare \emph{*-a}, since \emph{*dagaz} first becomes \emph{*daga} and only then \emph{*dag} [@RingeTaylor2014, pp. 45--46, §3.1.2].
-
-### SC020. West Germanic final \emph{*z}-deletion (`EAFFinalZDeletion`) {#rule-EAFFinalZDeletion}
-
-```foma
-define EAFFinalZDeletion Ctx([
-    [{*z} -> 0 ||
-    .#. ?* EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
-    .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
-]);
-```
-
-The rule deletes word-final \emph{*z} in unstressed syllables, stated through two environments. The first clause covers polysyllables, where the final syllable of these corpus forms is unstressed: this is the ordinary case, with 110 corpus derivations, such as PGmc [bárdaz]{.recon} 'beard' on its way to OE *beard* 'beard' and [rástōz]{.recon} 'rest' on its way to *ræste* 'rest'. The second clause covers post-consonantal \emph{*z} in monosyllables. By the time this rule runs, [SC096 RootNounNomZLoss](#rule-RootNounNomZLoss) has already removed the genuine root-noun nominative endings, so the only form reaching the second clause is [fríjōndz]{.recon} 'friend', contracted to monosyllabic \emph{*fríundz} by [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction); its ending, like that of \emph{*fadurz}, stood in an unstressed syllable when the Proto-West Germanic change applied and so belongs here rather than to the root-noun development [@RingeTaylor2014, pp. 44--45, §3.1.1]. Stressed monosyllables ending in vowel plus \emph{*z} meet neither clause and are left for [SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss).
-
-The polysyllabic environment counts trimoric vowels as nuclei as well as bimoric vowels. Ringe and Taylor's contrast between the trimoric nominative plural ending in \emph{*gebō̄z} and the bimoric genitive singular ending in \emph{*gebōz} requires loss of \emph{*z} in both, without merging their quantities: the former leads to OE *ġiefa* 'gifts', the latter to *ġiefe* 'of a gift' [@RingeTaylor2014, p. 59]. The extra trimoric symbol in the first environment represents this quantity distinction; it does not extend the rule to stressed monosyllables.
-
-The chronology of word-final \emph{*z}-loss is unusually well delimited: *ræste* 'rest' supplies its early boundary, while later weak syllables supply its late boundary.
-
-Before [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), PGmc [rástōz]{.recon} 'rest' yields [*rast*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420:1"} rather than expected OE *ræste* 'rest'. After [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering), PGmc [bébruz]{.recon} 'beaver' yields [*befro*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420:2"} rather than expected *befer* 'beaver', PGmc [kwéðuz]{.recon} 'cud' yields [*cwedo*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420:3"} rather than expected *cwedu* 'cud', and PGmc [félθuz]{.recon} 'field' yields [*feldo*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2420:4"} rather than expected *feld* 'field', alongside eight other newly failing rows. Final \emph{z}-loss therefore follows [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising) and precedes [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering).
-
-The [rástōz]{.recon} 'rest' derivation fixes the local relation to [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising). The distant boundary at [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering) shows only that word-final \emph{*z}-loss precedes the later weak-syllable sequence; its placement within that wider interval follows the handbook chronology after final \emph{*ō}-raising.
 
 ## Early apocope in unstressed words
 
@@ -2627,58 +2944,6 @@ final-r reflex alone cannot establish English retention
 @Stiles2013, pp. 15--16; @Fulk2018, pp. 129--130, §6.16;
 @Bosworth1859, p. 20, lines 25--27].
 
-## Monosyllabic lengthening before final \emph{r}
-
-The model admits Old English *þǣr* ‘there’ and *hwǣr* ‘where’ from
-source-supported short-*a* antecedents. Their quantity and the date of the
-lengthening remain qualified: the forms do not establish a Proto-Germanic
-date, and they do not determine the order of
-[SC015 PNWGmcILowering](#rule-PNWGmcILowering).
-
-### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening}
-
-```foma
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
-```
-
-The early working placement preserves inherited final \emph{r} before
-rhotacism, so secondary \emph{r} does not trigger the rule. The guard also
-excludes disyllabic forms. This is a general formalization of the two
-admitted witnesses, not a lexical exception list or a claim of strict
-relative chronology against
-[SC015 PNWGmcILowering](#rule-PNWGmcILowering) or
-[SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering).
-
-Hill's comparison of monosyllabic local with longer directional
-forms supplies a broader phonological argument than the two selected
-adverbs alone; the pan-Germanic extension additionally involves his
-Scandinavian levelling analysis. Ringe and Taylor allow deictic stress
-or reanalysis involving *hēr* 'here'. The long adverbs therefore
-motivate the working generalization without uniquely deciding its
-cause or date [@Hill2017, pp. 142--148;
-@RingeTaylor2014, p. 65; @Stiles2013, pp. 15--16].
-
-The short neuter *dor* 'door', compared with OS *dor* and OHG *tor*,
-is distinct from feminine *duru* 'door'; the selected direct cell
-must not be replaced by the latter paradigm
-[@Fulk2018, pp. 56--57, §4.3; @RingeTaylor2014, p. 385].
-In the controlled early-apocope experiment, placing this unchanged
-rule before [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope)
-makes it see still-suffixed \emph{*dorą}. No lengthening occurs,
-and subsequent loss gives short *dor*. The same two there/where
-applications survive, while z has not yet supplied secondary r.
-This establishes a viable executable prerequisite for that candidate,
-not a newly proved historical edge. The production order is unchanged.
-
 ## West Germanic rhotacism
 
 ### Historical discussion
@@ -2697,7 +2962,7 @@ define EAFRhotacism [
 ];
 ```
 
-Breaking supplies the decisive upper boundary. If rhotacism is delayed until after [SC044 OEBreaking](#rule-OEBreaking), PGmc [mízdai]{.recon} ‘meed’ yields [*merde*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2608" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2608:1"} rather than expected OE *meorde* ‘meed’. Moving rhotacism earlier within the tested range changes no output.
+Breaking supplies the decisive upper boundary. If rhotacism is delayed until after [SC044 OEBreaking](#rule-OEBreaking), PGmc [mízdai]{.recon} ‘meed’ yields [*merde*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2873" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2873:1"} rather than expected OE *meorde* ‘meed’. Moving rhotacism earlier within the tested range changes no output.
 
 The lexical evidence thus supplies a terminus ante quem but no terminus post quem. The lower boundary rests on the historical analyses cited above: Ringe and Taylor put rhotacism at the end of the sequence of \emph{*z}-losses — "first \emph{*z} was lost in a variety of environments ..., then all surviving \emph{*z} became \emph{*r}" [@RingeTaylor2014, p. 87, §3.3.1] — and Crist observes that the deletions distinguish \emph{*z} from \emph{*r} and so must precede the merger [@Crist2002, pp. 2--3]. The rule is accordingly ordered after the three final-\emph{*z} losses ([SC096 RootNounNomZLoss](#rule-RootNounNomZLoss), [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion), and [SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss)) and before breaking, so that the derivation follows the reconstructed chronology.
 
@@ -2963,8 +3228,8 @@ define EAFLongANasalRounding [
 The rule consumes the \emph{*ā} created by
 [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering): displacing the lowering
 after this rule leaves the nasalization without an input, and [mḗnōθz]{.recon}
-‘month’ surfaces as [*mānaþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2874" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2874:1"} in place of OE *mōnaþ* ‘month’, [spḗnuz]{.recon}
-‘spoon’ as [*spān*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2875" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2875:1"} in place of *spōn* ‘spoon’. Its output is consumed in turn by
+‘month’ surfaces as [*mānaþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3139" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3139:1"} in place of OE *mōnaþ* ‘month’, [spḗnuz]{.recon}
+‘spoon’ as [*spān*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3140" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3140:1"} in place of *spōn* ‘spoon’. Its output is consumed in turn by
 [SC104 EAFNasalizedLowRounding](#rule-EAFNasalizedLowRounding), which supplies
 the rounded vowel that the two words actually show.
 
@@ -2974,7 +3239,7 @@ creates a new long \emph{ā}, and that vowel was never nasalized and never
 rounded before nasals: *stān* ‘stone’ and *hām* ‘home’ keep \emph{ā}. Stating
 the monophthongization before this rule makes the new vowel eligible for
 nasalization and hence for rounding, and the cascade then wrongly yields
-[*stōn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2885" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2885:1"} and [*hōm*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2885" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2885:2"}. This is the same chronological inference
+[*stōn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3150" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3150:1"} and [*hōm*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3150" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3150:2"}. This is the same chronological inference
 Campbell draws for the fronting: the treatments of the old low vowel were
 complete, or at least under way, before \emph{ai}-monophthongization supplied a
 new one [@Campbell1959, pp. 52--53, §132; @RingeTaylor2014, pp. 169--170].
@@ -3069,8 +3334,8 @@ The counterpart is what the rule leaves alone. [stáinaz]{.recon} ‘stone’ an
 [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization), which follows
 this rule, and their vowel was never nasalized; they surface as *stān* ‘stone’ and
 *hām* ‘home’. Placing the monophthongization before the nasalization and the rounding
-makes that vowel eligible and the cascade then yields [*stōn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2980" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2980:1"} and
-[*hōm*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2981" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2981:1"}, which is the chronological inference Campbell draws for the
+makes that vowel eligible and the cascade then yields [*stōn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3245" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3245:1"} and
+[*hōm*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3246" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3246:1"}, which is the chronological inference Campbell draws for the
 treatments of the old low vowel generally
 [@Campbell1959, pp. 52--53, §132; @RingeTaylor2014, pp. 169--170].
 
@@ -3093,12 +3358,12 @@ define EAFLongAFronting [
 ];
 ```
 
-The first clause fronts \emph{*ā} before any oral consonant other than \emph{*w}; the second admits the fronting before \emph{*w} exactly when a high front vocalic follows. The two corpus witnesses of the \emph{w} condition form a minimal contrast. [sḗaną]{.recon} 'to sow', whose hiatus-filling \emph{w} is supplied by [SC102 EAFHiatusWInsertion](#rule-EAFHiatusWInsertion), reaches this rule as \emph{*sāwaną} and is left unfronted, surfacing as *sāwan* 'to sow'; were the \emph{w}-block removed, the cascade would deliver [*sǣwan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3004" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3004:1"} instead. [lḗwijaną]{.recon} 'to betray', whose inherited \emph{w} is followed by \emph{*i}, is fronted by the second clause to \emph{*lǣwijaną} at this rule's own stage — before, and independently of, the much later i-umlaut — and surfaces as *lǣwan* 'to betray'.
-The rule consumes the \emph{*ā} created by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering); displaced before the lowering, it has nothing to front, and [skḗpą]{.recon} 'sheep' surfaces as [*sċāp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005:1"} rather than OE *sċēap* 'sheep', [jḗrą]{.recon} 'year' as [*ġār*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005:2"} rather than *ġēar* 'year', [slḗpaną]{.recon} 'to sleep' as [*slāpan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3005:3"} rather than *slǣpan* 'to sleep'.
+The first clause fronts \emph{*ā} before any oral consonant other than \emph{*w}; the second admits the fronting before \emph{*w} exactly when a high front vocalic follows. The two corpus witnesses of the \emph{w} condition form a minimal contrast. [sḗaną]{.recon} 'to sow', whose hiatus-filling \emph{w} is supplied by [SC102 EAFHiatusWInsertion](#rule-EAFHiatusWInsertion), reaches this rule as \emph{*sāwaną} and is left unfronted, surfacing as *sāwan* 'to sow'; were the \emph{w}-block removed, the cascade would deliver [*sǣwan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3269" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3269:1"} instead. [lḗwijaną]{.recon} 'to betray', whose inherited \emph{w} is followed by \emph{*i}, is fronted by the second clause to \emph{*lǣwijaną} at this rule's own stage — before, and independently of, the much later i-umlaut — and surfaces as *lǣwan* 'to betray'.
+The rule consumes the \emph{*ā} created by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering); displaced before the lowering, it has nothing to front, and [skḗpą]{.recon} 'sheep' surfaces as [*sċāp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270:1"} rather than OE *sċēap* 'sheep', [jḗrą]{.recon} 'year' as [*ġār*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270:2"} rather than *ġēar* 'year', [slḗpaną]{.recon} 'to sleep' as [*slāpan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270:3"} rather than *slǣpan* 'to sleep'.
 
-Two later boundaries carry real historical content. First, the fronting must precede the completion of [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization): the \emph{ā} that arose from \emph{*ai} was never fronted — *stān* 'stone', *hām* 'home', *lāþ* 'hostile', *rāp* 'rope', *tācn* 'token', *gāst* 'spirit' all keep the back vowel. Campbell draws exactly this chronological inference [@Campbell1959, pp. 52--53, §132], and Ringe and Taylor endorse it as cogent [@RingeTaylor2014, pp. 169--170]; in the present cascade the inference is enforced by rule order, and displacing the fronting after the monophthongization wrongly yields [*lǣþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007:1"}, [*rǣp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007:2"}, [*tǣcn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007:3"}, [*sǣwol*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007:4"}, and [*ġēast*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3007:5"}. Historically the two changes may well have overlapped in time; the discrete ordering is the grammar's way of stating that inherited \emph{ā} had been fronted before the new \emph{ā} arose.
+Two later boundaries carry real historical content. First, the fronting must precede the completion of [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization): the \emph{ā} that arose from \emph{*ai} was never fronted — *stān* 'stone', *hām* 'home', *lāþ* 'hostile', *rāp* 'rope', *tācn* 'token', *gāst* 'spirit' all keep the back vowel. Campbell draws exactly this chronological inference [@Campbell1959, pp. 52--53, §132], and Ringe and Taylor endorse it as cogent [@RingeTaylor2014, pp. 169--170]; in the present cascade the inference is enforced by rule order, and displacing the fronting after the monophthongization wrongly yields [*lǣþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272:1"}, [*rǣp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272:2"}, [*tǣcn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272:3"}, [*sǣwol*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272:4"}, and [*ġēast*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3272:5"}. Historically the two changes may well have overlapped in time; the discrete ordering is the grammar's way of stating that inherited \emph{ā} had been fronted before the new \emph{ā} arose.
 
-Second, the fronting must precede [SC056 OEWsPalatalDiphthongization](#rule-OEWsPalatalDiphthongization), which operated on the already-fronted vowel: \emph{ǣ} > \emph{ēa} after the palatals, as in *sċēap* 'sheep' and *ġēar* 'year' [@Campbell1959, pp. 69--70, §185; @RingeTaylor2014, pp. 215--216, §6.5.1]. Displaced after the diphthongization, the cascade yields [*sċǣp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3009" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3009:1"} and [*ġǣr*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3009" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3009:2"} instead.
+Second, the fronting must precede [SC056 OEWsPalatalDiphthongization](#rule-OEWsPalatalDiphthongization), which operated on the already-fronted vowel: \emph{ǣ} > \emph{ēa} after the palatals, as in *sċēap* 'sheep' and *ġēar* 'year' [@Campbell1959, pp. 69--70, §185; @RingeTaylor2014, pp. 215--216, §6.5.1]. Displaced after the diphthongization, the cascade yields [*sċǣp*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3274" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3274:1"} and [*ġǣr*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3274" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3274:2"} instead.
 
 \newpage
 
@@ -3326,7 +3591,7 @@ in *ymbe* 'around'; weak-final *and* 'and' and stressed *ġiest* 'guest' /
 [@RingeTaylor2014, pp. 41--42, 55, 57--58; @Campbell1959, p. 283].
 
 The computational retained-i counterfactual for you yields a predicted
-[*īei*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3237" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3237:1"}, not a source-backed strong Old English spelling: the
+[*īei*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3502" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3502:1"}, not a source-backed strong Old English spelling: the
 existing w-loss before i intervenes before mutation. It tests the
 represented alternative context, not an additional attestation.
 Unmarked evaluation explicitly selects strong-final citation context;
@@ -3658,7 +3923,7 @@ produce different lexical consequences.
 Two further distinctions are essential to their relative chronology. First,
 the raising of inherited Germanic \emph{*e} to \emph{*i} before a following
 high front vocoid is much earlier than Old English i-umlaut. Ringe reconstructs
-PGmc [giftiz]{.recon .iv lang=pgmc sort=giftiz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3569" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3569:1"} 'gift', with OE plural *ġifta*
+PGmc [giftiz]{.recon .iv lang=pgmc sort=giftiz source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3834" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3834:1"} 'gift', with OE plural *ġifta*
 'wedding', and discusses that earlier raising separately
 [@Ringe2017, p. 135, pp. 151--153]. Ringe and Taylor likewise caution that
 raising of inherited \emph{*e} occurred hundreds of years before the Old
@@ -3734,7 +3999,7 @@ define EAFAiMonophthongization Ctx([
 ]);
 ```
 
-The soul form fixes the relation to interstress raising. If the monophthongization is delayed until after that change, PGmc [sáiwalō]{.recon} 'soul' yields [*sāwel*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3645" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3645:1"} rather than expected OE *sāwol* 'soul'. An earlier placement changes no output. This shows that [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization) must come before [SC036 OEInterStressRaising](#rule-OEInterStressRaising) in the modeled sequence.
+The soul form fixes the relation to interstress raising. If the monophthongization is delayed until after that change, PGmc [sáiwalō]{.recon} 'soul' yields [*sāwel*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3910" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3910:1"} rather than expected OE *sāwol* 'soul'. An earlier placement changes no output. This shows that [SC004 EAFAiMonophthongization](#rule-EAFAiMonophthongization) must come before [SC036 OEInterStressRaising](#rule-OEInterStressRaising) in the modeled sequence.
 
 The unstressed development \emph{*ai > *ē} in final and nonfinal syllables is a separate and earlier change; see [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization).
 
@@ -4149,8 +4414,16 @@ gemination but does not resolve the different root histories
 [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) therefore remains
 a disclosed support proxy for the three selected show cells, not an
 established general singleton sound law or a newly dated West Saxon event.
+Both Old English models call the same relation through the stage label
+`SC047NarrowAw`; the label does not denote a second treatment.
 
-### SC034. Retained show long-diphthong proxy (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
+### SC034. Retained show long-diphthong stage (`SC047NarrowAw`) {#rule-SC047NarrowAw}
+
+```foma
+define SC047NarrowAw OEAwLongDiphthong;
+```
+
+### SC034. Shared show long-diphthong relation (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
 
 ```foma
 define OEAwLongDiphthong Ctx([
@@ -4415,7 +4688,7 @@ define OEWICombinativeUUmlaut Ctx([
 ]);
 ```
 
-The *wuduwe* ‘widow’ derivation answers one narrow question about \emph{wi}-forms. If [SC039 OEWICombinativeUUmlaut](#rule-OEWICombinativeUUmlaut) is delayed until after [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering), PGmc [wíduwōn]{.recon} ‘widow’ yields [*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4326" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4326:1"} rather than expected OE *wuduwe*. This one-sided witness requires combinative u-umlaut to precede medial lowering and supplies no lower boundary.
+The *wuduwe* ‘widow’ derivation answers one narrow question about \emph{wi}-forms. If [SC039 OEWICombinativeUUmlaut](#rule-OEWICombinativeUUmlaut) is delayed until after [SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering), PGmc [wíduwōn]{.recon} ‘widow’ yields [*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4599" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4599:1"} rather than expected OE *wuduwe*. This one-sided witness requires combinative u-umlaut to precede medial lowering and supplies no lower boundary.
 
 
 ### Historical limits of the represented account
@@ -4448,36 +4721,6 @@ that inference. Bülbring's account places a two-step development around
 steps or a new ordering against ordinary back umlaut
 [@Barrack1975, pp. 63--65, rules 210, 212, 218, 220;
 @Bulbring1902, pp. 106--107, §264; @HoggGrammar2011, pp. 162--163, §5.112].
-
-## Final bare-\emph{a} loss
-
-### Historical discussion
-
-The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes the early loss of vowels which had already been absolutely final in Indo-European from the later loss of protected \emph{*a}; the latter includes the endings represented by nominative \emph{*stainaz} and accusative \emph{*stainam}. His subsequent reference to final loss introduces a separate discussion of prehistoric English medial syncope, not a new Old English date for the final loss [@Campbell1959, pp. 137--138, §331, especially §331.4 and n. 4; p. 143, §341].
-
-Ringe and Taylor reconstruct West Germanic loss of unstressed short oral \emph{*a} and nasal \emph{*ą}, word-finally or before final \emph{*z}. Fulk likewise distinguishes this loss from subsequent reductions and states that it was independent of the weight of the preceding syllable [@RingeTaylor2014, pp. 44--47, §3.1.2; @Fulk2018, p. 91, §5.6]. The conditioning is phonological and prosodic, not membership in a declension. Retention before final \emph{*s}, contrasted with loss in \emph{*-az}, is particularly important: a rule deleting a vowel before any final consonant would be too broad.
-
-Loss of \emph{*z} before apocope is the economical West Germanic analysis, not a logical consequence of an endingless descendant. Old Norse demonstrates the possibility of the opposite order. The West Germanic survival of vowels before \emph{*s} and \emph{*r} favors the \emph{*z}-first account, while the possible Matronae-name counterexamples have uncertain linguistic affiliation and different syllabic positions [@RingeTaylor2014, p. 46]. The Frienstedt comb inscription \emph{kaba} 'comb', interpreted as \emph{kamba} and dated approximately 250--300 CE, provides a more concrete local witness: on that interpretation, \emph{*z} has gone while \emph{*a} remains. Fulk expressly cautions against extending that date to completed \emph{*z}-loss throughout West Germanic [@Fulk2018, p. 25, n. 1]. Neither observation supplies an exact universal date for apocope; the runic and Latinized evidence remains qualified [@RingeTaylor2014, p. 45, n. 4].
-
-Loss of exposed unstressed short oral \emph{*a} could strand a glide, as in masculine nominative singulars of light ja-stems after final \emph{*z} loss. Both historical models place short oral loss before West Germanic j-gemination ([SC010 PWGmcJGemination](#rule-PWGmcJGemination)); they differ on short nasal loss. This historical distinction cannot be read off the compatibility cascade: its bare-vowel deletion fragment follows gemination and treats only the oral vowel [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
-
-### SC041. Loss of final bare \emph{*a} (`PWGmcFinalBareALoss`) {#rule-PWGmcFinalBareALoss}
-
-```foma
-define PWGmcFinalBareALoss Ctx([
-    {*a} -> 0 || _ .#.
-]);
-```
-
-This is a narrower proxy than the historical change. It deletes an unaccented, short, oral final \emph{*a}; it does not delete nasal \emph{*ą}, long \emph{*ā}, stressed \emph{*á}, or a vowel still protected by a consonant. Nasal endings have a separate executable treatment, including [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope); that division of labor does not establish an Old English date for their historical loss.
-
-The compatibility census contains seventy applications, all with selected inputs ending in \emph{*-az}. That agreement is a consequence of the inputs and preceding sound changes, not a grammatical condition on the rule. The inherited oblique used for *fyrhte* 'fright' is among them, so they are not simply seventy nominatives of one declension. The selected \emph{*stáinaz} gives *stān* 'stone'; an accusative discussed in the comparative literature is not silently substituted for this selected nominative. Nasal-final *horn* 'horn', the infinitive *bacan* 'bake', and consonant-protected *bannes* 'ban' do not undergo this particular operation.
-
-[SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion) exposes the final vowel in \emph{*bárdaz} and \emph{*kámbaz}, giving the immediately pre-loss forms \emph{*bárda} and \emph{*kámba}. The live rule removes their final vowel and eventually gives *beard* 'beard' and *camb* 'comb'. Moving it before the exposing loss instead gives [bearda]{.pred example-input="*bárdaz" example-stage=PGmc example-expected=beard source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4384" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4384:1"} and [camba]{.pred example-input="*kámbaz" example-stage=PGmc example-expected=camb source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4384" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4384:2"}. This is feeding across a broad computational interval, not evidence that the two historical changes were adjacent.
-
-The relationship to [SC046 OEARestoration](#rule-OEARestoration) is different. In the live order, apocope removes a potential back-vowel trigger before restoration can use it: loss therefore bleeds restoration. For *cræft* 'craft' and *dæġ* 'day', delaying loss leaves a trigger present and gives [craft]{.pred example-expected=cræft source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4386" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4386:1"} and [dag]{.pred example-expected=dæġ source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4386" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4386:2"}. This does not mean that restoration requires an environment created by apocope; it is the environment destroyed by apocope that matters. The source account of restoration independently requires a surviving back vowel after the relevant consonantal material [@RingeTaylor2014, pp. 189--190, §6.3.1].
-
-The selected fright derivation imposes another, explicitly computational requirement: loss exposes final \emph{*n} for [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss). That visibility dependency is not independent proof of adjacent historical dates. The later position in the compatibility reference is an implementation accommodation retained for replay. In A and B2 the operation runs before gemination, as described above. The compatibility census does not certify the earlier history of nasal endings, stranded glides, or every selected paradigm cell.
 
 ## Stem-final n-loss after long i
 
@@ -4515,10 +4758,10 @@ derivation. Final ending loss exposes \emph{*fúrxtīn}; early loss of
 \emph{*n}, mutation and later shortening yield *fyrhte* 'fright'.
 This selected encoding imposes two implementation boundaries. Before
 [SC041 PWGmcFinalBareALoss](#rule-PWGmcFinalBareALoss), PGmc
-\emph{*fúrxtīnaz} ‘fright’ yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4426" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4426:1"} rather than expected OE *fyrhte* ‘fright’.
+\emph{*fúrxtīnaz} ‘fright’ yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4669" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4669:1"} rather than expected OE *fyrhte* ‘fright’.
 After [SC072
 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), PGmc
-\emph{*fúrxtīnaz} again yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4429" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4429:1"} rather than expected *fyrhte* 'fright'.
+\emph{*fúrxtīnaz} again yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4672" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4672:1"} rather than expected *fyrhte* 'fright'.
 The former boundary exposes the segment; the latter keeps its long-vowel
 environment visible. Neither dates the loss to a late post-apocope period.
 
@@ -4596,7 +4839,7 @@ identify levelling from inflected forms there
 [@Campbell1959, p. 61, §158; @Luick1914, pp. 152--153, §161].
 
 Moving the operation before z-loss still gives
-[rasta]{.pred example-input="*rástōz" example-stage=PGmc example-expected=ræste source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4507:1"}
+[rasta]{.pred example-input="*rástōz" example-stage=PGmc example-expected=ræste source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4750" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4750:1"}
 instead of *ræste* 'rest'. This trial also crosses nasal-ending exposure;
 its changed nominatives are not additional witnesses specifically for
 z-loss. Moving it after final support changes twenty-one finals, whereas
@@ -4639,7 +4882,7 @@ by restoration. In the infinitive the following \emph{*a} is still present
 at restoration. In the reconstructed neuter plural of 'net', \emph{*u}
 can trigger restoration before its loss. The front-vowel infinitive
 *wæscan* 'wash' remains unexplained by either derivation. Applying the wider
-retention condition at first fronting also gives predicted [raste]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4550" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4550:1"}
+retention condition at first fronting also gives predicted [raste]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4793" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4793:1"}
 for the selected input of *ræste* 'rest'. The historical force of that
 comparison depends on the reconstruction of the stem. Wright and Wright
 discuss *rest* under i-umlaut in §56
@@ -4711,7 +4954,7 @@ Slay requires breaking to receive the fronted root vowel:
 \emph{*sláxan-} → \emph{*slæxan-} → \emph{*sleaxan-}. With the
 back-vowel fallback excluded, moving
 [SC044 OEBreaking](#rule-OEBreaking) before this stressed contribution
-leaves predicted [slæan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4622" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4622:1"}, rather than *slēan* 'slay'.
+leaves predicted [slæan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4865" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4865:1"}, rather than *slēan* 'slay'.
 The older whole-bundle trial's \emph{sleaan | slēaan} additionally
 activated an unsupported quantity shortcut; it was not a clean
 measurement of the fronting feeder alone.
@@ -4974,16 +5217,16 @@ brightening, \emph{ea} after breaking and \emph{ie} after mutation.
 At the same prebreaking state, with consonants and surviving \emph{i}
 held constant, reversing the vowel operations gives \emph{æ > e},
 not \emph{ea > ie}: revised \emph{e}-breaking leaves \emph{e}
-before \emph{lg}. The live remainder gives predicted [*belġ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4885" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4885:1"},
+before \emph{lg}. The live remainder gives predicted [*belġ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5128" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5128:1"},
 not *bielġ*. This supports the conventional West Saxon sequence for
 this covered-lateral witness [@RingeTaylor2014, p.243, §6.6.3].
 
 For *hliehhan*, the corresponding local comparison is \emph{æ > ea > ie}
 against \emph{æ > e > eo}, with both fricatives and \emph{j} unchanged
 inside that comparison. Moving mutation early while retaining breaking
-before fricative palatalization gives predicted [*hleohhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4892" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4892:1"}.
+before fricative palatalization gives predicted [*hleohhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5135" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5135:1"}.
 Moving the entire breaking rule later also lets both fricatives
-palatalize first and instead gives predicted [*hlehhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4894" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4894:1"}.
+palatalize first and instead gives predicted [*hlehhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5137" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5137:1"}.
 Neither reversed remainder restores \emph{ie}. Ringe and Taylor's
 reconstruction already marks a palatalized geminate before breaking;
 CAPR's explicit \emph{j}-adjacent consonantal rewrite follows it.
@@ -5056,8 +5299,8 @@ The live population concerns voiceless x, as in *hēafod* 'head' and
 *feohtan* 'fight', breaking removes the original front-vowel context:
 they do not change at this rule in the live derivation. Moving the rule
 before [SC044 OEBreaking](#rule-OEBreaking) instead consumes its velar
-trigger, yielding [feh]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4967" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4967:1"} from the endingless cattle input and
-[fehtan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4968" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4968:1"} from the fight infinitive. This is
+trigger, yielding [feh]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5210" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5210:1"} from the endingless cattle input and
+[fehtan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5211" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5211:1"} from the fight infinitive. This is
 counterbleeding protection, not direct feeding.
 
 *hliehhan* 'laugh' is a distinct live application: after breaking,
@@ -5070,7 +5313,7 @@ articulation [@Hogg1979, pp.90--92; @Fulk1998, pp.145--146].
 
 The distant *six* 'six' displacement test supplies only a broader
 constraint: after [SC060 OEWsPalatalUmlaut](#rule-OEWsPalatalUmlaut),
-PGmc [séxs]{.recon} ‘six’ yields [*sihs*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4981" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4981:1"} rather than expected
+PGmc [séxs]{.recon} ‘six’ yields [*sihs*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5224" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5224:1"} rather than expected
 OE *six*. Neither test dates voiced g. Its articulation and disputed
 merger are separately treated under
 [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization) and
@@ -5105,7 +5348,7 @@ define OEARestoration [FootCtx((
 
 The working account requires a stressed short front target and a historically back following vowel; stress on the target must not be confused with stress or subsequent changes in the following vowel. Singleton examples are strongest. Geminates include both *crabba* 'crab' and *racca* 'sailyard ring' as positives and *tæppa* 'tap' as a substantive negative. Neither a blanket geminate ban nor a special ban on *pp* is established. Evidence for *sk* and *st* does not equally license every *sC*, and the very limited *fC* evidence is specifically questioned by Hogg. A few consonant-plus-liquid forms do not establish an unrestricted extension to that class [@Campbell1959, p. 61, §§158--159; @HoggGrammar2011, pp. 93--96, §§5.35--37; @RingeTaylor2014, pp. 189--192].
 
-The executable receives fronted \emph{*æ} from [SC043 EAFBrightening](#rule-EAFBrightening). Moving restoration before that stage makes PGmc \emph{*bákaną} 'bake' yield [bæcan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:1"} rather than OE *bacan*, and PGmc \emph{*fáraną} 'fare' yield [færan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:2"} rather than *faran*. This demonstrates feeding within the adopted reconstruction, not an independent refutation of blocked fronting. The later boundary with [SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) also depends on exposure of the ending by [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope). Holding that exposure constant, nasalization before restoration gives [bæcan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:3"} and [wædan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:4"} instead of *bacan* 'bake' and *wadan* 'wade'. Exchanging the outer operations while leaving apocope between them instead retains the back roots but yields [bacen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:5"} and [waden]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5016:6"}. These are distinct computational interventions, not independent historical dating of all three processes.
+The executable receives fronted \emph{*æ} from [SC043 EAFBrightening](#rule-EAFBrightening). Moving restoration before that stage makes PGmc \emph{*bákaną} 'bake' yield [bæcan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:1"} rather than OE *bacan*, and PGmc \emph{*fáraną} 'fare' yield [færan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:2"} rather than *faran*. This demonstrates feeding within the adopted reconstruction, not an independent refutation of blocked fronting. The later boundary with [SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) also depends on exposure of the ending by [SC047 OEHeavySyllableNasalApocope](#rule-OEHeavySyllableNasalApocope). Holding that exposure constant, nasalization before restoration gives [bæcan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:3"} and [wædan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:4"} instead of *bacan* 'bake' and *wadan* 'wade'. Exchanging the outer operations while leaving apocope between them instead retains the back roots but yields [bacen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:5"} and [waden]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5259:6"}. These are distinct computational interventions, not independent historical dating of all three processes.
 
 The weak-noun plural must be distinguished from its nominative citation
 form. A protected secondary nasal leaves \emph{*flæskōn} 'flasks'
@@ -5126,7 +5369,7 @@ The unstressed linkers in *reġnboga* 'rainbow' and *eorþcunde* 'earthly'
 remain short \emph{æ} until
 [SC114 OENonHighSyn](#rule-OENonHighSyn). Restricting restoration alone,
 with the former broader back mutation, instead gives predicted
-[reġneafoga]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5037" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5037:1"}; that counterfactual is not the adopted derivation.
+[reġneafoga]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5280" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5280:1"}; that counterfactual is not the adopted derivation.
 Secondary low/front annotations survive the two rules and syncope before
 being decoded. Later weak-vowel processing still limits the representation
 of constructed subordinate-root controls; this does not establish a
@@ -5135,168 +5378,6 @@ historical date of stress loss [@PurnellRaimySalmons2019, pp. e461--e463;
 Ringe and Taylor's unstressed-vowel argument from *hegtis* 'witch'
 remains relevant, with its explicitly qualified syncope history
 [@RingeTaylor2014, p. 192].
-
-## Final short nasal low-vowel apocope
-
-### Early low-vowel loss and its nasal fragment
-
-The nasal deletion represented here belongs with
-[SC041 PWGmcFinalBareALoss](#rule-PWGmcFinalBareALoss), not with a
-separately established heavy-syllable Old English apocope. Ringe and
-Taylor treat oral and nasal short-final low-vowel loss together as a
-West Germanic development. Their comparative evidence includes *horn*
-'horn' and the vocalization of glides stranded by vowel loss. Fulk
-explicitly distinguishes this weight-independent loss from later,
-quantitatively conditioned high-vowel loss
-[@RingeTaylor2014, pp. 44--47, §§3.1.2--3.1.3;
-@Fulk2018, pp. 79--81, 91--92, §§5.2, 5.6].
-
-Campbell's discussion of protected endings and Hogg's account of earlier
-final-consonant and vowel losses provide the surrounding history
-[@Campbell1959, pp. 137--140, §331;
-@HoggGrammar2011, pp. 62--64, §§3.27--3.32].
-Campbell's separate discussion of nasal loss before fricatives does not
-date this apocope or secondary vowel nasalization
-[@Campbell1959, p. 166, §403].
-The later back-mutation discussion concerns a different interaction
-[@Campbell1959, pp. 85--86, §§205--206;
-@RingeTaylor2014, pp. 319--327, §6.9.4].
-
-### \CAPRRuleHeading{SC047. Final short nasal low-vowel apocope}{OEHeavySyllableNasalApocope} {#rule-OEHeavySyllableNasalApocope}
-
-```foma
-define OEHeavySyllableNasalApocope Ctx([
-    {*ą} -> 0 || OEAnyConsonant _ .#.
-]);
-```
-
-The retained identifier contains an obsolete heavy-syllable description.
-The operation has no weight restriction: both the light stem of *þæc*
-'roof' and the heavy stem of *horn* undergo loss. Its consonant class
-also includes the glides. That does not reconstruct their entire history:
-Ringe and Taylor derive \emph{*sarwą > *saru} and
-\emph{*rīkiją > *rīkī}, continued by *searu* 'device' and *rīce*
-'kingdom'. Their *mettas* 'foods' beside *mete* 'food' and OHG
-*beti* 'bed' support low-vowel loss and glide vocalization before
-j-gemination; the familiar geminate citation forms often reflect
-extension from other paradigm cells
-[@RingeTaylor2014, pp. 46--47].
-
-The long final vowel in \emph{*rīkī} matters: the source derives it
-from \emph{ij}, not from a single stranded \emph{j}. Staged
-nuclearization recovers this form and subsequently *rīċe*, while a
-surviving medial j still conditions gemination. It does not complete
-every derivation. Early \emph{*sarwą > *saru} loses the consonantal
-environment for breaking; the present restoration then gives
-\emph{*saru}, not *searu*. An oral-ending parallel likewise recovers
-\emph{*gelu} but not the complete history of *ġeolu* 'yellow'.
-The isolated direct branches are incomplete, but the history of *searu*
-is not unexplained: *searwes* 'of a device' preserves the environment for breaking,
-and Campbell, Hogg, and Hogg and Fulk explicitly extend its diphthong
-into the direct cases. This is positive evidence for analogy, not a
-repair inferred merely from a failed output. Ball and Stiles likewise
-derive the broken root of *ġeolu* from w-bearing forms; the direct
-\emph{*gelu} branch instead has a different regular continuation.
-The model has no paradigm-transfer operation
-[@Campbell1959, pp. 230--232, §§579--582;
-@HoggGrammar2011, p. 92, §5.32(4);
-@HoggFulk2011, pp. 22--26, §§2.27--2.33;
-@BallStiles1983, pp. 15--18, §4].
-
-The chronology itself has a published alternative. Hogg and Fulk
-prefer oral nominative loss before gemination but nasal accusative
-loss afterwards; their alternative, following Campbell and Dal,
-loses both early and extends geminates from other cells. Boutkan also
-prefers gemination before low apocope. These accounts must be compared
-as histories of paradigms, not chosen by the fit of citation forms
-[@HoggFulk2011, pp. 20--21, §2.23;
-@Boutkan1995, pp. 209--213, 435--436].
-
-The compatibility fragment deletes short final nasal \emph{*ą} after
-a consonant without testing syllable weight. It follows gemination,
-as does the oral fragment, and therefore does not implement the
-published split chronology. The two historical models put oral loss
-before gemination; A moves nasal loss there too, whereas B2 retains
-the nasal ending through gemination. Moving the nasal fragment alone
-removes triggers visible to u-lowering and exposes final consonants
-at a different point. These dependencies constrain implementation
-rather than date the historical changes. The secondary final
-n of *dōn* 'do' must likewise be exposed only after
-[SC023 PNWGmcNStemNLoss](#rule-PNWGmcNStemNLoss) has ceased to operate.
-
-Prior lowering is independently compatible with early loss:
-Ringe and Taylor contrast the lowering environments of a-stems and
-root nouns, and explicitly accommodate lowering before low-vowel
-apocope. Fulk's lowering discussion is §4.3; his preceding §4.2
-concerns closed-syllable shortening, not this ordering
-[@RingeTaylor2014, pp. 27--29, 44--47, §§2.3.1(i), 3.1.2--3.1.3;
-@Fulk2018, pp. 55--57, §§4.2--4.3, especially p. 57 n. 1].
-Moving [SC017 PNWGmcULowering](#rule-PNWGmcULowering) before the
-experimental early loss preserves all forty lowering applications and
-recovers the twelve changed root-vowel outputs. Three other endpoint
-differences remain: *dēor* 'deer' loses z instead of rhotacizing it,
-*dor* 'door' acquires length when final r is exposed too soon, and
-straw loses its endingless-diphthong input. Loss after ordinary final-z
-deletion still gives predicted \emph{*dōr}; that is a separate
-lengthening dependency, not a failure to restore lowering.
-Moving unchanged [SC112 PNWGmcMonosyllabicFinalRLengthening](#rule-PNWGmcMonosyllabicFinalRLengthening)
-before the experimental loss restores short *dor*, preserving exactly
-the two original lengthening applications. This is an executable
-prerequisite of that candidate, not an independent historical date.
-A thirteenth lost lowering, in *ġeoc* 'yoke', is hidden at the endpoint
-by the later palatal-glide treatment. Endpoint agreement alone therefore
-does not establish an unchanged derivation.
-
-The old lower-bound test depended on the superseded straw proxy:
-moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
-gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
-The adopted regular endingless branch now reaches reconstructed
-\emph{*strēa} through
-[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw), before this apocope.
-The attested target retains analogically restored \emph{w} and explicitly
-mismatches the regular output. That older failure does not independently
-place nasal apocope after a universal singleton long-diphthong law
-[@Campbell1959, pp. 46--47, 232--233;
-@RingeTaylor2014, pp. 172--173, 387].
-
-For the retained final-n implementation,
-[SC048 OESecondaryNasalization](#rule-OESecondaryNasalization) must see
-the n exposed by loss. Inverting the two operations gives predicted
-\emph{*bacen} for *bacan* 'bake' and \emph{*binden} for *bindan* 'bind'.
-This demonstrates a feeding relation between the two representations;
-the same reversal recorded from both directions is not two independent
-historical dates.
-
-The direct-case *r* of *dēor* 'deer' is likewise not independently established
-by the late executable derivation. Under the early-loss account it
-comes from inflected cells with internal z. The supplied dictionary
-dative resolves to Northumbrian *deare* 'animal' (dative singular), not
-a diplomatic West Saxon *dēore* 'animal' token; West Saxon *deora*
-'animals', the genitive plural in
-Ohthere's account, provides a secure independent oblique. Its
-reconstruction \emph{*deuzôⁿ} regularly retains internal z, whereas
-the direct cell exposes it to northern final-z loss. The genitive
-plural is now the shared scored selection: CAPR represents
-\emph{*déuzôⁿ} as \emph{*déuzô}, derives *dēora* 'of deer', and retains *dēor*
-as the headword. The direct singular remains an unscored diagnostic
-[@KembleHardwick1858, p. 19, capitulum LXXIX;
-@Bosworth1859, p. 20, lines 25--27;
-@RingeTaylor2014, pp. 86--87, 174; @Fulk2018, pp. 148--149, §7.8].
-
-In the compatibility reference, the original apocope position is
-retained. The archived relocation beside oral loss was
-endpoint-equivalent; the early package improved the stranded-glide
-intermediates but changed direct hay, net and hue. In the active
-comparison, A loses the nasal ending before gemination and B2
-retains it through gemination. Both select the same protected
-cells for net, hue, bed and kin. Hay retains the direct comparison:
-B2 gives *hīeġ* 'hay', while A yields short /e/ plus unstressed /i/, not a
-spelling of the long nucleus plus /j/. The
-same-site endingless-aw companion to
-[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) separately restores
-regular reconstructed \emph{*strēa}; it does not derive attested
-*strēaw* 'straw'. That companion experiment does not establish a
-relative historical date for apocope.
 
 ## Coda nasalization and the final-n proxy
 
@@ -5452,7 +5533,7 @@ define SieversLawSyncope Ctx([
 ]);
 ```
 
-The Sievers-law reduction \emph{*-CijV-*} > \emph{*-CjV-*}, including loss of \emph{*i} before \emph{*j}, must precede palatalization. If [SC050 SieversLawSyncope](#rule-SieversLawSyncope) follows [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization), PGmc [strákkijaną]{.recon} 'stretch' yields [*strecċan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5363" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5363:1"} rather than expected OE *streċċan* 'stretch'; earlier placement creates no comparably precise error. The single cluster witness therefore places syncope before velar palatalization.
+The Sievers-law reduction \emph{*-CijV-*} > \emph{*-CjV-*}, including loss of \emph{*i} before \emph{*j}, must precede palatalization. If [SC050 SieversLawSyncope](#rule-SieversLawSyncope) follows [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization), PGmc [strákkijaną]{.recon} 'stretch' yields [*strecċan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5444" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5444:1"} rather than expected OE *streċċan* 'stretch'; earlier placement creates no comparably precise error. The single cluster witness therefore places syncope before velar palatalization.
 
 ## Palatalization of \emph{*sk} to \emph{*sc}
 
@@ -5504,7 +5585,7 @@ define OESkPalatalization Ctx([
 
 The displacement of cluster palatalization before
 [SC046 OEARestoration](#rule-OEARestoration) now changes *wascan* 'wash'
-to [wæsċan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5415" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5415:1"}; wash remains the current lower-boundary witness.
+to [wæsċan]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5496" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5496:1"}; wash remains the current lower-boundary witness.
 The old flask displacement belonged to an implementation that retained
 its final nasal vowel through restoration. After the earlier ending
 merger, the nominative already has a front root and gives
@@ -5548,7 +5629,7 @@ clause [@Campbell1959, pp. 177--178, §§440--441;
 value; *fixas* 'fishes' and *þerxan* 'thresh' additionally attest a
 hard, metathesized cluster, whose metathesis is a separate development.
 The guarded flask experiments therefore distinguish front-root
-[flæsce]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5459" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5459:1"} from back-root [flasċe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5459" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5459:2"}; only combining the
+[flæsce]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5540" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5540:1"} from back-root [flasċe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5540" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5540:2"}; only combining the
 root hypothesis with the earlier following-vowel clause gives *flasce*
 'flask'. Neither successful conditioning controls nor that combined
 fit independently dates the proposed order.
@@ -5722,7 +5803,7 @@ with velar initial k, versus *dæġe* 'day'.
 | After mutation | \emph{*kǣjæ}, without new initial palatalization | \emph{*dæʝæ}, without æ-raising |
 | After merger and native realization | *cǣġe* | *dæġe* |
 
-Premature merger instead predicts pre-OE [dejæ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5633" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5633:1"} under
+Premature merger instead predicts pre-OE [dejæ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5714" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5714:1"} under
 these premises. The experiment tests that source-based contrast; the
 existing day nominative is not the oblique discriminator
 [@Hogg1979, pp. 105--110; @RingeTaylor2014, p. 204].
@@ -5730,7 +5811,7 @@ existing day nominative is not the oblique discriminator
 The complete key suffix additionally requires
 [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization)
 to retain j after its non-high long front vowel. A correct mutation
-checkpoint followed by model-only [*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5641" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5641:1"} would not constitute a
+checkpoint followed by model-only [*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5722" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5722:1"} would not constitute a
 correct native derivation [@Hogg1979, p. 105].
 
 ## Pretonic front-vowel raising
@@ -6093,7 +6174,7 @@ The breadth of i-umlaut appears in lexical classes that share only a following h
 
 The selected cow and lung inputs are negative controls on the present
 palatalization rule. Moving the composite umlaut rule before that rule yields
-[*ċȳ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6004" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6004:1"} and [*lunġen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6004" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6004:2"} instead of *cȳ* 'cow' and *lungen* 'lung'. This
+[*ċȳ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6085" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6085:1"} and [*lunġen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6085" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6085:2"} instead of *cȳ* 'cow' and *lungen* 'lung'. This
 constrains the current rule's productive domain; it does not assign every
 consonantal layer the same date. In particular the selected *cȳ* is a
 dative-singular input, not evidence from an assumed generic plural.
@@ -6189,11 +6270,11 @@ The paired West Saxon test under
 [SC044 OEBreaking](#rule-OEBreaking) supplies two more direct controls.
 Live *bielġ* 'belly, bag' has \emph{æ > ea > ie}; mutation first gives
 \emph{e}, which revised breaking leaves unbroken before \emph{lg}.
-Both tested reversed remainders end in predicted [*belġ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6100" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6100:1"}.
+Both tested reversed remainders end in predicted [*belġ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6181" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6181:1"}.
 For *hliehhan* 'laugh', holding consonants and \emph{j} fixed gives
 \emph{æ > ea > ie} against \emph{æ > e > eo}. Moving mutation early
-gives predicted [*hleohhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6103" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6103:1"}; delaying the whole breaking rule
-also changes fricative palatalization and gives predicted [*hlehhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6104" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6104:1"}.
+gives predicted [*hleohhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6184" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6184:1"}; delaying the whole breaking rule
+also changes fricative palatalization and gives predicted [*hlehhan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6185" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6185:1"}.
 Neither remainder restores \emph{ie}. These live comparisons support
 the conventional West Saxon vowel history in Ringe and Taylor,
 without identifying their reconstructed palatalized geminate with
@@ -6258,7 +6339,7 @@ glide loss together explain *pyle*.
 The former sea-only displacement supplied two distant implementation
 limits: before [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion)
 or after [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope),
-that older final-only rule yielded [*sǣw*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6169" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6169:1"} rather than expected
+that older final-only rule yielded [*sǣw*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6250" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6250:1"} rather than expected
 OE *sǣ* 'sea'. Those receipts remain historical evidence for the former
 implementation, not current tests of the adopted noninitial environment.
 In particular, they do not independently demonstrate that the present
@@ -6313,8 +6394,8 @@ OEVelarPalatalization](#rule-OEVelarPalatalization),
 the developments behind *bīeġan* ‘bend’ and *sēċan* ‘seek’ are lost. Related
 forms such as *fylġan* ‘follow’,
 *heċġ* ‘hedge’, and *sengan* ‘singe’ fail in the same broader palatalization
-zone. PGmc [báugijaną]{.recon} 'bow' yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6224" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6224:1"} rather than expected OE *bīeġan*,
-and PGmc [sōkijaną]{.recon} 'seek' yields [*sōċan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6225" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6225:1"} rather than expected *sēċan*. This
+zone. PGmc [báugijaną]{.recon} 'bow' yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6305" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6305:1"} rather than expected OE *bīeġan*,
+and PGmc [sōkijaną]{.recon} 'seek' yields [*sōċan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6306" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6306:1"} rather than expected *sēċan*. This
 constrains this computational cluster consumer. It does not independently
 date all singleton-fricative articulation or merger: the latter is distinct
 from this rule and is now explicit under
@@ -6442,7 +6523,7 @@ The change to \emph{*i} before \emph{*h}-clusters can be ordered only on its
 earlier side. If palatal umlaut precedes
 [SC055 OEIUmlaut](#rule-OEIUmlaut),
 the forms behind *miht* ‘might’ and *niht* ‘night’ remain at the overdeveloped
-stage [*mieht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6353" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6353:1"} and [*nieht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6353" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6353:2"} rather than expected OE *miht* and *niht*.
+stage [*mieht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6434" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6434:1"} and [*nieht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6434" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6434:2"} rather than expected OE *miht* and *niht*.
 Consequently, i-umlaut precedes palatal umlaut. Reordering the latter against
 any tested later change leaves both witness forms unchanged.
 
@@ -6576,10 +6657,10 @@ identity or weight of the second member [@RingeTaylor2014, p. 303].
 
 The handbook comparisons do not yet provide a selected complete history
 testing the newly restricted high-vowel clause. In particular, Orel
-reconstructs Proto-Germanic [đura-warđaz]{.recon .iv lang=pgmc sort=durawardaz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6487" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6487:1"} 'doorkeeper', with an *a*-linker,
-and compares Gothic [*daura-wards*]{.iv lang=goth sort=daurawards role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6488" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6488:1"} 'doorkeeper'; Kroonen derives the
-Old English simplex [*duru*]{.iv lang=oe sort=duru role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6489" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6489:1"} 'door' from [durō-]{.recon .iv lang=pgmc sort=duro role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6489" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6489:2"}. Neither fact
-establishes an inherited short linking *u* in [*duruweard*]{.iv lang=oe sort=duruweard role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6490" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6490:1"} 'doorkeeper', nor an
+reconstructs Proto-Germanic [đura-warđaz]{.recon .iv lang=pgmc sort=durawardaz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6568" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6568:1"} 'doorkeeper', with an *a*-linker,
+and compares Gothic [*daura-wards*]{.iv lang=goth sort=daurawards role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6569" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6569:1"} 'doorkeeper'; Kroonen derives the
+Old English simplex [*duru*]{.iv lang=oe sort=duru role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6570" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6570:1"} 'door' from [durō-]{.recon .iv lang=pgmc sort=duro role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6570" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6570:2"}. Neither fact
+establishes an inherited short linking *u* in [*duruweard*]{.iv lang=oe sort=duruweard role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6571" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6571:1"} 'doorkeeper', nor an
 independently demonstrated change supplying it before syncope.
 Its attested vowel cannot simply be substituted into the earlier
 compound reconstruction. The retained name vowels also need their own
@@ -6589,8 +6670,8 @@ formation histories [@Orel2003, p. 79; @Kroonen2013, p. 110;
 The older names cannot simply be dismissed as exceptions to a universal
 heavy-root requirement. Sievers and Brunner, Campbell, Luick and Hogg
 explicitly recognize high-vowel loss after light first roots, including
-[*Sigfrið*]{.iv lang=oe sort=sigfrith role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6500" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6500:1"} and
-[*Hyglāc*]{.iv lang=oe sort=hyglac role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6501" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6501:1"}.
+[*Sigfrið*]{.iv lang=oe sort=sigfrith role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6581" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6581:1"} and
+[*Hyglāc*]{.iv lang=oe sort=hyglac role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6582" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6582:1"}.
 Luick distinguishes chronological layers and says that the circumstances
 of the change are not yet understood. Hogg also discusses the second
 member's weight. These observations require a bounded reconsideration
@@ -6601,11 +6682,11 @@ date its formation or syncope [@SieversBrunner1965, pp. 137--138, §168;
 @Campbell1959, pp. 145--146, §§348--349;
 @Luick1914, pp. 283--284, §305; @HoggGrammar2011, pp. 224--225, §6.21].
 
-[*seleweard*]{.iv lang=oe sort=seleweard role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6512" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6512:1"} 'hall-warden'
+[*seleweard*]{.iv lang=oe sort=seleweard role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6593" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6593:1"} 'hall-warden'
 provides a stronger retained-vowel candidate. Orel prints
-[sali-warđaz]{.recon .iv lang=pgmc sort=saliwardaz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6514" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6514:1"}
-and [sali-warđuz]{.recon .iv lang=pgmc sort=saliwarduz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6515" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6515:1"},
-with Old Norse [*sal-vǫrðr*]{.iv lang=on sort=salvordr role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6516" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6516:1"}
+[sali-warđaz]{.recon .iv lang=pgmc sort=saliwardaz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6595" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6595:1"}
+and [sali-warđuz]{.recon .iv lang=pgmc sort=saliwarduz role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6596" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6596:1"},
+with Old Norse [*sal-vǫrðr*]{.iv lang=on sort=salvordr role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6597" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6597:1"}
 'hall-warden'. Both reconstructions have first-member *i*; their
 alternatives concern the second member's inflection, not an *a/i*
 linker choice. The first member's secondary i-stem history is independently
@@ -6623,9 +6704,9 @@ and the second member's dental cluster without sacrificing older accepted
 analyses. Both printed hypotheses, and the ordinary a-stem accusative
 \emph{*sáli-wàrðą}, regularly produce *seleweard*. Previously the
 retained plain medial *i* incorrectly underwent breaking, producing
-[seleoweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6534" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6534:1"}. Restoring the former early high-vowel deletion instead
-produces [sealweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6535" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6535:1"}; removing the later weight condition produces
-[selweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6536" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6536:1"}. These are three distinct wrong analyses, not three
+[seleoweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6615" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6615:1"}. Restoring the former early high-vowel deletion instead
+produces [sealweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6616" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6616:1"}; removing the later weight condition produces
+[selweard]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6617" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6617:1"}. These are three distinct wrong analyses, not three
 attestations. Correct output establishes a conditional derivation, not the
 date or inheritance of the compound.
 
@@ -6633,7 +6714,7 @@ No new lexical selection is made without that independent formation
 premise. Complete selected weight controls and independently reconstructed
 later-stage controls now test the high-vowel core described under
 [SC065 OEMedialSyncope](#rule-OEMedialSyncope); they do not supply a
-complete inherited-compound discriminator for the former early rule. [*reġnboga*]{.iv lang=oe sort=regnboga source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6544" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6544:1"} 'rainbow' and [*eorþcunde*]{.iv lang=oe sort=eorthcunde source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6544" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6544:2"} 'earthly'
+complete inherited-compound discriminator for the former early rule. [*reġnboga*]{.iv lang=oe sort=regnboga source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6625" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6625:1"} 'rainbow' and [*eorþcunde*]{.iv lang=oe sort=eorthcunde source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6625" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6625:2"} 'earthly'
 remain genuine selected nonhigh-vowel deletion witnesses, not evidence for the
 new high-vowel restriction. The source-proposed *ūtumist* history supplies a
 distinct transmitted-mutation and weak-vowel-loss control; its final root
@@ -6739,7 +6820,7 @@ define PGmcBAllophony Ctx([
 ```
 
 Realization before [SC114 OENonHighSyn](#rule-OENonHighSyn) gives
-[*reġnfoga*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6650" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6650:1"} instead of *reġnboga* 'rainbow'; realization afterward
+[*reġnfoga*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6731" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6731:1"} instead of *reġnboga* 'rainbow'; realization afterward
 preserves the selected output. This discriminates the representations,
 not an independently dated new lenition law or compound-specific exemption.
 
@@ -6785,7 +6866,7 @@ Its inherited \emph{*fúrxtīnaz} exposes final \emph{*ī} after early
 ending and final-\emph{*n} loss; that vowel remains long here
 [@RingeTaylor2014, pp. 87--88, 380--381]. Premature shortening makes it
 a target of [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope), wrongly
-giving [*fyrht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6696" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6696:1"}. The later component, not this medial realization,
+giving [*fyrht*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6777" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6777:1"}. The later component, not this medial realization,
 licenses the regular final vowel of *fyrhte*.
 
 The inherited neuter plural \emph{*nautīnō} provides the complementary
@@ -6794,7 +6875,7 @@ medial shortening before quantitative deletion
 [@Fulk2018, p. 92, §5.6; @Sweet1871, p. 109, lines 8--11;
 @Goering2016, pp. 186--188]. Shortening produces HLL
 \emph{*nīetinu}, retaining both high vowels; omission wrongly gives
-[*nīeten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6705" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6705:1"}. The selected *lȳtelu* 'little' already has a short
+[*nīeten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6786" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6786:1"}. The selected *lȳtelu* 'little' already has a short
 medial vowel and is unchanged by the same omission. This full inherited
 plural protects the dependency without relying on a singular with
 restored final *n* or inventing another sound law.
@@ -6850,7 +6931,7 @@ and the inherited strong neuter plural ending \emph{*-ō} support
 \emph{*lūtilō}; Fulk also prints this complete ancestral plural explicitly
 [@Orel2003, p. 248; @Fulk2018, p. 92, §5.6; p. 209, §9.2]. This selected plural
 preserves both weak high vowels: indiscriminate heavy-root syncope gives
-[*lȳtlu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6761" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6761:1"}, and final apocope in HLL gives [*lȳtel*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6761" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6761:2"}.
+[*lȳtlu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6842" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6842:1"}, and final apocope in HLL gives [*lȳtel*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6842" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6842:2"}.
 Neither error is exposed by the selected singular *hēafod* 'head'.
 The comparative root alternation remains unexplained; retention is
 not a grammatical exception [@Kroonen2013, p. 339].
@@ -6864,9 +6945,9 @@ comparison distinguishes West Saxon *nīetenu* from Mercian *nētenu* 'animals'
 The medial nasal is never final in this plural and needs no restoration
 or exception. After mutation, early medial shortening makes
 \emph{*nīetinu} HLL: both high vowels survive. Omitting that shortening
-instead gives [*nīeten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6775" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6775:1"}, while the short-medial *lȳtelu*
+instead gives [*nīeten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6856" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6856:1"}, while the short-medial *lȳtelu*
 is unaffected. Indiscriminate heavy-root medial deletion gives
-[*nīetnu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6777" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6777:1"}. These independently reconstructed plurals protect
+[*nīetnu*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6858:1"}. These independently reconstructed plurals protect
 different aspects of the quantitative account.
 
 This loss is distinct from West Germanic weak-word deletion in
@@ -6942,8 +7023,8 @@ The corpus now tests the type through accusative \emph{fȳlþe}, from
 \emph{*fūliþǭ}, a
 composite of Kroonen's base \emph{*fūla-} with the abstract suffix
 [@Kroonen2013, p. 158]. The medial vowel survives in Old Saxon
-[fulitha]{.iv lang=os sort=fulitha role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6853" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6853:1"} 'filth' and in
-Old High German [fülida]{.iv lang=ohg sort=fulida role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6854" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6854:1"}
+[fulitha]{.iv lang=os sort=fulitha role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6934" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6934:1"} 'filth' and in
+Old High German [fülida]{.iv lang=ohg sort=fulida role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6935" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6935:1"}
 'filth' [@Toller1921, p. 276].
 
 The same word fixes a relative chronology. Had syncope preceded i-umlaut
@@ -6983,14 +7064,14 @@ unsupported analogy [@SieversBrunner1965, pp. 137--138, §§167--168;
 @HoggGrammar2011, pp. 222--225, §§6.18--6.21].
 
 Ringe and Taylor reconstruct pre-Old-English
-[ūtumist]{.recon .iv lang=preoe sort=utumist role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6894" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6894:1"},
-then [ȳtymist]{.recon .iv lang=preoe sort=ytymist role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6895" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6895:1"},
-and attested [*ȳtmest*]{.iv lang=oe sort=ytmest role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6896" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6896:1"}
+[ūtumist]{.recon .iv lang=preoe sort=utumist role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6975" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6975:1"},
+then [ȳtymist]{.recon .iv lang=preoe sort=ytymist role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6976" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6976:1"},
+and attested [*ȳtmest*]{.iv lang=oe sort=ytmest role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6977" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6977:1"}
 'furthest'. In their proposed history, mutation precedes the loss of the
 medial high vowel; the final root alone does not establish that ordering,
 since earlier loss of *u* would leave suffixal *i* as a direct trigger.
 Skipping that loss, while preserving subsequent unrounding and lowering,
-gives [ȳtemest]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6901" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6901:1"}. That variant is also attested: Ringe and Taylor
+gives [ȳtemest]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6982" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6982:1"}. That variant is also attested: Ringe and Taylor
 explicitly analyse it by analogy with *yfemest* and similar forms.
 It fails the specified regular history to *ȳtmest*, not the entire Old
 English lexicon [@RingeTaylor2014, p. 267].
@@ -6999,19 +7080,19 @@ it is not inferred from the need to make this derivation succeed
 [@HoggGrammar2011, pp. 120--121, §5.76, p. 219, §6.10;
 @Campbell1959, pp. 80--81, §203].
 
-Hogg's [gaduling]{.recon .iv lang=preoe sort=gaduling role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6910" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6910:1"}
-gives [*gædeling*]{.iv lang=oe sort=gaedeling role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6911" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6911:1"}
+Hogg's [gaduling]{.recon .iv lang=preoe sort=gaduling role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6991" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6991:1"}
+gives [*gædeling*]{.iv lang=oe sort=gaedeling role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6992" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6992:1"}
 'companion'. Its light first syllable preserves the medial high vowel
 through syncope; mutation-produced *y* then unrounds and lowers.
-Unrestricted deletion predicts [gædling]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6914" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6914:1"}; omitting weak unrounding
-leaves [gædyling]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6915" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6915:1"}. This supplies an independent later-stage
+Unrestricted deletion predicts [gædling]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6995" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6995:1"}; omitting weak unrounding
+leaves [gædyling]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6996" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6996:1"}. This supplies an independent later-stage
 light-root retention control without presuming a new inherited compound
 [@HoggGrammar2011, pp. 120--121, §5.76, p. 219, §6.10].
 
 The bailiff reconstruction provides a second, strictly stage-level
-control: [skuldihātijā]{.recon .iv lang=preoe sort=skuldihatija role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6920" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6920:1"}
-becomes [sċyldihǣtjā]{.recon .iv lang=preoe sort=scyldihatja role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6921" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6921:1"},
-with medial *i* lost in [*sċyldhǣta*]{.iv lang=oe sort=scyldhaeta role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6922" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6922:1"}
+control: [skuldihātijā]{.recon .iv lang=preoe sort=skuldihatija role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7001" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7001:1"}
+becomes [sċyldihǣtjā]{.recon .iv lang=preoe sort=scyldihatja role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7002" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7002:1"},
+with medial *i* lost in [*sċyldhǣta*]{.iv lang=oe sort=scyldhaeta role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7003" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7003:1"}
 'bailiff' [@RingeTaylor2014, p. 267].
 The syncope component correctly deletes that *i*. Its complete suffix
 derivation is not certified: subordinate prominence on the long second
@@ -7019,13 +7100,13 @@ root is not fully represented, and the current model shortens its vowel.
 This limitation must not be concealed by substituting a convenient short
 reconstruction or adding a lexical repair.
 
-The inherited [wiđuwōn]{.recon .iv lang=pgmc sort=widuwon role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6930" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6930:1"}
-and Old English [*widuwe*]{.iv lang=oe sort=widuwe role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6931" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6931:1"}
+The inherited [wiđuwōn]{.recon .iv lang=pgmc sort=widuwon role=source_protoform source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7011" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7011:1"}
+and Old English [*widuwe*]{.iv lang=oe sort=widuwe role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7012" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7012:1"}
 'widow' independently corroborate the retained medial vowel
 [@Orel2003, p. 462].
 The selected root-vowel variant
-[*wuduwe*]{.iv lang=oe sort=wuduwe role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6935" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6935:1"} retains that same *u*.
-Removing the weight restriction predicts [wudwe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6936" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6936:1"}. This is a complete
+[*wuduwe*]{.iv lang=oe sort=wuduwe role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7016" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7016:1"} retains that same *u*.
+Removing the weight restriction predicts [wudwe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7017" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7017:1"}. This is a complete
 selected negative control for the general high-vowel component, not a
 complete discriminator of the former early compound-only formulation.
 Its root-vowel history remains with
@@ -7190,7 +7271,7 @@ p. 101, commentary 632]. The palatal dot is editorial, and the Corpus
 form is not relabelled West Saxon. After apocope and mutation,
 \emph{*sċytil} has the closed final syllable \emph{-til}. Its vowel
 survives this law and later lowers to *e*. Removing the following-vowel
-restriction from the adopted operation wrongly gives [*sċytl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7101" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7101:1"}.
+restriction from the adopted operation wrongly gives [*sċytl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7182" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7182:1"}.
 This tests the open-medial domain, without forcing an unverified
 West Saxon spelling of *cetel* into the selected population.
 
@@ -7231,10 +7312,10 @@ to \emph{l} is in general kept far longer than \emph{*i} [@Luick1914, §336.2;
 @RingeTaylor2014, p. 273].
 
 In the preserved experiments on the former combined statement,
-placement before i-umlaut makes PGmc [nátilōn]{.recon} ‘nettle’ yield [*nætle*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7142" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7142:1"} rather than
-expected OE *netle* ‘nettle’, and PGmc [spénnilō]{.recon} ‘spindle’ yields [*spenl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7143" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7143:1"} rather
+placement before i-umlaut makes PGmc [nátilōn]{.recon} ‘nettle’ yield [*nætle*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7223" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7223:1"} rather than
+expected OE *netle* ‘nettle’, and PGmc [spénnilō]{.recon} ‘spindle’ yields [*spenl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7224" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7224:1"} rather
 than expected *spinl* ‘spindle’. Placed after preconsonantal degemination, PGmc
-[spénnilō]{.recon} yields [*spinnl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7145" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7145:1"} rather than expected *spinl*. Those earlier experiments remain evidence for the former combined
+[spénnilō]{.recon} yields [*spinnl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7226" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7226:1"} rather than expected *spinl*. Those earlier experiments remain evidence for the former combined
 statement. The spindle feeding relation now belongs to quantitative
 [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope), not to this light-only
 component. The nettle mutation relation remains with
@@ -7318,10 +7399,10 @@ reconstruction; the alternative route is recorded as an open question of
 reconstruction selection, not of the sound law itself.
 
 Placed before SC065 Medial high-vowel syncope, the selected accusative
-\emph{*spénnilǭ} ‘spindle’ yields [*spinnle*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7229" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7229:1"} rather than expected OE
+\emph{*spénnilǭ} ‘spindle’ yields [*spinnle*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7310" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7310:1"} rather than expected OE
 *spinle*. Syncope must therefore create the cluster before degemination
 simplifies it. The earlier nominative comparison \emph{*spénnilō} gave
-[*spinnl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7232" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7232:1"} against *spinl* under the former narrower syncope clauses;
+[*spinnl*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7313" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7313:1"} against *spinl* under the former narrower syncope clauses;
 that comparison does not establish a separate heavy-root *l*-adjacent law.
 *Botm* does not order the pair, since its
 cluster does not depend on syncope. Reordering degemination against any tested
@@ -7377,7 +7458,7 @@ alternative [@RingeTaylor2014, pp. 163--164;
 @Hill2010, pp. 433--443].
 
 The older unrestricted rule, applied to a protected secondary nasal,
-gave predicted [flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7288" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7288:1"}. Earlier shortening before nasalization
+gave predicted [flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7369" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7369:1"}. Earlier shortening before nasalization
 and early unrounding also reproduced \emph{-an} in experiments, but are
 not adopted. Likewise, the old broad displacement failures for
 *nǣdre* 'adder', *eorþe* 'earth', *flasce* 'flask',
@@ -7411,7 +7492,7 @@ The rule fronts unstressed \emph{*a} to \emph{*æ} after the earlier shortening
 has created a frontable vowel but before the later shortening of unstressed
 \emph{*ō}. It produces endings such as OE \emph{-en} in *lungen* ‘lungs’.
 
-If the rule is moved before [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lunġen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322:1"} rather than expected OE *lungen* ‘lungs’. If the rule is delayed until after [SC071 OELateOShortening](#rule-OELateOShortening), PGmc [búrōθi]{.recon} ‘bears’ yields [*boreþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322:2"} rather than expected OE *boraþ* ‘bears’, and PGmc [mḗnōθz]{.recon} ‘month’ yields [*mōneþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322:3"} rather than expected *mōnaþ* ‘month’. The witness forms require [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly) to follow [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization) and precede [SC071 OELateOShortening](#rule-OELateOShortening).
+If the rule is moved before [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lunġen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403:1"} rather than expected OE *lungen* ‘lungs’. If the rule is delayed until after [SC071 OELateOShortening](#rule-OELateOShortening), PGmc [búrōθi]{.recon} ‘bears’ yields [*boreþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403:2"} rather than expected OE *boraþ* ‘bears’, and PGmc [mḗnōθz]{.recon} ‘month’ yields [*mōneþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7403:3"} rather than expected *mōnaþ* ‘month’. The witness forms require [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly) to follow [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization) and precede [SC071 OELateOShortening](#rule-OELateOShortening).
 
 The relation to [SC071 OELateOShortening](#rule-OELateOShortening) is local.
 The earlier boundary at
@@ -7423,7 +7504,7 @@ nasalized \emph{*ą} depends on the earlier ending history. The
 [weak-paradigm comparison](#weak-n-paradigms-after-apocope) explains
 why a protected secondary nasal with the former unrestricted early
 shortening gave predicted
-[flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7334" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7334:1"}, while experimental shortening-before-nasalization also gave
+[flascen]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7415" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7415:1"}, while experimental shortening-before-nasalization also gave
 *flascan* 'flasks'. The adopted route instead retains long
 \emph{*ō} through this rule and reaches \emph{-an} by late shortening
 and lowering. The difference tests the source of the vowel presented
@@ -7472,7 +7553,7 @@ gives attested *flascan* 'flasks' and 'flask'. The
 this adopted noun-ending history from the independently tested
 verb mechanism and Hill's raising-and-redistribution alternative.
 
-Moving the rule before [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly) makes PGmc [búrōθi]{.recon} ‘bears’ yield [*boreþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7383" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7383:1"} rather than expected OE *boraþ* 'bears'. The contrast requires [SC071 OELateOShortening](#rule-OELateOShortening) to follow [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly).
+Moving the rule before [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly) makes PGmc [búrōθi]{.recon} ‘bears’ yield [*boreþ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7464" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7464:1"} rather than expected OE *boraþ* 'bears'. The contrast requires [SC071 OELateOShortening](#rule-OELateOShortening) to follow [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly).
 
 ## Medial raising of shortened unstressed o
 
@@ -7488,8 +7569,8 @@ After [SC071 OELateOShortening](#rule-OELateOShortening), the shortened vowel gi
 syllable. The rule encodes Stausland Johnsen's statistically supported account
 of West Saxon ō-verb pasts, not a general rule for inherited short \emph{*o}
 or for nominal morphology [@StauslandJohnsen2015, pp. 28--31, 36]. His
-diagnostic derivation is PGmc [wúndōdē]{.recon} ‘wounded’ > [wundode]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7399" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7399:1"}
-> OE [wundude]{.iv lang=oe sort=wundude role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7400" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7400:1"} ‘wounded’ [@StauslandJohnsen2015, pp. 28--29].
+diagnostic derivation is PGmc [wúndōdē]{.recon} ‘wounded’ > [wundode]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7480" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7480:1"}
+> OE [wundude]{.iv lang=oe sort=wundude role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7481" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7481:1"} ‘wounded’ [@StauslandJohnsen2015, pp. 28--29].
 
 ## Final lowering of shortened unstressed o
 
@@ -7503,7 +7584,7 @@ define OEFinalUnstressedOLowering Ctx([
 
 In a final syllable the same shortened vowel gives \emph{a}. Thus the existing
 month control continues PGmc [mḗnōθz]{.recon} ‘month’ through shortened
-\emph{*o} to OE [mōnaþ]{.iv lang=oe sort=monath role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7414" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7414:1"} ‘month’, while [wúndōdē]{.recon} ‘wounded’ takes
+\emph{*o} to OE [mōnaþ]{.iv lang=oe sort=monath role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7495" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7495:1"} ‘month’, while [wúndōdē]{.recon} ‘wounded’ takes
 [SC099 OEMedUnstressedORaising](#rule-OEMedUnstressedORaising)
 instead. The medial/final contrast and its chronology after long-vowel
 shortening are Stausland Johnsen's analysis [@StauslandJohnsen2015,
@@ -7515,7 +7596,7 @@ singular \emph{*fláskōni} share \emph{*flaskōn > *flaskon > *flaskan},
 giving attested *flascan* 'flasks' and 'flask'. The long vowel has
 survived early shortening and fronting; this rule supplies only the
 last lowering, not the earlier nasal survival or root restoration.
-The inherited singular still gives predicted [flæsċe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7426" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7426:1"},
+The inherited singular still gives predicted [flæsċe]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7507:1"},
 not attested *flasce* 'flask'; its root-vowel problem is separate.
 
 ## Unstressed long-vowel shortening
@@ -7557,7 +7638,7 @@ The rule below shortens the remaining unstressed long vowels before weak final
 syllables reach their later forms. A small group of lexical witnesses fixes its
 chronology.
 
-If the rule is moved before [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468:1"} rather than expected OE *fyrhte* ‘fright’. If the rule is delayed until after [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468:2"} rather than expected OE *nǣdre* ‘adder’, and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7468:3"} rather than expected *fæder* ‘father’. These outputs require [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) to follow [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss) and precede [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
+If the rule is moved before [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhten*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549:1"} rather than expected OE *fyrhte* ‘fright’. If the rule is delayed until after [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549:2"} rather than expected OE *nǣdre* ‘adder’, and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7549:3"} rather than expected *fæder* ‘father’. These outputs require [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) to follow [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss) and precede [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 The late component therefore follows the earlier weak-tail preparation and
 immediately precedes the merger. The old fright displacement records loss
@@ -7592,7 +7673,7 @@ Hogg places it marginally after the earlier merger
 @HoggGrammar1992, §§6.50--6.54 (held 2011 reprint, pp. 237--239);
 @RingeTaylor2014, pp. 334--335].
 
-The earlier displacement tests expose implementation dependencies. If the rule is moved before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7503" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7503:1"} rather than expected OE *nǣdre* 'adder', and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7503" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7503:2"} rather than expected *fæder* 'father'. That experiment requires shortening before merger in its tested implementation; it is not newly remeasured here.
+The earlier displacement tests expose implementation dependencies. If the rule is moved before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7584" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7584:1"} rather than expected OE *nǣdre* 'adder', and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7584" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7584:2"} rather than expected *fæder* 'father'. That experiment requires shortening before merger in its tested implementation; it is not newly remeasured here.
 
 The toe boundary has also been rechecked on the
 [reviewed final-nasal candidate](https://github.com/nh36/caprWIP/commit/4b232d22ad3d55ecf0eb2111b736dcf4349a4bde).
@@ -7602,7 +7683,7 @@ Contraction yields OE *tā* 'toe'. Two separately executed displacements,
 moving [SC085 OEHLoss](#rule-OEHLoss) before merger and moving merger after
 loss, both instead leave \emph{ā + æ}: the merger's consonantal context is
 gone, and contraction does not resolve that sequence. Both yield
-[*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7513" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7513:1"} rather than *tā* 'toe'. This reproduces the endpoint in the
+[*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7594" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7594:1"} rather than *tā* 'toe'. This reproduces the endpoint in the
 [earlier merger-displacement record](https://github.com/nh36/caprWIP/commit/25ca025f5b065671092fc8c7a4107611588cdcf9),
 but now with the candidate's actual intermediate forms. It remains a
 computational boundary observation, not independently demonstrated
@@ -7695,7 +7776,7 @@ The rule lowers medial unstressed \emph{*i} to \emph{*e} after a preceding
 vocalic syllable. The resulting \emph{e}-outcome is reversed before
 \emph{*ng}.
 
-If the rule is moved before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhti*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7606" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7606:1"} rather than expected OE *fyrhte* ‘fright’. If it is delayed until after [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering), PGmc [skíllingaz]{.recon} ‘shilling’ yields [*sċilleng*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7606" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7606:2"} rather than expected *sċilling* ‘shilling’. The derivations require [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1) to follow [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) and precede [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering).
+If the rule is moved before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhti*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7687" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7687:1"} rather than expected OE *fyrhte* ‘fright’. If it is delayed until after [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering), PGmc [skíllingaz]{.recon} ‘shilling’ yields [*sċilleng*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7687" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7687:2"} rather than expected *sċilling* ‘shilling’. The derivations require [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1) to follow [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) and precede [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering).
 
 The evidence is narrow on each side. The rule follows unstressed long-vowel
 shortening and precedes the more specific \emph{*ng} preservation.
@@ -7714,7 +7795,7 @@ define OEMedUnstressedILowering Ctx([
 
 The rule restores \emph{*i} before \emph{*ng}, preventing the broader lowering from producing the wrong medial vowel in forms such as *sċilling* ‘shilling’.
 
-Moving the rule before [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1) makes PGmc [skíllingaz]{.recon} ‘shilling’ yield [*sċilleng*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7625" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7625:1"} rather than expected OE *sċilling* 'shilling'. On this evidence, I take [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering) to follow [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1). Moving it later within the tested range creates no equally sharp failure.
+Moving the rule before [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1) makes PGmc [skíllingaz]{.recon} ‘shilling’ yield [*sċilleng*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7706" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7706:1"} rather than expected OE *sċilling* 'shilling'. On this evidence, I take [SC075 OEMedUnstressedILowering](#rule-OEMedUnstressedILowering) to follow [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedILowering1). Moving it later within the tested range creates no equally sharp failure.
 
 ## Medial unstressed-u lowering
 
@@ -7735,7 +7816,7 @@ development distinguish the two periods
 The inherited ordering evidence from *wuduwe* 'widow' remains relevant:
 delaying
 [SC039 OEWICombinativeUUmlaut](#rule-OEWICombinativeUUmlaut) until after lowering yields
-[*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7646" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7646:1"} rather than the expected form. In the adopted sequence,
+[*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7727" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7727:1"} rather than the expected form. In the adopted sequence,
 *wuduwe* retains its medial vowel after accented \emph{*u}, whereas
 *weorold* 'world' undergoes lowering.
 
@@ -7819,7 +7900,7 @@ lowering preceded
 [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening).
 That experiment inserted a front glide vowel early in the derivation;
 delayed lowering then encountered an altered preceding nucleus and
-produced [ġeogoþ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7730" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7730:1"}. With the adopted late
+produced [ġeogoþ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7811" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7811:1"}. With the adopted late
 [SC016 OEWsPalatalGlide](#rule-OEWsPalatalGlide) spelling, the root retains
 phonological \emph{*u} through lowering and preserves the medial vowel.
 Moving lowering across shortening in this current architecture leaves
@@ -7908,12 +7989,12 @@ The rule reduces the remaining weak-tail vowels, preventing a broad class of
 I place the change after [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly)
 and before [SC086 OEContraction](#rule-OEContraction). Moving it before
 [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly), PGmc
-[bákaną]{.recon} ‘bake’ yields [*bacen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7819" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7819:1"} rather than expected OE *bacan* ‘bake’, and PGmc
-[bíndaną]{.recon} ‘bind’ yields [*binden*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7820" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7820:1"} rather than expected *bindan* ‘bind’, alongside
+[bákaną]{.recon} ‘bake’ yields [*bacen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7900" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7900:1"} rather than expected OE *bacan* ‘bake’, and PGmc
+[bíndaną]{.recon} ‘bind’ yields [*binden*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7901" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7901:1"} rather than expected *bindan* ‘bind’, alongside
 a much wider set of comparable \emph{-en} failures. If the rule is delayed until
 after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields
-[*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7823" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7823:1"} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’
-yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7824" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7824:1"} rather than expected *slēan* ‘slay’.
+[*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7904" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7904:1"} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’
+yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7905" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7905:1"} rather than expected *slēan* ‘slay’.
 
 The earlier boundary spans a wide interval and does not establish a close
 neighboring relation. The later boundary is narrower:
@@ -7947,7 +8028,7 @@ The rule removes \emph{*j} after the relevant heavy-syllable configurations,
 after the earlier umlaut-sensitive vocalism has developed.
 The affected glide is \emph{*j}.
 
-If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858:1"} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858:2"} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858:3"} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7858:4"} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
+If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939:1"} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939:2"} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939:3"} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7939:4"} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
 
 The earlier boundary is broad, but the relation to final geminate
 simplification is local.
@@ -7966,7 +8047,7 @@ define OEFinalGeminateSimplification [
 
 The rule removes the extra final nasal in forms where the preceding derivation has already created a final geminate.
 
-Moving the rule before [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) makes PGmc [lúnganjō]{.recon} ‘lungs’ yield [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7877" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7877:1"} rather than expected OE *lungen* 'lungs'. These failures require [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification) to follow [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
+Moving the rule before [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) makes PGmc [lúnganjō]{.recon} ‘lungs’ yield [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7958" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7958:1"} rather than expected OE *lungen* 'lungs'. These failures require [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification) to follow [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
 
 ## J-strengthening after front diphthongs
 
@@ -7997,7 +8078,7 @@ define OEJStrengtheningAfterFrontDiphthong [
 
 After the relevant front diphthongs, \emph{*j} first strengthened to a consonantal outcome; otherwise it would have vocalized too early.
 
-If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [stráwjaną]{.recon} ‘strew’ yields [*strēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7908" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7908:1"} rather than expected OE *strīeġan* ‘strew’. If it is delayed until after [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization), the same PGmc form yields [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7908" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7908:2"} rather than *strīeġan*. The order test requires [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization).
+If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [stráwjaną]{.recon} ‘strew’ yields [*strēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7989" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7989:1"} rather than expected OE *strīeġan* ‘strew’. If it is delayed until after [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization), the same PGmc form yields [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7989" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7989:2"} rather than *strīeġan*. The order test requires [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization).
 
 The earlier constraint reaches back to [SC055 OEIUmlaut](#rule-OEIUmlaut) and
 therefore defines a wide interval. The *strīeġan* 'strew' derivation fixes the local
@@ -8015,7 +8096,7 @@ define OEIntervocalicJVocalization [
 ```
 
 The former unrestricted VjV matcher wrongly gave model-only
-[*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7926" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7926:1"} instead of *cǣġe* 'key'. Hogg's pre-OE
+[*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8007" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8007:1"} instead of *cǣġe* 'key'. Hogg's pre-OE
 \emph{*kǣjæ} retains the glide [@Hogg1979, p. 105]. The bounded rule
 therefore excludes preceding non-high long front monophthongs.
 
@@ -8034,7 +8115,7 @@ The separately represented fricative ʝ passes through this zone without
 being treated as inherited j. Its later merger belongs to
 [SC109 OEPalatalFricativeMerger](#rule-OEPalatalFricativeMerger).
 
-Moving the rule before [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) makes PGmc [stráwjaną]{.recon} ‘strew’ yield [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945:1"} rather than expected OE *strīeġan* ‘strew’. Delaying it until after [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction) makes PGmc [búrōjaną]{.recon} ‘bore’ yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945:2"} rather than expected OE *borian* ‘bore’, PGmc [xándlōjaną]{.recon} ‘handle’ yield [*handleian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945:3"} rather than expected *handlian* ‘handle’, and PGmc [mákōjaną]{.recon} ‘make’ yield [*maceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7945:4"} rather than expected *macian* ‘make’. The witness forms require [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) to follow [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) and precede [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction).
+Moving the rule before [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) makes PGmc [stráwjaną]{.recon} ‘strew’ yield [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026:1"} rather than expected OE *strīeġan* ‘strew’. Delaying it until after [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction) makes PGmc [búrōjaną]{.recon} ‘bore’ yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026:2"} rather than expected OE *borian* ‘bore’, PGmc [xándlōjaną]{.recon} ‘handle’ yield [*handleian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026:3"} rather than expected *handlian* ‘handle’, and PGmc [mákōjaną]{.recon} ‘make’ yield [*maceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8026:4"} rather than expected *macian* ‘make’. The witness forms require [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) to follow [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) and precede [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction).
 
 [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) is
 therefore ordered between strengthening and contraction.
@@ -8072,7 +8153,7 @@ that contraction or diagnose stress after an unmarked longer prefix.
 Moving this rule before [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization)
 makes the reconstructed inputs [búrōjaną]{.recon} ‘bore’ and
 [líkkōjaną]{.recon} ‘lick’
-yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7983" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7983:1"} and [*licceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7983" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7983:2"} instead of the attested
+yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8064" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8064:1"} and [*licceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8064" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8064:2"} instead of the attested
 forms. This establishes that the two executable steps must be ordered in
 that way for these weak forms, not that the consonant became a separate
 vowel historically. No new failure was found towards
@@ -8151,7 +8232,7 @@ reproduces the toe boundary in two separately executed trials. Moving
 loss before [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), or
 moving merger after loss, removes the palatal fricative while the ending
 is still \emph{æ}. The resulting \emph{ā + æ} neither meets the merger's
-consonantal context nor contracts, yielding [*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8062" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8062:1"} rather than
+consonantal context nor contracts, yielding [*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8143" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8143:1"} rather than
 OE *tā* 'toe'. Unperturbed, merger first supplies \emph{e}; loss leaves
 \emph{ā + e}, and contraction gives *tā* 'toe'.
 The [earlier loss-displacement record](https://github.com/nh36/caprWIP/commit/196b8f6b73d825d86830bb8612834f50f865b9e4)
@@ -8163,7 +8244,7 @@ the clay witness instead puts loss before merger in that form. Whether this
 spelling distinguishes \emph{æ} from \emph{e} remains open; a successful
 contracted endpoint cannot decide it.
 
-If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074:1"} rather than expected OE *flēon* ‘flee’, PGmc [sláxaną]{.recon} ‘slay’ yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074:2"} rather than expected *slēan* ‘slay’, PGmc [téxun]{.recon} ‘draw’ yields [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074:3"} rather than expected *tēon* ‘draw’, and PGmc [táixōn]{.recon} ‘toe’ yields [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8074:4"} rather than expected *tā* ‘toe’. These outputs require loss before contraction in the current cascade. The four displacement witnesses agree with the glossary evidence for that sequence; neither their executable adjacency nor the copy dates establish an immediate historical succession.
+If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155:1"} rather than expected OE *flēon* ‘flee’, PGmc [sláxaną]{.recon} ‘slay’ yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155:2"} rather than expected *slēan* ‘slay’, PGmc [téxun]{.recon} ‘draw’ yields [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155:3"} rather than expected *tēon* ‘draw’, and PGmc [táixōn]{.recon} ‘toe’ yields [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8155:4"} rather than expected *tā* ‘toe’. These outputs require loss before contraction in the current cascade. The four displacement witnesses agree with the glossary evidence for that sequence; neither their executable adjacency nor the copy dates establish an immediate historical succession.
 
 ## Contraction of adjacent vowels
 
@@ -8283,7 +8364,7 @@ cited texts [@RingeTaylor2014, p. 314, §6.9.3].
 The evidence to preserve here is the hiatus with both segments of
 \emph{-um} retained, not an additional contraction target.
 
-Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8194:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
+Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8275:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
 The more distant [SC078 OEWeakTailReduction](#rule-OEWeakTailReduction)
 relation establishes only that weak-tail reduction precedes contraction.
 
@@ -8377,7 +8458,7 @@ define OERMetathesis [
 
 The rule moves \emph{*r} across a following short vowel in the relevant late clusters, producing forms such as *berstan* ‘burst’ where an earlier order would still show a broken vowel sequence.
 
-Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8288" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8288:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
+Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
 
 The lexical evidence fixes the earlier relation but does not identify a corresponding
 later constraint. For the selected West Saxon history, the sources support a late
@@ -8663,61 +8744,6 @@ enumeration.
 
 \newpage
 
-# Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered}
-
-The main rule inventory describes the shared phonology in compatibility
-order. It is not a statement that either historical model applies every
-rule at the printed position. The following comparison explains the
-divergence; the technical appendix and companion derivations distinguish
-changes of historical order from changes in input representation and
-give the complete runnable stage sequences.
-
-CAPR implements two selectable historical reconstructions. Model A follows
-Ringe and Taylor's early loss of both short low vowels. Model B2 follows
-Dahl, Hogg and Fulk's split chronology and retains palatal conditioning
-on an already geminated labial. The original split-loss implementation
-with immediate labial glide vocalization is an archived computational
-control, not a third historical model.
-
-West Germanic gemination doubled a single consonant other than \emph{*r} between a short vowel and nonsyllabic \emph{*j}. In light ja-stems its application therefore depended on the fate of the vowel following the glide. The masculine nominative singular \emph{*-jaz} exposed oral \emph{*a} when final \emph{*z} fell; the masculine accusative and the neuter nominative and accusative singular had \emph{*-ją}, with short nasal \emph{*a}. A vowel in an ending such as dative \emph{*-jai} could protect the glide. When loss of a final vowel left \emph{*j} after a consonant, the glide could become syllabic; the resulting \emph{*i} no longer conditioned gemination. Later loss of high vowels after heavy syllables makes the distinction between a singleton with a final vowel and an endingless geminate particularly informative [@Fulk2018, pp. 126–130, §§6.15–6.16; @Campbell1959, pp. 229–232, §§576–582; @RingeTaylor2014, pp. 44–47; @HoggFulk2011, pp. 19–24, §§2.20–2.29].
-
-In the early-loss reconstruction adopted by Ringe and Taylor, both short low vowels fell before gemination. The direct singular of \emph{*natją} accordingly passed through \emph{*natj} and \emph{*nati} to reconstructed \emph{*nete}. The surviving vowel of the dative allowed gemination and gives *nette* ‘with a net’, attested in the Paris Psalter at 89.10. The same contrast is expected between the reconstructed direct \emph{*bede} and attested oblique *bedde* ‘in or from a bed’; the Paris Psalter at 40.3 has both accusative *bedd* and oblique *bedde*. On this account the attested direct forms *nett* ‘net’ and *bedd* ‘bed’ continue remodelled stems, not the regular outcomes of their inherited endings. The model has the merit of using one relative ordering for both endings. That economy is purchased at the cost of a substantive claim about the prehistory of the English paradigms [@RingeTaylor2014, pp. 44–47, 173–174; @Campbell1959, pp. 229–230, §576; @BosworthToller1898, s.vv. *nett*, *bedd*].
-
-In the reconstruction argued by Dahl and adopted by Hogg and Fulk, oral apocope preceded gemination but nasal apocope followed it. The masculine nominative \emph{*sagjaz} thus gives \emph{*sagi}, as in the early-loss reconstruction; the accusative \emph{*sagją}, however, passes through \emph{*saggją} and \emph{*saggi}. An inherited geminate accusative provides a model for remodelling the nominative of *seċġ* ‘retainer’. Hogg’s \emph{*hyle}, an earlier nominative of *hyll* ‘hill’, and Dahl’s \emph{*hyss}, an earlier accusative of *hyse* ‘young man’, are reconstructed, not observed stages. In the neuter, both direct cases of the singular retain the nasal vowel through gemination. The resulting \emph{*natti} loses final \emph{*i} after a heavy syllable, giving *nett* regularly; the analysis extends to *bedd*, *wedd* ‘pledge’ and the doubled stem of *cynn* ‘kin’, whose final nasal is subject to subsequent simplification. The split account does not require transfer from the neuter oblique stem. It does require that the short nasal vowel survive the oral vowel; Dahl leaves the geographical relation between this later loss and gemination open rather than inferring a uniform West Germanic schedule [@Dahl1938, pp. 81–86, especially p. 85; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23].
-
-The oral-ending control *ende* ‘end’ has a heavy stem; the vocalization of \emph{*-ij} yields long \emph{*ī} before subsequent shortening and lowering. Its behaviour must not be equated with that of short \emph{*i*} in a light neuter. It is compatible with both reconstructions. Boutkan instead places gemination before both low-vowel losses. This allows doubled northern masculine nominatives without transfer; for the south he proposes that an exposed final geminate yielded a singleton and a high vowel, with the double subsequently restored in some paradigms. Gemination-first alone does not yield the southern forms: the late development, or a separate transfer involving the high-vowel endings of heavy stems, must be supported independently. Continental and Frisian evidence permits differences in the timing of final-consonant loss and vowel reduction: the retention of a vowel after the disappearance of final \emph{*z}, and the regional interpretation of Frisian runic spellings, cannot by themselves establish English nasal apocope relative to gemination [@HoggFulk2011, pp. 19–22, §§2.20–2.24; @Boutkan1995, pp. 209–213, 435–436; @Versloot2019, pp. 78–92, especially pp. 79, 86–87].
-
-The strongest Continental challenge to a uniform split order is the singleton-plus-vowel evidence for ‘bed’. The gloss in Munich, Bayerische Staatsbibliothek, Clm 18550a, fol. 154v, line 22, reads *p&i* with an *et* ligature, edited *peti*; it glosses accusative Latin *stratum*. The gloss hand is dated to the second quarter of the ninth century. Frankish *bedi* glosses accusative Latin *culcitram* in the apparatus to Paul the Deacon, *Historia Langobardorum* V.2. The two witnesses increase confidence in the form, but they do not constitute evidence from two independent paradigms. Latin case identifies the glossing context, not necessarily a vernacular inflection separately marked in the manuscript. Doubled *betti/bette* in the Tatian tradition establishes the competing stem shape. The geographical reach, inheritance rather than remodelling of the singleton, and the independence of any further example determine the weight of this evidence. The reported *weti* cannot presently carry comparable weight without a located and checked singleton witness [@SteinmeyerSievers1882, p. 221, line 60; @Paulus1878, p. 144, line 4, apparatus p; @Kroonen2013, p. 564; @Boutkan1995, p. 201; @HoggFulk2011, pp. 19–21].
-
-The Old English evidence establishes more about the possibility of restructuring than about its direction. The Vespasian Psalter has accusative plural *mettas* ‘foods’ and prepositional singular *from mete* ‘from food’ on the same line, Hymn 6.37 (Habakkuk 3:17). Independently an inherited i-stem, *mete* does not supply the missing light neuter ja-stem direct witness. In the relevant eligible light i-stem group, Adamczyk finds gemination in 86 per cent of plural forms and 4 per cent of singular forms. The contrast shows that restructuring was productive and that a doubled plural could coexist with a predominantly singleton singular; the figures cannot be applied to a different declension. The *Maldon* tradition supplies nominative *hyse* ‘young man’, genitive *hysses* and plurals *hyssas* and *hysas*, but its manuscript is lost and the inherited classification is uncertain. The Corpus Glossary’s *dili* ‘dill’, fol. 8v, left column, preserves the two letters the early-loss theory would lead one to look for; neither its inherited English class nor the case of the gloss is independently secured by that spelling [@Sweet1885, pp. 247, 282, 409; @Adamczyk2018, p. 150; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, §3.41; @Lindsay1921, A571].
-
-An early-loss treatment of the neuters can appeal to the extension of an existing stem to both direct cases, rather than to separate replacements of each case in each word. In some paradigms a doubled direct plural may already have provided the appropriate bare form; otherwise transfer must posit a productive doubled stem and account for the loss or absence of the direct vowel. Obliques such as *nette*, *beddes*, *weddes* and *cynnes* establish a source of stem material. They do not date its transfer or demonstrate that it extended into the direct singular. In the split treatment of masculine ja-stems, nominative–accusative syncretism supplies a more specific motivation: the replacement can copy the entire endingless accusative. That motivation does not independently establish that the transfer ran from accusative to nominative. Neither account should treat all analogical replacements as interchangeable or infer direction merely from the resulting uniform paradigm [@Dahl1938, pp. 81–86; @Hogg1979Analogy, pp. 68–73; @HoggFulk2011, pp. 19–22, §2.23; @Adamczyk2018, pp. 148–151].
-
-The regular reflex of a reconstructed cell need not be the surviving citation form, and even a correct citation form may belong to a different formation. The masculine *hege* ‘hedge’ belongs with the masculine \emph{*hagja-} type (compare ON *heggr* ‘bird cherry’); charter datives such as *of þām hege* establish its gender. The feminine *heċġ* ‘hedge’ belongs rather with \emph{*hagjō-}, compare OHG *heckia, heggia* and the accusative *in þā hegce*. The longer feminine ending protects the glide in both orders. The masculine oral nominative gives *hege* regularly in both: pairing that input with the feminine headword does not make its output a failure of nasal apocope [@Orel2003, p. 150; @Kroonen2013, p. 198; @BosworthToller1898, s.vv. *hege*, *hecg*, and Supplement, p. 528].
-
-For feminine *ræst* ‘rest’, *sēo ræst* and *tō ræste* occur in the same *Boethius* passage (ch. 25, Fox 88.29–32). The latter is dative, not evidence of a genitive. The distinct inherited dative \emph{*-ōi} is reconstructed to yield West Germanic \emph{*-ē}; it never requires loss of final \emph{*z*}. The accusative in *þā ēcean ræste* (*Blickling Homilies* 101.26) is independently attested and has a long nasal ending. The active models place raising of unprotected final long \emph{*ō} before final \emph{*z}-loss: reversing that order in the archived experiments wrongly exposed bimoric \emph{*-ōz} to raising. Fulk's trimoric \emph{*-ôz} is an alternative reconstruction and is tested separately. Neither quantity depends on the relative order of short nasal loss and gemination [@Kroonen2013, p. 405; @Ringe2017, p. 225; @RingeTaylor2014, pp. 61, 299–300; @Fulk2018, pp. 155–156; @BosworthToller1898, s.v. *ræst*].
-
-The inherited dative and instrumental plurals in \emph{*-ōmaz} and
-\emph{*-ōmiz} converge in the cascade. Both lose their last vowel
-and leave \emph{*-ōm}; the executable shortening and fronting give
-\emph{*-em}, not the usual Old English dative plural *-um*. This
-probe leaves open the respective contributions of phonology and
-paradigm restructuring to the plural ending. It does not weaken
-the independent contrast between the bimoric genitive and the dative
-singular [@Ringe2017, p. 312; @RingeTaylor2014, pp. 57–58, 115].
-
-The two labial stems each require a direct and a protected account. For *hīeġ* ‘hay’, A gives \emph{*hawj → hawi → hæwi}; its later umlaut and labial loss leave short /e/ plus syllabic /i/. Reading *heig* or *heg* as a variant of the resulting \emph{*hei} would require independent evidence for that pronunciation. The familiar long West Saxon nucleus plus /j/ comes from B2's geminated direct stem without transfer; protected stems reach the same nucleus in both orders. The English oblique *mid hig* (*Colloquy* 20.1) has no overt ending. Neither predicted \emph{*hīeġes} nor a case-secure protected plural has been verified. In Old High German Ringe and Taylor specifically identify *hewi* as inherited in the direct singular and *houwi* as levelled from the obliques. This supports the possibility of English transfer under A without identifying its donor or establishing its direction from English attestations alone [@Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 173, 246; @HoggGrammar2011, §§2.76, 3.18].
-
-For *hīew* ‘appearance’, the early account produces hiatus after \emph{*w}-loss; fusion of short stressed and unstressed \emph{*i} gives the modelled \emph{*hī}, not *hīew*. B2 retains the conditioning of the doubled labial and gives *hīew* directly. In A the proposed donor is independently attested: *hwites hiewes* in the Cotton text of the *Pastoral Care*, against Hatton *hwites hiwes*, at Sweet 86–87. The witness establishes availability of the *hiew-* stem, not transfer or its date. The i-vocalism used in both models follows Ringe and Taylor’s discussion; earlier e-vocalism and a different derivational history are proposed elsewhere [@Sweet1871, pp. 86–87, 133; @Campbell1959, p. 231, §579(4); @RingeTaylor2014, pp. 53, 250, 257–261; @Orel2003, pp. 171–172; @Kroonen2013, p. 224].
-
-*Searu* ‘device’ gives a less equivocal example of transfer. Loss of the direct ending made \emph{*w} syllabic, so that the direct stem lacked the consonantal \emph{*rw} before which the oblique broke. Attested *searwes* supplies the vowel of *searu*, without supplying its ending. Ringe and Taylor contrast *glīġ* ‘glee’ and *glīowes* ‘of glee’, but the independently located forms include genitive *gliwes* (*Maxims I* 172), dative *glige/gligge* (*Pastoral Care* 183.25), and nominative *gleo* (*Beowulf* 2105). These show competing stem shapes, not a securely paired and subsequently levelled paradigm. The two comparisons establish different amounts of evidence for stem transfer; neither is an instance of nonlabial gemination [@Campbell1959, pp. 230–232, §§579–582; @HoggGrammar1992, §5.32(4); @HoggFulk2011, pp. 22–26; @RingeTaylor2014, p. 53; @Sweet1871, p. 183].
-
-Two shared lexical selections follow from this evidence, not from the scores. The feminine nominative \emph{*xágjō} derives the existing normalized *heġġ* ‘hedge’ directly in both orders. The attested masculine genitive *heges* ‘of a hedge’ and dative *hege* ‘to a hedge’ still require a separate account; extension of the masculine singleton nominative is possible, not demonstrated. The accusative \emph{*rástǭ} gives *ræste* ‘rest’ directly in both orders and matches the case in the *Blickling Homilies*. This does not decide whether the fronted stem of nominative *ræst* ‘rest’ spread from the oblique. Nor does oral loss require final \emph{*z} to precede the earlier raising of final long \emph{*ō*}: the two dependencies must be distinguished [@Ringe2017, pp. 225, 312; @RingeTaylor2014, §§2.1.1, 3.1.1–2].
-
-Both model catalogues select dative *nette* ‘to a net’ and *bedde* ‘to a bed’, genitive *hīewes* ‘of hue’ (Cotton *hiewes*) and *cynnes* ‘of stock’, feminine nominative *heġġ* ‘hedge’, and accusative *ræste* ‘rest’. The inherited direct forms remain separate diagnostics; hay alone retains the direct comparison among these light neuter ja-stems without a verified protected selection. Both models preserve palatal conditioning wherever they independently create a doubled labial. Ringe and Taylor explicitly leave open the phonemic analysis of the still-palatalizing semivowel in ‘hue’; preserving a symbol during computation is not evidence that an independent \emph{*j} segment survived. Campbell and Hogg distinguish the outcomes with a surviving palatal after low-vowel sequences and a surviving labial after high-vowel sequences. Fulk disputes the consonantal-\emph{*w} starting point in cases such as ‘strew’; the attested Anglian palatal does not independently resolve its early structure or date English nasal loss [@Campbell1959, p. 46, §120.2; @HoggGrammar1992, §§3.18–3.19; @RingeTaylor2014, pp. 246–250; @Fulk2018, pp. 71–72, §4.10].
-
-The Continental ‘bed’ forms favour early nasal loss where their singleton is inherited. They are consistent with common early loss, but cannot distinguish it from a Continental innovation; a secondary origin for the singleton would remove their force as evidence for early loss. The English neuter direct forms are more economically derived under split loss if they are inherited. The masculine geminate accusative is a prediction of that chronology, not independent evidence for it. The sources establish neither a securely inherited singleton-plus-vowel direct English neuter nor the proposed direction of neuter stem replacement. A geographical distinction remains possible but cannot simply be inferred from the mismatch between the Continental and English records. CAPR therefore keeps both accounts explicit: neither the compatibility cascade nor the scores on the shared selections settle the historical question.
-
 \part{Lexical derivations}
 
 # Word-by-word derivations {.unnumbered}
@@ -8742,7 +8768,7 @@ The result is a lexical catalogue rather than a separate report on citation meth
 
 ## Transducer and derivation method {.unnumbered}
 
-The citation reconstruction, selected input, predicted outcome and Old English target can differ. The traces print the changed forms for each active model, combining the two when their recorded traces agree. The catalogue retains the shared editorial arrangement, not separate model scores. In particular, hay is regular only in B2, as its individual derivation shows.
+The citation reconstruction, selected input, predicted outcome and Old English target can differ. Model A supplies the ordinary derivations; entries with a different path in B2 point to the appendix. The catalogue retains the shared editorial arrangement, not separate model scores.
 
 ## Derivation classes {.unnumbered}
 
@@ -8774,7 +8800,7 @@ Derivation: _\*nḗdrōn_ > _nǣdre_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `nḗdrōn` → `nādrōn` → `nādrǭ` → `nǣdrǭ` → `nǣdrā` → `nǣdrǣ` → `nǣdræ` → `nǣdre`
+Model A: `nḗdrōn` → `nādrōn` → `nādrǭ` → `nǣdrǭ` → `nǣdrā` → `nǣdrǣ` → `nǣdræ` → `nǣdre`
 
 ### Reconstruction and comparative evidence
 
@@ -8829,7 +8855,7 @@ Derivation: _\*bákaną_ > _bacan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bákaną` → `bákan` → `bækan` → `bakan` → `bakąn` → `bakan` → `bacan`
+Model A: `bákaną` → `bákan` → `bækan` → `bakan` → `bakąn` → `bakan` → `bacan`
 
 ### Reconstruction and comparative evidence
 
@@ -8862,7 +8888,7 @@ Bosworth-Toller and Clark Hall both record [_bacan_]{.iv lang=oe sort=bacan sour
 
 ### Development to Old English
 
-From [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:1"} 'bake', Anglo-Frisian brightening first gives [bækaną]{.recon} 'bake'. A-restoration then returns the stem vowel to _a_ before single _k_ plus the back-vocalic infinitive suffix, and later apocope and weak-tail reduction yield [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:2"} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:3"} > [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:4"}.
+From [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:1"} 'bake', nasal apocope leaves \emph{*bákan} in both models. Anglo-Frisian brightening gives [bækan]{.recon} 'bake'. A-restoration then returns the stem vowel to _a_ before single _k_ plus the back-vocalic infinitive suffix, and the remaining weak-tail adjustments yield [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:2"} 'bake' [@Campbell1959, 61; @RingeTaylor2014]. The development is therefore straightforward: [bákaną]{.iv .recon lang=pgmc sort=bakana source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:3"} > [_bacan_]{.iv lang=oe sort=bacan source_ref="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:50:4"}.
 
 ## bed — OE _bedd_
 
@@ -8874,7 +8900,7 @@ Derivation: citation reconstruction _\*bádją_; form followed here _\*bádjai_ 
 
 ### Derivation trace
 
-Model A and B2: `bádjai` → `bádjē` → `báddjē` → `bæddjē` → `beddjē` → `beddje` → `bedde`
+Model A: `bádjai` → `bádjē` → `báddjē` → `bæddjē` → `beddjē` → `beddje` → `bedde`
 
 ### Reconstruction and comparative evidence
 
@@ -8900,7 +8926,7 @@ Derivation: _\*bōkō_ > _bōc_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bōkō` → `bōku` → `bōk` → `bōc`
+Model A: `bōkō` → `bōku` → `bōk` → `bōc`
 
 ### Reconstruction and comparative evidence
 
@@ -8923,7 +8949,7 @@ Derivation: _\*bigínnaną_ > _beġinnan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bigínnaną` → `bigínnan` → `ᶠbigínnan` → `ᶠbigínnąn` → `ᶠbiʝínnąn` → `ᶠbeʝínnąn` → `ᶠbeʝínnan` → `beʝínnan` → `bejínnan` → `beġínnan` → `beġinnan`
+Model A: `bigínnaną` → `bigínnan` → `ᶠbigínnan` → `ᶠbigínnąn` → `ᶠbiʝínnąn` → `ᶠbeʝínnąn` → `ᶠbeʝínnan` → `beʝínnan` → `bejínnan` → `beġínnan` → `beġinnan`
 
 ### Reconstruction and comparative evidence
 
@@ -8950,7 +8976,7 @@ Derivation: _\*lḗwijaną_ > _lǣwan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `lḗwijaną` → `lāwijaną` → `lāwijan` → `lǣwijan` → `lǣwijąn` → `lǣwjąn` → `lǣwjan` → `lǣwan`
+Model A: `lḗwijaną` → `lāwijaną` → `lāwijan` → `lǣwijan` → `lǣwijąn` → `lǣwjąn` → `lǣwjan` → `lǣwan`
 
 ### Inherited rather than inserted \emph{w}
 
@@ -8988,7 +9014,7 @@ Derivation: _\*bḗrō_ > _bǣr_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bḗrō` → `bārō` → `bāru` → `bǣru` → `bǣr`
+Model A: `bḗrō` → `bārō` → `bāru` → `bǣru` → `bǣr`
 
 ### Reconstruction and comparative evidence
 
@@ -9018,7 +9044,7 @@ Derivation: _\*búrdiz_ > _byrd_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `búrdiz` → `búrdi` → `byrdi` → `byrd`
+Model A: `búrdiz` → `búrdi` → `byrdi` → `byrd`
 
 ### Reconstruction and comparative evidence
 
@@ -9045,7 +9071,7 @@ Derivation: _\*báiną_ > _bān_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `báiną` → `báin` → `bān`
+Model A: `báiną` → `báin` → `bān`
 
 ### Reconstruction and comparative evidence
 
@@ -9072,7 +9098,7 @@ Derivation: _\*bōkz_ > _bōc_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bōkz` → `bōk` → `bōc`
+Model A: `bōkz` → `bōk` → `bōc`
 
 ### Reconstruction and comparative evidence
 
@@ -9129,7 +9155,7 @@ Derivation: _\*búrōjaną_ > _borian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `búrōjaną` → `bórōjaną` → `bórōjan` → `bórōjąn` → `bórējąn` → `bórejąn` → `bórejan` → `bóreian` → `bórian` → `borian`
+Model A: `búrōjaną` → `bórōjaną` → `bórōjan` → `bórōjąn` → `bórējąn` → `bórejąn` → `bórejan` → `bóreian` → `bórian` → `borian`
 
 ### Comparative stem and Old English evidence
 
@@ -9151,7 +9177,7 @@ Derivation: _\*bō_ > _bū_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `bō` → `bū`
+Model A: `bō` → `bū`
 
 ### Reconstruction and comparative evidence
 
@@ -9215,7 +9241,7 @@ Derivation: _\*báugijaną_ > _bīeġan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `báugijaną` → `báugijan` → `báeugijan` → `bēagijan` → `bēagijąn` → `bēagjąn` → `bēaʝjąn` → `bīeʝjąn` → `bīeʝjan` → `bīeʝan` → `bīejan` → `bīeġan`
+Model A: `báugijaną` → `báugijan` → `báeugijan` → `bēagijan` → `bēagijąn` → `bēagjąn` → `bēaʝjąn` → `bīeʝjąn` → `bīeʝjan` → `bīeʝan` → `bīejan` → `bīeġan`
 
 ### Reconstruction and comparative evidence
 
@@ -9242,7 +9268,7 @@ Derivation: _\*brōkiz_ > _brēċ_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `brōkiz` → `brōki` → `brōʧi` → `brēʧi` → `brēʧ` → `brēċ`
+Model A: `brōkiz` → `brōki` → `brōʧi` → `brēʧi` → `brēʧ` → `brēċ`
 
 ### Reconstruction and comparative evidence
 
@@ -9266,7 +9292,7 @@ Derivation: _\*kálbaz_ > _ċealf_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `kálbaz` → `kálba` → `kálb` → `kælb` → `kealb` → `ʧealb` → `ʧealβ` → `ċealβ` → `ċealf`
+Model A: `kálbaz` → `kálba` → `kálb` → `kælb` → `kealb` → `ʧealb` → `ʧealβ` → `ċealβ` → `ċealf`
 
 ### Reconstruction and comparative evidence
 
@@ -9290,7 +9316,7 @@ Derivation: _\*rúkkaz_ > _rocc_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `rúkkaz` → `rókkaz` → `rókka` → `rókk` → `rocc`
+Model A: `rúkkaz` → `rókkaz` → `rókka` → `rókk` → `rocc`
 
 ### Reconstruction and comparative evidence
 
@@ -9318,7 +9344,7 @@ Derivation: _\*kúrną_ > _corn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `kúrną` → `kórną` → `kórn` → `corn`
+Model A: `kúrną` → `kórną` → `kórn` → `corn`
 
 ### Reconstruction and comparative evidence
 
@@ -9342,7 +9368,7 @@ Derivation: citation reconstruction _\*skutilaz_; form followed here _\*skútila
 
 ### Derivation trace
 
-Model A and B2: `skútilaz` → `skútila` → `skútil` → `ʃútil` → `ʃytil` → `ʃytel` → `sċytel`
+Model A: `skútilaz` → `skútila` → `skútil` → `ʃútil` → `ʃytil` → `ʃytel` → `sċytel`
 
 ### Old English evidence and selected cell
 
@@ -9461,7 +9487,7 @@ Derivation: _\*dḗdiz_ > _dǣd_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `dḗdiz` → `dādiz` → `dādi` → `dǣdi` → `dǣd`
+Model A: `dḗdiz` → `dādiz` → `dādi` → `dǣdi` → `dǣd`
 
 ### Reconstruction and comparative evidence
 
@@ -9484,7 +9510,7 @@ Derivation: _\*dáwwō_ > _dēaw_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `dáwwō` → `dáuwō` → `dáuwu` → `dáeuwu` → `dēawu` → `dēaw`
+Model A: `dáwwō` → `dáuwō` → `dáuwu` → `dáeuwu` → `dēawu` → `dēaw`
 
 ### Reconstruction and development
 
@@ -9517,7 +9543,7 @@ Derivation: _\*dúrą_ > _dor_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `dúrą` → `dórą` → `dór` → `dor`
+Model A: `dúrą` → `dórą` → `dór` → `dor`
 
 ### Reconstruction and comparative evidence
 
@@ -9542,7 +9568,7 @@ Derivation: _\*fáraną_ > _faran_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `fáraną` → `fáran` → `færan` → `faran` → `farąn` → `faran`
+Model A: `fáraną` → `fáran` → `færan` → `faran` → `farąn` → `faran`
 
 ### Reconstruction and comparative evidence
 
@@ -9569,7 +9595,7 @@ Derivation: _\*féllą_ > _fell_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `féllą` → `féll` → `fell`
+Model A: `féllą` → `féll` → `fell`
 
 ### Reconstruction and comparative evidence
 
@@ -9596,7 +9622,7 @@ Derivation: _\*fárnaz_ > _fearn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `fárnaz` → `fárna` → `fárn` → `færn` → `fearn`
+Model A: `fárnaz` → `fárna` → `fárn` → `færn` → `fearn`
 
 ### Reconstruction and comparative evidence
 
@@ -9621,7 +9647,7 @@ Derivation: _\*félθuz_ > _feld_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `félθuz` → `félθu` → `féldu` → `féld` → `feld`
+Model A: `félθuz` → `félθu` → `féldu` → `féld` → `feld`
 
 ### Reconstruction and comparative evidence
 
@@ -9645,7 +9671,7 @@ Derivation: citation reconstruction _\*sī́xwaną_; form followed here _\*sī́
 
 ### Derivation trace
 
-Model A and B2: `sḯx` → `sīox` → `sēox` → `sēoh`
+Model A: `sḯx` → `sīox` → `sēox` → `sēoh`
 
 ### The verb and its grades
 
@@ -9680,7 +9706,7 @@ Derivation: citation reconstruction _\*fūliþō_; form followed here _\*fūliþ
 
 ### Derivation trace
 
-Model A and B2: `fūliθǭ` → `fūliθā` → `fūliθǣ` → `fȳliθǣ` → `fȳlθǣ` → `fȳlθæ` → `fȳlθe` → `fȳlþe`
+Model A: `fūliθǭ` → `fūliθā` → `fūliθǣ` → `fȳliθǣ` → `fȳlθǣ` → `fȳlθæ` → `fȳlθe` → `fȳlþe`
 
 ### Old English evidence
 
@@ -9806,7 +9832,7 @@ Derivation: citation reconstruction _\*flaskō_; form followed here _\*fláskōn
 
 ### Derivation trace
 
-Model A and B2: `fláskōniz` → `fláskōnz` → `fláskōn` → `flæskōn` → `flaskōn` → `flaskon` → `flaskan` → `flascan`
+Model A: `fláskōniz` → `fláskōnz` → `fláskōn` → `flæskōn` → `flaskōn` → `flaskon` → `flaskan` → `flascan`
 
 ### Reconstruction and comparative evidence
 
@@ -10107,7 +10133,7 @@ Derivation: _\*fláuxz_ > _flēah_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `fláuxz` → `fláux` → `fláeux` → `flēax` → `flēah`
+Model A: `fláuxz` → `fláux` → `fláeux` → `flēax` → `flēah`
 
 ### Reconstruction and comparative evidence
 
@@ -10168,7 +10194,7 @@ Derivation: _\*fléuganą_ > _flēogan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `fléuganą` → `fléugan` → `flēogan` → `flēogąn` → `flēogan`
+Model A: `fléuganą` → `fléugan` → `flēogan` → `flēogąn` → `flēogan`
 
 ### Reconstruction and comparative evidence
 
@@ -10201,7 +10227,7 @@ Derivation: _\*léusaną_ > _lēosan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `léusaną` → `léusan` → `lēosan` → `lēosąn` → `lēosan`
+Model A: `léusaną` → `léusan` → `lēosan` → `lēosąn` → `lēosan`
 
 ### Reconstruction and comparative evidence
 
@@ -10228,7 +10254,7 @@ Derivation: _\*fédwōr_ > _fēower_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `fédwōr` → `fédwar` → `féwwar` → `féuwar` → `fēowar` → `fēowær` → `fēower`
+Model A: `fédwōr` → `fédwar` → `féwwar` → `féuwar` → `fēowar` → `fēowær` → `fēower`
 
 ### Reconstruction and development
 
@@ -10261,7 +10287,7 @@ Derivation: _\*gángaz_ > _gang_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gángaz` → `gánga` → `gáng` → `gang`
+Model A: `gángaz` → `gánga` → `gáng` → `gang`
 
 ### Reconstruction and comparative evidence
 
@@ -10288,7 +10314,7 @@ Derivation: _\*gíftiz_ > _ġift_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gíftiz` → `gífti` → `ʝífti` → `ʝíft` → `jíft` → `ġíft` → `ġift`
+Model A: `gíftiz` → `gífti` → `ʝífti` → `ʝíft` → `jíft` → `ġíft` → `ġift`
 
 ### A. The selected reconstruction and the question it answers
 
@@ -10527,7 +10553,7 @@ Derivation: _\*gébaną_ > _ġiefan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gébaną` → `géban` → `gébąn` → `ʝébąn` → `ʝíebąn` → `ʝíeβąn` → `ʝíeβan` → `jíeβan` → `ġíeβan` → `ġiefan`
+Model A: `gébaną` → `géban` → `gébąn` → `ʝébąn` → `ʝíebąn` → `ʝíeβąn` → `ʝíeβan` → `jíeβan` → `ġíeβan` → `ġiefan`
 
 ### Reconstruction and comparative evidence
 
@@ -10559,7 +10585,7 @@ Derivation: _\*gúlθą_ > _gold_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gúlθą` → `gólθą` → `gólθ` → `góld` → `gold`
+Model A: `gúlθą` → `gólθą` → `gólθ` → `góld` → `gold`
 
 ### Reconstruction and comparative evidence
 
@@ -10586,7 +10612,7 @@ Derivation: _\*gánsz_ > _gōs_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gánsz` → `gáns` → `gãns` → `gãs` → `gōs`
+Model A: `gánsz` → `gáns` → `gãns` → `gãs` → `gōs`
 
 ### Reconstruction and comparative evidence
 
@@ -10645,7 +10671,7 @@ Derivation: _\*grábaną_ > _grafan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `grábaną` → `grában` → `græban` → `graban` → `grabąn` → `graβąn` → `graβan` → `grafan`
+Model A: `grábaną` → `grában` → `græban` → `graban` → `grabąn` → `graβąn` → `graβan` → `grafan`
 
 ### Reconstruction and comparative evidence
 
@@ -10672,7 +10698,7 @@ Derivation: _\*gástiz_ > _ġiest_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gástiz` → `gásti` → `gæsti` → `ʝæsti` → `ʝeasti` → `ʝiesti` → `ʝiest` → `jiest` → `ġiest`
+Model A: `gástiz` → `gásti` → `gæsti` → `ʝæsti` → `ʝeasti` → `ʝiesti` → `ʝiest` → `jiest` → `ġiest`
 
 ### Reconstruction and comparative evidence
 
@@ -10704,7 +10730,7 @@ Derivation: _\*xḗrą_ > _hǣr_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xḗrą` → `xārą` → `xār` → `xǣr` → `çǣr` → `hǣr`
+Model A: `xḗrą` → `xārą` → `xār` → `xǣr` → `çǣr` → `hǣr`
 
 ### Reconstruction and comparative evidence
 
@@ -10733,7 +10759,7 @@ Derivation: _\*xándlōjaną_ > _handlian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xándlōjaną` → `xándlōjan` → `xándlōjąn` → `xándlējąn` → `xándlejąn` → `xándlejan` → `xándleian` → `xándlian` → `hándlian` → `handlian`
+Model A: `xándlōjaną` → `xándlōjan` → `xándlōjąn` → `xándlējąn` → `xándlejąn` → `xándlejan` → `xándleian` → `xándlian` → `hándlian` → `handlian`
 
 ### The verb and its nominal relatives
 
@@ -10743,7 +10769,7 @@ Orel reconstructs [xandlōjanan]{.recon} ‘handle’ and derives it from a nomi
 
 ### Selected derivation
 
-CAPR uses \emph{*xándlōjaną} > *handlian* in compatibility and in both selectable models. This input follows Orel's compact verbal stem and represents the class-II ending from the start. In the models the weak suffix passes through an *e.i* sequence before SC083 deletes the first vowel, leaving *i* before the infinitival continuation. This is a representation of weak-suffix development, not evidence that the earlier West Germanic stem lacked *u*. The derivation is regular from the derivational input; the earlier comparative reconstruction and possible morphological remodelling remain separate questions [@RingeTaylor2014, pp. 228, 269].
+Both models derive \emph{*xándlōjaną} > *handlian*. This input follows Orel's compact verbal stem and represents the class-II ending from the start. In the models the weak suffix passes through an *e.i* sequence before SC083 deletes the first vowel, leaving *i* before the infinitival continuation. This is a representation of weak-suffix development, not evidence that the earlier West Germanic stem lacked *u*. The derivation is regular from the derivational input; the earlier comparative reconstruction and possible morphological remodelling remain separate questions [@RingeTaylor2014, pp. 228, 269].
 
 ## harvest — OE _hierfest_
 
@@ -10754,7 +10780,7 @@ Derivation: _\*xárbistuz_ > _hierfest_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xárbistuz` → `xárbistu` → `xærbistu` → `xearbistu` → `çearbistu` → `çierbistu` → `çierβistu` → `çierβist` → `çierβest` → `hierβest` → `hierfest`
+Model A: `xárbistuz` → `xárbistu` → `xærbistu` → `xearbistu` → `çearbistu` → `çierbistu` → `çierβistu` → `çierβist` → `çierβest` → `hierβest` → `hierfest`
 
 ### Reconstruction and comparative evidence
 
@@ -10777,13 +10803,13 @@ The Old English form here, _hierfest_, represents the regular native West Saxon 
 \index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hieg@\iventry{hīeġ}{}}
 \index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xawja@\iventry{*xáwją}{}}
 
-Derivation: _\*xáwją_ > _hīeġ_ (regular in B2; A predicts short /e/ plus syllabic /i/).
+Derivation: _\*xáwją_ yields [hei]{.recon form_role=regular_output} in Model A; Model B2 derives the selected Old English form _hīeġ_.
 
 ### Derivation trace
 
 Model A: `xáwją` → `xáwj` → `xáwi` → `xæwi` → `çæwi` → `çewi` → `çei` → `hei`
 
-Model B2: `xáwją` → `xáwwją` → `xáwwj` → `xáuj` → `xáeuj` → `xēaj` → `çēaj` → `çīej` → `hīeġ`
+For the alternative derivation, see [Model B2](#sc047-b2-selected).
 
 ### Old English evidence
 
@@ -10803,6 +10829,7 @@ Wright proposes that inherited intervocalic *j* was lost after a long vowel or d
 
 Both models produce the geminated stem in protected cells. No independently attested suffix-bearing genitive or dative, or securely identified protected plural, warrants replacing the selected direct singular. A needs stem transfer or an independently supported further development to reach the long nucleus plus /j/; the comparative evidence supports transfer, but the surviving English spellings do not demonstrate its donor or timing. B2 derives the direct target without transfer. The mismatch in A is a segmental and syllabic difference under the implemented rules, not an orthographic penalty.
 
+
 ## hedge — OE _heġġ_
 
 \index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hegg@\iventry{heġġ}{}}
@@ -10812,7 +10839,7 @@ Derivation: _\*xágjō_ > _heġġ_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xágjō` → `xágju` → `xággju` → `xæggju` → `çæggju` → `çæʤʤju` → `çeʤʤju` → `çeʤʤj` → `çeʤʤ` → `heġġ`
+Model A: `xágjō` → `xágju` → `xággju` → `xæggju` → `çæggju` → `çæʤʤju` → `çeʤʤju` → `çeʤʤj` → `çeʤʤ` → `heġġ`
 
 ### Reconstruction and comparative evidence
 
@@ -10844,7 +10871,7 @@ Derivation: _\*xélmaz_ > _helm_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xélmaz` → `xélma` → `xélm` → `çélm` → `hélm` → `helm`
+Model A: `xélmaz` → `xélma` → `xélm` → `çélm` → `hélm` → `helm`
 
 ### Reconstruction and comparative evidence
 
@@ -10871,7 +10898,7 @@ Derivation: _\*xélpaną_ > _helpan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xélpaną` → `xélpan` → `çélpan` → `çélpąn` → `çélpan` → `hélpan` → `helpan`
+Model A: `xélpaną` → `xélpan` → `çélpan` → `çélpąn` → `çélpan` → `hélpan` → `helpan`
 
 ### Reconstruction and comparative evidence
 
@@ -10898,7 +10925,7 @@ Derivation: _\*xáwwaną_ > _hēawan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xáwwaną` → `xáuwaną` → `xáuwan` → `xáeuwan` → `xēawan` → `çēawan` → `çēawąn` → `çēawan` → `hēawan`
+Model A: `xáwwaną` → `xáuwaną` → `xáuwan` → `xáeuwan` → `xēawan` → `çēawan` → `çēawąn` → `çēawan` → `hēawan`
 
 ### Reconstruction and development
 
@@ -10928,7 +10955,7 @@ Derivation: _\*xéndjō_ > _hind_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xéndjō` → `xéndju` → `çéndju` → `çindju` → `çindj` → `çind` → `hind`
+Model A: `xéndjō` → `xéndju` → `çéndju` → `çindju` → `çindj` → `çind` → `hind`
 
 ### Reconstruction and comparative evidence
 
@@ -10955,7 +10982,7 @@ Derivation: _\*xáldaną_ > _healdan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xáldaną` → `xáldan` → `xældan` → `xealdan` → `çealdan` → `çealdąn` → `çealdan` → `healdan`
+Model A: `xáldaną` → `xáldan` → `xældan` → `xealdan` → `çealdan` → `çealdąn` → `çealdan` → `healdan`
 
 ### Reconstruction and comparative evidence
 
@@ -10982,7 +11009,7 @@ Derivation: _\*xúrną_ > _horn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xúrną` → `xórną` → `xórn` → `hórn` → `horn`
+Model A: `xúrną` → `xórną` → `xórn` → `hórn` → `horn`
 
 ### Reconstruction and comparative evidence
 
@@ -11010,7 +11037,7 @@ Derivation: citation reconstruction _\*xíwją_; form followed here _\*xíwjas_ 
 
 ### Derivation trace
 
-Model A and B2: `xíwjas` → `xíwwjas` → `xíuwjas` → `xīowjas` → `xīowjæs` → `çīowjæs` → `çīewjæs` → `çīewjes` → `çīewes` → `hīewes`
+Model A: `xíwjas` → `xíwwjas` → `xíuwjas` → `xīowjas` → `xīowjæs` → `çīowjæs` → `çīewjæs` → `çīewjes` → `çīewes` → `hīewes`
 
 ### Reconstruction and comparative evidence
 
@@ -11122,7 +11149,7 @@ Cotton [hiewes]{.iv lang=oe sort=hiewes role=comparison_form source_ref="Germani
 
 ### Development to Old English
 
-The genitive [xíwjas]{.recon} ‘of a hue’ protects *j* in both histories, giving \emph{*xíwwjas}. Offglide formation, long-diphthong realization, mutation and glide loss give *hīewes* while the genitive ending survives. The table illustrates the inherited direct form under B2, not the selected derivation or the compatibility order. In the direct form A instead loses nasal *ą* before doubling; the singleton route gives *hī*. The protected double provides a possible donor but does not establish transfer.
+The genitive [xíwjas]{.recon} ‘of a hue’ protects *j* in both histories, giving \emph{*xíwwjas}. Offglide formation, long-diphthong realization, mutation and glide loss give *hīewes* while the genitive ending survives. The table illustrates the inherited direct form under B2, not the selected derivation. In the direct form A instead loses nasal *ą* before doubling; the singleton route gives *hī*. The protected double provides a possible donor but does not establish transfer.
 
 Campbell's decisive class contrast is that awj and iwj share gemination
 but thereafter lose different glides: the low-vowel type yields the
@@ -11197,7 +11224,7 @@ Derivation: citation reconstruction _\*kúnją_; form followed here _\*kúnjas_ 
 
 ### Derivation trace
 
-Model A and B2: `kúnjas` → `kúnnjas` → `kúnnjæs` → `kynnjæs` → `kynnjes` → `kynnes` → `cynnes`
+Model A: `kúnjas` → `kúnnjas` → `kúnnjæs` → `kynnjæs` → `kynnjes` → `kynnes` → `cynnes`
 
 ### Reconstruction and comparative evidence
 
@@ -11220,7 +11247,7 @@ Derivation: _\*láidijaną_ > _lǣdan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `láidijaną` → `láidijan` → `lādijan` → `lādijąn` → `lādjąn` → `lǣdjąn` → `lǣdjan` → `lǣdan`
+Model A: `láidijaną` → `láidijan` → `lādijan` → `lādijąn` → `lādjąn` → `lǣdjąn` → `lǣdjan` → `lǣdan`
 
 ### Reconstruction and comparative evidence
 
@@ -11243,7 +11270,7 @@ Derivation: _\*líznōjaną_ > _leornian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `líznōjaną` → `líznōjan` → `léznōjan` → `lérnōjan` → `léornōjan` → `léornōjąn` → `léornējąn` → `léornejąn` → `léornejan` → `léorneian` → `léornian` → `leornian`
+Model A: `líznōjaną` → `líznōjan` → `léznōjan` → `lérnōjan` → `léornōjan` → `léornōjąn` → `léornējąn` → `léornejąn` → `léornejan` → `léorneian` → `léornian` → `leornian`
 
 ### Comparative reconstruction and the inherited formation
 
@@ -11374,7 +11401,7 @@ Derivation: _\*líkkōjaną_ > _liccian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `líkkōjaną` → `líkkōjan` → `líkkōjąn` → `líkkējąn` → `líkkejąn` → `líkkejan` → `líkkeian` → `líkkian` → `liccian`
+Model A: `líkkōjaną` → `líkkōjan` → `líkkōjąn` → `líkkējąn` → `líkkejąn` → `líkkejan` → `líkkeian` → `líkkian` → `liccian`
 
 ### Comparative stem and selected infinitive
 
@@ -11396,7 +11423,7 @@ Derivation: _\*xlídą_ > _hlid_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xlídą` → `xlíd` → `hlíd` → `hlid`
+Model A: `xlídą` → `xlíd` → `hlíd` → `hlid`
 
 ### Reconstruction and comparative evidence
 
@@ -11423,7 +11450,7 @@ Derivation: _\*léuxtijaną_ > _līehtan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `léuxtijaną` → `léuxtijan` → `lēoxtijan` → `lēoxtijąn` → `lēoxtjąn` → `līextjąn` → `līextjan` → `līextan` → `līehtan`
+Model A: `léuxtijaną` → `léuxtijan` → `lēoxtijan` → `lēoxtijąn` → `lēoxtjąn` → `līextjąn` → `līextjan` → `līextan` → `līehtan`
 
 ### Reconstruction and comparative evidence
 
@@ -11450,7 +11477,7 @@ Derivation: _\*líndō_ > _lind_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `líndō` → `líndu` → `línd` → `lind`
+Model A: `líndō` → `líndu` → `línd` → `lind`
 
 ### Reconstruction and comparative evidence
 
@@ -11480,7 +11507,7 @@ Derivation: citation reconstruction _\*lūtilaz_; form followed here _\*lūtilō
 
 ### Derivation trace
 
-Model A and B2: `lūtilō` → `lūtilu` → `lȳtilu` → `lȳtelu`
+Model A: `lūtilō` → `lūtilu` → `lȳtilu` → `lȳtelu`
 
 ### Old English evidence
 
@@ -11832,7 +11859,7 @@ Derivation: citation reconstruction _\*nautīną_; form followed here _\*náutī
 
 ### Derivation trace
 
-Model A and B2: `náutīnō` → `náutīnu` → `náeutīnu` → `nēatīnu` → `nīetīnu` → `nīetinu` → `nīetenu`
+Model A: `náutīnō` → `náutīnu` → `náeutīnu` → `nēatīnu` → `nīetīnu` → `nīetinu` → `nīetenu`
 
 ### Selected cell and Old English evidence
 
@@ -11922,7 +11949,7 @@ Derivation: _\*lūsz_ > _lūs_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `lūsz` → `lūs`
+Model A: `lūsz` → `lūs`
 
 ### Reconstruction and comparative evidence
 
@@ -11976,7 +12003,7 @@ Derivation: _\*mákōjaną_ > _macian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `mákōjaną` → `mákōjan` → `mækōjan` → `makōjan` → `makōjąn` → `makējąn` → `makejąn` → `makejan` → `makeian` → `makian` → `macian`
+Model A: `mákōjaną` → `mákōjan` → `mækōjan` → `makōjan` → `makōjąn` → `makējąn` → `makejąn` → `makejan` → `makeian` → `makian` → `macian`
 
 ### Formation and root vowel
 
@@ -11993,7 +12020,7 @@ Derivation: _\*márkō_ > _mearc_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `márkō` → `márku` → `mærku` → `mearku` → `meark` → `mearc`
+Model A: `márkō` → `márku` → `mærku` → `mearku` → `meark` → `mearc`
 
 ### A boundary noun
 
@@ -12034,7 +12061,7 @@ Derivation: _\*mélukz_ > _meoloc_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `mélukz` → `méluk` → `méoluk` → `méolok` → `meoloc`
+Model A: `mélukz` → `méluk` → `méoluk` → `méolok` → `meoloc`
 
 ### Reconstruction and comparative evidence
 
@@ -12061,7 +12088,7 @@ Derivation: _\*mōdēr_ > _mōder_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `mōdēr` → `mōder`
+Model A: `mōdēr` → `mōder`
 
 ### Reconstruction and comparative evidence
 
@@ -12088,7 +12115,7 @@ Derivation: _\*nístą_ > _nest_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `nístą` → `níst` → `nést` → `nest`
+Model A: `nístą` → `níst` → `nést` → `nest`
 
 ### Comparative formation and lowering
 
@@ -12137,7 +12164,7 @@ Derivation: citation reconstruction _\*nátją_; form followed here _\*nátjai_ 
 
 ### Derivation trace
 
-Model A and B2: `nátjai` → `nátjē` → `náttjē` → `nættjē` → `nettjē` → `nettje` → `nette`
+Model A: `nátjai` → `nátjē` → `náttjē` → `nættjē` → `nettjē` → `nettje` → `nette`
 
 ### Reconstruction and comparative evidence
 
@@ -12164,7 +12191,7 @@ Derivation: _\*márōn_ > _mære_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `márōn` → `márǭ` → `márā` → `mærā` → `mærǣ` → `mæræ` → `mære`
+Model A: `márōn` → `márǭ` → `márā` → `mærā` → `mærǣ` → `mæræ` → `mære`
 
 ### Old English evidence and selected form
 
@@ -12202,7 +12229,7 @@ Derivation: _\*régna-bùgô_ > _reġnboga_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `régna-bùgô` → `régnabùgô` → `régnabògô` → `régnabogô` → `régnæbogô` → `réʝnæbogô` → `réʝnbogô` → `réʝnboga` → `réjnboga` → `réġnboga` → `reġnboga`
+Model A: `régna-bùgô` → `régnabùgô` → `régnabògô` → `régnabogô` → `régnæbogô` → `réʝnæbogô` → `réʝnbogô` → `réʝnboga` → `réjnboga` → `réġnboga` → `reġnboga`
 
 ### Reconstruction and compound formation
 
@@ -12394,7 +12421,7 @@ Derivation: _\*séxwaną_ > _sēon_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `séxwaną` → `séxwan` → `séoxwan` → `séoxwąn` → `séoxąn` → `séoxan` → `séoan` → `sḗon` → `sēon`
+Model A: `séxwaną` → `séxwan` → `séoxwan` → `séoxwąn` → `séoxąn` → `séoxan` → `séoan` → `sḗon` → `sēon`
 
 ### The inherited verb
 
@@ -12437,7 +12464,7 @@ Derivation: _\*skḗpą_ > _sċēap_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `skḗpą` → `skāpą` → `skāp` → `skǣp` → `ʃǣp` → `ʃēap` → `sċēap`
+Model A: `skḗpą` → `skāpą` → `skāp` → `skǣp` → `ʃǣp` → `ʃēap` → `sċēap`
 
 ### Reconstruction and comparative evidence
 
@@ -12464,7 +12491,7 @@ Derivation: _\*skíllingaz_ > _sċilling_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `skíllingaz` → `skíllinga` → `skílling` → `ʃílling` → `ʃílleng` → `ʃílling` → `sċílling` → `sċilling`
+Model A: `skíllingaz` → `skíllinga` → `skílling` → `ʃílling` → `ʃílleng` → `ʃílling` → `sċílling` → `sċilling`
 
 ### Reconstruction and comparative evidence
 
@@ -12491,7 +12518,7 @@ Derivation: _\*skúflō_ > _sċofl_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `skúflō` → `skóflō` → `skóflu` → `ʃóflu` → `ʃófl` → `sċófl` → `sċofl`
+Model A: `skúflō` → `skóflō` → `skóflu` → `ʃóflu` → `ʃófl` → `sċófl` → `sċofl`
 
 ### Reconstruction and development
 
@@ -12520,7 +12547,7 @@ Derivation: _\*skáwōjaną_ > _sċēawian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `skáwōjaną` → `skáwōjan` → `skḗawōjan` → `skḗawōjąn` → `ʃḗawōjąn` → `ʃḗawējąn` → `ʃḗawejąn` → `ʃḗawejan` → `ʃḗaweian` → `ʃḗawian` → `sċḗawian` → `sċēawian`
+Model A: `skáwōjaną` → `skáwōjan` → `skḗawōjan` → `skḗawōjąn` → `ʃḗawōjąn` → `ʃḗawējąn` → `ʃḗawejąn` → `ʃḗawejan` → `ʃḗaweian` → `ʃḗawian` → `sċḗawian` → `sċēawian`
 
 ### Reconstruction and comparative evidence
 
@@ -12549,7 +12576,7 @@ Derivation: _\*slḗpaną_ > _slǣpan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `slḗpaną` → `slāpaną` → `slāpan` → `slǣpan` → `slǣpąn` → `slǣpan`
+Model A: `slḗpaną` → `slāpaną` → `slāpan` → `slǣpan` → `slǣpąn` → `slǣpan`
 
 ### Reconstruction and comparative evidence
 
@@ -12576,7 +12603,7 @@ Derivation: _\*smérwijaną_ > _smierwan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `smérwijaną` → `smérwijan` → `sméorwijan` → `sméorwijąn` → `sméorwjąn` → `smíerwjąn` → `smíerwjan` → `smíerwan` → `smierwan`
+Model A: `smérwijaną` → `smérwijan` → `sméorwijan` → `sméorwijąn` → `sméorwjąn` → `smíerwjąn` → `smíerwjan` → `smíerwan` → `smierwan`
 
 ### Reconstruction and comparative evidence
 
@@ -12603,7 +12630,7 @@ Derivation: _\*súrgō_ > _sorg_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `súrgō` → `sórgō` → `sórgu` → `sórg` → `sorg`
+Model A: `súrgō` → `sórgō` → `sórgu` → `sórg` → `sorg`
 
 ### Reconstruction and development
 
@@ -12633,7 +12660,7 @@ Derivation: citation reconstruction _\*sáiwalō_; form followed here _\*sáiwal
 
 ### Derivation trace
 
-Model A and B2: `sáiwalǭ` → `sāwalǭ` → `sāwalā` → `sāwælā` → `sāwælǣ` → `sāwlǣ` → `sāwlæ` → `sāwle`
+Model A: `sáiwalǭ` → `sāwalǭ` → `sāwalā` → `sāwælā` → `sāwælǣ` → `sāwlǣ` → `sāwlæ` → `sāwle`
 
 ### Reconstruction and comparative evidence
 
@@ -12724,7 +12751,7 @@ Derivation: _\*sḗaną_ > _sāwan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `sḗaną` → `sāaną` → `sāan` → `sāwan` → `sāwąn` → `sāwan`
+Model A: `sḗaną` → `sāaną` → `sāan` → `sāwan` → `sāwąn` → `sāwan`
 
 ### The infinitive and the source of the labial
 
@@ -12755,8 +12782,8 @@ low rather than high front vowel it blocks
 [SC101 EAFLongAFronting](#rule-EAFLongAFronting). Compare *lǣwan*
 ‘betray’, in which inherited \emph{w} before a high front vowel
 does not block fronting. A and B2 change the end of the word before
-SC102 EAFHiatusWInsertion; the compatibility order does so after it.
-All preserve the relevant vowel context and yield *sāwan*.
+SC102 EAFHiatusWInsertion; the archived compatibility order did so after it.
+Both active models preserve the relevant vowel context and yield *sāwan*.
 The match demonstrates the protection, not direct phonetic insertion
 between the two low vowels [@RingeTaylor2014, pp. 150--152].
 
@@ -12769,7 +12796,7 @@ Derivation: _\*spánnaną_ > _spannan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `spánnaną` → `spánnan` → `spánnąn` → `spánnan` → `spannan`
+Model A: `spánnaną` → `spánnan` → `spánnąn` → `spánnan` → `spannan`
 
 ### Reconstruction and comparative evidence
 
@@ -12796,7 +12823,7 @@ Derivation: _\*spárrô_ > _spearra_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `spárrô` → `spærrô` → `spearrô` → `spearra`
+Model A: `spárrô` → `spærrô` → `spearrô` → `spearra`
 
 ### Reconstruction and comparative evidence
 
@@ -12824,7 +12851,7 @@ Derivation: citation reconstruction _\*spénnilō_; form followed here _\*spénn
 
 ### Derivation trace
 
-Model A and B2: `spénnilǭ` → `spénnilā` → `spénnilǣ` → `spinnilǣ` → `spinnlǣ` → `spinlǣ` → `spinlæ` → `spinle`
+Model A: `spénnilǭ` → `spénnilā` → `spénnilǣ` → `spinnilǣ` → `spinnlǣ` → `spinlǣ` → `spinlæ` → `spinle`
 
 ### Old English evidence and selected cell
 
@@ -12911,7 +12938,7 @@ Derivation: _\*stéllijaną_ > _stillan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `stéllijaną` → `stéllijan` → `stéllijąn` → `stélljąn` → `stilljąn` → `stilljan` → `stillan`
+Model A: `stéllijaną` → `stéllijan` → `stéllijąn` → `stélljąn` → `stilljąn` → `stilljan` → `stillan`
 
 ### Reconstruction and comparative evidence
 
@@ -12938,7 +12965,7 @@ Derivation: _\*súmaraz_ > _sumer_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `súmaraz` → `súmara` → `súmar` → `súmær` → `súmer` → `sumer`
+Model A: `súmaraz` → `súmara` → `súmar` → `súmær` → `súmer` → `sumer`
 
 ### Reconstruction and comparative evidence
 
@@ -12965,7 +12992,7 @@ Derivation: _\*súndrōjaną_ > _sundrian_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `súndrōjaną` → `súndrōjan` → `súndrōjąn` → `súndrējąn` → `súndrejąn` → `súndrejan` → `súndreian` → `súndrian` → `sundrian`
+Model A: `súndrōjaną` → `súndrōjan` → `súndrōjąn` → `súndrējąn` → `súndrejąn` → `súndrejan` → `súndreian` → `súndrian` → `sundrian`
 
 ### Reconstruction and comparative evidence
 
@@ -12994,7 +13021,7 @@ Derivation: _\*swálwōn_ > _swealwe_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `swálwōn` → `swálwǭ` → `swálwā` → `swælwā` → `swælwǣ` → `swealwǣ` → `swealwæ` → `swealwe`
+Model A: `swálwōn` → `swálwǭ` → `swálwā` → `swælwā` → `swælwǣ` → `swealwǣ` → `swealwæ` → `swealwe`
 
 ### Reconstruction and comparative evidence
 
@@ -13017,7 +13044,7 @@ Derivation: citation reconstruction _\*swī́ną_; form followed here _\*swī́n
 
 ### Derivation trace
 
-Model A and B2: `swḯną` → `swḯn` → `swīn`
+Model A: `swḯną` → `swḯn` → `swīn`
 
 ### Reconstruction and comparative evidence
 
@@ -13044,7 +13071,7 @@ Derivation: _\*θár_ > _þǣr_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `θár` → `θār` → `θǣr` → `þǣr`
+Model A: `θár` → `θār` → `θǣr` → `þǣr`
 
 ### Old English evidence
 
@@ -13112,7 +13139,7 @@ Derivation: _\*θánkijaną_ > _þenċan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `θánkijaną` → `θánkijan` → `θánkijąn` → `θánkjąn` → `θánʧjąn` → `θenʧjąn` → `θenʧjan` → `θenʧan` → `þenċan`
+Model A: `θánkijaną` → `θánkijan` → `θánkijąn` → `θánkjąn` → `θánʧjąn` → `θenʧjąn` → `θenʧjan` → `θenʧan` → `þenċan`
 
 ### Reconstruction and comparative evidence
 
@@ -13139,7 +13166,7 @@ Derivation: _\*θúrnaz_ > _þorn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `θúrnaz` → `θórnaz` → `θórna` → `θórn` → `þórn` → `þorn`
+Model A: `θúrnaz` → `θórnaz` → `θórna` → `θórn` → `þórn` → `þorn`
 
 ### Reconstruction and comparative evidence
 
@@ -13166,7 +13193,7 @@ Derivation: _\*θánxtē_ > _þōhte_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `θánxtē` → `θãxtē` → `θōxtē` → `θōxte` → `þōhte`
+Model A: `θánxtē` → `θãxtē` → `θōxtē` → `θōxte` → `þōhte`
 
 ### Reconstruction and comparative evidence
 
@@ -13221,7 +13248,7 @@ Derivation: citation reconstruction _\*tī́diz_; form followed here _\*tī́diz
 
 ### Derivation trace
 
-Model A and B2: `tḯdiz` → `tḯdi` → `tḯd` → `tīd`
+Model A: `tḯdiz` → `tḯdi` → `tḯd` → `tīd`
 
 ### Reconstruction and comparative evidence
 
@@ -13248,7 +13275,7 @@ Derivation: _\*táikną_ > _tācn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `táikną` → `táikn` → `tākn` → `tācn`
+Model A: `táikną` → `táikn` → `tākn` → `tācn`
 
 ### Reconstruction and comparative evidence
 
@@ -13275,7 +13302,7 @@ Derivation: _\*tūną_ > _tūn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `tūną` → `tūn`
+Model A: `tūną` → `tūn`
 
 ### Reconstruction and comparative evidence
 
@@ -13302,7 +13329,7 @@ Derivation: _\*wádaną_ > _wadan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wádaną` → `wádan` → `wædan` → `wadan` → `wadąn` → `wadan`
+Model A: `wádaną` → `wádan` → `wædan` → `wadan` → `wadąn` → `wadan`
 
 ### Reconstruction and comparative evidence
 
@@ -13329,7 +13356,7 @@ Derivation: _\*wérpaną_ > _weorpan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wérpaną` → `wérpan` → `wéorpan` → `wéorpąn` → `wéorpan` → `weorpan`
+Model A: `wérpaną` → `wérpan` → `wéorpan` → `wéorpąn` → `wéorpan` → `weorpan`
 
 ### Reconstruction and comparative evidence
 
@@ -13356,7 +13383,7 @@ Derivation: _\*wáskaną_ > _wascan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wáskaną` → `wáskan` → `wæskan` → `waskan` → `waskąn` → `waskan` → `wascan`
+Model A: `wáskaną` → `wáskan` → `wæskan` → `waskan` → `waskąn` → `waskan` → `wascan`
 
 ### Reconstruction and comparative evidence
 
@@ -13383,7 +13410,7 @@ Derivation: _\*wáxsaną_ > _weaxan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wáxsaną` → `wáxsan` → `wæxsan` → `weaxsan` → `weaxsąn` → `weaxsan` → `weaXSan` → `weaxan`
+Model A: `wáxsaną` → `wáxsan` → `wæxsan` → `weaxsan` → `weaxsąn` → `weaxsan` → `weaXSan` → `weaxan`
 
 ### Reconstruction and comparative evidence
 
@@ -13410,7 +13437,7 @@ Derivation: _\*wégaz_ > _weġ_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wégaz` → `wéga` → `wég` → `wéʝ` → `wéj` → `wéġ` → `weġ`
+Model A: `wégaz` → `wéga` → `wég` → `wéʝ` → `wéj` → `wéġ` → `weġ`
 
 ### Reconstruction and comparative evidence
 
@@ -13437,7 +13464,7 @@ Derivation: _\*wḗpną_ > _wǣpn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wḗpną` → `wāpną` → `wāpn` → `wǣpn`
+Model A: `wḗpną` → `wāpną` → `wāpn` → `wǣpn`
 
 ### Reconstruction and comparative evidence
 
@@ -13473,7 +13500,7 @@ Derivation: _\*wéstą_ > _west_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wéstą` → `wést` → `west`
+Model A: `wéstą` → `wést` → `west`
 
 ### Reconstruction and comparative evidence
 
@@ -13540,7 +13567,7 @@ Derivation: _\*wéθruz_ > _weþer_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wéθruz` → `wéθru` → `wéθr` → `wéθer` → `wéþer` → `weþer`
+Model A: `wéθruz` → `wéθru` → `wéθr` → `wéθer` → `wéþer` → `weþer`
 
 ### Comparative reconstruction and development
 
@@ -13613,7 +13640,7 @@ Derivation: _\*xwár_ > _hwǣr_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xwár` → `xwār` → `xwǣr` → `hwǣr`
+Model A: `xwár` → `xwār` → `xwǣr` → `hwǣr`
 
 ### Old English evidence
 
@@ -13682,7 +13709,7 @@ Derivation: _\*xwáz_ > _hwā_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `xwáz` → `xwā` → `hwā`
+Model A: `xwáz` → `xwā` → `hwā`
 
 ### Reconstruction and comparative evidence
 
@@ -13711,7 +13738,7 @@ Derivation: _\*wéljô_ > _willa_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wéljô` → `wélljô` → `willjô` → `willja` → `willa`
+Model A: `wéljô` → `wélljô` → `willjô` → `willja` → `willa`
 
 ### Reconstruction and comparative evidence
 
@@ -13738,7 +13765,7 @@ Derivation: _\*wíndaną_ > _windan_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wíndaną` → `wíndan` → `wíndąn` → `wíndan` → `windan`
+Model A: `wíndaną` → `wíndan` → `wíndąn` → `wíndan` → `windan`
 
 ### Reconstruction and comparative evidence
 
@@ -13765,7 +13792,7 @@ Derivation: _\*wálθuz_ > _weald_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wálθuz` → `wálθu` → `wáldu` → `wældu` → `wealdu` → `weald`
+Model A: `wálθuz` → `wálθu` → `wáldu` → `wældu` → `wealdu` → `weald`
 
 ### Reconstruction and comparative evidence
 
@@ -13794,7 +13821,7 @@ Derivation: citation reconstruction _\*wíra-àldiz_; form followed here _\*wír
 
 ### Derivation trace
 
-Model A and B2: `wír-àldiz` → `wíràldiz` → `wíràldz` → `wíràld` → `wéràld` → `wéruld` → `wéoruld` → `wéorold` → `weorold`
+Model A: `wír-àldiz` → `wíràldiz` → `wíràldz` → `wíràld` → `wéràld` → `wéruld` → `wéoruld` → `wéorold` → `weorold`
 
 ### Reconstruction and comparative evidence
 
@@ -14019,7 +14046,7 @@ Derivation: _\*wúndōdē_ > _wundude_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `wúndōdē` → `wúndodē` → `wúndudē` → `wúndude` → `wundude`
+Model A: `wúndōdē` → `wúndodē` → `wúndudē` → `wúndude` → `wundude`
 
 ### The West Saxon past
 
@@ -14063,7 +14090,7 @@ Derivation: _\*gárną_ > _ġearn_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `gárną` → `gárn` → `gærn` → `gearn` → `ʝearn` → `jearn` → `ġearn`
+Model A: `gárną` → `gárn` → `gærn` → `gearn` → `ʝearn` → `jearn` → `ġearn`
 
 ### Reconstruction and comparative evidence
 
@@ -14090,7 +14117,7 @@ Derivation: _\*ízwiz_ > _ēow_ (regular).
 
 ### Derivation trace
 
-Model A and B2: `ízwiz` → `ᵘízwiz` → `ᵘíwwiz` → `ᵘíuwiz` → `ᵘíuwi` → `íuw` → `ēow`
+Model A: `ízwiz` → `ᵘízwiz` → `ᵘíwwiz` → `ᵘíuwiz` → `ᵘíuwi` → `íuw` → `ēow`
 
 ### Reconstruction and comparative evidence
 
@@ -14175,7 +14202,7 @@ Derivation: citation reconstruction _\*kwíθuz_; form followed here _\*kwéðuz
 
 ### Derivation trace
 
-Model A and B2: `kwéðuz` → `kwéðu` → `kwédu` → `cwedu`
+Model A: `kwéðuz` → `kwéðu` → `kwédu` → `cwedu`
 
 ### Reconstruction and comparative evidence
 
@@ -14240,7 +14267,7 @@ Derivation: citation reconstruction _\*érθa-kùnðaz_; form followed here _\*�
 
 ### Derivation trace
 
-Model A and B2: `érθa-kùnðǭ` → `érθakùnðǭ` → `érθakùndǭ` → `érθakùndā` → `érθækùndā` → `érθækùndǣ` → `éorθækùndǣ` → `éorθkùndǣ` → `éorθkundǣ` → `éorθkundæ` → `éorθkunde` → `éorþkunde` → `eorþcunde`
+Model A: `érθa-kùnðǭ` → `érθakùnðǭ` → `érθakùndǭ` → `érθakùndā` → `érθækùndā` → `érθækùndǣ` → `éorθækùndǣ` → `éorθkùndǣ` → `éorθkundǣ` → `éorθkundæ` → `éorθkunde` → `éorþkunde` → `eorþcunde`
 
 ### Selected form and documentary status
 
@@ -14518,7 +14545,7 @@ Derivation: _\*xámaraz_ > _hamer_ (attested variant).
 
 ### Derivation trace
 
-Model A and B2: `xámaraz` → `xámara` → `xámar` → `xámær` → `xámer` → `hámer` → `hamer`
+Model A: `xámaraz` → `xámara` → `xámar` → `xámær` → `xámer` → `hámer` → `hamer`
 
 ### Reconstruction and comparative evidence
 
@@ -14598,7 +14625,7 @@ Derivation: _\*téxun_ > _tēon_ (attested variant).
 
 ### Derivation trace
 
-Model A and B2: `téxun` → `téoxun` → `téoxon` → `téoon` → `tḗon` → `tēon`
+Model A: `téxun` → `téoxun` → `téoxon` → `téoon` → `tḗon` → `tēon`
 
 ### Reconstruction and comparative evidence
 
@@ -14643,7 +14670,7 @@ Derivation: _\*θréjez_ > _þrīe_ (attested variant).
 
 ### Derivation trace
 
-Model A and B2: `θréjez` → `θréje` → `θrije` → `θriie` → `θrīe` → `þrīe`
+Model A: `θréjez` → `θréje` → `θrije` → `θriie` → `θrīe` → `þrīe`
 
 ### Reconstruction and comparative evidence
 
@@ -14694,7 +14721,7 @@ Derivation: _\*wábsaz_ > _wæfs_ (attested variant).
 
 ### Derivation trace
 
-Model A and B2: `wábsaz` → `wábsa` → `wábs` → `wæbs` → `wæβs` → `wæfs`
+Model A: `wábsaz` → `wábsa` → `wábs` → `wæbs` → `wæβs` → `wæfs`
 
 ### Reconstruction and comparative evidence
 
@@ -14761,7 +14788,7 @@ Derivation: citation reconstruction _\*búdmaz_; form followed here _\*búttmaz_
 
 ### Derivation trace
 
-Model A and B2: `búttmaz` → `bóttmaz` → `bóttma` → `bóttm` → `bótm` → `botm`
+Model A: `búttmaz` → `bóttmaz` → `bóttma` → `bóttm` → `bótm` → `botm`
 
 ### Reconstruction and comparative evidence
 
@@ -14799,7 +14826,7 @@ Derivation: citation reconstruction _\*brándaz_; form followed here _\*brándas
 
 ### Derivation trace
 
-Model A and B2: `brándas` → `brándæs` → `brándes` → `brandes`
+Model A: `brándas` → `brándæs` → `brándes` → `brandes`
 
 ### Reconstruction and comparative evidence
 
@@ -14856,7 +14883,7 @@ Derivation: citation reconstruction _\*brústz_; form followed here _\*bréustą
 
 ### Derivation trace
 
-Model A and B2: `bréustą` → `bréust` → `brēost`
+Model A: `bréustą` → `bréust` → `brēost`
 
 ### Reconstruction and comparative evidence
 
@@ -14915,7 +14942,7 @@ Derivation: citation reconstruction _\*kráftiz_; form followed here _\*kráftaz
 
 ### Derivation trace
 
-Model A and B2: `kráftaz` → `kráfta` → `kráft` → `kræft` → `cræft`
+Model A: `kráftaz` → `kráfta` → `kráft` → `kræft` → `cræft`
 
 ### Reconstruction and comparative evidence
 
@@ -14960,7 +14987,7 @@ Derivation: citation reconstruction _\*déljaz_; form followed here _\*déliz_ >
 
 ### Derivation trace
 
-Model A and B2: `déliz` → `déli` → `dili` → `dile`
+Model A: `déliz` → `déli` → `dili` → `dile`
 
 ### Reconstruction and comparative evidence
 
@@ -15018,7 +15045,7 @@ Derivation: citation reconstruction _\*fastēną_; form followed here _\*fástij
 
 ### Derivation trace
 
-Model A and B2: `fástijaną` → `fástijan` → `fæstijan` → `fæstijąn` → `fæstjąn` → `festjąn` → `festjan` → `festan`
+Model A: `fástijaną` → `fástijan` → `fæstijan` → `fæstijąn` → `fæstjąn` → `festjąn` → `festjan` → `festan`
 
 ### Reconstruction and comparative evidence
 
@@ -15078,7 +15105,7 @@ Derivation: citation reconstruction _\*féxu_; form followed here _\*féx_ > _fe
 
 ### Derivation trace
 
-Model A and B2: `féx` → `féox` → `féoh` → `feoh`
+Model A: `féx` → `féox` → `féoh` → `feoh`
 
 ### Reconstruction and comparative evidence
 
@@ -15145,7 +15172,7 @@ Derivation: citation reconstruction _\*fulgēną_; form followed here _\*fúlgij
 
 ### Derivation trace
 
-Model A and B2: `fúlgijaną` → `fúlgijan` → `fúlgijąn` → `fúlgjąn` → `fúlʝjąn` → `fylʝjąn` → `fylʝjan` → `fylʝan` → `fyljan` → `fylġan`
+Model A: `fúlgijaną` → `fúlgijan` → `fúlgijąn` → `fúlgjąn` → `fúlʝjąn` → `fylʝjąn` → `fylʝjan` → `fylʝan` → `fyljan` → `fylġan`
 
 ### Reconstruction and comparative evidence
 
@@ -15214,7 +15241,7 @@ Derivation: citation reconstruction _\*gállą_; form followed here _\*gállô_ 
 
 ### Derivation trace
 
-Model A and B2: `gállô` → `gællô` → `geallô` → `ʝeallô` → `ʝealla` → `jealla` → `ġealla`
+Model A: `gállô` → `gællô` → `geallô` → `ʝeallô` → `ʝealla` → `jealla` → `ġealla`
 
 ### Reconstruction and comparative evidence
 
@@ -15276,7 +15303,7 @@ Derivation: citation reconstruction _\*xémenaz_; form followed here _\*xébun_ 
 
 ### Derivation trace
 
-Model A and B2: `xébun` → `çébun` → `çéobun` → `çéoβun` → `çéoβon` → `héoβon` → `heofon`
+Model A: `xébun` → `çébun` → `çéobun` → `çéoβun` → `çéoβon` → `héoβon` → `heofon`
 
 ### A. Selected CAPR derivation
 
@@ -15432,7 +15459,7 @@ Derivation: citation reconstruction _\*kníxtaz_; form followed here _\*knéxtaz
 
 ### Derivation trace
 
-Model A and B2: `knéxtaz` → `knéxta` → `knéxt` → `knéoxt` → `knixt` → `kniht` → `cniht`
+Model A: `knéxtaz` → `knéxta` → `knéxt` → `knéoxt` → `knixt` → `kniht` → `cniht`
 
 ### Reconstruction and comparative evidence
 
@@ -15485,7 +15512,7 @@ Derivation: citation reconstruction _\*laθōjaną_; form followed here _\*xlá�
 
 ### Derivation trace
 
-Model A and B2: `xláðaną` → `xláðan` → `xládan` → `xlædan` → `xladan` → `xladąn` → `xladan` → `hladan`
+Model A: `xláðaną` → `xláðan` → `xládan` → `xlædan` → `xladan` → `xladąn` → `xladan` → `hladan`
 
 ### Reconstruction and comparative evidence
 
@@ -15536,7 +15563,7 @@ Derivation: citation reconstruction _\*lábbaz_; form followed here _\*láppô_ 
 
 ### Derivation trace
 
-Model A and B2: `láppô` → `læppô` → `lappô` → `lappa`
+Model A: `láppô` → `læppô` → `lappô` → `lappa`
 
 ### Reconstruction and comparative evidence
 
@@ -15596,7 +15623,7 @@ Derivation: citation reconstruction _\*lákaną_; form followed here _\*xláxjan
 
 Model A: `xláxjaną` → `xláxjan` → `xláxxjan` → `xlæxxjan` → `xleaxxjan` → `xleaxçjan` → `xleaxçjąn` → `xliexçjąn` → `xliexçjan` → `xliexçan` → `hliehhan`
 
-Model B2: `xláxjaną` → `xláxxjaną` → `xláxxjan` → `xlæxxjan` → `xleaxxjan` → `xleaxçjan` → `xleaxçjąn` → `xliexçjąn` → `xliexçjan` → `xliexçan` → `hliehhan`
+For the alternative derivation, see [Model B2](#sc047-b2-selected).
 
 ### Reconstruction and comparative evidence
 
@@ -15649,6 +15676,7 @@ the j-present branch actually reflected in Old English.
 | selected j-present branch | *xláxjaną | regular output: _hliehhan_ | _hliehhan_ | exact match between branch and attested OE lemma |
 | attested OE variants | same OE verb line | _hlæhhan_, _hlehhan_ | _hlæhhan_ / _hlehhan_ | genuine variant evidence, but secondary to the form compared here |
 
+
 ## loam — OE _lām_
 
 \index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!lam@\iventry{lām}{}}
@@ -15659,7 +15687,7 @@ Derivation: citation reconstruction _\*laimōn_; form followed here _\*láimą_ 
 
 ### Derivation trace
 
-Model A and B2: `láimą` → `láim` → `lām`
+Model A: `láimą` → `láim` → `lām`
 
 ### Reconstruction and comparative evidence
 
@@ -15707,7 +15735,7 @@ Derivation: citation reconstruction _\*lungō_; form followed here _\*lúnganjō
 
 ### Derivation trace
 
-Model A and B2: `lúnganjō` → `lúnganju` → `lúngannju` → `lúngennju` → `lúngennj` → `lúngenn` → `lúngen` → `lungen`
+Model A: `lúnganjō` → `lúnganju` → `lúngannju` → `lúngennju` → `lúngennj` → `lúngenn` → `lúngen` → `lungen`
 
 ### Reconstruction and comparative evidence
 
@@ -15760,7 +15788,7 @@ Derivation: citation reconstruction _\*nablô_; form followed here _\*nábulô_ 
 
 ### Derivation trace
 
-Model A and B2: `nábulô` → `næbulô` → `nabulô` → `naβulô` → `naβula` → `naβola` → `nafola`
+Model A: `nábulô` → `næbulô` → `nabulô` → `naβulô` → `naβula` → `naβola` → `nafola`
 
 ### Reconstruction and comparative evidence
 
@@ -15817,7 +15845,7 @@ Derivation: citation reconstruction _\*xnákkaz_; form followed here _\*xnékkô
 
 ### Derivation trace
 
-Model A and B2: `xnékkô` → `xnékka` → `hnékka` → `hnecca`
+Model A: `xnékkô` → `xnékka` → `hnékka` → `hnecca`
 
 ### Reconstruction and comparative evidence
 
@@ -15871,7 +15899,7 @@ Derivation: citation reconstruction _\*nḗθlō_; form followed here _\*nḗðl
 
 ### Derivation trace
 
-Model A and B2: `nḗðlō` → `nāðlō` → `nāðlu` → `nādlu` → `nǣdlu` → `nǣdl`
+Model A: `nḗðlō` → `nāðlō` → `nāðlu` → `nādlu` → `nǣdlu` → `nǣdl`
 
 ### Reconstruction and comparative evidence
 
@@ -15926,7 +15954,7 @@ Derivation: citation reconstruction _\*nasō_; form followed here _\*núsō_ > _
 
 ### Derivation trace
 
-Model A and B2: `núsō` → `nósō` → `nósu` → `nosu`
+Model A: `núsō` → `nósō` → `nósu` → `nosu`
 
 ### Reconstruction and comparative evidence
 
@@ -15991,7 +16019,7 @@ Derivation: citation reconstruction _\*sapōn_; form followed here _\*sápą_ > 
 
 ### Derivation trace
 
-Model A and B2: `sápą` → `sáp` → `sæp`
+Model A: `sápą` → `sáp` → `sæp`
 
 ### Reconstruction and comparative evidence
 
@@ -16045,7 +16073,7 @@ Derivation: citation reconstruction _\*sái_; form followed here _\*sáiwiz_ > _
 
 ### Derivation trace
 
-Model A and B2: `sáiwiz` → `sáiwi` → `sāwi` → `sǣwi` → `sǣi` → `sǣ`
+Model A: `sáiwiz` → `sáiwi` → `sāwi` → `sǣwi` → `sǣi` → `sǣ`
 
 ### Reconstruction and comparative evidence
 
@@ -16095,7 +16123,7 @@ Derivation: citation reconstruction _\*síbaz_; form followed here _\*síbi_ > _
 
 ### Derivation trace
 
-Model A and B2: `síbi` → `síβi` → `síβe` → `sife`
+Model A: `síbi` → `síβi` → `síβe` → `sife`
 
 ### Reconstruction and comparative evidence
 
@@ -16145,7 +16173,7 @@ Derivation: citation reconstruction _\*sparēną_; form followed here _\*spárō
 
 ### Derivation trace
 
-Model A and B2: `spárōjaną` → `spárōjan` → `spærōjan` → `sparōjan` → `sparōjąn` → `sparējąn` → `sparejąn` → `sparejan` → `spareian` → `sparian`
+Model A: `spárōjaną` → `spárōjan` → `spærōjan` → `sparōjan` → `sparōjąn` → `sparējąn` → `sparejąn` → `sparejan` → `spareian` → `sparian`
 
 ### Reconstruction and comparative evidence
 
@@ -16199,7 +16227,7 @@ Derivation: citation reconstruction _\*stábiz_; form followed here _\*stábaz_ 
 
 ### Derivation trace
 
-Model A and B2: `stábaz` → `stába` → `stáb` → `stæb` → `stæβ` → `stæf`
+Model A: `stábaz` → `stába` → `stáb` → `stæb` → `stæβ` → `stæf`
 
 ### Reconstruction and comparative evidence
 
@@ -16247,7 +16275,7 @@ Derivation: citation reconstruction _\*stámnaz_; form followed here _\*stámniz
 
 ### Derivation trace
 
-Model A and B2: `stámniz` → `stámni` → `stáβni` → `stæβni` → `steβni` → `steβn` → `stefn`
+Model A: `stámniz` → `stámni` → `stáβni` → `stæβni` → `steβni` → `steβn` → `stefn`
 
 ### Reconstruction and comparative evidence
 
@@ -16362,7 +16390,7 @@ Derivation: citation reconstruction _\*swánaz_; form followed here _\*swánas_ 
 
 ### Derivation trace
 
-Model A and B2: `swánas` → `swánæs` → `swánes` → `swanes`
+Model A: `swánas` → `swánæs` → `swánes` → `swanes`
 
 ### Reconstruction and comparative evidence
 
@@ -16412,7 +16440,7 @@ Derivation: citation reconstruction _\*θūs-undī_; form followed here _\*θūs
 
 ### Derivation trace
 
-Model A and B2: `θūs-èndi` → `θūsèndi` → `θūsènd` → `θūsend` → `þūsend`
+Model A: `θūs-èndi` → `θūsèndi` → `θūsènd` → `θūsend` → `þūsend`
 
 ### Reconstruction and comparative evidence
 
@@ -16475,7 +16503,7 @@ Derivation: citation reconstruction _\*tímrą_; form followed here _\*tímbrą_
 
 ### Derivation trace
 
-Model A and B2: `tímbrą` → `tímbr` → `tímber` → `timber`
+Model A: `tímbrą` → `tímbr` → `tímber` → `timber`
 
 ### Reconstruction and comparative evidence
 
@@ -16519,7 +16547,7 @@ Derivation: citation reconstruction _\*wakēną_; form followed here _\*wákaną
 
 ### Derivation trace
 
-Model A and B2: `wákaną` → `wákan` → `wækan` → `wakan` → `wakąn` → `wakan` → `wacan`
+Model A: `wákaną` → `wákan` → `wækan` → `wakan` → `wakąn` → `wakan` → `wacan`
 
 ### Reconstruction and comparative evidence
 
@@ -16569,7 +16597,7 @@ Derivation: citation reconstruction _\*wátną_; form followed here _\*wátōr_ 
 
 ### Derivation trace
 
-Model A and B2: `wátōr` → `wátar` → `wátær` → `wætær` → `wæter`
+Model A: `wátōr` → `wátar` → `wátær` → `wætær` → `wæter`
 
 ### Reconstruction and comparative evidence
 
@@ -16619,7 +16647,7 @@ Derivation: citation reconstruction _\*wálaz_; form followed here _\*xwálaz_ >
 
 ### Derivation trace
 
-Model A and B2: `xwálaz` → `xwála` → `xwál` → `xwæl` → `hwæl`
+Model A: `xwálaz` → `xwála` → `xwál` → `xwæl` → `hwæl`
 
 ### Reconstruction and comparative evidence
 
@@ -16673,7 +16701,7 @@ Derivation: citation reconstruction _\*wainōjaną_; form followed here _\*xwī�
 
 ### Derivation trace
 
-Model A and B2: `xwḯnaną` → `xwḯnan` → `xwḯnąn` → `xwḯnan` → `hwḯnan` → `hwīnan`
+Model A: `xwḯnaną` → `xwḯnan` → `xwḯnąn` → `xwḯnan` → `hwḯnan` → `hwīnan`
 
 ### Reconstruction and comparative evidence
 
@@ -16734,7 +16762,7 @@ Derivation: citation reconstruction _\*wáiθiz_; form followed here _\*wī́θa
 
 ### Derivation trace
 
-Model A and B2: `wḯθagą` → `wḯθag` → `wḯθæg` → `wḯθæʝ` → `wḯθeʝ` → `wḯθiʝ` → `wḯθij` → `wḯþiġ` → `wīþiġ`
+Model A: `wḯθagą` → `wḯθag` → `wḯθæg` → `wḯθæʝ` → `wḯθeʝ` → `wḯθiʝ` → `wḯθij` → `wḯþiġ` → `wīþiġ`
 
 ### Reconstruction and comparative evidence
 
@@ -16797,7 +16825,7 @@ Derivation: citation reconstruction _\*júgunθiz_; form followed here _\*júgun
 
 ### Derivation trace
 
-Model A and B2: `júgunθ` → `júgūnθ` → `júgūθ` → `júguθ` → `ġúguþ` → `ġéoguþ` → `ġeoguþ`
+Model A: `júgunθ` → `júgūnθ` → `júgūθ` → `júguθ` → `ġúguþ` → `ġéoguþ` → `ġeoguþ`
 
 ### Reconstruction and comparative evidence
 
@@ -16868,7 +16896,7 @@ Derivation: citation reconstruction _\*bánną_; form followed here _\*bánnas_ 
 
 ### Derivation trace
 
-Model A and B2: `bánnas` → `bánnæs` → `bánnes` → `bannes`
+Model A: `bánnas` → `bánnæs` → `bánnes` → `bannes`
 
 ### Reconstruction and comparative evidence
 
@@ -16916,7 +16944,7 @@ Derivation: citation reconstruction _\*bázją_; form followed here _\*bázjas_ 
 
 ### Derivation trace
 
-Model A and B2: `bázjas` → `bárjas` → `bárjæs` → `bærjæs` → `berjæs` → `berjes` → `berġes`
+Model A: `bázjas` → `bárjas` → `bárjæs` → `bærjæs` → `berjæs` → `berjes` → `berġes`
 
 ### Reconstruction and comparative evidence
 
@@ -16963,7 +16991,7 @@ Derivation: citation reconstruction _\*burōną_; form followed here _\*búrōθ
 
 ### Derivation trace
 
-Model A and B2: `búrōθi` → `búrōθ` → `bórōθ` → `bóroθ` → `bóraθ` → `bóraþ` → `boraþ`
+Model A: `búrōθi` → `búrōθ` → `bórōθ` → `bóroθ` → `bóraθ` → `bóraþ` → `boraþ`
 
 ### Reconstruction and comparative evidence
 
@@ -17017,7 +17045,7 @@ Derivation: citation reconstruction _\*burōną_; form followed here _\*búrô_ 
 
 ### Derivation trace
 
-Model A and B2: `búrô` → `bórô` → `bóra` → `bora`
+Model A: `búrô` → `bórô` → `bóra` → `bora`
 
 ### Reconstruction and comparative evidence
 
@@ -17071,7 +17099,7 @@ Derivation: citation reconstruction _\*béuganą_; form followed here _\*báug_ 
 
 ### Derivation trace
 
-Model A and B2: `báug` → `báeug` → `bēag`
+Model A: `báug` → `báeug` → `bēag`
 
 ### Reconstruction and comparative evidence
 
@@ -17137,7 +17165,7 @@ Derivation: citation reconstruction _\*kōz_; form followed here _\*kūi_ > _cȳ
 
 ### Derivation trace
 
-Model A and B2: `kūi` → `kȳi` → `kȳ` → `cȳ`
+Model A: `kūi` → `kȳi` → `kȳ` → `cȳ`
 
 ### Reconstruction and comparative evidence
 
@@ -17203,7 +17231,7 @@ Derivation: citation reconstruction _\*fínθaną_; form followed here _\*fúnð
 
 ### Derivation trace
 
-Model A and B2: `fúnðanai` → `fúnðanē` → `fúndanē` → `fúndnē` → `fúndne` → `fundne`
+Model A: `fúnðanai` → `fúnðanē` → `fúndanē` → `fúndnē` → `fúndne` → `fundne`
 
 ### Reconstruction and comparative evidence
 
@@ -17287,7 +17315,7 @@ Derivation: citation reconstruction _\*furxtīn_; form followed here _\*fúrxtī
 
 ### Derivation trace
 
-Model A and B2: `fúrxtīnaz` → `fúrxtīna` → `fúrxtīn` → `fúrxtī` → `fyrxtī` → `fyrxti` → `fyrxte` → `fyrhte`
+Model A: `fúrxtīnaz` → `fúrxtīna` → `fúrxtīn` → `fúrxtī` → `fyrxtī` → `fyrxti` → `fyrxte` → `fyrhte`
 
 ### Reconstruction and comparative evidence
 
@@ -17354,7 +17382,7 @@ Derivation: citation reconstruction _\*xabēną_; form followed here _\*xábēθ
 
 ### Derivation trace
 
-Model A and B2: `xábēθi` → `xábēθ` → `xæbēθ` → `çæbēθ` → `çæβēθ` → `çæβeθ` → `hæβeþ` → `hæfeþ`
+Model A: `xábēθi` → `xábēθ` → `xæbēθ` → `çæbēθ` → `çæβēθ` → `çæβeθ` → `hæβeþ` → `hæfeþ`
 
 ### Reconstruction and comparative evidence
 
@@ -17415,7 +17443,7 @@ Derivation: citation reconstruction _\*knéwą_; form followed here _\*knéwai_ 
 
 ### Derivation trace
 
-Model A and B2: `knéwai` → `knéwē` → `knéowē` → `knéowe` → `cneowe`
+Model A: `knéwai` → `knéwē` → `knéowē` → `knéowe` → `cneowe`
 
 ### Reconstruction and selection of the dative
 
@@ -17581,7 +17609,7 @@ Derivation: citation reconstruction _\*liznōjaną_; form followed here _\*lízn
 
 ### Derivation trace
 
-Model A and B2: `líznōθi` → `líznōθ` → `léznōθ` → `lérnōθ` → `léornōθ` → `léornoθ` → `léornaθ` → `léornaþ` → `leornaþ`
+Model A: `líznōθi` → `líznōθ` → `léznōθ` → `lérnōθ` → `léornōθ` → `léornoθ` → `léornaθ` → `léornaþ` → `leornaþ`
 
 ### A textually attested third singular
 
@@ -17646,7 +17674,7 @@ Derivation: citation reconstruction _\*liznōjaną_; form followed here _\*lízn
 
 ### Derivation trace
 
-Model A and B2: `líznô` → `léznô` → `lérnô` → `léornô` → `léorna` → `leorna`
+Model A: `líznô` → `léznô` → `lérnô` → `léornô` → `léorna` → `leorna`
 
 ### The imperative singular
 
@@ -17701,7 +17729,7 @@ Derivation: citation reconstruction _\*likkōną_; form followed here _\*líkkō
 
 ### Derivation trace
 
-Model A and B2: `líkkōθi` → `líkkōθ` → `líkkoθ` → `líkkaθ` → `líkkaþ` → `liccaþ`
+Model A: `líkkōθi` → `líkkōθ` → `líkkoθ` → `líkkaθ` → `líkkaþ` → `liccaþ`
 
 ### Reconstruction and comparative evidence
 
@@ -17739,7 +17767,7 @@ Derivation: citation reconstruction _\*likkōną_; form followed here _\*líkkô
 
 ### Derivation trace
 
-Model A and B2: `líkkô` → `líkka` → `licca`
+Model A: `líkkô` → `líkka` → `licca`
 
 ### Reconstruction and comparative evidence
 
@@ -17777,7 +17805,7 @@ Derivation: citation reconstruction _\*libēną_; form followed here _\*líbēθ
 
 ### Derivation trace
 
-Model A and B2: `líbēθi` → `líbēθ` → `líβēθ` → `líβeθ` → `líβeþ` → `lifeþ`
+Model A: `líbēθi` → `líbēθ` → `líβēθ` → `líβeθ` → `líβeþ` → `lifeþ`
 
 ### Reconstruction and comparative evidence
 
@@ -17830,7 +17858,7 @@ Derivation: citation reconstruction _\*makōną_; form followed here _\*mákōθ
 
 ### Derivation trace
 
-Model A and B2: `mákōθi` → `mákōθ` → `mækōθ` → `makōθ` → `makoθ` → `makaθ` → `makaþ` → `macaþ`
+Model A: `mákōθi` → `mákōθ` → `mækōθ` → `makōθ` → `makoθ` → `makaθ` → `makaþ` → `macaþ`
 
 ### Reconstruction and comparative evidence
 
@@ -17889,7 +17917,7 @@ Derivation: citation reconstruction _\*makōną_; form followed here _\*mákô_ 
 
 ### Derivation trace
 
-Model A and B2: `mákô` → `mækô` → `makô` → `maka` → `maca`
+Model A: `mákô` → `mækô` → `makô` → `maka` → `maca`
 
 ### Reconstruction and comparative evidence
 
@@ -17946,7 +17974,7 @@ Derivation: citation reconstruction _\*mánnaz_; form followed here _\*mánnas_ 
 
 ### Derivation trace
 
-Model A and B2: `mánnas` → `mánnæs` → `mánnes` → `mannes`
+Model A: `mánnas` → `mánnæs` → `mánnes` → `mannes`
 
 ### Reconstruction and comparative evidence
 
@@ -18001,7 +18029,7 @@ Derivation: citation reconstruction _\*mizdō_; form followed here _\*mízdai_ >
 
 ### Derivation trace
 
-Model A and B2: `mízdai` → `mízdē` → `mézdē` → `mérdē` → `méordē` → `méorde` → `meorde`
+Model A: `mízdai` → `mízdē` → `mézdē` → `mérdē` → `méordē` → `méorde` → `meorde`
 
 ### Reconstruction and comparative evidence
 
@@ -18082,7 +18110,7 @@ Derivation: citation reconstruction _\*náxtz_; form followed here _\*náxti_ > 
 
 ### Derivation trace
 
-Model A and B2: `náxti` → `næxti` → `neaxti` → `niexti` → `nixti` → `nixt` → `niht`
+Model A: `náxti` → `næxti` → `neaxti` → `niexti` → `nixti` → `nixt` → `niht`
 
 ### Reconstruction and comparative evidence
 
@@ -18136,7 +18164,7 @@ Derivation: citation reconstruction _\*rastō_; form followed here _\*rástǭ_ >
 
 ### Derivation trace
 
-Model A and B2: `rástǭ` → `rástā` → `ræstā` → `ræstǣ` → `ræstæ` → `ræste`
+Model A: `rástǭ` → `rástā` → `ræstā` → `ræstǣ` → `ræstæ` → `ræste`
 
 ### Reconstruction and Old English evidence
 
@@ -18148,7 +18176,7 @@ The direct object [þā ēcean ræste]{.ex} ‘the eternal rest’ in *Blickling
 
 The accusative long nasal ending does not undergo final short nasal apocope or the raising of final oral long *ō*. Its front-vocalic ending in the English derivation preserves root fronting and becomes *-e*, giving [_ræste_]{.iv lang=oe sort=raeste role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:1"} ‘rest’. The reconstructed dative takes a different route, Proto-Germanic [rástōi]{.iv .recon lang=pgmc sort=rastoi role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:2"} ‘to rest’ to West Germanic [rástē]{.iv .recon lang=pwgmc sort=raste role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:3"} ‘to rest’; both active models admit the earlier input and implement the monophthongization. In the separate bimoric genitive [rástōz]{.iv .recon lang=pgmc sort=rastoz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:4"} ‘of rest’, final *z* protects the oral vowel through raising in both models. Only the archived reversed order exposes the genitive ending prematurely [@RingeTaylor2014, pp. 61, 299–300].
 
-The citation nominative [rastō]{.recon} ‘rest’ gives reconstructed \emph{*rast} in the compatibility cascade. The attested *ræst* can be explained by extension of the independently attested front-vocalic oblique stem into the nominative. This is a hypothesis about the lemma’s paradigm, not an analogy required to derive the selected accusative in either A or B2. The _late_analogy_ classification explains the choice of an independently attested accusative; it does not describe that cell's regular derivation.
+The archived compatibility cascade gave reconstructed \emph{*rast} for the citation nominative [rastō]{.recon} ‘rest’. The attested *ræst* can be explained by extension of the independently attested front-vocalic oblique stem into the nominative. This is a hypothesis about the lemma’s paradigm, not an analogy required to derive the selected accusative in either A or B2. The _late_analogy_ classification explains the choice of an independently attested accusative; it does not describe that cell's regular derivation.
 
 ## shoulder — OE _sċuldrum_
 
@@ -18160,7 +18188,7 @@ Derivation: citation reconstruction _\*skuldrō_; form followed here _\*skúldra
 
 ### Derivation trace
 
-Model A and B2: `skúldramiz` → `skúldrumiz` → `skúldrumz` → `skúldrum` → `ʃúldrum` → `sċúldrum` → `sċuldrum`
+Model A: `skúldramiz` → `skúldrumiz` → `skúldrumz` → `skúldrum` → `ʃúldrum` → `sċúldrum` → `sċuldrum`
 
 ### Reconstruction and comparative evidence
 
@@ -18207,7 +18235,7 @@ Derivation: citation reconstruction _\*skéubaną_; form followed here _\*skáub
 
 ### Derivation trace
 
-Model A and B2: `skáub` → `skáeub` → `skēab` → `ʃēab` → `ʃēaβ` → `sċēaβ` → `sċēaf`
+Model A: `skáub` → `skáeub` → `skēab` → `ʃēab` → `ʃēaβ` → `sċēaβ` → `sċēaf`
 
 ### Reconstruction and comparative evidence
 
@@ -18255,7 +18283,7 @@ Derivation: citation reconstruction _\*skawōną_; form followed here _\*skáwō
 
 ### Derivation trace
 
-Model A and B2: `skáwōθi` → `skáwōθ` → `skḗawōθ` → `ʃḗawōθ` → `ʃḗawoθ` → `ʃḗawaθ` → `sċḗawaþ` → `sċēawaþ`
+Model A: `skáwōθi` → `skáwōθ` → `skḗawōθ` → `ʃḗawōθ` → `ʃḗawoθ` → `ʃḗawaθ` → `sċḗawaþ` → `sċēawaþ`
 
 ### Reconstruction and comparative evidence
 
@@ -18298,7 +18326,7 @@ Derivation: citation reconstruction _\*skawōną_; form followed here _\*skáwô
 
 ### Derivation trace
 
-Model A and B2: `skáwô` → `skḗawô` → `ʃḗawô` → `ʃḗawa` → `sċḗawa` → `sċēawa`
+Model A: `skáwô` → `skḗawô` → `ʃḗawô` → `ʃḗawa` → `sċḗawa` → `sċēawa`
 
 ### Reconstruction and comparative evidence
 
@@ -18338,7 +18366,7 @@ Derivation: citation reconstruction _\*spannō_; form followed here _\*spánnai_
 
 ### Derivation trace
 
-Model A and B2: `spánnai` → `spánnē` → `spánne` → `spanne`
+Model A: `spánnai` → `spánnē` → `spánne` → `spanne`
 
 ### Reconstruction and comparative evidence
 
@@ -18379,7 +18407,7 @@ Derivation: _\*stráwą_ yields regular [strēa]{.recon form_role=regular_output
 
 ### Derivation trace
 
-Model A and B2: `stráwą` → `stráw` → `stráu` → `stráeu` → `strēa`
+Model A: `stráwą` → `stráw` → `stráu` → `stráeu` → `strēa`
 
 ### Reconstruction and comparative evidence
 
@@ -18419,7 +18447,7 @@ Derivation: citation reconstruction _\*θéstilaz_; form followed here _\*θíst
 
 ### Derivation trace
 
-Model A and B2: `θístilas` → `θéstilas` → `θéstilæs` → `θistilæs` → `θistlæs` → `θistles` → `þistles`
+Model A: `θístilas` → `θéstilas` → `θéstilæs` → `θistilæs` → `θistlæs` → `θistles` → `þistles`
 
 ### Reconstruction and comparative evidence
 
@@ -18473,7 +18501,7 @@ Derivation: citation reconstruction _\*knúppaz_; form followed here _\*knúbbô
 
 ### Derivation trace
 
-Model A and B2: `knúbbô` → `knóbbô` → `knóbba` → `cnobba`
+Model A: `knúbbô` → `knóbbô` → `knóbba` → `cnobba`
 
 ### Reconstruction and comparative evidence
 
@@ -18530,7 +18558,7 @@ Derivation: citation reconstruction _\*ráukiz_; form followed here _\*ráukaz_ 
 
 ### Derivation trace
 
-Model A and B2: `ráukaz` → `ráuka` → `ráuk` → `ráeuk` → `rēak` → `rēac`
+Model A: `ráukaz` → `ráuka` → `ráuk` → `ráeuk` → `rēak` → `rēac`
 
 ### Reconstruction and comparative evidence
 
@@ -18574,7 +18602,7 @@ Derivation: _\*stráwjaną_ > _\*strīeġan_ (reconstructed Old English comparat
 
 Model A: `stráwjaną` → `stráwjan` → `stráwwjan` → `stráujan` → `stráeujan` → `strēajan` → `strēająn` → `strīejąn` → `strīejan` → `strīeʒan` → `strīeġan`
 
-Model B2: `stráwjaną` → `stráwwjaną` → `stráwwjan` → `stráujan` → `stráeujan` → `strēajan` → `strēająn` → `strīejąn` → `strīejan` → `strīeʒan` → `strīeġan`
+For the alternative derivation, see [Model B2](#sc047-b2-selected).
 
 ### Reconstruction and comparative evidence
 
@@ -18624,6 +18652,7 @@ verb has already been remodelled into class II [@Fulk2018, §4.10 n. 1;
 | [strīeġan]{.iv .recon lang=oe sort=striegan role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:64" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:64:1"} 'strew' | reconstructed West Saxon inherited class-I form; trace-supported | Old English form here |
 | [_strewian_]{.iv lang=oe sort=strewian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:1"} / [_streowian_]{.iv lang=oe sort=streowian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:2"} 'strew' / [_strēawian_]{.iv lang=oe sort=streawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2227-strew-strīeġan.model.md:65:3"} | attested remodelled West Saxon class-II forms | genuine OE evidence, but not the inherited branch modeled here |
 
+
 \clearpage
 
 # Known but unmodelled developments
@@ -18643,7 +18672,7 @@ Derivation: citation reconstruction _\*káwjaną_; form followed here _\*gakáwi
 
 ### Derivation trace
 
-Model A and B2: `gakáwiθi` → `gakáwiθ` → `ᶠgakáwiθ` → `ᶠgækáwiθ` → `ᶠgækæwiθ` → `ᶠʝækæwiθ` → `ᶠʝikæwiθ` → `ᶠʝikewiθ` → `ᶠʝikeiθ` → `ᶠʝekeiθ` → `ʝekeiθ` → `jekeiθ` → `ġekeiþ` → `ġeceiþ`
+Model A: `gakáwiθi` → `gakáwiθ` → `ᶠgakáwiθ` → `ᶠgækáwiθ` → `ᶠgækæwiθ` → `ᶠʝækæwiθ` → `ᶠʝikæwiθ` → `ᶠʝikewiθ` → `ᶠʝikeiθ` → `ᶠʝekeiθ` → `ʝekeiθ` → `jekeiθ` → `ġekeiþ` → `ġeceiþ`
 
 ### The comparative verb
 
@@ -18687,12 +18716,11 @@ different cells [@Sweet1885, pp. 245, 416, 609; @Campbell1959, p. 100;
 
 The derivational input \emph{*gakáwiθi} keeps the inherited unstressed
 prefix and root accent. A and B2 exclude this high-front environment
-from the retained long-diphthong proxy. With the same restriction,
-the compatibility order no longer makes a long diphthong here.
+from the retained long-diphthong proxy.
 Fronting and mutation feed loss of the labial before the high front
-vowel, leaving root hiatus in all three orders; none resolves it
-to the West Saxon paradigm. The three outputs are *ġeceiþ*.
-The earlier compatibility prediction was *ġecēaiþ*.
+vowel, leaving root hiatus in both models; neither resolves it
+to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
+compatibility cascade. Its earlier prediction was *ġecēaiþ*.
 
 The fuller infinitive is an independent donor comparison.
 Ringe and Taylor derive West Saxon *ċīeġan* through the resolution of
@@ -18730,7 +18758,7 @@ Derivation: _\*fūri_ yields regular [fȳr]{.recon form_role=regular_output}; th
 
 ### Derivation trace
 
-Model A and B2: `fūri` → `fȳri` → `fȳr`
+Model A: `fūri` → `fȳri` → `fȳr`
 
 ### Reconstruction and comparative evidence
 
@@ -18811,7 +18839,7 @@ Derivation: _\*táppô_ yields regular [tappa]{.recon form_role=regular_output};
 
 ### Derivation trace
 
-Model A and B2: `táppô` → `tæppô` → `tappô` → `tappa`
+Model A: `táppô` → `tæppô` → `tappô` → `tappa`
 
 ### Reconstruction and comparative evidence
 
@@ -18861,7 +18889,7 @@ Derivation: _\*búkkaz_ yields regular [bocc]{.recon form_role=regular_output}; 
 
 ### Derivation trace
 
-Model A and B2: `búkkaz` → `bókkaz` → `bókka` → `bókk` → `bocc`
+Model A: `búkkaz` → `bókkaz` → `bókka` → `bókk` → `bocc`
 
 ### Reconstruction and comparative evidence
 
@@ -18911,7 +18939,7 @@ Derivation: _\*fúglaz_ yields regular [fogol]{.recon form_role=regular_output};
 
 ### Derivation trace
 
-Model A and B2: `fúglaz` → `fóglaz` → `fógla` → `fógl` → `fógol` → `fogol`
+Model A: `fúglaz` → `fóglaz` → `fógla` → `fógl` → `fógol` → `fogol`
 
 ### Reconstruction and comparative evidence
 
@@ -18975,7 +19003,7 @@ Derivation: _\*rústaz_ yields regular [rost]{.recon form_role=regular_output}; 
 
 ### Derivation trace
 
-Model A and B2: `rústaz` → `róstaz` → `rósta` → `róst` → `rost`
+Model A: `rústaz` → `róstaz` → `rósta` → `róst` → `rost`
 
 ### Reconstruction and comparative evidence
 
@@ -19056,7 +19084,7 @@ Derivation: _\*wúlfaz_ yields regular [wolf]{.recon form_role=regular_output}; 
 
 ### Derivation trace
 
-Model A and B2: `wúlfaz` → `wólfaz` → `wólfa` → `wólf` → `wolf`
+Model A: `wúlfaz` → `wólfaz` → `wólfa` → `wólf` → `wolf`
 
 ### Reconstruction and comparative evidence
 
@@ -19117,7 +19145,7 @@ Derivation: _\*wúllō_ yields regular [woll]{.recon form_role=regular_output}; 
 
 ### Derivation trace
 
-Model A and B2: `wúllō` → `wóllō` → `wóllu` → `wóll` → `woll`
+Model A: `wúllō` → `wóllō` → `wóllu` → `wóll` → `woll`
 
 ### The inherited paradigm
 
@@ -19177,12 +19205,12 @@ computational pathway remains unmodeled [@Fulk2018, p. 155;
 
 \appendix
 
-# CAPR Models A and B2: Technical Appendix {#sc047-technical-appendix}
+# Model B2: Split Low-Vowel Loss {#sc047-technical-appendix}
 
 ## Active model outputs
 
-All three orders use the same selected inputs and targets.
-Current selected matches: compatibility 390/399, A 389/399, B2 390/399.
+A and B2 use the same selected inputs and targets.
+Current selected matches: A 389/399, B2 390/399.
 
 A and B2 both derive the six common selections for net, hue, bed, kin,
 hedge and rest. Hay remains a direct
@@ -19190,10 +19218,8 @@ comparison in both models, unmatched in A because short /e/ plus
 syllabic /i/ differs from the target's long nucleus plus /j/. The full stage orders,
 unmatched forms and unscored probes are published in the model
 companions; the 394-input benchmark remains separate from the active
-catalogue. Ordinary Old English derivation can use either model; A is
-the application default. The current compatibility cascade preserves
-compatibility ordering with shared scientific updates; it is not the
-immutable original reference or a third historical hypothesis.
+catalogue. A is the organizing model of the main book. B2 is an active
+alternative, not an archived or less rigorously tested model.
 
 For reproduction, start with the shared definitions and the two complete
 ordered stage lists in the companion derivations. The alternatives
@@ -19204,7 +19230,7 @@ gemination, B2 after. Both use the same nasal vocalization component,
 FNG, which vocalizes the palatal glide after a singleton
 \emph{w} but keeps it after a geminate \emph{ww}. The oral component
 FON uses the older FNU kernel at a different
-boundary. Both still compose the fused compatibility
+boundary. Both still compose the inherited
 fragment for syllabic j, which leaves the selected forms and registered
 paradigm probes unchanged. The live capture binds the shared
 definitions, order and cell configurations, corpus and context metadata,
@@ -19215,8 +19241,8 @@ and \emph{ōmiz} cells runnable; it is not a historical operation.
 The early final \emph{ōi} contraction and late marked final
 \emph{i.i} fusion are shared by A and B2. The endingless \emph{aw}
 component accommodates the earlier loss of oral \emph{a}. The
-identically defined compatibility and alternative long-\emph{aw}
-proxies retain separate stage labels, not different sound laws.
+bounded long-\emph{aw} treatment [SC034](#rule-OEAwLongDiphthong)
+has one shared definition; its trace label is `SC047NarrowAw`.
 
 The shared early sequence applies u-lowering, final-r lengthening,
 long-ō raising and final z-loss in that order before early oral
@@ -19224,7 +19250,76 @@ apocope. These placements keep the conditioning of lowering and the
 contrast in final-r lengthening while making apocope feed oral glide
 vocalization. The two alternatives do not differ on this sequence:
 their only relative-order difference is whether nasal apocope and its
-glide vocalization precede or follow gemination.
+glide vocalization precede or follow gemination. Thus B2 uses
+gemination, [SC047 nasal apocope](#rule-OEHeavySyllableNasalApocope),
+then `FNG` where the main text uses the last two components before
+gemination. The rest of the sequence is shared.
+
+## Present-day implementation and unscored diagnostics
+
+These are firings on the selected catalogue, not counts of independent
+historical witnesses. The direct paradigm probes below use identical
+inputs in both models. They discriminate the two implementations
+conditionally: an attested endpoint may still reflect paradigmatic
+levelling. Protected obliques test whether both implementations retain
+the expected conditioning, but do not distinguish their order.
+
+| Executable stage | A selected firings | B2 selected firings |
+|---|---:|---:|
+| `PWGmcJGemination` | 12 | 13 |
+| `OEHeavySyllableNasalApocope` | 158 | 158 |
+| `FNG` | 1 | 0 |
+
+| Unscored comparison | Cell | Common input | A | B2 |
+|---|---|---|---|---|
+| net | acc.sg | `nátją` | `["nete"]` | `["nett"]` |
+| bed | acc.sg | `bádją` | `["bede"]` | `["bedd"]` |
+| pledge | nom.sg | `wádją` | `["wede"]` | `["wedd"]` |
+| hay | acc.sg | `xáwją` | `["hei"]` | `["hīeġ"]` |
+| hue | nom.sg | `xíwją` | `["hī"]` | `["hīew"]` |
+
+## Selected lexical derivations that differ in B2 {#sc047-b2-selected}
+
+When the two results agree below, the difference is in the recorded
+historical path, not in the fit to the target. For the unselected
+direct and protected cells, see the matched comparisons below.
+
+### Hay
+
+Selected input: `xáwją`. A predicts `hei`; B2 predicts `hīeġ`.
+
+`*x*á*w*j*ą` (SC047ProtoInput) → `*x*á*w*w*j*ą` (PWGmcJGemination) → `*x*á*w*w*j` (OEHeavySyllableNasalApocope) → `*x*áu*j` (OEAwwjResolution) → `*x*áeu*j` (OEAuBrightening) → `*x*ēa*j` (OEDiphthongLeveling) → `*ç*ēa*j` (OEVelarFricativePalatalization) → `*ç*īe*j` (OEIUmlaut) → `h*īeġ` (OldEnglishOrthography) → `hīeġ` (OldEnglishRemoveStars)
+
+### Laugh
+
+Selected input: `xláxjaną`. A predicts `hliehhan`; B2 predicts `hliehhan`.
+
+`*x*l*á*x*j*a*n*ą` (SC047ProtoInput) → `*x*l*á*x*x*j*a*n*ą` (PWGmcJGemination) → `*x*l*á*x*x*j*a*n` (OEHeavySyllableNasalApocope) → `*x*l*æ*x*x*j*a*n` (EAFBrightening) → `*x*l*ea*x*x*j*a*n` (OEBreaking) → `*x*l*ea*x*ç*j*a*n` (OEVelarFricativePalatalization) → `*x*l*ea*x*ç*j*ą*n` (OESecondaryNasalization) → `*x*l*ie*x*ç*j*ą*n` (OEIUmlaut) → `*x*l*ie*x*ç*j*a*n` (OEWeakTailReduction) → `*x*l*ie*x*ç*a*n` (OEJLossAfterHeavy) → `h*l*iehh*a*n` (OldEnglishOrthography) → `hliehhan` (OldEnglishRemoveStars)
+
+### Set
+
+Selected input: `sátjaną`. A predicts `settan`; B2 predicts `settan`.
+
+`*s*á*t*j*a*n*ą` (SC047ProtoInput) → `*s*á*t*t*j*a*n*ą` (PWGmcJGemination) → `*s*á*t*t*j*a*n` (OEHeavySyllableNasalApocope) → `*s*æ*t*t*j*a*n` (EAFBrightening) → `*s*æ*t*t*j*ą*n` (OESecondaryNasalization) → `*s*e*t*t*j*ą*n` (OEIUmlaut) → `*s*e*t*t*j*a*n` (OEWeakTailReduction) → `*s*e*t*t*a*n` (OEJLossAfterHeavy) → `settan` (OldEnglishRemoveStars)
+
+### Sit
+
+Selected input: `sétjaną`. A predicts `sittan`; B2 predicts `sittan`.
+
+`*s*é*t*j*a*n*ą` (SC047ProtoInput) → `*s*é*t*t*j*a*n*ą` (PWGmcJGemination) → `*s*é*t*t*j*a*n` (OEHeavySyllableNasalApocope) → `*s*é*t*t*j*ą*n` (OESecondaryNasalization) → `*s*i*t*t*j*ą*n` (OEIUmlaut) → `*s*i*t*t*j*a*n` (OEWeakTailReduction) → `*s*i*t*t*a*n` (OEJLossAfterHeavy) → `sittan` (OldEnglishRemoveStars)
+
+### Strew
+
+Selected input: `stráwjaną`. A predicts `strīeġan`; B2 predicts `strīeġan`.
+
+`*s*t*r*á*w*j*a*n*ą` (SC047ProtoInput) → `*s*t*r*á*w*w*j*a*n*ą` (PWGmcJGemination) → `*s*t*r*á*w*w*j*a*n` (OEHeavySyllableNasalApocope) → `*s*t*r*áu*j*a*n` (OEAwwjResolution) → `*s*t*r*áeu*j*a*n` (OEAuBrightening) → `*s*t*r*ēa*j*a*n` (OEDiphthongLeveling) → `*s*t*r*ēa*j*ą*n` (OESecondaryNasalization) → `*s*t*r*īe*j*ą*n` (OEIUmlaut) → `*s*t*r*īe*j*a*n` (OEWeakTailReduction) → `*s*t*r*īe*ʒ*a*n` (OEJStrengtheningAfterFrontDiphthong) → `*s*t*r*īeġ*a*n` (OldEnglishOrthography) → `strīeġan` (OldEnglishRemoveStars)
+
+### Will
+
+Selected input: `wéljaną`. A predicts `willan`; B2 predicts `willan`.
+
+`*w*é*l*j*a*n*ą` (SC047ProtoInput) → `*w*é*l*l*j*a*n*ą` (PWGmcJGemination) → `*w*é*l*l*j*a*n` (OEHeavySyllableNasalApocope) → `*w*é*l*l*j*ą*n` (OESecondaryNasalization) → `*w*i*l*l*j*ą*n` (OEIUmlaut) → `*w*i*l*l*j*a*n` (OEWeakTailReduction) → `*w*i*l*l*a*n` (OEJLossAfterHeavy) → `willan` (OldEnglishRemoveStars)
+
 
 The figures and traces in the following sections are historical
 experiment results, not the results of the active catalogue.
