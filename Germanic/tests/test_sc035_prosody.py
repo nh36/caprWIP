@@ -83,7 +83,10 @@ def test_context_lifting_preserves_the_other_segmental_rule_kernels():
     for stage in oe_pipeline.named_stages():
         name = stage.foma_identifier
         if name not in previous:
-            assert name in {"OEStressFootContext", "OENonHighSyn"} | INTERVENTION_ADDED | CONSOLIDATION_ADDED
+            assert name in (
+                {"OEStressFootContext", "OENonHighSyn", "OEWsIoMerger"}
+                | INTERVENTION_ADDED | CONSOLIDATION_ADDED
+            )
             continue
         body = current[name]
         if body.startswith(("Ctx(", "FootCtx(")) and not previous[name].startswith(("Ctx(", "FootCtx(")):

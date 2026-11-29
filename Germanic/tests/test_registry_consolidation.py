@@ -380,8 +380,13 @@ class FingerprintGuardTests(unittest.TestCase):
                 encoding="utf-8"))
         self.assertEqual(before_medial["outputs_sha256"],
                          "51953ed3a411b10bfa551de996053bc805ba87525180c4bf13f9b1ba46d4ee0e")
-        self.assertEqual(data["outputs_sha256"],
+        before_west_saxon = json.loads(
+            (BASELINE / "cascade_baseline_summary_pre_sc086_west_saxon_targets.json").read_text(
+                encoding="utf-8"))
+        self.assertEqual(before_west_saxon["outputs_sha256"],
                          "93f979f2986c8ebbdf8ddf2221510f8a301e970d357960356f96f6cdcde294e5")
+        self.assertEqual(data["outputs_sha256"],
+                         "1e37648ef3b3b0ada431df5094f1a39abfd1711e7fb192d8687af6285261dc40")
         previous = {
             row["row_id"]: row
             for row in csv.DictReader(

@@ -81,7 +81,7 @@ class ContextAdoptionTests(unittest.TestCase):
         self.assertEqual(summary["OEDiphthongLeveling"][0], 34)
         self.assertIn("livestock", summary["OEDiphthongLeveling"][1])
         self.assertEqual(summary["OEAwLongDiphthong"],
-                         (4, ["show", "show (iptv.2sg)", "show (3sg)", "call"]))
+                         (3, ["show", "show (iptv.2sg)", "show (3sg)"]))
         self.assertEqual(summary["PWGmcEndinglessAw"], (1, ["straw"]))
         for concept in ("four", "you"):
             block = text.split(f"--- {concept} ---\n", 1)[1].split("\n--- ", 1)[0]

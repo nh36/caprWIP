@@ -66,13 +66,18 @@ def test_authorised_writer_transition_preserves_every_original_record_and_archiv
     for name, sha in proof["protected_archives_and_approvals_sha256"].items():
         data = (BASELINE / name).read_bytes()
         if name == "approved_input_migrations.tsv":
+            accepted_ledger = subprocess.check_output(
+                ["git", "show", "575ed741c456ae6076ba3cfa4fac34bb283fdfc6:"
+                 + str((BASELINE / name).relative_to(ROOT))], cwd=ROOT)
+            assert data.startswith(accepted_ledger)
             previous_ledger = subprocess.check_output(
                 ["git", "show", "ee73f189d2c4af2fab6170f7af066d96611ce749:"
                  + str((BASELINE / name).relative_to(ROOT))], cwd=ROOT)
             assert data.startswith(previous_ledger)
             previous_rows = list(csv.DictReader(
                 previous_ledger.decode().splitlines(), delimiter="\t"))
-            added = [row for row in rows(BASELINE / name) if row not in previous_rows
+            accepted_rows = csv.DictReader(accepted_ledger.decode().splitlines(), delimiter="\t")
+            added = [row for row in accepted_rows if row not in previous_rows
                      and row["adjudication_memo"] != "Germanic/docs/models/sc047/adoption.md"]
             expected = []
             for filename in (

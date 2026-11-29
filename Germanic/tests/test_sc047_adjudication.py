@@ -25,10 +25,28 @@ def baseline_definitions():
         ["git", "show", BASE + ":Germanic/fsts/germanic.txt"], cwd=ROOT, text=True))
 
 
+@functools.lru_cache(maxsize=1)
+def west_saxon_sources():
+    return tuple(parse_defines(subprocess.check_output(
+        ["git", "show", commit + ":Germanic/fsts/germanic.txt"], cwd=ROOT, text=True))
+        for commit in ("575ed741c456ae6076ba3cfa4fac34bb283fdfc6",
+                       "56d42581e06c2ca5c8e2b36593083c7ba635b965"))
+
+
 def before_sc047_adoption(current):
     """Authenticate the current narrow deltas before applying older exact guards."""
     from test_sc059_clause_separation import before_sc059_separation
-    current = before_sc059_separation(current)
+    before_ws, adopted_ws = west_saxon_sources()
+    compact = lambda body: "".join(body.split())
+    assert adopted_ws.keys() - before_ws.keys() == {"OEWsIoMerger"}
+    assert not before_ws.keys() - adopted_ws.keys()
+    assert {name for name in before_ws
+            if compact(before_ws[name].body) != compact(adopted_ws[name].body)} == {
+                "OEAwLongDiphthong", "OEContraction", "OldEnglishRules"}
+    assert current.keys() == adopted_ws.keys()
+    for name in adopted_ws:
+        assert compact(current[name].body) == compact(adopted_ws[name].body), name
+    current = before_sc059_separation(before_ws)
     previous = baseline_definitions()
     extra = """a:{*a} n:{*n} ų:{*ų} |
         a:{*a} m:{*m} a:{*a} z:{*z} |

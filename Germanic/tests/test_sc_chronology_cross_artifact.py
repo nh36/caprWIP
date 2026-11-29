@@ -110,8 +110,8 @@ class RegistryStageVocabularyTests(unittest.TestCase):
 
 class BookOrderMatchesManifestTests(unittest.TestCase):
     """Hard-wired invariant: for part one of the book, the reader-facing
-    (sub)chapter presentation order NECESSARILY matches the executable cascade
-    order recorded in cascade_order_manifest.tsv.
+    (sub)chapter presentation order matches the full executable order,
+    including named pre-cascade and surface stages.
 
     The generated registry/reader_manifest.tsv is the projection under test:
     it is built from reader_chapters.tsv boundaries + sc_registry + oe_pipeline,
@@ -179,9 +179,9 @@ class BookOrderMatchesManifestTests(unittest.TestCase):
     def test_chapters_are_contiguous_cascade_intervals(self):
         """Every chapter must own a contiguous block of cascade positions:
         the maximum position in chapter N is below the minimum in chapter N+1."""
-        pos_by_sc = {}
-        for sc, row in self.published.items():
-            pos_by_sc[sc] = self.manifest[row["fst_identifier"]]
+        positions = {s.foma_identifier: s.exec_index for s in oe_pipeline.named_stages()}
+        pos_by_sc = {sc: positions[row["fst_identifier"]]
+                     for sc, row in self.published.items()}
         by_ch = {}
         for r in self.reader_rows:
             ch = int(r["chapter_id"])
