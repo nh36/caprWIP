@@ -378,12 +378,25 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert all(len(row["outputs"]) == 1 for row in live.values())
         for field in ("order", "corpus", "paradigms", "queries"):
             assert retired_models[arm][field] == certified[field]
+        for field in ("order", "corpus", "paradigms"):
             assert result["models"][arm][field] == retired_models[arm][field]
+        queries = result["models"][arm]["queries"]
+        assert queries[:-2] == retired_models[arm]["queries"]
+        assert [probe["input"] for probe in queries[-2:]] == ["θínxaną", "lḯxwaną"]
+        for probe, root, surface in zip(queries[-2:], ("θ", "l"), ("þēon", "lēon")):
+            assert probe["outputs"] == [surface]
+            changes = dict(probe["trace"])
+            assert changes["OEHLoss"] == [f"*{root}*īo*a*n"]
+            assert changes["OEContraction"] == [f"*{root}*īo*n"]
+            assert changes["OEWsIoMerger"] == [f"*{root}*ēo*n"]
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
         assert set(by_id) == set(source)
         assert {key for key, trace in by_id.items() if stage in trace} == firing_ids
+        assert {row["concept"] for row in rows if "OEContraction" in by_id[row["row_id"]]} == {
+            "flee", "slay", "ten", "three", "toe", "see",
+        }
         assert by_id["2099"][stage] == ["*l*í*k*k*i*a*n"]
         see = by_id["2343"]
         assert see["OEPostVelarWLoss"] == ["*s*éo*x*ą*n"]

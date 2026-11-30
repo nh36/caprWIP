@@ -157,6 +157,16 @@ with tempfile.TemporaryDirectory(prefix="capr_clay_fringe_") as temporary:
         "front_only_positive_input": front_control,
         "front_only_positive": apply("AFFrontH", front_control),
     }
+    contraction_inputs = [
+        "*θ*īo*x*a*n", "*θ*īo*x*æ*n", "*θ*īo*x*e*n",
+        "*o*n*d*w*r*īo*x*a*n", "*θ*ō*x*æ", fringe_input,
+        "*θ*r*ū*x*u*m", "*s*e*ç*æ", "*e*ç*i", "*ē*ç*i", "*ç*e*i",
+        "*θ*īo*x*ǣ*n", "*θ*īo*x*i*n",
+    ]
+    hiatus = [one(values)[0] for values in batch_apply_down(
+        bins["component:OEHLoss"], contraction_inputs)]
+    contraction = dict(zip(contraction_inputs, zip(hiatus, batch_apply_down(
+        bins["component:OEContraction"], hiatus))))
 
     toe = [r for r in pipeline.load_rows(rt.corpus_tsv) if r["concept"] == "toe"]
     assert len(toe) == 1
@@ -191,7 +201,7 @@ print(json.dumps({
     "clay_entry": {"before": entry, "input": clay_input},
     "clay": clay, "clay_trace": clay_trace,
     "pretonic": pretonic, "pretonic_trace": pretonic_trace,
-    "reversed_clay": reversed_clay, "fringe": fringe,
+    "reversed_clay": reversed_clay, "fringe": fringe, "contraction": contraction,
     "toe": toe_trace, "raw_clay_tokenizer": raw_clay,
     "baseline": current["summary"], "corpus_delta": corpus_delta,
     "protected_artifacts_unchanged": before == after,
@@ -258,6 +268,26 @@ def test_pretonic_h_survives_prefix_reduction_and_h_loss_without_marker_leak(obs
 
 def test_fringe_loses_h_between_back_vowels_without_losing_um(observed):
     assert_fringe_hiatus(observed["fringe"]["after_h_loss"])
+
+
+def test_long_io_contracts_only_with_the_two_source_supported_tails(observed):
+    observed = observed["contraction"]
+    assert observed["*θ*īo*x*a*n"] == ["*θ*īo*a*n", ["*θ*īo*n"]]
+    assert observed["*θ*īo*x*æ*n"] == ["*θ*īo*æ*n", ["*θ*īo*n"]]
+    assert observed["*o*n*d*w*r*īo*x*a*n"] == ["*o*n*d*w*r*īo*a*n", ["*o*n*d*w*r*īo*n"]]
+    for form, hiatus in {
+        "*θ*īo*x*e*n": "*θ*īo*e*n",
+        "*θ*ō*x*æ": "*θ*ō*æ",
+        "*w*l*ō*x*u*m": "*w*l*ō*u*m",
+        "*θ*r*ū*x*u*m": "*θ*r*ū*u*m",
+        "*s*e*ç*æ": "*s*e*æ",
+        "*e*ç*i": "*e*i",
+        "*ē*ç*i": "*ē*i",
+        "*ç*e*i": "*ç*e*i",
+        "*θ*īo*x*ǣ*n": "*θ*īo*ǣ*n",
+        "*θ*īo*x*i*n": "*θ*īo*i*n",
+    }.items():
+        assert observed[form] == [hiatus, [hiatus]], form
 
 
 def test_reversed_clay_order_fails_the_same_hiatus_and_surface_assertions(observed):

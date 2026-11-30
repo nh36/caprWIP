@@ -74,6 +74,12 @@ nucleus follows from the historical analysis. There is no newly
 claimed independent strict order against contraction from the
 ‘filter’ trace, which has no hiatus.
 
+The [later SC086 adjudication](sc086-long-io-adjudication.md) adds
+independent historical evidence for already-contracted *īo* before
+the merger in the West Saxon ‘thrive’ and ‘uncover’ comparisons. It
+does not draw a new selected-corpus displacement edge from the
+imperative or change the execution of SC118.
+
 ## Verdict
 
 Registry-verdict: SC118=RETAIN

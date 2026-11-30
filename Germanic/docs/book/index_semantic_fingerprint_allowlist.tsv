@@ -509,3 +509,4 @@ add	pgmc	*gárwijaną	source_protoform	lexical_proto	prepare — OE ġierede	SC0
 add	pgmc	*wúndôną	source_protoform	lexical_proto	wound — OE wundude	SC001 weak preterite: comparative trimoric infinitive.	
 add	pwgmc	*wúndōdē	selected_input	trace_proto_input	wound — OE wundude	SC001 weak preterite: published West Germanic input.	
 add	pwgmc	*wúndōdē	source_protoform	lexical_protoform	wound — OE wundude	SC001 weak preterite: published West Germanic input.	
+add	pwgmc	*gárwiþi	comparison_form	override	Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md	SC001 weak preterite: published West Germanic present comparison.	

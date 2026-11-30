@@ -13,10 +13,11 @@ The inherited finite comparison for West Saxon *ġeċīġð* ‘calls down’
 is research evidence, not a scored lexical derivation: the recorded form
 has extended the fuller stem through the paradigm. The sound-change account
 discusses the inherited hiatus separately from that extension.
-Likewise, the labial-less plural participle of ‘prepare’ witnesses the
-loss of \emph{*w}, but does not yet supply a secure full inherited entry.
-The phonological account compares it with the protected infinitive
-without counting it as a lexical derivation.
+For ‘prepare’, the independently attested simplex preterite
+*ġierede* ‘adorned’ supplies the selected derivation. It contrasts
+with the protected infinitive in the phonological account. The
+prefixed plural participle is comparative evidence only: its stem
+likewise lost \emph{*w}, but the date of prefixation remains open.
 
 The catalogue proceeds from words; the sound-change account proceeds from rules.
 Together they allow each proposed sound law to be tested against its lexical

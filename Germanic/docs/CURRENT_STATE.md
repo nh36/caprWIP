@@ -19,8 +19,11 @@ completes the contracted derivation of 'see'; the separate late
 'filter' while preserving its early broken nucleus. Both models target
 West Saxon. The [lexical follow-up](sound_changes/audits/sc083-call-retirement-and-medial-hiatus.md)
 retires 'call' from scoring but retains its dossier and both stressed
-SC083 controls. The Hatton 'prepare' participle is a positive witness
-to labial loss, but its full inherited entry is not yet selected.
+SC083 controls. The [weak-preterite follow-up](sound_changes/audits/sc001-weak-preterite-admission.md)
+selects the Exeter Book simplex 'prepare' preterite; the Hatton
+prefixed participle remains comparative. The [long-*īo* follow-up](sound_changes/audits/sc086-long-io-adjudication.md)
+adds the two supported contraction environments without another
+selected lexical entry.
 A West Saxon rule for stressed medial *e.i* contraction remains deferred.
 The ordinary programme still resumes
 at SC050; early labial loss before *u* and early nucleus formation remain

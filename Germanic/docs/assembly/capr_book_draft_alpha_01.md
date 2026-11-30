@@ -8298,6 +8298,8 @@ The rule contracts selected vowel pairs, including those left by
 
 ```foma
 define OEContraction [
+    {*īo} {*a} -> {*īo},
+    {*īo} {*æ} -> {*īo},
     {*éo} {*a} -> {*ḗo},
     {*ḗo} {*a} -> {*ḗo},
     {*éa} {*a} -> {*ḗa},
@@ -8368,6 +8370,30 @@ These comparisons do not license a rule for every front
 vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
 @RingeTaylor2014, pp. 315--317].
 
+#### The broken long high diphthong
+
+The infinitive of ‘thrive’ and its third singular subjunctive both
+gave \emph{*þīon} in West Saxon, but not from the same weak vowel.
+Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
+\emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
+and short *æ* each contracted with the preceding long \emph{*īo}.
+The infinitive *onwrīon* ‘uncover’, also recorded in Kentish, gives
+an independent back-vowel comparison. The comparative forms place
+the long vowel before breaking; the spellings alone do not measure
+quantity. In West Saxon the resulting \emph{*īo} later merged with
+\emph{*ēo}, giving *þēon* ‘thrive’ and *onwrēon* ‘uncover’; see
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger)
+[@RingeTaylor2014, pp. 315--316; @BosworthToller1898, p. 762].
+
+The reconstructed simplex of ‘lend’ gives the same back-vowel
+development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and
+\emph{*lēon}. This does not derive a prefixed Old English witness.
+The exact short *æ* reconstruction for ‘thrive’ tests contraction
+at this stage; the complete executable subjunctive brings plain
+*e* to this boundary instead. The rule does not treat the two as
+interchangeable, nor does it absorb short high vowels
+[@RingeTaylor2014, pp. 178--179, 315].
+
 #### Other sources of hiatus
 
 The source of the hiatus is not an input symbol in this rule.
@@ -8407,7 +8433,7 @@ cited texts [@RingeTaylor2014, p. 314, §6.9.3].
 The evidence to preserve here is the hiatus with both segments of
 \emph{-um} retained, not an additional contraction target.
 
-Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
+Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
 The more distant [SC078 OEWeakTailReduction](#rule-OEWeakTailReduction)
 relation establishes only that weak-tail reduction precedes contraction.
 
@@ -8501,7 +8527,7 @@ define OERMetathesis [
 
 The rule moves \emph{*r} across a following short vowel in the relevant late clusters, producing forms such as *berstan* ‘burst’ where an earlier order would still show a broken vowel sequence.
 
-Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8412" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8412:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
+Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8438" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8438:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
 
 The lexical evidence fixes the earlier relation but does not identify a corresponding
 later constraint. For the selected West Saxon history, the sources support a late
@@ -8642,6 +8668,13 @@ determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and
 inherited \emph{*eu} in *þēof* ‘thief’. Their later spelling does
 not make those histories identical [@HoggGrammar1992, pp. 185--187,
 §§5.155--156; @RingeTaylor2014, pp. 173--175, 338--339].
+
+In ‘thrive’ and ‘uncover’, [SC086 OEContraction](#rule-OEContraction)
+had already removed the weak vowel left in hiatus after dorsal loss.
+Earlier West Saxon *onwrīon* ‘uncover’ and later *onwrēon* ‘uncover’
+therefore compare two contracted forms. The merger lowers the
+long diphthong; it does not remove a syllable
+[@RingeTaylor2014, pp. 315--316, 338--339].
 
 In the singular imperative *sēoh* ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives
@@ -8801,10 +8834,11 @@ The inherited finite comparison for West Saxon *ġeċīġð* ‘calls down’
 is research evidence, not a scored lexical derivation: the recorded form
 has extended the fuller stem through the paradigm. The sound-change account
 discusses the inherited hiatus separately from that extension.
-Likewise, the labial-less plural participle of ‘prepare’ witnesses the
-loss of \emph{*w}, but does not yet supply a secure full inherited entry.
-The phonological account compares it with the protected infinitive
-without counting it as a lexical derivation.
+For ‘prepare’, the independently attested simplex preterite
+*ġierede* ‘adorned’ supplies the selected derivation. It contrasts
+with the protected infinitive in the phonological account. The
+prefixed plural participle is comparative evidence only: its stem
+likewise lost \emph{*w}, but the date of prefixation remains open.
 
 The catalogue proceeds from words; the sound-change account proceeds from rules.
 Together they allow each proposed sound law to be tested against its lexical
@@ -12276,6 +12310,7 @@ The English concept label 'nightmare' indexes the Old English simplex, not an at
 \index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!gierede@\iventry{ġierede}{}}
 \index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!garwide@\iventry{*gárwidē}{}}
 \index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!garwijana@\iventry{*gárwijaną}{}}
+\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!garwithi@\iventry{*gárwiþi}{}}
 
 Derivation: citation reconstruction _\*gárwijaną_; form followed here _\*gárwidē_ > _ġierede_ (regular).
 

@@ -92,3 +92,5 @@ ignore			*wéoruld				Germanic/docs/lexeme_reports/model_entries/2302-world-weor
 ignore			*fūliþu				Germanic/docs/lexeme_reports/model_entries/2335-filth-fȳlþ.model.md:71	Mechanical SC019 raising checkpoint inside the adopted derivation, not a separately quoted reconstructed citation.
 ignore			*wundōdē				Germanic/docs/lexeme_reports/model_entries/2327-wound-wundude.model.md:22	Unaccented prose mention of the selected reconstruction already indexed as *wúndōdē.
 ignore			*lēwidē				Germanic/docs/lexeme_reports/model_entries/2329-betray-lǣwan.model.md:25	Illustrative earlier stage for the separate preterite comparison, not a citation form or selected input.
+ignore			*ġierwidǣ				Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:34	Early West Saxon i-mutated derivational checkpoint, not a Proto-Germanic citation or a separate lexical entry.
+add	pwgmc		*gárwiþi	*gárwiþi	garwithi	override	Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:44	Published West Germanic simplex present used for comparison, not a Proto-Germanic form or the selected past.

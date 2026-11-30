@@ -6,6 +6,9 @@ SC086 `OEContraction`; pre-edit reference `575ed741c456ae6076ba3cfa4fac34bb283fd
 branch `integration/west-saxon-sc086`. Experiment definitions below relate to
 that exact corpus, not the earlier 394- and 396-row hay panels.
 
+For the later extension to broken long *īo*, see
+[the long-*īo* adjudication](sc086-long-io-adjudication.md).
+
 ## Question
 
 Does an acute on a broken nucleus block contraction in the current rule

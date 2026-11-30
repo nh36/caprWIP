@@ -33,6 +33,13 @@ inherited \emph{*eu} in *þēof* ‘thief’. Their later spelling does
 not make those histories identical [@HoggGrammar1992, pp. 185--187,
 §§5.155--156; @RingeTaylor2014, pp. 173--175, 338--339].
 
+In ‘thrive’ and ‘uncover’, [SC086 OEContraction](#rule-OEContraction)
+had already removed the weak vowel left in hiatus after dorsal loss.
+Earlier West Saxon *onwrīon* ‘uncover’ and later *onwrēon* ‘uncover’
+therefore compare two contracted forms. The merger lowers the
+long diphthong; it does not remove a syllable
+[@RingeTaylor2014, pp. 315--316, 338--339].
+
 In the singular imperative *sēoh* ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus

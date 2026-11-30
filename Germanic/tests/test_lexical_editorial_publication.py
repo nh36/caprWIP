@@ -170,12 +170,14 @@ def assert_weak_preterite_index_delta(rows):
     prepare = "prepare — OE ġierede"
     wound = "wound — OE wundude"
     fields = ("language", "form", "form_role", "source_scope", "source_ref")
-    assert len(rows) == 7
+    assert len(rows) == 8
     assert {tuple(row[field] for field in fields) for row in rows} == {
         ("oe", "ġierede", "target_form", "lexical_heading", prepare),
         ("pgmc", "*gárwidē", "selected_input", "trace_proto_input", prepare),
         ("pgmc", "*gárwidē", "source_protoform", "lexical_protoform", prepare),
         ("pgmc", "*gárwijaną", "source_protoform", "lexical_proto", prepare),
+        ("pwgmc", "*gárwiþi", "comparison_form", "override",
+         "Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md"),
         ("pgmc", "*wúndôną", "source_protoform", "lexical_proto", wound),
         ("pwgmc", "*wúndōdē", "selected_input", "trace_proto_input", wound),
         ("pwgmc", "*wúndōdē", "source_protoform", "lexical_protoform", wound),

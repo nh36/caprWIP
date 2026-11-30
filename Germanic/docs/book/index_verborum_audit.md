@@ -1,9 +1,9 @@
 # Index verborum audit
 
-- Internal production occurrences: 2640
-- Internal production unique forms: 1299
-- Printed main-index occurrences: 2549
-- Printed main-index unique forms: 1289
+- Internal production occurrences: 2641
+- Internal production unique forms: 1300
+- Printed main-index occurrences: 2550
+- Printed main-index unique forms: 1290
 - Print-excluded occurrences: 91
 - Print-excluded unique forms: 68
 - Print exclusions (regular_output_default_exclusion): 91
@@ -15,18 +15,18 @@
 - Internal-only rows (deferred_by_print_decision): 0
 - Internal-only rows (excluded_by_print_decision): 0
 - Pre-OE review rows: 32
-- Reader-facing example candidate rows: 1743
-- Reader-facing rows include_in_example_index=yes: 603
-- Reader-facing rows include_in_example_index=no: 1140
-- Audit-only candidates needing review: 2
-- True remaining unresolved: 2
+- Reader-facing example candidate rows: 1750
+- Reader-facing rows include_in_example_index=yes: 606
+- Reader-facing rows include_in_example_index=no: 1144
+- Audit-only candidates needing review: 0
+- True remaining unresolved: 0
 - Table-scanned unresolved candidates: 0
 - Already indexed in same entry: 444
 - Broad-prose notation / compound expressions: 558
 - Broad-prose evidence suggestions: 317
 - Curated broad-prose deferred: 24
 - Curated broad-prose ignored: 7
-- Reader-facing examples quarantined (separate example index policy): 1686
+- Reader-facing examples quarantined (separate example index policy): 1693
 - Ordinary prose/gloss ignored: 29
 - Orthographic/normalization variants: 10
 - Table semantic auto-promoted: 18
@@ -35,10 +35,10 @@
 - Table semantic ignored: 3
 - Table semantic notation / compound expressions: 15
 - Already indexed nearby: 0
-- Ignored fragments or sequences: 517
+- Ignored fragments or sequences: 518
 - Possible extraction garbage: 16
 - Excluded intermediate trace forms: 1429
-- New unresolved candidates relative to baseline: 2
+- New unresolved candidates relative to baseline: 0
 - Baseline candidates now resolved or ignored: 0
 
 ## Internal production forms by language
@@ -48,7 +48,7 @@
 | Old English | 1392 | 571 |
 | Proto-Germanic | 1061 | 593 |
 | Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 19 | 9 |
+| Proto-West Germanic | 20 | 10 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 30 | 21 |
@@ -88,10 +88,10 @@
 ### Proto-West Germanic
 
 - `*bakan` (explicit_tag; Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:21)
+- `*gárwiþi` (override; Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:44)
 - `*júgunθ` (explicit_tag; Germanic/docs/lexeme_reports/model_entries/2308-youth-ġeoguþ.model.md:24)
 - `*júgunθ` (explicit_tag; Germanic/docs/lexeme_reports/model_entries/2308-youth-ġeoguþ.model.md:48)
 - `*júgunθ` (explicit_tag; Germanic/docs/lexeme_reports/model_entries/2308-youth-ġeoguþ.model.md:67)
-- `*júgunθ` (lexical_protoform; youth — OE ġeoguþ)
 
 ### Northern West Germanic
 
@@ -183,7 +183,7 @@
 | target_form | 432 |
 | source_protoform | 417 |
 | selected_input | 568 |
-| comparison_form | 904 |
+| comparison_form | 905 |
 | regular_output | 91 |
 | evidence_form | 228 |
 
@@ -194,7 +194,7 @@
 | Old English | 1301 | 561 |
 | Proto-Germanic | 1061 | 593 |
 | Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 19 | 9 |
+| Proto-West Germanic | 20 | 10 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 30 | 21 |
@@ -215,7 +215,7 @@
 | target_form | 432 |
 | source_protoform | 417 |
 | selected_input | 568 |
-| comparison_form | 904 |
+| comparison_form | 905 |
 | evidence_form | 228 |
 
 ## Internal-only rows by reason
@@ -1685,7 +1685,7 @@
 | `a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6526 | #### Selected applications and contrasting forms | After stressed-diphthong monophthongization, medial \emph{a} |
 | `a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7470 | # **wundade). | not directly as \emph{a} [@StauslandJohnsen2015, pp. 28--31]. |
 | `a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7512 | ### \CAPRRuleHeading{SC100. Final lowering of shortened unstressed \emph{*o}}{OEFinalUnstressedOLowering} {#rule-OEFinalUnstressedOLowering} | In a final syllable the same shortened vowel gives \emph{a}. Thus the existing |
-| `a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8691 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
+| `a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8724 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
 | `à` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4850 | #### Stressed component | precomposed \emph{ǽ} carries fronted secondary \emph{à}; it is short and |
 | `á` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5334 | ### \CAPRRuleHeading{SC048. Unstressed nasalization before final n}{OESecondaryNasalization} {#rule-OESecondaryNasalization} | and accented \emph{á} are not targets; decoded unmarked vowels still |
 | `ã` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:211 | ### SC103. Proto-Germanic nasal loss before \emph{*x} (`PGmcNasalLossBeforeX`) {#rule-PGmcNasalLossBeforeX} | executable definitions, `ã` is the single-symbol encoding of long nasalized |
@@ -1700,7 +1700,7 @@
 | `ā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:481 | ### Historical discussion | Proto-Germanic \emph{*ē₁} (the long mid vowel of PIE origin, as against the later \emph{*ē₂}) split East Germanic from the rest of the family. Gothic keeps a mi |
 | `ā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:485 | ### Historical discussion | The reconstruction of the intermediate value is disputed. The objection is an old one: Bennett observed that the received account obliges Gothic to move \emph{ē |
 | `ā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5333 | ### \CAPRRuleHeading{SC048. Unstressed nasalization before final n}{OESecondaryNasalization} {#rule-OESecondaryNasalization} | the secondary-stress companion is separately represented. Long \emph{ā} |
-| `ā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8691 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
+| `ā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8724 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
 | `a+a` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4399 | #### The inherited compound 'age of men' | derived by treating a literal \emph{a+a} sequence as an ordinary |
 | `a > æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1602 | ### Anglo-Frisian brightening (SC043, treated in Chapter 4) | gives the classical statement: "By a very early change Prim. Gmc. `a > æ` in |
 | `ā + æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7611 | ### SC073. Merger of unstressed \emph{*æ} with \emph{*e} (`OEUnstressedAEMerger`) {#rule-OEUnstressedAEMerger} | loss, both instead leave \emph{ā + æ}: the merger's consonantal context is |
@@ -1716,15 +1716,15 @@
 | `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7418 | ### \CAPRRuleHeading{SC070. Early fronting of unstressed \emph{*a}}{OEUnstressedFrontingEarly} {#rule-OEUnstressedFrontingEarly} | The rule fronts unstressed \emph{*a} to \emph{*æ} after the earlier shortening |
 | `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7535 | ### Historical discussion | merger of unstressed \emph{*æ} with \emph{*e} |
 | `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7588 | ### SC073. Merger of unstressed \emph{*æ} with \emph{*e} (`OEUnstressedAEMerger`) {#rule-OEUnstressedAEMerger} | The rule merges unstressed \emph{*æ} with \emph{*e} after shortening has |
-| `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
-| `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8375 | ### Historical discussion | an enumeration excluding \emph{*æ}. A further extension to nasal |
+| `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8395 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
+| `*æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8401 | ### Historical discussion | an enumeration excluding \emph{*æ}. A further extension to nasal |
 | `*ǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3107 | ### Historical discussion | rounded outcome of \emph{*ǣ} before nasals among the Anglo-Frisian changes and |
 | `*ǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3258 | ### Historical discussion | Whether this fronting restored a front vowel that had earlier been backed, or whether — as Fulk argues — the North Sea dialects simply retained an old front \em |
 | `*ǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4707 | ### Historical discussion | The quantity analysis is not uniform across handbooks. Hogg discusses nasal-associated low-vowel outcomes and the survival and shortening of long vowels, but in |
 | `*ǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4738 | ### \CAPRRuleHeading{SC042. Unrounding of the surviving bimoric \emph{*ō}}{PWGmcSurvivingBimoricOUnrounding} {#rule-PWGmcSurvivingBimoricOUnrounding} | then \emph{*ǣ} under [SC108 EAFBrighteningLongFinal](#rule-EAFBrighteningLongFinal). |
 | `*ǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:485 | ### Historical discussion | The reconstruction of the intermediate value is disputed. The objection is an old one: Bennett observed that the received account obliges Gothic to move \emph{ē |
 | `ae` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7623 | ### SC073. Merger of unstressed \emph{*æ} with \emph{*e} (`OEUnstressedAEMerger`) {#rule-OEUnstressedAEMerger} | If written \emph{ae} preserves distinct unstressed \emph{æ}, this form |
-| `ae` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8306 | #### Retained hiatus and the ordering evidence | This models the sequence, not a proof that written \emph{ae} equals |
+| `ae` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8332 | #### Retained hiatus and the ordering evidence | This models the sequence, not a proof that written \emph{ae} equals |
 | `æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4001 | ### Historical discussion of the brightening of \emph{*au} | shows that the change of \emph{a} to \emph{æ} would affect the first element of |
 | `æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4003 | ### Historical discussion of the brightening of \emph{*au} | West Germanic \emph{a} > Old English \emph{æ} and West Germanic \emph{*au} > |
 | `æ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4489 | #### Placement and its limits | breaking. A post-fronting account, compressing weak \emph{æ} |
@@ -1764,7 +1764,7 @@
 | `*aeu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4265 | # Split symbols from palatal glide (stress preserved where present): | Earlier displacement tests that left \emph{*aeu} unrealized produced |
 | `*æu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4004 | ### Historical discussion of the brightening of \emph{*au} | Old English \emph{*æu} in one and the same step. Fulk puts it in a single |
 | `*æu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4051 | ### SC030. Brightening of \emph{*au} to \emph{*æu} (`OEAuBrightening`) {#rule-OEAuBrightening} | The fronted \emph{*æu} has no independent life. It is taken up at once by the |
-| `*-ag-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8463 | ### Historical discussion | The late history of unstressed \emph{*-ag-} differs from prehistoric |
+| `*-ag-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8489 | ### Historical discussion | The late history of unstressed \emph{*-ag-} differs from prehistoric |
 | `*-ai` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4082 | ### Historical discussion | the \emph{*-ai} analysis for the West Germanic dative line but |
 | `*ai` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1170 | ## Long vowels, diphthongs and the ancestral inventory | English stressed \emph{*ai} completes its development to a new back |
 | `*ai` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1545 | ### Completed English ai contraction (SC004, treated in Chapter 4) | The English outcome of stressed/root \emph{*ai} is \emph{*ā}. Versloot |
@@ -1861,7 +1861,7 @@
 | `beornan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3434 | ## Chapter structure | varies by dialect in the \emph{beornan}/\emph{birnan} 'to burn' family |
 | `*beranþi` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3031 | # long low tier exists): | Brunner note the same course in *beraþ* ‘they carry’ from [beranþi]{.recon} ‘they carry’ |
 | `*berōþ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3032 | # long low tier exists): | through [berōþ]{.recon} ‘they carry’ [@SieversBrunner1965, p. 176, §186.1 Anm. 3; |
-| `*berstan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8412 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred} rather than expected OE *berstan* ‘b |
+| `*berstan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8438 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred} rather than expected OE *berstan* ‘b |
 | `*bi-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7875 | ### SC076. Pretonic i-lowering (`OEPrefixIReduction`) {#rule-OEPrefixIReduction} | consonant. Thus the same conditioning treats inherited weak \emph{*bi-} |
 | `*bīeġan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6324 | # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy. | zone. PGmc [báugijaną]{.recon} 'bow' yields [*bēaġan*]{.pred} rather than expected OE *bīeġan*, |
 | `*bíndaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7920 | ### \CAPRRuleHeading{SC078. Reduction of remaining weak-tail vowels}{OEWeakTailReduction} {#rule-OEWeakTailReduction} | [bíndaną]{.recon} ‘bind’ yields [*binden*]{.pred} rather than expected *bindan* ‘bind’, alongside |
@@ -1884,7 +1884,7 @@
 | `bow` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6324 | # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy. | zone. PGmc [báugijaną]{.recon} 'bow' yields [*bēaġan*]{.pred} rather than expected OE *bīeġan*, |
 | `*bráudą` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4038 | ### SC030. Brightening of \emph{*au} to \emph{*æu} (`OEAuBrightening`) {#rule-OEAuBrightening} | [stráumaz]{.recon} ‘stream’ gives *strēam* ‘stream’, PGmc [bráudą]{.recon} ‘bread’ |
 | `Breaking` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1608 | ### Anglo-Frisian brightening (SC043, treated in Chapter 4) | The change is notable for what follows it: OE Breaking presupposes the fronted |
-| `*bréstaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8412 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred} rather than expected OE *berstan* ‘b |
+| `*bréstaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8438 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred} rather than expected OE *berstan* ‘b |
 | `bringþ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3429 | ## Chapter structure | the \emph{bringþ}-type dissimilation as 477a [@Barrack1975, p. 123], |
 | `*budman-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7320 | ### \CAPRRuleHeading{SC068. Preconsonantal degemination before sonorants}{OEPreconsonantalDegemination} {#rule-OEPreconsonantalDegemination} | [budman-]{.recon}, deriving OE *botm* directly from the geminated variant |
 | `*burgz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:408 | ### Historical discussion | The dictionary traditions encode this situation in different notations, and the differences are conventions of citation rather than competing claims of fact. Or |
@@ -1904,7 +1904,7 @@
 | `-CjV-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5444 | ### SC050. Sievers-law syncope (`SieversLawSyncope`) {#rule-SieversLawSyncope} | The Sievers-law reduction \emph{*-CijV-*} > \emph{*-CjV-*}, including loss of \emph{*i} before \emph{*j}, must precede palatalization. If [SC050 SieversLawSynco |
 | `cneow-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4073 | ### Historical discussion | Ringe and Taylor likewise distinguish short \emph{cneow-} before |
 | `consonant` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3367 | ## Chapter structure | Old English consonant phonemes. Hogg discusses these as OE consonant changes |
-| `*cræsse` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8386 | ### Historical discussion | Ringe and Taylor give *cærse* from reconstructed \emph{*cræsse} |
+| `*cræsse` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8412 | ### Historical discussion | Ringe and Taylor give *cærse* from reconstructed \emph{*cræsse} |
 | `Ctx(...)` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:325 | ## Major changes | The quoted definitions use `Ctx(...)` to carry selected sentence context |
 | `cud` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1680 | ### SC020. West Germanic final \emph{*z}-deletion (`EAFFinalZDeletion`) {#rule-EAFFinalZDeletion} | Before [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising), PGmc [rástōz]{.recon} 'rest' yields [*rast*]{.pred} rather than expected OE *ræste* 'rest |
 | `*cun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7769 | #### Medial prominence and the initial foot | and the subsequent nonfinal \emph{*cun} is independently heavy: |
@@ -1988,8 +1988,8 @@
 | `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8151 | ### Historical discussion | CAPR assigns [ç]. Shortening and merger then supply \emph{e} |
 | `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8187 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | OE *tā* 'toe'. Unperturbed, merger first supplies \emph{e}; loss leaves |
 | `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8195 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | spelling distinguishes \emph{æ} from \emph{e} remains open; a successful |
-| `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8307 | #### Retained hiatus and the ordering evidence | unstressed \emph{e}; see |
-| `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8444 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | as \emph{o} in the back-vowel environment and \emph{e} otherwise. |
+| `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8333 | #### Retained hiatus and the ordering evidence | unstressed \emph{e}; see |
+| `e` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8470 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | as \emph{o} in the back-vowel environment and \emph{e} otherwise. |
 | `ē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3254 | ### Historical discussion | Long after the Northwest Germanic lowering of \emph{*ē₁} to \emph{*ā}, the dialects of the North Sea coast fronted the surviving oral \emph{*ā} to a low front v |
 | `ē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3256 | ### Historical discussion | The fronting affected stressed, non-nasalized \emph{*ā}; nasalized \emph{*ą̄} was instead rounded, as treated in the rounding chapter. Ringe and Taylor further  |
 | `ē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:485 | ### Historical discussion | The reconstruction of the intermediate value is disputed. The objection is an old one: Bennett observed that the received account obliges Gothic to move \emph{ē |
@@ -2021,7 +2021,7 @@
 | `-ena` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1392 | ### The genitive plural is a separate test | development to \emph{-ena} [@RingeTaylor2014, pp. 153--154]. |
 | `-ena` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1393 | ### The genitive plural is a separate test | Campbell places \emph{-ena} beside older \emph{-ana} in a wider |
 | `*éo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7762 | #### Medial prominence and the initial foot | The relevant short diphthong \emph{*éo} counts as one short nucleus, |
-| `*ēo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8534 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | quantity: \emph{*īo} fell together with \emph{*ēo}, and short |
+| `*ēo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8560 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | quantity: \emph{*īo} fell together with \emph{*ēo}, and short |
 | `eo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5032 | #### Short i and stress {#rule-OEBreakingI} | later \emph{eo}; it is not born long. The three selected learn forms |
 | `eo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5167 | #### The early Anglian alternative | On that alternative either Anglian ordering can yield \emph{eo}; |
 | `ēo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4166 | ### SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | ordinary long \emph{ēo} supplied by |
@@ -2034,7 +2034,7 @@
 | `er` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2812 | ### Historical discussion | Long after the Proto-West Germanic loss of final \emph{*z} in unstressed syllables ([SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion)), the northern West Germa |
 | `*eu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4199 | ### Historical discussion | the \emph{*eu} history. Earlier inherited or assimilation-created |
 | `*eu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4207 | ### Historical discussion | another spelling for the initial \emph{*eu} development. Subsequent |
-| `*eu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8550 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | inherited \emph{*eu} in *þēof* ‘thief’. Their later spelling does |
+| `*eu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8576 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | inherited \emph{*eu} in *þēof* ‘thief’. Their later spelling does |
 | `eu+w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:615 | ### Historical discussion | the geminate that becomes \emph{eu+w} or \emph{iu+w}. Inherited geminates |
 | `*f` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3011 | # long low tier exists): | The environment is nasal plus [f]{.recon}, [þ]{.recon} or [s]{.recon}. The |
 | `*f` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3017 | # long low tier exists): | fricatives [f]{.recon}, [þ]{.recon} and [s]{.recon}, and no example in Ringe and |
@@ -2094,10 +2094,10 @@
 | `*fláuxz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:424 | ### SC096. Root-noun nominative \emph{*-z} loss (`RootNounNomZLoss`) {#rule-RootNounNomZLoss} | The rule deletes word-final \emph{*z} after a consonant in a monosyllable. Three claims of different kinds meet here and must be kept apart. The historical clai |
 | `*flēon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7923 | ### \CAPRRuleHeading{SC078. Reduction of remaining weak-tail vowels}{OEWeakTailReduction} {#rule-OEWeakTailReduction} | [*flēoan*]{.pred} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’ |
 | `*flēon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8198 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēo |
-| `*flēon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
+| `*flēon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
 | `*fléuxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7922 | ### \CAPRRuleHeading{SC078. Reduction of remaining weak-tail vowels}{OEWeakTailReduction} {#rule-OEWeakTailReduction} | after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields |
 | `*fléuxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8198 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēo |
-| `*fléuxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
+| `*fléuxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
 | `fn` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2884 | ### Historical discussion | as \emph{fn}). Old Norse preserves the older paradigmatic distribution, with the |
 | `fold` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2136 | ### SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing} | The `field`, `fold`, `gold`, and `wold` families preserve \emph{*lþ} to \emph{*ld}, but none dates the change against a neighboring rule. Every output remains u |
 | `form` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2802 | ### \CAPRRuleHeading{SC098. Early apocope in unstressed words}{PWGmcUnstressedWordFinalIApocope} {#rule-PWGmcUnstressedWordFinalIApocope} | spelling is a computational prediction, not an attested strong OE form. |
@@ -2122,7 +2122,7 @@
 | `*fríjōndz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1674 | ### SC020. West Germanic final \emph{*z}-deletion (`EAFFinalZDeletion`) {#rule-EAFFinalZDeletion} | The rule deletes word-final \emph{*z} in unstressed syllables, stated through two environments. The first clause covers polysyllables, where the final syllable  |
 | `*fríjōndz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:426 | ### SC096. Root-noun nominative \emph{*-z} loss (`RootNounNomZLoss`) {#rule-RootNounNomZLoss} | The rule applies at the head of the English line, before [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction). That ordering is fixed by the identity of the pro |
 | `*fríjōndz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:694 | # Stressed variant (stress preserved): | Only the \emph{*frijōnd-} etymon tests this contraction. If the rare \emph{*ijō} sequence survives until after [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeve |
-| `*frīond` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8548 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and |
+| `*frīond` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8574 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and |
 | `*friund` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:678 | ### Historical discussion | Ringe and Taylor describe a change of \emph{*ijo} to \emph{*iu} in the ancestor of \emph{friend}, with the pathway PGmc \emph{*frijōnd-} (Gothic \emph{frijonds} |
 | `friund` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:678 | ### Historical discussion | Ringe and Taylor describe a change of \emph{*ijo} to \emph{*iu} in the ancestor of \emph{friend}, with the pathway PGmc \emph{*frijōnd-} (Gothic \emph{frijonds} |
 | `frīund` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:678 | ### Historical discussion | Ringe and Taylor describe a change of \emph{*ijo} to \emph{*iu} in the ancestor of \emph{friend}, with the pathway PGmc \emph{*frijōnd-} (Gothic \emph{frijonds} |
@@ -2150,7 +2150,7 @@
 | `fyrhte` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4639 | ### Historical discussion | and oblique OE \emph{fyrhte} supplies the relevant evidence |
 | `fyrhtu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4638 | ### Historical discussion | feminine \emph{in}-stem represented by Gothic \emph{faurhtei}, OE \emph{fyrhtu}, |
 | `g` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3256 | ### Historical discussion | The fronting affected stressed, non-nasalized \emph{*ā}; nasalized \emph{*ą̄} was instead rounded, as treated in the rounding chapter. Ringe and Taylor further  |
-| `ġ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8680 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | The rule rewrites a back vowel after word-initial \emph{ġ} as the digraph |
+| `ġ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8713 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | The rule rewrites a back vowel after word-initial \emph{ġ} as the digraph |
 | `*ga-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5732 | ### Inheritance and accentuation | Ringe and Taylor reconstruct \emph{*ga-} for Proto-Germanic and |
 | `*ga-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5748 | ### Inheritance and accentuation | Quinlin instead analyses inherited \emph{*ga-} as a clitic without |
 | `*ga-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5757 | ### Inheritance and accentuation | accented inherited \emph{*ga-}. The traditional prefixed analysis |
@@ -2178,8 +2178,8 @@
 | `geit` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:412 | ### Historical discussion | The branch evidence dates and localizes that generalization. Gothic keeps its sibilant throughout the class (\emph{baúrgs}, \emph{nahts}, \emph{reiks}) [@Fulk20 |
 | `*ġelīefan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7958 | ### SC079. Loss of \emph{*j} after heavy syllables (`OEJLossAfterHeavy`) {#rule-OEJLossAfterHeavy} | If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred} rather than expected OE *ġelīefa |
 | `*ġeofan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6369 | ### SC059. Back mutation before labials and liquids (`OEBackMutation`) {#rule-OEBackMutation} | The older displacement tests produce predicted \emph{*ġeofan}, |
-| `geong` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8607 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
-| `Geoworpa` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8609 | ## Sources | variation, with \emph{Geoworpa} and \emph{Iugurtha} among the cited forms, |
+| `geong` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8640 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
+| `Geoworpa` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8642 | ## Sources | variation, with \emph{Geoworpa} and \emph{Iugurtha} among the cited forms, |
 | `*ǵʰān` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:410 | ### Historical discussion | The three focal words are only superficially parallel. The root-final \emph{s} of 'louse' is itself an extension of \emph{*luw-} on the model of 'mouse' [@Bamme |
 | `*ǵʰanss` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:410 | ### Historical discussion | The three focal words are only superficially parallel. The root-final \emph{s} of 'louse' is itself an extension of \emph{*luw-} on the model of 'mouse' [@Bamme |
 | `*gi-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7876 | ### SC076. Pretonic i-lowering (`OEPrefixIReduction`) {#rule-OEPrefixIReduction} | and the raised vowel in \emph{*gi-}; stressed roots remain outside its |
@@ -2189,9 +2189,9 @@
 | `*giftiz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3707 | ## Three different mutation and diphthongization arguments | For gift, Ringe reconstructs PGmc \emph{*giftiz} 'gift', with the Old |
 | `*giftiz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3834 | ## I-umlaut and West Saxon palatal diphthongization | PGmc [giftiz]{.recon .iv lang=pgmc sort=giftiz} 'gift', with OE plural *ġifta* |
 | `*gíftiz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4731 | ### \CAPRRuleHeading{SC042. Unrounding of the surviving bimoric \emph{*ō}}{PWGmcSurvivingBimoricOUnrounding} {#rule-PWGmcSurvivingBimoricOUnrounding} | The selected gift input remains \emph{*gíftiz}: the literature's |
-| `giong` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8607 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
-| `gl` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8445 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | The final \emph{gl} operation directly inserts \emph{o} before |
-| `gl` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8452 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | final-\emph{gl} clause is a computational approximation, not a claim |
+| `giong` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8640 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
+| `gl` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8471 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | The final \emph{gl} operation directly inserts \emph{o} before |
+| `gl` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8478 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | final-\emph{gl} clause is a computational approximation, not a claim |
 | `gold` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2136 | ### SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing} | The `field`, `fold`, `gold`, and `wold` families preserve \emph{*lþ} to \emph{*ld}, but none dates the change against a neighboring rule. Every output remains u |
 | `good` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:475 | ### SC005. Unstressed \emph{*a}-raising before final \emph{*m} (`PNWGmcAToUBeforeM`) {#rule-PNWGmcAToUBeforeM} | Here the witness word and the comparative evidence serve different purposes. If raising is delayed until after [SC017 PNWGmcULowering](#rule-PNWGmcULowering), P |
 | `*guman-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1365 | ### The genitive plural is a separate test | has \emph{*guman-}; both take a nasal trimoric genitive-plural final |
@@ -2238,8 +2238,8 @@
 | `*hiwją` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4114 | ### SC033. J-created palatalized-glide reanalysis (`OEEwLongDiphthong`) {#rule-OEEwLongDiphthong} | Ringe and Taylor's explicit \emph{*hiwją}. Their palatalized geminate |
 | `*hiz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2372 | #### Hill's consonantal environments | PGmc \emph{*iz} 'he', \emph{*hiz} 'this here', and |
 | `*hiz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2838 | ### \CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss} {#rule-MonosyllabicFinalZLoss} | The rule first lengthens a short nucleus standing immediately before word-final \emph{*z} in a monosyllable, then deletes the \emph{*z} after any vowel in a mon |
-| `ht` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8343 | ### Historical discussion | vowel before \emph{ht}, as in late West Saxon \emph{worhte} beside |
-| `ht` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8377 | ### Historical discussion | *drenċ* 'drink' and *strenġ* 'string'; a regressive pre-\emph{ht} |
+| `ht` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369 | ### Historical discussion | vowel before \emph{ht}, as in late West Saxon \emph{worhte} beside |
+| `ht` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8403 | ### Historical discussion | *drenċ* 'drink' and *strenġ* 'string'; a regressive pre-\emph{ht} |
 | `*hwā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2818 | ### Historical discussion | The corpus now witnesses this change directly. The interrogative pronoun 'who' is selected in its nominative singular masculine cell, PGmc \emph{*hwaz} (Gothic  |
 | `*hwā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2838 | ### \CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss} {#rule-MonosyllabicFinalZLoss} | The rule first lengthens a short nucleus standing immediately before word-final \emph{*z} in a monosyllable, then deletes the \emph{*z} after any vowel in a mon |
 | `*hwǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2818 | ### Historical discussion | The corpus now witnesses this change directly. The interrogative pronoun 'who' is selected in its nominative singular masculine cell, PGmc \emph{*hwaz} (Gothic  |
@@ -2338,7 +2338,7 @@
 | `ie` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6186 | ### SC055. Diphthongal outcomes under i-umlaut (`OEIUmlautDiphthong`) {#rule-OEIUmlautDiphthong} | Neither remainder restores \emph{ie}. These live comparisons support |
 | `īe` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3517 | ## Early glide history and the English outcome | gives the West Saxon long \emph{īe} reflex. Ringe and Taylor |
 | `īew` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4169 | ### SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | West Saxon long \emph{īew}; the retained semivowel still conditions |
-| `-ig-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8465 | ### Historical discussion | raising to \emph{-ig-}, explicitly placing its final stage long after |
+| `-ig-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8491 | ### Historical discussion | raising to \emph{-ig-}, explicitly placing its final stage long after |
 | `iġ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8057 | ### SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction} | following heavy syllable. Early spellings with \emph{i} or \emph{iġ} |
 | `*-ij` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1741 | ## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered} | The oral-ending control *ende* ‘end’ has a heavy stem; the vocalization of \emph{*-ij} yields long \emph{*ī} before subsequent shortening and lowering. Its beha |
 | `*ij` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:499 | ### SC024. Lowering of stressed long \emph{ē} (`PNWGmcLongELowering`) {#rule-PNWGmcLongELowering} | The rule stands near the head of the cascade, before the genuinely West Germanic innovations such as early \emph{i}-apocope, \emph{*ij}-contraction, and \emph{j |
@@ -2349,7 +2349,9 @@
 | `*-īn` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4680 | ### SC064. Loss of stem-final \emph{*n} after long \emph{*ī} (`NWGmcInStemNLoss`) {#rule-NWGmcInStemNLoss} | An exposed early final \emph{*-īn} would regularly lose its consonant; |
 | `in` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4638 | ### Historical discussion | feminine \emph{in}-stem represented by Gothic \emph{faurhtei}, OE \emph{fyrhtu}, |
 | `*-ini` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1278 | ## Weak paradigms after early apocope {#weak-n-paradigms-after-apocope} | genitive–dative \emph{*-ini} by \emph{*-ani}, changing the basis for |
-| `*īo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8534 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | quantity: \emph{*īo} fell together with \emph{*ēo}, and short |
+| `*īo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8287 | #### The broken long high diphthong | and short *æ* each contracted with the preceding long \emph{*īo}. |
+| `*īo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8291 | #### The broken long high diphthong | quantity. In West Saxon the resulting \emph{*īo} later merged with |
+| `*īo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8560 | ### SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | quantity: \emph{*īo} fell together with \emph{*ēo}, and short |
 | `īo` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4165 | ### SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | The palatalized-glide product realizes long \emph{īo}, not the |
 | `iow` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2749 | ### Historical discussion | The diagnostic witness is the second-person plural pronoun. Ringe and Taylor print the Proto-West Germanic form as a doublet: PGmc \emph{*izwiz} (Gothic \emph{i |
 | `īow` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4168 | ### SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | Ringe and Taylor explicitly supply pre-OE long \emph{īow} and early |
@@ -2359,9 +2361,9 @@
 | `iu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4172 | ### SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | change. Ordinary inherited \emph{iu} without this palatal |
 | `iu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:582 | ### Historical discussion | Ringe and Taylor treat the assimilation of \emph{*dw} and \emph{*zw} to \emph{*ww} as a shared Proto-West-Germanic innovation supported by one example of each i |
 | `iu` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:678 | ### Historical discussion | Ringe and Taylor describe a change of \emph{*ijo} to \emph{*iu} in the ancestor of \emph{friend}, with the pathway PGmc \emph{*frijōnd-} (Gothic \emph{frijonds} |
-| `Iugurtha` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8609 | ## Sources | variation, with \emph{Geoworpa} and \emph{Iugurtha} among the cited forms, |
+| `Iugurtha` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8642 | ## Sources | variation, with \emph{Geoworpa} and \emph{Iugurtha} among the cited forms, |
 | `iuj` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3952 | ### Historical discussion of the resolution of \emph{*awj} | while \emph{iuj} becomes \emph{iuuj} and then \emph{iuj}. Thereafter they part |
-| `iung` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8607 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
+| `iung` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8640 | ## Sources | points: the \emph{iung}/\emph{giong}/\emph{geong} 'young' spellings under |
 | `iuuj` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3952 | ### Historical discussion of the resolution of \emph{*awj} | while \emph{iuj} becomes \emph{iuuj} and then \emph{iuj}. Thereafter they part |
 | `iuuj` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3954 | ### Historical discussion of the resolution of \emph{*awj} | of \emph{iuuj} is lost [@Campbell1959, p. 46, §120.2]. Old English *hīeġ* ‘hay’ |
 | `*iuw` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2749 | ### Historical discussion | The diagnostic witness is the second-person plural pronoun. Ringe and Taylor print the Proto-West Germanic form as a doublet: PGmc \emph{*izwiz} (Gothic \emph{i |
@@ -2432,17 +2434,17 @@
 | `*-jaz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1735 | ## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered} | West Germanic gemination doubled a single consonant other than \emph{*r} between a short vowel and nonsyllabic \emph{*j}. In light ja-stems its application ther |
 | `*jḗrą` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270 | ### \CAPRRuleHeading{SC101. Fronting of long \emph{ā} outside nasal and \emph{w} environments}{EAFLongAFronting} {#rule-EAFLongAFronting} | The rule consumes the \emph{*ā} created by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering); displaced before the lowering, it has nothing to front, and [ |
 | `jj` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:628 | ### Historical discussion | parallel inherited \emph{jj} development is independently governed and |
-| `*joh` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8648 | ### Historical discussion | regular lowering example beside OIcel *ok* and OHG *joh* |
+| `*joh` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8681 | ### Historical discussion | regular lowering example beside OIcel *ok* and OHG *joh* |
 | `joh` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:706 | ### Historical discussion | geoc, OHG joh beside juh and OS juk" — and notes the paradigmatic |
-| `*jok` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8628 | ### Historical discussion | Germanic \emph{*jok} [@Bulbring1902, p. 120, §§298--299]; and Luick groups |
-| `*jok-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8651 | ### Historical discussion | therefore feeds the spelling: first \emph{*juk-} became \emph{*jok-} in |
+| `*jok` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8661 | ### Historical discussion | Germanic \emph{*jok} [@Bulbring1902, p. 120, §§298--299]; and Luick groups |
+| `*jok-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8684 | ### Historical discussion | therefore feeds the spelling: first \emph{*juk-} became \emph{*jok-} in |
 | `*joką` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:820 | ### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering} | [júką]{.recon} 'yoke' passes through \emph{*joką} on its way to the |
-| `ju` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8627 | ### Historical discussion | *iuguð* 'youth' and *iuc* under \emph{ju} but derives *ġioc*, *ġeoc* from West |
+| `ju` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8660 | ### Historical discussion | *iuguð* 'youth' and *iuc* under \emph{ju} but derives *ġioc*, *ġeoc* from West |
 | `*júgunθ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3028 | # long low tier exists): | [gą̄ns]{.recon} ‘goose’, and PGmc [júgunθ]{.recon} ‘youth’ becomes [júgūnθ]{.recon} ‘youth’. In |
 | `*júgūnθ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3028 | # long low tier exists): | [gą̄ns]{.recon} ‘goose’, and PGmc [júgunθ]{.recon} ‘youth’ becomes [júgūnθ]{.recon} ‘youth’. In |
 | `*jugunþi` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2943 | ### Historical discussion | [gans]{.recon} ‘goose’ and [jugunþi]{.recon} ‘youth’ |
 | `*júgūθ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3053 | ### \CAPRRuleHeading{SC027. North Sea Germanic nasal-spirant law, second step}{EAFNasalSpirantLoss} {#rule-EAFNasalSpirantLoss} | [gą̄s]{.recon} ‘goose’ and [júgūθ]{.recon} ‘youth’. The rule completes the statement of the single |
-| `*juk-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8651 | ### Historical discussion | therefore feeds the spelling: first \emph{*juk-} became \emph{*jok-} in |
+| `*juk-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8684 | ### Historical discussion | therefore feeds the spelling: first \emph{*juk-} became \emph{*jok-} in |
 | `*juką` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:505 | ### Historical discussion | The change isolated here is far older than its position in the cascade suggests: it is the general (pre-)Proto-Germanic loss of word-final \emph{*n}, with nasal |
 | `*júką` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:820 | ### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering} | [júką]{.recon} 'yoke' passes through \emph{*joką} on its way to the |
 | `kaba` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1656 | ### Historical discussion | Word-final \emph{*z} in unstressed syllables was lost in Proto-West Germanic. Ringe and Taylor state the change for the whole branch and illustrate it with the  |
@@ -2474,7 +2476,7 @@
 | `l` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7175 | ### SC066. Later light-syllable pre-\emph{*l} syncope (`OELAdjacentSyncope`) {#rule-OELAdjacentSyncope} | a group of consonant plus \emph{l} or \emph{r} would result [@Campbell1959, |
 | `l` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7238 | ### SC066. Later light-syllable pre-\emph{*l} syncope (`OELAdjacentSyncope`) {#rule-OELAdjacentSyncope} | to \emph{l} is in general kept far longer than \emph{*i} [@Luick1914, §336.2; |
 | `l` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7310 | ### \CAPRRuleHeading{SC068. Preconsonantal degemination before sonorants}{OEPreconsonantalDegemination} {#rule-OEPreconsonantalDegemination} | before \emph{l} in *spinle* ‘spindle’. The two clauses are segmental cases of |
-| `l` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8451 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
+| `l` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8477 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
 | `*lǣwijaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3269 | ### \CAPRRuleHeading{SC101. Fronting of long \emph{ā} outside nasal and \emph{w} environments}{EAFLongAFronting} {#rule-EAFLongAFronting} | The first clause fronts \emph{*ā} before any oral consonant other than \emph{*w}; the second admits the fronting before \emph{*w} exactly when a high front voca |
 | `*láimą` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3895 | ### Historical discussion | stressed \emph{*ái}. Loam's selected \emph{*láimą} 'loam' is explicitly a |
 | `lār` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6962 | ### Historical discussion | analogically after the \emph{lār} type [@Campbell1959, p. 236, §589.6], |
@@ -2491,6 +2493,9 @@
 | `lh` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4968 | #### Short e and the lateral distinctions {#rule-OEBreakingE} | *seolh* 'seal' and *eolh* 'elk' support breaking before \emph{lh}. |
 | `lh` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5034 | #### Short i and stress {#rule-OEBreakingI} | Hogg's \emph{*filhiþ} comparison supplies the narrow \emph{lh} |
 | `*líkkōjaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8106 | ### SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction} | [líkkōjaną]{.recon} ‘lick’ |
+| `*līoan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8297 | #### The broken long high diphthong | development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and |
+| `*līohan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8297 | #### The broken long high diphthong | development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and |
+| `*līon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8297 | #### The broken long high diphthong | development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and |
 | `*lizn-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2582 | #### Learn and the limits of paradigm reconstruction | The comparative base is \emph{*lizn-}, but a single |
 | `*lizniþ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2585 | #### Learn and the limits of paradigm reconstruction | considers a lost third-singular \emph{*lizniþ} as a |
 | `*líznōjaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1500 | ### West Germanic rhotacism (SC003) | [líznōjaną]{.recon .iv lang=pgmc sort=liznojana} 'learn' is historically a |
@@ -2525,7 +2530,7 @@
 | `m` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6141 | ### SC055. Raising under i-umlaut (`OEIUmlautRaising`) {#rule-OEIUmlautRaising} | changes again before `m` and `n` in most dialects [@Campbell1959, p. 69, §190], |
 | `m` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7367 | # Adopted northern ending route: Ringe/Taylor 2014:164, scenario 3. | The rule shortens unstressed long \emph{*ō} before \emph{m}, and before |
 | `m` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7797 | #### Temporary computation, not another inherited-accent loss | nuclei and following \emph{m} block lowering, with the same consonant |
-| `m` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8451 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
+| `m` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8477 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
 | `*-mą` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6477 | ### \CAPRRuleHeading{SC061. Reduction of final nasal weak-tail endings}{OEWeakTailNasalLoss} {#rule-OEWeakTailNasalLoss} | Final weak-tail \emph{*-ną} and \emph{*-mą} accordingly yield plain |
 | `*mā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2812 | ### Historical discussion | Long after the Proto-West Germanic loss of final \emph{*z} in unstressed syllables ([SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion)), the northern West Germa |
 | `*mā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2838 | ### \CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss} {#rule-MonosyllabicFinalZLoss} | The rule first lengthens a short nucleus standing immediately before word-final \emph{*z} in a monosyllable, then deletes the \emph{*z} after any vowel in a mon |
@@ -2593,7 +2598,7 @@
 | `n` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2881 | ### Historical discussion | In the inherited \emph{n}-stem paradigm the zero-grade oblique cells brought |
 | `n` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2907 | ### SC022. Dissimilation of adjacent \emph{mn} (`PNWGmcMnDissimilation`) {#rule-PNWGmcMnDissimilation} | The rule fires only where \emph{m} stands directly before \emph{n}. It supplies |
 | `n` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6141 | ### SC055. Raising under i-umlaut (`OEIUmlautRaising`) {#rule-OEIUmlautRaising} | changes again before `m` and `n` in most dialects [@Campbell1959, p. 69, §190], |
-| `n` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8451 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
+| `n` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8477 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | variation before \emph{l}, \emph{n}, or \emph{m}, and the unconditional |
 | `*-ną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6477 | ### \CAPRRuleHeading{SC061. Reduction of final nasal weak-tail endings}{OEWeakTailNasalLoss} {#rule-OEWeakTailNasalLoss} | Final weak-tail \emph{*-ną} and \emph{*-mą} accordingly yield plain |
 | `*nǣdre` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7568 | ### \CAPRRuleHeading{SC072. Shortening of unstressed long vowels}{OEUnstressedLongVowelShortening} {#rule-OEUnstressedLongVowelShortening} | If the rule is moved before [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhten*]{.pred} rather than expected O |
 | `*nǣdre` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7603 | ### SC073. Merger of unstressed \emph{*æ} with \emph{*e} (`OEUnstressedAEMerger`) {#rule-OEUnstressedAEMerger} | The earlier displacement tests expose implementation dependencies. If the rule is moved before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVow |
@@ -2694,16 +2699,16 @@
 | `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:746 | #### The second root of rainbow | Its short \emph{o} continues inherited \emph{u} lowered before a |
 | `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:774 | #### The second root of rainbow | consequence is chronological: *rainbow* already has \emph{o} before |
 | `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:818 | ### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering} | ([SC016 OEWsPalatalGlide](#rule-OEWsPalatalGlide)): the \emph{o} that the |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8444 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | as \emph{o} in the back-vowel environment and \emph{e} otherwise. |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8445 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | The final \emph{gl} operation directly inserts \emph{o} before |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8625 | ### Historical discussion | the \emph{u}-cases (*ġeong*, *ġeoguþ*) from the \emph{o}-cases (*ġioc* 'yoke', |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8645 | ### Historical discussion | Its position also settles a relative chronology. The \emph{o} of *ġeoc* 'yoke' |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8681 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | spelling, covering both the lowered \emph{o}-cases (*ġeoc* 'yoke') and the |
-| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8685 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | which supplies the \emph{o} of *ġeoc*. If the spelling rule were placed |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8470 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | as \emph{o} in the back-vowel environment and \emph{e} otherwise. |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8471 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | The final \emph{gl} operation directly inserts \emph{o} before |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8658 | ### Historical discussion | the \emph{u}-cases (*ġeong*, *ġeoguþ*) from the \emph{o}-cases (*ġioc* 'yoke', |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8678 | ### Historical discussion | Its position also settles a relative chronology. The \emph{o} of *ġeoc* 'yoke' |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8714 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | spelling, covering both the lowered \emph{o}-cases (*ġeoc* 'yoke') and the |
+| `o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8718 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | which supplies the \emph{o} of *ġeoc*. If the spelling rule were placed |
 | `ò` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:760 | #### The second root of rainbow | conditions lowering. The resulting \emph{ò} is decoded by the existing |
 | `ō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1768 | ## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered} | Two shared lexical selections follow from this evidence, not from the scores. The feminine nominative \emph{*xágjō} derives the existing normalized *heġġ* ‘hedg |
 | `ō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2722 | ### Historical discussion | Campbell treats the development of final accented \emph{ō} to \emph{ū} in stressed monosyllables directly, with the familiar outcomes behind *cū* ‘cow’, *hū* ‘h |
-| `ō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8691 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
+| `ō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8724 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | (it also includes \emph{a}/\emph{ā}/\emph{ō} contexts after word-initial |
 | `OE` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:384 | ## Rule names | the reformulated inherited-glide rule retains its older `OE` identifier. |
 | `*-ōi` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1751 | ## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered} | For feminine *ræst* ‘rest’, *sēo ræst* and *tō ræste* occur in the same *Boethius* passage (ch. 25, Fox 88.29–32). The latter is dative, not evidence of a genit |
 | `*-ōm` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1755 | ## Final Low-Vowel Loss and West Germanic Gemination: CAPR Models A and B2 {#sc047-competing-chronologies .unnumbered} | and leave \emph{*-ōm}; the executable shortening and fronting give |
@@ -2750,8 +2755,8 @@
 | `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:559 | ### Historical discussion | Ringe and Taylor separate two points here: a broader shortening of vowels before word-final \emph{*r} in unstressed syllables (for which kinship \emph{*r}-stems |
 | `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:561 | ### Historical discussion | The rule is historically secure but narrow: final or pre-final \emph{*ō} before word-final \emph{*r}. The clearest evidence remains concentrated in the `four` a |
 | `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:576 | ### \CAPRRuleHeading{SC007. Lowering of final bimoric \emph{*ō} before \emph{*r}}{PWGmcFinalOrLowering} {#rule-PWGmcFinalOrLowering} | The witness thus supplies a terminus ante quem at brightening but no earlier boundary. Comparative support for the \emph{*ō}-before-\emph{*r} rule comes from th |
-| `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8339 | ### Historical discussion | 459.1, whose feature matrix moves \emph{*r} across a short vowel before |
-| `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8410 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | The rule moves \emph{*r} across a following short vowel in the relevant late clusters, producing forms such as *berstan* ‘burst’ where an earlier order would st |
+| `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8365 | ### Historical discussion | 459.1, whose feature matrix moves \emph{*r} across a short vowel before |
+| `*r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8436 | ### \CAPRRuleHeading{SC087. Metathesis of \emph{*r} with a following short vowel}{OERMetathesis} {#rule-OERMetathesis} | The rule moves \emph{*r} across a following short vowel in the relevant late clusters, producing forms such as *berstan* ‘burst’ where an earlier order would st |
 | `-r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2816 | ### Historical discussion | Apparent counterexamples are analogical, not phonological: OE *dēor* 'deer', *ār* 'bronze', and *gār* 'spear' show final \emph{-r} from levelling out of inflect |
 | `-r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2840 | ### \CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss} {#rule-MonosyllabicFinalZLoss} | The corpus derivation of *hwā* 'who' now fixes this rule's position empirically as well as philologically. It stands after [SC020 EAFFinalZDeletion](#rule-EAFFi |
 | `-r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:412 | ### Historical discussion | The branch evidence dates and localizes that generalization. Gothic keeps its sibilant throughout the class (\emph{baúrgs}, \emph{nahts}, \emph{reiks}) [@Fulk20 |
@@ -2760,9 +2765,9 @@
 | `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5036 | #### Short i and stress {#rule-OEBreakingI} | breaking before covered \emph{r} must also be distinguished from the |
 | `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5182 | #### The early Anglian alternative | to whether there was a covered-\emph{r} environment at all |
 | `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7175 | ### SC066. Later light-syllable pre-\emph{*l} syncope (`OELAdjacentSyncope`) {#rule-OELAdjacentSyncope} | a group of consonant plus \emph{l} or \emph{r} would result [@Campbell1959, |
-| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8342 | ### Historical discussion | treats the regressive movement of \emph{r} back across an accented short |
-| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8430 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | In final obstruent plus \emph{r}, early Mercian *otr* ‘otter’ stands |
-| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8434 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | before \emph{r} to agree in frontness with the preceding vowel. In |
+| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8368 | ### Historical discussion | treats the regressive movement of \emph{r} back across an accented short |
+| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8456 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | In final obstruent plus \emph{r}, early Mercian *otr* ‘otter’ stands |
+| `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8460 | ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel} | before \emph{r} to agree in frontness with the preceding vowel. In |
 | `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:861 | ### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening} | The early working placement preserves inherited final \emph{r} before |
 | `r` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:862 | ### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening} | rhotacism, so secondary \emph{r} does not trigger the rule. The guard also |
 | `*ræstǣ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4735 | ### \CAPRRuleHeading{SC042. Unrounding of the surviving bimoric \emph{*ō}}{PWGmcSurvivingBimoricOUnrounding} {#rule-PWGmcSurvivingBimoricOUnrounding} | After [SC020 EAFFinalZDeletion](#rule-EAFFinalZDeletion) exposes \emph{*rástō}, unrounding gives \emph{*rástā}. [SC043 EAFBrightening](#rule-EAFBrightening) fro |
@@ -2808,7 +2813,7 @@
 | `-s` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:408 | ### Historical discussion | The dictionary traditions encode this situation in different notations, and the differences are conventions of citation rather than competing claims of fact. Or |
 | `s` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:410 | ### Historical discussion | The three focal words are only superficially parallel. The root-final \emph{s} of 'louse' is itself an extension of \emph{*luw-} on the model of 'mouse' [@Bamme |
 | `s` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4975 | #### Short e and the lateral distinctions {#rule-OEBreakingE} | preceding-\emph{s} proxy for that exceptional comparison; its ultimate |
-| `s` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8374 | ### Historical discussion | zero-difference comparison before \emph{s} versus \emph{st} depended on |
+| `s` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8400 | ### Historical discussion | zero-difference comparison before \emph{s} versus \emph{st} depended on |
 | `*sā'an` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3070 | ### Historical discussion | This layering matters for how the rule below should be read. Old English citation forms are infinitives, and the infinitive \emph{*sā'an} is precisely one of th |
 | `*sāaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3064 | ### Historical discussion | The small class of Germanic strong verbs whose roots ended in a vowel, the \emph{verba pura}, reached Northwest Germanic with a morphologically expected hiatus. |
 | `*sāaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3082 | ### \CAPRRuleHeading{SC102. Generalized hiatus-breaking \emph{w} after long \emph{ā}}{EAFHiatusWInsertion} {#rule-EAFHiatusWInsertion} | The rule is fed by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering), which creates the \emph{ā}-initial hiatus it repairs; [sḗaną]{.recon} 'to sow' passes |
@@ -2864,9 +2869,9 @@
 | `seek` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6325 | # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy. | and PGmc [sōkijaną]{.recon} 'seek' yields [*sōċan*]{.pred} rather than expected *sēċan*. This |
 | `*sehstō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2046 | ### Historical discussion | *nēosan* ‘to seek out, to visit’, and \emph{*sehstō} to Northumbrian *sesta*, and they take the Old |
 | `*sehwan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5996 | ### SC053. Postvelar labial loss (`OEPostVelarWLoss`) {#rule-OEPostVelarWLoss} | West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. The later English loss of the glide after a noninitial dorsal accounts both for \e |
-| `*seoan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8253 | #### Dorsal loss and the quantity of the result | loss gives \emph{*seoan}, still with hiatus; contraction makes the |
+| `*seoan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8255 | #### Dorsal loss and the quantity of the result | loss gives \emph{*seoan}, still with hiatus; contraction makes the |
 | `*seohan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:5996 | ### SC053. Postvelar labial loss (`OEPostVelarWLoss`) {#rule-OEPostVelarWLoss} | West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. The later English loss of the glide after a noninitial dorsal accounts both for \e |
-| `*seohan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8252 | #### Dorsal loss and the quantity of the result | ‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan}; |
+| `*seohan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8254 | #### Dorsal loss and the quantity of the result | ‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan}; |
 | `*settan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1939 | ### Historical discussion | Fulk treats West Germanic consonant gemination before `*j` after a short vowel as a regular development and illustrates it with forms such as OE *settan* 'set'  |
 | `*seuw` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3068 | ### Historical discussion | From those few cells the \emph{w} was carried through the whole paradigm by analogy. Three forces converge. Levelling proceeded out of the \emph{*u}-cells thems |
 | `*seuwun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3066 | ### Historical discussion | The origin of that \emph{w} is neither inherited nor morphological. Þórhallsdóttir, in the standard treatment of the problem, rejects in turn the derivation of  |
@@ -2904,7 +2909,7 @@
 | `*skutilaz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7191 | ### SC066. Later light-syllable pre-\emph{*l} syncope (`OELAdjacentSyncope`) {#rule-OELAdjacentSyncope} | control. Orel reconstructs \emph{*skutilaz}, beside Old Norse *skutill*; |
 | `*sláxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7923 | ### \CAPRRuleHeading{SC078. Reduction of remaining weak-tail vowels}{OEWeakTailReduction} {#rule-OEWeakTailReduction} | [*flēoan*]{.pred} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’ |
 | `*sláxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8198 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēo |
-| `*sláxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
+| `*sláxaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
 | `sleaan | slēaan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4866 | #### Stressed component | The older whole-bundle trial's \emph{sleaan | slēaan} additionally |
 | `*slḗpaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3270 | ### \CAPRRuleHeading{SC101. Fronting of long \emph{ā} outside nasal and \emph{w} environments}{EAFLongAFronting} {#rule-EAFLongAFronting} | The rule consumes the \emph{*ā} created by [SC024 PNWGmcLongELowering](#rule-PNWGmcLongELowering); displaced before the lowering, it has nothing to front, and [ |
 | `*sōkijaną` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6325 | # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy. | and PGmc [sōkijaną]{.recon} 'seek' yields [*sōċan*]{.pred} rather than expected *sēċan*. This |
@@ -2932,9 +2937,9 @@
 | `*st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2381 | #### Hill's consonantal environments | Before \emph{*st}, \emph{*nistan} 'nest' supplies the central |
 | `*st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2389 | #### Hill's consonantal environments | productivity of an \emph{*st} law |
 | `*st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2469 | #### Lowering and the length of 'here' | neither \emph{*z} nor \emph{*st} participates in that derivation. |
-| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
-| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8374 | ### Historical discussion | zero-difference comparison before \emph{s} versus \emph{st} depended on |
-| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8382 | ### Historical discussion | The cress family supplies independent evidence beyond \emph{st}: |
+| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8395 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
+| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8400 | ### Historical discussion | zero-difference comparison before \emph{s} versus \emph{st} depended on |
+| `st` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8408 | ### Historical discussion | The cress family supplies independent evidence beyond \emph{st}: |
 | `*stainam` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1688 | ### Historical discussion | The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes t |
 | `*stainaz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1688 | ### Historical discussion | The loss of final short low vowels belongs to the erosion of Germanic final syllables, but not every part of that erosion is one event. Campbell distinguishes t |
 | `*stáinaz` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1706 | ### SC041. Loss of final bare \emph{*a} (`PWGmcFinalBareALoss`) {#rule-PWGmcFinalBareALoss} | The compatibility census contains seventy applications, all with selected inputs ending in \emph{*-az}. That agreement is a consequence of the inputs and preced |
@@ -2970,17 +2975,17 @@
 | `sýr` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:412 | ### Historical discussion | The branch evidence dates and localizes that generalization. Gothic keeps its sibilant throughout the class (\emph{baúrgs}, \emph{nahts}, \emph{reiks}) [@Fulk20 |
 | `*t` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2034 | ### Historical discussion | *leahtor* comes from \emph{*laxtra-} with the \emph{*x} kept before \emph{*t} |
 | `*t` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7282 | ### \CAPRRuleHeading{SC067. Dental assimilation in newly formed clusters}{OEDentalAssimilation} {#rule-OEDentalAssimilation} | Loss of \emph{*θ} after \emph{*t} resolves a dental cluster produced by syncope |
-| `t` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8370 | ### Historical discussion | selected output. With that same inventory, removing the \emph{t} |
+| `t` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8396 | ### Historical discussion | selected output. With that same inventory, removing the \emph{t} |
 | `*tā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7609 | ### SC073. Merger of unstressed \emph{*æ} with \emph{*e} (`OEUnstressedAEMerger`) {#rule-OEUnstressedAEMerger} | Contraction yields OE *tā* 'toe'. Two separately executed displacements, |
 | `*tā` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8187 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | OE *tā* 'toe'. Unperturbed, merger first supplies \emph{e}; loss leaves |
 | `*táixōn` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8198 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēo |
-| `*táixōn` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
+| `*táixōn` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
 | `*taugma-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:119 | ### \CAPRRuleHeading{SC002. Proto-Germanic simplification of \emph{*gm}}{PGmcGmSimplification} {#rule-PGmcGmSimplification} | reconstructs \emph{*draugma-} and \emph{*taugma-} behind |
 | `*taugma-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:63 | ## What this chapter contains | [taugma-]{.recon .iv lang=pgmc sort=taugma} 'team'; [@Kroonen2013, pp. 101, 511]). |
 | `*tehun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:507 | ### Historical discussion | Within the present corpus the change surfaces in exactly one shape: the weak nouns are cited in the stem form \emph{*-ōn-}, and this rule carries them to the Pr |
 | `*teuhan-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:123 | ### \CAPRRuleHeading{SC002. Proto-Germanic simplification of \emph{*gm}}{PGmcGmSimplification} {#rule-PGmcGmSimplification} | and \emph{*teuhan-} outside the nominal cluster. The agreement of Old |
 | `*téxun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8198 | ### SC085. Loss of intervocalic \emph{*h} (`OEHLoss`) {#rule-OEHLoss} | If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred} rather than expected OE *flēo |
-| `*téxun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8318 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
+| `*téxun` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8344 | #### Retained hiatus and the ordering evidence | Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred} rather than expected OE *flēon* 'flee', PG |
 | `*þ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3011 | # long low tier exists): | The environment is nasal plus [f]{.recon}, [þ]{.recon} or [s]{.recon}. The |
 | `*þ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3017 | # long low tier exists): | fricatives [f]{.recon}, [þ]{.recon} and [s]{.recon}, and no example in Ringe and |
 | `*θ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7282 | ### \CAPRRuleHeading{SC067. Dental assimilation in newly formed clusters}{OEDentalAssimilation} {#rule-OEDentalAssimilation} | Loss of \emph{*θ} after \emph{*t} resolves a dental cluster produced by syncope |
@@ -2993,6 +2998,8 @@
 | `*θánxtē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3232 | ### \CAPRRuleHeading{SC104. Rounding of the long nasalized low vowel}{EAFNasalizedLowRounding} {#rule-EAFNasalizedLowRounding} | *spōn* ‘spoon’. The Proto-Germanic law contributes [θánxtē]{.recon} ‘thought’, the preterite of |
 | `*θą̄xtē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:229 | ### SC103. Proto-Germanic nasal loss before \emph{*x} (`PGmcNasalLossBeforeX`) {#rule-PGmcNasalLossBeforeX} | [θą̄xtē]{.recon} ‘thought’, and the nasalized low vowel is later rounded by |
 | `*θą̄xtē` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3233 | ### \CAPRRuleHeading{SC104. Rounding of the long nasalized low vowel}{EAFNasalizedLowRounding} {#rule-EAFNasalizedLowRounding} | the verb ‘to think’, which arrives as [θą̄xtē]{.recon} ‘thought’ and gives *þōhte* |
+| `*þīohan` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8285 | #### The broken long high diphthong | Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and |
+| `*þīon` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8284 | #### The broken long high diphthong | gave \emph{*þīon} in West Saxon, but not from the same weak vowel. |
 | `þm` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322 | ### \CAPRRuleHeading{SC068. Preconsonantal degemination before sonorants}{OEPreconsonantalDegemination} {#rule-OEPreconsonantalDegemination} | [buþm-]{.recon} with a later West Saxon development of \emph{þm} to \emph{tm}, |
 | `*þrizwa-/twizwa-` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2539 | #### Numeral adverbs: conditional rather than discharged | its own \emph{*þrizwa-/twizwa-} retains a potentially |
 | `tm` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7322 | ### \CAPRRuleHeading{SC068. Preconsonantal degemination before sonorants}{OEPreconsonantalDegemination} {#rule-OEPreconsonantalDegemination} | [buþm-]{.recon} with a later West Saxon development of \emph{þm} to \emph{tm}, |
@@ -3065,10 +3072,10 @@
 | `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7796 | #### Temporary computation, not another inherited-accent loss | Segmental conditioning is retained: the preceding \emph{u}-class |
 | `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7800 | #### Temporary computation, not another inherited-accent loss | lowering of a subsequent \emph{u}. This is preservation of the original |
 | `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:811 | ### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering} | medial \emph{u}. Each uses a consonantal interval without \emph{*j}; |
-| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8625 | ### Historical discussion | the \emph{u}-cases (*ġeong*, *ġeoguþ*) from the \emph{o}-cases (*ġioc* 'yoke', |
-| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8654 | ### Historical discussion | whose root \emph{u} was protected by the high vowel of the following |
-| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8655 | ### Historical discussion | syllable, the same convention wrote the retained \emph{u} with the same |
-| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8682 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | retained \emph{u}-cases (*ġeoguþ* 'youth'). Because it is a convention of the |
+| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8658 | ### Historical discussion | the \emph{u}-cases (*ġeong*, *ġeoguþ*) from the \emph{o}-cases (*ġioc* 'yoke', |
+| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8687 | ### Historical discussion | whose root \emph{u} was protected by the high vowel of the following |
+| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8688 | ### Historical discussion | syllable, the same convention wrote the retained \emph{u} with the same |
+| `u` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8715 | ### \CAPRRuleHeading{SC016. West Saxon palatal-glide spelling before back vowels}{OEWsPalatalGlide} {#rule-OEWsPalatalGlide} | retained \emph{u}-cases (*ġeoguþ* 'youth'). Because it is a convention of the |
 | `ù` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7798 | #### Temporary computation, not another inherited-accent loss | classes. A temporarily marked \emph{ù} also belongs to that preceding |
 | `ū` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2722 | ### Historical discussion | Campbell treats the development of final accented \emph{ō} to \emph{ū} in stressed monosyllables directly, with the familiar outcomes behind *cū* ‘cow’, *hū* ‘h |
 | `*ue/o` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3066 | ### Historical discussion | The origin of that \emph{w} is neither inherited nor morphological. Þórhallsdóttir, in the standard treatment of the problem, rejects in turn the derivation of  |
@@ -3108,7 +3115,7 @@
 | `*w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:599 | ### \CAPRRuleHeading{SC008. Assimilation of coronal consonants before \emph{*w}}{PWGmcCoronalWAssimilation} {#rule-PWGmcCoronalWAssimilation} | The numeral fixes that relative order. The pronoun now fixes a second one: assimilation must precede rhotacism ([SC003 EAFRhotacism](#rule-EAFRhotacism)). The \ |
 | `*w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:6228 | ### SC054. Noninitial \emph{*w}-loss before unstressed \emph{*i/ī} (`OEWLossBeforeI`) {#rule-OEWLossBeforeI} | The history of *sǣ* ‘sea’ exemplifies noninitial \emph{*w}-loss before |
 | `*w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8087 | ### SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction} | the inherited finite stem has singleton \emph{*w}. The constructed |
-| `*w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8285 | #### Other sources of hiatus | loss of \emph{*w} before a high front vowel, but a common date |
+| `*w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8311 | #### Other sources of hiatus | loss of \emph{*w} before a high front vowel, but a common date |
 | `w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1890 | ### \CAPRRuleHeading{SC047. Final short nasal low-vowel apocope}{OEHeavySyllableNasalApocope} {#rule-OEHeavySyllableNasalApocope} | The attested target retains analogically restored \emph{w} and explicitly |
 | `w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2168 | ### Historical discussion | ending and vocalizes resulting final \emph{w}, giving \emph{*strau}. |
 | `w` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2171 | ### Historical discussion | diphthong with \emph{w} restored from inflected forms; the long nucleus |
@@ -3161,7 +3168,7 @@
 | `*wj` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:3928 | ### Historical discussion of the resolution of \emph{*awj} | [@RingeTaylor2014, p. 53, §3.1.3]. They find the gemination of \emph{*wj} |
 | `wold` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2136 | ### SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing} | The `field`, `fold`, `gold`, and `wold` families preserve \emph{*lþ} to \emph{*ld}, but none dates the change against a neighboring rule. Every output remains u |
 | `*wolle` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1044 | #### Final consonants and later ending reduction | accusative ending in \emph{*wolle}; the current serialization carries |
-| `worhte` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8343 | ### Historical discussion | vowel before \emph{ht}, as in late West Saxon \emph{worhte} beside |
+| `worhte` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369 | ### Historical discussion | vowel before \emph{ht}, as in late West Saxon \emph{worhte} beside |
 | `*wuduwe` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:4599 | ### SC039. Combinative \emph{*u}-umlaut in \emph{wi}-forms (`OEWICombinativeUUmlaut`) {#rule-OEWICombinativeUUmlaut} | The *wuduwe* ‘widow’ derivation answers one narrow question about \emph{wi}-forms. If [SC039 OEWICombinativeUUmlaut](#rule-OEWICombinativeUUmlaut) is delayed un |
 | `*wullō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:737 | ### Historical discussion | therefore lowers just as the nominative \emph{*wullō} does under the |
 | `*wullō` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:901 | ### Historical discussion | The nominative singular \emph{*wullō} 'wool' and accusative singular |
@@ -3215,7 +3222,7 @@
 | `*y` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7212 | ### SC066. Later light-syllable pre-\emph{*l} syncope (`OELAdjacentSyncope`) {#rule-OELAdjacentSyncope} | mutation-produced weak \emph{*y} has already unrounded to \emph{*i}. |
 | `*y` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7644 | ### Historical discussion | Two stages must be distinguished. Mutation-produced weak \emph{*y} |
 | `*y` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7648 | ### Historical discussion | weak vowel. Initial-root \emph{*y} and still marked subordinate |
-| `*y` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8369 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
+| `*y` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8395 | ### Historical discussion | to include \emph{*æ} and \emph{*y}, while retaining \emph{st}, alter no |
 | `*ỳ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7112 | ### \CAPRRuleHeading{SC115. Early weak-front-vowel unrounding component}{OEHighLinkSyncope} {#rule-OEHighLinkSyncope} | subordinate \emph{*ỳ}. It is computed after |
 | `*ỳ` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:7687 | ### Historical discussion | subordinate \emph{*ỳ} into an application of weak unrounding. |
 | `*ymbe` | Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:2747 | ### Historical discussion | The conditioning is prosodic. Like Verner's law, the change is governed by accent: it applied in words unstressed in the sentence, and its apparent exceptions a |
@@ -3345,10 +3352,7 @@ _None._
 
 ## Likely Proto-Germanic forms
 
-| Form | Source | Candidate origin |
-| --- | --- | --- |
-| `*gárwiþi` | Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:44 | broad_prose_candidate |
-| `*ġierwidǣ` | Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:34 | broad_prose_candidate |
+_None._
 
 ## Likely Proto-West Germanic forms
 
@@ -3984,6 +3988,7 @@ _None._
 | `*fláux` | Germanic/docs/lexeme_reports/model_entries/2018-flea-flēah.model.md:56 |
 | `*fūliþu` | Germanic/docs/lexeme_reports/model_entries/2335-filth-fȳlþ.model.md:88 |
 | `*fūlþe` | Germanic/docs/lexeme_reports/model_entries/2335-filth-fȳlþ.model.md:97 |
+| `*ġierwidǣ` | Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:34 |
 | `gift` | Germanic/docs/lexeme_reports/model_entries/2040-gift-ġift.model.md:19 |
 | `history` | Germanic/docs/lexeme_reports/model_entries/2337-little-lȳtelu.model.md:296 |
 | `history` | Germanic/docs/lexeme_reports/model_entries/2337-little-lȳtelu.model.md:308 |
@@ -4099,16 +4104,11 @@ _None._
 
 ## Top repeated unresolved forms
 
-| Form | Count |
-| --- | --- |
-| `*gárwiþi` | 1 |
-| `*ġierwidǣ` | 1 |
+_None._
 
 ## Unresolved forms by source file
 
-| Source file | Count |
-| --- | --- |
-| Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md | 2 |
+_None._
 
 ## Top unresolved table files
 
@@ -4116,10 +4116,7 @@ _None._
 
 ## New unresolved candidates relative to baseline
 
-| Form | Source | Category | Nearest heading |
-| --- | --- | --- | --- |
-| `*gárwiþi` | Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:44 | likely_pgmc | ### One stem, different syllable histories |
-| `*ġierwidǣ` | Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:34 | likely_pgmc | ### One stem, different syllable histories |
+_None._
 
 ## Resolved or ignored baseline candidates
 

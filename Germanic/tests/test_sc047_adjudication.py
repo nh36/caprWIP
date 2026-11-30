@@ -40,10 +40,23 @@ def before_compatibility_retirement(current):
         cwd=ROOT, text=True))
     compact = lambda body: "".join(body.split())
     assert current.keys() == retired_call.keys()
-    extra_cell = "[pgrmPrefix | 0] PGCellRoot PGCellStem* [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] | i:{*i} d:{*d} ē:{*ē}]"
+    weak_preterite = parse_defines(subprocess.check_output(
+        ["git", "show", "d025170ef39772d71768deb52ad1ba24aa9715b0:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    weak_cell = "PGCellRoot PGCellStem* [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] | i:{*i} d:{*d} ē:{*ē}]"
+    assert weak_preterite.keys() == retired_call.keys()
     for name in retired_call:
-        expected = extra_cell if name == "SC047ExtraCell" else retired_call[name].body
-        assert compact(current[name].body) == compact(expected), name
+        expected = "[pgrmPrefix | 0] " + weak_cell if name == "SC047ExtraCell" else retired_call[name].body
+        assert compact(weak_preterite[name].body) == compact(expected), name
+    expected = {
+        "SC047ExtraCell": "[pgrmPrefix | 0] [" + weak_cell
+        + " | pgrmOnset pgrmShortVowel n:{*n} x:{*x} a:{*a} n:{*n} ą:{*ą}]",
+        "OEContraction": weak_preterite["OEContraction"].body.replace(
+            "[", "[{*īo} {*a} -> {*īo}, {*īo} {*æ} -> {*īo},", 1),
+    }
+    for name in weak_preterite:
+        assert compact(current[name].body) == compact(
+            expected.get(name, weak_preterite[name].body)), name
     previous = parse_defines(subprocess.check_output(
         ["git", "show", "ab20881f795d3a8687d6a5ec90a448818ea48376:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
@@ -240,7 +253,8 @@ def test_live_gate_accepts_unselected_source_cells_without_repairing_their_histo
     assert check_build_manifest(
         oe_pipeline.expected_snapshot_bins() + ["old_english.bin"], layout()) == []
     forms = ["gúmanų", "gúmamaz", "gúmammaz", "gúmonmiz", "gúmonų", "gúmaniz",
-             "gárwidē", "stráwidē", "léwidē", "gagárwidē", "wúndōdē", "gárwudē"]
+             "gárwidē", "stráwidē", "léwidē", "gagárwidē", "wúndōdē", "gárwudē",
+             "θínxaną", "p", "-"]
     gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     result = run_in_runner(
         "flookup -i " + gate, input="\n".join(forms) + "\n",
@@ -252,7 +266,8 @@ def test_live_gate_accepts_unselected_source_cells_without_repairing_their_histo
             if output != "+?" and output not in observed[form]:
                 observed[form].append(output)
     for form in forms:
-        assert observed[form] == ([] if form == "gárwudē" else ["*" + "*".join(form)])
+        assert observed[form] == (
+            [] if form in {"gárwudē", "p", "-"} else ["*" + "*".join(form)])
     # Admission is not evidence that the whole paradigm is implemented.
     candidate = report()["admitted_source_cells"]
     assert candidate["guma_acc_RTaylor"] == ["gumn"]

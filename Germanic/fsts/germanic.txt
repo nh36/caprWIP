@@ -3640,6 +3640,8 @@ define OEHLoss FootCtx([
 ]) .o. [{*ᶠ} -> 0];
 
 define OEContraction [
+    {*īo} {*a} -> {*īo},
+    {*īo} {*æ} -> {*īo},
     {*éo} {*a} -> {*ḗo},
     {*ḗo} {*a} -> {*ḗo},
     {*éa} {*a} -> {*ḗa},
@@ -3893,9 +3895,12 @@ define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 define SC047NarrowAw OEAwLongDiphthong;
 define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
 define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
-define SC047ExtraCell [pgrmPrefix | 0] PGCellRoot PGCellStem*
-    [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] |
-     i:{*i} d:{*d} ē:{*ē}];
+define SC047ExtraCell [pgrmPrefix | 0] [
+    PGCellRoot PGCellStem*
+        [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] |
+         i:{*i} d:{*d} ē:{*ē}] |
+    pgrmOnset pgrmShortVowel n:{*n} x:{*x} a:{*a} n:{*n} ą:{*ą}
+];
 define SC047ProtoInput [EnglishProtoInput |
     _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];
 define FW PWGmcEndinglessAw .o. [

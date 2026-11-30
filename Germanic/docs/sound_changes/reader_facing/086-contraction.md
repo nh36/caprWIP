@@ -7,6 +7,8 @@ The rule contracts selected vowel pairs, including those left by
 
 ```foma
 define OEContraction [
+    {*īo} {*a} -> {*īo},
+    {*īo} {*æ} -> {*īo},
     {*éo} {*a} -> {*ḗo},
     {*ḗo} {*a} -> {*ḗo},
     {*éa} {*a} -> {*ḗa},
@@ -76,6 +78,30 @@ better supported than every executable spelling of its tail.
 These comparisons do not license a rule for every front
 vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
 @RingeTaylor2014, pp. 315--317].
+
+### The broken long high diphthong
+
+The infinitive of ‘thrive’ and its third singular subjunctive both
+gave \emph{*þīon} in West Saxon, but not from the same weak vowel.
+Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
+\emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
+and short *æ* each contracted with the preceding long \emph{*īo}.
+The infinitive *onwrīon* ‘uncover’, also recorded in Kentish, gives
+an independent back-vowel comparison. The comparative forms place
+the long vowel before breaking; the spellings alone do not measure
+quantity. In West Saxon the resulting \emph{*īo} later merged with
+\emph{*ēo}, giving *þēon* ‘thrive’ and *onwrēon* ‘uncover’; see
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger)
+[@RingeTaylor2014, pp. 315--316; @BosworthToller1898, p. 762].
+
+The reconstructed simplex of ‘lend’ gives the same back-vowel
+development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and
+\emph{*lēon}. This does not derive a prefixed Old English witness.
+The exact short *æ* reconstruction for ‘thrive’ tests contraction
+at this stage; the complete executable subjunctive brings plain
+*e* to this boundary instead. The rule does not treat the two as
+interchangeable, nor does it absorb short high vowels
+[@RingeTaylor2014, pp. 178--179, 315].
 
 ### Other sources of hiatus
 

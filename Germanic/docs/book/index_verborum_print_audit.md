@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2640
-- Internal production unique forms: 1299
-- Printed main occurrences: 2549
-- Printed main unique forms: 1289
+- Internal production occurrences: 2641
+- Internal production unique forms: 1300
+- Printed main occurrences: 2550
+- Printed main unique forms: 1290
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -18,7 +18,7 @@
 | Old English | 1301 | 561 |
 | Proto-Germanic | 1061 | 593 |
 | Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 19 | 9 |
+| Proto-West Germanic | 20 | 10 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 30 | 21 |
@@ -39,7 +39,7 @@
 | target_form | 432 |
 | source_protoform | 417 |
 | selected_input | 568 |
-| comparison_form | 904 |
+| comparison_form | 905 |
 | evidence_form | 228 |
 
 ## Internal-only rows by reason
@@ -53,19 +53,19 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 301
+- `diagnostic_comparator`: 304
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 137
-- `notation_or_segment`: 1140
+- `notation_or_segment`: 1144
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 603
-- Reader-facing include_in_example_index=no: 1140
+- Reader-facing include_in_example_index=yes: 606
+- Reader-facing include_in_example_index=no: 1144
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1307
+- Unique printed entries: 1308
 - Print anomaly rows: 51
 - Hard print anomalies: 0
 
@@ -124,6 +124,7 @@
 | Language | Display | Sort key | Occurrences | Roles |
 | --- | --- | --- | ---: | --- |
 | pwgmc | `*bakan` | bakan | 1 | comparison_form |
+| pwgmc | `*gárwiþi` | garwithi | 1 | comparison_form |
 | pwgmc | `*júgunθ` | jugunth | 5 | selected_input; source_protoform |
 | pwgmc | `*nábulô` | nabulo | 4 | selected_input; source_protoform |
 | pwgmc | `*rástē` | raste | 1 | comparison_form |
@@ -160,7 +161,7 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 301
+- `diagnostic_comparator`: 304
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 137
@@ -168,7 +169,7 @@
 
 ### Included rows by inferred language
 
-- `unknown`: 185
+- `unknown`: 188
 - `german`: 1
 - `goth`: 18
 - `lat`: 1
@@ -186,10 +187,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 444
+- `no`: 447
 - `yes`: 159
 
-- Included whole-form rows with asterisks: 428
+- Included whole-form rows with asterisks: 431
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
