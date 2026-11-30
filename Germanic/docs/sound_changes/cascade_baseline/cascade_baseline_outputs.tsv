@@ -98,6 +98,7 @@ row_id	concept	proto	proto_norm	fst_input	word_stress	phonological_finality	coun
 2038	gang	*gángaz	gángaz	gángaz	stressed	final	gang	1	1	1	gang
 2044	goose	*gánsz	gánsz	gánsz	stressed	final	gōs	1	1	1	gōs
 2305	yarn	*gárną	gárną	gárną	stressed	final	ġearn	1	1	1	ġearn
+2345	prepare	*gárwidē	gárwidē	gárwidē	stressed	final	ġierede	1	1	1	ġierede
 2049	guest	*gástiz	gástiz	gástiz	stressed	final	ġiest	1	1	1	ġiest
 2041	give	*gébaną	gébaną	gébaną	stressed	final	ġiefan	1	1	1	ġiefan
 2040	gift	*gíftiz	gíftiz	gíftiz	stressed	final	ġift	1	1	1	ġift

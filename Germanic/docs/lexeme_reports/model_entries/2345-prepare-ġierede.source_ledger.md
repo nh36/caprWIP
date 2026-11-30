@@ -1,0 +1,10 @@
+# Source ledger — 2345 prepare / ġierede
+
+| Source | Reading and use |
+| :--- | :--- |
+| Exeter Cathedral Library MS 3501, f. 107r; Krapp and Dobbie 1936 pp. 193–194, Riddle 26, l. 13; Oxford CLASP `A.3.22.26`, l. 13a | The university folio image directly verifies simplex *gierede*. The adjoining narrative fixes it as third singular preterite ‘adorned’; the edition and CLASP independently locate the verse. Written transmission is not proof of the poet's dialect. |
+| Ringe and Taylor 2014 pp. 258–260, 299 | PWGmc *garwijan, garwiþi, garwidē*; Old Saxon *gerwian, gerwida*, Old High German *garewen, garewit, garota*. The voiced present dental is analogical. Page 299 explicitly gives PGmc third singular *garwidē*, not the West Germanic first singular in *-da*. |
+| Ringe 2017 pp. 250, 252, 283 | Proto-Germanic citation infinitive *garwijaną*. The book cites simplex OE *ġiereþ*, but does not locate a primary simplex present token here; the earlier PGmc present comparison has long *ī*, distinct from the tested PWGmc short-*i* input. CAPR marks root stress, not an added morphological segment. |
+| Kroonen 2013 p. 170; Orel 2003 p. 127 | Both relate the comparative verb to the adjective ‘ready’. Kroonen's possible prehistoric prefix in the adjective concerns the inherited stem's initial consonant, not the time when the distinct participial *ġe-* was added. Neither dictionary citation establishes the complete preterite. |
+| Sweet 1871 pp. 92–93, Hatton p. 93 l. 14; Ringe and Taylor 2014 p. 25 | Hatton *gegierede*, Cotton *gegirede* are adjectival plural participles with *sacerdas*. The history of plural *-ai > *-ē* does not date the addition of *ga-* to the stem. Both constructed prefixed probes converge, but neither licenses selection. |
+| Campbell 1959 pp. 166–167, 327–328; Ringe and Taylor 2014 pp. 258–260 | Late retention or restoration of *w* elsewhere in the paradigm does not argue against regular labial loss in this cell. The protected infinitive and the labial-less finite forms establish the conditioning contrast. |

@@ -1,6 +1,6 @@
 # wound — OE wundude
 
-PROTO: *wúndōdē
+PROTO: *wúndôną
 PROTOFORM: *wúndōdē
 COUNTERPART: wundude
 DERIVATION_CLASS: regular
@@ -19,17 +19,19 @@ locator for the exact preterite spelling remains to be established
 
 ### The medial vowel
 
-Stausland Johnsen compares the preterite \emph{*wundōdē} with a
+Stausland Johnsen compares Proto-West-Germanic \emph{*wundōdē} with a
 participial form ending in \emph{*u}. After shortening, the vowel of
 the preterite remains medial and is shorter than the vowel of the
 participle after its final high vowel falls. The proposed raising of
 the medial vowel gives *wundude*; the participial counterpart with
 a final reduced syllable has *a*, not the same development. The
-selected input writes the root stress explicitly; the contrasting
-participle is not substituted for it
-[@StauslandJohnsen2015, pp. 28--31].
+selected input writes the root stress explicitly. The Proto-Germanic
+citation is the infinitive, whose trimoric vowel is written *ô* here;
+neither this infinitive nor the contrasting participle replaces the
+selected later preterite [@Ringe2017, pp. 284--285;
+@StauslandJohnsen2015, pp. 28--31].
 
-All three models distinguish shortening from
+Both models distinguish shortening from
 [SC099 OEMedUnstressedORaising](#rule-OEMedUnstressedORaising):
 \emph{*wúndōdē} passes through \emph{*wúndodē} and
 \emph{*wúndudē} before the final vowel becomes *e*. The retained

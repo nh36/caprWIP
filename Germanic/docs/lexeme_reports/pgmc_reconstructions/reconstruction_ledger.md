@@ -4,8 +4,8 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 405 OE rows; 398 runnable.
-Required source/row targets: 1413; retained actual consultations: 35; unchecked targets: 0; declared verification gaps: 0.
+Population: 406 OE rows; 399 runnable.
+Required source/row targets: 1415; retained actual consultations: 37; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -11236,7 +11236,7 @@ Coverage: 5 checks; 0 unchecked; 0 verification gaps.
 
 ## 2327: wound / wundude
 
-Current citation: *wúndōdē (pgmc); selected input: *wúndōdē (pgmc; variety: none; equality_convention).
+Current citation: *wúndôną (pgmc); selected input: *wúndōdē (pwgmc; variety: none; explicit_sidecar).
 Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
@@ -11608,5 +11608,21 @@ Runnable: 1; derivation class: regular.
 | filter-orel-2344 | Orel2003 pp.329-330 | *sīxwanan | dictionary_context / word / Comparative infinitive citation | *sīxwanan Identity; retain the printed macron and ending. Lists the filter verb separately from its strainer derivative. | page_image_checked |
 | filter-seebold-citation-2344 | Seebold1970 pp.389-390 | seihw-a- | pgmc / stem / Long-grade strong-verb stem | *sḯxwaną Comparative stem is not an inflected word; CAPR's complete citation follows the corresponding Ringe and Taylor infinitive. The high front vowel and labiovelar distinguish the inherited comparative stem, not the endingless later imperative. | text_checked |
 | filter-rt-infinitive-2344 | RingeTaylor2014 pp.179 | *sīhʷaną | pgmc / word / Simplex infinitive | *sḯxwaną CAPR writes the long accented vowel and xw. Comparative citation; not the selected imperative or a reconstruction of the Christ participle. | text_checked |
+
+Coverage: 4 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2345"></a>
+
+## 2345: prepare / ġierede
+
+Current citation: *gárwijaną (pgmc); selected input: *gárwidē (pgmc; variety: none; explicit_sidecar).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| prepare-rt-preterite-2345 | RingeTaylor2014 pp.258,299 | *garwidē | pgmc / word / Simplex third singular preterite indicative | *gárwidē CAPR adds the primary accent. Page 299 explicitly gives the Proto-Germanic third singular; p.258 starts at West Germanic. | text_checked |
+| prepare-ringe-infinitive-2345 | Ringe2017 pp.250,283 | *garwijaną | pgmc / word / Comparative citation infinitive | *gárwijaną CAPR adds the primary accent. Independent Proto-Germanic citation, not the selected cell. | text_checked |
+| prepare-kroonen-stem-2345 | Kroonen2013 pp.170 | *garwjan- | pgmc / stem / Comparative factitive stem | *garwjan- Keep stem notation. The adjective supplies the factitive base; Kroonen's hypothesis about the adjective's prehistory does not date the separate participial prefix. | text_checked |
+| prepare-orel-infinitive-2345 | Orel2003 pp.127 | *ʒarwjanan | pgmc_dictionary_context / word / Comparative infinitive citation | *ʒarwjanan Keep Orel's dorsal and ending notation. The comparative infinitive is derived from the adjective and is not the selected finite past. | text_checked |
 
 Coverage: 4 checks; 0 unchecked; 0 verification gaps.

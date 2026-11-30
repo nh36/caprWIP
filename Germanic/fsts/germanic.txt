@@ -3894,7 +3894,8 @@ define SC047NarrowAw OEAwLongDiphthong;
 define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
 define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
 define SC047ExtraCell [pgrmPrefix | 0] PGCellRoot PGCellStem*
-    ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}];
+    [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] |
+     i:{*i} d:{*d} ē:{*ē}];
 define SC047ProtoInput [EnglishProtoInput |
     _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];
 define FW PWGmcEndinglessAw .o. [

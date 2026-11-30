@@ -1,0 +1,12 @@
+{
+  "accepted": 398,
+  "ambiguous_outputs": 0,
+  "legacy_subset_count": 380,
+  "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee",
+  "lexical_outputs_sha256": "8847c508d8598dbde23650f8868dfb3728776be05002eb97368440c3f4841fcd",
+  "matched": 390,
+  "mismatched": 8,
+  "outputs_sha256": "82a1a27d17fc92d7a8135a7eeab1d6d22a7bd47f90aa2944a3ddc11f9c9393f5",
+  "rejected": 0,
+  "total_lexemes": 398
+}

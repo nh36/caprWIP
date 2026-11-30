@@ -22,7 +22,7 @@ from check_bibliography_sanity import parse_entries
 from test_lexical_editorial_publication import (
     assert_nightmare_index_delta, assert_final_nasal_index_delta,
     assert_flask_nompl_index_delta, assert_sc083_sc053_index_delta,
-    assert_sc086_index_delta,
+    assert_sc086_index_delta, assert_weak_preterite_index_delta,
 )
 
 
@@ -111,7 +111,7 @@ def test_scientific_sources_and_archives_are_preserved():
     equivalent = json.loads((ROOT /
         "Germanic/docs/sound_changes/cascade_baseline/oe_equivalence_report.json").read_text())
     assert equivalent["status"] == "equivalent"
-    assert equivalent["rows_compared"] == 398
+    assert equivalent["rows_compared"] == 399
 
 
 def test_only_authorized_world_fields_changed():
@@ -437,7 +437,7 @@ def test_current_migration_repeats_adopted_semantics_and_protected_outputs(
         "MWeakA": {"from": "{*a}", "to": "[{*a}|{*à}]"}}
     assert current["component_results"]["OEInterStressRaising"] == expected
     assert current["component_results"]["MCombined"] == expected
-    assert current["selected_rows"] == 398
+    assert current["selected_rows"] == 399
     assert current["legacy380_identities"] == 380
     for name, model in current["models"].items():
         # WBackU retains the historical, unrestricted SC059 counterfactual.
@@ -725,6 +725,9 @@ def test_index_approval_changes_only_exact_world_input_and_variety_provenance():
     west_saxon = [row for row in added if row["note"].startswith("SC086 West Saxon integration:")]
     assert_sc086_index_delta(west_saxon)
     added = [row for row in added if row not in west_saxon]
+    preterites = [row for row in added if row["note"].startswith("SC001 weak preterite:")]
+    assert_weak_preterite_index_delta(preterites)
+    added = [row for row in added if row not in preterites]
     assert len(added) == 8
     expected = {
         ("selected_input", "explicit_tag", "*wír-àld"),

@@ -1,5 +1,6 @@
 import csv
 import gzip
+import hashlib
 import json
 from pathlib import Path
 import runpy
@@ -15,6 +16,7 @@ from oe_pipeline import stages
 
 ARCHIVED_ACTIVE = models.CELLS.parent / "captures" / "sc047-active-v2.json.gz"
 ACCEPTED_BEFORE_CALL = "89034dad5620a6b6d05188ec2647dfeb3f06ee4a"
+ACCEPTED_AFTER_CALL = "50aa5b1a61419e7438227e1d8b7ed34112e05cd9"
 
 
 def before_call(path):
@@ -24,10 +26,17 @@ def before_call(path):
 
 
 def capture_before_call():
-    import hashlib
-
     raw = before_call(models.CURRENT_CAPTURE)
     assert hashlib.sha256(raw).hexdigest() == "d2c4c788f69a6cb63fac1c23bb19a789822a7da306b5b2902d5d8a7cd0e34bd1"
+    return json.loads(gzip.decompress(raw))
+
+
+def capture_after_call():
+    root = models.ROOT.parent
+    raw = subprocess.check_output(
+        ["git", "show", f"{ACCEPTED_AFTER_CALL}:{models.CURRENT_CAPTURE.relative_to(root)}"],
+        cwd=root)
+    assert hashlib.sha256(raw).hexdigest() == "f2cdd49909b4c40bf286f645e2ba7e1e77150b65c7ae96d4500637d5aa14c0fc"
     return json.loads(gzip.decompress(raw))
 
 
@@ -265,16 +274,17 @@ def test_active_corpus_uses_source_supported_common_cells():
 
     rows = load_rows(models.ROOT / "data/germanic-aligned-final.tsv")
     by_id = {row["row_id"]: row for row in rows}
-    assert len(rows) == len(by_id) == 398
+    assert len(rows) == len(by_id) == 399
     assert {row_id: (by_id[row_id]["fst_input"], by_id[row_id]["counterpart"])
             for row_id in ("1988", "2061", "2069", "2138", "2152", "2332", "2340", "2341",
-                           "2343", "2344")} == {
+                           "2343", "2344", "2345")} == {
         "1988": ("déuzô", "dēora"), "2061": ("xáwją", "hīeġ"),
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
         "2340": ("bádjai", "bedde"), "2341": ("kúnjas", "cynnes"),
         "2343": ("séxwaną", "sēon"),
         "2344": ("sḯx", "sēoh"),
+        "2345": ("gárwidē", "ġierede"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
     assert "2342" not in by_id
@@ -332,6 +342,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
 
     stage = "OEUnstressedEIContraction"
     certified_models = capture_before_call()["models"]
+    retired_models = capture_after_call()["models"]
     firing_ids = {"1956", "2055", "2095", "2099", "2117", "2186", "2205", "2232"}
     def corpus(capture, arm):
         return (capture["compatibility_active_corpus"] if arm == "compatibility"
@@ -353,11 +364,21 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
             "2343", "2344",
         }
         assert historical["2342"]["outputs"] == ["ġeceiþ"]
+        retired = {row["row_id"]: row for row in retired_models[arm]["active_corpus"]}
+        assert retired == {key: row for key, row in historical.items() if key != "2342"}
         live = {row["row_id"]: row for row in rows}
-        assert live == {key: row for key, row in historical.items() if key != "2342"}
+        assert {key: row for key, row in live.items() if key != "2345"} == retired
+        prepare = live["2345"]
+        assert prepare["outputs"] == ["ġierede"]
+        prepare_trace = dict(prepare["trace"])
+        assert prepare_trace["OEIUmlaut"] == ["*ʝ*ie*r*w*i*d*ē"]
+        assert prepare_trace["OEWLossBeforeI"] == ["*ʝ*ie*r*i*d*ē"]
+        assert prepare_trace["OEUnstressedLongVowelShortening"] == ["*ʝ*ie*r*i*d*e"]
+        assert not any("Syncope" in rule for rule in prepare_trace)
         assert all(len(row["outputs"]) == 1 for row in live.values())
         for field in ("order", "corpus", "paradigms", "queries"):
-            assert result["models"][arm][field] == certified[field]
+            assert retired_models[arm][field] == certified[field]
+            assert result["models"][arm][field] == retired_models[arm][field]
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}

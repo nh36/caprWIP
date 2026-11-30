@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (319) ===
+=== DERIVATION_CLASS: regular (320) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -25353,6 +25353,146 @@ OEWsPalatalGlide [no-change]: *óXS*a
 OldEnglishRemoveStars: oxa
 OldEnglishSurface [no-change]: oxa
 
+--- prepare ---
+PROTO: *gárwidē
+EXPECTED: ġierede
+OUTPUTS: ġierede
+NOTE: Third singular weak-I preterite gierede ‘adorned’, Exeter Book fol. 107r, Riddle 26 line 13. The simplex contrasts with the protected infinitive and the prefixed adjectival plural.
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *g*á*r*w*i*d*ē
+PGmcGmSimplification [no-change]: *g*á*r*w*i*d*ē
+PGmcNasalLossBeforeX [no-change]: *g*á*r*w*i*d*ē
+RootNounNomZLoss [no-change]: *g*á*r*w*i*d*ē
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *g*á*r*w*i*d*ē
+SC047FinalOi [no-change]: *g*á*r*w*i*d*ē
+PNWGmcAToUBeforeM [no-change]: *g*á*r*w*i*d*ē
+PNWGmcLongELowering [no-change]: *g*á*r*w*i*d*ē
+PNWGmcNStemNLoss [no-change]: *g*á*r*w*i*d*ē
+PWGmcEarlyIApocope [no-change]: *g*á*r*w*i*d*ē
+PWGmcFinalOrLowering [no-change]: *g*á*r*w*i*d*ē
+PWGmcCoronalWAssimilation [no-change]: *g*á*r*w*i*d*ē
+OEWWSimplification [no-change]: *g*á*r*w*i*d*ē
+PWGmcIjContraction [no-change]: *g*á*r*w*i*d*ē
+PNWGmcULowering [no-change]: *g*á*r*w*i*d*ē
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *g*á*r*w*i*d*ē
+PNWGmcFinalLongORaising [no-change]: *g*á*r*w*i*d*ē
+EAFFinalZDeletion [no-change]: *g*á*r*w*i*d*ē
+PWGmcFinalBareALoss [no-change]: *g*á*r*w*i*d*ē
+FON [no-change]: *g*á*r*w*i*d*ē
+OEHeavySyllableNasalApocope [no-change]: *g*á*r*w*i*d*ē
+FNG [no-change]: *g*á*r*w*i*d*ē
+PWGmcJGemination [no-change]: *g*á*r*w*i*d*ē
+PWGmcSyllabicJ [no-change]: *g*á*r*w*i*d*ē
+PNWGmcPreconsonantalXLoss [no-change]: *g*á*r*w*i*d*ē
+EAFLThVoicing [no-change]: *g*á*r*w*i*d*ē
+PWGmcDentalHardening [no-change]: *g*á*r*w*i*d*ē
+FW [no-change]: *g*á*r*w*i*d*ē
+PNWGmcILowering [no-change]: *g*á*r*w*i*d*ē
+PNWGmcStressedMonosyllableORaising [no-change]: *g*á*r*w*i*d*ē
+PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*r*w*i*d*ē
+MonosyllabicFinalZLoss [no-change]: *g*á*r*w*i*d*ē
+EAFRhotacism [no-change]: *g*á*r*w*i*d*ē
+PNWGmcMnDissimilation [no-change]: *g*á*r*w*i*d*ē
+EAFNasalSpirantLengthening [no-change]: *g*á*r*w*i*d*ē
+EAFNasalSpirantLoss [no-change]: *g*á*r*w*i*d*ē
+EAFHiatusWInsertion [no-change]: *g*á*r*w*i*d*ē
+EAFLongANasalRounding [no-change]: *g*á*r*w*i*d*ē
+EAFNasalizedLowRounding [no-change]: *g*á*r*w*i*d*ē
+EAFLongAFronting [no-change]: *g*á*r*w*i*d*ē
+OEStressFootContext [no-change]: *g*á*r*w*i*d*ē
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *g*á*r*w*i*d*ē
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *g*á*r*w*i*d*ē
+OEAuBrightening [no-change]: *g*á*r*w*i*d*ē
+OEEwLongDiphthong [no-change]: *g*á*r*w*i*d*ē
+OEJWWSimplification [no-change]: *g*á*r*w*i*d*ē
+OEJGlideIO [no-change]: *g*á*r*w*i*d*ē
+OEDiphthongLeveling [no-change]: *g*á*r*w*i*d*ē
+SC047NarrowAw [no-change]: *g*á*r*w*i*d*ē
+OECompoundLinkingSyncope [no-change]: *g*á*r*w*i*d*ē
+OEStripSecondaryStress [no-change]: *g*á*r*w*i*d*ē
+OEInterStressRaising [no-change]: *g*á*r*w*i*d*ē
+OEWICombinativeUUmlaut [no-change]: *g*á*r*w*i*d*ē
+NWGmcInStemNLoss [no-change]: *g*á*r*w*i*d*ē
+PWGmcSurvivingBimoricOUnrounding [no-change]: *g*á*r*w*i*d*ē
+EAFBrighteningUnstressed [no-change]: *g*á*r*w*i*d*ē
+EAFBrightening: *g*æ*r*w*i*d*ē
+EAFBrighteningLongFinal [no-change]: *g*æ*r*w*i*d*ē
+OEBreaking: *g*ea*r*w*i*d*ē
+OEVelarFricativePalatalization [no-change]: *g*ea*r*w*i*d*ē
+OEARestoration [no-change]: *g*ea*r*w*i*d*ē
+OESecondaryNasalization [no-change]: *g*ea*r*w*i*d*ē
+SieversLawSyncope [no-change]: *g*ea*r*w*i*d*ē
+OESkPalatalization [no-change]: *g*ea*r*w*i*d*ē
+OEVelarPalatalization: *ʝ*ea*r*w*i*d*ē
+OEPrefixAReduction [no-change]: *ʝ*ea*r*w*i*d*ē
+OEPostVelarWLoss [no-change]: *ʝ*ea*r*w*i*d*ē
+OEWsPalatalDiphthongization [no-change]: *ʝ*ea*r*w*i*d*ē
+OEIUmlaut: *ʝ*ie*r*w*i*d*ē
+OEWLossBeforeI: *ʝ*ie*r*i*d*ē
+SC047FinalIi [no-change]: *ʝ*ie*r*i*d*ē
+OELatePalatalDiphthong [no-change]: *ʝ*ie*r*i*d*ē
+OEJClusterCoalescence [no-change]: *ʝ*ie*r*i*d*ē
+OEBackMutation [no-change]: *ʝ*ie*r*i*d*ē
+OEWsPalatalUmlaut [no-change]: *ʝ*ie*r*i*d*ē
+OEWeakTailNasalLoss [no-change]: *ʝ*ie*r*i*d*ē
+OEWeightMarkers [no-change]: *ʝ*ie*r*i*d*ē
+OENonHighSyn [no-change]: *ʝ*ie*r*i*d*ē
+PGmcBAllophony [no-change]: *ʝ*ie*r*i*d*ē
+OEMedLongShort [no-change]: *ʝ*ie*r*i*d*ē
+OEHighVowelApocope [no-change]: *ʝ*ie*r*i*d*ē
+OEMedialSyncope [no-change]: *ʝ*ie*r*i*d*ē
+OEHighLinkSyncope [no-change]: *ʝ*ie*r*i*d*ē
+OELAdjacentSyncope [no-change]: *ʝ*ie*r*i*d*ē
+OEHighStressDecode [no-change]: *ʝ*ie*r*i*d*ē
+OEDentalAssimilation [no-change]: *ʝ*ie*r*i*d*ē
+OEPreconsonantalDegemination [no-change]: *ʝ*ie*r*i*d*ē
+OEEarlyOShortening [no-change]: *ʝ*ie*r*i*d*ē
+OEUnstressedFrontingEarly [no-change]: *ʝ*ie*r*i*d*ē
+OELateOShortening [no-change]: *ʝ*ie*r*i*d*ē
+OEMedUnstressedORaising [no-change]: *ʝ*ie*r*i*d*ē
+OEFinalUnstressedOLowering [no-change]: *ʝ*ie*r*i*d*ē
+OEUnstressedLongVowelShortening: *ʝ*ie*r*i*d*e
+OEUnstressedAEMerger [no-change]: *ʝ*ie*r*i*d*e
+OEMedUnstressedILowering1: *ʝ*ie*r*e*d*e
+OEMedUnstressedILowering [no-change]: *ʝ*ie*r*e*d*e
+OEMedUnstressedULowering [no-change]: *ʝ*ie*r*e*d*e
+OEPrefixIReduction [no-change]: *ʝ*ie*r*e*d*e
+OEWeakTailReduction [no-change]: *ʝ*ie*r*e*d*e
+OEJLossAfterHeavy [no-change]: *ʝ*ie*r*e*d*e
+OEFinalGeminateSimplification [no-change]: *ʝ*ie*r*e*d*e
+OEJStrengtheningAfterFrontDiphthong [no-change]: *ʝ*ie*r*e*d*e
+OEIntervocalicJVocalization [no-change]: *ʝ*ie*r*e*d*e
+OEUnstressedEIContraction [no-change]: *ʝ*ie*r*e*d*e
+OEWeightCleanup [no-change]: *ʝ*ie*r*e*d*e
+OEHLoss [no-change]: *ʝ*ie*r*e*d*e
+OEContraction [no-change]: *ʝ*ie*r*e*d*e
+OERMetathesis [no-change]: *ʝ*ie*r*e*d*e
+OEEpentheticVowel [no-change]: *ʝ*ie*r*e*d*e
+OELateUnstressedAgSuffix [no-change]: *ʝ*ie*r*e*d*e
+OEPalatalFricativeMerger: *j*ie*r*e*d*e
+OECjCleanup [no-change]: *j*ie*r*e*d*e
+OEXsMerge [no-change]: *j*ie*r*e*d*e
+OEWsIoMerger [no-change]: *j*ie*r*e*d*e
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography: ġ*ie*r*e*d*e
+OEWsPalatalGlide [no-change]: ġ*ie*r*e*d*e
+OldEnglishRemoveStars: ġierede
+OldEnglishSurface [no-change]: ġierede
+
 --- rain ---
 PROTO: *régną
 EXPECTED: reġn
@@ -43602,7 +43742,7 @@ OldEnglishSurface [no-change]: wyrm
 PROTO: *wúndōdē
 EXPECTED: wundude
 OUTPUTS: wundude
-NOTE: Paradigm-cell 3.sg.pret.ind. of wundian (weak II), attested in the Pastoral Care itself: "ne wundude he ðæs lichoman" (Bosworth-Toller s.v. wundian). Stausland Johnsen 2015: 28-29 (6a): *wundōdē > pre-OE shortening *wundode (SC071) > medial raising wundude (SC099, his law); Hatton 20 attests the wund- paradigm variation wundad ~ wundud (2015: 20 (2b)) and medial-syllable u as the regular outcome (2015: 31, Figure 4). The medial u then survives the 9th-c. u > o lowering (SC040) by the Campbell §373 vowel-harmony restriction (preceding accented u).
+NOTE: Published weak-II third singular preterite comparison from Proto-West-Germanic *wundōdē (Stausland Johnsen 2015 pp. 28–31, (6a)). The Pastoral Care surgeon passage has present wundað; no exact primary locator for wundude is verified. The PGmc citation is Ringe's trimoric infinitive (2017 pp. 284–285).
 
 
 ## Section 1: Proto-Germanic consonant inheritance

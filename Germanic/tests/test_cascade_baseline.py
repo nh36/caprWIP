@@ -469,8 +469,14 @@ class LegacySubsetTests(unittest.TestCase):
         previous = mod.read_baseline(
             BASELINE_DIR / "cascade_baseline_outputs_pre_sc083_call_retirement.tsv",
             BASELINE_DIR / "cascade_baseline_summary_pre_sc083_call_retirement.json")
-        current = mod.read_baseline(BASELINE_DIR / "cascade_baseline_outputs.tsv",
-                                    BASELINE_DIR / "cascade_baseline_summary.json")
+        post_retirement = "50aa5b1a61419e7438227e1d8b7ed34112e05cd9"
+        frozen = [BASELINE_DIR / f"cascade_baseline_{kind}_pre_sc001_weak_preterite.{suffix}"
+                  for kind, suffix in (("outputs", "tsv"), ("summary", "json"))]
+        for path, name in zip(frozen, ("cascade_baseline_outputs.tsv", "cascade_baseline_summary.json")):
+            historical = BASELINE_DIR.relative_to(REPO_ROOT) / name
+            self.assertEqual(path.read_bytes(), subprocess.check_output(
+                ["git", "show", f"{post_retirement}:{historical}"], cwd=REPO_ROOT))
+        current = mod.read_baseline(*frozen)
         approval = json.loads((BASELINE_DIR / "approved_sc083_call_retirement.json").read_text())
         self.assertEqual(mod.approved_retirement_records(BASELINE_DIR), [approval["record"]])
         self.assertEqual(approval["record"]["row_id"], "2342")
@@ -484,12 +490,26 @@ class LegacySubsetTests(unittest.TestCase):
         prior_source = subprocess.check_output(
             ["git", "show", f"89034dad5620a6b6d05188ec2647dfeb3f06ee4a:{corpus}"],
             cwd=REPO_ROOT, text=True)
-        with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
-            after = list(csv.DictReader(stream, delimiter="\t"))
+        after_source = subprocess.check_output(
+            ["git", "show", f"{post_retirement}:{corpus}"], cwd=REPO_ROOT, text=True)
+        after = list(csv.DictReader(after_source.splitlines(), delimiter="\t"))
         mod.validate_retirement_source(prior_source, after, approval)
         with self.assertRaisesRegex(ValueError, "remain present as research only"):
             mod.validate_retirement_source(prior_source, [r for r in after if r["ID"] != "2342"],
                                            approval)
+        live = mod.read_baseline(BASELINE_DIR / "cascade_baseline_outputs.tsv",
+                                 BASELINE_DIR / "cascade_baseline_summary.json")
+        expansion = json.loads((BASELINE_DIR / "approved_sc001_weak_preterite_expansion.json").read_text())
+        mod.validate_expansion_transition(current, live, expansion)
+        with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
+            rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
+        old_rows = {r["ID"]: r for r in after}
+        self.assertEqual(rows.keys() - old_rows.keys(), {"2345"})
+        self.assertEqual(old_rows.keys() - rows.keys(), set())
+        self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, {"2327"})
+        self.assertEqual({k for k, v in old_rows["2327"].items() if v != rows["2327"][k]},
+                         {"NOTE", "PROTO"})
+        self.assertEqual(rows["2327"]["PROTO"], "*wúndôną")
 
     def test_later_admitted_migration_is_checked_but_not_added_to_legacy(self):
         import copy

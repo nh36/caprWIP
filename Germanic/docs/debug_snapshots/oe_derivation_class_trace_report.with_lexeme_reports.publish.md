@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (319) ===
+=== DERIVATION_CLASS: regular (320) ===
 
 
 
@@ -4771,6 +4771,80 @@ English Proto Input: *úxsô
 ### Orthography & surface
 
 Outcome: oxa
+# prepare
+PROTO: *gárwidē
+EXPECTED: ġierede
+OUTPUTS: ġierede
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *gárwidē
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *gærwidē<br>OE Breaking: *gearwidē<br>OE Velar Palatalization: *ʝearwidē<br>OE I Umlaut: *ʝierwidē<br>OE W Loss Before I: *ʝieridē<br>OE Unstressed Long Vowel Shortening: *ʝieride<br>OE Med Unstressed I Lowering1: *ʝierede<br>OE Palatal Fricative Merger: *jierede |
+
+
+
+### Orthography & surface
+
+Old English Orthography: ġ*ierede
+Outcome: ġierede
+
+
+
+### Lexeme report
+
+#### A simplex third singular
+
+The Exeter Book's gospel-book riddle has *ġierede* ‘adorned’. The
+singular *hæleð* ‘man’ is the subject of coordinated narrative
+verbs, and the book is the object adorned with gold. The manuscript
+spelling is *gierede*, with no prefix. This is a finite preterite,
+not the predicative participle of the *Pastoral Care*. The late
+West Saxon transmission supplies the written form but does not
+locate the original composition [@KrappDobbie1936, pp. 193--194,
+Riddle 26, l. 13].
+
+The class-I verb is inherited. The Proto-Germanic infinitive
+\emph{*gárwijaną} supplies the citation; the form compared here is the
+third singular \emph{*gárwidē}. Old Saxon *gerwida* ‘prepared’ and
+Old High German *garota* ‘prepared’ support the inherited past.
+Ringe and Taylor reconstruct the same third singular for
+Proto-Germanic and Proto-West-Germanic. They distinguish it from
+the Proto-West-Germanic first singular in \emph{*-da}, and adduce Old
+Norse *gørði* ‘did’ and runic *tawidē* ‘made’ in the history of the
+ending [@Ringe2017, pp. 250, 283; @RingeTaylor2014, pp. 258--260, 299].
+
+#### One stem, different syllable histories
+
+In *ġierwan* ‘prepare’, early syncope before the glide takes away
+the weak vowel that would have conditioned loss of the labial.
+The finite forms retain syllabic \emph{*i} at the corresponding
+point. In the preterite, i-mutation gives \emph{*ġierwidǣ}; then
+[SC054 OEWLossBeforeI](#rule-OEWLossBeforeI) removes the labial
+after the rhotic. The first syllable is now light, so later syncope
+does not remove medial \emph{*i}. This is why the two weak vowels of
+*ġierede* survive as *e*. Both models derive this sequence from the
+inherited input. The first syllable does not undergo the disputed
+short stressed hiatus contraction: the rhotic separates the vowels
+[@Campbell1959, pp. 166--167, 327--328;
+@RingeTaylor2014, pp. 258--260].
+
+The West Germanic simplex present \emph{*gárwiþi} illustrates the
+same loss after a consonant. Its regular prediction *ġiereþ*
+‘prepares’ is not a second primary token established here.
+Hatton *ġeġierede* and Cotton *ġeġirede* ‘clad’, by contrast, are
+prefixed plural participles. The spelling of the finite past and
+the stem of the participle agree in lacking the labial, but do
+not identify the participle's ending with the finite ending.
+Its strong adjectival plural can continue \emph{*-ai > *-ē};
+this does not date the addition of the prefix to this verb.
+The simplex past tests the regular phonology without assuming an
+ancestral date for the fully prefixed form [@Sweet1871, pp. 92--93;
+@RingeTaylor2014, pp. 25, 258--260].
 # rain
 PROTO: *régną
 EXPECTED: reġn
@@ -8068,17 +8142,19 @@ locator for the exact preterite spelling remains to be established
 
 #### The medial vowel
 
-Stausland Johnsen compares the preterite \emph{*wundōdē} with a
+Stausland Johnsen compares Proto-West-Germanic \emph{*wundōdē} with a
 participial form ending in \emph{*u}. After shortening, the vowel of
 the preterite remains medial and is shorter than the vowel of the
 participle after its final high vowel falls. The proposed raising of
 the medial vowel gives *wundude*; the participial counterpart with
 a final reduced syllable has *a*, not the same development. The
-derivational input writes the root stress explicitly; the contrasting
-participle is not substituted for it
-[@StauslandJohnsen2015, pp. 28--31].
+derivational input writes the root stress explicitly. The Proto-Germanic
+citation is the infinitive, whose trimoric vowel is written *ô* here;
+neither this infinitive nor the contrasting participle replaces the
+selected later preterite [@Ringe2017, pp. 284--285;
+@StauslandJohnsen2015, pp. 28--31].
 
-All three models distinguish shortening from
+Both models distinguish shortening from
 [SC099 OEMedUnstressedORaising](#rule-OEMedUnstressedORaising):
 \emph{*wúndōdē} passes through \emph{*wúndodē} and
 \emph{*wúndudē} before the final vowel becomes *e*. The retained

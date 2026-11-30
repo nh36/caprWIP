@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (319) ===
+=== DERIVATION_CLASS: regular (320) ===
 
 
 
@@ -4365,6 +4365,32 @@ Outcome: oxa
 
 
 
+# prepare
+PROTO: *gárwidē
+EXPECTED: ġierede
+OUTPUTS: ġierede
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *gárwidē
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *gærwidē<br>OE Breaking: *gearwidē<br>OE Velar Palatalization: *ʝearwidē<br>OE I Umlaut: *ʝierwidē<br>OE W Loss Before I: *ʝieridē<br>OE Unstressed Long Vowel Shortening: *ʝieride<br>OE Med Unstressed I Lowering1: *ʝierede<br>OE Palatal Fricative Merger: *jierede |
+
+
+
+### Orthography & surface
+
+Old English Orthography: ġ*ierede
+Outcome: ġierede
+
+NOTE: Third singular weak-I preterite gierede ‘adorned’, Exeter Book fol. 107r, Riddle 26 line 13. The simplex contrasts with the protected infinitive and the prefixed adjectival plural.
+
+
+
 # rain
 PROTO: *régną
 EXPECTED: reġn
@@ -7514,7 +7540,7 @@ English Proto Input: *wúndōdē
 
 Outcome: wundude
 
-NOTE: Paradigm-cell 3.sg.pret.ind. of wundian (weak II), attested in the Pastoral Care itself: "ne wundude he ðæs lichoman" (Bosworth-Toller s.v. wundian). Stausland Johnsen 2015: 28-29 (6a): *wundōdē > pre-OE shortening *wundode (SC071) > medial raising wundude (SC099, his law); Hatton 20 attests the wund- paradigm variation wundad ~ wundud (2015: 20 (2b)) and medial-syllable u as the regular outcome (2015: 31, Figure 4). The medial u then survives the 9th-c. u > o lowering (SC040) by the Campbell §373 vowel-harmony restriction (preceding accented u).
+NOTE: Published weak-II third singular preterite comparison from Proto-West-Germanic *wundōdē (Stausland Johnsen 2015 pp. 28–31, (6a)). The Pastoral Care surgeon passage has present wundað; no exact primary locator for wundude is verified. The PGmc citation is Ringe's trimoric infinitive (2017 pp. 284–285).
 
 
 

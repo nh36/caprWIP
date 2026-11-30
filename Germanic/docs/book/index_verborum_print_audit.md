@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2635
-- Internal production unique forms: 1295
-- Printed main occurrences: 2544
-- Printed main unique forms: 1285
+- Internal production occurrences: 2640
+- Internal production unique forms: 1299
+- Printed main occurrences: 2549
+- Printed main unique forms: 1289
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,10 +15,10 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1300 | 560 |
-| Proto-Germanic | 1059 | 591 |
+| Old English | 1301 | 561 |
+| Proto-Germanic | 1061 | 593 |
 | Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 17 | 8 |
+| Proto-West Germanic | 19 | 9 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 30 | 21 |
@@ -36,9 +36,9 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 431 |
-| source_protoform | 414 |
-| selected_input | 567 |
+| target_form | 432 |
+| source_protoform | 417 |
+| selected_input | 568 |
 | comparison_form | 904 |
 | evidence_form | 228 |
 
@@ -65,7 +65,7 @@
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1303
+- Unique printed entries: 1307
 - Print anomaly rows: 51
 - Hard print anomalies: 0
 
@@ -131,6 +131,7 @@
 | pwgmc | `*skuldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*skúldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*timbr` | timbr | 2 | comparison_form |
+| pwgmc | `*wúndōdē` | wundode | 2 | selected_input; source_protoform |
 | goth | `badi` | badi | 1 | comparison_form |
 | goth | `baíram` | bairam | 1 | evidence_form |
 | goth | `brusts` | brusts | 1 | comparison_form |

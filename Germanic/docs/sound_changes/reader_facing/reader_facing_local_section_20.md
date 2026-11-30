@@ -6249,7 +6249,11 @@ two vowels. Early syncope in \emph{*-CijV-} protects the *w* of *ġierwan*
 ‘prepare’; syllabic \emph{*i} in the finite stem instead permits loss
 after a consonant. In the past this opens the preceding syllable,
 and the medial vowel survives the later general syncope after a light
-syllable. Hatton *ġeġierede* and Cotton
+syllable. The Exeter Book directly attests the simplex preterite
+*ġierede* ‘adorned’ in Riddle 26. The inherited third singular
+\emph{*gárwidē} gives this outcome in both models
+[@KrappDobbie1936, pp. 193--194, l. 13;
+@RingeTaylor2014, pp. 258--260, 299]. Hatton *ġeġierede* and Cotton
 *ġeġirede* ‘clad’, agreeing with plural *sacerdas* ‘priests’, directly
 attest the labial-less stem in a participle, not the simplex finite
 preterite [@Sweet1871, pp. 92--93; @RingeTaylor2014, pp. 258--260,

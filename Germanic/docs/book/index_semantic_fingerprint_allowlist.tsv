@@ -502,3 +502,10 @@ add	pgmc	*sḗaną	source_protoform	lexical_protoform	sow — OE sāwan	SC086 We
 add	pgmc	*wúndōdē	source_protoform	lexical_protoform	wound — OE wundude	SC086 West Saxon integration: selected cell and lexical publication.	
 add	pwgmc	*gakáwiθi	selected_input	trace_proto_input	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
 add	pwgmc	*gakáwiθi	source_protoform	lexical_protoform	call — OE ġeċīġð	SC086 West Saxon integration: selected cell and lexical publication.	
+add	oe	ġierede	target_form	lexical_heading	prepare — OE ġierede	SC001 weak preterite: attested simplex selected.	
+add	pgmc	*gárwidē	selected_input	trace_proto_input	prepare — OE ġierede	SC001 weak preterite: inherited third singular.	
+add	pgmc	*gárwidē	source_protoform	lexical_protoform	prepare — OE ġierede	SC001 weak preterite: inherited third singular.	
+add	pgmc	*gárwijaną	source_protoform	lexical_proto	prepare — OE ġierede	SC001 weak preterite: comparative infinitive.	
+add	pgmc	*wúndôną	source_protoform	lexical_proto	wound — OE wundude	SC001 weak preterite: comparative trimoric infinitive.	
+add	pwgmc	*wúndōdē	selected_input	trace_proto_input	wound — OE wundude	SC001 weak preterite: published West Germanic input.	
+add	pwgmc	*wúndōdē	source_protoform	lexical_protoform	wound — OE wundude	SC001 weak preterite: published West Germanic input.	

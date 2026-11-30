@@ -1,18 +1,18 @@
 # Old English lexeme-report coverage audit
 
-- Total OE rows with real counterpart: 398
+- Total OE rows with real counterpart: 399
 - Manifest entries loaded: 12
-- Rows requiring lexeme report: 177
-- Required rows with published SOURCE: 40
+- Rows requiring lexeme report: 178
+- Required rows with published SOURCE: 41
 - Required rows with no published SOURCE: 137
-- Rows selected independently for philological discussion: 30
+- Rows selected independently for philological discussion: 31
 - Required rows with manifest-backed production reports: 11
-- Required rows with source material available but no manifest-backed production report: 165
+- Required rows with source material available but no manifest-backed production report: 166
 - Required rows with no source material found: 1
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 94
+- Regular rows with NOTE (report required): 95
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -24,7 +24,7 @@
 | known_unmodelled | 2 | 2 | 2 | 0 | 0 |
 | late_analogy | 28 | 28 | 4 | 24 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 319 | 98 | 0 | 97 | 1 |
+| regular | 320 | 99 | 0 | 98 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -61,6 +61,7 @@
 | 2339 | dart | sċytel | regular | yes | certified_editorial_source | - | model_entries/2339-dart-sċytel.model.md | NOTE, philological=dart-hvd-regression |
 | 2343 | see | sēon | regular | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, philological=see-medial-labiovelar |
 | 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
+| 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 
 ## Required rows with manifest-backed production reports
 
@@ -247,6 +248,7 @@
 | 2341 | kin | cynnes | regular | yes | source_material | - | model_entries/2341-kin-cynn.model.md, model_entries/2341-kin-cynn.source_ledger.md | NOTE |
 | 2343 | see | sēon | regular | yes | certified_editorial_source | - | model_entries/2343-see-sēon.model.md | NOTE, philological=see-medial-labiovelar |
 | 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
+| 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 
 ## Required rows with no source material found
 
@@ -368,7 +370,7 @@
 | 2106 | list | līste | regular | no | source_material | - | archive/dev_notes_slices/2106-list-līste.md | none |
 | 2108 | liver | lifer | regular | no | source_material | - | archive/dev_notes_slices/2108-liver-lifer.md | none |
 | 2110 | loath | lāþ | regular | no | source_material | - | archive/dev_notes_slices/2110-loath-lāþ.md | none |
-| 2111 | lock | loc | regular | no | source_material | - | archive/dev_notes_slices/1935-ball-beall.md, archive/dev_notes_slices/1947-bid-bēodan.md, archive/dev_notes_slices/1948-bid-bid.md, archive/dev_notes_slices/2111-lock-loc.md, dev_notes_slices/README.md, model_entries/1936-ban-bannes.source_ledger.md, model_entries/1946-berry-berġes.source_ledger.md, model_entries/2011-find-fundene.source_ledger.md, model_entries/2138-net-nett.source_ledger.md, model_entries/citation_locator_closure_audit.md, model_entries/citation_locator_conditional_sources_report.md, model_entries/citation_locator_full_corpus_high_confidence_report.md, model_entries/citation_locator_pilot_01_report.md, model_entries/citation_locator_rescue_pilot_02_report.md, model_entries/citation_locator_source_inventory.md, pgmc_integration/errata.md, pgmc_integration/source-checks.md, pgmc_reconstructions/reading_progress.md, writing_skill/README.md, writing_skill/reviewer_checklist.md, writing_skill/source_ledger_template.md | none |
+| 2111 | lock | loc | regular | no | source_material | - | archive/dev_notes_slices/1935-ball-beall.md, archive/dev_notes_slices/1947-bid-bēodan.md, archive/dev_notes_slices/1948-bid-bid.md, archive/dev_notes_slices/2111-lock-loc.md, dev_notes_slices/README.md, model_entries/1936-ban-bannes.source_ledger.md, model_entries/1946-berry-berġes.source_ledger.md, model_entries/2011-find-fundene.source_ledger.md, model_entries/2138-net-nett.source_ledger.md, model_entries/2345-prepare-ġierede.source_ledger.md, model_entries/citation_locator_closure_audit.md, model_entries/citation_locator_conditional_sources_report.md, model_entries/citation_locator_full_corpus_high_confidence_report.md, model_entries/citation_locator_pilot_01_report.md, model_entries/citation_locator_rescue_pilot_02_report.md, model_entries/citation_locator_source_inventory.md, pgmc_integration/errata.md, pgmc_integration/source-checks.md, pgmc_reconstructions/reading_progress.md, writing_skill/README.md, writing_skill/reviewer_checklist.md, writing_skill/source_ledger_template.md | none |
 | 2112 | lock | locc | regular | no | source_material | - | archive/dev_notes_slices/2112-lock-locc.md | none |
 | 2113 | louse | lūs | regular | no | source_material | - | archive/dev_notes_slices/2113-louse-lūs.md, model_entries/2113-louse-lūs.model.md, model_entries/2113-louse-lūs.source_ledger.md | none |
 | 2115 | lust | lust | regular | no | source_material | - | archive/dev_notes_slices/2115-lust-lust.md | none |
@@ -502,7 +504,7 @@
 - archive/packets/2138-net-nett.md -> ambiguous among 1943:beġinnan, 2057:hierfest
 - model_entries/2061-hay-hīeġ.model.md -> ambiguous among 2061:hīeġ, 2282:west
 - model_entries/2117-make-macian.source_ledger.md -> ambiguous among 2117:macian, 2282:west
-- model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2111:loc, 2327:wundude
+- model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2111:loc, 2282:west, 2327:wundude
 - model_entries/2329-betray-lǣwan.source_ledger.md -> ambiguous among 2282:west, 2329:lǣwan
 - pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six, 2282:west
 - pgmc_integration/examples/2330-thought.md -> ambiguous among 1992:dor, 2301:word

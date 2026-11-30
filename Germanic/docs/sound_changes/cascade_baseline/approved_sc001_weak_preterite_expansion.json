@@ -1,0 +1,27 @@
+{
+  "adjudication": "SC001",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc001-adjudication.md",
+  "transition_id": "weak_preterite",
+  "previous_summary": {
+    "outputs_sha256": "82a1a27d17fc92d7a8135a7eeab1d6d22a7bd47f90aa2944a3ddc11f9c9393f5",
+    "lexical_outputs_sha256": "8847c508d8598dbde23650f8868dfb3728776be05002eb97368440c3f4841fcd",
+    "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "additions": [
+    {
+      "row_id": "2345",
+      "concept": "prepare",
+      "proto": "*gárwidē",
+      "proto_norm": "gárwidē",
+      "fst_input": "gárwidē",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "ġierede",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "ġierede"
+    }
+  ]
+}

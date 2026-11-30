@@ -35,6 +35,15 @@ def west_saxon_sources():
 
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    retired_call = parse_defines(subprocess.check_output(
+        ["git", "show", "50aa5b1a61419e7438227e1d8b7ed34112e05cd9:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    compact = lambda body: "".join(body.split())
+    assert current.keys() == retired_call.keys()
+    extra_cell = "[pgrmPrefix | 0] PGCellRoot PGCellStem* [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] | i:{*i} d:{*d} ē:{*ē}]"
+    for name in retired_call:
+        expected = extra_cell if name == "SC047ExtraCell" else retired_call[name].body
+        assert compact(current[name].body) == compact(expected), name
     previous = parse_defines(subprocess.check_output(
         ["git", "show", "ab20881f795d3a8687d6a5ec90a448818ea48376:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
@@ -42,11 +51,10 @@ def before_compatibility_retirement(current):
              "SC047NarrowAw", "SC047FinalOi", "SC047FinalIi", "SC047ExtraCell",
              "SC047ProtoInput", "FW", "FON", "FNG"}
     wrapped = {"EnglishProtoToOE", "OldEnglishCore", "EnglishReflexes"}
-    assert current.keys() - previous.keys() == added
-    assert not previous.keys() - current.keys()
-    compact = lambda body: "".join(body.split())
+    assert retired_call.keys() - previous.keys() == added
+    assert not previous.keys() - retired_call.keys()
     for name in previous.keys() - wrapped:
-        assert compact(current[name].body) == compact(previous[name].body), name
+        assert compact(retired_call[name].body) == compact(previous[name].body), name
     return previous
 
 
@@ -231,7 +239,8 @@ def test_live_gate_accepts_unselected_source_cells_without_repairing_their_histo
     import oe_pipeline
     assert check_build_manifest(
         oe_pipeline.expected_snapshot_bins() + ["old_english.bin"], layout()) == []
-    forms = ["gúmanų", "gúmamaz", "gúmammaz", "gúmonmiz", "gúmonų", "gúmaniz"]
+    forms = ["gúmanų", "gúmamaz", "gúmammaz", "gúmonmiz", "gúmonų", "gúmaniz",
+             "gárwidē", "stráwidē", "léwidē", "gagárwidē", "wúndōdē", "gárwudē"]
     gate = oe_pipeline.stage_for("SC047ProtoInput").snapshot_bin
     result = run_in_runner(
         "flookup -i " + gate, input="\n".join(forms) + "\n",
@@ -243,7 +252,7 @@ def test_live_gate_accepts_unselected_source_cells_without_repairing_their_histo
             if output != "+?" and output not in observed[form]:
                 observed[form].append(output)
     for form in forms:
-        assert observed[form] == ["*" + "*".join(form)]
+        assert observed[form] == ([] if form == "gárwudē" else ["*" + "*".join(form)])
     # Admission is not evidence that the whole paradigm is implemented.
     candidate = report()["admitted_source_cells"]
     assert candidate["guma_acc_RTaylor"] == ["gumn"]

@@ -9,6 +9,9 @@ controlled-adoption interface accepted in `80c2ab6d`, `8fe135d1`,
 `81091889`. Decision prepared3 November2026. Historical stage, scope
 and confidence remain blank: this parser is not a sound law.
 
+For the later class-I *-idē* extension, see the
+[weak-preterite admission follow-up](sc001-weak-preterite-admission.md).
+
 ## Question
 
 Does the compiled productive parser assign at most one distinct internal
