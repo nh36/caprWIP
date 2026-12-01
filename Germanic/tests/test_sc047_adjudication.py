@@ -35,11 +35,23 @@ def west_saxon_sources():
 
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    before_geminate = parse_defines(subprocess.check_output(
+        ["git", "show", "9ac2b54f5367e34db05d765fa51abd45508f64ca:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    compact = lambda body: "".join(body.split())
+    assert current.keys() == before_geminate.keys()
+    for name, definition in before_geminate.items():
+        expected = compact(definition.body)
+        if name == "OEPostVelarWLoss":
+            assert expected.endswith("EnglishStarVocalic])")
+            expected = expected[:-2] + (
+                ",EnglishStarVocalic[{*x}|{*ç}][{*x}|{*ç}]_EnglishStarVocalic])")
+        assert compact(current[name].body) == expected, name
+
     retired_call = parse_defines(subprocess.check_output(
         ["git", "show", "50aa5b1a61419e7438227e1d8b7ed34112e05cd9:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
-    compact = lambda body: "".join(body.split())
-    assert current.keys() == retired_call.keys()
+    assert before_geminate.keys() == retired_call.keys()
     weak_preterite = parse_defines(subprocess.check_output(
         ["git", "show", "d025170ef39772d71768deb52ad1ba24aa9715b0:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
@@ -55,7 +67,7 @@ def before_compatibility_retirement(current):
             "[", "[{*īo} {*a} -> {*īo}, {*īo} {*æ} -> {*īo},", 1),
     }
     for name in weak_preterite:
-        assert compact(current[name].body) == compact(
+        assert compact(before_geminate[name].body) == compact(
             expected.get(name, weak_preterite[name].body)), name
     previous = parse_defines(subprocess.check_output(
         ["git", "show", "ab20881f795d3a8687d6a5ec90a448818ea48376:Germanic/fsts/germanic.txt"],
