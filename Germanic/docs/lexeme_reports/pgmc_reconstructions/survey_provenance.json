@@ -144,9 +144,9 @@
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/rt-page_accountability.tsv": "215e197dda9a45b2ddc9cd4bbea1dfd8036ac26144edf607214a9db145e7a3fa",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/rt-source_method.tsv": "be946f7dd9a8ae5f94dc4cb4a56dbb4e585e4fcfcbf80bf6a2c7837124505cc4",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/rt-token_boundary_review.tsv": "d79cfe81a3c2215b5f6f7dc6013651b9d4ed527daef7ed9c69d455ac54687198",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_scopes.tsv": "29e3e6d30e852d47d8b6bbd4053a6f2de37e77c61db6d640a52bf4817533b0d7",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_scopes.tsv": "8cd2968bd1de37b2fce47610c4b0fe1f8ab1817e91091fcd181bce33781dddf6",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/review_targets.tsv": "26b91e48165d53b1c5a3fd483ee901f0b14e12045f11bfdbb3334024835e06e5",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/sources.tsv": "f37849f37b1c2f8669be6eae8fb381b32261e5e20278fc1af34dbf5f36c2d1d6",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/sources.tsv": "79c7fcca28ae2722e438971b1d7a7af5343d8601e71724c679daf663bffa1b5d",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/attestation-census.md": "3a2a3d57fd7afef05a67b1b9b526428fe1382dc226e5c4bab4c6d078b38efd3f",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/morphology.md": "8d7bd3ae99d566100b8aca75265948df6a4642f60b16f995c37cd7eb4460c016",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/source-ledger.md": "69982cf4712e1486af55a9c71005c271334e97e66c480397358eaf36f0def6b5",
@@ -999,12 +999,11 @@
     "docs/references/versloot_2025_reconstructing_historical_phonology_of_oe.txt": "b2840038a3eea8205004c4f4d92b67494c5c2956b45bd2b1820a04ef875b3e52",
     "docs/references/vine_2019_greek_stomylos.txt": "2cc1ca95846b3bf5ac8ed42156f8eeb53e2306a1bca2987fac99fbbdab611004",
     "docs/references/waxenberger_2019_absolute_chronology_pre_oe_runic.txt": "94cbe811cf7b74d6f178dacc6795850d334e761112760fc857a756fff2474ab7",
-    "docs/refs.bib": "055aaa516760d37bb2b60a1408e678e1346b694080cfd009ed94c4354ddbcb57"
+    "docs/refs.bib": "eb875692cd140c6f0125ace11653e1e8c522c1f29a1949a487801cd1de315714"
   },
   "population": 406,
   "reading_scope_statuses": {
-    "reviewed": 26,
-    "verification_gap": 1
+    "reviewed": 27
   },
   "reason_targets": {
     "descriptive_bridge": 43,
@@ -1014,6 +1013,6 @@
   "required_reading_targets": 1415,
   "source_row_checks": 1452,
   "status": "incomplete",
-  "three_source_reading_pending": true,
+  "three_source_reading_pending": false,
   "unreviewed_analytical_rows": 0
 }

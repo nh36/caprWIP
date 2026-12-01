@@ -3629,10 +3629,11 @@ define OEPreconsonantalDegemNN [
 define OEPreconsonantalDegemination Ctx(OEPreconsonantalDegemTT .o. OEPreconsonantalDegemNN);
 
 # R/T §6.4.2: *w lost after non-initial velars (after palatalization).
-# Keep the stop cluster and the intervocalic voiceless singleton distinct.
+# Keep the stop cluster and the intervocalic voiceless fricatives distinct.
 define OEPostVelarWLoss Ctx([
     {*w} -> 0 || {*n} {*g} _,
-                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic
+                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic,
+                EnglishStarVocalic [{*x}|{*ç}] [{*x}|{*ç}] _ EnglishStarVocalic
 ]);
 
 define OEHLoss FootCtx([

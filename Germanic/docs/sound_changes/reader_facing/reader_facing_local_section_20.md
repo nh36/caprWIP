@@ -5989,26 +5989,41 @@ one successful derivation as independent proof of historical generality.
 ```foma
 define OEPostVelarWLoss Ctx([
     {*w} -> 0 || {*n} {*g} _,
-                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic
+                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic,
+                EnglishStarVocalic [{*x}|{*ç}] [{*x}|{*ç}] _ EnglishStarVocalic
 ]);
 ```
 
 West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. The later English loss of the glide after a noninitial dorsal accounts both for \emph{*singwan} > *singan* 'sing' and for the labial-less stage of \emph{*sehwan} > \emph{*seohan} > *sēon* 'see'. In ‘see’, the first loss leaves a dorsal, whose subsequent intervocalic deletion belongs to [SC085 OEHLoss](#rule-OEHLoss). The final contraction is another operation. The voiced comparison *sewen* 'seen' lacks a voiceless dorsal before *w* and is not an exception [@RingeTaylor2014, pp. 48–50, 178, 214–215, 315–317, 344–345; @Campbell1959, pp. 186–187].
 
-The hard stop of *þicce* 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for the two environments. It does not infer a date from the earlier successful computational insertion. The singleton-fricative environment accepts the two executable articulations of the voiceless singleton, but not a voiced consonant, a geminate or a word edge [@RingeTaylor2014, pp. 49–50, 214–215].
+The hard stop of *þicce* 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for
+the stop and fricative environments. Between vowels it removes the labial
+after either a singleton or a geminate voiceless dorsal, but not after a
+voiced consonant or at a word edge. The common implementation does not
+date the singleton and geminate losses to the same moment
+[@RingeTaylor2014, pp. 49--50, 214--215].
 
-In all three orders the simplex infinitive of ‘see’ reaches
+In both models the simplex infinitive of ‘see’ reaches
 \texttt{*s*éo*x*w*ą*n}; this rule yields \texttt{*s*éo*x*ą*n}.
 Dorsal loss then leaves hiatus, and [SC086 OEContraction](#rule-OEContraction)
 gives *sēon* 'see'. The endingless imperative *sēoh* 'strain!' is a
 nonapplication: it has a final dorsal and no labial for this rule
 to remove. Breaking gives \emph{*sīox}; [SC118 OEWsIoMerger](#rule-OEWsIoMerger)
-changes the nucleus without changing the dorsal. In contrast, the derived
-*seohhe* 'strainer' preserves a geminate dorsal after the labial is lost.
-That family distinguishes dorsal quantity but does not independently
-date fricative-geminate delabialization. The geminate extension is not
-implemented [@RingeTaylor2014, pp. 49, 178–179; @Seebold1970, pp. 327–328,
-389–390; @Campbell1959, p. 187].
+changes the nucleus without changing the dorsal.
+
+The derived *seohhe* 'strainer' supplies the geminate comparison. In the
+reconstructed West Germanic \emph{*sihhwā}, the glide left by the
+resolution of the labiovelar has already doubled the dorsal. Loss of
+the glide leaves both dorsal positions. They survive
+[SC085 OEHLoss](#rule-OEHLoss), which targets the singleton, and the
+short diphthong subsequently lowers under
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger). Wright's vocabulary gloss and
+the inflected *seohhan* 'strainer' in the estate equipment list are two
+cells of the same noun, not two independent examples of this
+gemination. The direct form tests the later changes; a full
+Proto-Germanic nominative is not established
+[@RingeTaylor2014, pp. 49, 178--179; @Seebold1970, pp. 389--390;
+@Wright1857, p. 24, l. 52; @Liebermann1886, p. 264, l. 18].
 
 ## West Saxon palatal diphthongization
 
@@ -8280,11 +8295,17 @@ vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
 
 #### The broken long high diphthong
 
-The infinitive of ‘thrive’ and its third singular subjunctive both
+The infinitive of ‘thrive’ and the plural subjunctive both
 gave \emph{*þīon} in West Saxon, but not from the same weak vowel.
 Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
 \emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
 and short *æ* each contracted with the preceding long \emph{*īo}.
+For the participle, the Hatton text of the *Pastoral Care* gives
+*ðionde* 'thriving', and the Cotton text gives *ðeonde* 'thriving'.
+The plural indicative
+*þeoþ* 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
+Neither is an attestation of the simplex infinitive [@Sweet1871, pp.
+86--87, l. 25; @Rhodes1889, p. 221, l. 1].
 The infinitive *onwrīon* ‘uncover’, also recorded in Kentish, gives
 an independent back-vowel comparison. The comparative forms place
 the long vowel before breaking; the spellings alone do not measure
@@ -8296,10 +8317,10 @@ quantity. In West Saxon the resulting \emph{*īo} later merged with
 The reconstructed simplex of ‘lend’ gives the same back-vowel
 development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and
 \emph{*lēon}. This does not derive a prefixed Old English witness.
-The exact short *æ* reconstruction for ‘thrive’ tests contraction
-at this stage; the complete executable subjunctive brings plain
-*e* to this boundary instead. The rule does not treat the two as
-interchangeable, nor does it absorb short high vowels
+The reconstructed short-*æ* comparison for ‘thrive’ tests contraction
+at this stage. The input grammar does not yet admit the full plural
+subjunctive reconstruction, and plain *e* is not a substitute for its
+short *æ*. The rule does not absorb short high vowels
 [@RingeTaylor2014, pp. 178--179, 315].
 
 #### Other sources of hiatus
@@ -8583,6 +8604,11 @@ Earlier West Saxon *onwrīon* ‘uncover’ and later *onwrēon* ‘uncover’
 therefore compare two contracted forms. The merger lowers the
 long diphthong; it does not remove a syllable
 [@RingeTaylor2014, pp. 315--316, 338--339].
+
+In the derived noun *seohhe* 'strainer', the labial disappears but the
+geminate survives. Here the same merger lowers short \emph{*io} in
+\emph{*siohhæ}, not a sequence of vowels left by dorsal loss
+[@RingeTaylor2014, pp. 178--179, 338--339].
 
 In the singular imperative *sēoh* ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives

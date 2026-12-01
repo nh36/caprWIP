@@ -399,7 +399,7 @@ class ReadingScopeTests(unittest.TestCase):
         with self.assertRaisesRegex(survey.SurveyError, "named scope"):
             self.validate()
 
-    def test_live_dispatch_is_valid_but_not_completed_research(self):
+    def test_live_dispatch_marks_the_bounded_reading_complete(self):
         corpus, sources, forms, reviews = survey.load()
         targets = survey.read_table(
             survey.ROOT / survey.DIRECTORY / "review_targets.tsv", survey.TARGET_COLUMNS)
@@ -408,23 +408,15 @@ class ReadingScopeTests(unittest.TestCase):
             completed = [scope for scope in scopes if scope["source_key"] == source]
             self.assertEqual(len(completed), expected)
             self.assertTrue(all(scope["status"] == "reviewed" for scope in completed))
-        self.assertEqual({scope["source_key"] for scope in scopes
-                          if scope["status"] != "reviewed"}, {"RingeTaylor2014"})
         rt_scopes = [scope for scope in scopes if scope["source_key"] == "RingeTaylor2014"]
         self.assertEqual(len(rt_scopes), 7)
-        self.assertEqual([scope["scope_id"] for scope in rt_scopes
-                          if scope["status"] != "reviewed"], ["rt-conventions"])
-        self.assertEqual(next(scope for scope in rt_scopes
-                              if scope["scope_id"] == "rt-conventions")["status"],
-                         "verification_gap")
         bounded_earthly = {"Campbell1959", "Toller1921", "HoggGrammar2011",
                           "Hogg1996", "Goering2023"}
         self.assertEqual({scope["source_key"] for scope in scopes},
                          set(survey.READING_SOURCES) | bounded_earthly)
         self.assertTrue(all(scope["status"] == "reviewed" for scope in scopes
                             if scope["source_key"] in bounded_earthly))
-        with self.assertRaisesRegex(survey.SurveyError, "INCOMPLETE"):
-            survey.require_reading_complete(corpus, sources, scopes, forms, targets, reviews)
+        survey.require_reading_complete(corpus, sources, scopes, forms, targets, reviews)
         self.assertEqual(sum(review["source_key"] in survey.CORE_SOURCES
                              for review in reviews), 812)
 
@@ -9186,7 +9178,7 @@ class FortyNinthAlignmentTests(unittest.TestCase):
             self.assertEqual(next(r for r in self.tables["rationales"] if r["rationale_id"] == rid)["reason_target"],
                              "position_support")
 
-    def test_final_alignment_passes_but_conventions_and_omitted_rows_do_not(self):
+    def test_final_alignment_passes_but_unverified_conventions_and_omitted_rows_do_not(self):
         survey.analytical.require_alignment_complete(self.corpus, self.tables["comparisons"])
         self.assertEqual(sum(c["scope"] == "core_triage" and c["alignment_status"] == "bounded_limit"
                              for c in self.tables["comparisons"]), 406)
@@ -9196,8 +9188,11 @@ class FortyNinthAlignmentTests(unittest.TestCase):
             survey.analytical.require_alignment_complete(self.corpus, prior)
         targets = survey.read_table(survey.ROOT / survey.DIRECTORY / "review_targets.tsv", survey.TARGET_COLUMNS)
         scopes = survey.load_scopes(survey.ROOT, self.corpus, self.sources, self.forms, targets)
+        incomplete = [dict(source, conventions_status="verification_gap")
+                      if source["source_key"] == "RingeTaylor2014" else source
+                      for source in self.sources]
         with self.assertRaisesRegex(survey.SurveyError, "RingeTaylor2014.*conventions"):
-            survey.require_reading_complete(self.corpus, self.sources, scopes, self.forms, targets, self.reviews)
+            survey.require_reading_complete(self.corpus, incomplete, scopes, self.forms, targets, self.reviews)
         changed = copy.deepcopy(self.forms)
         for f in changed:
             if f["evidence_id"] == "ringe-complete-thought-finite":

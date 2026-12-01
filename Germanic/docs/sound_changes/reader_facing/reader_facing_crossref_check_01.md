@@ -7,7 +7,7 @@ _Generated from the generated reader manifest's chapter files and their SC-numbe
 - Reader manifest: `Germanic/docs/sound_changes/registry/reader_manifest.tsv`.
 - Chapter files checked: 104.
 - Rule headings mapped from current chapter files: 113.
-- Sound-change links checked: 372.
+- Sound-change links checked: 374.
 - Symbolic `<` relations found: 0.
 - Bare SC references found: 0.
 - Rule-name-only references found: 0.

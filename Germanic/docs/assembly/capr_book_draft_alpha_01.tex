@@ -8954,7 +8954,8 @@ successful derivation as independent proof of historical generality.
 \begin{ReaderFacingFoma}
 define OEPostVelarWLoss Ctx([
     {*w} -> 0 || {*n} {*g} _,
-                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic
+                EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarVocalic,
+                EnglishStarVocalic [{*x}|{*ç}] [{*x}|{*ç}] _ EnglishStarVocalic
 ]);
 \end{ReaderFacingFoma}
 \end{minipage}
@@ -8977,27 +8978,37 @@ for retaining the labial during
 \hyperref[rule-OEVelarPalatalization]{SC052 OEVelarPalatalization}; the
 written geminate in this word is a stop, not a witness to the exact date
 of loss after a fricative. The implementation uses the same
-post-palatalization slot for the two environments. It does not infer a
-date from the earlier successful computational insertion. The
-singleton-fricative environment accepts the two executable articulations
-of the voiceless singleton, but not a voiced consonant, a geminate or a
-word edge (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 49--50,
-214--15}).
+post-palatalization slot for the stop and fricative environments.
+Between vowels it removes the labial after either a singleton or a
+geminate voiceless dorsal, but not after a voiced consonant or at a word
+edge. The common implementation does not date the singleton and geminate
+losses to the same moment (\citeproc{ref-RingeTaylor2014}{Ringe and
+Taylor 2014, 49--50, 214--15}).
 
-In all three orders the simplex infinitive of `see' reaches
+In both models the simplex infinitive of `see' reaches
 \texttt{*s*éo*x*w*ą*n}; this rule yields \texttt{*s*éo*x*ą*n}. Dorsal
 loss then leaves hiatus, and \hyperref[rule-OEContraction]{SC086
 OEContraction} gives \emph{sēon} `see'. The endingless imperative
 \emph{sēoh} `strain!' is a nonapplication: it has a final dorsal and no
 labial for this rule to remove. Breaking gives \emph{*sīox};
 \hyperref[rule-OEWsIoMerger]{SC118 OEWsIoMerger} changes the nucleus
-without changing the dorsal. In contrast, the derived \emph{seohhe}
-`strainer' preserves a geminate dorsal after the labial is lost. That
-family distinguishes dorsal quantity but does not independently date
-fricative-geminate delabialization. The geminate extension is not
-implemented (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 49,
-178--79}; \citeproc{ref-Seebold1970}{Seebold 1970, 327--28, 389--90};
-\citeproc{ref-Campbell1959}{Campbell 1959, 187}).
+without changing the dorsal.
+
+The derived \emph{seohhe} `strainer' supplies the geminate comparison.
+In the reconstructed West Germanic \emph{*sihhwā}, the glide left by the
+resolution of the labiovelar has already doubled the dorsal. Loss of the
+glide leaves both dorsal positions. They survive
+\hyperref[rule-OEHLoss]{SC085 OEHLoss}, which targets the singleton, and
+the short diphthong subsequently lowers under
+\hyperref[rule-OEWsIoMerger]{SC118 OEWsIoMerger}. Wright's vocabulary
+gloss and the inflected \emph{seohhan} `strainer' in the estate
+equipment list are two cells of the same noun, not two independent
+examples of this gemination. The direct form tests the later changes; a
+full Proto-Germanic nominative is not established
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 49, 178--79};
+\citeproc{ref-Seebold1970}{Seebold 1970, 389--90};
+\citeproc{ref-Wright1857}{Wright 1857, 24, l}. 52;
+\citeproc{ref-Liebermann1886}{Liebermann 1886, 264, l}. 18).
 
 \section{West Saxon palatal
 diphthongization}\label{west-saxon-palatal-diphthongization}
@@ -11729,27 +11740,33 @@ These comparisons do not license a rule for every front vowel sequence
 \subsubsection{The broken long high
 diphthong}\label{the-broken-long-high-diphthong}
 
-The infinitive of `thrive' and its third singular subjunctive both gave
+The infinitive of `thrive' and the plural subjunctive both gave
 \emph{*þīon} in West Saxon, but not from the same weak vowel. Ringe and
 Taylor reconstruct \emph{*þīohan} for the infinitive and \emph{*þīohæn}
 for the subjunctive. After dorsal loss, short \emph{a} and short
-\emph{æ} each contracted with the preceding long \emph{*īo}. The
-infinitive \emph{onwrīon} `uncover', also recorded in Kentish, gives an
-independent back-vowel comparison. The comparative forms place the long
-vowel before breaking; the spellings alone do not measure quantity. In
-West Saxon the resulting \emph{*īo} later merged with \emph{*ēo}, giving
-\emph{þēon} `thrive' and \emph{onwrēon} `uncover'; see
-\hyperref[rule-OEWsIoMerger]{SC118 OEWsIoMerger}
+\emph{æ} each contracted with the preceding long \emph{*īo}. For the
+participle, the Hatton text of the \emph{Pastoral Care} gives
+\emph{ðionde} `thriving', and the Cotton text gives \emph{ðeonde}
+`thriving'. The plural indicative \emph{þeoþ} `they thrive' is the gloss
+on \emph{pollent} in the \emph{Liber Scintillarum}. Neither is an
+attestation of the simplex infinitive (\citeproc{ref-Sweet1871}{Sweet
+1871, 86--87, l}. 25; \citeproc{ref-Rhodes1889}{Rhodes 1889, 221, l}.
+1). The infinitive \emph{onwrīon} `uncover', also recorded in Kentish,
+gives an independent back-vowel comparison. The comparative forms place
+the long vowel before breaking; the spellings alone do not measure
+quantity. In West Saxon the resulting \emph{*īo} later merged with
+\emph{*ēo}, giving \emph{þēon} `thrive' and \emph{onwrēon} `uncover';
+see \hyperref[rule-OEWsIoMerger]{SC118 OEWsIoMerger}
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 315--16};
 \citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898, 762}).
 
 The reconstructed simplex of `lend' gives the same back-vowel
 development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and
 \emph{*lēon}. This does not derive a prefixed Old English witness. The
-exact short \emph{æ} reconstruction for `thrive' tests contraction at
-this stage; the complete executable subjunctive brings plain \emph{e} to
-this boundary instead. The rule does not treat the two as
-interchangeable, nor does it absorb short high vowels
+reconstructed short-\emph{æ} comparison for `thrive' tests contraction
+at this stage. The input grammar does not yet admit the full plural
+subjunctive reconstruction, and plain \emph{e} is not a substitute for
+its short \emph{æ}. The rule does not absorb short high vowels
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 178--79, 315}).
 
 \subsubsection{Other sources of hiatus}\label{other-sources-of-hiatus}
@@ -12083,6 +12100,12 @@ dorsal loss. Earlier West Saxon \emph{onwrīon} `uncover' and later
 \emph{onwrēon} `uncover' therefore compare two contracted forms. The
 merger lowers the long diphthong; it does not remove a syllable
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 315--16,
+338--39}).
+
+In the derived noun \emph{seohhe} `strainer', the labial disappears but
+the geminate survives. Here the same merger lowers short \emph{*io} in
+\emph{*siohhæ}, not a sequence of vowels left by dorsal loss
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 178--79,
 338--39}).
 
 In the singular imperative \emph{sēoh} `strain!', breaking first gives
@@ -30188,6 +30211,16 @@ conditionally: an attested endpoint may still reflect paradigmatic
 levelling. Protected obliques test whether both implementations retain
 the expected conditioning, but do not distinguish their order.
 
+The models share the later treatment of \emph{seohhe} `strainer':
+\hyperref[rule-OEPostVelarWLoss]{SC053 OEPostVelarWLoss} removes the
+labial after a geminate dorsal between vowels, without deleting either
+dorsal. \hyperref[rule-OEWsIoMerger]{SC118 OEWsIoMerger} accounts for
+the short diphthong in the attested form. This comparison starts from a
+reconstructed West Germanic geminate and is not scored as a complete
+Proto-Germanic derivation (\citeproc{ref-RingeTaylor2014}{Ringe and
+Taylor 2014, 49, 178--79, 338--39}; \citeproc{ref-Wright1857}{Wright
+1857, 24, l}. 52).
+
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lrr@{}}
 \toprule\noalign{}
@@ -30997,6 +31030,10 @@ Lid, Nils. 1952. {`Den Nordiske Nominativ Singularis Av Maskuline
 \emph{an}-Stammer'}. \emph{Norsk Tidsskrift for Sprogvidenskap} (Oslo)
 16: 237--40.
 
+\bibitem[\citeproctext]{ref-Liebermann1886}
+Liebermann, Felix. 1886. {`Gerefa'}. \emph{Anglia} 9: 251--67.
+\url{https://archive.org/details/angliazeitschrif09tbuoft}.
+
 \bibitem[\citeproctext]{ref-Lindsay1921}
 Lindsay, W. M., ed. 1921. \emph{The {Corpus} Glossary}. Cambridge
 University Press.
@@ -31134,6 +31171,12 @@ Quinlin, Daniel P. 1991. {`The Accentuation and Development of {PGmc.}
 */Ga-/'}. \emph{American Journal of Germanic Linguistics and
 Literatures} 3 (2): 145--59.
 \url{https://doi.org/10.1017/S1040820700000688}.
+
+\bibitem[\citeproctext]{ref-Rhodes1889}
+Rhodes, E. W., ed. 1889. \emph{Defensor's {Liber Scintillarum}, with an
+Interlinear Anglo-Saxon Version}. Early English Text Society, Original
+Series 93. Kegan Paul, Trench, Tr{ü}bner.
+\url{https://archive.org/details/defensorslibersc00deferich}.
 
 \bibitem[\citeproctext]{ref-RieggerBogelWalkden2024}
 Riegger, Chiara, Tina Bögel, and George Walkden. 2024. {`The Prosody of
@@ -31334,6 +31377,10 @@ Grammar}. Henry Frowde.
 Wright, Joseph, and Elizabeth Mary Wright. 1914. \emph{Old {English}
 Grammar}. 2nd edn. Humphrey Milford, Oxford University Press.
 \url{https://archive.org/details/cu31924027322613}.
+
+\bibitem[\citeproctext]{ref-Wright1857}
+Wright, Thomas, ed. 1857. \emph{A Volume of Vocabularies}. Privately
+printed. \url{https://archive.org/details/avolumevocabula01wriggoog}.
 
 \bibitem[\citeproctext]{ref-WrightWuelcker1884}
 Wright, Thomas. 1884. \emph{Anglo-Saxon and Old English Vocabularies}.

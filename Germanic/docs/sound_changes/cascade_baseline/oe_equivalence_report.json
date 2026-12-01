@@ -6,7 +6,7 @@
   "sandbox_final_bin": "old_english_sandbox_after_old_english_surface.bin",
   "comparison": "identical output multisets per selected corpus row",
   "sources": {
-    "germanic.txt": "5e432925ad67f132ba8b51ed705155421894d91bd6b7777ea62fc3cc9a5fda6c",
+    "germanic.txt": "12f65d4ecb68ad9b9ab776eccae5552b60790673ffeb6d66cbf1d88d47a43ffa",
     "old_english_sandbox.txt": "50e2d8afbaf395b0443d5c92a336d2464a4a575317d85551a98d932ed263559a",
     "germanic-aligned-final.tsv": "34adec9341af6321e1582d0330a47785c2a9b34fa93201434b1744d4b35d2eb3"
   }

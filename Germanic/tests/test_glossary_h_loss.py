@@ -110,12 +110,37 @@ with tempfile.TemporaryDirectory(prefix="capr_clay_fringe_") as temporary:
     unmarked_states = None
     prefix_stage = named("OEPrefixIReduction")
     h_loss_stage = named("OEHLoss")
+    geminate_start = named("EAFBrighteningUnstressed").exec_index
+    labial_loss_stage = named("OEPostVelarWLoss")
+    geminate_states = ["*s*í*x*x*w*ā", "*s*í*x*x*w*ā*n"]
+    geminate = {}
+    geminate_controls = [
+        "*s*ío*ç*x*w*æ", "*s*ío*x*ç*w*æ", "*s*ío*ç*ç*w*æ",
+        "*s*ío*x*x*æ", "*s*ío*x*w*æ", "*s*ío*x*x*w*t*æ",
+        "*s*ío*x*x*w", "*x*x*w*i", "*s*ío*ɣ*ɣ*w*æ",
+    ]
     for number, stage in enumerate(stage_slice):
-        states = one(batch_apply_down(bins["diagnostic:" + str(number)], states)[0])
+        probes = states.copy()
+        if stage.exec_index >= geminate_start:
+            probes.extend(geminate_states)
+        if stage == labial_loss_stage:
+            geminate["before_SC053"] = geminate_states
+            probes.extend(geminate_controls)
+        results = batch_apply_down(bins["diagnostic:" + str(number)], probes)
+        states = one(results[0])
         clay_trace.append({"stage": slice_components[number], "outputs": states})
         for key, stop in clay_stops.items():
             if stage.foma_identifier == stop:
                 clay[key] = states
+        if stage.exec_index >= geminate_start:
+            geminate_states = [one(values)[0] for values in results[1:3]]
+            if stage == labial_loss_stage:
+                geminate["controls"] = dict(zip(geminate_controls, (one(values)[0] for values in results[3:])))
+            if stage.foma_identifier in {
+                labial_loss_stage.foma_identifier, h_loss_stage.foma_identifier,
+                clay_stops["before_h_loss"], "OEWsIoMerger", "OldEnglishSurface",
+            }:
+                geminate[stage.foma_identifier] = geminate_states
         if stage.exec_index >= prefix_stage.exec_index:
             pretonic_states = one(batch_apply_down(
                 bins["diagnostic:" + str(number)], pretonic_states)[0])
@@ -199,7 +224,7 @@ assert before == after, "stage assays mutated canonical runtime or baselines"
 print(json.dumps({
     "source_sha256": before[str(rt.germanic_fst)], "checkpoints": clay_stops,
     "clay_entry": {"before": entry, "input": clay_input},
-    "clay": clay, "clay_trace": clay_trace,
+    "clay": clay, "clay_trace": clay_trace, "geminate": geminate,
     "pretonic": pretonic, "pretonic_trace": pretonic_trace,
     "reversed_clay": reversed_clay, "fringe": fringe, "contraction": contraction,
     "toe": toe_trace, "raw_clay_tokenizer": raw_clay,
@@ -268,6 +293,27 @@ def test_pretonic_h_survives_prefix_reduction_and_h_loss_without_marker_leak(obs
 
 def test_fringe_loses_h_between_back_vowels_without_losing_um(observed):
     assert_fringe_hiatus(observed["fringe"]["after_h_loss"])
+
+
+def test_strainer_loses_only_the_labial_and_then_lowers_short_io(observed):
+    before_h_loss = observed["checkpoints"]["before_h_loss"]
+    observed = observed["geminate"]
+    assert observed["before_SC053"] == ["*s*ío*x*x*w*ǣ", "*s*ío*x*x*w*ā*n"]
+    assert observed["OEPostVelarWLoss"] == ["*s*ío*x*x*ǣ", "*s*ío*x*x*ā*n"]
+    assert observed[before_h_loss] == observed["OEHLoss"] == ["*s*ío*x*x*e", "*s*ío*x*x*a*n"]
+    assert observed["OEWsIoMerger"] == ["*s*éo*x*x*e", "*s*éo*x*x*a*n"]
+    assert observed["OldEnglishSurface"] == ["seohhe", "seohhan"]
+    assert observed["controls"] == {
+        "*s*ío*ç*x*w*æ": "*s*ío*ç*x*æ",
+        "*s*ío*x*ç*w*æ": "*s*ío*x*ç*æ",
+        "*s*ío*ç*ç*w*æ": "*s*ío*ç*ç*æ",
+        "*s*ío*x*x*æ": "*s*ío*x*x*æ",
+        "*s*ío*x*w*æ": "*s*ío*x*æ",
+        "*s*ío*x*x*w*t*æ": "*s*ío*x*x*w*t*æ",
+        "*s*ío*x*x*w": "*s*ío*x*x*w",
+        "*x*x*w*i": "*x*x*w*i",
+        "*s*ío*ɣ*ɣ*w*æ": "*s*ío*ɣ*ɣ*w*æ",
+    }
 
 
 def test_long_io_contracts_only_with_the_two_source_supported_tails(observed):

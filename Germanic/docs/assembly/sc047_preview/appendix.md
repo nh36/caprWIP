@@ -59,6 +59,15 @@ conditionally: an attested endpoint may still reflect paradigmatic
 levelling. Protected obliques test whether both implementations retain
 the expected conditioning, but do not distinguish their order.
 
+The models share the later treatment of *seohhe* 'strainer':
+[SC053 OEPostVelarWLoss](#rule-OEPostVelarWLoss) removes the labial
+after a geminate dorsal between vowels, without deleting either dorsal.
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger) accounts for the short
+diphthong in the attested form. This comparison starts from a
+reconstructed West Germanic geminate and is not scored as a complete
+Proto-Germanic derivation [@RingeTaylor2014, pp. 49, 178--179, 338--339;
+@Wright1857, p. 24, l. 52].
+
 <!-- current-order-diagnostics -->
 
 ## Selected lexical derivations that differ in B2 {#sc047-b2-selected}

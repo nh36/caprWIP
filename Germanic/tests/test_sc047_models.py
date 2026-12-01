@@ -309,6 +309,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "575ed741c456ae6076ba3cfa4fac34bb283fdfc6:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    before_geminate = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "9ac2b54f5367e34db05d765fa51abd45508f64ca:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     models.verify_capture_inputs(result)
     with pytest.raises(ValueError, match="entry_context_metadata.tsv"):
         models.verify_capture_inputs({**result, "context_metadata_sha256": "stale"})
@@ -349,7 +353,8 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
                 else capture["models"][arm]["active_corpus"])
 
     for arm in ("A", "B2"):
-        rows = corpus(result, arm)
+        assert result["models"][arm] == before_geminate["models"][arm]
+        rows = corpus(before_geminate, arm)
         certified = certified_models[arm]
         previous = {row["row_id"]: row for row in corpus(before_medial, arm)}
         assert len(previous) == 396
@@ -379,8 +384,8 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         for field in ("order", "corpus", "paradigms", "queries"):
             assert retired_models[arm][field] == certified[field]
         for field in ("order", "corpus", "paradigms"):
-            assert result["models"][arm][field] == retired_models[arm][field]
-        queries = result["models"][arm]["queries"]
+            assert before_geminate["models"][arm][field] == retired_models[arm][field]
+        queries = before_geminate["models"][arm]["queries"]
         assert queries[:-2] == retired_models[arm]["queries"]
         assert [probe["input"] for probe in queries[-2:]] == ["θínxaną", "lḯxwaną"]
         for probe, root, surface in zip(queries[-2:], ("θ", "l"), ("þēon", "lēon")):

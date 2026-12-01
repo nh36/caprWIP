@@ -81,11 +81,17 @@ vowel sequence [@HoggGrammar1992, pp. 170--174, §§5.131--135;
 
 ### The broken long high diphthong
 
-The infinitive of ‘thrive’ and its third singular subjunctive both
+The infinitive of ‘thrive’ and the plural subjunctive both
 gave \emph{*þīon} in West Saxon, but not from the same weak vowel.
 Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
 \emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
 and short *æ* each contracted with the preceding long \emph{*īo}.
+For the participle, the Hatton text of the *Pastoral Care* gives
+*ðionde* 'thriving', and the Cotton text gives *ðeonde* 'thriving'.
+The plural indicative
+*þeoþ* 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
+Neither is an attestation of the simplex infinitive [@Sweet1871, pp.
+86--87, l. 25; @Rhodes1889, p. 221, l. 1].
 The infinitive *onwrīon* ‘uncover’, also recorded in Kentish, gives
 an independent back-vowel comparison. The comparative forms place
 the long vowel before breaking; the spellings alone do not measure
@@ -97,10 +103,10 @@ quantity. In West Saxon the resulting \emph{*īo} later merged with
 The reconstructed simplex of ‘lend’ gives the same back-vowel
 development: \emph{*līohan}, \emph{*līoan}, \emph{*līon}, and
 \emph{*lēon}. This does not derive a prefixed Old English witness.
-The exact short *æ* reconstruction for ‘thrive’ tests contraction
-at this stage; the complete executable subjunctive brings plain
-*e* to this boundary instead. The rule does not treat the two as
-interchangeable, nor does it absorb short high vowels
+The reconstructed short-*æ* comparison for ‘thrive’ tests contraction
+at this stage. The input grammar does not yet admit the full plural
+subjunctive reconstruction, and plain *e* is not a substitute for its
+short *æ*. The rule does not absorb short high vowels
 [@RingeTaylor2014, pp. 178--179, 315].
 
 ### Other sources of hiatus

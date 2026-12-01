@@ -22,8 +22,12 @@ retires 'call' from scoring but retains its dossier and both stressed
 SC083 controls. The [weak-preterite follow-up](sound_changes/audits/sc001-weak-preterite-admission.md)
 selects the Exeter Book simplex 'prepare' preterite; the Hatton
 prefixed participle remains comparative. The [long-*īo* follow-up](sound_changes/audits/sc086-long-io-adjudication.md)
-adds the two supported contraction environments without another
-selected lexical entry.
+adds the two supported contraction environments. The
+[primary-attestation follow-up](sound_changes/audits/sc086-thrive-primary-followup.md)
+keeps ‘thrive’ as an unscored comparison. The
+[geminate follow-up](sound_changes/audits/sc053-geminate-delabialization.md)
+adds the later loss of the labial in ‘strainer’, without scoring the
+word or generalizing the earlier formation of its geminate.
 A West Saxon rule for stressed medial *e.i* contraction remains deferred.
 The ordinary programme still resumes
 at SC050; early labial loss before *u* and early nucleus formation remain

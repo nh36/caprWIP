@@ -6,8 +6,10 @@ The bridge below records earlier analyses, not the current definitions or
 chronology. [SC053's ordinary adjudication](../audits/sc053-adjudication.md)
 supersedes the ngw-only characterization: the singleton intervocalic
 voiceless-dorsal branch removes the labial in ‘see’, leaving the dorsal
-for SC085 and the hiatus for SC086. The fricative-geminate extension remains
-open. [SC054's adjudication](../audits/sc054-adjudication.md) supersedes
+for SC085 and the hiatus for SC086. The
+[geminate follow-up](../audits/sc053-geminate-delabialization.md)
+keeps both dorsals after the same modelled labial loss.
+[SC054's adjudication](../audits/sc054-adjudication.md) supersedes
 the early pre-umlaut reading below. The adjacent reader treatments do not
 establish that the two historical operations were one development.
 

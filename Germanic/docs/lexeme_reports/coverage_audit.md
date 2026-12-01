@@ -102,7 +102,7 @@
 | 1980 | cow | cȳ | late_analogy | yes | source_material | - | archive/dev_notes_slices/1980-cow-cȳ.md, archive/packets/1980-cow-cȳ.md, model_entries/1980-cow-cȳ.model.md, model_entries/1980-cow-cȳ.source_ledger.md, research_memos/1980-cow-cȳ.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 1987 | deed | dǣd | regular | yes | source_material | - | archive/dev_notes_slices/1987-deed-dǣd.md, model_entries/1987-deed-dǣd.model.md, model_entries/1987-deed-dǣd.source_ledger.md, research_memos/1987-deed-dǣd.md | NOTE |
 | 1990 | dill | dile | early_analogy | yes | source_material | - | archive/dev_notes_slices/1990-dill-dile.md, archive/packets/1990-dill-dile.md, model_entries/1990-dill-dile.model.md, model_entries/1990-dill-dile.source_ledger.md, research_memos/1990-dill-dile.md | NOTE, DERIVATION_CLASS=early_analogy |
-| 1992 | door | dor | regular | yes | source_material | - | archive/dev_notes_slices/1992-door-dor.md, archive/packets/1992-door-dor.md, model_entries/1992-door-dor.model.md, model_entries/1992-door-dor.source_ledger.md, model_entries/2183-shoulder-sċuldrum.model.md, model_entries/2183-shoulder-sċuldrum.source_ledger.md, model_entries/2343-see-sēon.source_ledger.md, model_entries/2344-filter-sēoh.source_ledger.md, pgmc_integration/provisional/lend-onleon.md, pgmc_integration/provisional/strainer-seohhe.md, pgmc_reconstructions/comparison_map.md, research_memos/1992-door-dor.md | NOTE |
+| 1992 | door | dor | regular | yes | source_material | - | archive/dev_notes_slices/1992-door-dor.md, archive/packets/1992-door-dor.md, model_entries/1992-door-dor.model.md, model_entries/1992-door-dor.source_ledger.md, model_entries/2183-shoulder-sċuldrum.model.md, model_entries/2183-shoulder-sċuldrum.source_ledger.md, model_entries/2343-see-sēon.source_ledger.md, model_entries/2344-filter-sēoh.source_ledger.md, pgmc_integration/provisional/lend-onleon.md, pgmc_reconstructions/comparison_map.md, research_memos/1992-door-dor.md | NOTE |
 | 2003 | fare | faran | regular | yes | source_material | - | archive/dev_notes_slices/2003-fare-faran.md, archive/packets/2003-fare-faran.md, model_entries/2003-fare-faran.model.md, model_entries/2003-fare-faran.source_ledger.md, research_memos/2003-fare-faran.md | NOTE |
 | 2004 | fast | festan | early_analogy | yes | source_material | - | archive/dev_notes_slices/2004-fast-festan.md, archive/packets/2004-fast-festan.md, model_entries/2004-fast-festan.model.md, model_entries/2004-fast-festan.source_ledger.md, research_memos/2004-fast-festan.md | NOTE, DERIVATION_CLASS=early_analogy |
 | 2006 | fee | feoh | early_analogy | no | certified_editorial_source | - | model_entries/2006-fee-feoh.model.md | DERIVATION_CLASS=early_analogy, philological=fee-early-a-stem-transfer |
@@ -508,6 +508,7 @@
 - model_entries/2329-betray-lǣwan.source_ledger.md -> ambiguous among 2282:west, 2329:lǣwan
 - pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six, 2282:west
 - pgmc_integration/examples/2330-thought.md -> ambiguous among 1992:dor, 2301:word
+- pgmc_integration/provisional/strainer-seohhe.md -> ambiguous among 1992:dor, 2282:west
 - pgmc_integration/schema-proposal.md -> ambiguous among 2072:help, 2194:six, 2301:word
 - writing_skill/anti_patterns.md -> ambiguous among 1992:dor, 2054:hand, 2111:loc, 2301:word
 

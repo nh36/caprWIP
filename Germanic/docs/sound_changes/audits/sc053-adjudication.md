@@ -1,5 +1,8 @@
 # SC053 — postvelar labial loss and singleton medial labiovelars
 
+The [geminate follow-up](sc053-geminate-delabialization.md) supersedes
+the restriction to singletons recorded in this adjudication.
+
 ## Identity
 
 - **SC id:** SC053, existing postvelar labial loss.

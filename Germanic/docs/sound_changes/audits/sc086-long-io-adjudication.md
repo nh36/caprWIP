@@ -1,5 +1,9 @@
 # SC086 follow-up — contraction of broken long *īo*
 
+The [primary-attestation follow-up](sc086-thrive-primary-followup.md)
+corrects the printed subjunctive cell label and preserves this
+adjudication's phonological and executable observations.
+
 ## Identity
 
 SC086 `OEContraction`, with a separate SC001 technical extension. Before

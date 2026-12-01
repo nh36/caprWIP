@@ -40,6 +40,11 @@ therefore compare two contracted forms. The merger lowers the
 long diphthong; it does not remove a syllable
 [@RingeTaylor2014, pp. 315--316, 338--339].
 
+In the derived noun *seohhe* 'strainer', the labial disappears but the
+geminate survives. Here the same merger lowers short \emph{*io} in
+\emph{*siohhæ}, not a sequence of vowels left by dorsal loss
+[@RingeTaylor2014, pp. 178--179, 338--339].
+
 In the singular imperative *sēoh* ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus

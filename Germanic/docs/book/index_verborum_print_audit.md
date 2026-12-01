@@ -53,15 +53,15 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 304
+- `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 137
-- `notation_or_segment`: 1144
+- `notation_or_segment`: 1145
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 606
-- Reader-facing include_in_example_index=no: 1144
+- Reader-facing include_in_example_index=yes: 607
+- Reader-facing include_in_example_index=no: 1145
 
 ## Print-unique entry audit
 
@@ -161,7 +161,7 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 304
+- `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 137
@@ -169,7 +169,7 @@
 
 ### Included rows by inferred language
 
-- `unknown`: 188
+- `unknown`: 189
 - `german`: 1
 - `goth`: 18
 - `lat`: 1
@@ -187,10 +187,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 447
+- `no`: 448
 - `yes`: 159
 
-- Included whole-form rows with asterisks: 431
+- Included whole-form rows with asterisks: 432
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
