@@ -1,0 +1,47 @@
+define GwAccent [{*á}|{*ǽ}|{*é}|{*í}|{*ó}|{*ú}|{*ý}];
+define GwAny Ctx([
+    {*b} -> {*b} {*b}, {*d} -> {*d} {*d}, {*f} -> {*f} {*f},
+    {*g} -> {*g} {*g}, {*j} -> {*j} {*j}, {*k} -> {*k} {*k},
+    {*l} -> {*l} {*l}, {*m} -> {*m} {*m}, {*n} -> {*n} {*n},
+    {*p} -> {*p} {*p}, {*r} -> {*r} {*r}, {*s} -> {*s} {*s},
+    {*t} -> {*t} {*t}, {*w} -> {*w} {*w}, {*x} -> {*x} {*x},
+    {*z} -> {*z} {*z}, {*ð} -> {*ð} {*ð}, {*ŋ} -> {*ŋ} {*ŋ},
+    {*ɣ} -> {*ɣ} {*ɣ}, {*θ} -> {*θ} {*θ}, {*β} -> {*β} {*β}
+    || GwAccent _ {*w} EnglishStarVocalic
+]);
+define GwVelar Ctx([
+    {*k} -> {*k} {*k}, {*x} -> {*x} {*x}
+    || GwAccent _ {*w} EnglishStarVocalic
+]);
+define GwStop Ctx([
+    {*k} -> {*k} {*k} || GwAccent _ {*w} EnglishStarVocalic
+]);
+define GwLongTail Ctx([
+    {*x} -> {*x} {*x}
+    || GwAccent _ {*w} [{*ā}|{*ǣ}|{*ē}|{*ī}|{*ō}|{*ū}|{*ȳ}|{*ǭ}|{*ô}]
+]);
+define GwLossU Ctx([
+    {*w} -> 0 || [{*k}|{*x}] _ [{*u}|{*ū}]
+]);
+define GwEdgeU Ctx([
+    {*w} -> {*u} || [{*k}|{*x}] _ .#.
+]);
+define GwStopLoss Ctx([
+    {*w} -> 0 || EnglishStarVocalic {*k} {*k} _ EnglishStarVocalic
+]);
+
+define GwLabRoot pgrmOnset [pgrmShortVowel | pgrmLongVowel]
+    [k:{*k}|x:{*x}] w:{*w};
+define GwLabTail [
+    pgrmInputTailVowel | pgrmCausativeSuffix pgrmWeakTailVowel |
+    l:{*l} [a:{*a} z:{*z} | a:{*a} | ō:{*ō}] |
+    [a:{*a}|u:{*u}] [d:{*d}|ð:{*ð}] [a:{*a} z:{*z} | a:{*a} | ō:{*ō}] |
+    i:{*i} s:{*s} [i:{*i}|i:{*i} z:{*z}|j:{*j} ō:{*ō}] |
+    ī:{*ī}
+];
+define GwCell [0|pgrmPrefix] [
+    GwLabRoot GwLabTail |
+    PGCellRoot PGCellStem j:{*j} ō:{*ō}
+];
+define GwProto [SC047ProtoInput |
+    _unambpart([[GwCell.u - SC047ProtoInput.u] .o. GwCell])];

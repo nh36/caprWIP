@@ -919,3 +919,8 @@ OCR witness rather than a diplomatic edition.
   layer; the earlier “not incorporated or OCRed” note was therefore only
   partly true: the original was stranded, but searchable OCR already existed.
   Exact original/extract hashes and provenance are in the November inventory.
+## Gemination before *w*
+
+[Source intake and page mapping](gemination_before_w/README.md) for Simmler
+1974 and Denton 1998 and 1999. The original PDFs and searchable texts are
+private holdings.
