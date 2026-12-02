@@ -1,0 +1,3 @@
+define GwcIGrade [0|pgrmPrefix] GwLabRoot i:{*i} z:{*z} a:{*a} z:{*z};
+define GwcProto [GwbProto | _unambpart([[GwcIGrade.u - GwbProto.u] .o. GwcIGrade])];
+define GwcFinalIShort Ctx([{*ī} -> {*i} || _ .#.]);

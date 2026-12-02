@@ -1,8 +1,11 @@
 # Gemination before *w*: research record
 
 The [phase-two continuation](phase2/README.md) records separate stop and
-fricative decisions, with a second executable capture. This record and
-its experimental results describe the original investigation.
+fricative decisions, with a second executable capture. The
+[phase-three integration assay](phase3/README.md) adds the EWA ‘water
+monster’ reconstruction, the early shortening comparison and an
+independent test of pre-*u* loss. The remainder of this record and its
+experimental results describe the original investigation.
 
 The [adjudication](../../audits/gemination-before-w-adjudication.md)
 defers a new production sound change. This record distinguishes
