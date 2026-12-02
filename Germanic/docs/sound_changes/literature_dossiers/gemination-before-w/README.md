@@ -1,5 +1,9 @@
 # Gemination before *w*: research record
 
+The [phase-two continuation](phase2/README.md) records separate stop and
+fricative decisions, with a second executable capture. This record and
+its experimental results describe the original investigation.
+
 The [adjudication](../../audits/gemination-before-w-adjudication.md)
 defers a new production sound change. This record distinguishes
 documented consonant quantity from hypotheses about how it arose.

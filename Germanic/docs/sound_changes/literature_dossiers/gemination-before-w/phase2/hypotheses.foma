@@ -1,0 +1,22 @@
+define GwbDropKW Ctx([{*w} -> 0 || EnglishStarVocalic {*k} _ {*j}]);
+define GwbDropKJ Ctx([{*j} -> 0 || EnglishStarVocalic {*k} {*k} _ EnglishStarVocalic]);
+define GwbXXBeforeW Ctx([{*x} -> 0 || EnglishStarVocalic {*x} _ {*w} EnglishStarVocalic]);
+define GwbXXBeforeLight Ctx([
+    [{*x}|{*ç}] -> 0 || EnglishStarVocalic [{*x}|{*ç}] _ EnglishStarShortVowel
+]);
+define GwbXXBeforeLightW Ctx([
+    {*x} -> 0 || GwAccent {*x} _ {*w} EnglishStarShortVowel
+]);
+define GwbFrontTailK Ctx([{*k} -> {*k} {*k} || GwAccent _ {*w} [{*i}|{*ī}]]);
+define GwbFuseWI Ctx([{*w} {*i} -> {*u} || EnglishStarVocalic {*k}+ _]);
+define GwbISuffix [s:{*s}|z:{*z}] ī:{*ī};
+define GwbIStem [0|pgrmPrefix] [
+    GwLabRoot i:{*i} GwbISuffix |
+    pgrmOnset [pgrmShortVowel|pgrmLongVowel] k:{*k} u:{*u} GwbISuffix
+];
+define GwbSStem [0|pgrmPrefix] [
+    GwLabRoot a:{*a} [s:{*s} u:{*u} n:{*n} | z:{*z} a:{*a} z:{*z}] |
+    pgrmOnset [pgrmShortVowel|pgrmLongVowel] k:{*k} u:{*u} z:{*z} a:{*a} z:{*z}
+];
+define GwbCells [GwbIStem | GwbSStem];
+define GwbProto [GwProto | _unambpart([[GwbCells.u - GwProto.u] .o. GwbCells])];

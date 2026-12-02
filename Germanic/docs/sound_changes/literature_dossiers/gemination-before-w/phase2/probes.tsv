@@ -1,0 +1,26 @@
+id	entry	input	role
+thick-old-masc	local	*θ*é*k*u*z	inherited masculine stem; not a remodeled ja-stem
+thick-j-front	local	*θ*í*k*j*ō	remodelled front-grade sensitivity, adjacent j
+thick-j-back	local	*θ*é*k*j*ō	remodelled e-grade sensitivity, adjacent j
+thick-wj	local	*θ*í*k*w*j*ō	jō extension with retained labial; hypothetical coexistence
+thick-wj-back	local	*θ*é*k*w*j*ō	e-grade variant of coexistence sensitivity
+river-acc-donor-stem	local	*á*x*ā	u-donor singleton copied to accusative, not a reconstruction of attested OE spelling
+river-root-i	local	*á*x*w*i	pre-English inherited front-vowel oblique sensitivity, not a definitive case ending
+river-root-i-donor-stem	local	*á*x*i	singleton stem copied to front-vowel oblique
+arrange-o-stem	local	*t*é*x*w*ō	Kroonen noun stem as bare direct cell projection
+arrange-dative	local	*t*é*x*w*ǣ	Kroonen noun stem projected into a West Germanic feminine thematic dative, not a reconstruction of the Psalm cell
+arrange-j-adjacent	local	*t*é*x*j*a*n	conditional class-I derivation contrasted with source-backed weak II; not a source reconstruction
+laugh-control	full	xláxjaną	ordinary laugh, Gothic hlahjan; j-gemination control
+arrange-prefixed	full	gatéxwōjaną	prefixed weak-II projection checked against the unprefixed form
+lukewarm-dative-w	local	*w*l*á*k*w*u*m	dative-plural sensitivity with retained labial; compare attested wlacum
+lukewarm-dative-no-w	local	*w*l*á*k*u*m	dative-plural comparison after loss or levelling; not evidence for the date of either
+axe-u-i	local	*á*k*u*s*i	Ringe–Taylor's *akusi*; distinct from EWA *akuz-*
+axe-old-long	full	ákwisī	Ringe volume I pp. 301–302; inherited long-ending NWG comparison
+axe-old-u-long	full	ákusī	Ringe volume I pp. 301–302; competing long-ending rounded reconstruction
+water-monster-a	full	níkwazaz	Kroonen p. 390, thematic projection of the Verner-voiced English stem
+water-monster-u	full	níkuzaz	Kroonen p. 390, independently reconstructed u-grade cell; distinct from his English stem
+water-monster-acc	full	níkwasun	Kroonen p. 390, ancestral accusative with voiceless suffix consonant
+water-monster-direct	full	níkwō	Kroonen p. 390, ancestral athematic nominative
+alive-dative-w	local	*k*w*í*k*w*u*m	dative-plural comparison, not reconstructed from the desired stop quantity
+thick-weak-w	local	*θ*í*k*w*a*n	weak oblique sensitivity, compare þiccan and not the inherited feminine nominative
+thick-weak-gem	local	*θ*í*k*k*w*a*n	weak oblique using generalized geminate; tests delabialization, not its formation
