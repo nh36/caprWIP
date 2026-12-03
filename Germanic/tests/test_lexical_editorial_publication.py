@@ -3,6 +3,8 @@ from __future__ import annotations
 import copy
 import csv
 from collections import Counter
+import hashlib
+import json
 import subprocess
 import sys
 import tempfile
@@ -186,6 +188,14 @@ def assert_weak_preterite_index_delta(rows):
 
 
 def without_early_labial_and_shortening_index_deltas(rows):
+    evidence = [r for r in rows if r["note"].startswith("Comparative index consolidation:")]
+    key_fields = ("language", "form", "form_role", "source_scope", "source_ref", "variety")
+    keys = sorted(tuple(r[field] for field in key_fields) for r in evidence)
+    assert len(keys) == 98 and all(r["action"] == "add" for r in evidence)
+    assert hashlib.sha256(json.dumps(keys, ensure_ascii=False).encode()).hexdigest() == (
+        "3df2f63eed6752aff76dccd76616740b66fd9bf204cfee0b4c6eec3f4efd5b52"
+    )
+    rows = [r for r in rows if r not in evidence]
     fields = ("language", "form", "form_role", "source_scope")
     for source, target, proto in (
         ("naked — OE nacod", "nacod", "*nákwudaz"),
@@ -204,6 +214,26 @@ def without_early_labial_and_shortening_index_deltas(rows):
 
 
 class EditorialPublicationTests(unittest.TestCase):
+    def test_comparative_index_keeps_language_and_discussion_sites(self):
+        path = ROOT / "Germanic/docs/book/index_verborum_book_print_unique.tsv"
+        with path.open(encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle, delimiter="\t"))
+        for language, display, sort, lexical_site in (
+            ("goth", "naqaþs", "naqaths", "2346-naked"),
+            ("goth", "bandi", "bandi", "2347-fetter"),
+            ("mhg", "nachet", "nachet", "2346-naked"),
+            ("pgmc", "*wilī", "wili", None),
+            ("pnwgmc", "*wili", "wili", None),
+        ):
+            with self.subTest(display=display):
+                matches = [r for r in rows if (r["language"], r["display"]) == (language, display)]
+                self.assertEqual(len(matches), 1)
+                self.assertEqual(matches[0]["sort_key"], sort)
+                sites = matches[0]["sample_sources"]
+                self.assertIn("reader_facing_local_section_20.md:", sites)
+                if lexical_site:
+                    self.assertIn(lexical_site, sites)
+
     def test_selected_find_and_soul_have_one_printed_entry_with_all_sites(self):
         path = ROOT / "Germanic/docs/book/index_verborum_book_print_unique.tsv"
         with path.open() as handle:

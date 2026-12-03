@@ -2,7 +2,7 @@
 
 ## SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction}
 
-In the weak suffix of verbs such as *macian* ‘make’, earlier rounded
+In the weak suffix of verbs such as [macian]{.iv lang=oe sort=macian role=evidence_form} ‘make’, earlier rounded
 vocalism was shortened and unrounded. Unstressed \emph{*-ej-} >
 \emph{-ij-}; further loss of the vowel was restricted to forms with a
 following heavy syllable. Early spellings with \emph{i} or \emph{iġ}
@@ -16,24 +16,24 @@ define OEUnstressedEIContraction FootCtx([
 
 The preceding rule represents the weak sequence as \emph{e.i}. Removing
 \emph{e} in that representation approximates the historical weak-vowel
-development in *borian* ‘bore’ and *liccian* ‘lick’; the finite Vespasian
-gloss *liciað* ‘lick’ independently attests the suffix
+development in [borian]{.iv lang=oe sort=borian role=evidence_form} ‘bore’ and [liccian]{.iv lang=oe sort=liccian role=evidence_form} ‘lick’; the finite Vespasian
+gloss [liciað]{.iv lang=oe variety=merc sort=liciad role=evidence_form} ‘lick’ independently attests the suffix
 [@RingeTaylor2014, pp. 32, 35, 228; @Sweet1885, p. 286 (Ps. 71:9)].
 The foot restriction keeps one annotated pretonic syllable outside the
 context that licenses deletion. This prevents its vowel from licensing
 loss of \emph{e} in the stressed root after earlier rules remove the
-root's overt accent. In Mercian *ġeċēð* ‘calls’, the sequence arose
+root's overt accent. In Mercian [ġeċēð]{.iv lang=oe variety=merc sort=geced role=comparison_form} ‘calls’, the sequence arose
 inside the stressed root after loss of \emph{w} and developed a long
 vowel, not the weak outcome [@Campbell1959, §237.1b;
 @RingeTaylor2014, pp. 260, 318]. The foot marker does not itself model
 that contraction or diagnose stress after an unmarked longer prefix.
-The West Saxon third singular *ġeċīġð* ‘calls down’ in the *Pastoral
+The West Saxon third singular [ġeċīġð]{.iv lang=oe sort=gecigd role=comparison_form} ‘calls down’ in the *Pastoral
 Care* instead carries the long nucleus and stem-final palatal associated
 with the fuller stem. Model A and B2 leave the inherited singleton inputs
 of the present and participle unchanged at this boundary. The finite
 comparison remains a control on stress, not a selected derivation of the
 levelled West Saxon form [@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328].
-The simplex infinitive *ċīeġan* ‘call’ illustrates the donor: labial
+The simplex infinitive [ċīeġan]{.iv lang=oe sort=ciegan role=comparison_form} ‘call’ illustrates the donor: labial
 gemination gives rise to a diphthong and a palatal glide, whereas
 the inherited finite stem has singleton \emph{*w}. The constructed
 prefixed infinitive does not independently palatalize the root onset

@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2647
-- Internal production unique forms: 1304
-- Printed main occurrences: 2556
-- Printed main unique forms: 1294
+- Internal production occurrences: 2747
+- Internal production unique forms: 1379
+- Printed main occurrences: 2656
+- Printed main unique forms: 1369
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,32 +15,34 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1303 | 563 |
-| Proto-Germanic | 1065 | 595 |
-| Proto-Northwest Germanic | 2 | 1 |
-| Proto-West Germanic | 20 | 10 |
+| Old English | 1365 | 606 |
+| Proto-Germanic | 1072 | 600 |
+| Proto-Northwest Germanic | 3 | 2 |
+| Proto-West Germanic | 22 | 12 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
-| Old Norse | 30 | 21 |
-| Old High German | 30 | 25 |
-| Old Frisian | 13 | 12 |
-| Gothic | 15 | 15 |
-| Old Saxon | 24 | 17 |
+| Old Norse | 33 | 24 |
+| Old High German | 39 | 34 |
+| Old Frisian | 15 | 14 |
+| Gothic | 21 | 19 |
+| Old Saxon | 27 | 20 |
 | Dutch | 3 | 2 |
 | German | 7 | 5 |
+| Latin | 1 | 1 |
 | Middle English | 1 | 1 |
 | Modern English | 2 | 1 |
-| Middle Low German | 1 | 1 |
+| Middle Low German | 3 | 2 |
+| Middle High German | 2 | 1 |
 
 ## Printed main-index forms by role
 
 | Role | Occurrences |
 | --- | ---: |
 | target_form | 434 |
-| source_protoform | 419 |
+| source_protoform | 426 |
 | selected_input | 570 |
-| comparison_form | 905 |
-| evidence_form | 228 |
+| comparison_form | 938 |
+| evidence_form | 288 |
 
 ## Internal-only rows by reason
 
@@ -53,20 +55,20 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 307
+- `diagnostic_comparator`: 304
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 139
-- `notation_or_segment`: 1168
+- `notation_or_segment`: 1166
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 611
-- Reader-facing include_in_example_index=no: 1168
+- Reader-facing include_in_example_index=yes: 608
+- Reader-facing include_in_example_index=no: 1166
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1312
-- Print anomaly rows: 51
+- Unique printed entries: 1389
+- Print anomaly rows: 53
 - Hard print anomalies: 0
 
 ## Unique printed entries: first 20 Old English
@@ -75,6 +77,8 @@
 | --- | --- | --- | ---: | --- |
 | oe | `ærende` | aerende | 3 | comparison_form |
 | oe | `āsceaf` | asceaf | 1 | comparison_form |
+| oe | `āseowen` | aseowen | 1 | evidence_form |
+| oe | `āsiwen` | asiwen | 1 | evidence_form |
 | oe | `bā` | ba | 3 | comparison_form |
 | oe | `bacan` | bacan | 7 | evidence_form; target_form |
 | oe | `bǣm` | baem | 1 | comparison_form |
@@ -91,14 +95,13 @@
 | oe | `bedd` | bedd | 1 | comparison_form |
 | oe | `bedde` | bedde | 1 | target_form |
 | oe | `beddes` | beddes | 1 | comparison_form |
-| oe | `beddum` | beddum | 1 | comparison_form |
-| oe | `bēġen` | begen | 7 | comparison_form |
 
 ## Unique printed entries: first 20 Proto-Germanic
 
 | Language | Display | Sort key | Occurrences | Roles |
 | --- | --- | --- | ---: | --- |
 | pgmc | `*áinaz` | ainaz | 1 | selected_input |
+| pgmc | `*andijaz` | andijaz | 1 | source_protoform |
 | pgmc | `*badja-` | badja | 1 | comparison_form |
 | pgmc | `*bádją` | badja | 1 | source_protoform |
 | pgmc | `*bádjai` | badjai | 2 | selected_input; source_protoform |
@@ -108,7 +111,8 @@
 | pgmc | `*bákaną` | bakana | 4 | evidence_form; selected_input; source_protoform |
 | pgmc | `*bakanan` | bakanan | 1 | evidence_form |
 | pgmc | `*bálgiz` | balgiz | 1 | selected_input |
-| pgmc | `*bándī` | bandi | 2 | selected_input; source_protoform |
+| pgmc | `*bandī` | bandi | 1 | source_protoform |
+| pgmc | `*bándī` | bandi | 3 | selected_input; source_protoform |
 | pgmc | `*bánną` | banna | 3 | source_protoform |
 | pgmc | `*bannan` | bannan | 1 | source_protoform |
 | pgmc | `*bánnas` | bannas | 5 | selected_input; source_protoform |
@@ -116,18 +120,18 @@
 | pgmc | `*basja-` | basja | 1 | source_protoform |
 | pgmc | `*bástą` | basta | 1 | selected_input |
 | pgmc | `*báθą` | batha | 1 | selected_input |
-| pgmc | `*báug` | baug | 5 | evidence_form; selected_input; source_protoform |
-| pgmc | `*báugijaną` | baugijana | 2 | selected_input; source_protoform |
 
 ## Unique printed entries: small language indexes (all)
 
 | Language | Display | Sort key | Occurrences | Roles |
 | --- | --- | --- | ---: | --- |
 | pwgmc | `*bakan` | bakan | 1 | comparison_form |
+| pwgmc | `*bandiz` | bandiz | 1 | comparison_form |
 | pwgmc | `*gárwiþi` | garwithi | 1 | comparison_form |
 | pwgmc | `*júgunθ` | jugunth | 5 | selected_input; source_protoform |
 | pwgmc | `*nábulô` | nabulo | 4 | selected_input; source_protoform |
 | pwgmc | `*rástē` | raste | 1 | comparison_form |
+| pwgmc | `*sihhwā` | sihhwa | 1 | comparison_form |
 | pwgmc | `*sḯx` | six | 2 | selected_input; source_protoform |
 | pwgmc | `*skuldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*skúldru` | skuldru | 1 | comparison_form |
@@ -135,6 +139,8 @@
 | pwgmc | `*wúndōdē` | wundode | 2 | selected_input; source_protoform |
 | goth | `badi` | badi | 1 | comparison_form |
 | goth | `baíram` | bairam | 1 | evidence_form |
+| goth | `bandi` | bandi | 2 | evidence_form |
+| goth | `bandja` | bandja | 1 | comparison_form |
 | goth | `brusts` | brusts | 1 | comparison_form |
 | goth | `dagam` | dagam | 1 | evidence_form |
 | goth | `daura-wards` | daurawards | 1 | comparison_form |
@@ -146,6 +152,8 @@
 | goth | `ƕas` | hwas | 1 | comparison_form |
 | goth | `izwis` | izwis | 1 | comparison_form |
 | goth | `kuni` | kuni | 1 | comparison_form |
+| goth | `naqaþs` | naqaths | 2 | evidence_form |
+| goth | `saiƕan` | saihwan | 1 | evidence_form |
 | goth | `þagkjan` | thagkjan | 1 | comparison_form |
 | goth | `þāhta` | thahta | 1 | comparison_form |
 | dutch | `beide` | beide | 2 | comparison_form |
@@ -161,7 +169,7 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 307
+- `diagnostic_comparator`: 304
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 139
@@ -169,7 +177,7 @@
 
 ### Included rows by inferred language
 
-- `unknown`: 191
+- `unknown`: 190
 - `german`: 1
 - `goth`: 18
 - `lat`: 1
@@ -179,7 +187,7 @@
 - `ohg`: 10
 - `on`: 15
 - `os`: 3
-- `pgmc`: 143
+- `pgmc`: 141
 - `pie`: 5
 - `pnwgmc`: 2
 - `preoe`: 67
@@ -187,10 +195,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 452
+- `no`: 449
 - `yes`: 159
 
-- Included whole-form rows with asterisks: 436
+- Included whole-form rows with asterisks: 433
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
@@ -201,10 +209,10 @@
 - `ærende` (oe, comparison_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/2252-thousand-þūsend.model.md:49)
 - `ærende` (oe, comparison_form; override; Germanic/docs/lexeme_reports/model_entries/2252-thousand-þūsend.model.md:50)
 - `āsceaf` (oe, comparison_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:32)
+- `āseowen` (oe, evidence_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10)
+- `āsiwen` (oe, evidence_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10)
 - `bā` (oe, comparison_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/1958-both-bū.model.md:22)
 - `bā` (oe, comparison_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/1958-both-bū.model.md:37)
-- `bā` (oe, comparison_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/1958-both-bū.model.md:68)
-- `bacan` (oe, evidence_form; explicit_tag; Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md:21)
 
 ## Excluded regular-output rows (sample)
 
@@ -235,10 +243,10 @@ _None._
 ## Reader-facing example rows (sample)
 
 - `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
-- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1001)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1012)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1014)
-- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1051)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1069)
-- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1076)
-- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1091)
+- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1002)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1013)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1015)
+- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1052)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1070)
+- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1077)
+- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1092)

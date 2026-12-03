@@ -311,9 +311,27 @@ end
 -- head (Campbell1959, pp. 155–156). This is a contextual shared-gloss allowance,
 -- not spelling normalization or permission to omit the paragraph's first gloss.
 local SHARED_GLOSS_VARIANTS = {
+  ["wilī"] = {anchor = "vil", context = "would have survived"},
+  ["wili"] = {anchor = "vil", context = "and subsequent loss"},
+  ["bándī"] = {anchor = "bend", context = "behaves as"},
+  ["nákwudaz"] = {anchor = "nacod", context = "the dorsal stop is single"},
+  ["sihhwā"] = {anchor = "seohhe", context = "has already doubled the dorsal"},
+  ["hiora"] = {anchor = "heora", context = "earlier diphthong", following = true},
+  ["bandī"] = {anchor = "bandi", context = "contrasts its inherited ending", following = true, part2 = true},
+  ["bandiz"] = {anchor = "bend", context = "represents the latter type", prior = true, part2 = true},
+  ["sīhan"] = {anchor = "sēoh", context = "also used intransitively of oozing", prior = true, part2 = true},
+  ["sīa"] = {anchor = "sēoh", context = "also used intransitively of oozing", prior = true, part2 = true},
+  ["sīhʷaną"] = {anchor = "sēoh", context = "also used intransitively of oozing", prior = true, part2 = true},
+  ["āsiwen"] = {anchor = "āseowen", context = "participial grade is historically voiced", following = true, part2 = true},
+  ["nachet"] = {anchor = "nacod", context = "The High German doublets", prior = true, part2 = true},
+  ["naket"] = {anchor = "nacod", context = "The High German doublets", prior = true, part2 = true},
+  ["sehan"] = {anchor = "saiƕan", context = "write a dorsal without a labial", part2 = true},
+  ["siā"] = {anchor = "saiƕan", context = "write a dorsal without a labial", part2 = true},
+  ["sjá"] = {anchor = "saiƕan", context = "write a dorsal without a labial", part2 = true},
   ["ġeġierede"] = {
     anchor = "ġeġirede", context = "agreeing with plural",
     following = true,
+    lexical_context = "prefixed plural participles",
   },
   ["rīċe"] = {
     anchor = "rīce", context = "The long final vowel",
@@ -643,11 +661,14 @@ local function check_para(el, is_p2, in_prose_section)
       local norm = normalize(form)
       local immediate_gloss = has_gloss_after(el.content, i)
       local variant = SHARED_GLOSS_VARIANTS[norm]
-      local shared_gloss = variant and is_p2 == (variant.part2 or false)
+      local shared_context = variant and (
+        (is_p2 and variant.lexical_context) or
+        (is_p2 == (variant.part2 or false) and variant.context))
+      local shared_gloss = shared_context
         and (glossed[variant.anchor]
           or (variant.prior and established_glosses[variant.anchor])
           or (variant.following and following_glosses[variant.anchor]))
-        and paragraph:find(variant.context, 1, true)
+        and paragraph:find(shared_context, 1, true)
       if variant and variant.reference and not is_p2 then
         local ref = variant.reference
         shared_gloss = shared_gloss or (reference_glosses[variant.anchor]

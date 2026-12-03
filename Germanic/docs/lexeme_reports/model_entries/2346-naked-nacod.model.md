@@ -22,7 +22,7 @@ date the origin of the adjective [@Herzfeld1900, p. 18, l. 20;
 The English form belongs with the \emph{*-uđa-} formation
 distinguished by the *Etymologisches Wörterbuch des Althochdeutschen*,
 s.v. *nackut*, on the evidence of English, Dutch and Swedish.
-Gothic *naqaþs* ‘naked’ supports a separate \emph{*-ađa-}
+Gothic [naqaþs]{.iv lang=goth sort=naqaths role=evidence_form} ‘naked’ supports a separate \emph{*-ađa-}
 formation [@EWANackut, col. 794]. The chosen citation and input \emph{*nákwudaz} are
 the strong masculine nominative of the first, not an altered
 Gothic form. The full word combines the comparative stem and
@@ -40,7 +40,7 @@ After loss of the final ending, [SC123 early labial loss in
 stop, leaving \emph{*nákud}. The back vowel of the weak syllable
 conditions the root's back-vowel outcome; it subsequently lowers
 to *o*. The stop remains single, as it does in Middle Franconian
-*nachet* and Middle Low German *naket*. The High German doublets
+[nachet]{.iv lang=mhg sort=nachet role=comparison_form} and Middle Low German [naket]{.iv lang=mlg sort=naket role=comparison_form}. The High German doublets
 make it unsafe to equate every daughter spelling with one common
 stem. Paul's proposal connects the singleton to early loss
 and leaves a separate source of potentially exposed clusters

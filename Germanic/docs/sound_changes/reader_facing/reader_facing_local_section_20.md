@@ -542,15 +542,16 @@ define PNWGmcFinalHighShort Ctx([
 
 In Northwest Germanic, inherited long high vowels shortened at the
 end of unstressed syllables when those syllables were word-final.
-The strongest North Germanic evidence is Old Norse *vil* ‘wants’:
-a long vowel after the light initial syllable of \emph{*wilī}
-would have survived. The form instead presupposes \emph{*wili}
+The strongest North Germanic evidence is Old Norse [vil]{.iv lang=on sort=vil role=evidence_form} ‘wants’:
+a long vowel after the light initial syllable of Proto-Germanic [wilī]{.iv .recon lang=pgmc sort=wili role=source_protoform}
+would have survived. The form instead presupposes shortened Northwest Germanic [wili]{.iv .recon lang=pnwgmc sort=wili role=comparison_form}
 and subsequent loss. In West Germanic the best parallel evidence
 comes from the small class of feminine nouns with inherited
 \emph{*-isī}, notably ‘axe’ and ‘bliss’. Their histories involve
 additional changes and, for ‘axe’, competing stem reconstructions.
-Gothic *bandi* ‘fetter’ would not preserve its last vowel if it
-had originally been short. Old English *bend* ‘fetter’ behaves as
+Gothic [bandi]{.iv lang=goth sort=bandi role=evidence_form} ‘fetter’ would not preserve its last vowel if it
+had originally been short. Old English [bend]{.iv lang=oe sort=bend role=evidence_form} ‘fetter’, from
+Proto-Germanic [bándī]{.iv .recon lang=pgmc sort=bandi role=source_protoform}, behaves as
 if it had a short ending: the vowel causes front mutation and
 then disappears after the heavy root. An analogically renewed
 ending could have had the same fate, so this English noun agrees
@@ -558,12 +559,12 @@ with the inherited account but does not independently exclude all
 remodeling [@RingeTaylor2014, pp. 14--16, 24, 286, 293].
 
 The contrast is with forms whose long vowel was not yet final.
-Proto-Germanic \emph{*gastīz} ‘guests’ kept a vowel that appears
-in Old High German *gesti* ‘guests’; the consonant originally
-shielded it. Proto-Germanic \emph{*andijaz} ‘end’ acquired
+Proto-Germanic [gastīz]{.iv .recon lang=pgmc sort=gastiz role=source_protoform} ‘guests’ kept a vowel that appears
+in Old High German [gesti]{.iv lang=ohg sort=gesti role=evidence_form} ‘guests’; the consonant originally
+shielded it. Proto-Germanic [andijaz]{.iv .recon lang=pgmc sort=andijaz role=source_protoform} ‘end’ acquired
 final long \emph{*ī} only after loss and coalescence. The
-surviving vowel of Old English *ende* ‘end’ and Old High German
-*enti* ‘end’ shows that this younger vowel escaped the early
+surviving vowel of Old English [ende]{.iv lang=oe sort=ende role=evidence_form} ‘end’ and Old High German
+[enti]{.iv lang=ohg sort=enti role=evidence_form} ‘end’ shows that this younger vowel escaped the early
 shortening. The two forms are not exceptions to the sound law.
 They show that it had ceased before West Germanic ending loss
 exposed or created the younger final vowels. By contrast,
@@ -2043,29 +2044,31 @@ define EarlyDorsalWLossU Ctx([
 ]);
 ```
 
-In *nacod* ‘naked’, the dorsal stop is single and there is no
-trace of the following labial. Paul argues that medial
+In [nacod]{.iv lang=oe sort=nacod role=evidence_form} ‘naked’, from
+Proto-Germanic [nákwudaz]{.iv .recon lang=pgmc sort=nakwudaz role=source_protoform},
+the dorsal stop is single and there is no trace of the following labial. Paul argues that medial
 \emph{*w} before \emph{*u} was lost earlier than the general
 postconsonantal loss, just as he distinguishes early from later
 loss of \emph{*j}. If loss came in time to prevent lengthening,
 the original cluster could leave a single consonant. Middle
-Franconian *nachet*, which rhymes with *machet* and *wachet*,
-and Middle Low German *naket* agree in that respect, though
+Franconian [nachet]{.iv lang=mhg sort=nachet role=evidence_form} ‘naked’, which rhymes with
+*machet* and *wachet*, and Middle Low German
+[naket]{.iv lang=mlg sort=naket role=evidence_form} ‘naked’ agree in that respect, though
 agreement does not date a common innovation [@Paul1880, pp. 162--163].
 
 The doubled spellings of High German ‘naked’ and ‘axe’ are
 an apparent objection to early loss. Paul invokes an inherited
 alternation in the vowel of the suffix: a cluster before an unrounded
 syllable could remain available for lengthening. The two formations
-are independently motivated in ‘naked’. Gothic *naqaþs* ‘naked’ reflects
+are independently motivated in ‘naked’. Gothic [naqaþs]{.iv lang=goth sort=naqaths role=evidence_form} ‘naked’ reflects
 the \emph{*-ađa-} formation; the *Etymologisches Wörterbuch des
 Althochdeutschen*, s.v. *nackut*, assigns the \emph{*-uđa-}
 formation to English, Dutch and Swedish. Ringe and Taylor
 discuss the Gothic formation together with the English singleton
 and High German forms with single and doubled dorsals. Monsee
-*nahhut* and *nahhotan* support a singleton before the High German
+[nahhut]{.iv lang=ohg sort=nahhut role=evidence_form} ‘naked’ and [nahhotan]{.iv lang=ohg sort=nahhotan role=evidence_form} ‘naked’ support a singleton before the High German
 shift in both a bare and an inflected adjective; Franconian Tatian
-*naccot* and *nackot* point to a doubled dorsal. The
+[naccot]{.iv lang=ohg sort=naccot role=evidence_form} ‘naked’ and [nackot]{.iv lang=ohg sort=nackot role=evidence_form} ‘naked’ point to a doubled dorsal. The
 continental spellings alone cannot assign every token to an
 ancestral suffix, and the alternation in ‘axe’ is a separate
 etymological problem [@Paul1880, p. 163; @EWANackut, col. 794;
@@ -2078,7 +2081,7 @@ unstressed \emph{*u}. This leaves \emph{*nákud} from \emph{*nákwud}
 and lets the following \emph{*u} condition retention or restoration of
 the back root vowel; the unstressed \emph{*u} then lowers. The
 Gothic-type \emph{*-ađa-} formation cannot undergo this loss.
-Singleton *cwicum* ‘alive’ and *wlacum* ‘lukewarm’ are compatible
+Singleton [cwicum]{.iv lang=oe sort=cwicum role=comparison_form} ‘alive’ and [wlacum]{.iv lang=oe sort=wlacum role=comparison_form} ‘lukewarm’ are compatible
 with the same loss in inherited \emph{*kwu}, but their attestation
 does not prove that the immediate ancestors of the particular
 obliques still had a glide. The direct cells also have the
@@ -2086,7 +2089,7 @@ independently available path of word-edge vocalization.
 
 The secure English comparator does not establish a corresponding
 law after dorsal fricatives, before long \emph{*ū}, or after all
-consonants. The Old Saxon dative *ahu* ‘river’ cannot supply a
+consonants. The Old Saxon dative [ahu]{.iv lang=os sort=ahu role=comparison_form} ‘river’ cannot supply a
 dated English \emph{*xwu} cell. Loss between vowels, where
 \emph{*w} is itself the onset of the following syllable, and
 vocalization when a lost ending leaves a final labial, have different
@@ -6115,9 +6118,9 @@ define OEPostVelarWLoss Ctx([
 ]);
 ```
 
-West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. The later English loss of the glide after a noninitial dorsal accounts both for \emph{*singwan} > *singan* 'sing' and for the labial-less stage of \emph{*sehwan} > \emph{*seohan} > *sēon* 'see'. In ‘see’, the first loss leaves a dorsal, whose subsequent intervocalic deletion belongs to [SC085 OEHLoss](#rule-OEHLoss). The final contraction is another operation. The voiced comparison *sewen* 'seen' lacks a voiceless dorsal before *w* and is not an exception [@RingeTaylor2014, pp. 48–50, 178, 214–215, 315–317, 344–345; @Campbell1959, pp. 186–187].
+West Germanic resolved inherited unit labiovelars into a dorsal plus a glide. The later English loss of the glide after a noninitial dorsal accounts both for \emph{*singwan} > [singan]{.iv lang=oe sort=singan role=evidence_form} 'sing' and for the labial-less stage of \emph{*sehwan} > \emph{*seohan} > [sēon]{.iv lang=oe sort=seon role=evidence_form} 'see'. In ‘see’, the first loss leaves a dorsal, whose subsequent intervocalic deletion belongs to [SC085 OEHLoss](#rule-OEHLoss). The final contraction is another operation. The voiced comparison [sewen]{.iv lang=oe sort=sewen role=comparison_form} 'seen' lacks a voiceless dorsal before *w* and is not an exception [@RingeTaylor2014, pp. 48–50, 178, 214–215, 315–317, 344–345; @Campbell1959, pp. 186–187].
 
-The hard stop of *þicce* 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for
+The hard stop of [þicce]{.iv lang=oe sort=thicce role=comparison_form} 'thick' supplies the independent argument for retaining the labial during [SC052 OEVelarPalatalization](#rule-OEVelarPalatalization); the written geminate in this word is a stop, not a witness to the exact date of loss after a fricative. The implementation uses the same post-palatalization slot for
 the stop and fricative environments. Between vowels it removes the labial
 after either a singleton or a geminate voiceless dorsal, but not after a
 voiced consonant or at a word edge. The common implementation does not
@@ -6127,19 +6130,19 @@ date the singleton and geminate losses to the same moment
 In both models the simplex infinitive of ‘see’ reaches
 \texttt{*s*éo*x*w*ą*n}; this rule yields \texttt{*s*éo*x*ą*n}.
 Dorsal loss then leaves hiatus, and [SC086 OEContraction](#rule-OEContraction)
-gives *sēon* 'see'. The endingless imperative *sēoh* 'strain!' is a
+gives *sēon* 'see'. The endingless imperative [sēoh]{.iv lang=oe sort=seoh role=comparison_form} 'strain!' is a
 nonapplication: it has a final dorsal and no labial for this rule
 to remove. Breaking gives \emph{*sīox}; [SC118 OEWsIoMerger](#rule-OEWsIoMerger)
 changes the nucleus without changing the dorsal.
 
-The derived *seohhe* 'strainer' supplies the geminate comparison. In the
-reconstructed West Germanic \emph{*sihhwā}, the glide left by the
+The derived [seohhe]{.iv lang=oe sort=seohhe role=evidence_form} 'strainer' supplies the geminate comparison. In the
+reconstructed West Germanic [sihhwā]{.iv .recon lang=pwgmc sort=sihhwa role=comparison_form}, the glide left by the
 resolution of the labiovelar has already doubled the dorsal. Loss of
 the glide leaves both dorsal positions. They survive
 [SC085 OEHLoss](#rule-OEHLoss), which targets the singleton, and the
 short diphthong subsequently lowers under
 [SC118 OEWsIoMerger](#rule-OEWsIoMerger). Wright's vocabulary gloss and
-the inflected *seohhan* 'strainer' in the estate equipment list are two
+the inflected [seohhan]{.iv lang=oe sort=seohhan role=evidence_form} 'strainer' in the estate equipment list are two
 cells of the same noun, not two independent examples of this
 gemination. The direct form tests the later changes; a full
 Proto-Germanic nominative is not established
@@ -6361,7 +6364,7 @@ define OEWLossBeforeI Ctx([
 ]);
 ```
 
-The history of *sǣ* ‘sea’ exemplifies noninitial \emph{*w}-loss before
+The history of [sǣ]{.iv lang=oe sort=sae role=evidence_form} ‘sea’ exemplifies noninitial \emph{*w}-loss before
 unstressed \emph{*i}. Campbell describes the loss, Ringe and Taylor derive
 the form from \emph{*saiwi-}/\emph{*sawi-}, and Luick gives the parallel
 trajectory [@Campbell1959, pp. 166--167, §406;
@@ -6381,19 +6384,19 @@ supply the chronology, rather than successful output alone
 glide loss together explain *pyle*.
 
 The ‘prepare’ paradigm shows why the loss is not simply contraction of
-two vowels. Early syncope in \emph{*-CijV-} protects the *w* of *ġierwan*
+two vowels. Early syncope in \emph{*-CijV-} protects the *w* of [ġierwan]{.iv lang=oe sort=gierwan role=comparison_form}
 ‘prepare’; syllabic \emph{*i} in the finite stem instead permits loss
 after a consonant. In the past this opens the preceding syllable,
 and the medial vowel survives the later general syncope after a light
 syllable. The Exeter Book directly attests the simplex preterite
-*ġierede* ‘adorned’ in Riddle 26. The inherited third singular
+[ġierede]{.iv lang=oe sort=gierede role=evidence_form} ‘adorned’ in Riddle 26. The inherited third singular
 \emph{*gárwidē} gives this outcome in both models
 [@KrappDobbie1936, pp. 193--194, l. 13;
-@RingeTaylor2014, pp. 258--260, 299]. Hatton *ġeġierede* and Cotton
-*ġeġirede* ‘clad’, agreeing with plural *sacerdas* ‘priests’, directly
+@RingeTaylor2014, pp. 258--260, 299]. Hatton [ġeġierede]{.iv lang=oe sort=gegierede role=evidence_form} and Cotton
+[ġeġirede]{.iv lang=oe sort=gegirede role=evidence_form} ‘clad’, agreeing with plural *sacerdas* ‘priests’, directly
 attest the labial-less stem in a participle, not the simplex finite
 preterite [@Sweet1871, pp. 92--93; @RingeTaylor2014, pp. 258--260,
-299]. The nearby *ġeġearwað* ‘prepares’ shows the competing *w*-bearing
+299]. The nearby [ġeġearwað]{.iv lang=oe sort=gegearwad role=comparison_form} ‘prepares’ shows the competing *w*-bearing
 stem; Campbell distinguishes retention in the protected environment
 from paradigm levelling [@Campbell1959, pp. 327--328]. The attested
 participle is not selected here: the fully prefixed ancestral input
@@ -8187,7 +8190,7 @@ therefore ordered between strengthening and contraction.
 
 ### SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction}
 
-In the weak suffix of verbs such as *macian* ‘make’, earlier rounded
+In the weak suffix of verbs such as [macian]{.iv lang=oe sort=macian role=evidence_form} ‘make’, earlier rounded
 vocalism was shortened and unrounded. Unstressed \emph{*-ej-} >
 \emph{-ij-}; further loss of the vowel was restricted to forms with a
 following heavy syllable. Early spellings with \emph{i} or \emph{iġ}
@@ -8201,24 +8204,24 @@ define OEUnstressedEIContraction FootCtx([
 
 The preceding rule represents the weak sequence as \emph{e.i}. Removing
 \emph{e} in that representation approximates the historical weak-vowel
-development in *borian* ‘bore’ and *liccian* ‘lick’; the finite Vespasian
-gloss *liciað* ‘lick’ independently attests the suffix
+development in [borian]{.iv lang=oe sort=borian role=evidence_form} ‘bore’ and [liccian]{.iv lang=oe sort=liccian role=evidence_form} ‘lick’; the finite Vespasian
+gloss [liciað]{.iv lang=oe variety=merc sort=liciad role=evidence_form} ‘lick’ independently attests the suffix
 [@RingeTaylor2014, pp. 32, 35, 228; @Sweet1885, p. 286 (Ps. 71:9)].
 The foot restriction keeps one annotated pretonic syllable outside the
 context that licenses deletion. This prevents its vowel from licensing
 loss of \emph{e} in the stressed root after earlier rules remove the
-root's overt accent. In Mercian *ġeċēð* ‘calls’, the sequence arose
+root's overt accent. In Mercian [ġeċēð]{.iv lang=oe variety=merc sort=geced role=comparison_form} ‘calls’, the sequence arose
 inside the stressed root after loss of \emph{w} and developed a long
 vowel, not the weak outcome [@Campbell1959, §237.1b;
 @RingeTaylor2014, pp. 260, 318]. The foot marker does not itself model
 that contraction or diagnose stress after an unmarked longer prefix.
-The West Saxon third singular *ġeċīġð* ‘calls down’ in the *Pastoral
+The West Saxon third singular [ġeċīġð]{.iv lang=oe sort=gecigd role=comparison_form} ‘calls down’ in the *Pastoral
 Care* instead carries the long nucleus and stem-final palatal associated
 with the fuller stem. Model A and B2 leave the inherited singleton inputs
 of the present and participle unchanged at this boundary. The finite
 comparison remains a control on stress, not a selected derivation of the
 levelled West Saxon form [@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328].
-The simplex infinitive *ċīeġan* ‘call’ illustrates the donor: labial
+The simplex infinitive [ċīeġan]{.iv lang=oe sort=ciegan role=comparison_form} ‘call’ illustrates the donor: labial
 gemination gives rise to a diphthong and a palatal glide, whereas
 the inherited finite stem has singleton \emph{*w}. The constructed
 prefixed infinitive does not independently palatalize the root onset
@@ -8386,11 +8389,11 @@ define OEContraction [
 
 The disappearance of the dorsal and the contraction of the vowels
 are separate. The earlier vowel may already be long, as in the
-infinitive *flēon* ‘flee’, or newly broken and short, as in *sēon*
+infinitive [flēon]{.iv lang=oe sort=fleon role=evidence_form} ‘flee’, or newly broken and short, as in [sēon]{.iv lang=oe sort=seon role=evidence_form}
 ‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan};
 loss gives \emph{*seoan}, still with hiatus; contraction makes the
 first nucleus long. In *flēon*, the long diphthong was present before
-the dorsal fell. *Slēan* ‘strike, slay’ and *tēon* ‘pull, draw’ give
+the dorsal fell. [slēan]{.iv lang=oe sort=slean role=comparison_form} ‘strike, slay’ and [tēon]{.iv lang=oe sort=teon role=comparison_form} ‘pull, draw’ give
 further comparisons with different first vowels. The acute in the
 formal rule records supplied accent, not a historically distinct
 contraction or a second set of witnesses. It is carried from the
@@ -8400,13 +8403,13 @@ short or already long first element onto the long result
 
 #### Front and back weak vowels
 
-The West Saxon third singular subjunctives *flēo* ‘may flee’
-and *sēo* ‘may see’, and the direct form *sēo* ‘pupil of the
+The West Saxon third singular subjunctives [flēo]{.iv lang=oe sort=fleo role=evidence_form} ‘may flee’
+and [sēo]{.iv lang=oe sort=seo role=evidence_form} ‘may see’, and the direct form *sēo* ‘pupil of the
 eye’, support a broken nucleus before the reconstructed front
 weak vowel as well as a back weak vowel in the infinitives.
 The early Mercian ‘see’ forms need not share that immediate
 input: smoothing had already replaced the diphthong before
-the dorsal fell. Compare *fēo* ‘wealth, dative’, supported by
+the dorsal fell. Compare [fēo]{.iv lang=oe sort=feo role=comparison_form} ‘wealth, dative’, supported by
 West Saxon and a likely Surrey witness, with the disputed
 exact weak-vowel reconstruction. The contracted vowel is much
 better supported than every executable spelling of its tail.
@@ -8422,12 +8425,12 @@ Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
 \emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
 and short *æ* each contracted with the preceding long \emph{*īo}.
 For the participle, the Hatton text of the *Pastoral Care* gives
-*ðionde* 'thriving', and the Cotton text gives *ðeonde* 'thriving'.
+[ðionde]{.iv lang=oe sort=dionde role=evidence_form} 'thriving', and the Cotton text gives [ðeonde]{.iv lang=oe sort=deonde role=evidence_form} 'thriving'.
 The plural indicative
-*þeoþ* 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
+[þeoþ]{.iv lang=oe sort=theoth role=evidence_form} 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
 Neither is an attestation of the simplex infinitive [@Sweet1871, pp.
 86--87, l. 25; @Rhodes1889, p. 221, l. 1].
-The infinitive *onwrīon* ‘uncover’, also recorded in Kentish, gives
+The infinitive [onwrīon]{.iv lang=oe sort=onwrion role=evidence_form} ‘uncover’, also recorded in Kentish, gives
 an independent back-vowel comparison. The comparative forms place
 the long vowel before breaking; the spellings alone do not measure
 quantity. In West Saxon the resulting \emph{*īo} later merged with
@@ -8462,10 +8465,10 @@ require its own evidence [@Campbell1959, pp. 98--100, 328;
 
 #### Retained hiatus and the ordering evidence
 
-Clay exposes the separate states. Épinal 3 *thohae* 'clay' and Corpus 207
-*thoae* 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].
+Clay exposes the separate states. Épinal 3 [thohae]{.iv lang=oe sort=thohae role=evidence_form} 'clay' and Corpus 207
+[thoae]{.iv lang=oe sort=thoae role=evidence_form} 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].
 Ringe and Taylor's normalized *thōhæ* 'clay' passes through attested
-hiatus *thōæ* 'clay' before contracted *þō* 'clay'
+hiatus *thōæ* 'clay' before contracted [þō]{.iv lang=oe sort=tho role=evidence_form} 'clay'
 [@RingeTaylor2014, p. 314, §6.9.3].
 The front ending is present before loss; contraction follows the hiatus
 state, rather than being inseparable from the disappearance of the
@@ -8475,7 +8478,7 @@ This models the sequence, not a proof that written \emph{ae} equals
 unstressed \emph{e}; see
 [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
-The dative plural *wlōum* 'fringe' is an attested hiatus comparison,
+The dative plural [wlōum]{.iv lang=oe sort=wloum role=comparison_form} 'fringe' is an attested hiatus comparison,
 discussed with its h-bearing counterpart under
 [SC085 OEHLoss](#rule-OEHLoss). Ringe and Taylor's contracted
 \emph{*wlōm} 'fringe' is reconstructed, not an attested endpoint in the
@@ -8707,11 +8710,11 @@ does not support projecting the West Saxon direction of merger onto
 the long series there [@HoggGrammar1992, pp. 185--190, §§5.155--162;
 @RingeTaylor2014, pp. 338--339].
 
-Hogg's examples include earlier West Saxon *līoht* ‘light’ beside
-*lēoht* ‘light’, the *Pastoral Care* variants *dīofol* ‘devil’ and
-*dēofol* ‘devil’, and the pronouns *hīo* ‘she’ and *hēo* ‘she’. His short examples
-include *hiora* and *heora* ‘their’, where the earlier diphthong is
-due to back mutation. The alternation in *ēower* ‘your’ includes
+Hogg's examples include earlier West Saxon [līoht]{.iv lang=oe sort=lioht role=evidence_form} ‘light’ beside
+[lēoht]{.iv lang=oe sort=leoht role=evidence_form} ‘light’, the *Pastoral Care* variants [dīofol]{.iv lang=oe sort=diofol role=evidence_form} ‘devil’ and
+[dēofol]{.iv lang=oe sort=deofol role=evidence_form} ‘devil’, and the pronouns [hīo]{.iv lang=oe sort=hio role=evidence_form} ‘she’ and [hēo]{.iv lang=oe sort=heo role=evidence_form} ‘she’. His short examples
+include [hiora]{.iv lang=oe sort=hiora role=evidence_form} and [heora]{.iv lang=oe sort=heora role=evidence_form} ‘their’, where the earlier diphthong is
+due to back mutation. The alternation in [ēower]{.iv lang=oe sort=eower role=comparison_form} ‘your’ includes
 spellings written against the merger's direction; it cannot alone
 determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and
 \emph{*īower} have different sources from one another and from
@@ -8721,17 +8724,17 @@ not make those histories identical [@HoggGrammar1992, pp. 185--187,
 
 In ‘thrive’ and ‘uncover’, [SC086 OEContraction](#rule-OEContraction)
 had already removed the weak vowel left in hiatus after dorsal loss.
-Earlier West Saxon *onwrīon* ‘uncover’ and later *onwrēon* ‘uncover’
+Earlier West Saxon [onwrīon]{.iv lang=oe variety=ews sort=onwrion role=evidence_form} ‘uncover’ and later [onwrēon]{.iv lang=oe sort=onwreon role=evidence_form} ‘uncover’
 therefore compare two contracted forms. The merger lowers the
 long diphthong; it does not remove a syllable
 [@RingeTaylor2014, pp. 315--316, 338--339].
 
-In the derived noun *seohhe* 'strainer', the labial disappears but the
+In the derived noun [seohhe]{.iv lang=oe sort=seohhe role=evidence_form} 'strainer', the labial disappears but the
 geminate survives. Here the same merger lowers short \emph{*io} in
 \emph{*siohhæ}, not a sequence of vowels left by dorsal loss
 [@RingeTaylor2014, pp. 178--179, 338--339].
 
-In the singular imperative *sēoh* ‘strain!’, breaking first gives
+In the singular imperative [sēoh]{.iv lang=oe sort=seoh role=evidence_form} ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus
 \emph{*īe} is outside the operation. The executable rule acts late

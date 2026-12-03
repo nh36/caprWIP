@@ -10,8 +10,8 @@ catalogue. A supplies the main book's phonology and lexical derivations;
 B2 is an active alternative presented in an appendix. The
 [compatibility cascade](models/sc047/compatibility-archive.md) is archived.
 The scoped [SC083 adjudication](sound_changes/audits/sc083-adjudication.md)
-follows that integration to assess the common weak-vowel proxy in all
-three cascades. The scoped [SC053 adjudication](sound_changes/audits/sc053-adjudication.md)
+records the historical comparison of the weak-vowel proxy in A, B2,
+and the now-archived compatibility cascade. The scoped [SC053 adjudication](sound_changes/audits/sc053-adjudication.md)
 continues that follow-up with singleton medial labiovelars and their
 lexical witnesses. The [SC086 adjudication](sound_changes/audits/sc086-adjudication.md)
 completes the contracted derivation of 'see'; the separate late

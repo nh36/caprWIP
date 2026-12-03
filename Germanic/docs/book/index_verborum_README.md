@@ -143,6 +143,7 @@ is eligible in** `Germanic/docs/book/index_verborum_print_main.tsv`.
 - `modeng` — Modern English
 - `oirish` — Old Irish
 - `mlg` — Middle Low German
+- `mhg` — Middle High German
 <!-- END AUTO-LANGUAGE-LIST -->
 - `sort` — ASCII sort key used in the printed index
 

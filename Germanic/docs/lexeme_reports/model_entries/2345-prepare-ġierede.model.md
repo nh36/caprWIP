@@ -18,17 +18,17 @@ Riddle 26, l. 13].
 
 The class-I verb is inherited. The Proto-Germanic infinitive
 \emph{*gárwijaną} supplies the citation; the selected form is the
-third singular \emph{*gárwidē}. Old Saxon *gerwida* ‘prepared’ and
-Old High German *garota* ‘prepared’ support the inherited past.
+third singular \emph{*gárwidē}. Old Saxon [gerwida]{.iv lang=os sort=gerwida role=evidence_form} ‘prepared’ and
+Old High German [garota]{.iv lang=ohg sort=garota role=evidence_form} ‘prepared’ support the inherited past.
 Ringe and Taylor reconstruct the same third singular for
 Proto-Germanic and Proto-West-Germanic. They distinguish it from
 the Proto-West-Germanic first singular in \emph{*-da}, and adduce Old
-Norse *gørði* ‘did’ and runic *tawidē* ‘made’ in the history of the
+Norse [gørði]{.iv lang=on sort=gordi role=comparison_form} ‘did’ and runic *tawidē* ‘made’ in the history of the
 ending [@Ringe2017, pp. 250, 283; @RingeTaylor2014, pp. 258--260, 299].
 
 ### One stem, different syllable histories
 
-In *ġierwan* ‘prepare’, early syncope before the glide takes away
+In [ġierwan]{.iv lang=oe sort=gierwan role=evidence_form} ‘prepare’, early syncope before the glide takes away
 the weak vowel that would have conditioned loss of the labial.
 The finite forms retain syllabic \emph{*i} at the corresponding
 point. In the preterite, i-mutation gives \emph{*ġierwidǣ}; then
@@ -44,7 +44,7 @@ short stressed hiatus contraction: the rhotic separates the vowels
 The West Germanic simplex present \emph{*gárwiþi} illustrates the
 same loss after a consonant. Its regular prediction *ġiereþ*
 ‘prepares’ is not a second primary token established here.
-Hatton *ġeġierede* and Cotton *ġeġirede* ‘clad’, by contrast, are
+Hatton [ġeġierede]{.iv lang=oe sort=gegierede role=evidence_form} and Cotton [ġeġirede]{.iv lang=oe sort=gegirede role=evidence_form} ‘clad’, by contrast, are
 prefixed plural participles. The spelling of the finite past and
 the stem of the participle agree in lacking the labial, but do
 not identify the participle's ending with the finite ending.

@@ -1828,7 +1828,7 @@ Old English form: _bend_
 #### The singular glossary citation
 
 Ælfric's Vocabulary glosses Latin *columbar* ‘neck iron’ with
-*sceacul* ‘shackle’ and *bend* ‘fetter’. The paired glosses are
+[sceacul]{.iv lang=oe sort=sceacul role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:11" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:11:1"} ‘shackle’ and *bend* ‘fetter’. The paired glosses are
 singular citation forms; neither is in an inflected phrase.
 The selected sense is restraint. Bosworth–Toller compares the Gothic and Old Saxon
 feminines but also records English masculine usage. The glossary
@@ -1838,10 +1838,10 @@ line establishes the form and sense; it does not mark gender
 #### The inherited feminine nominative
 
 Ringe reconstructs the feminine singular nominative
-\emph{*bandī}, and contrasts its inherited ending with the
+[bandī]{.iv .recon lang=pgmc sort=bandi role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:21:1"}, and contrasts its inherited ending with the
 \emph{*-ijǭ} of the accusative. The Gothic nominative
-*bandi* ‘fetter’ keeps its last vowel, the crucial comparison for
-the inherited length; the Gothic accusative *bandja* ‘fetter’
+[bandi]{.iv lang=goth sort=bandi role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:23" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:23:1"} ‘fetter’ keeps its last vowel, the crucial comparison for
+the inherited length; the Gothic accusative [bandja]{.iv lang=goth sort=bandja role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:24" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:24:1"} ‘fetter’
 belongs to a different cell. The accent in the selected
 \emph{*bándī} marks Germanic root stress. Fulk illustrates the
 same heavy-stem declensional type with the Gothic paradigm and
@@ -1859,7 +1859,7 @@ the Gothic ending and the rest of the declension, not simply by
 this contrast. Ringe and Taylor also discuss replacement from
 the oblique stem, or transfer to the short-ending i-stem class:
 either could lead to loss of the ending. Orel's West Germanic
-\emph{*bandiz} represents the latter type; Kroonen instead groups the
+[bandiz]{.iv .recon lang=pwgmc sort=bandiz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:42" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:42:1"} represents the latter type; Kroonen instead groups the
 Gothic and English feminines as continuations of the same formation.
 English alone cannot choose among these histories. There is no positive evidence that
 the glossary citation needs either replacement, and it is not
@@ -1974,7 +1974,7 @@ Old English form: _sēoh_
 
 #### The verb and its grades
 
-This class I strong verb is distinct from the homophonous Old English infinitive *sēon* ‘see’. Seebold's comparative stem \emph{*seihw-a-} links Old High German *sīhan* and Old Frisian *sīa* with the English verb ‘strain, filter’, also used intransitively of oozing. Ringe and Taylor reconstruct a long root vowel and a voiceless labiovelar for the inherited infinitive \emph{*sīhʷaną}, in agreement with Orel's long vowel; Kroonen prints an unmarked *i* in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}. The contrasting participial grade is historically voiced, as shown by *āsiwen* and *āseowen* ‘strained’. It does not have a voiceless dorsal followed by a labial and is not an exception to medial delabialization [@Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 178–179, 344–345; @Orel2003, pp. 329–330; @Kroonen2013, pp. 435–436].
+This class I strong verb is distinct from the homophonous Old English infinitive *sēon* ‘see’. Seebold's comparative stem \emph{*seihw-a-} links Old High German [sīhan]{.iv lang=ohg sort=sihan role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10:1"} and Old Frisian [sīa]{.iv lang=ofris sort=sia role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10:2"} with the English verb ‘strain, filter’, also used intransitively of oozing. Ringe and Taylor reconstruct a long root vowel and a voiceless labiovelar for the inherited infinitive [sīhʷaną]{.iv .recon lang=pgmc sort=sihwana role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10:3"}, in agreement with Orel's long vowel; Kroonen prints an unmarked *i* in his stem. CAPR follows the explicitly long account, \emph{*sī́xwaną}. The contrasting participial grade is historically voiced, as shown by [āsiwen]{.iv lang=oe sort=asiwen role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10:4"} and [āseowen]{.iv lang=oe sort=aseowen role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2344-filter-sēoh.model.md:10:5"} ‘strained’. It does not have a voiceless dorsal followed by a labial and is not an exception to medial delabialization [@Seebold1970, pp. 389–390; @RingeTaylor2014, pp. 178–179, 344–345; @Orel2003, pp. 329–330; @Kroonen2013, pp. 435–436].
 
 #### The selected command
 
@@ -5954,7 +5954,7 @@ date the origin of the adjective [@Herzfeld1900, p. 18, l. 20;
 The English form belongs with the \emph{*-uđa-} formation
 distinguished by the *Etymologisches Wörterbuch des Althochdeutschen*,
 s.v. *nackut*, on the evidence of English, Dutch and Swedish.
-Gothic *naqaþs* ‘naked’ supports a separate \emph{*-ađa-}
+Gothic [naqaþs]{.iv lang=goth sort=naqaths role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:25:1"} ‘naked’ supports a separate \emph{*-ađa-}
 formation [@EWANackut, col. 794]. The chosen citation and input \emph{*nákwudaz} are
 the strong masculine nominative of the first, not an altered
 Gothic form. The full word combines the comparative stem and
@@ -5972,7 +5972,7 @@ After loss of the final ending, [SC123 early labial loss in
 stop, leaving \emph{*nákud}. The back vowel of the weak syllable
 conditions the root's back-vowel outcome; it subsequently lowers
 to *o*. The stop remains single, as it does in Middle Franconian
-*nachet* and Middle Low German *naket*. The High German doublets
+[nachet]{.iv lang=mhg sort=nachet role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:43:1"} and Middle Low German [naket]{.iv lang=mlg sort=naket role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:43:2"}. The High German doublets
 make it unsafe to equate every daughter spelling with one common
 stem. Paul's proposal connects the singleton to early loss
 and leaves a separate source of potentially exposed clusters
@@ -6272,17 +6272,17 @@ Riddle 26, l. 13].
 
 The class-I verb is inherited. The Proto-Germanic infinitive
 \emph{*gárwijaną} supplies the citation; the form compared here is the
-third singular \emph{*gárwidē}. Old Saxon *gerwida* ‘prepared’ and
-Old High German *garota* ‘prepared’ support the inherited past.
+third singular \emph{*gárwidē}. Old Saxon [gerwida]{.iv lang=os sort=gerwida role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:21:1"} ‘prepared’ and
+Old High German [garota]{.iv lang=ohg sort=garota role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:22:1"} ‘prepared’ support the inherited past.
 Ringe and Taylor reconstruct the same third singular for
 Proto-Germanic and Proto-West-Germanic. They distinguish it from
 the Proto-West-Germanic first singular in \emph{*-da}, and adduce Old
-Norse *gørði* ‘did’ and runic *tawidē* ‘made’ in the history of the
+Norse [gørði]{.iv lang=on sort=gordi role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:26" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:26:1"} ‘did’ and runic *tawidē* ‘made’ in the history of the
 ending [@Ringe2017, pp. 250, 283; @RingeTaylor2014, pp. 258--260, 299].
 
 #### One stem, different syllable histories
 
-In *ġierwan* ‘prepare’, early syncope before the glide takes away
+In [ġierwan]{.iv lang=oe sort=gierwan role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:31:1"} ‘prepare’, early syncope before the glide takes away
 the weak vowel that would have conditioned loss of the labial.
 The finite forms retain syllabic \emph{*i} at the corresponding
 point. In the preterite, i-mutation gives \emph{*ġierwidǣ}; then
@@ -6298,7 +6298,7 @@ short stressed hiatus contraction: the rhotic separates the vowels
 The West Germanic simplex present \emph{*gárwiþi} illustrates the
 same loss after a consonant. Its regular prediction *ġiereþ*
 ‘prepares’ is not a second primary token established here.
-Hatton *ġeġierede* and Cotton *ġeġirede* ‘clad’, by contrast, are
+Hatton [ġeġierede]{.iv lang=oe sort=gegierede role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:47" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:47:1"} and Cotton [ġeġirede]{.iv lang=oe sort=gegirede role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:47" occ_id="Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md:47:2"} ‘clad’, by contrast, are
 prefixed plural participles. The spelling of the finite past and
 the stem of the participle agree in lacking the labial, but do
 not identify the participle's ending with the finite ending.
@@ -6595,13 +6595,13 @@ Old English form: _sēon_
 
 #### The inherited verb
 
-Gothic *saiƕan* ‘see’ preserves the inherited voiceless labiovelar in the infinitive. Old Saxon and Old High German *sehan* write a dorsal without a labial, and Old Frisian *siā* and Old Norse *sjá* reflect their own subsequent histories. Kroonen connects the Germanic verb with the Indo-European family of Latin *sequor* ‘follow’; the semantic connection is following with the eye, not a reconstruction of the English inflection. CAPR writes the comparative infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as a dorsal and labial sequence, not claiming that Proto-Germanic itself already had the West Germanic cluster [@Kroonen2013, pp. 431–432; @Orel2003, p. 323; @Seebold1970, pp. 387–388; @RingeTaylor2014, pp. 48–50, 315].
+Gothic [saiƕan]{.iv lang=goth sort=saihwan role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:1"} ‘see’ preserves the inherited voiceless labiovelar in the infinitive. Old Saxon [sehan]{.iv lang=os sort=sehan role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:2"} and Old High German [sehan]{.iv lang=ohg sort=sehan role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:3"} write a dorsal without a labial, and Old Frisian [siā]{.iv lang=ofris sort=sia role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:4"} and Old Norse [sjá]{.iv lang=on sort=sja role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:5"} reflect their own subsequent histories. Kroonen connects the Germanic verb with the Indo-European family of Latin [sequor]{.iv lang=lat sort=sequor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:10:6"} ‘follow’; the semantic connection is following with the eye, not a reconstruction of the English inflection. CAPR writes the comparative infinitive \emph{*séxwaną}, encoding the inherited single labiovelar as a dorsal and labial sequence, not claiming that Proto-Germanic itself already had the West Germanic cluster [@Kroonen2013, pp. 431–432; @Orel2003, p. 323; @Seebold1970, pp. 387–388; @RingeTaylor2014, pp. 48–50, 315].
 
 #### The infinitive and the rest of the paradigm
 
 The selected simplex [_sēon_]{.iv lang=oe sort=seon role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:14:1"} 'see' is the infinitive after *mæge* ‘may’ in the Old English *Boethius* 38.5 (Fox p. 206, line 21, as cited by Bosworth and Toller). The Cotton variant *gesion* has a prefix and is not the selected token. The inflected infinitive *tō sēonne* ‘to see’ in the Old English *Orosius* has a different ending. The common West Saxon *ġesēon* ‘see’ is another valuable comparison, not a reason to identify all three words [@BosworthToller1898, s.v. *seón*; @Bosworth1859, p. 52].
 
-West Saxon past singular *seah* ‘saw’ keeps final *h*; its root is not the intervocalic input of the infinitive. The plural *sāwon* ‘saw’ and the participle *sewen* ‘seen’ show the voiced alternant, while the corresponding Anglian forms have a levelled dorsal. These cells illuminate the inherited alternations without requiring the same consonant development in every member of the paradigm [@RingeTaylor2014, pp. 315–317, 344–345].
+West Saxon past singular [seah]{.iv lang=oe sort=seah role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16:1"} ‘saw’ keeps final *h*; its root is not the intervocalic input of the infinitive. The plural [sāwon]{.iv lang=oe sort=sawon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16:2"} ‘saw’ and the participle [sewen]{.iv lang=oe sort=sewen role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16" occ_id="Germanic/docs/lexeme_reports/model_entries/2343-see-sēon.model.md:16:3"} ‘seen’ show the voiced alternant, while the corresponding Anglian forms have a levelled dorsal. These cells illuminate the inherited alternations without requiring the same consonant development in every member of the paradigm [@RingeTaylor2014, pp. 315–317, 344–345].
 
 #### Two losses and a contraction
 
