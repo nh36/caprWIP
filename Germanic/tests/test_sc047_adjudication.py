@@ -35,10 +35,27 @@ def west_saxon_sources():
 
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    pre_u = parse_defines(subprocess.check_output(
+        ["git", "show", "842b65c729547a9b93cc37a3c4f4616f59a3473e:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    assert current.keys() - pre_u.keys() == {"EarlyDorsalWLossU"}
+    assert pre_u.keys() <= current.keys()
+    compact = lambda body: "".join(body.split())
+    assert {name for name, old in pre_u.items()
+            if compact(old.body) != compact(current[name].body)} == {
+                "EnglishProtoToOE", "SC047ExtraCell",
+            }
+    assert compact(current["EnglishProtoToOE"].body).replace(
+        ".o.EarlyDorsalWLossU", "") == compact(pre_u["EnglishProtoToOE"].body)
+    kw_cell = """| pgrmOnset [pgrmShortVowel | pgrmLongVowel] k:{*k} w:{*w}
+        [a:{*a} | u:{*u}] [d:{*d} | ð:{*ð}] [a:{*a} [0 | z:{*z}] | ō:{*ō}]"""
+    assert compact(current["SC047ExtraCell"].body) == (
+        compact(pre_u["SC047ExtraCell"].body)[:-1] + compact(kw_cell) + "]"
+    )
+    current = pre_u
     before_geminate = parse_defines(subprocess.check_output(
         ["git", "show", "9ac2b54f5367e34db05d765fa51abd45508f64ca:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
-    compact = lambda body: "".join(body.split())
     assert current.keys() == before_geminate.keys()
     for name, definition in before_geminate.items():
         expected = compact(definition.body)

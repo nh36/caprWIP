@@ -13,9 +13,10 @@ a comparable fricative development?
 
 The [first](gemination-before-w-adjudication.md) and
 [second](gemination-before-w-phase-two.md) adjudications remain intact.
-Neither current model has a pre-*w* doubling operation. The selected
-input for ‘strainer’ starts with already lengthened PWGmc *sihhwā*;
-it witnesses subsequent loss, not the creation of the geminate.
+Neither current model has a pre-*w* doubling operation. The
+unscored research input for ‘strainer’ starts with already lengthened
+PWGmc *sihhwā*; it diagnoses subsequent loss, not the creation of the
+geminate.
 The [phase-three matrix](../literature_dossiers/gemination-before-w/phase3/README.md)
 records all finite firing paths and compares selected endpoints and
 changed-stage traces in A and B2. It also distinguishes the incumbent

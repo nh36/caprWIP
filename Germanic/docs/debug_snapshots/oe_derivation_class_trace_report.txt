@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (320) ===
+=== DERIVATION_CLASS: regular (321) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -34,6 +34,7 @@ FON [no-change]: *n*ā*d*r*ǭ
 OEHeavySyllableNasalApocope [no-change]: *n*ā*d*r*ǭ
 FNG [no-change]: *n*ā*d*r*ǭ
 PWGmcJGemination [no-change]: *n*ā*d*r*ǭ
+EarlyDorsalWLossU [no-change]: *n*ā*d*r*ǭ
 PWGmcSyllabicJ [no-change]: *n*ā*d*r*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *n*ā*d*r*ǭ
 EAFLThVoicing [no-change]: *n*ā*d*r*ǭ
@@ -174,6 +175,7 @@ FON [no-change]: *b*á*k*a*n*ą
 OEHeavySyllableNasalApocope: *b*á*k*a*n
 FNG [no-change]: *b*á*k*a*n
 PWGmcJGemination [no-change]: *b*á*k*a*n
+EarlyDorsalWLossU [no-change]: *b*á*k*a*n
 PWGmcSyllabicJ [no-change]: *b*á*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*k*a*n
 EAFLThVoicing [no-change]: *b*á*k*a*n
@@ -313,6 +315,7 @@ FON [no-change]: *b*é*r*g*ą
 OEHeavySyllableNasalApocope: *b*é*r*g
 FNG [no-change]: *b*é*r*g
 PWGmcJGemination [no-change]: *b*é*r*g
+EarlyDorsalWLossU [no-change]: *b*é*r*g
 PWGmcSyllabicJ [no-change]: *b*é*r*g
 PNWGmcPreconsonantalXLoss [no-change]: *b*é*r*g
 EAFLThVoicing [no-change]: *b*é*r*g
@@ -452,6 +455,7 @@ FON [no-change]: *b*á*s*t*ą
 OEHeavySyllableNasalApocope: *b*á*s*t
 FNG [no-change]: *b*á*s*t
 PWGmcJGemination [no-change]: *b*á*s*t
+EarlyDorsalWLossU [no-change]: *b*á*s*t
 PWGmcSyllabicJ [no-change]: *b*á*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*s*t
 EAFLThVoicing [no-change]: *b*á*s*t
@@ -591,6 +595,7 @@ FON [no-change]: *b*á*θ*ą
 OEHeavySyllableNasalApocope: *b*á*θ
 FNG [no-change]: *b*á*θ
 PWGmcJGemination [no-change]: *b*á*θ
+EarlyDorsalWLossU [no-change]: *b*á*θ
 PWGmcSyllabicJ [no-change]: *b*á*θ
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*θ
 EAFLThVoicing [no-change]: *b*á*θ
@@ -730,6 +735,7 @@ FON [no-change]: *b*á*r*d
 OEHeavySyllableNasalApocope [no-change]: *b*á*r*d
 FNG [no-change]: *b*á*r*d
 PWGmcJGemination [no-change]: *b*á*r*d
+EarlyDorsalWLossU [no-change]: *b*á*r*d
 PWGmcSyllabicJ [no-change]: *b*á*r*d
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*r*d
 EAFLThVoicing [no-change]: *b*á*r*d
@@ -869,6 +875,7 @@ FON [no-change]: *b*é*b*r*u
 OEHeavySyllableNasalApocope [no-change]: *b*é*b*r*u
 FNG [no-change]: *b*é*b*r*u
 PWGmcJGemination [no-change]: *b*é*b*r*u
+EarlyDorsalWLossU [no-change]: *b*é*b*r*u
 PWGmcSyllabicJ [no-change]: *b*é*b*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *b*é*b*r*u
 EAFLThVoicing [no-change]: *b*é*b*r*u
@@ -1009,6 +1016,7 @@ FON [no-change]: *b*á*d*j*ē
 OEHeavySyllableNasalApocope [no-change]: *b*á*d*j*ē
 FNG [no-change]: *b*á*d*j*ē
 PWGmcJGemination: *b*á*d*d*j*ē
+EarlyDorsalWLossU [no-change]: *b*á*d*d*j*ē
 PWGmcSyllabicJ [no-change]: *b*á*d*d*j*ē
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*d*d*j*ē
 EAFLThVoicing [no-change]: *b*á*d*d*j*ē
@@ -1149,6 +1157,7 @@ FON [no-change]: *b*ō*k*u
 OEHeavySyllableNasalApocope [no-change]: *b*ō*k*u
 FNG [no-change]: *b*ō*k*u
 PWGmcJGemination [no-change]: *b*ō*k*u
+EarlyDorsalWLossU [no-change]: *b*ō*k*u
 PWGmcSyllabicJ [no-change]: *b*ō*k*u
 PNWGmcPreconsonantalXLoss [no-change]: *b*ō*k*u
 EAFLThVoicing [no-change]: *b*ō*k*u
@@ -1289,6 +1298,7 @@ FON [no-change]: *b*i*g*í*n*n*a*n*ą
 OEHeavySyllableNasalApocope: *b*i*g*í*n*n*a*n
 FNG [no-change]: *b*i*g*í*n*n*a*n
 PWGmcJGemination [no-change]: *b*i*g*í*n*n*a*n
+EarlyDorsalWLossU [no-change]: *b*i*g*í*n*n*a*n
 PWGmcSyllabicJ [no-change]: *b*i*g*í*n*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*i*g*í*n*n*a*n
 EAFLThVoicing [no-change]: *b*i*g*í*n*n*a*n
@@ -1428,6 +1438,7 @@ FON [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *g*a*l*áu*b*i*j*a*n
 FNG [no-change]: *g*a*l*áu*b*i*j*a*n
 PWGmcJGemination [no-change]: *g*a*l*áu*b*i*j*a*n
+EarlyDorsalWLossU [no-change]: *g*a*l*áu*b*i*j*a*n
 PWGmcSyllabicJ [no-change]: *g*a*l*áu*b*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *g*a*l*áu*b*i*j*a*n
 EAFLThVoicing [no-change]: *g*a*l*áu*b*i*j*a*n
@@ -1567,6 +1578,7 @@ FON [no-change]: *b*á*l*g*i
 OEHeavySyllableNasalApocope [no-change]: *b*á*l*g*i
 FNG [no-change]: *b*á*l*g*i
 PWGmcJGemination [no-change]: *b*á*l*g*i
+EarlyDorsalWLossU [no-change]: *b*á*l*g*i
 PWGmcSyllabicJ [no-change]: *b*á*l*g*i
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*l*g*i
 EAFLThVoicing [no-change]: *b*á*l*g*i
@@ -1707,6 +1719,7 @@ FON [no-change]: *l*ā*w*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*ā*w*i*j*a*n
 FNG [no-change]: *l*ā*w*i*j*a*n
 PWGmcJGemination [no-change]: *l*ā*w*i*j*a*n
+EarlyDorsalWLossU [no-change]: *l*ā*w*i*j*a*n
 PWGmcSyllabicJ [no-change]: *l*ā*w*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*ā*w*i*j*a*n
 EAFLThVoicing [no-change]: *l*ā*w*i*j*a*n
@@ -1847,6 +1860,7 @@ FON [no-change]: *b*ā*r*u
 OEHeavySyllableNasalApocope [no-change]: *b*ā*r*u
 FNG [no-change]: *b*ā*r*u
 PWGmcJGemination [no-change]: *b*ā*r*u
+EarlyDorsalWLossU [no-change]: *b*ā*r*u
 PWGmcSyllabicJ [no-change]: *b*ā*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *b*ā*r*u
 EAFLThVoicing [no-change]: *b*ā*r*u
@@ -1986,6 +2000,7 @@ FON [no-change]: *b*í*n*d*a*n*ą
 OEHeavySyllableNasalApocope: *b*í*n*d*a*n
 FNG [no-change]: *b*í*n*d*a*n
 PWGmcJGemination [no-change]: *b*í*n*d*a*n
+EarlyDorsalWLossU [no-change]: *b*í*n*d*a*n
 PWGmcSyllabicJ [no-change]: *b*í*n*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*í*n*d*a*n
 EAFLThVoicing [no-change]: *b*í*n*d*a*n
@@ -2126,6 +2141,7 @@ FON [no-change]: *b*ú*r*d*i
 OEHeavySyllableNasalApocope [no-change]: *b*ú*r*d*i
 FNG [no-change]: *b*ú*r*d*i
 PWGmcJGemination [no-change]: *b*ú*r*d*i
+EarlyDorsalWLossU [no-change]: *b*ú*r*d*i
 PWGmcSyllabicJ [no-change]: *b*ú*r*d*i
 PNWGmcPreconsonantalXLoss [no-change]: *b*ú*r*d*i
 EAFLThVoicing [no-change]: *b*ú*r*d*i
@@ -2265,6 +2281,7 @@ FON [no-change]: *b*l*ō*d*ą
 OEHeavySyllableNasalApocope: *b*l*ō*d
 FNG [no-change]: *b*l*ō*d
 PWGmcJGemination [no-change]: *b*l*ō*d
+EarlyDorsalWLossU [no-change]: *b*l*ō*d
 PWGmcSyllabicJ [no-change]: *b*l*ō*d
 PNWGmcPreconsonantalXLoss [no-change]: *b*l*ō*d
 EAFLThVoicing [no-change]: *b*l*ō*d
@@ -2404,6 +2421,7 @@ FON [no-change]: *b*ó*r*d*ą
 OEHeavySyllableNasalApocope: *b*ó*r*d
 FNG [no-change]: *b*ó*r*d
 PWGmcJGemination [no-change]: *b*ó*r*d
+EarlyDorsalWLossU [no-change]: *b*ó*r*d
 PWGmcSyllabicJ [no-change]: *b*ó*r*d
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*d
 EAFLThVoicing [no-change]: *b*ó*r*d
@@ -2544,6 +2562,7 @@ FON [no-change]: *b*ái*n*ą
 OEHeavySyllableNasalApocope: *b*ái*n
 FNG [no-change]: *b*ái*n
 PWGmcJGemination [no-change]: *b*ái*n
+EarlyDorsalWLossU [no-change]: *b*ái*n
 PWGmcSyllabicJ [no-change]: *b*ái*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*ái*n
 EAFLThVoicing [no-change]: *b*ái*n
@@ -2683,6 +2702,7 @@ FON [no-change]: *b*ō*k
 OEHeavySyllableNasalApocope [no-change]: *b*ō*k
 FNG [no-change]: *b*ō*k
 PWGmcJGemination [no-change]: *b*ō*k
+EarlyDorsalWLossU [no-change]: *b*ō*k
 PWGmcSyllabicJ [no-change]: *b*ō*k
 PNWGmcPreconsonantalXLoss [no-change]: *b*ō*k
 EAFLThVoicing [no-change]: *b*ō*k
@@ -2822,6 +2842,7 @@ FON [no-change]: *b*ó*r*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *b*ó*r*ō*j*a*n
 FNG [no-change]: *b*ó*r*ō*j*a*n
 PWGmcJGemination [no-change]: *b*ó*r*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *b*ó*r*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *b*ó*r*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ō*j*a*n
 EAFLThVoicing [no-change]: *b*ó*r*ō*j*a*n
@@ -2961,6 +2982,7 @@ FON [no-change]: *b*ō*s*m
 OEHeavySyllableNasalApocope [no-change]: *b*ō*s*m
 FNG [no-change]: *b*ō*s*m
 PWGmcJGemination [no-change]: *b*ō*s*m
+EarlyDorsalWLossU [no-change]: *b*ō*s*m
 PWGmcSyllabicJ [no-change]: *b*ō*s*m
 PNWGmcPreconsonantalXLoss [no-change]: *b*ō*s*m
 EAFLThVoicing [no-change]: *b*ō*s*m
@@ -3101,6 +3123,7 @@ FON [no-change]: *b*ō
 OEHeavySyllableNasalApocope [no-change]: *b*ō
 FNG [no-change]: *b*ō
 PWGmcJGemination [no-change]: *b*ō
+EarlyDorsalWLossU [no-change]: *b*ō
 PWGmcSyllabicJ [no-change]: *b*ō
 PNWGmcPreconsonantalXLoss [no-change]: *b*ō
 EAFLThVoicing [no-change]: *b*ō
@@ -3240,6 +3263,7 @@ FON [no-change]: *b*ō*g*u
 OEHeavySyllableNasalApocope [no-change]: *b*ō*g*u
 FNG [no-change]: *b*ō*g*u
 PWGmcJGemination [no-change]: *b*ō*g*u
+EarlyDorsalWLossU [no-change]: *b*ō*g*u
 PWGmcSyllabicJ [no-change]: *b*ō*g*u
 PNWGmcPreconsonantalXLoss [no-change]: *b*ō*g*u
 EAFLThVoicing [no-change]: *b*ō*g*u
@@ -3380,6 +3404,7 @@ FON [no-change]: *b*áu*g*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *b*áu*g*i*j*a*n
 FNG [no-change]: *b*áu*g*i*j*a*n
 PWGmcJGemination [no-change]: *b*áu*g*i*j*a*n
+EarlyDorsalWLossU [no-change]: *b*áu*g*i*j*a*n
 PWGmcSyllabicJ [no-change]: *b*áu*g*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*áu*g*i*j*a*n
 EAFLThVoicing [no-change]: *b*áu*g*i*j*a*n
@@ -3519,6 +3544,7 @@ FON [no-change]: *b*ó*g*ô
 OEHeavySyllableNasalApocope [no-change]: *b*ó*g*ô
 FNG [no-change]: *b*ó*g*ô
 PWGmcJGemination [no-change]: *b*ó*g*ô
+EarlyDorsalWLossU [no-change]: *b*ó*g*ô
 PWGmcSyllabicJ [no-change]: *b*ó*g*ô
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*g*ô
 EAFLThVoicing [no-change]: *b*ó*g*ô
@@ -3658,6 +3684,7 @@ FON [no-change]: *b*ū*r*ą
 OEHeavySyllableNasalApocope: *b*ū*r
 FNG [no-change]: *b*ū*r
 PWGmcJGemination [no-change]: *b*ū*r
+EarlyDorsalWLossU [no-change]: *b*ū*r
 PWGmcSyllabicJ [no-change]: *b*ū*r
 PNWGmcPreconsonantalXLoss [no-change]: *b*ū*r
 EAFLThVoicing [no-change]: *b*ū*r
@@ -3797,6 +3824,7 @@ FON [no-change]: *b*r*áu*d*ą
 OEHeavySyllableNasalApocope: *b*r*áu*d
 FNG [no-change]: *b*r*áu*d
 PWGmcJGemination [no-change]: *b*r*áu*d
+EarlyDorsalWLossU [no-change]: *b*r*áu*d
 PWGmcSyllabicJ [no-change]: *b*r*áu*d
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*áu*d
 EAFLThVoicing [no-change]: *b*r*áu*d
@@ -3936,6 +3964,7 @@ FON [no-change]: *b*r*é*k*a*n*ą
 OEHeavySyllableNasalApocope: *b*r*é*k*a*n
 FNG [no-change]: *b*r*é*k*a*n
 PWGmcJGemination [no-change]: *b*r*é*k*a*n
+EarlyDorsalWLossU [no-change]: *b*r*é*k*a*n
 PWGmcSyllabicJ [no-change]: *b*r*é*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*é*k*a*n
 EAFLThVoicing [no-change]: *b*r*é*k*a*n
@@ -4076,6 +4105,7 @@ FON [no-change]: *b*r*ō*k*i
 OEHeavySyllableNasalApocope [no-change]: *b*r*ō*k*i
 FNG [no-change]: *b*r*ō*k*i
 PWGmcJGemination [no-change]: *b*r*ō*k*i
+EarlyDorsalWLossU [no-change]: *b*r*ō*k*i
 PWGmcSyllabicJ [no-change]: *b*r*ō*k*i
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*ō*k*i
 EAFLThVoicing [no-change]: *b*r*ō*k*i
@@ -4215,6 +4245,7 @@ FON [no-change]: *b*r*ū*d*i
 OEHeavySyllableNasalApocope [no-change]: *b*r*ū*d*i
 FNG [no-change]: *b*r*ū*d*i
 PWGmcJGemination [no-change]: *b*r*ū*d*i
+EarlyDorsalWLossU [no-change]: *b*r*ū*d*i
 PWGmcSyllabicJ [no-change]: *b*r*ū*d*i
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*ū*d*i
 EAFLThVoicing [no-change]: *b*r*ū*d*i
@@ -4354,6 +4385,7 @@ FON [no-change]: *b*r*í*n*g*a*n*ą
 OEHeavySyllableNasalApocope: *b*r*í*n*g*a*n
 FNG [no-change]: *b*r*í*n*g*a*n
 PWGmcJGemination [no-change]: *b*r*í*n*g*a*n
+EarlyDorsalWLossU [no-change]: *b*r*í*n*g*a*n
 PWGmcSyllabicJ [no-change]: *b*r*í*n*g*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*í*n*g*a*n
 EAFLThVoicing [no-change]: *b*r*í*n*g*a*n
@@ -4493,6 +4525,7 @@ FON [no-change]: *b*r*ū*k*a*n*ą
 OEHeavySyllableNasalApocope: *b*r*ū*k*a*n
 FNG [no-change]: *b*r*ū*k*a*n
 PWGmcJGemination [no-change]: *b*r*ū*k*a*n
+EarlyDorsalWLossU [no-change]: *b*r*ū*k*a*n
 PWGmcSyllabicJ [no-change]: *b*r*ū*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*ū*k*a*n
 EAFLThVoicing [no-change]: *b*r*ū*k*a*n
@@ -4632,6 +4665,7 @@ FON [no-change]: *b*r*é*s*t*a*n*ą
 OEHeavySyllableNasalApocope: *b*r*é*s*t*a*n
 FNG [no-change]: *b*r*é*s*t*a*n
 PWGmcJGemination [no-change]: *b*r*é*s*t*a*n
+EarlyDorsalWLossU [no-change]: *b*r*é*s*t*a*n
 PWGmcSyllabicJ [no-change]: *b*r*é*s*t*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*é*s*t*a*n
 EAFLThVoicing [no-change]: *b*r*é*s*t*a*n
@@ -4772,6 +4806,7 @@ FON [no-change]: *k*á*l*b
 OEHeavySyllableNasalApocope [no-change]: *k*á*l*b
 FNG [no-change]: *k*á*l*b
 PWGmcJGemination [no-change]: *k*á*l*b
+EarlyDorsalWLossU [no-change]: *k*á*l*b
 PWGmcSyllabicJ [no-change]: *k*á*l*b
 PNWGmcPreconsonantalXLoss [no-change]: *k*á*l*b
 EAFLThVoicing [no-change]: *k*á*l*b
@@ -4911,6 +4946,7 @@ FON [no-change]: *k*éu*w*a*n*ą
 OEHeavySyllableNasalApocope: *k*éu*w*a*n
 FNG [no-change]: *k*éu*w*a*n
 PWGmcJGemination [no-change]: *k*éu*w*a*n
+EarlyDorsalWLossU [no-change]: *k*éu*w*a*n
 PWGmcSyllabicJ [no-change]: *k*éu*w*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *k*éu*w*a*n
 EAFLThVoicing [no-change]: *k*éu*w*a*n
@@ -5050,6 +5086,7 @@ FON [no-change]: *k*l*í*m*b*a*n*ą
 OEHeavySyllableNasalApocope: *k*l*í*m*b*a*n
 FNG [no-change]: *k*l*í*m*b*a*n
 PWGmcJGemination [no-change]: *k*l*í*m*b*a*n
+EarlyDorsalWLossU [no-change]: *k*l*í*m*b*a*n
 PWGmcSyllabicJ [no-change]: *k*l*í*m*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *k*l*í*m*b*a*n
 EAFLThVoicing [no-change]: *k*l*í*m*b*a*n
@@ -5190,6 +5227,7 @@ FON [no-change]: *r*ó*k*k
 OEHeavySyllableNasalApocope [no-change]: *r*ó*k*k
 FNG [no-change]: *r*ó*k*k
 PWGmcJGemination [no-change]: *r*ó*k*k
+EarlyDorsalWLossU [no-change]: *r*ó*k*k
 PWGmcSyllabicJ [no-change]: *r*ó*k*k
 PNWGmcPreconsonantalXLoss [no-change]: *r*ó*k*k
 EAFLThVoicing [no-change]: *r*ó*k*k
@@ -5329,6 +5367,7 @@ FON [no-change]: *k*á*m*b
 OEHeavySyllableNasalApocope [no-change]: *k*á*m*b
 FNG [no-change]: *k*á*m*b
 PWGmcJGemination [no-change]: *k*á*m*b
+EarlyDorsalWLossU [no-change]: *k*á*m*b
 PWGmcSyllabicJ [no-change]: *k*á*m*b
 PNWGmcPreconsonantalXLoss [no-change]: *k*á*m*b
 EAFLThVoicing [no-change]: *k*á*m*b
@@ -5469,6 +5508,7 @@ FON [no-change]: *k*ó*r*n*ą
 OEHeavySyllableNasalApocope: *k*ó*r*n
 FNG [no-change]: *k*ó*r*n
 PWGmcJGemination [no-change]: *k*ó*r*n
+EarlyDorsalWLossU [no-change]: *k*ó*r*n
 PWGmcSyllabicJ [no-change]: *k*ó*r*n
 PNWGmcPreconsonantalXLoss [no-change]: *k*ó*r*n
 EAFLThVoicing [no-change]: *k*ó*r*n
@@ -5608,6 +5648,7 @@ FON [no-change]: *k*r*ó*p*p
 OEHeavySyllableNasalApocope [no-change]: *k*r*ó*p*p
 FNG [no-change]: *k*r*ó*p*p
 PWGmcJGemination [no-change]: *k*r*ó*p*p
+EarlyDorsalWLossU [no-change]: *k*r*ó*p*p
 PWGmcSyllabicJ [no-change]: *k*r*ó*p*p
 PNWGmcPreconsonantalXLoss [no-change]: *k*r*ó*p*p
 EAFLThVoicing [no-change]: *k*r*ó*p*p
@@ -5747,6 +5788,7 @@ FON [no-change]: *d*á*l
 OEHeavySyllableNasalApocope [no-change]: *d*á*l
 FNG [no-change]: *d*á*l
 PWGmcJGemination [no-change]: *d*á*l
+EarlyDorsalWLossU [no-change]: *d*á*l
 PWGmcSyllabicJ [no-change]: *d*á*l
 PNWGmcPreconsonantalXLoss [no-change]: *d*á*l
 EAFLThVoicing [no-change]: *d*á*l
@@ -5887,6 +5929,7 @@ FON [no-change]: *s*k*ú*t*i*l
 OEHeavySyllableNasalApocope [no-change]: *s*k*ú*t*i*l
 FNG [no-change]: *s*k*ú*t*i*l
 PWGmcJGemination [no-change]: *s*k*ú*t*i*l
+EarlyDorsalWLossU [no-change]: *s*k*ú*t*i*l
 PWGmcSyllabicJ [no-change]: *s*k*ú*t*i*l
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*t*i*l
 EAFLThVoicing [no-change]: *s*k*ú*t*i*l
@@ -6026,6 +6069,7 @@ FON [no-change]: *d*á*g
 OEHeavySyllableNasalApocope [no-change]: *d*á*g
 FNG [no-change]: *d*á*g
 PWGmcJGemination [no-change]: *d*á*g
+EarlyDorsalWLossU [no-change]: *d*á*g
 PWGmcSyllabicJ [no-change]: *d*á*g
 PNWGmcPreconsonantalXLoss [no-change]: *d*á*g
 EAFLThVoicing [no-change]: *d*á*g
@@ -6165,6 +6209,7 @@ FON [no-change]: *d*ái*l*i
 OEHeavySyllableNasalApocope [no-change]: *d*ái*l*i
 FNG [no-change]: *d*ái*l*i
 PWGmcJGemination [no-change]: *d*ái*l*i
+EarlyDorsalWLossU [no-change]: *d*ái*l*i
 PWGmcSyllabicJ [no-change]: *d*ái*l*i
 PNWGmcPreconsonantalXLoss [no-change]: *d*ái*l*i
 EAFLThVoicing [no-change]: *d*ái*l*i
@@ -6305,6 +6350,7 @@ FON [no-change]: *d*ā*d*i
 OEHeavySyllableNasalApocope [no-change]: *d*ā*d*i
 FNG [no-change]: *d*ā*d*i
 PWGmcJGemination [no-change]: *d*ā*d*i
+EarlyDorsalWLossU [no-change]: *d*ā*d*i
 PWGmcSyllabicJ [no-change]: *d*ā*d*i
 PNWGmcPreconsonantalXLoss [no-change]: *d*ā*d*i
 EAFLThVoicing [no-change]: *d*ā*d*i
@@ -6444,6 +6490,7 @@ FON [no-change]: *d*éu*z*ô
 OEHeavySyllableNasalApocope [no-change]: *d*éu*z*ô
 FNG [no-change]: *d*éu*z*ô
 PWGmcJGemination [no-change]: *d*éu*z*ô
+EarlyDorsalWLossU [no-change]: *d*éu*z*ô
 PWGmcSyllabicJ [no-change]: *d*éu*z*ô
 PNWGmcPreconsonantalXLoss [no-change]: *d*éu*z*ô
 EAFLThVoicing [no-change]: *d*éu*z*ô
@@ -6583,6 +6630,7 @@ FON [no-change]: *d*áu*w*u
 OEHeavySyllableNasalApocope [no-change]: *d*áu*w*u
 FNG [no-change]: *d*áu*w*u
 PWGmcJGemination [no-change]: *d*áu*w*u
+EarlyDorsalWLossU [no-change]: *d*áu*w*u
 PWGmcSyllabicJ [no-change]: *d*áu*w*u
 PNWGmcPreconsonantalXLoss [no-change]: *d*áu*w*u
 EAFLThVoicing [no-change]: *d*áu*w*u
@@ -6722,6 +6770,7 @@ FON [no-change]: *d*ō*n*ą
 OEHeavySyllableNasalApocope: *d*ō*n
 FNG [no-change]: *d*ō*n
 PWGmcJGemination [no-change]: *d*ō*n
+EarlyDorsalWLossU [no-change]: *d*ō*n
 PWGmcSyllabicJ [no-change]: *d*ō*n
 PNWGmcPreconsonantalXLoss [no-change]: *d*ō*n
 EAFLThVoicing [no-change]: *d*ō*n
@@ -6862,6 +6911,7 @@ FON [no-change]: *d*ó*r*ą
 OEHeavySyllableNasalApocope: *d*ó*r
 FNG [no-change]: *d*ó*r
 PWGmcJGemination [no-change]: *d*ó*r
+EarlyDorsalWLossU [no-change]: *d*ó*r
 PWGmcSyllabicJ [no-change]: *d*ó*r
 PNWGmcPreconsonantalXLoss [no-change]: *d*ó*r
 EAFLThVoicing [no-change]: *d*ó*r
@@ -7001,6 +7051,7 @@ FON [no-change]: *d*ái*g
 OEHeavySyllableNasalApocope [no-change]: *d*ái*g
 FNG [no-change]: *d*ái*g
 PWGmcJGemination [no-change]: *d*ái*g
+EarlyDorsalWLossU [no-change]: *d*ái*g
 PWGmcSyllabicJ [no-change]: *d*ái*g
 PNWGmcPreconsonantalXLoss [no-change]: *d*ái*g
 EAFLThVoicing [no-change]: *d*ái*g
@@ -7140,6 +7191,7 @@ FON [no-change]: *d*r*áu*m
 OEHeavySyllableNasalApocope [no-change]: *d*r*áu*m
 FNG [no-change]: *d*r*áu*m
 PWGmcJGemination [no-change]: *d*r*áu*m
+EarlyDorsalWLossU [no-change]: *d*r*áu*m
 PWGmcSyllabicJ [no-change]: *d*r*áu*m
 PNWGmcPreconsonantalXLoss [no-change]: *d*r*áu*m
 EAFLThVoicing [no-change]: *d*r*áu*m
@@ -7279,6 +7331,7 @@ FON [no-change]: *d*r*á*n*k*i
 OEHeavySyllableNasalApocope [no-change]: *d*r*á*n*k*i
 FNG [no-change]: *d*r*á*n*k*i
 PWGmcJGemination [no-change]: *d*r*á*n*k*i
+EarlyDorsalWLossU [no-change]: *d*r*á*n*k*i
 PWGmcSyllabicJ [no-change]: *d*r*á*n*k*i
 PNWGmcPreconsonantalXLoss [no-change]: *d*r*á*n*k*i
 EAFLThVoicing [no-change]: *d*r*á*n*k*i
@@ -7418,6 +7471,7 @@ FON [no-change]: *d*r*í*n*k*a*n*ą
 OEHeavySyllableNasalApocope: *d*r*í*n*k*a*n
 FNG [no-change]: *d*r*í*n*k*a*n
 PWGmcJGemination [no-change]: *d*r*í*n*k*a*n
+EarlyDorsalWLossU [no-change]: *d*r*í*n*k*a*n
 PWGmcSyllabicJ [no-change]: *d*r*í*n*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *d*r*í*n*k*a*n
 EAFLThVoicing [no-change]: *d*r*í*n*k*a*n
@@ -7557,6 +7611,7 @@ FON [no-change]: *d*r*ḯ*b*a*n*ą
 OEHeavySyllableNasalApocope: *d*r*ḯ*b*a*n
 FNG [no-change]: *d*r*ḯ*b*a*n
 PWGmcJGemination [no-change]: *d*r*ḯ*b*a*n
+EarlyDorsalWLossU [no-change]: *d*r*ḯ*b*a*n
 PWGmcSyllabicJ [no-change]: *d*r*ḯ*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *d*r*ḯ*b*a*n
 EAFLThVoicing [no-change]: *d*r*ḯ*b*a*n
@@ -7696,6 +7751,7 @@ FON [no-change]: *é*r*θ*ǭ
 OEHeavySyllableNasalApocope [no-change]: *é*r*θ*ǭ
 FNG [no-change]: *é*r*θ*ǭ
 PWGmcJGemination [no-change]: *é*r*θ*ǭ
+EarlyDorsalWLossU [no-change]: *é*r*θ*ǭ
 PWGmcSyllabicJ [no-change]: *é*r*θ*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *é*r*θ*ǭ
 EAFLThVoicing [no-change]: *é*r*θ*ǭ
@@ -7835,6 +7891,7 @@ FON [no-change]: *é*t*a*n*ą
 OEHeavySyllableNasalApocope: *é*t*a*n
 FNG [no-change]: *é*t*a*n
 PWGmcJGemination [no-change]: *é*t*a*n
+EarlyDorsalWLossU [no-change]: *é*t*a*n
 PWGmcSyllabicJ [no-change]: *é*t*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *é*t*a*n
 EAFLThVoicing [no-change]: *é*t*a*n
@@ -7974,6 +8031,7 @@ FON [no-change]: *ā*l
 OEHeavySyllableNasalApocope [no-change]: *ā*l
 FNG [no-change]: *ā*l
 PWGmcJGemination [no-change]: *ā*l
+EarlyDorsalWLossU [no-change]: *ā*l
 PWGmcSyllabicJ [no-change]: *ā*l
 PNWGmcPreconsonantalXLoss [no-change]: *ā*l
 EAFLThVoicing [no-change]: *ā*l
@@ -8113,6 +8171,7 @@ FON [no-change]: *f*á*l*l*a*n*ą
 OEHeavySyllableNasalApocope: *f*á*l*l*a*n
 FNG [no-change]: *f*á*l*l*a*n
 PWGmcJGemination [no-change]: *f*á*l*l*a*n
+EarlyDorsalWLossU [no-change]: *f*á*l*l*a*n
 PWGmcSyllabicJ [no-change]: *f*á*l*l*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*l*l*a*n
 EAFLThVoicing [no-change]: *f*á*l*l*a*n
@@ -8253,6 +8312,7 @@ FON [no-change]: *f*á*r*a*n*ą
 OEHeavySyllableNasalApocope: *f*á*r*a*n
 FNG [no-change]: *f*á*r*a*n
 PWGmcJGemination [no-change]: *f*á*r*a*n
+EarlyDorsalWLossU [no-change]: *f*á*r*a*n
 PWGmcSyllabicJ [no-change]: *f*á*r*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*r*a*n
 EAFLThVoicing [no-change]: *f*á*r*a*n
@@ -8392,6 +8452,7 @@ FON [no-change]: *f*á*d*ē*r
 OEHeavySyllableNasalApocope [no-change]: *f*á*d*ē*r
 FNG [no-change]: *f*á*d*ē*r
 PWGmcJGemination [no-change]: *f*á*d*ē*r
+EarlyDorsalWLossU [no-change]: *f*á*d*ē*r
 PWGmcSyllabicJ [no-change]: *f*á*d*ē*r
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*d*ē*r
 EAFLThVoicing [no-change]: *f*á*d*ē*r
@@ -8532,6 +8593,7 @@ FON [no-change]: *f*é*l*l*ą
 OEHeavySyllableNasalApocope: *f*é*l*l
 FNG [no-change]: *f*é*l*l
 PWGmcJGemination [no-change]: *f*é*l*l
+EarlyDorsalWLossU [no-change]: *f*é*l*l
 PWGmcSyllabicJ [no-change]: *f*é*l*l
 PNWGmcPreconsonantalXLoss [no-change]: *f*é*l*l
 EAFLThVoicing [no-change]: *f*é*l*l
@@ -8672,6 +8734,7 @@ FON [no-change]: *f*á*r*n
 OEHeavySyllableNasalApocope [no-change]: *f*á*r*n
 FNG [no-change]: *f*á*r*n
 PWGmcJGemination [no-change]: *f*á*r*n
+EarlyDorsalWLossU [no-change]: *f*á*r*n
 PWGmcSyllabicJ [no-change]: *f*á*r*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*r*n
 EAFLThVoicing [no-change]: *f*á*r*n
@@ -8812,6 +8875,7 @@ FON [no-change]: *f*é*l*θ*u
 OEHeavySyllableNasalApocope [no-change]: *f*é*l*θ*u
 FNG [no-change]: *f*é*l*θ*u
 PWGmcJGemination [no-change]: *f*é*l*θ*u
+EarlyDorsalWLossU [no-change]: *f*é*l*θ*u
 PWGmcSyllabicJ [no-change]: *f*é*l*θ*u
 PNWGmcPreconsonantalXLoss [no-change]: *f*é*l*θ*u
 EAFLThVoicing: *f*é*l*d*u
@@ -8951,6 +9015,7 @@ FON [no-change]: *f*é*x*t*a*n*ą
 OEHeavySyllableNasalApocope: *f*é*x*t*a*n
 FNG [no-change]: *f*é*x*t*a*n
 PWGmcJGemination [no-change]: *f*é*x*t*a*n
+EarlyDorsalWLossU [no-change]: *f*é*x*t*a*n
 PWGmcSyllabicJ [no-change]: *f*é*x*t*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*é*x*t*a*n
 EAFLThVoicing [no-change]: *f*é*x*t*a*n
@@ -9091,6 +9156,7 @@ FON [no-change]: *s*ḯ*x
 OEHeavySyllableNasalApocope [no-change]: *s*ḯ*x
 FNG [no-change]: *s*ḯ*x
 PWGmcJGemination [no-change]: *s*ḯ*x
+EarlyDorsalWLossU [no-change]: *s*ḯ*x
 PWGmcSyllabicJ [no-change]: *s*ḯ*x
 PNWGmcPreconsonantalXLoss [no-change]: *s*ḯ*x
 EAFLThVoicing [no-change]: *s*ḯ*x
@@ -9231,6 +9297,7 @@ FON [no-change]: *f*ū*l*i*θ*ǭ
 OEHeavySyllableNasalApocope [no-change]: *f*ū*l*i*θ*ǭ
 FNG [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcJGemination [no-change]: *f*ū*l*i*θ*ǭ
+EarlyDorsalWLossU [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcSyllabicJ [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *f*ū*l*i*θ*ǭ
 EAFLThVoicing [no-change]: *f*ū*l*i*θ*ǭ
@@ -9370,6 +9437,7 @@ FON [no-change]: *f*í*n*g*r
 OEHeavySyllableNasalApocope [no-change]: *f*í*n*g*r
 FNG [no-change]: *f*í*n*g*r
 PWGmcJGemination [no-change]: *f*í*n*g*r
+EarlyDorsalWLossU [no-change]: *f*í*n*g*r
 PWGmcSyllabicJ [no-change]: *f*í*n*g*r
 PNWGmcPreconsonantalXLoss [no-change]: *f*í*n*g*r
 EAFLThVoicing [no-change]: *f*í*n*g*r
@@ -9509,6 +9577,7 @@ FON [no-change]: *f*í*s*k
 OEHeavySyllableNasalApocope [no-change]: *f*í*s*k
 FNG [no-change]: *f*í*s*k
 PWGmcJGemination [no-change]: *f*í*s*k
+EarlyDorsalWLossU [no-change]: *f*í*s*k
 PWGmcSyllabicJ [no-change]: *f*í*s*k
 PNWGmcPreconsonantalXLoss [no-change]: *f*í*s*k
 EAFLThVoicing [no-change]: *f*í*s*k
@@ -9648,6 +9717,7 @@ FON [no-change]: *f*ū*x*s*t*i
 OEHeavySyllableNasalApocope [no-change]: *f*ū*x*s*t*i
 FNG [no-change]: *f*ū*x*s*t*i
 PWGmcJGemination [no-change]: *f*ū*x*s*t*i
+EarlyDorsalWLossU [no-change]: *f*ū*x*s*t*i
 PWGmcSyllabicJ [no-change]: *f*ū*x*s*t*i
 PNWGmcPreconsonantalXLoss: *f*ū*s*t*i
 EAFLThVoicing [no-change]: *f*ū*s*t*i
@@ -9788,6 +9858,7 @@ FON [no-change]: *f*l*á*s*k*ō*n
 OEHeavySyllableNasalApocope [no-change]: *f*l*á*s*k*ō*n
 FNG [no-change]: *f*l*á*s*k*ō*n
 PWGmcJGemination [no-change]: *f*l*á*s*k*ō*n
+EarlyDorsalWLossU [no-change]: *f*l*á*s*k*ō*n
 PWGmcSyllabicJ [no-change]: *f*l*á*s*k*ō*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*á*s*k*ō*n
 EAFLThVoicing [no-change]: *f*l*á*s*k*ō*n
@@ -9927,6 +9998,7 @@ FON [no-change]: *f*l*á*x*s*ą
 OEHeavySyllableNasalApocope: *f*l*á*x*s
 FNG [no-change]: *f*l*á*x*s
 PWGmcJGemination [no-change]: *f*l*á*x*s
+EarlyDorsalWLossU [no-change]: *f*l*á*x*s
 PWGmcSyllabicJ [no-change]: *f*l*á*x*s
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*á*x*s
 EAFLThVoicing [no-change]: *f*l*á*x*s
@@ -10066,6 +10138,7 @@ FON [no-change]: *f*l*áu*x
 OEHeavySyllableNasalApocope [no-change]: *f*l*áu*x
 FNG [no-change]: *f*l*áu*x
 PWGmcJGemination [no-change]: *f*l*áu*x
+EarlyDorsalWLossU [no-change]: *f*l*áu*x
 PWGmcSyllabicJ [no-change]: *f*l*áu*x
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*áu*x
 EAFLThVoicing [no-change]: *f*l*áu*x
@@ -10205,6 +10278,7 @@ FON [no-change]: *f*l*éu*x*a*n*ą
 OEHeavySyllableNasalApocope: *f*l*éu*x*a*n
 FNG [no-change]: *f*l*éu*x*a*n
 PWGmcJGemination [no-change]: *f*l*éu*x*a*n
+EarlyDorsalWLossU [no-change]: *f*l*éu*x*a*n
 PWGmcSyllabicJ [no-change]: *f*l*éu*x*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*éu*x*a*n
 EAFLThVoicing [no-change]: *f*l*éu*x*a*n
@@ -10344,6 +10418,7 @@ FON [no-change]: *f*l*ái*s*k*i
 OEHeavySyllableNasalApocope [no-change]: *f*l*ái*s*k*i
 FNG [no-change]: *f*l*ái*s*k*i
 PWGmcJGemination [no-change]: *f*l*ái*s*k*i
+EarlyDorsalWLossU [no-change]: *f*l*ái*s*k*i
 PWGmcSyllabicJ [no-change]: *f*l*ái*s*k*i
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*ái*s*k*i
 EAFLThVoicing [no-change]: *f*l*ái*s*k*i
@@ -10483,6 +10558,7 @@ FON [no-change]: *f*l*ō*d*u
 OEHeavySyllableNasalApocope [no-change]: *f*l*ō*d*u
 FNG [no-change]: *f*l*ō*d*u
 PWGmcJGemination [no-change]: *f*l*ō*d*u
+EarlyDorsalWLossU [no-change]: *f*l*ō*d*u
 PWGmcSyllabicJ [no-change]: *f*l*ō*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*ō*d*u
 EAFLThVoicing [no-change]: *f*l*ō*d*u
@@ -10623,6 +10699,7 @@ FON [no-change]: *f*l*éu*g*a*n*ą
 OEHeavySyllableNasalApocope: *f*l*éu*g*a*n
 FNG [no-change]: *f*l*éu*g*a*n
 PWGmcJGemination [no-change]: *f*l*éu*g*a*n
+EarlyDorsalWLossU [no-change]: *f*l*éu*g*a*n
 PWGmcSyllabicJ [no-change]: *f*l*éu*g*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*l*éu*g*a*n
 EAFLThVoicing [no-change]: *f*l*éu*g*a*n
@@ -10762,6 +10839,7 @@ FON [no-change]: *f*ó*l*ô
 OEHeavySyllableNasalApocope [no-change]: *f*ó*l*ô
 FNG [no-change]: *f*ó*l*ô
 PWGmcJGemination [no-change]: *f*ó*l*ô
+EarlyDorsalWLossU [no-change]: *f*ó*l*ô
 PWGmcSyllabicJ [no-change]: *f*ó*l*ô
 PNWGmcPreconsonantalXLoss [no-change]: *f*ó*l*ô
 EAFLThVoicing [no-change]: *f*ó*l*ô
@@ -10901,6 +10979,7 @@ FON [no-change]: *f*ō*d*r*ą
 OEHeavySyllableNasalApocope: *f*ō*d*r
 FNG [no-change]: *f*ō*d*r
 PWGmcJGemination [no-change]: *f*ō*d*r
+EarlyDorsalWLossU [no-change]: *f*ō*d*r
 PWGmcSyllabicJ [no-change]: *f*ō*d*r
 PNWGmcPreconsonantalXLoss [no-change]: *f*ō*d*r
 EAFLThVoicing [no-change]: *f*ō*d*r
@@ -11040,6 +11119,7 @@ FON [no-change]: *f*á*l*θ*a*n*ą
 OEHeavySyllableNasalApocope: *f*á*l*θ*a*n
 FNG [no-change]: *f*á*l*θ*a*n
 PWGmcJGemination [no-change]: *f*á*l*θ*a*n
+EarlyDorsalWLossU [no-change]: *f*á*l*θ*a*n
 PWGmcSyllabicJ [no-change]: *f*á*l*θ*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*l*θ*a*n
 EAFLThVoicing: *f*á*l*d*a*n
@@ -11179,6 +11259,7 @@ FON [no-change]: *f*ó*l*k*ą
 OEHeavySyllableNasalApocope: *f*ó*l*k
 FNG [no-change]: *f*ó*l*k
 PWGmcJGemination [no-change]: *f*ó*l*k
+EarlyDorsalWLossU [no-change]: *f*ó*l*k
 PWGmcSyllabicJ [no-change]: *f*ó*l*k
 PNWGmcPreconsonantalXLoss [no-change]: *f*ó*l*k
 EAFLThVoicing [no-change]: *f*ó*l*k
@@ -11319,6 +11400,7 @@ FON [no-change]: *l*éu*s*a*n*ą
 OEHeavySyllableNasalApocope: *l*éu*s*a*n
 FNG [no-change]: *l*éu*s*a*n
 PWGmcJGemination [no-change]: *l*éu*s*a*n
+EarlyDorsalWLossU [no-change]: *l*éu*s*a*n
 PWGmcSyllabicJ [no-change]: *l*éu*s*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*éu*s*a*n
 EAFLThVoicing [no-change]: *l*éu*s*a*n
@@ -11458,6 +11540,7 @@ FON [no-change]: *f*éu*w*a*r
 OEHeavySyllableNasalApocope [no-change]: *f*éu*w*a*r
 FNG [no-change]: *f*éu*w*a*r
 PWGmcJGemination [no-change]: *f*éu*w*a*r
+EarlyDorsalWLossU [no-change]: *f*éu*w*a*r
 PWGmcSyllabicJ [no-change]: *f*éu*w*a*r
 PNWGmcPreconsonantalXLoss [no-change]: *f*éu*w*a*r
 EAFLThVoicing [no-change]: *f*éu*w*a*r
@@ -11597,6 +11680,7 @@ FON [no-change]: *f*ó*x*s
 OEHeavySyllableNasalApocope [no-change]: *f*ó*x*s
 FNG [no-change]: *f*ó*x*s
 PWGmcJGemination [no-change]: *f*ó*x*s
+EarlyDorsalWLossU [no-change]: *f*ó*x*s
 PWGmcSyllabicJ [no-change]: *f*ó*x*s
 PNWGmcPreconsonantalXLoss [no-change]: *f*ó*x*s
 EAFLThVoicing [no-change]: *f*ó*x*s
@@ -11736,6 +11820,7 @@ FON [no-change]: *f*r*éu*s*a*n*ą
 OEHeavySyllableNasalApocope: *f*r*éu*s*a*n
 FNG [no-change]: *f*r*éu*s*a*n
 PWGmcJGemination [no-change]: *f*r*éu*s*a*n
+EarlyDorsalWLossU [no-change]: *f*r*éu*s*a*n
 PWGmcSyllabicJ [no-change]: *f*r*éu*s*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*r*éu*s*a*n
 EAFLThVoicing [no-change]: *f*r*éu*s*a*n
@@ -11875,6 +11960,7 @@ FON [no-change]: *f*r*íu*n*d
 OEHeavySyllableNasalApocope [no-change]: *f*r*íu*n*d
 FNG [no-change]: *f*r*íu*n*d
 PWGmcJGemination [no-change]: *f*r*íu*n*d
+EarlyDorsalWLossU [no-change]: *f*r*íu*n*d
 PWGmcSyllabicJ [no-change]: *f*r*íu*n*d
 PNWGmcPreconsonantalXLoss [no-change]: *f*r*íu*n*d
 EAFLThVoicing [no-change]: *f*r*íu*n*d
@@ -12014,6 +12100,7 @@ FON [no-change]: *f*r*ó*s*t*ą
 OEHeavySyllableNasalApocope: *f*r*ó*s*t
 FNG [no-change]: *f*r*ó*s*t
 PWGmcJGemination [no-change]: *f*r*ó*s*t
+EarlyDorsalWLossU [no-change]: *f*r*ó*s*t
 PWGmcSyllabicJ [no-change]: *f*r*ó*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *f*r*ó*s*t
 EAFLThVoicing [no-change]: *f*r*ó*s*t
@@ -12153,6 +12240,7 @@ FON [no-change]: *f*ú*r*x
 OEHeavySyllableNasalApocope [no-change]: *f*ú*r*x
 FNG [no-change]: *f*ú*r*x
 PWGmcJGemination [no-change]: *f*ú*r*x
+EarlyDorsalWLossU [no-change]: *f*ú*r*x
 PWGmcSyllabicJ [no-change]: *f*ú*r*x
 PNWGmcPreconsonantalXLoss [no-change]: *f*ú*r*x
 EAFLThVoicing [no-change]: *f*ú*r*x
@@ -12293,6 +12381,7 @@ FON [no-change]: *g*á*n*g
 OEHeavySyllableNasalApocope [no-change]: *g*á*n*g
 FNG [no-change]: *g*á*n*g
 PWGmcJGemination [no-change]: *g*á*n*g
+EarlyDorsalWLossU [no-change]: *g*á*n*g
 PWGmcSyllabicJ [no-change]: *g*á*n*g
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*n*g
 EAFLThVoicing [no-change]: *g*á*n*g
@@ -12432,6 +12521,7 @@ FON [no-change]: *g*ái*s*t
 OEHeavySyllableNasalApocope [no-change]: *g*ái*s*t
 FNG [no-change]: *g*ái*s*t
 PWGmcJGemination [no-change]: *g*ái*s*t
+EarlyDorsalWLossU [no-change]: *g*ái*s*t
 PWGmcSyllabicJ [no-change]: *g*ái*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *g*ái*s*t
 EAFLThVoicing [no-change]: *g*ái*s*t
@@ -12572,6 +12662,7 @@ FON [no-change]: *g*í*f*t*i
 OEHeavySyllableNasalApocope [no-change]: *g*í*f*t*i
 FNG [no-change]: *g*í*f*t*i
 PWGmcJGemination [no-change]: *g*í*f*t*i
+EarlyDorsalWLossU [no-change]: *g*í*f*t*i
 PWGmcSyllabicJ [no-change]: *g*í*f*t*i
 PNWGmcPreconsonantalXLoss [no-change]: *g*í*f*t*i
 EAFLThVoicing [no-change]: *g*í*f*t*i
@@ -12712,6 +12803,7 @@ FON [no-change]: *g*é*b*a*n*ą
 OEHeavySyllableNasalApocope: *g*é*b*a*n
 FNG [no-change]: *g*é*b*a*n
 PWGmcJGemination [no-change]: *g*é*b*a*n
+EarlyDorsalWLossU [no-change]: *g*é*b*a*n
 PWGmcSyllabicJ [no-change]: *g*é*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *g*é*b*a*n
 EAFLThVoicing [no-change]: *g*é*b*a*n
@@ -12851,6 +12943,7 @@ FON [no-change]: *g*ó*d*ą
 OEHeavySyllableNasalApocope: *g*ó*d
 FNG [no-change]: *g*ó*d
 PWGmcJGemination [no-change]: *g*ó*d
+EarlyDorsalWLossU [no-change]: *g*ó*d
 PWGmcSyllabicJ [no-change]: *g*ó*d
 PNWGmcPreconsonantalXLoss [no-change]: *g*ó*d
 EAFLThVoicing [no-change]: *g*ó*d
@@ -12991,6 +13084,7 @@ FON [no-change]: *g*ó*l*θ*ą
 OEHeavySyllableNasalApocope: *g*ó*l*θ
 FNG [no-change]: *g*ó*l*θ
 PWGmcJGemination [no-change]: *g*ó*l*θ
+EarlyDorsalWLossU [no-change]: *g*ó*l*θ
 PWGmcSyllabicJ [no-change]: *g*ó*l*θ
 PNWGmcPreconsonantalXLoss [no-change]: *g*ó*l*θ
 EAFLThVoicing: *g*ó*l*d
@@ -13130,6 +13224,7 @@ FON [no-change]: *g*á*n*s
 OEHeavySyllableNasalApocope [no-change]: *g*á*n*s
 FNG [no-change]: *g*á*n*s
 PWGmcJGemination [no-change]: *g*á*n*s
+EarlyDorsalWLossU [no-change]: *g*á*n*s
 PWGmcSyllabicJ [no-change]: *g*á*n*s
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*n*s
 EAFLThVoicing [no-change]: *g*á*n*s
@@ -13269,6 +13364,7 @@ FON [no-change]: *g*r*á*s*ą
 OEHeavySyllableNasalApocope: *g*r*á*s
 FNG [no-change]: *g*r*á*s
 PWGmcJGemination [no-change]: *g*r*á*s
+EarlyDorsalWLossU [no-change]: *g*r*á*s
 PWGmcSyllabicJ [no-change]: *g*r*á*s
 PNWGmcPreconsonantalXLoss [no-change]: *g*r*á*s
 EAFLThVoicing [no-change]: *g*r*á*s
@@ -13409,6 +13505,7 @@ FON [no-change]: *g*r*á*b*a*n*ą
 OEHeavySyllableNasalApocope: *g*r*á*b*a*n
 FNG [no-change]: *g*r*á*b*a*n
 PWGmcJGemination [no-change]: *g*r*á*b*a*n
+EarlyDorsalWLossU [no-change]: *g*r*á*b*a*n
 PWGmcSyllabicJ [no-change]: *g*r*á*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *g*r*á*b*a*n
 EAFLThVoicing [no-change]: *g*r*á*b*a*n
@@ -13548,6 +13645,7 @@ FON [no-change]: *g*r*ḯ*p*a*n*ą
 OEHeavySyllableNasalApocope: *g*r*ḯ*p*a*n
 FNG [no-change]: *g*r*ḯ*p*a*n
 PWGmcJGemination [no-change]: *g*r*ḯ*p*a*n
+EarlyDorsalWLossU [no-change]: *g*r*ḯ*p*a*n
 PWGmcSyllabicJ [no-change]: *g*r*ḯ*p*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *g*r*ḯ*p*a*n
 EAFLThVoicing [no-change]: *g*r*ḯ*p*a*n
@@ -13687,6 +13785,7 @@ FON [no-change]: *g*r*ú*n*d*u
 OEHeavySyllableNasalApocope [no-change]: *g*r*ú*n*d*u
 FNG [no-change]: *g*r*ú*n*d*u
 PWGmcJGemination [no-change]: *g*r*ú*n*d*u
+EarlyDorsalWLossU [no-change]: *g*r*ú*n*d*u
 PWGmcSyllabicJ [no-change]: *g*r*ú*n*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *g*r*ú*n*d*u
 EAFLThVoicing [no-change]: *g*r*ú*n*d*u
@@ -13827,6 +13926,7 @@ FON [no-change]: *g*á*s*t*i
 OEHeavySyllableNasalApocope [no-change]: *g*á*s*t*i
 FNG [no-change]: *g*á*s*t*i
 PWGmcJGemination [no-change]: *g*á*s*t*i
+EarlyDorsalWLossU [no-change]: *g*á*s*t*i
 PWGmcSyllabicJ [no-change]: *g*á*s*t*i
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*s*t*i
 EAFLThVoicing [no-change]: *g*á*s*t*i
@@ -13966,6 +14066,7 @@ FON [no-change]: *x*á*g*l*ą
 OEHeavySyllableNasalApocope: *x*á*g*l
 FNG [no-change]: *x*á*g*l
 PWGmcJGemination [no-change]: *x*á*g*l
+EarlyDorsalWLossU [no-change]: *x*á*g*l
 PWGmcSyllabicJ [no-change]: *x*á*g*l
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*l
 EAFLThVoicing [no-change]: *x*á*g*l
@@ -14106,6 +14207,7 @@ FON [no-change]: *x*ā*r*ą
 OEHeavySyllableNasalApocope: *x*ā*r
 FNG [no-change]: *x*ā*r
 PWGmcJGemination [no-change]: *x*ā*r
+EarlyDorsalWLossU [no-change]: *x*ā*r
 PWGmcSyllabicJ [no-change]: *x*ā*r
 PNWGmcPreconsonantalXLoss [no-change]: *x*ā*r
 EAFLThVoicing [no-change]: *x*ā*r
@@ -14245,6 +14347,7 @@ FON [no-change]: *x*á*l*l*u
 OEHeavySyllableNasalApocope [no-change]: *x*á*l*l*u
 FNG [no-change]: *x*á*l*l*u
 PWGmcJGemination [no-change]: *x*á*l*l*u
+EarlyDorsalWLossU [no-change]: *x*á*l*l*u
 PWGmcSyllabicJ [no-change]: *x*á*l*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*l*l*u
 EAFLThVoicing [no-change]: *x*á*l*l*u
@@ -14384,6 +14487,7 @@ FON [no-change]: *x*á*n*d*u
 OEHeavySyllableNasalApocope [no-change]: *x*á*n*d*u
 FNG [no-change]: *x*á*n*d*u
 PWGmcJGemination [no-change]: *x*á*n*d*u
+EarlyDorsalWLossU [no-change]: *x*á*n*d*u
 PWGmcSyllabicJ [no-change]: *x*á*n*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*n*d*u
 EAFLThVoicing [no-change]: *x*á*n*d*u
@@ -14524,6 +14628,7 @@ FON [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *x*á*n*d*l*ō*j*a*n
 FNG [no-change]: *x*á*n*d*l*ō*j*a*n
 PWGmcJGemination [no-change]: *x*á*n*d*l*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *x*á*n*d*l*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *x*á*n*d*l*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*n*d*l*ō*j*a*n
 EAFLThVoicing [no-change]: *x*á*n*d*l*ō*j*a*n
@@ -14663,6 +14768,7 @@ FON [no-change]: *x*á*r*m
 OEHeavySyllableNasalApocope [no-change]: *x*á*r*m
 FNG [no-change]: *x*á*r*m
 PWGmcJGemination [no-change]: *x*á*r*m
+EarlyDorsalWLossU [no-change]: *x*á*r*m
 PWGmcSyllabicJ [no-change]: *x*á*r*m
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*r*m
 EAFLThVoicing [no-change]: *x*á*r*m
@@ -14803,6 +14909,7 @@ FON [no-change]: *x*á*r*b*i*s*t*u
 OEHeavySyllableNasalApocope [no-change]: *x*á*r*b*i*s*t*u
 FNG [no-change]: *x*á*r*b*i*s*t*u
 PWGmcJGemination [no-change]: *x*á*r*b*i*s*t*u
+EarlyDorsalWLossU [no-change]: *x*á*r*b*i*s*t*u
 PWGmcSyllabicJ [no-change]: *x*á*r*b*i*s*t*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*r*b*i*s*t*u
 EAFLThVoicing [no-change]: *x*á*r*b*i*s*t*u
@@ -14942,6 +15049,7 @@ FON [no-change]: *x*á*g*ô
 OEHeavySyllableNasalApocope [no-change]: *x*á*g*ô
 FNG [no-change]: *x*á*g*ô
 PWGmcJGemination [no-change]: *x*á*g*ô
+EarlyDorsalWLossU [no-change]: *x*á*g*ô
 PWGmcSyllabicJ [no-change]: *x*á*g*ô
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*ô
 EAFLThVoicing [no-change]: *x*á*g*ô
@@ -15081,6 +15189,7 @@ FON [no-change]: *x*á*b*u*k
 OEHeavySyllableNasalApocope [no-change]: *x*á*b*u*k
 FNG [no-change]: *x*á*b*u*k
 PWGmcJGemination [no-change]: *x*á*b*u*k
+EarlyDorsalWLossU [no-change]: *x*á*b*u*k
 PWGmcSyllabicJ [no-change]: *x*á*b*u*k
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*b*u*k
 EAFLThVoicing [no-change]: *x*á*b*u*k
@@ -15220,6 +15329,7 @@ FON [no-change]: *x*á*w*j*ą
 OEHeavySyllableNasalApocope: *x*á*w*j
 FNG: *x*á*w*i
 PWGmcJGemination [no-change]: *x*á*w*i
+EarlyDorsalWLossU [no-change]: *x*á*w*i
 PWGmcSyllabicJ [no-change]: *x*á*w*i
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*w*i
 EAFLThVoicing [no-change]: *x*á*w*i
@@ -15359,6 +15469,7 @@ FON [no-change]: *x*á*s*l
 OEHeavySyllableNasalApocope [no-change]: *x*á*s*l
 FNG [no-change]: *x*á*s*l
 PWGmcJGemination [no-change]: *x*á*s*l
+EarlyDorsalWLossU [no-change]: *x*á*s*l
 PWGmcSyllabicJ [no-change]: *x*á*s*l
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*s*l
 EAFLThVoicing [no-change]: *x*á*s*l
@@ -15498,6 +15609,7 @@ FON [no-change]: *x*áu*b*u*d*ą
 OEHeavySyllableNasalApocope: *x*áu*b*u*d
 FNG [no-change]: *x*áu*b*u*d
 PWGmcJGemination [no-change]: *x*áu*b*u*d
+EarlyDorsalWLossU [no-change]: *x*áu*b*u*d
 PWGmcSyllabicJ [no-change]: *x*áu*b*u*d
 PNWGmcPreconsonantalXLoss [no-change]: *x*áu*b*u*d
 EAFLThVoicing [no-change]: *x*áu*b*u*d
@@ -15637,6 +15749,7 @@ FON [no-change]: *x*ái*l*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *x*ái*l*i*j*a*n
 FNG [no-change]: *x*ái*l*i*j*a*n
 PWGmcJGemination [no-change]: *x*ái*l*i*j*a*n
+EarlyDorsalWLossU [no-change]: *x*ái*l*i*j*a*n
 PWGmcSyllabicJ [no-change]: *x*ái*l*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*ái*l*i*j*a*n
 EAFLThVoicing [no-change]: *x*ái*l*i*j*a*n
@@ -15776,6 +15889,7 @@ FON [no-change]: *x*é*r*t*ǭ
 OEHeavySyllableNasalApocope [no-change]: *x*é*r*t*ǭ
 FNG [no-change]: *x*é*r*t*ǭ
 PWGmcJGemination [no-change]: *x*é*r*t*ǭ
+EarlyDorsalWLossU [no-change]: *x*é*r*t*ǭ
 PWGmcSyllabicJ [no-change]: *x*é*r*t*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*t*ǭ
 EAFLThVoicing [no-change]: *x*é*r*t*ǭ
@@ -15915,6 +16029,7 @@ FON [no-change]: *x*é*r*θ
 OEHeavySyllableNasalApocope [no-change]: *x*é*r*θ
 FNG [no-change]: *x*é*r*θ
 PWGmcJGemination [no-change]: *x*é*r*θ
+EarlyDorsalWLossU [no-change]: *x*é*r*θ
 PWGmcSyllabicJ [no-change]: *x*é*r*θ
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*θ
 EAFLThVoicing [no-change]: *x*é*r*θ
@@ -16054,6 +16169,7 @@ FON [no-change]: *x*ái*θ*i
 OEHeavySyllableNasalApocope [no-change]: *x*ái*θ*i
 FNG [no-change]: *x*ái*θ*i
 PWGmcJGemination [no-change]: *x*ái*θ*i
+EarlyDorsalWLossU [no-change]: *x*ái*θ*i
 PWGmcSyllabicJ [no-change]: *x*ái*θ*i
 PNWGmcPreconsonantalXLoss [no-change]: *x*ái*θ*i
 EAFLThVoicing [no-change]: *x*ái*θ*i
@@ -16194,6 +16310,7 @@ FON [no-change]: *x*á*g*j*u
 OEHeavySyllableNasalApocope [no-change]: *x*á*g*j*u
 FNG [no-change]: *x*á*g*j*u
 PWGmcJGemination: *x*á*g*g*j*u
+EarlyDorsalWLossU [no-change]: *x*á*g*g*j*u
 PWGmcSyllabicJ [no-change]: *x*á*g*g*j*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*g*j*u
 EAFLThVoicing [no-change]: *x*á*g*g*j*u
@@ -16334,6 +16451,7 @@ FON [no-change]: *x*é*l*m
 OEHeavySyllableNasalApocope [no-change]: *x*é*l*m
 FNG [no-change]: *x*é*l*m
 PWGmcJGemination [no-change]: *x*é*l*m
+EarlyDorsalWLossU [no-change]: *x*é*l*m
 PWGmcSyllabicJ [no-change]: *x*é*l*m
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*m
 EAFLThVoicing [no-change]: *x*é*l*m
@@ -16474,6 +16592,7 @@ FON [no-change]: *x*é*l*p*a*n*ą
 OEHeavySyllableNasalApocope: *x*é*l*p*a*n
 FNG [no-change]: *x*é*l*p*a*n
 PWGmcJGemination [no-change]: *x*é*l*p*a*n
+EarlyDorsalWLossU [no-change]: *x*é*l*p*a*n
 PWGmcSyllabicJ [no-change]: *x*é*l*p*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*p*a*n
 EAFLThVoicing [no-change]: *x*é*l*p*a*n
@@ -16613,6 +16732,7 @@ FON [no-change]: *x*é*l*p*u
 OEHeavySyllableNasalApocope [no-change]: *x*é*l*p*u
 FNG [no-change]: *x*é*l*p*u
 PWGmcJGemination [no-change]: *x*é*l*p*u
+EarlyDorsalWLossU [no-change]: *x*é*l*p*u
 PWGmcSyllabicJ [no-change]: *x*é*l*p*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*p*u
 EAFLThVoicing [no-change]: *x*é*l*p*u
@@ -16752,6 +16872,7 @@ FON [no-change]: *x*é*r*d*u
 OEHeavySyllableNasalApocope [no-change]: *x*é*r*d*u
 FNG [no-change]: *x*é*r*d*u
 PWGmcJGemination [no-change]: *x*é*r*d*u
+EarlyDorsalWLossU [no-change]: *x*é*r*d*u
 PWGmcSyllabicJ [no-change]: *x*é*r*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*d*u
 EAFLThVoicing [no-change]: *x*é*r*d*u
@@ -16891,6 +17012,7 @@ FON [no-change]: *x*áu*w*a*n*ą
 OEHeavySyllableNasalApocope: *x*áu*w*a*n
 FNG [no-change]: *x*áu*w*a*n
 PWGmcJGemination [no-change]: *x*áu*w*a*n
+EarlyDorsalWLossU [no-change]: *x*áu*w*a*n
 PWGmcSyllabicJ [no-change]: *x*áu*w*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*áu*w*a*n
 EAFLThVoicing [no-change]: *x*áu*w*a*n
@@ -17031,6 +17153,7 @@ FON [no-change]: *x*é*n*d*j*u
 OEHeavySyllableNasalApocope [no-change]: *x*é*n*d*j*u
 FNG [no-change]: *x*é*n*d*j*u
 PWGmcJGemination [no-change]: *x*é*n*d*j*u
+EarlyDorsalWLossU [no-change]: *x*é*n*d*j*u
 PWGmcSyllabicJ [no-change]: *x*é*n*d*j*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*n*d*j*u
 EAFLThVoicing [no-change]: *x*é*n*d*j*u
@@ -17170,6 +17293,7 @@ FON [no-change]: *x*ó*z*d*ą
 OEHeavySyllableNasalApocope: *x*ó*z*d
 FNG [no-change]: *x*ó*z*d
 PWGmcJGemination [no-change]: *x*ó*z*d
+EarlyDorsalWLossU [no-change]: *x*ó*z*d
 PWGmcSyllabicJ [no-change]: *x*ó*z*d
 PNWGmcPreconsonantalXLoss [no-change]: *x*ó*z*d
 EAFLThVoicing [no-change]: *x*ó*z*d
@@ -17310,6 +17434,7 @@ FON [no-change]: *x*á*l*d*a*n*ą
 OEHeavySyllableNasalApocope: *x*á*l*d*a*n
 FNG [no-change]: *x*á*l*d*a*n
 PWGmcJGemination [no-change]: *x*á*l*d*a*n
+EarlyDorsalWLossU [no-change]: *x*á*l*d*a*n
 PWGmcSyllabicJ [no-change]: *x*á*l*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*l*d*a*n
 EAFLThVoicing [no-change]: *x*á*l*d*a*n
@@ -17449,6 +17574,7 @@ FON [no-change]: *x*ái*m
 OEHeavySyllableNasalApocope [no-change]: *x*ái*m
 FNG [no-change]: *x*ái*m
 PWGmcJGemination [no-change]: *x*ái*m
+EarlyDorsalWLossU [no-change]: *x*ái*m
 PWGmcSyllabicJ [no-change]: *x*ái*m
 PNWGmcPreconsonantalXLoss [no-change]: *x*ái*m
 EAFLThVoicing [no-change]: *x*ái*m
@@ -17588,6 +17714,7 @@ FON [no-change]: *x*ú*n*a*g*ą
 OEHeavySyllableNasalApocope: *x*ú*n*a*g
 FNG [no-change]: *x*ú*n*a*g
 PWGmcJGemination [no-change]: *x*ú*n*a*g
+EarlyDorsalWLossU [no-change]: *x*ú*n*a*g
 PWGmcSyllabicJ [no-change]: *x*ú*n*a*g
 PNWGmcPreconsonantalXLoss [no-change]: *x*ú*n*a*g
 EAFLThVoicing [no-change]: *x*ú*n*a*g
@@ -17727,6 +17854,7 @@ FON [no-change]: *x*ō*d
 OEHeavySyllableNasalApocope [no-change]: *x*ō*d
 FNG [no-change]: *x*ō*d
 PWGmcJGemination [no-change]: *x*ō*d
+EarlyDorsalWLossU [no-change]: *x*ō*d
 PWGmcSyllabicJ [no-change]: *x*ō*d
 PNWGmcPreconsonantalXLoss [no-change]: *x*ō*d
 EAFLThVoicing [no-change]: *x*ō*d
@@ -17866,6 +17994,7 @@ FON [no-change]: *x*ō*f
 OEHeavySyllableNasalApocope [no-change]: *x*ō*f
 FNG [no-change]: *x*ō*f
 PWGmcJGemination [no-change]: *x*ō*f
+EarlyDorsalWLossU [no-change]: *x*ō*f
 PWGmcSyllabicJ [no-change]: *x*ō*f
 PNWGmcPreconsonantalXLoss [no-change]: *x*ō*f
 EAFLThVoicing [no-change]: *x*ō*f
@@ -18006,6 +18135,7 @@ FON [no-change]: *x*ó*r*n*ą
 OEHeavySyllableNasalApocope: *x*ó*r*n
 FNG [no-change]: *x*ó*r*n
 PWGmcJGemination [no-change]: *x*ó*r*n
+EarlyDorsalWLossU [no-change]: *x*ó*r*n
 PWGmcSyllabicJ [no-change]: *x*ó*r*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*ó*r*n
 EAFLThVoicing [no-change]: *x*ó*r*n
@@ -18145,6 +18275,7 @@ FON [no-change]: *x*ú*n*d
 OEHeavySyllableNasalApocope [no-change]: *x*ú*n*d
 FNG [no-change]: *x*ú*n*d
 PWGmcJGemination [no-change]: *x*ú*n*d
+EarlyDorsalWLossU [no-change]: *x*ú*n*d
 PWGmcSyllabicJ [no-change]: *x*ú*n*d
 PNWGmcPreconsonantalXLoss [no-change]: *x*ú*n*d
 EAFLThVoicing [no-change]: *x*ú*n*d
@@ -18285,6 +18416,7 @@ FON [no-change]: *x*í*w*j*a*s
 OEHeavySyllableNasalApocope [no-change]: *x*í*w*j*a*s
 FNG [no-change]: *x*í*w*j*a*s
 PWGmcJGemination: *x*í*w*w*j*a*s
+EarlyDorsalWLossU [no-change]: *x*í*w*w*j*a*s
 PWGmcSyllabicJ [no-change]: *x*í*w*w*j*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *x*í*w*w*j*a*s
 EAFLThVoicing [no-change]: *x*í*w*w*j*a*s
@@ -18425,6 +18557,7 @@ FON [no-change]: *k*ú*n*j*a*s
 OEHeavySyllableNasalApocope [no-change]: *k*ú*n*j*a*s
 FNG [no-change]: *k*ú*n*j*a*s
 PWGmcJGemination: *k*ú*n*n*j*a*s
+EarlyDorsalWLossU [no-change]: *k*ú*n*n*j*a*s
 PWGmcSyllabicJ [no-change]: *k*ú*n*n*j*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *k*ú*n*n*j*a*s
 EAFLThVoicing [no-change]: *k*ú*n*n*j*a*s
@@ -18564,6 +18697,7 @@ FON [no-change]: *k*n*é*d*a*n*ą
 OEHeavySyllableNasalApocope: *k*n*é*d*a*n
 FNG [no-change]: *k*n*é*d*a*n
 PWGmcJGemination [no-change]: *k*n*é*d*a*n
+EarlyDorsalWLossU [no-change]: *k*n*é*d*a*n
 PWGmcSyllabicJ [no-change]: *k*n*é*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*d*a*n
 EAFLThVoicing [no-change]: *k*n*é*d*a*n
@@ -18703,6 +18837,7 @@ FON [no-change]: *l*á*n*d*ą
 OEHeavySyllableNasalApocope: *l*á*n*d
 FNG [no-change]: *l*á*n*d
 PWGmcJGemination [no-change]: *l*á*n*d
+EarlyDorsalWLossU [no-change]: *l*á*n*d
 PWGmcSyllabicJ [no-change]: *l*á*n*d
 PNWGmcPreconsonantalXLoss [no-change]: *l*á*n*d
 EAFLThVoicing [no-change]: *l*á*n*d
@@ -18842,6 +18977,7 @@ FON [no-change]: *l*ái*s*t*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*ái*s*t*i*j*a*n
 FNG [no-change]: *l*ái*s*t*i*j*a*n
 PWGmcJGemination [no-change]: *l*ái*s*t*i*j*a*n
+EarlyDorsalWLossU [no-change]: *l*ái*s*t*i*j*a*n
 PWGmcSyllabicJ [no-change]: *l*ái*s*t*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*ái*s*t*i*j*a*n
 EAFLThVoicing [no-change]: *l*ái*s*t*i*j*a*n
@@ -18982,6 +19118,7 @@ FON [no-change]: *l*ái*d*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*ái*d*i*j*a*n
 FNG [no-change]: *l*ái*d*i*j*a*n
 PWGmcJGemination [no-change]: *l*ái*d*i*j*a*n
+EarlyDorsalWLossU [no-change]: *l*ái*d*i*j*a*n
 PWGmcSyllabicJ [no-change]: *l*ái*d*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*ái*d*i*j*a*n
 EAFLThVoicing [no-change]: *l*ái*d*i*j*a*n
@@ -19121,6 +19258,7 @@ FON [no-change]: *l*áu*b*ą
 OEHeavySyllableNasalApocope: *l*áu*b
 FNG [no-change]: *l*áu*b
 PWGmcJGemination [no-change]: *l*áu*b
+EarlyDorsalWLossU [no-change]: *l*áu*b
 PWGmcSyllabicJ [no-change]: *l*áu*b
 PNWGmcPreconsonantalXLoss [no-change]: *l*áu*b
 EAFLThVoicing [no-change]: *l*áu*b
@@ -19261,6 +19399,7 @@ FON [no-change]: *l*í*z*n*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*í*z*n*ō*j*a*n
 FNG [no-change]: *l*í*z*n*ō*j*a*n
 PWGmcJGemination [no-change]: *l*í*z*n*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *l*í*z*n*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *l*í*z*n*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ō*j*a*n
 EAFLThVoicing [no-change]: *l*í*z*n*ō*j*a*n
@@ -19400,6 +19539,7 @@ FON [no-change]: *l*é*θ*r*ą
 OEHeavySyllableNasalApocope: *l*é*θ*r
 FNG [no-change]: *l*é*θ*r
 PWGmcJGemination [no-change]: *l*é*θ*r
+EarlyDorsalWLossU [no-change]: *l*é*θ*r
 PWGmcSyllabicJ [no-change]: *l*é*θ*r
 PNWGmcPreconsonantalXLoss [no-change]: *l*é*θ*r
 EAFLThVoicing [no-change]: *l*é*θ*r
@@ -19539,6 +19679,7 @@ FON [no-change]: *l*áu*k
 OEHeavySyllableNasalApocope [no-change]: *l*áu*k
 FNG [no-change]: *l*áu*k
 PWGmcJGemination [no-change]: *l*áu*k
+EarlyDorsalWLossU [no-change]: *l*áu*k
 PWGmcSyllabicJ [no-change]: *l*áu*k
 PNWGmcPreconsonantalXLoss [no-change]: *l*áu*k
 EAFLThVoicing [no-change]: *l*áu*k
@@ -19678,6 +19819,7 @@ FON [no-change]: *l*ā*t*a*n*ą
 OEHeavySyllableNasalApocope: *l*ā*t*a*n
 FNG [no-change]: *l*ā*t*a*n
 PWGmcJGemination [no-change]: *l*ā*t*a*n
+EarlyDorsalWLossU [no-change]: *l*ā*t*a*n
 PWGmcSyllabicJ [no-change]: *l*ā*t*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*ā*t*a*n
 EAFLThVoicing [no-change]: *l*ā*t*a*n
@@ -19817,6 +19959,7 @@ FON [no-change]: *l*í*k*k*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*í*k*k*ō*j*a*n
 FNG [no-change]: *l*í*k*k*ō*j*a*n
 PWGmcJGemination [no-change]: *l*í*k*k*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *l*í*k*k*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *l*í*k*k*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ō*j*a*n
 EAFLThVoicing [no-change]: *l*í*k*k*ō*j*a*n
@@ -19957,6 +20100,7 @@ FON [no-change]: *x*l*í*d*ą
 OEHeavySyllableNasalApocope: *x*l*í*d
 FNG [no-change]: *x*l*í*d
 PWGmcJGemination [no-change]: *x*l*í*d
+EarlyDorsalWLossU [no-change]: *x*l*í*d
 PWGmcSyllabicJ [no-change]: *x*l*í*d
 PNWGmcPreconsonantalXLoss [no-change]: *x*l*í*d
 EAFLThVoicing [no-change]: *x*l*í*d
@@ -20096,6 +20240,7 @@ FON [no-change]: *l*ḯ*b*ą
 OEHeavySyllableNasalApocope: *l*ḯ*b
 FNG [no-change]: *l*ḯ*b
 PWGmcJGemination [no-change]: *l*ḯ*b
+EarlyDorsalWLossU [no-change]: *l*ḯ*b
 PWGmcSyllabicJ [no-change]: *l*ḯ*b
 PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*b
 EAFLThVoicing [no-change]: *l*ḯ*b
@@ -20236,6 +20381,7 @@ FON [no-change]: *l*éu*x*t*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *l*éu*x*t*i*j*a*n
 FNG [no-change]: *l*éu*x*t*i*j*a*n
 PWGmcJGemination [no-change]: *l*éu*x*t*i*j*a*n
+EarlyDorsalWLossU [no-change]: *l*éu*x*t*i*j*a*n
 PWGmcSyllabicJ [no-change]: *l*éu*x*t*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *l*éu*x*t*i*j*a*n
 EAFLThVoicing [no-change]: *l*éu*x*t*i*j*a*n
@@ -20375,6 +20521,7 @@ FON [no-change]: *l*ḯ*m*ą
 OEHeavySyllableNasalApocope: *l*ḯ*m
 FNG [no-change]: *l*ḯ*m
 PWGmcJGemination [no-change]: *l*ḯ*m
+EarlyDorsalWLossU [no-change]: *l*ḯ*m
 PWGmcSyllabicJ [no-change]: *l*ḯ*m
 PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*m
 EAFLThVoicing [no-change]: *l*ḯ*m
@@ -20515,6 +20662,7 @@ FON [no-change]: *l*í*n*d*u
 OEHeavySyllableNasalApocope [no-change]: *l*í*n*d*u
 FNG [no-change]: *l*í*n*d*u
 PWGmcJGemination [no-change]: *l*í*n*d*u
+EarlyDorsalWLossU [no-change]: *l*í*n*d*u
 PWGmcSyllabicJ [no-change]: *l*í*n*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*n*d*u
 EAFLThVoicing [no-change]: *l*í*n*d*u
@@ -20654,6 +20802,7 @@ FON [no-change]: *l*ḯ*n*ǭ
 OEHeavySyllableNasalApocope [no-change]: *l*ḯ*n*ǭ
 FNG [no-change]: *l*ḯ*n*ǭ
 PWGmcJGemination [no-change]: *l*ḯ*n*ǭ
+EarlyDorsalWLossU [no-change]: *l*ḯ*n*ǭ
 PWGmcSyllabicJ [no-change]: *l*ḯ*n*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*n*ǭ
 EAFLThVoicing [no-change]: *l*ḯ*n*ǭ
@@ -20793,6 +20942,7 @@ FON [no-change]: *l*ḯ*s*t*ǭ
 OEHeavySyllableNasalApocope [no-change]: *l*ḯ*s*t*ǭ
 FNG [no-change]: *l*ḯ*s*t*ǭ
 PWGmcJGemination [no-change]: *l*ḯ*s*t*ǭ
+EarlyDorsalWLossU [no-change]: *l*ḯ*s*t*ǭ
 PWGmcSyllabicJ [no-change]: *l*ḯ*s*t*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*s*t*ǭ
 EAFLThVoicing [no-change]: *l*ḯ*s*t*ǭ
@@ -20933,6 +21083,7 @@ FON [no-change]: *l*ū*t*i*l*u
 OEHeavySyllableNasalApocope [no-change]: *l*ū*t*i*l*u
 FNG [no-change]: *l*ū*t*i*l*u
 PWGmcJGemination [no-change]: *l*ū*t*i*l*u
+EarlyDorsalWLossU [no-change]: *l*ū*t*i*l*u
 PWGmcSyllabicJ [no-change]: *l*ū*t*i*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*ū*t*i*l*u
 EAFLThVoicing [no-change]: *l*ū*t*i*l*u
@@ -21072,6 +21223,7 @@ FON [no-change]: *l*í*b*r*u
 OEHeavySyllableNasalApocope [no-change]: *l*í*b*r*u
 FNG [no-change]: *l*í*b*r*u
 PWGmcJGemination [no-change]: *l*í*b*r*u
+EarlyDorsalWLossU [no-change]: *l*í*b*r*u
 PWGmcSyllabicJ [no-change]: *l*í*b*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*b*r*u
 EAFLThVoicing [no-change]: *l*í*b*r*u
@@ -21212,6 +21364,7 @@ FON [no-change]: *n*áu*t*ī*n*u
 OEHeavySyllableNasalApocope [no-change]: *n*áu*t*ī*n*u
 FNG [no-change]: *n*áu*t*ī*n*u
 PWGmcJGemination [no-change]: *n*áu*t*ī*n*u
+EarlyDorsalWLossU [no-change]: *n*áu*t*ī*n*u
 PWGmcSyllabicJ [no-change]: *n*áu*t*ī*n*u
 PNWGmcPreconsonantalXLoss [no-change]: *n*áu*t*ī*n*u
 EAFLThVoicing [no-change]: *n*áu*t*ī*n*u
@@ -21351,6 +21504,7 @@ FON [no-change]: *l*ái*θ
 OEHeavySyllableNasalApocope [no-change]: *l*ái*θ
 FNG [no-change]: *l*ái*θ
 PWGmcJGemination [no-change]: *l*ái*θ
+EarlyDorsalWLossU [no-change]: *l*ái*θ
 PWGmcSyllabicJ [no-change]: *l*ái*θ
 PNWGmcPreconsonantalXLoss [no-change]: *l*ái*θ
 EAFLThVoicing [no-change]: *l*ái*θ
@@ -21490,6 +21644,7 @@ FON [no-change]: *l*ó*k*ą
 OEHeavySyllableNasalApocope: *l*ó*k
 FNG [no-change]: *l*ó*k
 PWGmcJGemination [no-change]: *l*ó*k
+EarlyDorsalWLossU [no-change]: *l*ó*k
 PWGmcSyllabicJ [no-change]: *l*ó*k
 PNWGmcPreconsonantalXLoss [no-change]: *l*ó*k
 EAFLThVoicing [no-change]: *l*ó*k
@@ -21629,6 +21784,7 @@ FON [no-change]: *l*ó*k*k
 OEHeavySyllableNasalApocope [no-change]: *l*ó*k*k
 FNG [no-change]: *l*ó*k*k
 PWGmcJGemination [no-change]: *l*ó*k*k
+EarlyDorsalWLossU [no-change]: *l*ó*k*k
 PWGmcSyllabicJ [no-change]: *l*ó*k*k
 PNWGmcPreconsonantalXLoss [no-change]: *l*ó*k*k
 EAFLThVoicing [no-change]: *l*ó*k*k
@@ -21768,6 +21924,7 @@ FON [no-change]: *l*ū*s
 OEHeavySyllableNasalApocope [no-change]: *l*ū*s
 FNG [no-change]: *l*ū*s
 PWGmcJGemination [no-change]: *l*ū*s
+EarlyDorsalWLossU [no-change]: *l*ū*s
 PWGmcSyllabicJ [no-change]: *l*ū*s
 PNWGmcPreconsonantalXLoss [no-change]: *l*ū*s
 EAFLThVoicing [no-change]: *l*ū*s
@@ -21907,6 +22064,7 @@ FON [no-change]: *l*ú*s*t*u
 OEHeavySyllableNasalApocope [no-change]: *l*ú*s*t*u
 FNG [no-change]: *l*ú*s*t*u
 PWGmcJGemination [no-change]: *l*ú*s*t*u
+EarlyDorsalWLossU [no-change]: *l*ú*s*t*u
 PWGmcSyllabicJ [no-change]: *l*ú*s*t*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*ú*s*t*u
 EAFLThVoicing [no-change]: *l*ú*s*t*u
@@ -22046,6 +22204,7 @@ FON [no-change]: *l*áu*g*u
 OEHeavySyllableNasalApocope [no-change]: *l*áu*g*u
 FNG [no-change]: *l*áu*g*u
 PWGmcJGemination [no-change]: *l*áu*g*u
+EarlyDorsalWLossU [no-change]: *l*áu*g*u
 PWGmcSyllabicJ [no-change]: *l*áu*g*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*áu*g*u
 EAFLThVoicing [no-change]: *l*áu*g*u
@@ -22185,6 +22344,7 @@ FON [no-change]: *m*á*k*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *m*á*k*ō*j*a*n
 FNG [no-change]: *m*á*k*ō*j*a*n
 PWGmcJGemination [no-change]: *m*á*k*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *m*á*k*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *m*á*k*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ō*j*a*n
 EAFLThVoicing [no-change]: *m*á*k*ō*j*a*n
@@ -22324,6 +22484,7 @@ FON [no-change]: *m*á*l*t
 OEHeavySyllableNasalApocope [no-change]: *m*á*l*t
 FNG [no-change]: *m*á*l*t
 PWGmcJGemination [no-change]: *m*á*l*t
+EarlyDorsalWLossU [no-change]: *m*á*l*t
 PWGmcSyllabicJ [no-change]: *m*á*l*t
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*l*t
 EAFLThVoicing [no-change]: *m*á*l*t
@@ -22464,6 +22625,7 @@ FON [no-change]: *m*á*r*k*u
 OEHeavySyllableNasalApocope [no-change]: *m*á*r*k*u
 FNG [no-change]: *m*á*r*k*u
 PWGmcJGemination [no-change]: *m*á*r*k*u
+EarlyDorsalWLossU [no-change]: *m*á*r*k*u
 PWGmcSyllabicJ [no-change]: *m*á*r*k*u
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*r*k*u
 EAFLThVoicing [no-change]: *m*á*r*k*u
@@ -22603,6 +22765,7 @@ FON [no-change]: *m*á*s*t
 OEHeavySyllableNasalApocope [no-change]: *m*á*s*t
 FNG [no-change]: *m*á*s*t
 PWGmcJGemination [no-change]: *m*á*s*t
+EarlyDorsalWLossU [no-change]: *m*á*s*t
 PWGmcSyllabicJ [no-change]: *m*á*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*s*t
 EAFLThVoicing [no-change]: *m*á*s*t
@@ -22742,6 +22905,7 @@ FON [no-change]: *m*ā*l*ą
 OEHeavySyllableNasalApocope: *m*ā*l
 FNG [no-change]: *m*ā*l
 PWGmcJGemination [no-change]: *m*ā*l
+EarlyDorsalWLossU [no-change]: *m*ā*l
 PWGmcSyllabicJ [no-change]: *m*ā*l
 PNWGmcPreconsonantalXLoss [no-change]: *m*ā*l
 EAFLThVoicing [no-change]: *m*ā*l
@@ -22881,6 +23045,7 @@ FON [no-change]: *m*ái*n*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *m*ái*n*i*j*a*n
 FNG [no-change]: *m*ái*n*i*j*a*n
 PWGmcJGemination [no-change]: *m*ái*n*i*j*a*n
+EarlyDorsalWLossU [no-change]: *m*ái*n*i*j*a*n
 PWGmcSyllabicJ [no-change]: *m*ái*n*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *m*ái*n*i*j*a*n
 EAFLThVoicing [no-change]: *m*ái*n*i*j*a*n
@@ -23020,6 +23185,7 @@ FON [no-change]: *m*á*x*t*i
 OEHeavySyllableNasalApocope [no-change]: *m*á*x*t*i
 FNG [no-change]: *m*á*x*t*i
 PWGmcJGemination [no-change]: *m*á*x*t*i
+EarlyDorsalWLossU [no-change]: *m*á*x*t*i
 PWGmcSyllabicJ [no-change]: *m*á*x*t*i
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*x*t*i
 EAFLThVoicing [no-change]: *m*á*x*t*i
@@ -23160,6 +23326,7 @@ FON [no-change]: *m*é*l*u*k
 OEHeavySyllableNasalApocope [no-change]: *m*é*l*u*k
 FNG [no-change]: *m*é*l*u*k
 PWGmcJGemination [no-change]: *m*é*l*u*k
+EarlyDorsalWLossU [no-change]: *m*é*l*u*k
 PWGmcSyllabicJ [no-change]: *m*é*l*u*k
 PNWGmcPreconsonantalXLoss [no-change]: *m*é*l*u*k
 EAFLThVoicing [no-change]: *m*é*l*u*k
@@ -23299,6 +23466,7 @@ FON [no-change]: *m*ā*n*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *m*ā*n*ō*θ
 FNG [no-change]: *m*ā*n*ō*θ
 PWGmcJGemination [no-change]: *m*ā*n*ō*θ
+EarlyDorsalWLossU [no-change]: *m*ā*n*ō*θ
 PWGmcSyllabicJ [no-change]: *m*ā*n*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *m*ā*n*ō*θ
 EAFLThVoicing [no-change]: *m*ā*n*ō*θ
@@ -23438,6 +23606,7 @@ FON [no-change]: *m*ō*d
 OEHeavySyllableNasalApocope [no-change]: *m*ō*d
 FNG [no-change]: *m*ō*d
 PWGmcJGemination [no-change]: *m*ō*d
+EarlyDorsalWLossU [no-change]: *m*ō*d
 PWGmcSyllabicJ [no-change]: *m*ō*d
 PNWGmcPreconsonantalXLoss [no-change]: *m*ō*d
 EAFLThVoicing [no-change]: *m*ō*d
@@ -23578,6 +23747,7 @@ FON [no-change]: *m*ō*d*ē*r
 OEHeavySyllableNasalApocope [no-change]: *m*ō*d*ē*r
 FNG [no-change]: *m*ō*d*ē*r
 PWGmcJGemination [no-change]: *m*ō*d*ē*r
+EarlyDorsalWLossU [no-change]: *m*ō*d*ē*r
 PWGmcSyllabicJ [no-change]: *m*ō*d*ē*r
 PNWGmcPreconsonantalXLoss [no-change]: *m*ō*d*ē*r
 EAFLThVoicing [no-change]: *m*ō*d*ē*r
@@ -23717,6 +23887,7 @@ FON [no-change]: *n*á*g*l
 OEHeavySyllableNasalApocope [no-change]: *n*á*g*l
 FNG [no-change]: *n*á*g*l
 PWGmcJGemination [no-change]: *n*á*g*l
+EarlyDorsalWLossU [no-change]: *n*á*g*l
 PWGmcSyllabicJ [no-change]: *n*á*g*l
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*g*l
 EAFLThVoicing [no-change]: *n*á*g*l
@@ -23822,6 +23993,147 @@ OEWsPalatalGlide [no-change]: *n*æġ*l
 OldEnglishRemoveStars: næġl
 OldEnglishSurface [no-change]: næġl
 
+--- naked ---
+PROTO: *nákwudaz
+EXPECTED: nacod
+OUTPUTS: nacod
+NOTE: Strong masculine singular predicate in St Felix, Old English Martyrology, Herzfeld p.18 l.20.
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *n*á*k*w*u*d*a*z
+PGmcGmSimplification [no-change]: *n*á*k*w*u*d*a*z
+PGmcNasalLossBeforeX [no-change]: *n*á*k*w*u*d*a*z
+RootNounNomZLoss [no-change]: *n*á*k*w*u*d*a*z
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *n*á*k*w*u*d*a*z
+SC047FinalOi [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcAToUBeforeM [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcLongELowering [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcNStemNLoss [no-change]: *n*á*k*w*u*d*a*z
+PWGmcEarlyIApocope [no-change]: *n*á*k*w*u*d*a*z
+PWGmcFinalOrLowering [no-change]: *n*á*k*w*u*d*a*z
+PWGmcCoronalWAssimilation [no-change]: *n*á*k*w*u*d*a*z
+OEWWSimplification [no-change]: *n*á*k*w*u*d*a*z
+PWGmcIjContraction [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcULowering [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcFinalLongORaising [no-change]: *n*á*k*w*u*d*a*z
+EAFFinalZDeletion: *n*á*k*w*u*d*a
+PWGmcFinalBareALoss: *n*á*k*w*u*d
+FON [no-change]: *n*á*k*w*u*d
+OEHeavySyllableNasalApocope [no-change]: *n*á*k*w*u*d
+FNG [no-change]: *n*á*k*w*u*d
+PWGmcJGemination [no-change]: *n*á*k*w*u*d
+EarlyDorsalWLossU: *n*á*k*u*d
+PWGmcSyllabicJ [no-change]: *n*á*k*u*d
+PNWGmcPreconsonantalXLoss [no-change]: *n*á*k*u*d
+EAFLThVoicing [no-change]: *n*á*k*u*d
+PWGmcDentalHardening [no-change]: *n*á*k*u*d
+FW [no-change]: *n*á*k*u*d
+PNWGmcILowering [no-change]: *n*á*k*u*d
+PNWGmcStressedMonosyllableORaising [no-change]: *n*á*k*u*d
+PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*k*u*d
+MonosyllabicFinalZLoss [no-change]: *n*á*k*u*d
+EAFRhotacism [no-change]: *n*á*k*u*d
+PNWGmcMnDissimilation [no-change]: *n*á*k*u*d
+EAFNasalSpirantLengthening [no-change]: *n*á*k*u*d
+EAFNasalSpirantLoss [no-change]: *n*á*k*u*d
+EAFHiatusWInsertion [no-change]: *n*á*k*u*d
+EAFLongANasalRounding [no-change]: *n*á*k*u*d
+EAFNasalizedLowRounding [no-change]: *n*á*k*u*d
+EAFLongAFronting [no-change]: *n*á*k*u*d
+OEStressFootContext [no-change]: *n*á*k*u*d
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *n*á*k*u*d
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *n*á*k*u*d
+OEAuBrightening [no-change]: *n*á*k*u*d
+OEEwLongDiphthong [no-change]: *n*á*k*u*d
+OEJWWSimplification [no-change]: *n*á*k*u*d
+OEJGlideIO [no-change]: *n*á*k*u*d
+OEDiphthongLeveling [no-change]: *n*á*k*u*d
+SC047NarrowAw [no-change]: *n*á*k*u*d
+OECompoundLinkingSyncope [no-change]: *n*á*k*u*d
+OEStripSecondaryStress [no-change]: *n*á*k*u*d
+OEInterStressRaising [no-change]: *n*á*k*u*d
+OEWICombinativeUUmlaut [no-change]: *n*á*k*u*d
+NWGmcInStemNLoss [no-change]: *n*á*k*u*d
+PWGmcSurvivingBimoricOUnrounding [no-change]: *n*á*k*u*d
+EAFBrighteningUnstressed [no-change]: *n*á*k*u*d
+EAFBrightening: *n*æ*k*u*d
+EAFBrighteningLongFinal [no-change]: *n*æ*k*u*d
+OEBreaking [no-change]: *n*æ*k*u*d
+OEVelarFricativePalatalization [no-change]: *n*æ*k*u*d
+OEARestoration: *n*a*k*u*d
+OESecondaryNasalization [no-change]: *n*a*k*u*d
+SieversLawSyncope [no-change]: *n*a*k*u*d
+OESkPalatalization [no-change]: *n*a*k*u*d
+OEVelarPalatalization [no-change]: *n*a*k*u*d
+OEPrefixAReduction [no-change]: *n*a*k*u*d
+OEPostVelarWLoss [no-change]: *n*a*k*u*d
+OEWsPalatalDiphthongization [no-change]: *n*a*k*u*d
+OEIUmlaut [no-change]: *n*a*k*u*d
+OEWLossBeforeI [no-change]: *n*a*k*u*d
+SC047FinalIi [no-change]: *n*a*k*u*d
+OELatePalatalDiphthong [no-change]: *n*a*k*u*d
+OEJClusterCoalescence [no-change]: *n*a*k*u*d
+OEBackMutation [no-change]: *n*a*k*u*d
+OEWsPalatalUmlaut [no-change]: *n*a*k*u*d
+OEWeakTailNasalLoss [no-change]: *n*a*k*u*d
+OEWeightMarkers [no-change]: *n*a*k*u*d
+OENonHighSyn [no-change]: *n*a*k*u*d
+PGmcBAllophony [no-change]: *n*a*k*u*d
+OEMedLongShort [no-change]: *n*a*k*u*d
+OEHighVowelApocope [no-change]: *n*a*k*u*d
+OEMedialSyncope [no-change]: *n*a*k*u*d
+OEHighLinkSyncope [no-change]: *n*a*k*u*d
+OELAdjacentSyncope [no-change]: *n*a*k*u*d
+OEHighStressDecode [no-change]: *n*a*k*u*d
+OEDentalAssimilation [no-change]: *n*a*k*u*d
+OEPreconsonantalDegemination [no-change]: *n*a*k*u*d
+OEEarlyOShortening [no-change]: *n*a*k*u*d
+OEUnstressedFrontingEarly [no-change]: *n*a*k*u*d
+OELateOShortening [no-change]: *n*a*k*u*d
+OEMedUnstressedORaising [no-change]: *n*a*k*u*d
+OEFinalUnstressedOLowering [no-change]: *n*a*k*u*d
+OEUnstressedLongVowelShortening [no-change]: *n*a*k*u*d
+OEUnstressedAEMerger [no-change]: *n*a*k*u*d
+OEMedUnstressedILowering1 [no-change]: *n*a*k*u*d
+OEMedUnstressedILowering [no-change]: *n*a*k*u*d
+OEMedUnstressedULowering: *n*a*k*o*d
+OEPrefixIReduction [no-change]: *n*a*k*o*d
+OEWeakTailReduction [no-change]: *n*a*k*o*d
+OEJLossAfterHeavy [no-change]: *n*a*k*o*d
+OEFinalGeminateSimplification [no-change]: *n*a*k*o*d
+OEJStrengtheningAfterFrontDiphthong [no-change]: *n*a*k*o*d
+OEIntervocalicJVocalization [no-change]: *n*a*k*o*d
+OEUnstressedEIContraction [no-change]: *n*a*k*o*d
+OEWeightCleanup [no-change]: *n*a*k*o*d
+OEHLoss [no-change]: *n*a*k*o*d
+OEContraction [no-change]: *n*a*k*o*d
+OERMetathesis [no-change]: *n*a*k*o*d
+OEEpentheticVowel [no-change]: *n*a*k*o*d
+OELateUnstressedAgSuffix [no-change]: *n*a*k*o*d
+OEPalatalFricativeMerger [no-change]: *n*a*k*o*d
+OECjCleanup [no-change]: *n*a*k*o*d
+OEXsMerge [no-change]: *n*a*k*o*d
+OEWsIoMerger [no-change]: *n*a*k*o*d
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography [no-change]: *n*a*k*o*d
+OEWsPalatalGlide [no-change]: *n*a*k*o*d
+OldEnglishRemoveStars: nacod
+OldEnglishSurface [no-change]: nacod
+
 --- name ---
 PROTO: *námô
 EXPECTED: nama
@@ -23856,6 +24168,7 @@ FON [no-change]: *n*á*m*ô
 OEHeavySyllableNasalApocope [no-change]: *n*á*m*ô
 FNG [no-change]: *n*á*m*ô
 PWGmcJGemination [no-change]: *n*á*m*ô
+EarlyDorsalWLossU [no-change]: *n*á*m*ô
 PWGmcSyllabicJ [no-change]: *n*á*m*ô
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*m*ô
 EAFLThVoicing [no-change]: *n*á*m*ô
@@ -23995,6 +24308,7 @@ FON [no-change]: *n*á*b*u
 OEHeavySyllableNasalApocope [no-change]: *n*á*b*u
 FNG [no-change]: *n*á*b*u
 PWGmcJGemination [no-change]: *n*á*b*u
+EarlyDorsalWLossU [no-change]: *n*á*b*u
 PWGmcSyllabicJ [no-change]: *n*á*b*u
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*b*u
 EAFLThVoicing [no-change]: *n*á*b*u
@@ -24134,6 +24448,7 @@ FON [no-change]: *n*áu*d*i
 OEHeavySyllableNasalApocope [no-change]: *n*áu*d*i
 FNG [no-change]: *n*áu*d*i
 PWGmcJGemination [no-change]: *n*áu*d*i
+EarlyDorsalWLossU [no-change]: *n*áu*d*i
 PWGmcSyllabicJ [no-change]: *n*áu*d*i
 PNWGmcPreconsonantalXLoss [no-change]: *n*áu*d*i
 EAFLThVoicing [no-change]: *n*áu*d*i
@@ -24273,6 +24588,7 @@ FON [no-change]: *n*í*s*t*ą
 OEHeavySyllableNasalApocope: *n*í*s*t
 FNG [no-change]: *n*í*s*t
 PWGmcJGemination [no-change]: *n*í*s*t
+EarlyDorsalWLossU [no-change]: *n*í*s*t
 PWGmcSyllabicJ [no-change]: *n*í*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *n*í*s*t
 EAFLThVoicing [no-change]: *n*í*s*t
@@ -24413,6 +24729,7 @@ FON [no-change]: *n*á*t*j*ē
 OEHeavySyllableNasalApocope [no-change]: *n*á*t*j*ē
 FNG [no-change]: *n*á*t*j*ē
 PWGmcJGemination: *n*á*t*t*j*ē
+EarlyDorsalWLossU [no-change]: *n*á*t*t*j*ē
 PWGmcSyllabicJ [no-change]: *n*á*t*t*j*ē
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*t*t*j*ē
 EAFLThVoicing [no-change]: *n*á*t*t*j*ē
@@ -24552,6 +24869,7 @@ FON [no-change]: *n*á*t*i*l*ǭ
 OEHeavySyllableNasalApocope [no-change]: *n*á*t*i*l*ǭ
 FNG [no-change]: *n*á*t*i*l*ǭ
 PWGmcJGemination [no-change]: *n*á*t*i*l*ǭ
+EarlyDorsalWLossU [no-change]: *n*á*t*i*l*ǭ
 PWGmcSyllabicJ [no-change]: *n*á*t*i*l*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*t*i*l*ǭ
 EAFLThVoicing [no-change]: *n*á*t*i*l*ǭ
@@ -24692,6 +25010,7 @@ FON [no-change]: *m*á*r*ǭ
 OEHeavySyllableNasalApocope [no-change]: *m*á*r*ǭ
 FNG [no-change]: *m*á*r*ǭ
 PWGmcJGemination [no-change]: *m*á*r*ǭ
+EarlyDorsalWLossU [no-change]: *m*á*r*ǭ
 PWGmcSyllabicJ [no-change]: *m*á*r*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*r*ǭ
 EAFLThVoicing [no-change]: *m*á*r*ǭ
@@ -24831,6 +25150,7 @@ FON [no-change]: *n*í*g*u*n
 OEHeavySyllableNasalApocope [no-change]: *n*í*g*u*n
 FNG [no-change]: *n*í*g*u*n
 PWGmcJGemination [no-change]: *n*í*g*u*n
+EarlyDorsalWLossU [no-change]: *n*í*g*u*n
 PWGmcSyllabicJ [no-change]: *n*í*g*u*n
 PNWGmcPreconsonantalXLoss [no-change]: *n*í*g*u*n
 EAFLThVoicing [no-change]: *n*í*g*u*n
@@ -24970,6 +25290,7 @@ FON [no-change]: *ái*n
 OEHeavySyllableNasalApocope [no-change]: *ái*n
 FNG [no-change]: *ái*n
 PWGmcJGemination [no-change]: *ái*n
+EarlyDorsalWLossU [no-change]: *ái*n
 PWGmcSyllabicJ [no-change]: *ái*n
 PNWGmcPreconsonantalXLoss [no-change]: *ái*n
 EAFLThVoicing [no-change]: *ái*n
@@ -25109,6 +25430,7 @@ FON [no-change]: *ó*f*n
 OEHeavySyllableNasalApocope [no-change]: *ó*f*n
 FNG [no-change]: *ó*f*n
 PWGmcJGemination [no-change]: *ó*f*n
+EarlyDorsalWLossU [no-change]: *ó*f*n
 PWGmcSyllabicJ [no-change]: *ó*f*n
 PNWGmcPreconsonantalXLoss [no-change]: *ó*f*n
 EAFLThVoicing [no-change]: *ó*f*n
@@ -25248,6 +25570,7 @@ FON [no-change]: *ó*x*s*ô
 OEHeavySyllableNasalApocope [no-change]: *ó*x*s*ô
 FNG [no-change]: *ó*x*s*ô
 PWGmcJGemination [no-change]: *ó*x*s*ô
+EarlyDorsalWLossU [no-change]: *ó*x*s*ô
 PWGmcSyllabicJ [no-change]: *ó*x*s*ô
 PNWGmcPreconsonantalXLoss [no-change]: *ó*x*s*ô
 EAFLThVoicing [no-change]: *ó*x*s*ô
@@ -25388,6 +25711,7 @@ FON [no-change]: *g*á*r*w*i*d*ē
 OEHeavySyllableNasalApocope [no-change]: *g*á*r*w*i*d*ē
 FNG [no-change]: *g*á*r*w*i*d*ē
 PWGmcJGemination [no-change]: *g*á*r*w*i*d*ē
+EarlyDorsalWLossU [no-change]: *g*á*r*w*i*d*ē
 PWGmcSyllabicJ [no-change]: *g*á*r*w*i*d*ē
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*r*w*i*d*ē
 EAFLThVoicing [no-change]: *g*á*r*w*i*d*ē
@@ -25527,6 +25851,7 @@ FON [no-change]: *r*é*g*n*ą
 OEHeavySyllableNasalApocope: *r*é*g*n
 FNG [no-change]: *r*é*g*n
 PWGmcJGemination [no-change]: *r*é*g*n
+EarlyDorsalWLossU [no-change]: *r*é*g*n
 PWGmcSyllabicJ [no-change]: *r*é*g*n
 PNWGmcPreconsonantalXLoss [no-change]: *r*é*g*n
 EAFLThVoicing [no-change]: *r*é*g*n
@@ -25666,6 +25991,7 @@ FON [no-change]: *r*é*g*n*a*b*ò*g*ô
 OEHeavySyllableNasalApocope [no-change]: *r*é*g*n*a*b*ò*g*ô
 FNG [no-change]: *r*é*g*n*a*b*ò*g*ô
 PWGmcJGemination [no-change]: *r*é*g*n*a*b*ò*g*ô
+EarlyDorsalWLossU [no-change]: *r*é*g*n*a*b*ò*g*ô
 PWGmcSyllabicJ [no-change]: *r*é*g*n*a*b*ò*g*ô
 PNWGmcPreconsonantalXLoss [no-change]: *r*é*g*n*a*b*ò*g*ô
 EAFLThVoicing [no-change]: *r*é*g*n*a*b*ò*g*ô
@@ -25805,6 +26131,7 @@ FON [no-change]: *x*r*á*b*n
 OEHeavySyllableNasalApocope [no-change]: *x*r*á*b*n
 FNG [no-change]: *x*r*á*b*n
 PWGmcJGemination [no-change]: *x*r*á*b*n
+EarlyDorsalWLossU [no-change]: *x*r*á*b*n
 PWGmcSyllabicJ [no-change]: *x*r*á*b*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*r*á*b*n
 EAFLThVoicing [no-change]: *x*r*á*b*n
@@ -25944,6 +26271,7 @@ FON [no-change]: *r*ā*d*a*n*ą
 OEHeavySyllableNasalApocope: *r*ā*d*a*n
 FNG [no-change]: *r*ā*d*a*n
 PWGmcJGemination [no-change]: *r*ā*d*a*n
+EarlyDorsalWLossU [no-change]: *r*ā*d*a*n
 PWGmcSyllabicJ [no-change]: *r*ā*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *r*ā*d*a*n
 EAFLThVoicing [no-change]: *r*ā*d*a*n
@@ -26083,6 +26411,7 @@ FON [no-change]: *r*ḯ*d*a*n*ą
 OEHeavySyllableNasalApocope: *r*ḯ*d*a*n
 FNG [no-change]: *r*ḯ*d*a*n
 PWGmcJGemination [no-change]: *r*ḯ*d*a*n
+EarlyDorsalWLossU [no-change]: *r*ḯ*d*a*n
 PWGmcSyllabicJ [no-change]: *r*ḯ*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *r*ḯ*d*a*n
 EAFLThVoicing [no-change]: *r*ḯ*d*a*n
@@ -26222,6 +26551,7 @@ FON [no-change]: *r*í*n*d*u
 OEHeavySyllableNasalApocope [no-change]: *r*í*n*d*u
 FNG [no-change]: *r*í*n*d*u
 PWGmcJGemination [no-change]: *r*í*n*d*u
+EarlyDorsalWLossU [no-change]: *r*í*n*d*u
 PWGmcSyllabicJ [no-change]: *r*í*n*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *r*í*n*d*u
 EAFLThVoicing [no-change]: *r*í*n*d*u
@@ -26361,6 +26691,7 @@ FON [no-change]: *r*ō*d*u
 OEHeavySyllableNasalApocope [no-change]: *r*ō*d*u
 FNG [no-change]: *r*ō*d*u
 PWGmcJGemination [no-change]: *r*ō*d*u
+EarlyDorsalWLossU [no-change]: *r*ō*d*u
 PWGmcSyllabicJ [no-change]: *r*ō*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *r*ō*d*u
 EAFLThVoicing [no-change]: *r*ō*d*u
@@ -26500,6 +26831,7 @@ FON [no-change]: *r*ū*m*ą
 OEHeavySyllableNasalApocope: *r*ū*m
 FNG [no-change]: *r*ū*m
 PWGmcJGemination [no-change]: *r*ū*m
+EarlyDorsalWLossU [no-change]: *r*ū*m
 PWGmcSyllabicJ [no-change]: *r*ū*m
 PNWGmcPreconsonantalXLoss [no-change]: *r*ū*m
 EAFLThVoicing [no-change]: *r*ū*m
@@ -26639,6 +26971,7 @@ FON [no-change]: *r*ái*p*ą
 OEHeavySyllableNasalApocope: *r*ái*p
 FNG [no-change]: *r*ái*p
 PWGmcJGemination [no-change]: *r*ái*p
+EarlyDorsalWLossU [no-change]: *r*ái*p
 PWGmcSyllabicJ [no-change]: *r*ái*p
 PNWGmcPreconsonantalXLoss [no-change]: *r*ái*p
 EAFLThVoicing [no-change]: *r*ái*p
@@ -26778,6 +27111,7 @@ FON [no-change]: *r*ō*θ*r
 OEHeavySyllableNasalApocope [no-change]: *r*ō*θ*r
 FNG [no-change]: *r*ō*θ*r
 PWGmcJGemination [no-change]: *r*ō*θ*r
+EarlyDorsalWLossU [no-change]: *r*ō*θ*r
 PWGmcSyllabicJ [no-change]: *r*ō*θ*r
 PNWGmcPreconsonantalXLoss [no-change]: *r*ō*θ*r
 EAFLThVoicing [no-change]: *r*ō*θ*r
@@ -26917,6 +27251,7 @@ FON [no-change]: *r*í*n*n*a*n*ą
 OEHeavySyllableNasalApocope: *r*í*n*n*a*n
 FNG [no-change]: *r*í*n*n*a*n
 PWGmcJGemination [no-change]: *r*í*n*n*a*n
+EarlyDorsalWLossU [no-change]: *r*í*n*n*a*n
 PWGmcSyllabicJ [no-change]: *r*í*n*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *r*í*n*n*a*n
 EAFLThVoicing [no-change]: *r*í*n*n*a*n
@@ -27056,6 +27391,7 @@ FON [no-change]: *r*ú*g*i
 OEHeavySyllableNasalApocope [no-change]: *r*ú*g*i
 FNG [no-change]: *r*ú*g*i
 PWGmcJGemination [no-change]: *r*ú*g*i
+EarlyDorsalWLossU [no-change]: *r*ú*g*i
 PWGmcSyllabicJ [no-change]: *r*ú*g*i
 PNWGmcPreconsonantalXLoss [no-change]: *r*ú*g*i
 EAFLThVoicing [no-change]: *r*ú*g*i
@@ -27195,6 +27531,7 @@ FON [no-change]: *s*é*g*l*ą
 OEHeavySyllableNasalApocope: *s*é*g*l
 FNG [no-change]: *s*é*g*l
 PWGmcJGemination [no-change]: *s*é*g*l
+EarlyDorsalWLossU [no-change]: *s*é*g*l
 PWGmcSyllabicJ [no-change]: *s*é*g*l
 PNWGmcPreconsonantalXLoss [no-change]: *s*é*g*l
 EAFLThVoicing [no-change]: *s*é*g*l
@@ -27334,6 +27671,7 @@ FON [no-change]: *s*á*k*u
 OEHeavySyllableNasalApocope [no-change]: *s*á*k*u
 FNG [no-change]: *s*á*k*u
 PWGmcJGemination [no-change]: *s*á*k*u
+EarlyDorsalWLossU [no-change]: *s*á*k*u
 PWGmcSyllabicJ [no-change]: *s*á*k*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*k*u
 EAFLThVoicing [no-change]: *s*á*k*u
@@ -27473,6 +27811,7 @@ FON [no-change]: *s*á*l*t*ą
 OEHeavySyllableNasalApocope: *s*á*l*t
 FNG [no-change]: *s*á*l*t
 PWGmcJGemination [no-change]: *s*á*l*t
+EarlyDorsalWLossU [no-change]: *s*á*l*t
 PWGmcSyllabicJ [no-change]: *s*á*l*t
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*l*t
 EAFLThVoicing [no-change]: *s*á*l*t
@@ -27612,6 +27951,7 @@ FON [no-change]: *s*á*l*b*u
 OEHeavySyllableNasalApocope [no-change]: *s*á*l*b*u
 FNG [no-change]: *s*á*l*b*u
 PWGmcJGemination [no-change]: *s*á*l*b*u
+EarlyDorsalWLossU [no-change]: *s*á*l*b*u
 PWGmcSyllabicJ [no-change]: *s*á*l*b*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*l*b*u
 EAFLThVoicing [no-change]: *s*á*l*b*u
@@ -27751,6 +28091,7 @@ FON [no-change]: *s*áu*m
 OEHeavySyllableNasalApocope [no-change]: *s*áu*m
 FNG [no-change]: *s*áu*m
 PWGmcJGemination [no-change]: *s*áu*m
+EarlyDorsalWLossU [no-change]: *s*áu*m
 PWGmcSyllabicJ [no-change]: *s*áu*m
 PNWGmcPreconsonantalXLoss [no-change]: *s*áu*m
 EAFLThVoicing [no-change]: *s*áu*m
@@ -27891,6 +28232,7 @@ FON [no-change]: *s*é*x*w*a*n*ą
 OEHeavySyllableNasalApocope: *s*é*x*w*a*n
 FNG [no-change]: *s*é*x*w*a*n
 PWGmcJGemination [no-change]: *s*é*x*w*a*n
+EarlyDorsalWLossU [no-change]: *s*é*x*w*a*n
 PWGmcSyllabicJ [no-change]: *s*é*x*w*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*w*a*n
 EAFLThVoicing [no-change]: *s*é*x*w*a*n
@@ -28030,6 +28372,7 @@ FON [no-change]: *s*ō*k*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*ō*k*i*j*a*n
 FNG [no-change]: *s*ō*k*i*j*a*n
 PWGmcJGemination [no-change]: *s*ō*k*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*ō*k*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*ō*k*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*ō*k*i*j*a*n
 EAFLThVoicing [no-change]: *s*ō*k*i*j*a*n
@@ -28169,6 +28512,7 @@ FON [no-change]: *s*á*n*d*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*á*n*d*i*j*a*n
 FNG [no-change]: *s*á*n*d*i*j*a*n
 PWGmcJGemination [no-change]: *s*á*n*d*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*á*n*d*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*á*n*d*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*n*d*i*j*a*n
 EAFLThVoicing [no-change]: *s*á*n*d*i*j*a*n
@@ -28308,6 +28652,7 @@ FON [no-change]: *s*á*t*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*á*t*j*a*n
 FNG [no-change]: *s*á*t*j*a*n
 PWGmcJGemination: *s*á*t*t*j*a*n
+EarlyDorsalWLossU [no-change]: *s*á*t*t*j*a*n
 PWGmcSyllabicJ [no-change]: *s*á*t*t*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*t*t*j*a*n
 EAFLThVoicing [no-change]: *s*á*t*t*j*a*n
@@ -28447,6 +28792,7 @@ FON [no-change]: *s*é*b*u*n
 OEHeavySyllableNasalApocope [no-change]: *s*é*b*u*n
 FNG [no-change]: *s*é*b*u*n
 PWGmcJGemination [no-change]: *s*é*b*u*n
+EarlyDorsalWLossU [no-change]: *s*é*b*u*n
 PWGmcSyllabicJ [no-change]: *s*é*b*u*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*é*b*u*n
 EAFLThVoicing [no-change]: *s*é*b*u*n
@@ -28586,6 +28932,7 @@ FON [no-change]: *s*k*á*f*t*ą
 OEHeavySyllableNasalApocope: *s*k*á*f*t
 FNG [no-change]: *s*k*á*f*t
 PWGmcJGemination [no-change]: *s*k*á*f*t
+EarlyDorsalWLossU [no-change]: *s*k*á*f*t
 PWGmcSyllabicJ [no-change]: *s*k*á*f*t
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*f*t
 EAFLThVoicing [no-change]: *s*k*á*f*t
@@ -28725,6 +29072,7 @@ FON [no-change]: *s*k*á*m*u
 OEHeavySyllableNasalApocope [no-change]: *s*k*á*m*u
 FNG [no-change]: *s*k*á*m*u
 PWGmcJGemination [no-change]: *s*k*á*m*u
+EarlyDorsalWLossU [no-change]: *s*k*á*m*u
 PWGmcSyllabicJ [no-change]: *s*k*á*m*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*m*u
 EAFLThVoicing [no-change]: *s*k*á*m*u
@@ -28864,6 +29212,7 @@ FON [no-change]: *s*k*é*r*a*n*ą
 OEHeavySyllableNasalApocope: *s*k*é*r*a*n
 FNG [no-change]: *s*k*é*r*a*n
 PWGmcJGemination [no-change]: *s*k*é*r*a*n
+EarlyDorsalWLossU [no-change]: *s*k*é*r*a*n
 PWGmcSyllabicJ [no-change]: *s*k*é*r*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*é*r*a*n
 EAFLThVoicing [no-change]: *s*k*é*r*a*n
@@ -29003,6 +29352,7 @@ FON [no-change]: *s*k*ái*θ*i
 OEHeavySyllableNasalApocope [no-change]: *s*k*ái*θ*i
 FNG [no-change]: *s*k*ái*θ*i
 PWGmcJGemination [no-change]: *s*k*ái*θ*i
+EarlyDorsalWLossU [no-change]: *s*k*ái*θ*i
 PWGmcSyllabicJ [no-change]: *s*k*ái*θ*i
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ái*θ*i
 EAFLThVoicing [no-change]: *s*k*ái*θ*i
@@ -29143,6 +29493,7 @@ FON [no-change]: *s*k*ā*p*ą
 OEHeavySyllableNasalApocope: *s*k*ā*p
 FNG [no-change]: *s*k*ā*p
 PWGmcJGemination [no-change]: *s*k*ā*p
+EarlyDorsalWLossU [no-change]: *s*k*ā*p
 PWGmcSyllabicJ [no-change]: *s*k*ā*p
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ā*p
 EAFLThVoicing [no-change]: *s*k*ā*p
@@ -29282,6 +29633,7 @@ FON [no-change]: *s*k*é*l*d*u
 OEHeavySyllableNasalApocope [no-change]: *s*k*é*l*d*u
 FNG [no-change]: *s*k*é*l*d*u
 PWGmcJGemination [no-change]: *s*k*é*l*d*u
+EarlyDorsalWLossU [no-change]: *s*k*é*l*d*u
 PWGmcSyllabicJ [no-change]: *s*k*é*l*d*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*é*l*d*u
 EAFLThVoicing [no-change]: *s*k*é*l*d*u
@@ -29422,6 +29774,7 @@ FON [no-change]: *s*k*í*l*l*i*n*g
 OEHeavySyllableNasalApocope [no-change]: *s*k*í*l*l*i*n*g
 FNG [no-change]: *s*k*í*l*l*i*n*g
 PWGmcJGemination [no-change]: *s*k*í*l*l*i*n*g
+EarlyDorsalWLossU [no-change]: *s*k*í*l*l*i*n*g
 PWGmcSyllabicJ [no-change]: *s*k*í*l*l*i*n*g
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*í*l*l*i*n*g
 EAFLThVoicing [no-change]: *s*k*í*l*l*i*n*g
@@ -29561,6 +29914,7 @@ FON [no-change]: *s*k*ḯ*n*a*n*ą
 OEHeavySyllableNasalApocope: *s*k*ḯ*n*a*n
 FNG [no-change]: *s*k*ḯ*n*a*n
 PWGmcJGemination [no-change]: *s*k*ḯ*n*a*n
+EarlyDorsalWLossU [no-change]: *s*k*ḯ*n*a*n
 PWGmcSyllabicJ [no-change]: *s*k*ḯ*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ḯ*n*a*n
 EAFLThVoicing [no-change]: *s*k*ḯ*n*a*n
@@ -29700,6 +30054,7 @@ FON [no-change]: *s*k*ó*f*l*u
 OEHeavySyllableNasalApocope [no-change]: *s*k*ó*f*l*u
 FNG [no-change]: *s*k*ó*f*l*u
 PWGmcJGemination [no-change]: *s*k*ó*f*l*u
+EarlyDorsalWLossU [no-change]: *s*k*ó*f*l*u
 PWGmcSyllabicJ [no-change]: *s*k*ó*f*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ó*f*l*u
 EAFLThVoicing [no-change]: *s*k*ó*f*l*u
@@ -29840,6 +30195,7 @@ FON [no-change]: *s*k*á*w*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*k*á*w*ō*j*a*n
 FNG [no-change]: *s*k*á*w*ō*j*a*n
 PWGmcJGemination [no-change]: *s*k*á*w*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *s*k*á*w*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *s*k*á*w*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ō*j*a*n
 EAFLThVoicing [no-change]: *s*k*á*w*ō*j*a*n
@@ -29979,6 +30335,7 @@ FON [no-change]: *s*k*ū*r*u
 OEHeavySyllableNasalApocope [no-change]: *s*k*ū*r*u
 FNG [no-change]: *s*k*ū*r*u
 PWGmcJGemination [no-change]: *s*k*ū*r*u
+EarlyDorsalWLossU [no-change]: *s*k*ū*r*u
 PWGmcSyllabicJ [no-change]: *s*k*ū*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ū*r*u
 EAFLThVoicing [no-change]: *s*k*ū*r*u
@@ -30118,6 +30475,7 @@ FON [no-change]: *s*ḯ*d*ǭ
 OEHeavySyllableNasalApocope [no-change]: *s*ḯ*d*ǭ
 FNG [no-change]: *s*ḯ*d*ǭ
 PWGmcJGemination [no-change]: *s*ḯ*d*ǭ
+EarlyDorsalWLossU [no-change]: *s*ḯ*d*ǭ
 PWGmcSyllabicJ [no-change]: *s*ḯ*d*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *s*ḯ*d*ǭ
 EAFLThVoicing [no-change]: *s*ḯ*d*ǭ
@@ -30257,6 +30615,7 @@ FON [no-change]: *s*í*n*g*w*a*n*ą
 OEHeavySyllableNasalApocope: *s*í*n*g*w*a*n
 FNG [no-change]: *s*í*n*g*w*a*n
 PWGmcJGemination [no-change]: *s*í*n*g*w*a*n
+EarlyDorsalWLossU [no-change]: *s*í*n*g*w*a*n
 PWGmcSyllabicJ [no-change]: *s*í*n*g*w*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*í*n*g*w*a*n
 EAFLThVoicing [no-change]: *s*í*n*g*w*a*n
@@ -30396,6 +30755,7 @@ FON [no-change]: *s*á*n*g*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*á*n*g*i*j*a*n
 FNG [no-change]: *s*á*n*g*i*j*a*n
 PWGmcJGemination [no-change]: *s*á*n*g*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*á*n*g*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*á*n*g*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*n*g*i*j*a*n
 EAFLThVoicing [no-change]: *s*á*n*g*i*j*a*n
@@ -30535,6 +30895,7 @@ FON [no-change]: *s*w*é*s*t*ē*r
 OEHeavySyllableNasalApocope [no-change]: *s*w*é*s*t*ē*r
 FNG [no-change]: *s*w*é*s*t*ē*r
 PWGmcJGemination [no-change]: *s*w*é*s*t*ē*r
+EarlyDorsalWLossU [no-change]: *s*w*é*s*t*ē*r
 PWGmcSyllabicJ [no-change]: *s*w*é*s*t*ē*r
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*s*t*ē*r
 EAFLThVoicing [no-change]: *s*w*é*s*t*ē*r
@@ -30674,6 +31035,7 @@ FON [no-change]: *s*é*t*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*é*t*j*a*n
 FNG [no-change]: *s*é*t*j*a*n
 PWGmcJGemination: *s*é*t*t*j*a*n
+EarlyDorsalWLossU [no-change]: *s*é*t*t*j*a*n
 PWGmcSyllabicJ [no-change]: *s*é*t*t*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*é*t*t*j*a*n
 EAFLThVoicing [no-change]: *s*é*t*t*j*a*n
@@ -30813,6 +31175,7 @@ FON [no-change]: *s*é*x*s
 OEHeavySyllableNasalApocope [no-change]: *s*é*x*s
 FNG [no-change]: *s*é*x*s
 PWGmcJGemination [no-change]: *s*é*x*s
+EarlyDorsalWLossU [no-change]: *s*é*x*s
 PWGmcSyllabicJ [no-change]: *s*é*x*s
 PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*s
 EAFLThVoicing [no-change]: *s*é*x*s
@@ -30952,6 +31315,7 @@ FON [no-change]: *s*l*á*x*a*n*ą
 OEHeavySyllableNasalApocope: *s*l*á*x*a*n
 FNG [no-change]: *s*l*á*x*a*n
 PWGmcJGemination [no-change]: *s*l*á*x*a*n
+EarlyDorsalWLossU [no-change]: *s*l*á*x*a*n
 PWGmcSyllabicJ [no-change]: *s*l*á*x*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*l*á*x*a*n
 EAFLThVoicing [no-change]: *s*l*á*x*a*n
@@ -31092,6 +31456,7 @@ FON [no-change]: *s*l*ā*p*a*n*ą
 OEHeavySyllableNasalApocope: *s*l*ā*p*a*n
 FNG [no-change]: *s*l*ā*p*a*n
 PWGmcJGemination [no-change]: *s*l*ā*p*a*n
+EarlyDorsalWLossU [no-change]: *s*l*ā*p*a*n
 PWGmcSyllabicJ [no-change]: *s*l*ā*p*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*l*ā*p*a*n
 EAFLThVoicing [no-change]: *s*l*ā*p*a*n
@@ -31231,6 +31596,7 @@ FON [no-change]: *s*l*ḯ*m*ą
 OEHeavySyllableNasalApocope: *s*l*ḯ*m
 FNG [no-change]: *s*l*ḯ*m
 PWGmcJGemination [no-change]: *s*l*ḯ*m
+EarlyDorsalWLossU [no-change]: *s*l*ḯ*m
 PWGmcSyllabicJ [no-change]: *s*l*ḯ*m
 PNWGmcPreconsonantalXLoss [no-change]: *s*l*ḯ*m
 EAFLThVoicing [no-change]: *s*l*ḯ*m
@@ -31371,6 +31737,7 @@ FON [no-change]: *s*m*é*r*w*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*m*é*r*w*i*j*a*n
 FNG [no-change]: *s*m*é*r*w*i*j*a*n
 PWGmcJGemination [no-change]: *s*m*é*r*w*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*m*é*r*w*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*m*é*r*w*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*m*é*r*w*i*j*a*n
 EAFLThVoicing [no-change]: *s*m*é*r*w*i*j*a*n
@@ -31510,6 +31877,7 @@ FON [no-change]: *s*n*ái*w
 OEHeavySyllableNasalApocope [no-change]: *s*n*ái*w
 FNG [no-change]: *s*n*ái*w
 PWGmcJGemination [no-change]: *s*n*ái*w
+EarlyDorsalWLossU [no-change]: *s*n*ái*w
 PWGmcSyllabicJ [no-change]: *s*n*ái*w
 PNWGmcPreconsonantalXLoss [no-change]: *s*n*ái*w
 EAFLThVoicing [no-change]: *s*n*ái*w
@@ -31649,6 +32017,7 @@ FON [no-change]: *s*ó*r*g*u
 OEHeavySyllableNasalApocope [no-change]: *s*ó*r*g*u
 FNG [no-change]: *s*ó*r*g*u
 PWGmcJGemination [no-change]: *s*ó*r*g*u
+EarlyDorsalWLossU [no-change]: *s*ó*r*g*u
 PWGmcSyllabicJ [no-change]: *s*ó*r*g*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*ó*r*g*u
 EAFLThVoicing [no-change]: *s*ó*r*g*u
@@ -31789,6 +32158,7 @@ FON [no-change]: *s*ái*w*a*l*ǭ
 OEHeavySyllableNasalApocope [no-change]: *s*ái*w*a*l*ǭ
 FNG [no-change]: *s*ái*w*a*l*ǭ
 PWGmcJGemination [no-change]: *s*ái*w*a*l*ǭ
+EarlyDorsalWLossU [no-change]: *s*ái*w*a*l*ǭ
 PWGmcSyllabicJ [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *s*ái*w*a*l*ǭ
 EAFLThVoicing [no-change]: *s*ái*w*a*l*ǭ
@@ -31929,6 +32299,7 @@ FON [no-change]: *s*ā*a*n*ą
 OEHeavySyllableNasalApocope: *s*ā*a*n
 FNG [no-change]: *s*ā*a*n
 PWGmcJGemination [no-change]: *s*ā*a*n
+EarlyDorsalWLossU [no-change]: *s*ā*a*n
 PWGmcSyllabicJ [no-change]: *s*ā*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*ā*a*n
 EAFLThVoicing [no-change]: *s*ā*a*n
@@ -32069,6 +32440,7 @@ FON [no-change]: *s*p*á*n*n*a*n*ą
 OEHeavySyllableNasalApocope: *s*p*á*n*n*a*n
 FNG [no-change]: *s*p*á*n*n*a*n
 PWGmcJGemination [no-change]: *s*p*á*n*n*a*n
+EarlyDorsalWLossU [no-change]: *s*p*á*n*n*a*n
 PWGmcSyllabicJ [no-change]: *s*p*á*n*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*n*n*a*n
 EAFLThVoicing [no-change]: *s*p*á*n*n*a*n
@@ -32209,6 +32581,7 @@ FON [no-change]: *s*p*á*r*r*ô
 OEHeavySyllableNasalApocope [no-change]: *s*p*á*r*r*ô
 FNG [no-change]: *s*p*á*r*r*ô
 PWGmcJGemination [no-change]: *s*p*á*r*r*ô
+EarlyDorsalWLossU [no-change]: *s*p*á*r*r*ô
 PWGmcSyllabicJ [no-change]: *s*p*á*r*r*ô
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*r*r*ô
 EAFLThVoicing [no-change]: *s*p*á*r*r*ô
@@ -32348,6 +32721,7 @@ FON [no-change]: *s*p*é*r*u
 OEHeavySyllableNasalApocope [no-change]: *s*p*é*r*u
 FNG [no-change]: *s*p*é*r*u
 PWGmcJGemination [no-change]: *s*p*é*r*u
+EarlyDorsalWLossU [no-change]: *s*p*é*r*u
 PWGmcSyllabicJ [no-change]: *s*p*é*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*é*r*u
 EAFLThVoicing [no-change]: *s*p*é*r*u
@@ -32487,6 +32861,7 @@ FON [no-change]: *s*p*í*n*n*a*n*ą
 OEHeavySyllableNasalApocope: *s*p*í*n*n*a*n
 FNG [no-change]: *s*p*í*n*n*a*n
 PWGmcJGemination [no-change]: *s*p*í*n*n*a*n
+EarlyDorsalWLossU [no-change]: *s*p*í*n*n*a*n
 PWGmcSyllabicJ [no-change]: *s*p*í*n*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*í*n*n*a*n
 EAFLThVoicing [no-change]: *s*p*í*n*n*a*n
@@ -32627,6 +33002,7 @@ FON [no-change]: *s*p*é*n*n*i*l*ǭ
 OEHeavySyllableNasalApocope [no-change]: *s*p*é*n*n*i*l*ǭ
 FNG [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcJGemination [no-change]: *s*p*é*n*n*i*l*ǭ
+EarlyDorsalWLossU [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcSyllabicJ [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*é*n*n*i*l*ǭ
 EAFLThVoicing [no-change]: *s*p*é*n*n*i*l*ǭ
@@ -32766,6 +33142,7 @@ FON [no-change]: *s*p*ā*n*u
 OEHeavySyllableNasalApocope [no-change]: *s*p*ā*n*u
 FNG [no-change]: *s*p*ā*n*u
 PWGmcJGemination [no-change]: *s*p*ā*n*u
+EarlyDorsalWLossU [no-change]: *s*p*ā*n*u
 PWGmcSyllabicJ [no-change]: *s*p*ā*n*u
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*ā*n*u
 EAFLThVoicing [no-change]: *s*p*ā*n*u
@@ -32905,6 +33282,7 @@ FON [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*p*r*ái*d*i*j*a*n
 FNG [no-change]: *s*p*r*ái*d*i*j*a*n
 PWGmcJGemination [no-change]: *s*p*r*ái*d*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*p*r*ái*d*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*p*r*ái*d*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*r*ái*d*i*j*a*n
 EAFLThVoicing [no-change]: *s*p*r*ái*d*i*j*a*n
@@ -33044,6 +33422,7 @@ FON [no-change]: *s*p*ó*r*ô
 OEHeavySyllableNasalApocope [no-change]: *s*p*ó*r*ô
 FNG [no-change]: *s*p*ó*r*ô
 PWGmcJGemination [no-change]: *s*p*ó*r*ô
+EarlyDorsalWLossU [no-change]: *s*p*ó*r*ô
 PWGmcSyllabicJ [no-change]: *s*p*ó*r*ô
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*ó*r*ô
 EAFLThVoicing [no-change]: *s*p*ó*r*ô
@@ -33183,6 +33562,7 @@ FON [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*ú*r*t*i*j*a*n
 FNG [no-change]: *s*t*ú*r*t*i*j*a*n
 PWGmcJGemination [no-change]: *s*t*ú*r*t*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*t*ú*r*t*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*t*ú*r*t*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ú*r*t*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*ú*r*t*i*j*a*n
@@ -33322,6 +33702,7 @@ FON [no-change]: *s*t*é*r*b*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*é*r*b*a*n
 FNG [no-change]: *s*t*é*r*b*a*n
 PWGmcJGemination [no-change]: *s*t*é*r*b*a*n
+EarlyDorsalWLossU [no-change]: *s*t*é*r*b*a*n
 PWGmcSyllabicJ [no-change]: *s*t*é*r*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*r*b*a*n
 EAFLThVoicing [no-change]: *s*t*é*r*b*a*n
@@ -33461,6 +33842,7 @@ FON [no-change]: *s*t*é*l*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*é*l*a*n
 FNG [no-change]: *s*t*é*l*a*n
 PWGmcJGemination [no-change]: *s*t*é*l*a*n
+EarlyDorsalWLossU [no-change]: *s*t*é*l*a*n
 PWGmcSyllabicJ [no-change]: *s*t*é*l*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*l*a*n
 EAFLThVoicing [no-change]: *s*t*é*l*a*n
@@ -33601,6 +33983,7 @@ FON [no-change]: *s*t*é*l*l*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*é*l*l*i*j*a*n
 FNG [no-change]: *s*t*é*l*l*i*j*a*n
 PWGmcJGemination [no-change]: *s*t*é*l*l*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*t*é*l*l*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*t*é*l*l*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*l*l*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*é*l*l*i*j*a*n
@@ -33740,6 +34123,7 @@ FON [no-change]: *s*t*ó*k*k
 OEHeavySyllableNasalApocope [no-change]: *s*t*ó*k*k
 FNG [no-change]: *s*t*ó*k*k
 PWGmcJGemination [no-change]: *s*t*ó*k*k
+EarlyDorsalWLossU [no-change]: *s*t*ó*k*k
 PWGmcSyllabicJ [no-change]: *s*t*ó*k*k
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*k*k
 EAFLThVoicing [no-change]: *s*t*ó*k*k
@@ -33879,6 +34263,7 @@ FON [no-change]: *s*t*ái*n
 OEHeavySyllableNasalApocope [no-change]: *s*t*ái*n
 FNG [no-change]: *s*t*ái*n
 PWGmcJGemination [no-change]: *s*t*ái*n
+EarlyDorsalWLossU [no-change]: *s*t*ái*n
 PWGmcSyllabicJ [no-change]: *s*t*ái*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ái*n
 EAFLThVoicing [no-change]: *s*t*ái*n
@@ -34018,6 +34403,7 @@ FON [no-change]: *s*t*ō*l
 OEHeavySyllableNasalApocope [no-change]: *s*t*ō*l
 FNG [no-change]: *s*t*ō*l
 PWGmcJGemination [no-change]: *s*t*ō*l
+EarlyDorsalWLossU [no-change]: *s*t*ō*l
 PWGmcSyllabicJ [no-change]: *s*t*ō*l
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ō*l
 EAFLThVoicing [no-change]: *s*t*ō*l
@@ -34157,6 +34543,7 @@ FON [no-change]: *s*t*ó*r*k
 OEHeavySyllableNasalApocope [no-change]: *s*t*ó*r*k
 FNG [no-change]: *s*t*ó*r*k
 PWGmcJGemination [no-change]: *s*t*ó*r*k
+EarlyDorsalWLossU [no-change]: *s*t*ó*r*k
 PWGmcSyllabicJ [no-change]: *s*t*ó*r*k
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*r*k
 EAFLThVoicing [no-change]: *s*t*ó*r*k
@@ -34296,6 +34683,7 @@ FON [no-change]: *s*t*ó*r*m
 OEHeavySyllableNasalApocope [no-change]: *s*t*ó*r*m
 FNG [no-change]: *s*t*ó*r*m
 PWGmcJGemination [no-change]: *s*t*ó*r*m
+EarlyDorsalWLossU [no-change]: *s*t*ó*r*m
 PWGmcSyllabicJ [no-change]: *s*t*ó*r*m
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*r*m
 EAFLThVoicing [no-change]: *s*t*ó*r*m
@@ -34435,6 +34823,7 @@ FON [no-change]: *s*t*r*áu*m
 OEHeavySyllableNasalApocope [no-change]: *s*t*r*áu*m
 FNG [no-change]: *s*t*r*áu*m
 PWGmcJGemination [no-change]: *s*t*r*áu*m
+EarlyDorsalWLossU [no-change]: *s*t*r*áu*m
 PWGmcSyllabicJ [no-change]: *s*t*r*áu*m
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*áu*m
 EAFLThVoicing [no-change]: *s*t*r*áu*m
@@ -34574,6 +34963,7 @@ FON [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*r*á*k*k*i*j*a*n
 FNG [no-change]: *s*t*r*á*k*k*i*j*a*n
 PWGmcJGemination [no-change]: *s*t*r*á*k*k*i*j*a*n
+EarlyDorsalWLossU [no-change]: *s*t*r*á*k*k*i*j*a*n
 PWGmcSyllabicJ [no-change]: *s*t*r*á*k*k*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*k*k*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*r*á*k*k*i*j*a*n
@@ -34713,6 +35103,7 @@ FON [no-change]: *s*t*r*á*n*g*i
 OEHeavySyllableNasalApocope [no-change]: *s*t*r*á*n*g*i
 FNG [no-change]: *s*t*r*á*n*g*i
 PWGmcJGemination [no-change]: *s*t*r*á*n*g*i
+EarlyDorsalWLossU [no-change]: *s*t*r*á*n*g*i
 PWGmcSyllabicJ [no-change]: *s*t*r*á*n*g*i
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*n*g*i
 EAFLThVoicing [no-change]: *s*t*r*á*n*g*i
@@ -34852,6 +35243,7 @@ FON [no-change]: *s*t*ō*d*ą
 OEHeavySyllableNasalApocope: *s*t*ō*d
 FNG [no-change]: *s*t*ō*d
 PWGmcJGemination [no-change]: *s*t*ō*d
+EarlyDorsalWLossU [no-change]: *s*t*ō*d
 PWGmcSyllabicJ [no-change]: *s*t*ō*d
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*ō*d
 EAFLThVoicing [no-change]: *s*t*ō*d
@@ -34992,6 +35384,7 @@ FON [no-change]: *s*ú*m*a*r
 OEHeavySyllableNasalApocope [no-change]: *s*ú*m*a*r
 FNG [no-change]: *s*ú*m*a*r
 PWGmcJGemination [no-change]: *s*ú*m*a*r
+EarlyDorsalWLossU [no-change]: *s*ú*m*a*r
 PWGmcSyllabicJ [no-change]: *s*ú*m*a*r
 PNWGmcPreconsonantalXLoss [no-change]: *s*ú*m*a*r
 EAFLThVoicing [no-change]: *s*ú*m*a*r
@@ -35131,6 +35524,7 @@ FON [no-change]: *s*ú*n*n*ǭ
 OEHeavySyllableNasalApocope [no-change]: *s*ú*n*n*ǭ
 FNG [no-change]: *s*ú*n*n*ǭ
 PWGmcJGemination [no-change]: *s*ú*n*n*ǭ
+EarlyDorsalWLossU [no-change]: *s*ú*n*n*ǭ
 PWGmcSyllabicJ [no-change]: *s*ú*n*n*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *s*ú*n*n*ǭ
 EAFLThVoicing [no-change]: *s*ú*n*n*ǭ
@@ -35271,6 +35665,7 @@ FON [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*ú*n*d*r*ō*j*a*n
 FNG [no-change]: *s*ú*n*d*r*ō*j*a*n
 PWGmcJGemination [no-change]: *s*ú*n*d*r*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *s*ú*n*d*r*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *s*ú*n*d*r*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*ú*n*d*r*ō*j*a*n
 EAFLThVoicing [no-change]: *s*ú*n*d*r*ō*j*a*n
@@ -35410,6 +35805,7 @@ FON [no-change]: *s*ū*p*a*n*ą
 OEHeavySyllableNasalApocope: *s*ū*p*a*n
 FNG [no-change]: *s*ū*p*a*n
 PWGmcJGemination [no-change]: *s*ū*p*a*n
+EarlyDorsalWLossU [no-change]: *s*ū*p*a*n
 PWGmcSyllabicJ [no-change]: *s*ū*p*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*ū*p*a*n
 EAFLThVoicing [no-change]: *s*ū*p*a*n
@@ -35550,6 +35946,7 @@ FON [no-change]: *s*w*á*l*w*ǭ
 OEHeavySyllableNasalApocope [no-change]: *s*w*á*l*w*ǭ
 FNG [no-change]: *s*w*á*l*w*ǭ
 PWGmcJGemination [no-change]: *s*w*á*l*w*ǭ
+EarlyDorsalWLossU [no-change]: *s*w*á*l*w*ǭ
 PWGmcSyllabicJ [no-change]: *s*w*á*l*w*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*á*l*w*ǭ
 EAFLThVoicing [no-change]: *s*w*á*l*w*ǭ
@@ -35689,6 +36086,7 @@ FON [no-change]: *s*w*é*l*l*a*n*ą
 OEHeavySyllableNasalApocope: *s*w*é*l*l*a*n
 FNG [no-change]: *s*w*é*l*l*a*n
 PWGmcJGemination [no-change]: *s*w*é*l*l*a*n
+EarlyDorsalWLossU [no-change]: *s*w*é*l*l*a*n
 PWGmcSyllabicJ [no-change]: *s*w*é*l*l*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*l*l*a*n
 EAFLThVoicing [no-change]: *s*w*é*l*l*a*n
@@ -35828,6 +36226,7 @@ FON [no-change]: *s*w*í*m*m*a*n*ą
 OEHeavySyllableNasalApocope: *s*w*í*m*m*a*n
 FNG [no-change]: *s*w*í*m*m*a*n
 PWGmcJGemination [no-change]: *s*w*í*m*m*a*n
+EarlyDorsalWLossU [no-change]: *s*w*í*m*m*a*n
 PWGmcSyllabicJ [no-change]: *s*w*í*m*m*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*í*m*m*a*n
 EAFLThVoicing [no-change]: *s*w*í*m*m*a*n
@@ -35968,6 +36367,7 @@ FON [no-change]: *s*w*ḯ*n*ą
 OEHeavySyllableNasalApocope: *s*w*ḯ*n
 FNG [no-change]: *s*w*ḯ*n
 PWGmcJGemination [no-change]: *s*w*ḯ*n
+EarlyDorsalWLossU [no-change]: *s*w*ḯ*n
 PWGmcSyllabicJ [no-change]: *s*w*ḯ*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*ḯ*n
 EAFLThVoicing [no-change]: *s*w*ḯ*n
@@ -36107,6 +36507,7 @@ FON [no-change]: *s*w*é*r*d*ą
 OEHeavySyllableNasalApocope: *s*w*é*r*d
 FNG [no-change]: *s*w*é*r*d
 PWGmcJGemination [no-change]: *s*w*é*r*d
+EarlyDorsalWLossU [no-change]: *s*w*é*r*d
 PWGmcSyllabicJ [no-change]: *s*w*é*r*d
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*r*d
 EAFLThVoicing [no-change]: *s*w*é*r*d
@@ -36246,6 +36647,7 @@ FON [no-change]: *t*áu*m
 OEHeavySyllableNasalApocope [no-change]: *t*áu*m
 FNG [no-change]: *t*áu*m
 PWGmcJGemination [no-change]: *t*áu*m
+EarlyDorsalWLossU [no-change]: *t*áu*m
 PWGmcSyllabicJ [no-change]: *t*áu*m
 PNWGmcPreconsonantalXLoss [no-change]: *t*áu*m
 EAFLThVoicing [no-change]: *t*áu*m
@@ -36385,6 +36787,7 @@ FON [no-change]: *θ*é*g*n
 OEHeavySyllableNasalApocope [no-change]: *θ*é*g*n
 FNG [no-change]: *θ*é*g*n
 PWGmcJGemination [no-change]: *θ*é*g*n
+EarlyDorsalWLossU [no-change]: *θ*é*g*n
 PWGmcSyllabicJ [no-change]: *θ*é*g*n
 PNWGmcPreconsonantalXLoss [no-change]: *θ*é*g*n
 EAFLThVoicing [no-change]: *θ*é*g*n
@@ -36524,6 +36927,7 @@ FON [no-change]: *θ*á*n*k
 OEHeavySyllableNasalApocope [no-change]: *θ*á*n*k
 FNG [no-change]: *θ*á*n*k
 PWGmcJGemination [no-change]: *θ*á*n*k
+EarlyDorsalWLossU [no-change]: *θ*á*n*k
 PWGmcSyllabicJ [no-change]: *θ*á*n*k
 PNWGmcPreconsonantalXLoss [no-change]: *θ*á*n*k
 EAFLThVoicing [no-change]: *θ*á*n*k
@@ -36663,6 +37067,7 @@ FON [no-change]: *θ*á*k*ą
 OEHeavySyllableNasalApocope: *θ*á*k
 FNG [no-change]: *θ*á*k
 PWGmcJGemination [no-change]: *θ*á*k
+EarlyDorsalWLossU [no-change]: *θ*á*k
 PWGmcSyllabicJ [no-change]: *θ*á*k
 PNWGmcPreconsonantalXLoss [no-change]: *θ*á*k
 EAFLThVoicing [no-change]: *θ*á*k
@@ -36803,6 +37208,7 @@ FON [no-change]: *θ*ā*r
 OEHeavySyllableNasalApocope [no-change]: *θ*ā*r
 FNG [no-change]: *θ*ā*r
 PWGmcJGemination [no-change]: *θ*ā*r
+EarlyDorsalWLossU [no-change]: *θ*ā*r
 PWGmcSyllabicJ [no-change]: *θ*ā*r
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ā*r
 EAFLThVoicing [no-change]: *θ*ā*r
@@ -36942,6 +37348,7 @@ FON [no-change]: *θ*éu*b
 OEHeavySyllableNasalApocope [no-change]: *θ*éu*b
 FNG [no-change]: *θ*éu*b
 PWGmcJGemination [no-change]: *θ*éu*b
+EarlyDorsalWLossU [no-change]: *θ*éu*b
 PWGmcSyllabicJ [no-change]: *θ*éu*b
 PNWGmcPreconsonantalXLoss [no-change]: *θ*éu*b
 EAFLThVoicing [no-change]: *θ*éu*b
@@ -37081,6 +37488,7 @@ FON [no-change]: *θ*í*n*g*ą
 OEHeavySyllableNasalApocope: *θ*í*n*g
 FNG [no-change]: *θ*í*n*g
 PWGmcJGemination [no-change]: *θ*í*n*g
+EarlyDorsalWLossU [no-change]: *θ*í*n*g
 PWGmcSyllabicJ [no-change]: *θ*í*n*g
 PNWGmcPreconsonantalXLoss [no-change]: *θ*í*n*g
 EAFLThVoicing [no-change]: *θ*í*n*g
@@ -37221,6 +37629,7 @@ FON [no-change]: *θ*á*n*k*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *θ*á*n*k*i*j*a*n
 FNG [no-change]: *θ*á*n*k*i*j*a*n
 PWGmcJGemination [no-change]: *θ*á*n*k*i*j*a*n
+EarlyDorsalWLossU [no-change]: *θ*á*n*k*i*j*a*n
 PWGmcSyllabicJ [no-change]: *θ*á*n*k*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *θ*á*n*k*i*j*a*n
 EAFLThVoicing [no-change]: *θ*á*n*k*i*j*a*n
@@ -37360,6 +37769,7 @@ FON [no-change]: *θ*ú*r*s*t*u
 OEHeavySyllableNasalApocope [no-change]: *θ*ú*r*s*t*u
 FNG [no-change]: *θ*ú*r*s*t*u
 PWGmcJGemination [no-change]: *θ*ú*r*s*t*u
+EarlyDorsalWLossU [no-change]: *θ*ú*r*s*t*u
 PWGmcSyllabicJ [no-change]: *θ*ú*r*s*t*u
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ú*r*s*t*u
 EAFLThVoicing [no-change]: *θ*ú*r*s*t*u
@@ -37500,6 +37910,7 @@ FON [no-change]: *θ*ó*r*n
 OEHeavySyllableNasalApocope [no-change]: *θ*ó*r*n
 FNG [no-change]: *θ*ó*r*n
 PWGmcJGemination [no-change]: *θ*ó*r*n
+EarlyDorsalWLossU [no-change]: *θ*ó*r*n
 PWGmcSyllabicJ [no-change]: *θ*ó*r*n
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ó*r*n
 EAFLThVoicing [no-change]: *θ*ó*r*n
@@ -37640,6 +38051,7 @@ FON [no-change]: *θ*ã*x*t*ē
 OEHeavySyllableNasalApocope [no-change]: *θ*ã*x*t*ē
 FNG [no-change]: *θ*ã*x*t*ē
 PWGmcJGemination [no-change]: *θ*ã*x*t*ē
+EarlyDorsalWLossU [no-change]: *θ*ã*x*t*ē
 PWGmcSyllabicJ [no-change]: *θ*ã*x*t*ē
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ã*x*t*ē
 EAFLThVoicing [no-change]: *θ*ã*x*t*ē
@@ -37779,6 +38191,7 @@ FON [no-change]: *θ*r*é*s*k*a*n*ą
 OEHeavySyllableNasalApocope: *θ*r*é*s*k*a*n
 FNG [no-change]: *θ*r*é*s*k*a*n
 PWGmcJGemination [no-change]: *θ*r*é*s*k*a*n
+EarlyDorsalWLossU [no-change]: *θ*r*é*s*k*a*n
 PWGmcSyllabicJ [no-change]: *θ*r*é*s*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *θ*r*é*s*k*a*n
 EAFLThVoicing [no-change]: *θ*r*é*s*k*a*n
@@ -37918,6 +38331,7 @@ FON [no-change]: *θ*ú*n*r
 OEHeavySyllableNasalApocope [no-change]: *θ*ú*n*r
 FNG [no-change]: *θ*ú*n*r
 PWGmcJGemination [no-change]: *θ*ú*n*r
+EarlyDorsalWLossU [no-change]: *θ*ú*n*r
 PWGmcSyllabicJ [no-change]: *θ*ú*n*r
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ú*n*r
 EAFLThVoicing [no-change]: *θ*ú*n*r
@@ -38057,6 +38471,7 @@ FON [no-change]: *t*í*k*k*ô
 OEHeavySyllableNasalApocope [no-change]: *t*í*k*k*ô
 FNG [no-change]: *t*í*k*k*ô
 PWGmcJGemination [no-change]: *t*í*k*k*ô
+EarlyDorsalWLossU [no-change]: *t*í*k*k*ô
 PWGmcSyllabicJ [no-change]: *t*í*k*k*ô
 PNWGmcPreconsonantalXLoss [no-change]: *t*í*k*k*ô
 EAFLThVoicing [no-change]: *t*í*k*k*ô
@@ -38197,6 +38612,7 @@ FON [no-change]: *t*ḯ*d*i
 OEHeavySyllableNasalApocope [no-change]: *t*ḯ*d*i
 FNG [no-change]: *t*ḯ*d*i
 PWGmcJGemination [no-change]: *t*ḯ*d*i
+EarlyDorsalWLossU [no-change]: *t*ḯ*d*i
 PWGmcSyllabicJ [no-change]: *t*ḯ*d*i
 PNWGmcPreconsonantalXLoss [no-change]: *t*ḯ*d*i
 EAFLThVoicing [no-change]: *t*ḯ*d*i
@@ -38336,6 +38752,7 @@ FON [no-change]: *t*ái*x*ǭ
 OEHeavySyllableNasalApocope [no-change]: *t*ái*x*ǭ
 FNG [no-change]: *t*ái*x*ǭ
 PWGmcJGemination [no-change]: *t*ái*x*ǭ
+EarlyDorsalWLossU [no-change]: *t*ái*x*ǭ
 PWGmcSyllabicJ [no-change]: *t*ái*x*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *t*ái*x*ǭ
 EAFLThVoicing [no-change]: *t*ái*x*ǭ
@@ -38476,6 +38893,7 @@ FON [no-change]: *t*ái*k*n*ą
 OEHeavySyllableNasalApocope: *t*ái*k*n
 FNG [no-change]: *t*ái*k*n
 PWGmcJGemination [no-change]: *t*ái*k*n
+EarlyDorsalWLossU [no-change]: *t*ái*k*n
 PWGmcSyllabicJ [no-change]: *t*ái*k*n
 PNWGmcPreconsonantalXLoss [no-change]: *t*ái*k*n
 EAFLThVoicing [no-change]: *t*ái*k*n
@@ -38615,6 +39033,7 @@ FON [no-change]: *t*á*n*g*u
 OEHeavySyllableNasalApocope [no-change]: *t*á*n*g*u
 FNG [no-change]: *t*á*n*g*u
 PWGmcJGemination [no-change]: *t*á*n*g*u
+EarlyDorsalWLossU [no-change]: *t*á*n*g*u
 PWGmcSyllabicJ [no-change]: *t*á*n*g*u
 PNWGmcPreconsonantalXLoss [no-change]: *t*á*n*g*u
 EAFLThVoicing [no-change]: *t*á*n*g*u
@@ -38754,6 +39173,7 @@ FON [no-change]: *t*ú*n*g*ǭ
 OEHeavySyllableNasalApocope [no-change]: *t*ú*n*g*ǭ
 FNG [no-change]: *t*ú*n*g*ǭ
 PWGmcJGemination [no-change]: *t*ú*n*g*ǭ
+EarlyDorsalWLossU [no-change]: *t*ú*n*g*ǭ
 PWGmcSyllabicJ [no-change]: *t*ú*n*g*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *t*ú*n*g*ǭ
 EAFLThVoicing [no-change]: *t*ú*n*g*ǭ
@@ -38894,6 +39314,7 @@ FON [no-change]: *t*ū*n*ą
 OEHeavySyllableNasalApocope: *t*ū*n
 FNG [no-change]: *t*ū*n
 PWGmcJGemination [no-change]: *t*ū*n
+EarlyDorsalWLossU [no-change]: *t*ū*n
 PWGmcSyllabicJ [no-change]: *t*ū*n
 PNWGmcPreconsonantalXLoss [no-change]: *t*ū*n
 EAFLThVoicing [no-change]: *t*ū*n
@@ -39033,6 +39454,7 @@ FON [no-change]: *t*r*é*d*a*n*ą
 OEHeavySyllableNasalApocope: *t*r*é*d*a*n
 FNG [no-change]: *t*r*é*d*a*n
 PWGmcJGemination [no-change]: *t*r*é*d*a*n
+EarlyDorsalWLossU [no-change]: *t*r*é*d*a*n
 PWGmcSyllabicJ [no-change]: *t*r*é*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *t*r*é*d*a*n
 EAFLThVoicing [no-change]: *t*r*é*d*a*n
@@ -39172,6 +39594,7 @@ FON [no-change]: *t*r*ó*g*ą
 OEHeavySyllableNasalApocope: *t*r*ó*g
 FNG [no-change]: *t*r*ó*g
 PWGmcJGemination [no-change]: *t*r*ó*g
+EarlyDorsalWLossU [no-change]: *t*r*ó*g
 PWGmcSyllabicJ [no-change]: *t*r*ó*g
 PNWGmcPreconsonantalXLoss [no-change]: *t*r*ó*g
 EAFLThVoicing [no-change]: *t*r*ó*g
@@ -39312,6 +39735,7 @@ FON [no-change]: *w*á*d*a*n*ą
 OEHeavySyllableNasalApocope: *w*á*d*a*n
 FNG [no-change]: *w*á*d*a*n
 PWGmcJGemination [no-change]: *w*á*d*a*n
+EarlyDorsalWLossU [no-change]: *w*á*d*a*n
 PWGmcSyllabicJ [no-change]: *w*á*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*d*a*n
 EAFLThVoicing [no-change]: *w*á*d*a*n
@@ -39451,6 +39875,7 @@ FON [no-change]: *w*á*g*n
 OEHeavySyllableNasalApocope [no-change]: *w*á*g*n
 FNG [no-change]: *w*á*g*n
 PWGmcJGemination [no-change]: *w*á*g*n
+EarlyDorsalWLossU [no-change]: *w*á*g*n
 PWGmcSyllabicJ [no-change]: *w*á*g*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*g*n
 EAFLThVoicing [no-change]: *w*á*g*n
@@ -39590,6 +40015,7 @@ FON [no-change]: *w*á*r*p*ą
 OEHeavySyllableNasalApocope: *w*á*r*p
 FNG [no-change]: *w*á*r*p
 PWGmcJGemination [no-change]: *w*á*r*p
+EarlyDorsalWLossU [no-change]: *w*á*r*p
 PWGmcSyllabicJ [no-change]: *w*á*r*p
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*r*p
 EAFLThVoicing [no-change]: *w*á*r*p
@@ -39730,6 +40156,7 @@ FON [no-change]: *w*é*r*p*a*n*ą
 OEHeavySyllableNasalApocope: *w*é*r*p*a*n
 FNG [no-change]: *w*é*r*p*a*n
 PWGmcJGemination [no-change]: *w*é*r*p*a*n
+EarlyDorsalWLossU [no-change]: *w*é*r*p*a*n
 PWGmcSyllabicJ [no-change]: *w*é*r*p*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*r*p*a*n
 EAFLThVoicing [no-change]: *w*é*r*p*a*n
@@ -39869,6 +40296,7 @@ FON [no-change]: *w*á*r*t*ǭ
 OEHeavySyllableNasalApocope [no-change]: *w*á*r*t*ǭ
 FNG [no-change]: *w*á*r*t*ǭ
 PWGmcJGemination [no-change]: *w*á*r*t*ǭ
+EarlyDorsalWLossU [no-change]: *w*á*r*t*ǭ
 PWGmcSyllabicJ [no-change]: *w*á*r*t*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*r*t*ǭ
 EAFLThVoicing [no-change]: *w*á*r*t*ǭ
@@ -40009,6 +40437,7 @@ FON [no-change]: *w*á*s*k*a*n*ą
 OEHeavySyllableNasalApocope: *w*á*s*k*a*n
 FNG [no-change]: *w*á*s*k*a*n
 PWGmcJGemination [no-change]: *w*á*s*k*a*n
+EarlyDorsalWLossU [no-change]: *w*á*s*k*a*n
 PWGmcSyllabicJ [no-change]: *w*á*s*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*s*k*a*n
 EAFLThVoicing [no-change]: *w*á*s*k*a*n
@@ -40148,6 +40577,7 @@ FON [no-change]: *w*á*x*s*ą
 OEHeavySyllableNasalApocope: *w*á*x*s
 FNG [no-change]: *w*á*x*s
 PWGmcJGemination [no-change]: *w*á*x*s
+EarlyDorsalWLossU [no-change]: *w*á*x*s
 PWGmcSyllabicJ [no-change]: *w*á*x*s
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*x*s
 EAFLThVoicing [no-change]: *w*á*x*s
@@ -40288,6 +40718,7 @@ FON [no-change]: *w*á*x*s*a*n*ą
 OEHeavySyllableNasalApocope: *w*á*x*s*a*n
 FNG [no-change]: *w*á*x*s*a*n
 PWGmcJGemination [no-change]: *w*á*x*s*a*n
+EarlyDorsalWLossU [no-change]: *w*á*x*s*a*n
 PWGmcSyllabicJ [no-change]: *w*á*x*s*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*x*s*a*n
 EAFLThVoicing [no-change]: *w*á*x*s*a*n
@@ -40428,6 +40859,7 @@ FON [no-change]: *w*é*g
 OEHeavySyllableNasalApocope [no-change]: *w*é*g
 FNG [no-change]: *w*é*g
 PWGmcJGemination [no-change]: *w*é*g
+EarlyDorsalWLossU [no-change]: *w*é*g
 PWGmcSyllabicJ [no-change]: *w*é*g
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*g
 EAFLThVoicing [no-change]: *w*é*g
@@ -40568,6 +41000,7 @@ FON [no-change]: *w*ā*p*n*ą
 OEHeavySyllableNasalApocope: *w*ā*p*n
 FNG [no-change]: *w*ā*p*n
 PWGmcJGemination [no-change]: *w*ā*p*n
+EarlyDorsalWLossU [no-change]: *w*ā*p*n
 PWGmcSyllabicJ [no-change]: *w*ā*p*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*ā*p*n
 EAFLThVoicing [no-change]: *w*ā*p*n
@@ -40707,6 +41140,7 @@ FON [no-change]: *w*é*s*l*ǭ
 OEHeavySyllableNasalApocope [no-change]: *w*é*s*l*ǭ
 FNG [no-change]: *w*é*s*l*ǭ
 PWGmcJGemination [no-change]: *w*é*s*l*ǭ
+EarlyDorsalWLossU [no-change]: *w*é*s*l*ǭ
 PWGmcSyllabicJ [no-change]: *w*é*s*l*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*s*l*ǭ
 EAFLThVoicing [no-change]: *w*é*s*l*ǭ
@@ -40846,6 +41280,7 @@ FON [no-change]: *w*é*d*r*ą
 OEHeavySyllableNasalApocope: *w*é*d*r
 FNG [no-change]: *w*é*d*r
 PWGmcJGemination [no-change]: *w*é*d*r
+EarlyDorsalWLossU [no-change]: *w*é*d*r
 PWGmcSyllabicJ [no-change]: *w*é*d*r
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*d*r
 EAFLThVoicing [no-change]: *w*é*d*r
@@ -40985,6 +41420,7 @@ FON [no-change]: *w*é*b*a*n*ą
 OEHeavySyllableNasalApocope: *w*é*b*a*n
 FNG [no-change]: *w*é*b*a*n
 PWGmcJGemination [no-change]: *w*é*b*a*n
+EarlyDorsalWLossU [no-change]: *w*é*b*a*n
 PWGmcSyllabicJ [no-change]: *w*é*b*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*b*a*n
 EAFLThVoicing [no-change]: *w*é*b*a*n
@@ -41125,6 +41561,7 @@ FON [no-change]: *w*é*s*t*ą
 OEHeavySyllableNasalApocope: *w*é*s*t
 FNG [no-change]: *w*é*s*t
 PWGmcJGemination [no-change]: *w*é*s*t
+EarlyDorsalWLossU [no-change]: *w*é*s*t
 PWGmcSyllabicJ [no-change]: *w*é*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*s*t
 EAFLThVoicing [no-change]: *w*é*s*t
@@ -41264,6 +41701,7 @@ FON [no-change]: *w*é*θ*r*u
 OEHeavySyllableNasalApocope [no-change]: *w*é*θ*r*u
 FNG [no-change]: *w*é*θ*r*u
 PWGmcJGemination [no-change]: *w*é*θ*r*u
+EarlyDorsalWLossU [no-change]: *w*é*θ*r*u
 PWGmcSyllabicJ [no-change]: *w*é*θ*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*θ*r*u
 EAFLThVoicing [no-change]: *w*é*θ*r*u
@@ -41404,6 +41842,7 @@ FON [no-change]: *x*w*ā*r
 OEHeavySyllableNasalApocope [no-change]: *x*w*ā*r
 FNG [no-change]: *x*w*ā*r
 PWGmcJGemination [no-change]: *x*w*ā*r
+EarlyDorsalWLossU [no-change]: *x*w*ā*r
 PWGmcSyllabicJ [no-change]: *x*w*ā*r
 PNWGmcPreconsonantalXLoss [no-change]: *x*w*ā*r
 EAFLThVoicing [no-change]: *x*w*ā*r
@@ -41543,6 +41982,7 @@ FON [no-change]: *x*w*ḯ*l*u
 OEHeavySyllableNasalApocope [no-change]: *x*w*ḯ*l*u
 FNG [no-change]: *x*w*ḯ*l*u
 PWGmcJGemination [no-change]: *x*w*ḯ*l*u
+EarlyDorsalWLossU [no-change]: *x*w*ḯ*l*u
 PWGmcSyllabicJ [no-change]: *x*w*ḯ*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *x*w*ḯ*l*u
 EAFLThVoicing [no-change]: *x*w*ḯ*l*u
@@ -41683,6 +42123,7 @@ FON [no-change]: *x*w*á*z
 OEHeavySyllableNasalApocope [no-change]: *x*w*á*z
 FNG [no-change]: *x*w*á*z
 PWGmcJGemination [no-change]: *x*w*á*z
+EarlyDorsalWLossU [no-change]: *x*w*á*z
 PWGmcSyllabicJ [no-change]: *x*w*á*z
 PNWGmcPreconsonantalXLoss [no-change]: *x*w*á*z
 EAFLThVoicing [no-change]: *x*w*á*z
@@ -41822,6 +42263,7 @@ FON [no-change]: *x*ō*r*ǭ
 OEHeavySyllableNasalApocope [no-change]: *x*ō*r*ǭ
 FNG [no-change]: *x*ō*r*ǭ
 PWGmcJGemination [no-change]: *x*ō*r*ǭ
+EarlyDorsalWLossU [no-change]: *x*ō*r*ǭ
 PWGmcSyllabicJ [no-change]: *x*ō*r*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *x*ō*r*ǭ
 EAFLThVoicing [no-change]: *x*ō*r*ǭ
@@ -41961,6 +42403,7 @@ FON [no-change]: *w*í*d*u*w*ǭ
 OEHeavySyllableNasalApocope [no-change]: *w*í*d*u*w*ǭ
 FNG [no-change]: *w*í*d*u*w*ǭ
 PWGmcJGemination [no-change]: *w*í*d*u*w*ǭ
+EarlyDorsalWLossU [no-change]: *w*í*d*u*w*ǭ
 PWGmcSyllabicJ [no-change]: *w*í*d*u*w*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *w*í*d*u*w*ǭ
 EAFLThVoicing [no-change]: *w*í*d*u*w*ǭ
@@ -42100,6 +42543,7 @@ FON [no-change]: *w*á*l*d*a*n*ą
 OEHeavySyllableNasalApocope: *w*á*l*d*a*n
 FNG [no-change]: *w*á*l*d*a*n
 PWGmcJGemination [no-change]: *w*á*l*d*a*n
+EarlyDorsalWLossU [no-change]: *w*á*l*d*a*n
 PWGmcSyllabicJ [no-change]: *w*á*l*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*l*d*a*n
 EAFLThVoicing [no-change]: *w*á*l*d*a*n
@@ -42239,6 +42683,7 @@ FON [no-change]: *w*ḯ*b*ą
 OEHeavySyllableNasalApocope: *w*ḯ*b
 FNG [no-change]: *w*ḯ*b
 PWGmcJGemination [no-change]: *w*ḯ*b
+EarlyDorsalWLossU [no-change]: *w*ḯ*b
 PWGmcSyllabicJ [no-change]: *w*ḯ*b
 PNWGmcPreconsonantalXLoss [no-change]: *w*ḯ*b
 EAFLThVoicing [no-change]: *w*ḯ*b
@@ -42378,6 +42823,7 @@ FON [no-change]: *w*é*x*t*i
 OEHeavySyllableNasalApocope [no-change]: *w*é*x*t*i
 FNG [no-change]: *w*é*x*t*i
 PWGmcJGemination [no-change]: *w*é*x*t*i
+EarlyDorsalWLossU [no-change]: *w*é*x*t*i
 PWGmcSyllabicJ [no-change]: *w*é*x*t*i
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*x*t*i
 EAFLThVoicing [no-change]: *w*é*x*t*i
@@ -42517,6 +42963,7 @@ FON [no-change]: *w*é*l*j*a*n*ą
 OEHeavySyllableNasalApocope: *w*é*l*j*a*n
 FNG [no-change]: *w*é*l*j*a*n
 PWGmcJGemination: *w*é*l*l*j*a*n
+EarlyDorsalWLossU [no-change]: *w*é*l*l*j*a*n
 PWGmcSyllabicJ [no-change]: *w*é*l*l*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*l*l*j*a*n
 EAFLThVoicing [no-change]: *w*é*l*l*j*a*n
@@ -42657,6 +43104,7 @@ FON [no-change]: *w*é*l*j*ô
 OEHeavySyllableNasalApocope [no-change]: *w*é*l*j*ô
 FNG [no-change]: *w*é*l*j*ô
 PWGmcJGemination: *w*é*l*l*j*ô
+EarlyDorsalWLossU [no-change]: *w*é*l*l*j*ô
 PWGmcSyllabicJ [no-change]: *w*é*l*l*j*ô
 PNWGmcPreconsonantalXLoss [no-change]: *w*é*l*l*j*ô
 EAFLThVoicing [no-change]: *w*é*l*l*j*ô
@@ -42797,6 +43245,7 @@ FON [no-change]: *w*í*n*d*a*n*ą
 OEHeavySyllableNasalApocope: *w*í*n*d*a*n
 FNG [no-change]: *w*í*n*d*a*n
 PWGmcJGemination [no-change]: *w*í*n*d*a*n
+EarlyDorsalWLossU [no-change]: *w*í*n*d*a*n
 PWGmcSyllabicJ [no-change]: *w*í*n*d*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*í*n*d*a*n
 EAFLThVoicing [no-change]: *w*í*n*d*a*n
@@ -42936,6 +43385,7 @@ FON [no-change]: *w*í*n*t*r*u
 OEHeavySyllableNasalApocope [no-change]: *w*í*n*t*r*u
 FNG [no-change]: *w*í*n*t*r*u
 PWGmcJGemination [no-change]: *w*í*n*t*r*u
+EarlyDorsalWLossU [no-change]: *w*í*n*t*r*u
 PWGmcSyllabicJ [no-change]: *w*í*n*t*r*u
 PNWGmcPreconsonantalXLoss [no-change]: *w*í*n*t*r*u
 EAFLThVoicing [no-change]: *w*í*n*t*r*u
@@ -43076,6 +43526,7 @@ FON [no-change]: *w*á*l*θ*u
 OEHeavySyllableNasalApocope [no-change]: *w*á*l*θ*u
 FNG [no-change]: *w*á*l*θ*u
 PWGmcJGemination [no-change]: *w*á*l*θ*u
+EarlyDorsalWLossU [no-change]: *w*á*l*θ*u
 PWGmcSyllabicJ [no-change]: *w*á*l*θ*u
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*l*θ*u
 EAFLThVoicing: *w*á*l*d*u
@@ -43215,6 +43666,7 @@ FON [no-change]: *w*ú*n*d*r*ą
 OEHeavySyllableNasalApocope: *w*ú*n*d*r
 FNG [no-change]: *w*ú*n*d*r
 PWGmcJGemination [no-change]: *w*ú*n*d*r
+EarlyDorsalWLossU [no-change]: *w*ú*n*d*r
 PWGmcSyllabicJ [no-change]: *w*ú*n*d*r
 PNWGmcPreconsonantalXLoss [no-change]: *w*ú*n*d*r
 EAFLThVoicing [no-change]: *w*ú*n*d*r
@@ -43354,6 +43806,7 @@ FON [no-change]: *w*ó*r*d*ą
 OEHeavySyllableNasalApocope: *w*ó*r*d
 FNG [no-change]: *w*ó*r*d
 PWGmcJGemination [no-change]: *w*ó*r*d
+EarlyDorsalWLossU [no-change]: *w*ó*r*d
 PWGmcSyllabicJ [no-change]: *w*ó*r*d
 PNWGmcPreconsonantalXLoss [no-change]: *w*ó*r*d
 EAFLThVoicing [no-change]: *w*ó*r*d
@@ -43494,6 +43947,7 @@ FON [no-change]: *w*í*r*à*l*d
 OEHeavySyllableNasalApocope [no-change]: *w*í*r*à*l*d
 FNG [no-change]: *w*í*r*à*l*d
 PWGmcJGemination [no-change]: *w*í*r*à*l*d
+EarlyDorsalWLossU [no-change]: *w*í*r*à*l*d
 PWGmcSyllabicJ [no-change]: *w*í*r*à*l*d
 PNWGmcPreconsonantalXLoss [no-change]: *w*í*r*à*l*d
 EAFLThVoicing [no-change]: *w*í*r*à*l*d
@@ -43633,6 +44087,7 @@ FON [no-change]: *w*ú*r*m*i
 OEHeavySyllableNasalApocope [no-change]: *w*ú*r*m*i
 FNG [no-change]: *w*ú*r*m*i
 PWGmcJGemination [no-change]: *w*ú*r*m*i
+EarlyDorsalWLossU [no-change]: *w*ú*r*m*i
 PWGmcSyllabicJ [no-change]: *w*ú*r*m*i
 PNWGmcPreconsonantalXLoss [no-change]: *w*ú*r*m*i
 EAFLThVoicing [no-change]: *w*ú*r*m*i
@@ -43773,6 +44228,7 @@ FON [no-change]: *w*ú*n*d*ō*d*ē
 OEHeavySyllableNasalApocope [no-change]: *w*ú*n*d*ō*d*ē
 FNG [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcJGemination [no-change]: *w*ú*n*d*ō*d*ē
+EarlyDorsalWLossU [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcSyllabicJ [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcPreconsonantalXLoss [no-change]: *w*ú*n*d*ō*d*ē
 EAFLThVoicing [no-change]: *w*ú*n*d*ō*d*ē
@@ -43912,6 +44368,7 @@ FON [no-change]: *w*r*í*n*g*a*n*ą
 OEHeavySyllableNasalApocope: *w*r*í*n*g*a*n
 FNG [no-change]: *w*r*í*n*g*a*n
 PWGmcJGemination [no-change]: *w*r*í*n*g*a*n
+EarlyDorsalWLossU [no-change]: *w*r*í*n*g*a*n
 PWGmcSyllabicJ [no-change]: *w*r*í*n*g*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*r*í*n*g*a*n
 EAFLThVoicing [no-change]: *w*r*í*n*g*a*n
@@ -44052,6 +44509,7 @@ FON [no-change]: *g*á*r*n*ą
 OEHeavySyllableNasalApocope: *g*á*r*n
 FNG [no-change]: *g*á*r*n
 PWGmcJGemination [no-change]: *g*á*r*n
+EarlyDorsalWLossU [no-change]: *g*á*r*n
 PWGmcSyllabicJ [no-change]: *g*á*r*n
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*r*n
 EAFLThVoicing [no-change]: *g*á*r*n
@@ -44191,6 +44649,7 @@ FON [no-change]: *j*ā*r*ą
 OEHeavySyllableNasalApocope: *j*ā*r
 FNG [no-change]: *j*ā*r
 PWGmcJGemination [no-change]: *j*ā*r
+EarlyDorsalWLossU [no-change]: *j*ā*r
 PWGmcSyllabicJ [no-change]: *j*ā*r
 PNWGmcPreconsonantalXLoss [no-change]: *j*ā*r
 EAFLThVoicing [no-change]: *j*ā*r
@@ -44330,6 +44789,7 @@ FON [no-change]: *j*ó*k*ą
 OEHeavySyllableNasalApocope: *j*ó*k
 FNG [no-change]: *j*ó*k
 PWGmcJGemination [no-change]: *j*ó*k
+EarlyDorsalWLossU [no-change]: *j*ó*k
 PWGmcSyllabicJ [no-change]: *j*ó*k
 PNWGmcPreconsonantalXLoss [no-change]: *j*ó*k
 EAFLThVoicing [no-change]: *j*ó*k
@@ -44470,6 +44930,7 @@ FON [no-change]: *íu*w*i
 OEHeavySyllableNasalApocope [no-change]: *íu*w*i
 FNG [no-change]: *íu*w*i
 PWGmcJGemination [no-change]: *íu*w*i
+EarlyDorsalWLossU [no-change]: *íu*w*i
 PWGmcSyllabicJ [no-change]: *íu*w*i
 PNWGmcPreconsonantalXLoss [no-change]: *íu*w*i
 EAFLThVoicing [no-change]: *íu*w*i
@@ -44612,6 +45073,7 @@ FON [no-change]: *b*ó*t*t*m
 OEHeavySyllableNasalApocope [no-change]: *b*ó*t*t*m
 FNG [no-change]: *b*ó*t*t*m
 PWGmcJGemination [no-change]: *b*ó*t*t*m
+EarlyDorsalWLossU [no-change]: *b*ó*t*t*m
 PWGmcSyllabicJ [no-change]: *b*ó*t*t*m
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*t*t*m
 EAFLThVoicing [no-change]: *b*ó*t*t*m
@@ -44751,6 +45213,7 @@ FON [no-change]: *b*r*á*n*d*a*s
 OEHeavySyllableNasalApocope [no-change]: *b*r*á*n*d*a*s
 FNG [no-change]: *b*r*á*n*d*a*s
 PWGmcJGemination [no-change]: *b*r*á*n*d*a*s
+EarlyDorsalWLossU [no-change]: *b*r*á*n*d*a*s
 PWGmcSyllabicJ [no-change]: *b*r*á*n*d*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*á*n*d*a*s
 EAFLThVoicing [no-change]: *b*r*á*n*d*a*s
@@ -44890,6 +45353,7 @@ FON [no-change]: *b*r*éu*s*t*ą
 OEHeavySyllableNasalApocope: *b*r*éu*s*t
 FNG [no-change]: *b*r*éu*s*t
 PWGmcJGemination [no-change]: *b*r*éu*s*t
+EarlyDorsalWLossU [no-change]: *b*r*éu*s*t
 PWGmcSyllabicJ [no-change]: *b*r*éu*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *b*r*éu*s*t
 EAFLThVoicing [no-change]: *b*r*éu*s*t
@@ -45030,6 +45494,7 @@ FON [no-change]: *k*r*á*f*t
 OEHeavySyllableNasalApocope [no-change]: *k*r*á*f*t
 FNG [no-change]: *k*r*á*f*t
 PWGmcJGemination [no-change]: *k*r*á*f*t
+EarlyDorsalWLossU [no-change]: *k*r*á*f*t
 PWGmcSyllabicJ [no-change]: *k*r*á*f*t
 PNWGmcPreconsonantalXLoss [no-change]: *k*r*á*f*t
 EAFLThVoicing [no-change]: *k*r*á*f*t
@@ -45170,6 +45635,7 @@ FON [no-change]: *d*é*l*i
 OEHeavySyllableNasalApocope [no-change]: *d*é*l*i
 FNG [no-change]: *d*é*l*i
 PWGmcJGemination [no-change]: *d*é*l*i
+EarlyDorsalWLossU [no-change]: *d*é*l*i
 PWGmcSyllabicJ [no-change]: *d*é*l*i
 PNWGmcPreconsonantalXLoss [no-change]: *d*é*l*i
 EAFLThVoicing [no-change]: *d*é*l*i
@@ -45310,6 +45776,7 @@ FON [no-change]: *f*á*s*t*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *f*á*s*t*i*j*a*n
 FNG [no-change]: *f*á*s*t*i*j*a*n
 PWGmcJGemination [no-change]: *f*á*s*t*i*j*a*n
+EarlyDorsalWLossU [no-change]: *f*á*s*t*i*j*a*n
 PWGmcSyllabicJ [no-change]: *f*á*s*t*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*á*s*t*i*j*a*n
 EAFLThVoicing [no-change]: *f*á*s*t*i*j*a*n
@@ -45449,6 +45916,7 @@ FON [no-change]: *f*é*x
 OEHeavySyllableNasalApocope [no-change]: *f*é*x
 FNG [no-change]: *f*é*x
 PWGmcJGemination [no-change]: *f*é*x
+EarlyDorsalWLossU [no-change]: *f*é*x
 PWGmcSyllabicJ [no-change]: *f*é*x
 PNWGmcPreconsonantalXLoss [no-change]: *f*é*x
 EAFLThVoicing [no-change]: *f*é*x
@@ -45589,6 +46057,7 @@ FON [no-change]: *f*ú*l*g*i*j*a*n*ą
 OEHeavySyllableNasalApocope: *f*ú*l*g*i*j*a*n
 FNG [no-change]: *f*ú*l*g*i*j*a*n
 PWGmcJGemination [no-change]: *f*ú*l*g*i*j*a*n
+EarlyDorsalWLossU [no-change]: *f*ú*l*g*i*j*a*n
 PWGmcSyllabicJ [no-change]: *f*ú*l*g*i*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*ú*l*g*i*j*a*n
 EAFLThVoicing [no-change]: *f*ú*l*g*i*j*a*n
@@ -45728,6 +46197,7 @@ FON [no-change]: *g*á*l*l*ô
 OEHeavySyllableNasalApocope [no-change]: *g*á*l*l*ô
 FNG [no-change]: *g*á*l*l*ô
 PWGmcJGemination [no-change]: *g*á*l*l*ô
+EarlyDorsalWLossU [no-change]: *g*á*l*l*ô
 PWGmcSyllabicJ [no-change]: *g*á*l*l*ô
 PNWGmcPreconsonantalXLoss [no-change]: *g*á*l*l*ô
 EAFLThVoicing [no-change]: *g*á*l*l*ô
@@ -45868,6 +46338,7 @@ FON [no-change]: *x*é*b*u*n
 OEHeavySyllableNasalApocope [no-change]: *x*é*b*u*n
 FNG [no-change]: *x*é*b*u*n
 PWGmcJGemination [no-change]: *x*é*b*u*n
+EarlyDorsalWLossU [no-change]: *x*é*b*u*n
 PWGmcSyllabicJ [no-change]: *x*é*b*u*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*é*b*u*n
 EAFLThVoicing [no-change]: *x*é*b*u*n
@@ -46008,6 +46479,7 @@ FON [no-change]: *k*n*é*x*t
 OEHeavySyllableNasalApocope [no-change]: *k*n*é*x*t
 FNG [no-change]: *k*n*é*x*t
 PWGmcJGemination [no-change]: *k*n*é*x*t
+EarlyDorsalWLossU [no-change]: *k*n*é*x*t
 PWGmcSyllabicJ [no-change]: *k*n*é*x*t
 PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*x*t
 EAFLThVoicing [no-change]: *k*n*é*x*t
@@ -46148,6 +46620,7 @@ FON [no-change]: *x*l*á*ð*a*n*ą
 OEHeavySyllableNasalApocope: *x*l*á*ð*a*n
 FNG [no-change]: *x*l*á*ð*a*n
 PWGmcJGemination [no-change]: *x*l*á*ð*a*n
+EarlyDorsalWLossU [no-change]: *x*l*á*ð*a*n
 PWGmcSyllabicJ [no-change]: *x*l*á*ð*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*l*á*ð*a*n
 EAFLThVoicing [no-change]: *x*l*á*ð*a*n
@@ -46287,6 +46760,7 @@ FON [no-change]: *l*á*p*p*ô
 OEHeavySyllableNasalApocope [no-change]: *l*á*p*p*ô
 FNG [no-change]: *l*á*p*p*ô
 PWGmcJGemination [no-change]: *l*á*p*p*ô
+EarlyDorsalWLossU [no-change]: *l*á*p*p*ô
 PWGmcSyllabicJ [no-change]: *l*á*p*p*ô
 PNWGmcPreconsonantalXLoss [no-change]: *l*á*p*p*ô
 EAFLThVoicing [no-change]: *l*á*p*p*ô
@@ -46427,6 +46901,7 @@ FON [no-change]: *x*l*á*x*j*a*n*ą
 OEHeavySyllableNasalApocope: *x*l*á*x*j*a*n
 FNG [no-change]: *x*l*á*x*j*a*n
 PWGmcJGemination: *x*l*á*x*x*j*a*n
+EarlyDorsalWLossU [no-change]: *x*l*á*x*x*j*a*n
 PWGmcSyllabicJ [no-change]: *x*l*á*x*x*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*l*á*x*x*j*a*n
 EAFLThVoicing [no-change]: *x*l*á*x*x*j*a*n
@@ -46566,6 +47041,7 @@ FON [no-change]: *l*ái*m*ą
 OEHeavySyllableNasalApocope: *l*ái*m
 FNG [no-change]: *l*ái*m
 PWGmcJGemination [no-change]: *l*ái*m
+EarlyDorsalWLossU [no-change]: *l*ái*m
 PWGmcSyllabicJ [no-change]: *l*ái*m
 PNWGmcPreconsonantalXLoss [no-change]: *l*ái*m
 EAFLThVoicing [no-change]: *l*ái*m
@@ -46706,6 +47182,7 @@ FON [no-change]: *l*ú*n*g*a*n*j*u
 OEHeavySyllableNasalApocope [no-change]: *l*ú*n*g*a*n*j*u
 FNG [no-change]: *l*ú*n*g*a*n*j*u
 PWGmcJGemination: *l*ú*n*g*a*n*n*j*u
+EarlyDorsalWLossU [no-change]: *l*ú*n*g*a*n*n*j*u
 PWGmcSyllabicJ [no-change]: *l*ú*n*g*a*n*n*j*u
 PNWGmcPreconsonantalXLoss [no-change]: *l*ú*n*g*a*n*n*j*u
 EAFLThVoicing [no-change]: *l*ú*n*g*a*n*n*j*u
@@ -46846,6 +47323,7 @@ FON [no-change]: *n*á*b*u*l*ô
 OEHeavySyllableNasalApocope [no-change]: *n*á*b*u*l*ô
 FNG [no-change]: *n*á*b*u*l*ô
 PWGmcJGemination [no-change]: *n*á*b*u*l*ô
+EarlyDorsalWLossU [no-change]: *n*á*b*u*l*ô
 PWGmcSyllabicJ [no-change]: *n*á*b*u*l*ô
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*b*u*l*ô
 EAFLThVoicing [no-change]: *n*á*b*u*l*ô
@@ -46985,6 +47463,7 @@ FON [no-change]: *x*n*é*k*k*ô
 OEHeavySyllableNasalApocope [no-change]: *x*n*é*k*k*ô
 FNG [no-change]: *x*n*é*k*k*ô
 PWGmcJGemination [no-change]: *x*n*é*k*k*ô
+EarlyDorsalWLossU [no-change]: *x*n*é*k*k*ô
 PWGmcSyllabicJ [no-change]: *x*n*é*k*k*ô
 PNWGmcPreconsonantalXLoss [no-change]: *x*n*é*k*k*ô
 EAFLThVoicing [no-change]: *x*n*é*k*k*ô
@@ -47125,6 +47604,7 @@ FON [no-change]: *n*ā*ð*l*u
 OEHeavySyllableNasalApocope [no-change]: *n*ā*ð*l*u
 FNG [no-change]: *n*ā*ð*l*u
 PWGmcJGemination [no-change]: *n*ā*ð*l*u
+EarlyDorsalWLossU [no-change]: *n*ā*ð*l*u
 PWGmcSyllabicJ [no-change]: *n*ā*ð*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *n*ā*ð*l*u
 EAFLThVoicing [no-change]: *n*ā*ð*l*u
@@ -47264,6 +47744,7 @@ FON [no-change]: *n*ó*s*u
 OEHeavySyllableNasalApocope [no-change]: *n*ó*s*u
 FNG [no-change]: *n*ó*s*u
 PWGmcJGemination [no-change]: *n*ó*s*u
+EarlyDorsalWLossU [no-change]: *n*ó*s*u
 PWGmcSyllabicJ [no-change]: *n*ó*s*u
 PNWGmcPreconsonantalXLoss [no-change]: *n*ó*s*u
 EAFLThVoicing [no-change]: *n*ó*s*u
@@ -47404,6 +47885,7 @@ FON [no-change]: *s*á*p*ą
 OEHeavySyllableNasalApocope: *s*á*p
 FNG [no-change]: *s*á*p
 PWGmcJGemination [no-change]: *s*á*p
+EarlyDorsalWLossU [no-change]: *s*á*p
 PWGmcSyllabicJ [no-change]: *s*á*p
 PNWGmcPreconsonantalXLoss [no-change]: *s*á*p
 EAFLThVoicing [no-change]: *s*á*p
@@ -47544,6 +48026,7 @@ FON [no-change]: *s*ái*w*i
 OEHeavySyllableNasalApocope [no-change]: *s*ái*w*i
 FNG [no-change]: *s*ái*w*i
 PWGmcJGemination [no-change]: *s*ái*w*i
+EarlyDorsalWLossU [no-change]: *s*ái*w*i
 PWGmcSyllabicJ [no-change]: *s*ái*w*i
 PNWGmcPreconsonantalXLoss [no-change]: *s*ái*w*i
 EAFLThVoicing [no-change]: *s*ái*w*i
@@ -47683,6 +48166,7 @@ FON [no-change]: *s*í*b*i
 OEHeavySyllableNasalApocope [no-change]: *s*í*b*i
 FNG [no-change]: *s*í*b*i
 PWGmcJGemination [no-change]: *s*í*b*i
+EarlyDorsalWLossU [no-change]: *s*í*b*i
 PWGmcSyllabicJ [no-change]: *s*í*b*i
 PNWGmcPreconsonantalXLoss [no-change]: *s*í*b*i
 EAFLThVoicing [no-change]: *s*í*b*i
@@ -47823,6 +48307,7 @@ FON [no-change]: *s*p*á*r*ō*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*p*á*r*ō*j*a*n
 FNG [no-change]: *s*p*á*r*ō*j*a*n
 PWGmcJGemination [no-change]: *s*p*á*r*ō*j*a*n
+EarlyDorsalWLossU [no-change]: *s*p*á*r*ō*j*a*n
 PWGmcSyllabicJ [no-change]: *s*p*á*r*ō*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*r*ō*j*a*n
 EAFLThVoicing [no-change]: *s*p*á*r*ō*j*a*n
@@ -47963,6 +48448,7 @@ FON [no-change]: *s*t*á*b
 OEHeavySyllableNasalApocope [no-change]: *s*t*á*b
 FNG [no-change]: *s*t*á*b
 PWGmcJGemination [no-change]: *s*t*á*b
+EarlyDorsalWLossU [no-change]: *s*t*á*b
 PWGmcSyllabicJ [no-change]: *s*t*á*b
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*á*b
 EAFLThVoicing [no-change]: *s*t*á*b
@@ -48103,6 +48589,7 @@ FON [no-change]: *s*t*á*m*n*i
 OEHeavySyllableNasalApocope [no-change]: *s*t*á*m*n*i
 FNG [no-change]: *s*t*á*m*n*i
 PWGmcJGemination [no-change]: *s*t*á*m*n*i
+EarlyDorsalWLossU [no-change]: *s*t*á*m*n*i
 PWGmcSyllabicJ [no-change]: *s*t*á*m*n*i
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*á*m*n*i
 EAFLThVoicing [no-change]: *s*t*á*m*n*i
@@ -48242,6 +48729,7 @@ FON [no-change]: *s*w*á*n*a*s
 OEHeavySyllableNasalApocope [no-change]: *s*w*á*n*a*s
 FNG [no-change]: *s*w*á*n*a*s
 PWGmcJGemination [no-change]: *s*w*á*n*a*s
+EarlyDorsalWLossU [no-change]: *s*w*á*n*a*s
 PWGmcSyllabicJ [no-change]: *s*w*á*n*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *s*w*á*n*a*s
 EAFLThVoicing [no-change]: *s*w*á*n*a*s
@@ -48382,6 +48870,7 @@ FON [no-change]: *θ*ū*s*è*n*d
 OEHeavySyllableNasalApocope [no-change]: *θ*ū*s*è*n*d
 FNG [no-change]: *θ*ū*s*è*n*d
 PWGmcJGemination [no-change]: *θ*ū*s*è*n*d
+EarlyDorsalWLossU [no-change]: *θ*ū*s*è*n*d
 PWGmcSyllabicJ [no-change]: *θ*ū*s*è*n*d
 PNWGmcPreconsonantalXLoss [no-change]: *θ*ū*s*è*n*d
 EAFLThVoicing [no-change]: *θ*ū*s*è*n*d
@@ -48522,6 +49011,7 @@ FON [no-change]: *t*í*m*b*r*ą
 OEHeavySyllableNasalApocope: *t*í*m*b*r
 FNG [no-change]: *t*í*m*b*r
 PWGmcJGemination [no-change]: *t*í*m*b*r
+EarlyDorsalWLossU [no-change]: *t*í*m*b*r
 PWGmcSyllabicJ [no-change]: *t*í*m*b*r
 PNWGmcPreconsonantalXLoss [no-change]: *t*í*m*b*r
 EAFLThVoicing [no-change]: *t*í*m*b*r
@@ -48662,6 +49152,7 @@ FON [no-change]: *w*á*k*a*n*ą
 OEHeavySyllableNasalApocope: *w*á*k*a*n
 FNG [no-change]: *w*á*k*a*n
 PWGmcJGemination [no-change]: *w*á*k*a*n
+EarlyDorsalWLossU [no-change]: *w*á*k*a*n
 PWGmcSyllabicJ [no-change]: *w*á*k*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*k*a*n
 EAFLThVoicing [no-change]: *w*á*k*a*n
@@ -48802,6 +49293,7 @@ FON [no-change]: *w*á*t*a*r
 OEHeavySyllableNasalApocope [no-change]: *w*á*t*a*r
 FNG [no-change]: *w*á*t*a*r
 PWGmcJGemination [no-change]: *w*á*t*a*r
+EarlyDorsalWLossU [no-change]: *w*á*t*a*r
 PWGmcSyllabicJ [no-change]: *w*á*t*a*r
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*t*a*r
 EAFLThVoicing [no-change]: *w*á*t*a*r
@@ -48942,6 +49434,7 @@ FON [no-change]: *x*w*á*l
 OEHeavySyllableNasalApocope [no-change]: *x*w*á*l
 FNG [no-change]: *x*w*á*l
 PWGmcJGemination [no-change]: *x*w*á*l
+EarlyDorsalWLossU [no-change]: *x*w*á*l
 PWGmcSyllabicJ [no-change]: *x*w*á*l
 PNWGmcPreconsonantalXLoss [no-change]: *x*w*á*l
 EAFLThVoicing [no-change]: *x*w*á*l
@@ -49081,6 +49574,7 @@ FON [no-change]: *x*w*ḯ*n*a*n*ą
 OEHeavySyllableNasalApocope: *x*w*ḯ*n*a*n
 FNG [no-change]: *x*w*ḯ*n*a*n
 PWGmcJGemination [no-change]: *x*w*ḯ*n*a*n
+EarlyDorsalWLossU [no-change]: *x*w*ḯ*n*a*n
 PWGmcSyllabicJ [no-change]: *x*w*ḯ*n*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *x*w*ḯ*n*a*n
 EAFLThVoicing [no-change]: *x*w*ḯ*n*a*n
@@ -49221,6 +49715,7 @@ FON [no-change]: *w*ḯ*θ*a*g*ą
 OEHeavySyllableNasalApocope: *w*ḯ*θ*a*g
 FNG [no-change]: *w*ḯ*θ*a*g
 PWGmcJGemination [no-change]: *w*ḯ*θ*a*g
+EarlyDorsalWLossU [no-change]: *w*ḯ*θ*a*g
 PWGmcSyllabicJ [no-change]: *w*ḯ*θ*a*g
 PNWGmcPreconsonantalXLoss [no-change]: *w*ḯ*θ*a*g
 EAFLThVoicing [no-change]: *w*ḯ*θ*a*g
@@ -49361,6 +49856,7 @@ FON [no-change]: *j*ú*g*u*n*θ
 OEHeavySyllableNasalApocope [no-change]: *j*ú*g*u*n*θ
 FNG [no-change]: *j*ú*g*u*n*θ
 PWGmcJGemination [no-change]: *j*ú*g*u*n*θ
+EarlyDorsalWLossU [no-change]: *j*ú*g*u*n*θ
 PWGmcSyllabicJ [no-change]: *j*ú*g*u*n*θ
 PNWGmcPreconsonantalXLoss [no-change]: *j*ú*g*u*n*θ
 EAFLThVoicing [no-change]: *j*ú*g*u*n*θ
@@ -49503,6 +49999,7 @@ FON [no-change]: *b*á*n*n*a*s
 OEHeavySyllableNasalApocope [no-change]: *b*á*n*n*a*s
 FNG [no-change]: *b*á*n*n*a*s
 PWGmcJGemination [no-change]: *b*á*n*n*a*s
+EarlyDorsalWLossU [no-change]: *b*á*n*n*a*s
 PWGmcSyllabicJ [no-change]: *b*á*n*n*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*n*n*a*s
 EAFLThVoicing [no-change]: *b*á*n*n*a*s
@@ -49643,6 +50140,7 @@ FON [no-change]: *b*á*z*j*a*s
 OEHeavySyllableNasalApocope [no-change]: *b*á*z*j*a*s
 FNG [no-change]: *b*á*z*j*a*s
 PWGmcJGemination [no-change]: *b*á*z*j*a*s
+EarlyDorsalWLossU [no-change]: *b*á*z*j*a*s
 PWGmcSyllabicJ [no-change]: *b*á*z*j*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *b*á*z*j*a*s
 EAFLThVoicing [no-change]: *b*á*z*j*a*s
@@ -49783,6 +50281,7 @@ FON [no-change]: *b*ó*r*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *b*ó*r*ō*θ
 FNG [no-change]: *b*ó*r*ō*θ
 PWGmcJGemination [no-change]: *b*ó*r*ō*θ
+EarlyDorsalWLossU [no-change]: *b*ó*r*ō*θ
 PWGmcSyllabicJ [no-change]: *b*ó*r*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ō*θ
 EAFLThVoicing [no-change]: *b*ó*r*ō*θ
@@ -49923,6 +50422,7 @@ FON [no-change]: *b*ó*r*ô
 OEHeavySyllableNasalApocope [no-change]: *b*ó*r*ô
 FNG [no-change]: *b*ó*r*ô
 PWGmcJGemination [no-change]: *b*ó*r*ô
+EarlyDorsalWLossU [no-change]: *b*ó*r*ô
 PWGmcSyllabicJ [no-change]: *b*ó*r*ô
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ô
 EAFLThVoicing [no-change]: *b*ó*r*ô
@@ -50063,6 +50563,7 @@ FON [no-change]: *b*áu*g
 OEHeavySyllableNasalApocope [no-change]: *b*áu*g
 FNG [no-change]: *b*áu*g
 PWGmcJGemination [no-change]: *b*áu*g
+EarlyDorsalWLossU [no-change]: *b*áu*g
 PWGmcSyllabicJ [no-change]: *b*áu*g
 PNWGmcPreconsonantalXLoss [no-change]: *b*áu*g
 EAFLThVoicing [no-change]: *b*áu*g
@@ -50203,6 +50704,7 @@ FON [no-change]: *k*ū*i
 OEHeavySyllableNasalApocope [no-change]: *k*ū*i
 FNG [no-change]: *k*ū*i
 PWGmcJGemination [no-change]: *k*ū*i
+EarlyDorsalWLossU [no-change]: *k*ū*i
 PWGmcSyllabicJ [no-change]: *k*ū*i
 PNWGmcPreconsonantalXLoss [no-change]: *k*ū*i
 EAFLThVoicing [no-change]: *k*ū*i
@@ -50343,6 +50845,7 @@ FON [no-change]: *f*ú*n*ð*a*n*ē
 OEHeavySyllableNasalApocope [no-change]: *f*ú*n*ð*a*n*ē
 FNG [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcJGemination [no-change]: *f*ú*n*ð*a*n*ē
+EarlyDorsalWLossU [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcSyllabicJ [no-change]: *f*ú*n*ð*a*n*ē
 PNWGmcPreconsonantalXLoss [no-change]: *f*ú*n*ð*a*n*ē
 EAFLThVoicing [no-change]: *f*ú*n*ð*a*n*ē
@@ -50483,6 +50986,7 @@ FON [no-change]: *f*ú*r*x*t*ī*n
 OEHeavySyllableNasalApocope [no-change]: *f*ú*r*x*t*ī*n
 FNG [no-change]: *f*ú*r*x*t*ī*n
 PWGmcJGemination [no-change]: *f*ú*r*x*t*ī*n
+EarlyDorsalWLossU [no-change]: *f*ú*r*x*t*ī*n
 PWGmcSyllabicJ [no-change]: *f*ú*r*x*t*ī*n
 PNWGmcPreconsonantalXLoss [no-change]: *f*ú*r*x*t*ī*n
 EAFLThVoicing [no-change]: *f*ú*r*x*t*ī*n
@@ -50623,6 +51127,7 @@ FON [no-change]: *x*á*b*ē*θ
 OEHeavySyllableNasalApocope [no-change]: *x*á*b*ē*θ
 FNG [no-change]: *x*á*b*ē*θ
 PWGmcJGemination [no-change]: *x*á*b*ē*θ
+EarlyDorsalWLossU [no-change]: *x*á*b*ē*θ
 PWGmcSyllabicJ [no-change]: *x*á*b*ē*θ
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*b*ē*θ
 EAFLThVoicing [no-change]: *x*á*b*ē*θ
@@ -50763,6 +51268,7 @@ FON [no-change]: *k*n*é*w*ē
 OEHeavySyllableNasalApocope [no-change]: *k*n*é*w*ē
 FNG [no-change]: *k*n*é*w*ē
 PWGmcJGemination [no-change]: *k*n*é*w*ē
+EarlyDorsalWLossU [no-change]: *k*n*é*w*ē
 PWGmcSyllabicJ [no-change]: *k*n*é*w*ē
 PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*w*ē
 EAFLThVoicing [no-change]: *k*n*é*w*ē
@@ -50903,6 +51409,7 @@ FON [no-change]: *l*í*z*n*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *l*í*z*n*ō*θ
 FNG [no-change]: *l*í*z*n*ō*θ
 PWGmcJGemination [no-change]: *l*í*z*n*ō*θ
+EarlyDorsalWLossU [no-change]: *l*í*z*n*ō*θ
 PWGmcSyllabicJ [no-change]: *l*í*z*n*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ō*θ
 EAFLThVoicing [no-change]: *l*í*z*n*ō*θ
@@ -51043,6 +51550,7 @@ FON [no-change]: *l*í*z*n*ô
 OEHeavySyllableNasalApocope [no-change]: *l*í*z*n*ô
 FNG [no-change]: *l*í*z*n*ô
 PWGmcJGemination [no-change]: *l*í*z*n*ô
+EarlyDorsalWLossU [no-change]: *l*í*z*n*ô
 PWGmcSyllabicJ [no-change]: *l*í*z*n*ô
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ô
 EAFLThVoicing [no-change]: *l*í*z*n*ô
@@ -51183,6 +51691,7 @@ FON [no-change]: *l*í*k*k*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *l*í*k*k*ō*θ
 FNG [no-change]: *l*í*k*k*ō*θ
 PWGmcJGemination [no-change]: *l*í*k*k*ō*θ
+EarlyDorsalWLossU [no-change]: *l*í*k*k*ō*θ
 PWGmcSyllabicJ [no-change]: *l*í*k*k*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ō*θ
 EAFLThVoicing [no-change]: *l*í*k*k*ō*θ
@@ -51323,6 +51832,7 @@ FON [no-change]: *l*í*k*k*ô
 OEHeavySyllableNasalApocope [no-change]: *l*í*k*k*ô
 FNG [no-change]: *l*í*k*k*ô
 PWGmcJGemination [no-change]: *l*í*k*k*ô
+EarlyDorsalWLossU [no-change]: *l*í*k*k*ô
 PWGmcSyllabicJ [no-change]: *l*í*k*k*ô
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ô
 EAFLThVoicing [no-change]: *l*í*k*k*ô
@@ -51463,6 +51973,7 @@ FON [no-change]: *l*í*b*ē*θ
 OEHeavySyllableNasalApocope [no-change]: *l*í*b*ē*θ
 FNG [no-change]: *l*í*b*ē*θ
 PWGmcJGemination [no-change]: *l*í*b*ē*θ
+EarlyDorsalWLossU [no-change]: *l*í*b*ē*θ
 PWGmcSyllabicJ [no-change]: *l*í*b*ē*θ
 PNWGmcPreconsonantalXLoss [no-change]: *l*í*b*ē*θ
 EAFLThVoicing [no-change]: *l*í*b*ē*θ
@@ -51603,6 +52114,7 @@ FON [no-change]: *m*á*k*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *m*á*k*ō*θ
 FNG [no-change]: *m*á*k*ō*θ
 PWGmcJGemination [no-change]: *m*á*k*ō*θ
+EarlyDorsalWLossU [no-change]: *m*á*k*ō*θ
 PWGmcSyllabicJ [no-change]: *m*á*k*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ō*θ
 EAFLThVoicing [no-change]: *m*á*k*ō*θ
@@ -51743,6 +52255,7 @@ FON [no-change]: *m*á*k*ô
 OEHeavySyllableNasalApocope [no-change]: *m*á*k*ô
 FNG [no-change]: *m*á*k*ô
 PWGmcJGemination [no-change]: *m*á*k*ô
+EarlyDorsalWLossU [no-change]: *m*á*k*ô
 PWGmcSyllabicJ [no-change]: *m*á*k*ô
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ô
 EAFLThVoicing [no-change]: *m*á*k*ô
@@ -51883,6 +52396,7 @@ FON [no-change]: *m*á*n*n*a*s
 OEHeavySyllableNasalApocope [no-change]: *m*á*n*n*a*s
 FNG [no-change]: *m*á*n*n*a*s
 PWGmcJGemination [no-change]: *m*á*n*n*a*s
+EarlyDorsalWLossU [no-change]: *m*á*n*n*a*s
 PWGmcSyllabicJ [no-change]: *m*á*n*n*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *m*á*n*n*a*s
 EAFLThVoicing [no-change]: *m*á*n*n*a*s
@@ -52023,6 +52537,7 @@ FON [no-change]: *m*í*z*d*ē
 OEHeavySyllableNasalApocope [no-change]: *m*í*z*d*ē
 FNG [no-change]: *m*í*z*d*ē
 PWGmcJGemination [no-change]: *m*í*z*d*ē
+EarlyDorsalWLossU [no-change]: *m*í*z*d*ē
 PWGmcSyllabicJ [no-change]: *m*í*z*d*ē
 PNWGmcPreconsonantalXLoss [no-change]: *m*í*z*d*ē
 EAFLThVoicing [no-change]: *m*í*z*d*ē
@@ -52163,6 +52678,7 @@ FON [no-change]: *n*á*x*t*i
 OEHeavySyllableNasalApocope [no-change]: *n*á*x*t*i
 FNG [no-change]: *n*á*x*t*i
 PWGmcJGemination [no-change]: *n*á*x*t*i
+EarlyDorsalWLossU [no-change]: *n*á*x*t*i
 PWGmcSyllabicJ [no-change]: *n*á*x*t*i
 PNWGmcPreconsonantalXLoss [no-change]: *n*á*x*t*i
 EAFLThVoicing [no-change]: *n*á*x*t*i
@@ -52303,6 +52819,7 @@ FON [no-change]: *r*á*s*t*ǭ
 OEHeavySyllableNasalApocope [no-change]: *r*á*s*t*ǭ
 FNG [no-change]: *r*á*s*t*ǭ
 PWGmcJGemination [no-change]: *r*á*s*t*ǭ
+EarlyDorsalWLossU [no-change]: *r*á*s*t*ǭ
 PWGmcSyllabicJ [no-change]: *r*á*s*t*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *r*á*s*t*ǭ
 EAFLThVoicing [no-change]: *r*á*s*t*ǭ
@@ -52443,6 +52960,7 @@ FON [no-change]: *s*k*ú*l*d*r*u*m
 OEHeavySyllableNasalApocope [no-change]: *s*k*ú*l*d*r*u*m
 FNG [no-change]: *s*k*ú*l*d*r*u*m
 PWGmcJGemination [no-change]: *s*k*ú*l*d*r*u*m
+EarlyDorsalWLossU [no-change]: *s*k*ú*l*d*r*u*m
 PWGmcSyllabicJ [no-change]: *s*k*ú*l*d*r*u*m
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*l*d*r*u*m
 EAFLThVoicing [no-change]: *s*k*ú*l*d*r*u*m
@@ -52583,6 +53101,7 @@ FON [no-change]: *s*k*áu*b
 OEHeavySyllableNasalApocope [no-change]: *s*k*áu*b
 FNG [no-change]: *s*k*áu*b
 PWGmcJGemination [no-change]: *s*k*áu*b
+EarlyDorsalWLossU [no-change]: *s*k*áu*b
 PWGmcSyllabicJ [no-change]: *s*k*áu*b
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*áu*b
 EAFLThVoicing [no-change]: *s*k*áu*b
@@ -52723,6 +53242,7 @@ FON [no-change]: *s*k*á*w*ō*θ
 OEHeavySyllableNasalApocope [no-change]: *s*k*á*w*ō*θ
 FNG [no-change]: *s*k*á*w*ō*θ
 PWGmcJGemination [no-change]: *s*k*á*w*ō*θ
+EarlyDorsalWLossU [no-change]: *s*k*á*w*ō*θ
 PWGmcSyllabicJ [no-change]: *s*k*á*w*ō*θ
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ō*θ
 EAFLThVoicing [no-change]: *s*k*á*w*ō*θ
@@ -52863,6 +53383,7 @@ FON [no-change]: *s*k*á*w*ô
 OEHeavySyllableNasalApocope [no-change]: *s*k*á*w*ô
 FNG [no-change]: *s*k*á*w*ô
 PWGmcJGemination [no-change]: *s*k*á*w*ô
+EarlyDorsalWLossU [no-change]: *s*k*á*w*ô
 PWGmcSyllabicJ [no-change]: *s*k*á*w*ô
 PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ô
 EAFLThVoicing [no-change]: *s*k*á*w*ô
@@ -53003,6 +53524,7 @@ FON [no-change]: *s*p*á*n*n*ē
 OEHeavySyllableNasalApocope [no-change]: *s*p*á*n*n*ē
 FNG [no-change]: *s*p*á*n*n*ē
 PWGmcJGemination [no-change]: *s*p*á*n*n*ē
+EarlyDorsalWLossU [no-change]: *s*p*á*n*n*ē
 PWGmcSyllabicJ [no-change]: *s*p*á*n*n*ē
 PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*n*n*ē
 EAFLThVoicing [no-change]: *s*p*á*n*n*ē
@@ -53143,6 +53665,7 @@ FON [no-change]: *s*t*r*á*w*ą
 OEHeavySyllableNasalApocope: *s*t*r*á*w
 FNG [no-change]: *s*t*r*á*w
 PWGmcJGemination [no-change]: *s*t*r*á*w
+EarlyDorsalWLossU [no-change]: *s*t*r*á*w
 PWGmcSyllabicJ [no-change]: *s*t*r*á*w
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*w
 EAFLThVoicing [no-change]: *s*t*r*á*w
@@ -53283,6 +53806,7 @@ FON [no-change]: *θ*í*s*t*i*l*a*s
 OEHeavySyllableNasalApocope [no-change]: *θ*í*s*t*i*l*a*s
 FNG [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcJGemination [no-change]: *θ*í*s*t*i*l*a*s
+EarlyDorsalWLossU [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcSyllabicJ [no-change]: *θ*í*s*t*i*l*a*s
 PNWGmcPreconsonantalXLoss [no-change]: *θ*í*s*t*i*l*a*s
 EAFLThVoicing [no-change]: *θ*í*s*t*i*l*a*s
@@ -53425,6 +53949,7 @@ FON [no-change]: *k*w*é*ð*u
 OEHeavySyllableNasalApocope [no-change]: *k*w*é*ð*u
 FNG [no-change]: *k*w*é*ð*u
 PWGmcJGemination [no-change]: *k*w*é*ð*u
+EarlyDorsalWLossU [no-change]: *k*w*é*ð*u
 PWGmcSyllabicJ [no-change]: *k*w*é*ð*u
 PNWGmcPreconsonantalXLoss [no-change]: *k*w*é*ð*u
 EAFLThVoicing [no-change]: *k*w*é*ð*u
@@ -53565,6 +54090,7 @@ FON [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 OEHeavySyllableNasalApocope [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 FNG [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcJGemination [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
+EarlyDorsalWLossU [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcSyllabicJ [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PNWGmcPreconsonantalXLoss [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 EAFLThVoicing [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
@@ -53705,6 +54231,7 @@ FON [no-change]: *x*á*m*a*r
 OEHeavySyllableNasalApocope [no-change]: *x*á*m*a*r
 FNG [no-change]: *x*á*m*a*r
 PWGmcJGemination [no-change]: *x*á*m*a*r
+EarlyDorsalWLossU [no-change]: *x*á*m*a*r
 PWGmcSyllabicJ [no-change]: *x*á*m*a*r
 PNWGmcPreconsonantalXLoss [no-change]: *x*á*m*a*r
 EAFLThVoicing [no-change]: *x*á*m*a*r
@@ -53845,6 +54372,7 @@ FON [no-change]: *t*é*x*u*n
 OEHeavySyllableNasalApocope [no-change]: *t*é*x*u*n
 FNG [no-change]: *t*é*x*u*n
 PWGmcJGemination [no-change]: *t*é*x*u*n
+EarlyDorsalWLossU [no-change]: *t*é*x*u*n
 PWGmcSyllabicJ [no-change]: *t*é*x*u*n
 PNWGmcPreconsonantalXLoss [no-change]: *t*é*x*u*n
 EAFLThVoicing [no-change]: *t*é*x*u*n
@@ -53985,6 +54513,7 @@ FON [no-change]: *θ*r*é*j*e
 OEHeavySyllableNasalApocope [no-change]: *θ*r*é*j*e
 FNG [no-change]: *θ*r*é*j*e
 PWGmcJGemination [no-change]: *θ*r*é*j*e
+EarlyDorsalWLossU [no-change]: *θ*r*é*j*e
 PWGmcSyllabicJ [no-change]: *θ*r*é*j*e
 PNWGmcPreconsonantalXLoss [no-change]: *θ*r*é*j*e
 EAFLThVoicing [no-change]: *θ*r*é*j*e
@@ -54125,6 +54654,7 @@ FON [no-change]: *w*á*b*s
 OEHeavySyllableNasalApocope [no-change]: *w*á*b*s
 FNG [no-change]: *w*á*b*s
 PWGmcJGemination [no-change]: *w*á*b*s
+EarlyDorsalWLossU [no-change]: *w*á*b*s
 PWGmcSyllabicJ [no-change]: *w*á*b*s
 PNWGmcPreconsonantalXLoss [no-change]: *w*á*b*s
 EAFLThVoicing [no-change]: *w*á*b*s
@@ -54267,6 +54797,7 @@ FON [no-change]: *k*n*ó*b*b*ô
 OEHeavySyllableNasalApocope [no-change]: *k*n*ó*b*b*ô
 FNG [no-change]: *k*n*ó*b*b*ô
 PWGmcJGemination [no-change]: *k*n*ó*b*b*ô
+EarlyDorsalWLossU [no-change]: *k*n*ó*b*b*ô
 PWGmcSyllabicJ [no-change]: *k*n*ó*b*b*ô
 PNWGmcPreconsonantalXLoss [no-change]: *k*n*ó*b*b*ô
 EAFLThVoicing [no-change]: *k*n*ó*b*b*ô
@@ -54407,6 +54938,7 @@ FON [no-change]: *r*áu*k
 OEHeavySyllableNasalApocope [no-change]: *r*áu*k
 FNG [no-change]: *r*áu*k
 PWGmcJGemination [no-change]: *r*áu*k
+EarlyDorsalWLossU [no-change]: *r*áu*k
 PWGmcSyllabicJ [no-change]: *r*áu*k
 PNWGmcPreconsonantalXLoss [no-change]: *r*áu*k
 EAFLThVoicing [no-change]: *r*áu*k
@@ -54547,6 +55079,7 @@ FON [no-change]: *s*t*r*á*w*j*a*n*ą
 OEHeavySyllableNasalApocope: *s*t*r*á*w*j*a*n
 FNG [no-change]: *s*t*r*á*w*j*a*n
 PWGmcJGemination: *s*t*r*á*w*w*j*a*n
+EarlyDorsalWLossU [no-change]: *s*t*r*á*w*w*j*a*n
 PWGmcSyllabicJ [no-change]: *s*t*r*á*w*w*j*a*n
 PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*w*w*j*a*n
 EAFLThVoicing [no-change]: *s*t*r*á*w*w*j*a*n
@@ -54689,6 +55222,7 @@ FON [no-change]: *f*ū*r*i
 OEHeavySyllableNasalApocope [no-change]: *f*ū*r*i
 FNG [no-change]: *f*ū*r*i
 PWGmcJGemination [no-change]: *f*ū*r*i
+EarlyDorsalWLossU [no-change]: *f*ū*r*i
 PWGmcSyllabicJ [no-change]: *f*ū*r*i
 PNWGmcPreconsonantalXLoss [no-change]: *f*ū*r*i
 EAFLThVoicing [no-change]: *f*ū*r*i
@@ -54829,6 +55363,7 @@ FON [no-change]: *t*á*p*p*ô
 OEHeavySyllableNasalApocope [no-change]: *t*á*p*p*ô
 FNG [no-change]: *t*á*p*p*ô
 PWGmcJGemination [no-change]: *t*á*p*p*ô
+EarlyDorsalWLossU [no-change]: *t*á*p*p*ô
 PWGmcSyllabicJ [no-change]: *t*á*p*p*ô
 PNWGmcPreconsonantalXLoss [no-change]: *t*á*p*p*ô
 EAFLThVoicing [no-change]: *t*á*p*p*ô
@@ -54971,6 +55506,7 @@ FON [no-change]: *b*ó*k*k
 OEHeavySyllableNasalApocope [no-change]: *b*ó*k*k
 FNG [no-change]: *b*ó*k*k
 PWGmcJGemination [no-change]: *b*ó*k*k
+EarlyDorsalWLossU [no-change]: *b*ó*k*k
 PWGmcSyllabicJ [no-change]: *b*ó*k*k
 PNWGmcPreconsonantalXLoss [no-change]: *b*ó*k*k
 EAFLThVoicing [no-change]: *b*ó*k*k
@@ -55111,6 +55647,7 @@ FON [no-change]: *f*ó*g*l
 OEHeavySyllableNasalApocope [no-change]: *f*ó*g*l
 FNG [no-change]: *f*ó*g*l
 PWGmcJGemination [no-change]: *f*ó*g*l
+EarlyDorsalWLossU [no-change]: *f*ó*g*l
 PWGmcSyllabicJ [no-change]: *f*ó*g*l
 PNWGmcPreconsonantalXLoss [no-change]: *f*ó*g*l
 EAFLThVoicing [no-change]: *f*ó*g*l
@@ -55251,6 +55788,7 @@ FON [no-change]: *r*ó*s*t
 OEHeavySyllableNasalApocope [no-change]: *r*ó*s*t
 FNG [no-change]: *r*ó*s*t
 PWGmcJGemination [no-change]: *r*ó*s*t
+EarlyDorsalWLossU [no-change]: *r*ó*s*t
 PWGmcSyllabicJ [no-change]: *r*ó*s*t
 PNWGmcPreconsonantalXLoss [no-change]: *r*ó*s*t
 EAFLThVoicing [no-change]: *r*ó*s*t
@@ -55391,6 +55929,7 @@ FON [no-change]: *w*ó*l*f
 OEHeavySyllableNasalApocope [no-change]: *w*ó*l*f
 FNG [no-change]: *w*ó*l*f
 PWGmcJGemination [no-change]: *w*ó*l*f
+EarlyDorsalWLossU [no-change]: *w*ó*l*f
 PWGmcSyllabicJ [no-change]: *w*ó*l*f
 PNWGmcPreconsonantalXLoss [no-change]: *w*ó*l*f
 EAFLThVoicing [no-change]: *w*ó*l*f
@@ -55531,6 +56070,7 @@ FON [no-change]: *w*ó*l*l*u
 OEHeavySyllableNasalApocope [no-change]: *w*ó*l*l*u
 FNG [no-change]: *w*ó*l*l*u
 PWGmcJGemination [no-change]: *w*ó*l*l*u
+EarlyDorsalWLossU [no-change]: *w*ó*l*l*u
 PWGmcSyllabicJ [no-change]: *w*ó*l*l*u
 PNWGmcPreconsonantalXLoss [no-change]: *w*ó*l*l*u
 EAFLThVoicing [no-change]: *w*ó*l*l*u

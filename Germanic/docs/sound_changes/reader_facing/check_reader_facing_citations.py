@@ -102,6 +102,7 @@ DEFAULT_SKIP = {
 
 CITATION_BLOCK_RE = re.compile(r"\[@([^\]]+)\]", re.S)
 PAGE_RE = re.compile(r"\bpp?\.\s*(?:e?\d|[ivxlcdm]+\b)", re.I)
+COLUMN_RE = re.compile(r"\bcols?\.\s*\d+", re.I)
 KEY_RE = re.compile(r"@([A-Za-z0-9_.:-]+)")
 
 
@@ -145,7 +146,7 @@ def scan_file(path: Path, whitelist: set[tuple[str, str, int]]) -> list[Citation
             if not key_match:
                 continue
             key = key_match.group(1)
-            if PAGE_RE.search(citation):
+            if PAGE_RE.search(citation) or COLUMN_RE.search(citation):
                 continue
             if (key, path.name, line_number) in whitelist:
                 continue
@@ -155,7 +156,7 @@ def scan_file(path: Path, whitelist: set[tuple[str, str, int]]) -> list[Citation
                     line_number=line_number,
                     key=key,
                     citation_text=citation.replace("\n", " "),
-                    reason="missing page number and not whitelisted",
+                    reason=                    "missing page or column number and not whitelisted",
                 )
             )
     return issues

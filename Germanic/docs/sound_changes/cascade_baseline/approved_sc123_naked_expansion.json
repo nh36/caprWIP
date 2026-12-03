@@ -1,0 +1,27 @@
+{
+  "adjudication": "SC123",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc123-adjudication.md",
+  "transition_id": "early_labial_loss",
+  "previous_summary": {
+    "outputs_sha256": "96c7ffdcb94c3675ce988a39f4df7f00b56e9abf84aa65016469a6c3c1fb0560",
+    "lexical_outputs_sha256": "3cf59c55e0a7139bf50356dd241819370cc8ad09d9ad0e3998fd045b58e766da",
+    "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "additions": [
+    {
+      "row_id": "2346",
+      "concept": "naked",
+      "proto": "*nákwudaz",
+      "proto_norm": "nákwudaz",
+      "fst_input": "nákwudaz",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "nacod",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "nacod"
+    }
+  ]
+}

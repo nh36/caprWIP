@@ -1,13 +1,13 @@
 {
   "inputs": {
     "Germanic/data/entry_context_metadata.tsv": "6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914",
-    "Germanic/data/entry_stage_metadata.tsv": "9282e0553fc610b8a769706e25a47866fbde4fd15f01987a74fa663223849b6c",
-    "Germanic/data/germanic-aligned-final.tsv": "34adec9341af6321e1582d0330a47785c2a9b34fa93201434b1744d4b35d2eb3",
+    "Germanic/data/entry_stage_metadata.tsv": "3268582f42873c930ccacc97f302773d7952d2e12497cd522efb4a8a2e98ced3",
+    "Germanic/data/germanic-aligned-final.tsv": "e5ef435dab99cfb82d2c8aea7ce26b71e5a9d9fe327f7994d51ee0ae60987162",
     "Germanic/docs/assembly/build_class_manifests.py": "9f1606d6ab0bbdc9187f90888112ee7150373abf7225f944d2cad806112c4e7d",
     "Germanic/docs/assembly/build_full_lexical_volume.py": "5ae8765caa2b0e934e442ae81766b72629862a8feb976d1febd8024928664063",
     "Germanic/docs/assembly/lexical_editorial_order.tsv": "7cdafe042fb24f8be02533b762841917351e0e10037a7f79f23096cdc2240a5d",
     "Germanic/docs/assembly/section_introductions_draft.md": "5206dcea5ecbc91a6fc4433fecbb914eb8c684dd7baf67a3c8fd183032c5539e",
-    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "30dfcd2524fd63f8bc717dd83ecd49edb1fd5905f36a625f7d0646104e1ccd1f",
+    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "78734354be4b2f7b8cca552bdd9705df41a9795470f487db9e10252f6eed0b94",
     "Germanic/docs/lexeme_reports/model_entries/1933-adder-n\u01e3dre.model.md": "52549a9050ba8eb79643b769ec290b5ba323de44c757b9641ae0ed35ed04fb98",
     "Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md": "bc4f7dd538d229bd655340269ba18dc7fa34653949f6873ea8fb8725e43e52e0",
     "Germanic/docs/lexeme_reports/model_entries/1936-ban-bannes.model.md": "e14c2eb8eaa31c708bca41b5d2e1d6d147e3b3bffd66a323f3daa9c4f74d6164",
@@ -199,8 +199,9 @@
     "Germanic/docs/lexeme_reports/model_entries/2343-see-s\u0113on.model.md": "4ebd6b3d7df97ca1e061384fd3fa944cb361b7d34b26fee8ba0fd1500c7bc3b7",
     "Germanic/docs/lexeme_reports/model_entries/2344-filter-s\u0113oh.model.md": "1c97eddaa1b382209a7f1c40343b25bb185a09dac4c461990345471c6a27c38e",
     "Germanic/docs/lexeme_reports/model_entries/2345-prepare-\u0121ierede.model.md": "c129bd8c0c2121accd8a837ad39c1a7c865311715de842f6f259b276a8f2dedf",
-    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "375c9ac5aaf5afd5101434e6484fae07dd563416ecec79b0e32e06fc36cf6bea",
-    "Germanic/fsts/old_english_sandbox.txt": "50e2d8afbaf395b0443d5c92a336d2464a4a575317d85551a98d932ed263559a",
+    "Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md": "b1b2ecedf8ce79bd9720f26157b3126ffee96405530d338860b2d2dfe3b81554",
+    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "c53ee12c95cf0fd80816346ae2fef2bf72df13fa48faa943e5250abc78fbf290",
+    "Germanic/fsts/old_english_sandbox.txt": "d9abe0e7f65a8edfd3ca32c6f1b138d7ddf6a95fe8dcc129a09be85e781b0668",
     "Germanic/tools/artifact_graph.py": "054eeb0b680338e66076d9b9288c48449ac6880d54414a99a6bc8e2e738b9c79",
     "Germanic/tools/compact_trace_report.py": "c9891c25dc3beddc33403eae7191487ffb511af56f22f11602cc5bb560ef8dbc",
     "Germanic/tools/entry_stages.py": "63317b032ce41030f85af64a4c5d9823604f1bde0c9b833f2dca11933e15abdd",
@@ -210,17 +211,17 @@
     "backend/oe_input_context.py": "d5ffa81382d7117d59a3ca031a038d98ef64e94d24e03a8152815f46c88d9b67"
   },
   "outputs": {
-    "Germanic/docs/assembly/lexical_volume_alpha_01.md": "82a428c94ca582709bdd4319902311db5ad1cdaf66e61a91697f814a5e4ca1f4",
-    "Germanic/docs/assembly/manifest_all_by_class.tsv": "f544846ef9f66ad5e4040a924fb5ce26ea733374df50442b082a0241bd1d8209",
-    "Germanic/docs/assembly/manifest_attested_variant.tsv": "3da80cff10877ad9e2db37f73e86319f23bf95174289b4bf6ecb8090d63a82b3",
-    "Germanic/docs/assembly/manifest_early_analogy.tsv": "2ca02203cc47aba75309a74f7f73c8064d8092841cfca54b9884b688f4bdd538",
-    "Germanic/docs/assembly/manifest_known_unmodelled.tsv": "3fe254c849797a635b1f5e4ec81f059fecfd582a61aefecf0656a3145dcda9aa",
-    "Germanic/docs/assembly/manifest_late_analogy.tsv": "c1c8756b33a284af6cbd21b05f4fbfb7808ee8bba2e8bc5e2d5a9e3f5f96cabc",
-    "Germanic/docs/assembly/manifest_reconstructed_oe.tsv": "d87b6c2a8d3b91f2c764ad54b3de849cabf0b0607c227da709353ac4b56d97c9",
-    "Germanic/docs/assembly/manifest_regular.tsv": "007976d32de67128627ba0ba22b9097bc37a8edc46bf0ef7f282fcc61224466d",
-    "Germanic/docs/assembly/manifest_summary.md": "99acc09d6278ed901e4eb0528050915d285c9bca484bc884958dada5b6432c2a",
-    "Germanic/docs/assembly/manifest_unexplained.tsv": "37ec3ac3751719dd2af9c34320882c4b0417b91e35dae2dd3b9c9ce5c68dc357",
-    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.compact.md": "e1a19a9431b941a8c1598e131959752d83e97a1cbbf7eaa12d42a971fcd45d58",
-    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.txt": "b9d001a67b445060649df1b2fab2d5e17ef5915d06a208c941b169038daadbd4"
+    "Germanic/docs/assembly/lexical_volume_alpha_01.md": "6dcbe87c2e64c079443de0aa974eeeb8ca9570de0fbd3e4acec33117dc6d5f21",
+    "Germanic/docs/assembly/manifest_all_by_class.tsv": "c8ea4d733396a15280fdd188020aaa777179d08a6a6ad6135ba898ff0da74e96",
+    "Germanic/docs/assembly/manifest_attested_variant.tsv": "13e7b0cfe1434de1133f433cf34e23c090e9a35239f3c194436e126e40537681",
+    "Germanic/docs/assembly/manifest_early_analogy.tsv": "b413dc64f9184e68cf6029f2551eaa260bc0cae5fb38002c443e46ca6e86f528",
+    "Germanic/docs/assembly/manifest_known_unmodelled.tsv": "d4763157572dc4b4d3774b0425ff7c1f290fb48a77d9d263488be445664d605e",
+    "Germanic/docs/assembly/manifest_late_analogy.tsv": "4983b7d10b0c680828a283df63d0b0019adbff7a9f4433a128f849217503f166",
+    "Germanic/docs/assembly/manifest_reconstructed_oe.tsv": "c063ff8d1bd95d72629d22eaebff3dd1d5e183407dffc9df246242ff86203722",
+    "Germanic/docs/assembly/manifest_regular.tsv": "85b164fc247cbfde1f45b35968ba65fdaef4f098d2fba6ae5f6390c989e9afa7",
+    "Germanic/docs/assembly/manifest_summary.md": "2e808125246e6406d60b5a7c2704e0443eac489bffe1a40a5e9e50f7a38d52cd",
+    "Germanic/docs/assembly/manifest_unexplained.tsv": "8e5c53e75596bc06426bcdde9b3b98553fb8c9a73a6ee4f0610e7510962807e4",
+    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.compact.md": "1b55e4c1a6bfa85442014087d85853d5769804e0a3060aa707ff4d29c2216390",
+    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.txt": "71a6b76ef6831cbc54c40cfc017d66b8f06a5c2f8159502f541b5f1e660a67e9"
   }
 }

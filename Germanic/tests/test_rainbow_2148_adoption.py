@@ -19,7 +19,7 @@ from historical_sc035 import historical_runtime
 from test_lexical_editorial_publication import (
     assert_nightmare_index_delta, assert_final_nasal_index_delta,
     assert_flask_nompl_index_delta, assert_sc083_sc053_index_delta,
-    assert_sc086_index_delta, assert_weak_preterite_index_delta,
+    assert_sc086_index_delta, assert_weak_preterite_index_delta, without_naked_index_delta,
 )
 
 # The adoption commit: replaying its frozen capture must pin both the adopted
@@ -124,9 +124,9 @@ def test_rainbow_is_published_once_in_both_presentations_without_reclassificatio
     assembly = ROOT / "Germanic/docs/assembly"
     with (assembly / "manifest_all_by_class.tsv").open() as handle:
         rows = list(csv.DictReader(handle, delimiter="\t"))
-    assert len(rows) == 191
+    assert len(rows) == 192
     regular = [row for row in rows if row["derivation_class"] == "regular"]
-    assert len(regular) == 112
+    assert len(regular) == 113
     rainbow = [row for row in regular if row["row_id"] == "2148"]
     assert len(rainbow) == 1
     assert (rainbow[0]["proto"], rainbow[0]["protoform"],
@@ -271,6 +271,7 @@ def test_rainbow_is_published_once_in_both_presentations_without_reclassificatio
     preterites = [row for row in added if row["note"].startswith("SC001 weak preterite:")]
     assert_weak_preterite_index_delta(preterites)
     added = [row for row in added if row not in preterites]
+    added = without_naked_index_delta(added)
     assert len(added) == 8
     assert {(r["language"], r["form"], r["form_role"], r["source_scope"])
             for r in added} == {

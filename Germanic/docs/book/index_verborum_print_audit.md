@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2641
-- Internal production unique forms: 1300
-- Printed main occurrences: 2550
-- Printed main unique forms: 1290
+- Internal production occurrences: 2644
+- Internal production unique forms: 1302
+- Printed main occurrences: 2553
+- Printed main unique forms: 1292
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,8 +15,8 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1301 | 561 |
-| Proto-Germanic | 1061 | 593 |
+| Old English | 1302 | 562 |
+| Proto-Germanic | 1063 | 594 |
 | Proto-Northwest Germanic | 2 | 1 |
 | Proto-West Germanic | 20 | 10 |
 | Northern West Germanic | 8 | 4 |
@@ -36,9 +36,9 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 432 |
-| source_protoform | 417 |
-| selected_input | 568 |
+| target_form | 433 |
+| source_protoform | 418 |
+| selected_input | 569 |
 | comparison_form | 905 |
 | evidence_form | 228 |
 
@@ -56,16 +56,16 @@
 - `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 56
-- `model_stage`: 137
-- `notation_or_segment`: 1145
+- `model_stage`: 139
+- `notation_or_segment`: 1158
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 607
-- Reader-facing include_in_example_index=no: 1145
+- Reader-facing include_in_example_index=yes: 609
+- Reader-facing include_in_example_index=no: 1158
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1308
+- Unique printed entries: 1310
 - Print anomaly rows: 51
 - Hard print anomalies: 0
 
@@ -164,12 +164,12 @@
 - `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 56
-- `model_stage`: 137
+- `model_stage`: 139
 - `yielded_output`: 51
 
 ### Included rows by inferred language
 
-- `unknown`: 189
+- `unknown`: 191
 - `german`: 1
 - `goth`: 18
 - `lat`: 1
@@ -187,10 +187,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 448
+- `no`: 450
 - `yes`: 159
 
-- Included whole-form rows with asterisks: 432
+- Included whole-form rows with asterisks: 434
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30

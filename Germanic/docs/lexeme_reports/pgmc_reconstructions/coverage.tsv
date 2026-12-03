@@ -1451,3 +1451,7 @@ row_id	source_key	status	evidence_ids	search_basis	assessment
 2345	Orel2003	evidence_found	prepare-orel-infinitive-2345	Bounded review under *ʒarwjanan, p.127.	Comparative citation and cognates, not complete preterite.
 2345	Ringe2017	evidence_found	prepare-ringe-infinitive-2345	Bounded review of the printed PGmc infinitive, pp.250, 283.	Independent citation distinct from the selected past.
 2345	RingeTaylor2014	evidence_found	prepare-rt-preterite-2345	Weak-preterite formation and labial loss, pp.258–260, 299.	The source explicitly reconstructs the third singular for PGmc at p.299.
+2346	EWANackut	evidence_found	naked-ewa-u-2346	Online article s.v. nackut, VI col.794.	The English, Old Dutch and Swedish forms support the rounded dental suffix.
+2346	Kroonen2013	evidence_found	naked-kroonen-2346	Bounded review of *nakwe/ada-, p.382.	Alternative grades and uncertain suffix origin; not an English u-suffix citation.
+2346	Orel2003	evidence_found	naked-orel-2346	Bounded review of *nakwađaz *nakweđaz, p.280.	Comparative alternatives retain a glide; not a separate English u-formation.
+2346	RingeTaylor2014	evidence_found	naked-rt-a-2346	Bounded review of p.49, dorsal plus w.	The Gothic-type a-formation is a historical comparison, not the selected English input.

@@ -69,3 +69,4 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC112 | Stressed monosyllabic lengthening before inherited r | active | RETAIN | `Germanic/docs/sound_changes/audits/sc112-monosyllabic-final-r-lengthening.md` |
 | SC114 | Ordinary nonhigh medial syncope | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc065-adjudication.md` |
 | SC118 | West Saxon io and eo merger | active | RETAIN | `Germanic/docs/sound_changes/audits/sc118-adjudication.md` |
+| SC123 | Early labial loss in kwu | active | SPLIT | `Germanic/docs/sound_changes/audits/sc123-adjudication.md` |

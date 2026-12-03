@@ -11,7 +11,7 @@ from capr_runtime import layout
 
 CONTROLS = ("sáiwalōi", "sáiwalôi", "bádjamiz", "fánją", "fánjai", "fánjas",
             "fánjō", "wígjaz", "wígją", "wígjai", "wígjas", "wígjô", "bázjas",
-            "gakáwiθi", "gakáwid", "θínxaną", "lḯxwaną")
+            "gakáwiθi", "gakáwid", "θínxaną", "lḯxwaną", "nákwadaz")
 
 
 def main():

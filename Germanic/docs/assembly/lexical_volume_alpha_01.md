@@ -39,7 +39,7 @@ Four objects must be distinguished in every derivation: the citation reconstruct
 
 The lexical catalogue is ordered by seven derivation classes and, within each class, alphabetically by headword. Counts in this alpha are:
 
-- Regular derivations: 112
+- Regular derivations: 113
 - Attested variants: 6
 - Early analogy: 35
 - Late analogy: 28
@@ -5796,6 +5796,100 @@ From [mōdēr]{.recon} ‘mother’, the regular suffixal development yields _m�
 #### Form comparison
 
 The note therefore concerns inherited vocalism rather than a different lexeme: _mōder_ 'mother' is the regularized nominative represented here, but dictionaries usually print _mōdor_ / _modor_ 'mother', and the oblique evidence survives in _mēder_ 'mother' [@ClarkHall1960; @RingeTaylor2014].
+
+### naked — OE _nacod_
+
+Derivation: _\*nákwudaz_ > _nacod_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*nákwudaz_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Final Z Deletion} & \emph{*nákwuda} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*nákwud} \\
+\mbox{Early Dorsal W Loss U} & \emph{*nákud} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Brightening} & \emph{*nækud} \\
+\mbox{OE A Restoration} & \emph{*nakud} \\
+\mbox{OE Med Unstressed U Lowering} & \emph{*nakod} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _nacod_
+
+#### The strong masculine predicate
+
+In the *Old English Martyrology* for 14 January, Felix refuses to
+renounce Christ and is sent to prison. The narrator calls him *nacod*
+‘naked’. The masculine subject *he* and the absence of a determiner
+identify the uninflected strong nominative singular predicate.
+Bosworth–Toller explicitly corrects the interpretation as a
+participle of *nacian* ‘make naked’: the sending is expressed by
+the separate participle *onsended*. The written transmission does not
+date the origin of the adjective [@Herzfeld1900, p. 18, l. 20;
+@Toller1921, s.vv. nacian, nacod].
+
+#### Two formations and the inherited singleton
+
+The English form belongs with the \emph{*-uđa-} formation
+distinguished by the *Etymologisches Wörterbuch des Althochdeutschen*,
+s.v. *nackut*, on the evidence of English, Dutch and Swedish.
+Gothic *naqaþs* ‘naked’ supports a separate \emph{*-ađa-}
+formation [@EWANackut, col. 794]. The chosen citation and input \emph{*nákwudaz} are
+the strong masculine nominative of the first, not an altered
+Gothic form. The full word combines the comparative stem and
+the regular adjectival ending. The spelling of the reconstruction
+uses the conventional \emph{*d} notation for the medial voiced dental.
+Kroonen's stem with alternative \emph{*e/a} and Orel's two unrounded
+citations include English among their comparisons but do not distinguish
+its suffix from that of the other daughters in the same way.
+The early Swedish and Dutch evidence for the rounded formation is
+why it is preferred here, not the fact that it produces the target
+[@Kroonen2013, p. 382; @Orel2003, p. 280].
+
+After loss of the final ending, [SC123 early labial loss in
+\emph{*kwu}](#rule-EarlyDorsalWLossU) removes the glide after the
+stop, leaving \emph{*nákud}. The back vowel of the weak syllable
+conditions the root's back-vowel outcome; it subsequently lowers
+to *o*. The stop remains single, as it does in Middle Franconian
+*nachet* and Middle Low German *naket*. The High German doublets
+make it unsafe to equate every daughter spelling with one common
+stem. Paul's proposal connects the singleton to early loss
+and leaves a separate source of potentially exposed clusters
+before the unrounded suffix. The other formation is a retention
+comparison, not a second candidate to derive the attested English
+predicate [@Paul1880, pp. 162--163; @RingeTaylor2014, p. 49].
 
 ### nest — OE _nest_
 

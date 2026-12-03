@@ -1,18 +1,18 @@
 {
   "alignment_statuses": {
-    "bounded_limit": 406
+    "bounded_limit": 407
   },
   "inputs": {
     "Germanic/data/entry_context_metadata.tsv": "6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914",
-    "Germanic/data/entry_stage_metadata.tsv": "9282e0553fc610b8a769706e25a47866fbde4fd15f01987a74fa663223849b6c",
-    "Germanic/data/germanic-aligned-final.tsv": "34adec9341af6321e1582d0330a47785c2a9b34fa93201434b1744d4b35d2eb3",
+    "Germanic/data/entry_stage_metadata.tsv": "3268582f42873c930ccacc97f302773d7952d2e12497cd522efb4a8a2e98ced3",
+    "Germanic/data/germanic-aligned-final.tsv": "e5ef435dab99cfb82d2c8aea7ce26b71e5a9d9fe327f7994d51ee0ae60987162",
     "Germanic/docs/lexeme_reports/model_entries/2040-gift-\u0121ift.model.md": "53960957958afadcea0f3b4b788d7e25d6ccd45723cfc5f21d2ae4f64ae101de",
     "Germanic/docs/lexeme_reports/model_entries/2332-hue-h\u012bew.source_ledger.md": "662b2a26e5ed09d34fb4c986768bb47730be0a72c981883b3ec3509643921a1d",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/analyses.tsv": "15d3fe78ed2b8c90759b6ab9c1afc61801740e1787931a92170eca4d73f19476",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/analyses.tsv": "e6159c09846607a93045f05677369b263dc69fd113cc8be04c77868e96488a5d",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/commentary.md": "4063546ab31ce95d11823fff85f2e267a13b5f57900b03df7750630f7bcd0ebd",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/comparisons.tsv": "a40fb020b75758d46987e0ad733d141b96e25dd59c6f50748e4e7a08824d68cc",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/coverage.tsv": "f8e1fb1cf94f88b37fd895a3514985bfe7d3c4839ab8aecd3c2005bc4b8d251d",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/forms.tsv": "103d943094c6652cf1acc85f58b09b0c3d611daa6a80f40ddc822840b154734d",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/comparisons.tsv": "38c43988034d288d70e3f06922801088752ed42b977c5ba3a7be681100b3b500",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/coverage.tsv": "80972e3d0043d8d03f0dca7ce8eae0d5acdaf534f36d5eb0843681713915a6ea",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/forms.tsv": "9dc1d16115b6ec76143caec82f3ec13b8a6bc0447c2ad4f5761657e26186c107",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/rationales.tsv": "4681edd9924e336e654099a77ff5be047b692f1e5c12558675ba7744fd7acec9",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/alignment-1941-1949-amendments.tsv": "1f0a5f4a0a499654de6ffc6f262ee72bc17366320ea225e0dc4e67ee660ec4be",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/alignment-1941-1949-occurrences.tsv": "64a7f810df445749df9866114a25d33b991a4581d90b89eb3fe7f35518f6a978",
@@ -146,7 +146,7 @@
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/rt-token_boundary_review.tsv": "d79cfe81a3c2215b5f6f7dc6013651b9d4ed527daef7ed9c69d455ac54687198",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_scopes.tsv": "8cd2968bd1de37b2fce47610c4b0fe1f8ab1817e91091fcd181bce33781dddf6",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/review_targets.tsv": "26b91e48165d53b1c5a3fd483ee901f0b14e12045f11bfdbb3334024835e06e5",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/sources.tsv": "79c7fcca28ae2722e438971b1d7a7af5343d8601e71724c679daf663bffa1b5d",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/sources.tsv": "ac827db91b8d30af969cc40e15c5f2ce435a9f26fcc121b32580800feeaf633b",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/attestation-census.md": "3a2a3d57fd7afef05a67b1b9b526428fe1382dc226e5c4bab4c6d078b38efd3f",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/morphology.md": "8d7bd3ae99d566100b8aca75265948df6a4642f60b16f995c37cd7eb4460c016",
     "Germanic/docs/sound_changes/audits/earthly-regular-cell/source-ledger.md": "69982cf4712e1486af55a9c71005c271334e97e66c480397358eaf36f0def6b5",
@@ -193,6 +193,7 @@
     "docs/references/crist_2002_z_loss_west_germanic.txt": "7af023623d54513d2f509b1745bbc1b15c8f81229859e13151aac09368798f4c",
     "docs/references/erdmann_1972_suffixal_j_germanic.txt": "0b0f927750f467fdeb38fc5e62676c920b0a5f56bf2bbdcd17b55366d9255bc2",
     "docs/references/ewa_band1_lloyd_springer.txt": "031f02ffd267b6bfaea3c265ca776817cab73b3f670a2a9798f659386f2e227a",
+    "docs/references/ewa_nackut_reference.md": "6679ed2cc9824aaa442f7bcc6a6bb3ea6048979b0302cc5f24896741a9ed9732",
     "docs/references/fulk_2010_high_vowel_deletion.pdf": "86d5e3a6452d54002d3095c45ce092a93379e846cb581307eab098276db9ba42",
     "docs/references/fulk_comparative_grammar_early_germanic.pdf": "d54ef92bda6db690f69f7dc4631bfdec10e4b4681c7adb73f4ccc0232b73ddcf",
     "docs/references/fulk_comparative_grammar_early_germanic.vision.txt": "c80269e5b48e14d7c1f800a64082047b037e567df3e6016a5ce38ac4b799afc0",
@@ -999,9 +1000,9 @@
     "docs/references/versloot_2025_reconstructing_historical_phonology_of_oe.txt": "b2840038a3eea8205004c4f4d92b67494c5c2956b45bd2b1820a04ef875b3e52",
     "docs/references/vine_2019_greek_stomylos.txt": "2cc1ca95846b3bf5ac8ed42156f8eeb53e2306a1bca2987fac99fbbdab611004",
     "docs/references/waxenberger_2019_absolute_chronology_pre_oe_runic.txt": "94cbe811cf7b74d6f178dacc6795850d334e761112760fc857a756fff2474ab7",
-    "docs/refs.bib": "f81f3d135bea79c13ba3e11e8e6bb5700933f4e312a75d5e2d4aac6f118dfdac"
+    "docs/refs.bib": "e37e0e6fa350f1e34cb74237e8bc66d21deb2acf99206fb6aad19afb7f32ea71"
   },
-  "population": 406,
+  "population": 407,
   "reading_scope_statuses": {
     "reviewed": 27
   },
@@ -1010,8 +1011,8 @@
     "divergence_explanation": 41,
     "position_support": 1194
   },
-  "required_reading_targets": 1415,
-  "source_row_checks": 1452,
+  "required_reading_targets": 1417,
+  "source_row_checks": 1456,
   "status": "incomplete",
   "three_source_reading_pending": false,
   "unreviewed_analytical_rows": 0

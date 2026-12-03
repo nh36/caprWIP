@@ -4,8 +4,8 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 406 OE rows; 399 runnable.
-Required source/row targets: 1415; retained actual consultations: 37; unchecked targets: 0; declared verification gaps: 0.
+Population: 407 OE rows; 400 runnable.
+Required source/row targets: 1417; retained actual consultations: 39; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -11624,5 +11624,21 @@ Runnable: 1; derivation class: regular.
 | prepare-ringe-infinitive-2345 | Ringe2017 pp.250,283 | *garwijaną | pgmc / word / Comparative citation infinitive | *gárwijaną CAPR adds the primary accent. Independent Proto-Germanic citation, not the selected cell. | text_checked |
 | prepare-kroonen-stem-2345 | Kroonen2013 pp.170 | *garwjan- | pgmc / stem / Comparative factitive stem | *garwjan- Keep stem notation. The adjective supplies the factitive base; Kroonen's hypothesis about the adjective's prehistory does not date the separate participial prefix. | text_checked |
 | prepare-orel-infinitive-2345 | Orel2003 pp.127 | *ʒarwjanan | pgmc_dictionary_context / word / Comparative infinitive citation | *ʒarwjanan Keep Orel's dorsal and ending notation. The comparative infinitive is derived from the adjective and is not the selected finite past. | text_checked |
+
+Coverage: 4 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2346"></a>
+
+## 2346: naked / nacod
+
+Current citation: *nákwudaz (pgmc); selected input: *nákwudaz (pgmc; variety: none; equality_convention).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| naked-ewa-u-2346 | EWANackut pp.794 | *naku̯-uđa- | pgmc / stem / English rounded dental suffix | *nakwuda- CAPR uses w for the glide and d for the voiced dental. The full selected nominative adds regular adjectival inflection; it is not a direct quotation. | text_checked |
+| naked-rt-a-2346 | RingeTaylor2014 pp.49 | *nakwadaz | pgmc / word / Comparative a-suffix nominative | *nákwadaz CAPR adds the primary accent. Gothic supports the a-formation independently of the English result. | text_checked |
+| naked-kroonen-2346 | Kroonen2013 pp.382 | *nakwe/ada- | pgmc / stem / Comparative adjective with alternative suffix grades | *nakwe/ada- Retain the source notation. Groups English with the other daughter forms and qualifies the origin of the dental suffix. | text_checked |
+| naked-orel-2346 | Orel2003 pp.280 | *nakwađaz *nakweđaz | pgmc_dictionary_context / word / Two comparative adjective citations | *nakwađaz *nakweđaz Retain both source alternatives. Names the English adjective among the reflexes but does not assign it a separate u-formation. | text_checked |
 
 Coverage: 4 checks; 0 unchecked; 0 verification gaps.

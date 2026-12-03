@@ -30,8 +30,9 @@ adds the later loss of the labial in ‘strainer’, without scoring the
 word or generalizing the earlier formation of its geminate.
 A West Saxon rule for stressed medial *e.i* contraction remains deferred.
 The ordinary programme still resumes
-at SC050; early labial loss before *u* and early nucleus formation remain
-deferred.
+at SC050. The [bounded pre-*u* adjudication](sound_changes/audits/sc123-adjudication.md)
+addresses medial *kw* only; broader labial loss and early nucleus formation
+remain separate.
 
 The [consolidation audit](models/sc047/consolidation-audit.md) documents
 the accepted pre-retirement state. The [current diagnostic panel](models/sc047/diagnostic-panel.tsv)

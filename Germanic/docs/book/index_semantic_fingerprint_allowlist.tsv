@@ -510,3 +510,6 @@ add	pgmc	*wúndôną	source_protoform	lexical_proto	wound — OE wundude	SC001 w
 add	pwgmc	*wúndōdē	selected_input	trace_proto_input	wound — OE wundude	SC001 weak preterite: published West Germanic input.	
 add	pwgmc	*wúndōdē	source_protoform	lexical_protoform	wound — OE wundude	SC001 weak preterite: published West Germanic input.	
 add	pwgmc	*gárwiþi	comparison_form	override	Germanic/docs/lexeme_reports/model_entries/2345-prepare-ġierede.model.md	SC001 weak preterite: published West Germanic present comparison.	
+add	oe	nacod	target_form	lexical_heading	naked — OE nacod	SC123 early labial loss: attested masculine nominative.	
+add	pgmc	*nákwudaz	selected_input	trace_proto_input	naked — OE nacod	SC123 early labial loss: inherited u-suffix nominative.	
+add	pgmc	*nákwudaz	source_protoform	lexical_protoform	naked — OE nacod	SC123 early labial loss: inherited u-suffix nominative.	

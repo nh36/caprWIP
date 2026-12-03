@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (320) ===
+=== DERIVATION_CLASS: regular (321) ===
 
 
 
@@ -4105,6 +4105,31 @@ English Proto Input: *náglaz
 
 Old English Orthography: *næġl
 Outcome: næġl
+
+
+
+# naked
+PROTO: *nákwudaz
+EXPECTED: nacod
+OUTPUTS: nacod
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *nákwudaz
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *nákwuda<br>PWGmc Final Bare A Loss: *nákwud<br>Early Dorsal W Loss U: *nákud<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>EAF Brightening: *nækud<br>OE A Restoration: *nakud<br>OE Med Unstressed U Lowering: *nakod |
+
+
+
+### Orthography & surface
+
+Outcome: nacod
+
+NOTE: Strong masculine singular predicate in St Felix, Old English Martyrology, Herzfeld p.18 l.20.
 
 
 

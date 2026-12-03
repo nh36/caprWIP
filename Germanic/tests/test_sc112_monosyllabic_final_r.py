@@ -112,7 +112,7 @@ class Sc112Tests(unittest.TestCase):
                 continue
             source, output = line.split("\t", 1)
             outputs.setdefault(source, []).append(output)
-        self.assertEqual(len(outputs), 399)
+        self.assertEqual(len(outputs), 400)
         self.assertTrue(
             all(len(set(values)) == 1 and values[0] != "+?" for values in outputs.values())
         )
@@ -212,7 +212,7 @@ class Sc112Tests(unittest.TestCase):
         self.assertEqual(len(rows(LEGACY)), 380)
 
     def test_exact_counts_and_known_mismatch_membership(self):
-        self.assertEqual(sum(r["match"] == "1" for r in self.current.values()), 391)
+        self.assertEqual(sum(r["match"] == "1" for r in self.current.values()), 392)
         self.assertEqual(sum(r["match"] == "0" for r in self.current.values()), 8)
         self.assertEqual(
             {r["row_id"] for r in self.current.values() if r["match"] == "0"},
