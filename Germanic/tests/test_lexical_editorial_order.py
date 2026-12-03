@@ -160,7 +160,7 @@ class GeneratedManifestTests(unittest.TestCase):
 
     def test_sc112_witnesses_sit_at_their_alphabetical_positions(self):
         regular = [r["lexical_item"] for r in self.rows if r["class_bucket"] == "regular"]
-        self.assertEqual(len(regular), 113)
+        self.assertEqual(len(regular), 114)
         self.assertTrue({"little", "livestock", "dart", "flask"} <= set(regular))
         self.assertTrue({"bore", "handle", "lick", "make"} <= set(regular))
         self.assertEqual(regular, sorted(regular))
