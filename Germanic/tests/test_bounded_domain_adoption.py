@@ -116,10 +116,12 @@ def test_actual_surviving_gamma_projection_and_unchanged_selected_finals():
     assert expected["féxu"] == ["feoh"]
     assert expected["fláskōn"] == ["flasce"]
     assert expected["márōn"] == ["mare"]
+    assert expected["skúldramiz"] == ["sċuldrum"]
     expected.update({
         "spénnilō": ["spinnelu"], "fūliθō": ["fȳleþu"], "féxu": ["feou"],
         "fláskōn": ["flæsċe"], "márōn": ["mære"], "xáwją": ["hei"],
         "nátją": ["nete"], "xíwją": ["hī"], "déuzą": ["dēo"], "xágjaz": ["heġe"],
+        "skúldramiz": ["sċyldreme"],
     })
     actual = lookup("old_english.bin", list(dict.fromkeys([*expected, *controls])))
     assert {word: actual[word] for word in expected} == expected

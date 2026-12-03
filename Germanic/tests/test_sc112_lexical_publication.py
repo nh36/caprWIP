@@ -127,6 +127,8 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
                 before = dict(before, proto="*xágjō", protoform="*xágjō")
             if row_id == "2152":
                 before = dict(before, protoform="*rástǭ")
+            if row_id == "2183":
+                before = dict(before, trace_match_basis="lexical item + PROTOFORM + EXPECTED")
             if row_id in {"2138", "2332"}:
                 protoform, target = {
                     "2138": ("*nátjai", "nette"), "2332": ("*xíwjas", "hīewes"),

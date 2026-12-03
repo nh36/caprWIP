@@ -172,6 +172,7 @@ def test_production_gate_is_generic_and_preserves_every_old_output():
     archived = {row["fst_input"]: row["outputs"] for row in records}
     assert archived["fláskōn"] == "flasce"
     assert archived["márōn"] == "mare"
+    assert archived["skúldramiz"] == "sċuldrum"
     old_inputs = [row["fst_input"] for row in records]
     current = lookup("old_english.bin", old_inputs + forms[:2] + ["xwí-līkaz"])
     counterfactuals = {
@@ -181,6 +182,7 @@ def test_production_gate_is_generic_and_preserves_every_old_output():
         "fláskōn": ["flæsċe"], "márōn": ["mære"],
         "xáwją": ["hei"],
         "nátją": ["nete"], "xíwją": ["hī"], "déuzą": ["dēo"], "xágjaz": ["heġe"],
+        "skúldramiz": ["sċyldreme"],
     }
     assert {row["fst_input"] for row in records
             if current[row["fst_input"]] != row["outputs"].split("|")} == set(counterfactuals)

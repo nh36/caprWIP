@@ -617,4 +617,8 @@ add	pwgmc	sihhwā	comparison_form	explicit_tag	Germanic/docs/sound_changes/reade
 add	oe	duguþ	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC006 discussion: evidence for early loss.	
 add	oe	geoguþ	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC006 discussion: evidence for early loss.	
 add	oe	sculdrum	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC006 discussion: unmutated dative comparison.	
-add	oe	scyldrum	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC006 discussion: northern fronting comparison.	
+add	oe	scyldrum	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC006 discussion: northern fronting comparison.	north
+remove	oe	sceoldor	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: replace unlabelled Late West Saxon comparison.	
+add	oe	sceoldor	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: Late West Saxon comparison.	lws
+remove	oe	scyldrum	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: replace unlabelled Northumbrian comparison.	
+add	oe	scyldrum	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: Northumbrian comparison.	north

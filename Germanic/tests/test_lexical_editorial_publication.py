@@ -189,16 +189,18 @@ def assert_weak_preterite_index_delta(rows):
 
 def without_early_labial_and_shortening_index_deltas(rows):
     apocope = [r for r in rows if r["note"].startswith("SC006 discussion:")]
-    assert len(apocope) == 4 and {r["form"] for r in apocope} == {
-        "duguþ", "geoguþ", "sculdrum", "scyldrum",
+    reader = "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md"
+    shoulder = "Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md"
+    assert len(apocope) == 8
+    assert all(r["language"] == "oe" and r["source_scope"] == "explicit_tag" for r in apocope)
+    assert {(r["action"], r["form"], r["form_role"], r["source_ref"], r["variety"])
+            for r in apocope} == {
+        ("add", form, "evidence_form", reader, variety)
+        for form, variety in (("duguþ", ""), ("geoguþ", ""), ("sculdrum", ""), ("scyldrum", "north"))
+    } | {
+        (action, form, "comparison_form", shoulder, variety if action == "add" else "")
+        for action in ("add", "remove") for form, variety in (("sceoldor", "lws"), ("scyldrum", "north"))
     }
-    assert all(
-        (r["action"], r["language"], r["form_role"], r["source_scope"],
-         r["source_ref"], r["variety"]) == (
-            "add", "oe", "evidence_form", "explicit_tag",
-            "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md", "")
-        for r in apocope
-    )
     rows = [r for r in rows if r not in apocope]
     evidence = [r for r in rows if r["note"].startswith("Comparative index consolidation:")]
     key_fields = ("language", "form", "form_role", "source_scope", "source_ref", "variety")
