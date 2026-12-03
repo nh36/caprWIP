@@ -41,6 +41,9 @@ general pre-shortening doubling, without admitting a stop rule.
 The [early i-apocope adjudication](sound_changes/audits/sc006-adjudication.md)
 distinguishes protected short-high sequences from genuine early loss and
 keeps the inherited instrumental and attested dative of ‘shoulder’ separate.
+The [bounded stop follow-up](sound_changes/audits/gemination-before-w-post-sc006.md)
+keeps late doubling and early *wi* fusion out of production: the
+singleton ancestries and a selected ‘thick’ witness are not yet secure.
 
 The [consolidation audit](models/sc047/consolidation-audit.md) documents
 the accepted pre-retirement state. The [current diagnostic panel](models/sc047/diagnostic-panel.tsv)
