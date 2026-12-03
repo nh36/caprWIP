@@ -8,19 +8,19 @@ verified A/B2 capture and lexical manifests. `documented_outputs` gives Model A;
 | Measure | Count |
 | --- | ---: |
 | legacy | 380 |
-| selected | 400 |
-| audit | 407 |
+| selected | 401 |
+| audit | 408 |
 | legacy_current_required | 155 |
-| required | 175 |
-| assembled | 192 |
+| required | 176 |
+| assembled | 193 |
 | production_pilots | 11 |
 | format_tests | 1 |
-| reviewed_rows | 35 |
-| scoped_cases | 38 |
-| philological_selected | 32 |
-| pilot_current_required | 179 |
+| reviewed_rows | 36 |
+| scoped_cases | 39 |
+| philological_selected | 33 |
+| pilot_current_required | 180 |
 
-added_selected: 2322, 2326, 2327, 2328, 2329, 2330, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346.
+added_selected: 2322, 2326, 2327, 2328, 2329, 2330, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347.
 
 research_only: 1935, 1947, 1948, 1994, 2156, 2218, 2342.
 
@@ -32,7 +32,7 @@ assembled_not_required: 1933, 1955, 1956, 1989, 2018, 2029, 2044, 2061, 2074, 20
 
 - candidate_comparison_review: 1
 - focused_comparison_review: 91
-- ordinary_evidence_review: 305
+- ordinary_evidence_review: 306
 - unit_comparability_review: 10
 
 A scoped review is not whole-row closure. All other rows retain

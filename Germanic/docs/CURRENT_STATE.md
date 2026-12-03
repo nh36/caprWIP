@@ -33,6 +33,11 @@ The ordinary programme still resumes
 at SC050. The [bounded pre-*u* adjudication](sound_changes/audits/sc123-adjudication.md)
 addresses medial *kw* only; broader labial loss and early nucleus formation
 remain separate.
+The [early shortening adjudication](sound_changes/audits/sc124-adjudication.md)
+adds inherited final high-vowel shortening independently of the
+[stop-gemination chronology](sound_changes/audits/gemination-before-w-stop-chronology.md).
+The latter supports a labial-bearing donor for ‘thick’ and rejects
+general pre-shortening doubling, without admitting a stop rule.
 
 The [consolidation audit](models/sc047/consolidation-audit.md) documents
 the accepted pre-retirement state. The [current diagnostic panel](models/sc047/diagnostic-panel.tsv)

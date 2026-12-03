@@ -505,11 +505,16 @@ class LegacySubsetTests(unittest.TestCase):
         expansion = json.loads((BASELINE_DIR / "approved_sc001_weak_preterite_expansion.json").read_text())
         mod.validate_expansion_transition(current, pre_u, expansion)
         naked = json.loads((BASELINE_DIR / "approved_sc123_naked_expansion.json").read_text())
-        mod.validate_expansion_transition(pre_u, live, naked)
+        pre_shortening = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc124_final_high_shortening.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc124_final_high_shortening.json")
+        mod.validate_expansion_transition(pre_u, pre_shortening, naked)
+        fetter = json.loads((BASELINE_DIR / "approved_sc124_fetter_expansion.json").read_text())
+        mod.validate_expansion_transition(pre_shortening, live, fetter)
         with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
             rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
         old_rows = {r["ID"]: r for r in after}
-        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346"})
+        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347"})
         self.assertEqual(old_rows.keys() - rows.keys(), set())
         self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, {"2327"})
         self.assertEqual({k for k, v in old_rows["2327"].items() if v != rows["2327"][k]},

@@ -274,10 +274,10 @@ def test_active_corpus_uses_source_supported_common_cells():
 
     rows = load_rows(models.ROOT / "data/germanic-aligned-final.tsv")
     by_id = {row["row_id"]: row for row in rows}
-    assert len(rows) == len(by_id) == 400
+    assert len(rows) == len(by_id) == 401
     assert {row_id: (by_id[row_id]["fst_input"], by_id[row_id]["counterpart"])
             for row_id in ("1988", "2061", "2069", "2138", "2152", "2332", "2340", "2341",
-                           "2343", "2344", "2345", "2346")} == {
+                           "2343", "2344", "2345", "2346", "2347")} == {
         "1988": ("déuzô", "dēora"), "2061": ("xáwją", "hīeġ"),
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
@@ -286,6 +286,7 @@ def test_active_corpus_uses_source_supported_common_cells():
         "2344": ("sḯx", "sēoh"),
         "2345": ("gárwidē", "ġierede"),
         "2346": ("nákwudaz", "nacod"),
+        "2347": ("bándī", "bend"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
     assert "2342" not in by_id
@@ -357,11 +358,22 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "842b65c729547a9b93cc37a3c4f4616f59a3473e:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    pre_shortening = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "b97407eb13abee1ff02a6912e52486428e4393df:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
         live_rows = {row["row_id"]: row for row in corpus(result, arm)}
-        assert {key: row for key, row in live_rows.items() if key != "2346"} == previous_rows
+        assert {key: row for key, row in live_rows.items() if key != "2347"} == {
+            row["row_id"]: row for row in corpus(pre_shortening, arm)
+        }
+        assert {key: row for key, row in live_rows.items()
+                if key not in {"2346", "2347"}} == previous_rows
+        fetter = live_rows["2347"]
+        assert fetter["outputs"] == ["bend"]
+        assert dict(fetter["trace"])["PNWGmcFinalHighShort"] == ["*b*á*n*d*i"]
         naked = live_rows["2346"]
         assert naked["outputs"] == ["nacod"]
         trace = dict(naked["trace"])
@@ -416,7 +428,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
-        assert set(by_id) == set(source) - {"2346"}
+        assert set(by_id) == set(source) - {"2346", "2347"}
         assert {key for key, trace in by_id.items() if stage in trace} == firing_ids
         assert {row["concept"] for row in rows if "OEContraction" in by_id[row["row_id"]]} == {
             "flee", "slay", "ten", "three", "toe", "see",

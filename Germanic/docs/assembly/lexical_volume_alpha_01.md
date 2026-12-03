@@ -39,7 +39,7 @@ Four objects must be distinguished in every derivation: the citation reconstruct
 
 The lexical catalogue is ordered by seven derivation classes and, within each class, alphabetically by headword. Counts in this alpha are:
 
-- Regular derivations: 113
+- Regular derivations: 114
 - Attested variants: 6
 - Early analogy: 35
 - Late analogy: 28
@@ -1776,6 +1776,95 @@ Clark Hall gives [_fearn_]{.iv lang=oe sort=fearn role=comparison_form source_re
 #### Development to Old English
 
 From [fárnaz]{.recon} ‘fern’, loss of final _-z_ and final _-a_ gives [fárn]{.recon} ‘fern’; Anglo-Frisian brightening then yields [færn]{.recon} ‘fern’, and breaking before _r_ plus consonant gives [_fearn_]{.iv lang=oe sort=fearn role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2008-fern-fearn.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2008-fern-fearn.model.md:29:1"} 'fern' [@Campbell1959; @RingeTaylor2014]. The development treated here is therefore the regular _rC_-breaking line.
+
+### fetter — OE _bend_
+
+Derivation: _\*bándī_ > _bend_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*bándī_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.485\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.485\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{PNWGmc Final High Short} & \emph{*bándi} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{OE I Umlaut} & \emph{*bendi} \\
+\mbox{OE High Vowel Apocope} & \emph{*bend} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _bend_
+
+#### The singular glossary citation
+
+Ælfric's Vocabulary glosses Latin *columbar* ‘neck iron’ with
+*sceacul* ‘shackle’ and *bend* ‘fetter’. The paired glosses are
+singular citation forms; neither is in an inflected phrase.
+The selected sense is restraint. Bosworth–Toller compares the Gothic and Old Saxon
+feminines but also records English masculine usage. The glossary
+line establishes the form and sense; it does not mark gender
+[@WrightWuelcker1884, col. 108, l. 10; @Toller1921, s.v. bend].
+
+#### The inherited feminine nominative
+
+Ringe reconstructs the feminine singular nominative
+\emph{*bandī}, and contrasts its inherited ending with the
+\emph{*-ijǭ} of the accusative. The Gothic nominative
+*bandi* ‘fetter’ keeps its last vowel, the crucial comparison for
+the inherited length; the Gothic accusative *bandja* ‘fetter’
+belongs to a different cell. The accent in the selected
+\emph{*bándī} marks Germanic root stress. Fulk illustrates the
+same heavy-stem declensional type with the Gothic paradigm and
+West Germanic ‘rod’, not with a new reconstruction of the English
+gloss [@Ringe2017, pp. 97, 312; @Fulk2018, pp. 156--157].
+
+[SC124 PNWGmcFinalHighShort](#rule-PNWGmcFinalHighShort) first
+shortens \emph{*-ī} to \emph{*-i}. The vowel is retained in this
+stressed disyllable at the time of the earlier West Germanic
+apocope. It conditions front mutation and is finally lost after
+the heavy syllable. Without the early change, the final vowel
+survives quantitative apocope and the model predicts
+[*bende*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md:37:1"} instead. The inherited path is supported by
+the Gothic ending and the rest of the declension, not simply by
+this contrast. Ringe and Taylor also discuss replacement from
+the oblique stem, or transfer to the short-ending i-stem class:
+either could lead to loss of the ending. Orel's West Germanic
+\emph{*bandiz} represents the latter type; Kroonen instead groups the
+Gothic and English feminines as continuations of the same formation.
+English alone cannot choose among these histories. There is no positive evidence that
+the glossary citation needs either replacement, and it is not
+used to infer the history of the English masculine
+[@RingeTaylor2014, pp. 14--15, 285--286; @Orel2003, p. 35; @Kroonen2013, p. 51].
 
 ### field — OE _feld_
 

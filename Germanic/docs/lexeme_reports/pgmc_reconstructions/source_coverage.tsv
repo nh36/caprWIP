@@ -1455,3 +1455,8 @@ row_id	source_key	status	evidence_ids	search_basis	assessment	review_required	ta
 2346	Kroonen2013	evidence_found	naked-kroonen-2346	Bounded review of *nakwe/ada-, p.382.	Alternative grades and uncertain suffix origin; not an English u-suffix citation.	1	complete core population
 2346	Orel2003	evidence_found	naked-orel-2346	Bounded review of *nakwađaz *nakweđaz, p.280.	Comparative alternatives retain a glide; not a separate English u-formation.	1	complete core population
 2346	RingeTaylor2014	evidence_found	naked-rt-a-2346	Bounded review of p.49, dorsal plus w.	The Gothic-type a-formation is a historical comparison, not the selected English input.	0	retained actual consultation
+2347	Fulk2018	evidence_found	fetter-fulk-gothic-2347	Targeted review pp.156–157 §7.16 for heavy jō-stem paradigm.	Gothic citation and comparanda, not an attribution of a full PGmc form.	0	retained actual consultation
+2347	Kroonen2013	evidence_found	fetter-kroonen-2347	Targeted review p.51 s.v. *bandi-.	Identifies the inherited feminine and separates *banda- and *bandjan-.	1	complete core population
+2347	Orel2003	evidence_found	fetter-orel-2347	Targeted review p.35 s.v. *banđjō.	Separately compares a short West Germanic *-iz form with the Gothic feminine.	1	complete core population
+2347	Ringe2017	evidence_found	fetter-ringe-nom-2347	Targeted review pp.97,312 for inherited nominative.	Explicit long vowel and feminine nominative cell.	0	retained actual consultation
+2347	RingeTaylor2014	evidence_found	fetter-rt-shortening-2347	Targeted review pp.14–15,286 for nominated shortening witness.	Prefers inherited development and acknowledges independent analogical alternatives.	0	retained actual consultation

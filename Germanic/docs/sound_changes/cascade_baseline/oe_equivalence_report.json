@@ -1,13 +1,13 @@
 {
   "generator": "Germanic/tools/check_production_sandbox_equivalence.py",
   "status": "equivalent",
-  "rows_compared": 400,
+  "rows_compared": 401,
   "production_bin": "old_english.bin",
   "sandbox_final_bin": "old_english_sandbox_after_old_english_surface.bin",
   "comparison": "identical output multisets per selected corpus row",
   "sources": {
-    "germanic.txt": "d3b758b46d0a03ea5b00f32e6f28d64c3a9353b9340cdfcc929d76d28288a228",
-    "old_english_sandbox.txt": "d9abe0e7f65a8edfd3ca32c6f1b138d7ddf6a95fe8dcc129a09be85e781b0668",
-    "germanic-aligned-final.tsv": "e5ef435dab99cfb82d2c8aea7ce26b71e5a9d9fe327f7994d51ee0ae60987162"
+    "germanic.txt": "4a1a67cc59d75b7cccbe3a6b9b613975c6e27354689c9d90f56c5d0e565f7d28",
+    "old_english_sandbox.txt": "15cd9b97bd862ef6c43d55865297f8ac69dde01c897f5c4c8c3d509b2cbe8881",
+    "germanic-aligned-final.tsv": "8dc866a2c1c9664b261a480f841e0b93b3d97e4bf69511fc95fe7b5596cab75d"
   }
 }

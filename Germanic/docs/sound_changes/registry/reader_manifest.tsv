@@ -14,101 +14,102 @@ reader_order	sc_id	fst_identifier	exec_index	cascade_position	reader_file	chapte
 5	SC005	PNWGmcAToUBeforeM	7	5	005-unstressed-a-raising-before-final-m.md	2	From Proto-Northwest Germanic to Proto-West Germanic
 6	SC024	PNWGmcLongELowering	8	6	024-long-e-lowering.md	2	From Proto-Northwest Germanic to Proto-West Germanic
 7	SC023	PNWGmcNStemNLoss	9	7	023-n-stem-n-loss.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-8	SC006	PWGmcEarlyIApocope	10	8	006-early-i-apocope.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-9	SC007	PWGmcFinalOrLowering	11	9	007-final-o-lowering-before-r.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-10	SC008	PWGmcCoronalWAssimilation	12	10	008-coronal-w-assimilation.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-11	SC031	OEWWSimplification	13	11	031-ww-simplification.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-12	SC009	PWGmcIjContraction	14	12	009-ij-contraction-in-friend.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-13	SC017	PNWGmcULowering	15	13	017-nwgmc-u-lowering.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-14	SC112	PNWGmcMonosyllabicFinalRLengthening	16	14	112-monosyllabic-final-r-lengthening.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-15	SC019	PNWGmcFinalLongORaising	17	15	019-nwgmc-final-long-o-raising.md	2	From Proto-Northwest Germanic to Proto-West Germanic
-16	SC020	EAFFinalZDeletion	18	16	020-wgmc-final-z-deletion.md	3	From Proto-West Germanic to Anglo-Frisian
-17	SC041	PWGmcFinalBareALoss	19	17	041-final-bare-a-loss.md	3	From Proto-West Germanic to Anglo-Frisian
-18	SC047	OEHeavySyllableNasalApocope	21	19	047-heavy-syllable-nasal-apocope.md	3	From Proto-West Germanic to Anglo-Frisian
-19	SC010	PWGmcJGemination	23	21	010-west-germanic-j-gemination.md	3	From Proto-West Germanic to Anglo-Frisian
-20	SC123	EarlyDorsalWLossU	24	22	123-early-labial-loss-before-u.md	3	From Proto-West Germanic to Anglo-Frisian
-21	SC011	PWGmcSyllabicJ	25	23	011-syllabic-j-after-final-vowel-loss.md	3	From Proto-West Germanic to Anglo-Frisian
-22	SC028	PNWGmcPreconsonantalXLoss	26	24	028-preconsonantal-x-loss.md	3	From Proto-West Germanic to Anglo-Frisian
-23	SC012	EAFLThVoicing	27	25	012-lth-voicing.md	3	From Proto-West Germanic to Anglo-Frisian
-24	SC013	PWGmcDentalHardening	28	26	013-dental-hardening.md	3	From Proto-West Germanic to Anglo-Frisian
-25	SC111	FW	29	27	111-endingless-aw-fragment.md	3	From Proto-West Germanic to Anglo-Frisian
-26	SC015	PNWGmcILowering	30	28	015-stressed-i-lowering.md	3	From Proto-West Germanic to Anglo-Frisian
-27	SC018	PNWGmcStressedMonosyllableORaising	31	29	018-stressed-monosyllable-o-raising.md	3	From Proto-West Germanic to Anglo-Frisian
-28	SC098	PWGmcUnstressedWordFinalIApocope	32	30	098-early-apocope-in-unstressed-words.md	3	From Proto-West Germanic to Anglo-Frisian
-29	SC097	MonosyllabicFinalZLoss	33	31	097-monosyllabic-final-z-loss.md	3	From Proto-West Germanic to Anglo-Frisian
-30	SC003	EAFRhotacism	34	32	003-west-germanic-rhotacism.md	3	From Proto-West Germanic to Anglo-Frisian
-31	SC022	PNWGmcMnDissimilation	35	33	022-mn-dissimilation.md	3	From Proto-West Germanic to Anglo-Frisian
-32	SC026	EAFNasalSpirantLengthening	36	34	026-nasal-spirant-lengthening.md	3	From Proto-West Germanic to Anglo-Frisian
-33	SC027	EAFNasalSpirantLoss	37	35	027-nasal-spirant-loss.md	3	From Proto-West Germanic to Anglo-Frisian
-34	SC102	EAFHiatusWInsertion	38	36	102-hiatus-w-insertion.md	3	From Proto-West Germanic to Anglo-Frisian
-35	SC025	EAFLongANasalRounding	39	37	025-long-a-nasal-rounding.md	3	From Proto-West Germanic to Anglo-Frisian
-36	SC104	EAFNasalizedLowRounding	40	38	104-nasalized-low-vowel-rounding.md	3	From Proto-West Germanic to Anglo-Frisian
-37	SC101	EAFLongAFronting	41	39	101-long-a-fronting.md	3	From Proto-West Germanic to Anglo-Frisian
-38	SC004	EAFAiMonophthongization	43	41	004-pwgmc-ai-monophthongization.md	4	From Anglo-Frisian to Old English
-39	SC029	OEAwwjResolution	44	42	029-awj-resolution.md	4	From Anglo-Frisian to Old English
-40	SC030	OEAuBrightening	45	43	030-au-brightening.md	4	From Anglo-Frisian to Old English
-41	SC033	OEEwLongDiphthong	46	44	033-long-eow-diphthong.md	4	From Anglo-Frisian to Old English
-42	SC106	OEJWWSimplification	47	45	106-j-created-glide-compatibility.md	4	From Anglo-Frisian to Old English
-43	SC110	OEJGlideIO	48	46	110-palatalized-glide-io-support.md	4	From Anglo-Frisian to Old English
-44	SC032	OEDiphthongLeveling	49	47	032-diphthong-leveling.md	4	From Anglo-Frisian to Old English
-45	SC034	SC047NarrowAw	50	48	034-long-eaw-diphthong.md	4	From Anglo-Frisian to Old English
-46	SC037	OECompoundLinkingSyncope	51	49	037-compound-linking-syncope.md	4	From Anglo-Frisian to Old English
-47	SC036	OEInterStressRaising	53	51	036-inter-stress-raising.md	4	From Anglo-Frisian to Old English
-48	SC039	OEWICombinativeUUmlaut	54	52	039-combinative-u-umlaut.md	4	From Anglo-Frisian to Old English
-49	SC064	NWGmcInStemNLoss	55	53	064-stem-final-n-loss.md	4	From Anglo-Frisian to Old English
-50	SC042	PWGmcSurvivingBimoricOUnrounding	56	54	042-surviving-bimoric-o-unrounding.md	4	From Anglo-Frisian to Old English
-51	SC107	EAFBrighteningUnstressed	57	55	107-unstressed-fronting-support.md	4	From Anglo-Frisian to Old English
-52	SC043	EAFBrightening	58	56	043-anglo-frisian-brightening.md	4	From Anglo-Frisian to Old English
-53	SC108	EAFBrighteningLongFinal	59	57	108-final-vowel-fronting-support.md	4	From Anglo-Frisian to Old English
-54	SC044	OEBreaking	60	58	044-breaking.md	4	From Anglo-Frisian to Old English
-55	SC045	OEVelarFricativePalatalization	61	59	045-velar-fricative-palatalization.md	4	From Anglo-Frisian to Old English
-56	SC046	OEARestoration	62	60	046-a-restoration.md	4	From Anglo-Frisian to Old English
-57	SC048	OESecondaryNasalization	63	61	048-secondary-nasalization.md	4	From Anglo-Frisian to Old English
-58	SC050	SieversLawSyncope	64	62	050-pwgmc-sievers-law-syncope.md	4	From Anglo-Frisian to Old English
-59	SC051	OESkPalatalization	65	63	051-sk-palatalization.md	4	From Anglo-Frisian to Old English
-60	SC052	OEVelarPalatalization	66	64	052-velar-palatalization.md	4	From Anglo-Frisian to Old English
-61	SC035	OEPrefixAReduction	67	65	035-pretonic-front-vowel-raising.md	4	From Anglo-Frisian to Old English
-62	SC053	OEPostVelarWLoss	68	66	053-post-velar-w-loss.md	4	From Anglo-Frisian to Old English
-63	SC056	OEWsPalatalDiphthongization	69	67	056-west-saxon-palatal-diphthongization.md	4	From Anglo-Frisian to Old English
-64	SC055	OEIUmlaut	70	68	055-i-umlaut.md	4	From Anglo-Frisian to Old English
-65	SC054	OEWLossBeforeI	71	69	054-w-loss-before-final-i.md	4	From Anglo-Frisian to Old English
-66	SC105	OELatePalatalDiphthong	73	71	105-late-palatal-diphthongization-support.md	4	From Anglo-Frisian to Old English
-67	SC057	OEJClusterCoalescence	74	72	057-j-cluster-coalescence.md	4	From Anglo-Frisian to Old English
-68	SC059	OEBackMutation	75	73	059-oe-back-mutation.md	4	From Anglo-Frisian to Old English
-69	SC060	OEWsPalatalUmlaut	76	74	060-ws-palatal-umlaut-note.md	4	From Anglo-Frisian to Old English
-70	SC061	OEWeakTailNasalLoss	77	75	061-weak-tail-nasal-loss-note.md	4	From Anglo-Frisian to Old English
-71	SC114	OENonHighSyn	79	77	114-early-nonhigh-syncope.md	4	From Anglo-Frisian to Old English
-72	SC049	PGmcBAllophony	80	78	049-pgmc-b-allophony.md	4	From Anglo-Frisian to Old English
-73	SC117	OEMedLongShort	81	79	117-medial-long-vowel-shortening.md	4	From Anglo-Frisian to Old English
-74	SC063	OEHighVowelApocope	82	80	063-high-vowel-apocope.md	4	From Anglo-Frisian to Old English
-75	SC065	OEMedialSyncope	83	81	065-medial-syncope.md	4	From Anglo-Frisian to Old English
-76	SC115	OEHighLinkSyncope	84	82	115-post-umlaut-high-syncope.md	4	From Anglo-Frisian to Old English
-77	SC066	OELAdjacentSyncope	85	83	066-l-adjacent-syncope.md	4	From Anglo-Frisian to Old English
-78	SC116	OEHighStressDecode	86	84	116-secondary-high-marker-decoding.md	4	From Anglo-Frisian to Old English
-79	SC067	OEDentalAssimilation	87	85	067-dental-assimilation.md	4	From Anglo-Frisian to Old English
-80	SC068	OEPreconsonantalDegemination	88	86	068-preconsonantal-degemination.md	4	From Anglo-Frisian to Old English
-81	SC069	OEEarlyOShortening	89	87	069-early-o-shortening-context-note.md	4	From Anglo-Frisian to Old English
-82	SC070	OEUnstressedFrontingEarly	90	88	070-early-unstressed-fronting.md	4	From Anglo-Frisian to Old English
-83	SC071	OELateOShortening	91	89	071-late-o-shortening.md	4	From Anglo-Frisian to Old English
-84	SC099	OEMedUnstressedORaising	92	90	099-medial-unstressed-o-raising.md	4	From Anglo-Frisian to Old English
-85	SC100	OEFinalUnstressedOLowering	93	91	100-final-unstressed-o-lowering.md	4	From Anglo-Frisian to Old English
-86	SC072	OEUnstressedLongVowelShortening	94	92	072-unstressed-long-vowel-shortening.md	4	From Anglo-Frisian to Old English
-87	SC073	OEUnstressedAEMerger	95	93	073-unstressed-ae-merger.md	4	From Anglo-Frisian to Old English
-88	SC074	OEMedUnstressedILowering1	96	94	074-medial-unstressed-i-lowering.md	4	From Anglo-Frisian to Old English
-89	SC075	OEMedUnstressedILowering	97	95	075-i-preservation-before-ng.md	4	From Anglo-Frisian to Old English
-90	SC040	OEMedUnstressedULowering	98	96	040-medial-unstressed-u-lowering.md	4	From Anglo-Frisian to Old English
-91	SC076	OEPrefixIReduction	99	97	076-prefix-i-reduction.md	4	From Anglo-Frisian to Old English
-92	SC078	OEWeakTailReduction	100	98	078-weak-tail-reduction.md	4	From Anglo-Frisian to Old English
-93	SC079	OEJLossAfterHeavy	101	99	079-j-loss-after-heavy-syllables.md	4	From Anglo-Frisian to Old English
-94	SC080	OEFinalGeminateSimplification	102	100	080-final-geminate-simplification.md	4	From Anglo-Frisian to Old English
-95	SC081	OEJStrengtheningAfterFrontDiphthong	103	101	081-j-strengthening.md	4	From Anglo-Frisian to Old English
-96	SC082	OEIntervocalicJVocalization	104	102	082-intervocalic-j-vocalization.md	4	From Anglo-Frisian to Old English
-97	SC083	OEUnstressedEIContraction	105	103	083-unstressed-ei-contraction.md	4	From Anglo-Frisian to Old English
-98	SC085	OEHLoss	107	105	085-h-loss.md	4	From Anglo-Frisian to Old English
-99	SC086	OEContraction	108	106	086-contraction.md	4	From Anglo-Frisian to Old English
-100	SC087	OERMetathesis	109	107	087-r-metathesis.md	4	From Anglo-Frisian to Old English
-101	SC088	OEEpentheticVowel	110	108	088-epenthetic-vowel.md	4	From Anglo-Frisian to Old English
-102	SC089	OELateUnstressedAgSuffix	111	109	089-late-unstressed-ag-suffix.md	4	From Anglo-Frisian to Old English
-103	SC109	OEPalatalFricativeMerger	112	110	109-palatal-fricative-merger-support.md	4	From Anglo-Frisian to Old English
-104	SC118	OEWsIoMerger	115	113	118-ws-io-eo-merger.md	4	From Anglo-Frisian to Old English
-105	SC016	OEWsPalatalGlide	117	115	016-west-saxon-palatal-glide.md	5	Old English orthography and the written surface
+8	SC124	PNWGmcFinalHighShort	10	8	124-final-high-vowel-shortening.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+9	SC006	PWGmcEarlyIApocope	11	9	006-early-i-apocope.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+10	SC007	PWGmcFinalOrLowering	12	10	007-final-o-lowering-before-r.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+11	SC008	PWGmcCoronalWAssimilation	13	11	008-coronal-w-assimilation.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+12	SC031	OEWWSimplification	14	12	031-ww-simplification.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+13	SC009	PWGmcIjContraction	15	13	009-ij-contraction-in-friend.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+14	SC017	PNWGmcULowering	16	14	017-nwgmc-u-lowering.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+15	SC112	PNWGmcMonosyllabicFinalRLengthening	17	15	112-monosyllabic-final-r-lengthening.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+16	SC019	PNWGmcFinalLongORaising	18	16	019-nwgmc-final-long-o-raising.md	2	From Proto-Northwest Germanic to Proto-West Germanic
+17	SC020	EAFFinalZDeletion	19	17	020-wgmc-final-z-deletion.md	3	From Proto-West Germanic to Anglo-Frisian
+18	SC041	PWGmcFinalBareALoss	20	18	041-final-bare-a-loss.md	3	From Proto-West Germanic to Anglo-Frisian
+19	SC047	OEHeavySyllableNasalApocope	22	20	047-heavy-syllable-nasal-apocope.md	3	From Proto-West Germanic to Anglo-Frisian
+20	SC010	PWGmcJGemination	24	22	010-west-germanic-j-gemination.md	3	From Proto-West Germanic to Anglo-Frisian
+21	SC123	EarlyDorsalWLossU	25	23	123-early-labial-loss-before-u.md	3	From Proto-West Germanic to Anglo-Frisian
+22	SC011	PWGmcSyllabicJ	26	24	011-syllabic-j-after-final-vowel-loss.md	3	From Proto-West Germanic to Anglo-Frisian
+23	SC028	PNWGmcPreconsonantalXLoss	27	25	028-preconsonantal-x-loss.md	3	From Proto-West Germanic to Anglo-Frisian
+24	SC012	EAFLThVoicing	28	26	012-lth-voicing.md	3	From Proto-West Germanic to Anglo-Frisian
+25	SC013	PWGmcDentalHardening	29	27	013-dental-hardening.md	3	From Proto-West Germanic to Anglo-Frisian
+26	SC111	FW	30	28	111-endingless-aw-fragment.md	3	From Proto-West Germanic to Anglo-Frisian
+27	SC015	PNWGmcILowering	31	29	015-stressed-i-lowering.md	3	From Proto-West Germanic to Anglo-Frisian
+28	SC018	PNWGmcStressedMonosyllableORaising	32	30	018-stressed-monosyllable-o-raising.md	3	From Proto-West Germanic to Anglo-Frisian
+29	SC098	PWGmcUnstressedWordFinalIApocope	33	31	098-early-apocope-in-unstressed-words.md	3	From Proto-West Germanic to Anglo-Frisian
+30	SC097	MonosyllabicFinalZLoss	34	32	097-monosyllabic-final-z-loss.md	3	From Proto-West Germanic to Anglo-Frisian
+31	SC003	EAFRhotacism	35	33	003-west-germanic-rhotacism.md	3	From Proto-West Germanic to Anglo-Frisian
+32	SC022	PNWGmcMnDissimilation	36	34	022-mn-dissimilation.md	3	From Proto-West Germanic to Anglo-Frisian
+33	SC026	EAFNasalSpirantLengthening	37	35	026-nasal-spirant-lengthening.md	3	From Proto-West Germanic to Anglo-Frisian
+34	SC027	EAFNasalSpirantLoss	38	36	027-nasal-spirant-loss.md	3	From Proto-West Germanic to Anglo-Frisian
+35	SC102	EAFHiatusWInsertion	39	37	102-hiatus-w-insertion.md	3	From Proto-West Germanic to Anglo-Frisian
+36	SC025	EAFLongANasalRounding	40	38	025-long-a-nasal-rounding.md	3	From Proto-West Germanic to Anglo-Frisian
+37	SC104	EAFNasalizedLowRounding	41	39	104-nasalized-low-vowel-rounding.md	3	From Proto-West Germanic to Anglo-Frisian
+38	SC101	EAFLongAFronting	42	40	101-long-a-fronting.md	3	From Proto-West Germanic to Anglo-Frisian
+39	SC004	EAFAiMonophthongization	44	42	004-pwgmc-ai-monophthongization.md	4	From Anglo-Frisian to Old English
+40	SC029	OEAwwjResolution	45	43	029-awj-resolution.md	4	From Anglo-Frisian to Old English
+41	SC030	OEAuBrightening	46	44	030-au-brightening.md	4	From Anglo-Frisian to Old English
+42	SC033	OEEwLongDiphthong	47	45	033-long-eow-diphthong.md	4	From Anglo-Frisian to Old English
+43	SC106	OEJWWSimplification	48	46	106-j-created-glide-compatibility.md	4	From Anglo-Frisian to Old English
+44	SC110	OEJGlideIO	49	47	110-palatalized-glide-io-support.md	4	From Anglo-Frisian to Old English
+45	SC032	OEDiphthongLeveling	50	48	032-diphthong-leveling.md	4	From Anglo-Frisian to Old English
+46	SC034	SC047NarrowAw	51	49	034-long-eaw-diphthong.md	4	From Anglo-Frisian to Old English
+47	SC037	OECompoundLinkingSyncope	52	50	037-compound-linking-syncope.md	4	From Anglo-Frisian to Old English
+48	SC036	OEInterStressRaising	54	52	036-inter-stress-raising.md	4	From Anglo-Frisian to Old English
+49	SC039	OEWICombinativeUUmlaut	55	53	039-combinative-u-umlaut.md	4	From Anglo-Frisian to Old English
+50	SC064	NWGmcInStemNLoss	56	54	064-stem-final-n-loss.md	4	From Anglo-Frisian to Old English
+51	SC042	PWGmcSurvivingBimoricOUnrounding	57	55	042-surviving-bimoric-o-unrounding.md	4	From Anglo-Frisian to Old English
+52	SC107	EAFBrighteningUnstressed	58	56	107-unstressed-fronting-support.md	4	From Anglo-Frisian to Old English
+53	SC043	EAFBrightening	59	57	043-anglo-frisian-brightening.md	4	From Anglo-Frisian to Old English
+54	SC108	EAFBrighteningLongFinal	60	58	108-final-vowel-fronting-support.md	4	From Anglo-Frisian to Old English
+55	SC044	OEBreaking	61	59	044-breaking.md	4	From Anglo-Frisian to Old English
+56	SC045	OEVelarFricativePalatalization	62	60	045-velar-fricative-palatalization.md	4	From Anglo-Frisian to Old English
+57	SC046	OEARestoration	63	61	046-a-restoration.md	4	From Anglo-Frisian to Old English
+58	SC048	OESecondaryNasalization	64	62	048-secondary-nasalization.md	4	From Anglo-Frisian to Old English
+59	SC050	SieversLawSyncope	65	63	050-pwgmc-sievers-law-syncope.md	4	From Anglo-Frisian to Old English
+60	SC051	OESkPalatalization	66	64	051-sk-palatalization.md	4	From Anglo-Frisian to Old English
+61	SC052	OEVelarPalatalization	67	65	052-velar-palatalization.md	4	From Anglo-Frisian to Old English
+62	SC035	OEPrefixAReduction	68	66	035-pretonic-front-vowel-raising.md	4	From Anglo-Frisian to Old English
+63	SC053	OEPostVelarWLoss	69	67	053-post-velar-w-loss.md	4	From Anglo-Frisian to Old English
+64	SC056	OEWsPalatalDiphthongization	70	68	056-west-saxon-palatal-diphthongization.md	4	From Anglo-Frisian to Old English
+65	SC055	OEIUmlaut	71	69	055-i-umlaut.md	4	From Anglo-Frisian to Old English
+66	SC054	OEWLossBeforeI	72	70	054-w-loss-before-final-i.md	4	From Anglo-Frisian to Old English
+67	SC105	OELatePalatalDiphthong	74	72	105-late-palatal-diphthongization-support.md	4	From Anglo-Frisian to Old English
+68	SC057	OEJClusterCoalescence	75	73	057-j-cluster-coalescence.md	4	From Anglo-Frisian to Old English
+69	SC059	OEBackMutation	76	74	059-oe-back-mutation.md	4	From Anglo-Frisian to Old English
+70	SC060	OEWsPalatalUmlaut	77	75	060-ws-palatal-umlaut-note.md	4	From Anglo-Frisian to Old English
+71	SC061	OEWeakTailNasalLoss	78	76	061-weak-tail-nasal-loss-note.md	4	From Anglo-Frisian to Old English
+72	SC114	OENonHighSyn	80	78	114-early-nonhigh-syncope.md	4	From Anglo-Frisian to Old English
+73	SC049	PGmcBAllophony	81	79	049-pgmc-b-allophony.md	4	From Anglo-Frisian to Old English
+74	SC117	OEMedLongShort	82	80	117-medial-long-vowel-shortening.md	4	From Anglo-Frisian to Old English
+75	SC063	OEHighVowelApocope	83	81	063-high-vowel-apocope.md	4	From Anglo-Frisian to Old English
+76	SC065	OEMedialSyncope	84	82	065-medial-syncope.md	4	From Anglo-Frisian to Old English
+77	SC115	OEHighLinkSyncope	85	83	115-post-umlaut-high-syncope.md	4	From Anglo-Frisian to Old English
+78	SC066	OELAdjacentSyncope	86	84	066-l-adjacent-syncope.md	4	From Anglo-Frisian to Old English
+79	SC116	OEHighStressDecode	87	85	116-secondary-high-marker-decoding.md	4	From Anglo-Frisian to Old English
+80	SC067	OEDentalAssimilation	88	86	067-dental-assimilation.md	4	From Anglo-Frisian to Old English
+81	SC068	OEPreconsonantalDegemination	89	87	068-preconsonantal-degemination.md	4	From Anglo-Frisian to Old English
+82	SC069	OEEarlyOShortening	90	88	069-early-o-shortening-context-note.md	4	From Anglo-Frisian to Old English
+83	SC070	OEUnstressedFrontingEarly	91	89	070-early-unstressed-fronting.md	4	From Anglo-Frisian to Old English
+84	SC071	OELateOShortening	92	90	071-late-o-shortening.md	4	From Anglo-Frisian to Old English
+85	SC099	OEMedUnstressedORaising	93	91	099-medial-unstressed-o-raising.md	4	From Anglo-Frisian to Old English
+86	SC100	OEFinalUnstressedOLowering	94	92	100-final-unstressed-o-lowering.md	4	From Anglo-Frisian to Old English
+87	SC072	OEUnstressedLongVowelShortening	95	93	072-unstressed-long-vowel-shortening.md	4	From Anglo-Frisian to Old English
+88	SC073	OEUnstressedAEMerger	96	94	073-unstressed-ae-merger.md	4	From Anglo-Frisian to Old English
+89	SC074	OEMedUnstressedILowering1	97	95	074-medial-unstressed-i-lowering.md	4	From Anglo-Frisian to Old English
+90	SC075	OEMedUnstressedILowering	98	96	075-i-preservation-before-ng.md	4	From Anglo-Frisian to Old English
+91	SC040	OEMedUnstressedULowering	99	97	040-medial-unstressed-u-lowering.md	4	From Anglo-Frisian to Old English
+92	SC076	OEPrefixIReduction	100	98	076-prefix-i-reduction.md	4	From Anglo-Frisian to Old English
+93	SC078	OEWeakTailReduction	101	99	078-weak-tail-reduction.md	4	From Anglo-Frisian to Old English
+94	SC079	OEJLossAfterHeavy	102	100	079-j-loss-after-heavy-syllables.md	4	From Anglo-Frisian to Old English
+95	SC080	OEFinalGeminateSimplification	103	101	080-final-geminate-simplification.md	4	From Anglo-Frisian to Old English
+96	SC081	OEJStrengtheningAfterFrontDiphthong	104	102	081-j-strengthening.md	4	From Anglo-Frisian to Old English
+97	SC082	OEIntervocalicJVocalization	105	103	082-intervocalic-j-vocalization.md	4	From Anglo-Frisian to Old English
+98	SC083	OEUnstressedEIContraction	106	104	083-unstressed-ei-contraction.md	4	From Anglo-Frisian to Old English
+99	SC085	OEHLoss	108	106	085-h-loss.md	4	From Anglo-Frisian to Old English
+100	SC086	OEContraction	109	107	086-contraction.md	4	From Anglo-Frisian to Old English
+101	SC087	OERMetathesis	110	108	087-r-metathesis.md	4	From Anglo-Frisian to Old English
+102	SC088	OEEpentheticVowel	111	109	088-epenthetic-vowel.md	4	From Anglo-Frisian to Old English
+103	SC089	OELateUnstressedAgSuffix	112	110	089-late-unstressed-ag-suffix.md	4	From Anglo-Frisian to Old English
+104	SC109	OEPalatalFricativeMerger	113	111	109-palatal-fricative-merger-support.md	4	From Anglo-Frisian to Old English
+105	SC118	OEWsIoMerger	116	114	118-ws-io-eo-merger.md	4	From Anglo-Frisian to Old English
+106	SC016	OEWsPalatalGlide	118	116	016-west-saxon-palatal-glide.md	5	Old English orthography and the written surface

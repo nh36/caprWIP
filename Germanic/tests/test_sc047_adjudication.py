@@ -35,12 +35,28 @@ def west_saxon_sources():
 
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    pre_shortening = parse_defines(subprocess.check_output(
+        ["git", "show", "b97407eb13abee1ff02a6912e52486428e4393df:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    compact = lambda body: "".join(body.split())
+    assert current.keys() - pre_shortening.keys() == {"PNWGmcFinalHighShort"}
+    assert pre_shortening.keys() <= current.keys()
+    assert {name for name, old in pre_shortening.items()
+            if compact(old.body) != compact(current[name].body)} == {
+                "EnglishProtoToOE", "SC047ExtraCell",
+            }
+    assert compact(current["EnglishProtoToOE"].body).replace(
+        ".o.PNWGmcFinalHighShort", "") == compact(pre_shortening["EnglishProtoToOE"].body)
+    assert compact(current["SC047ExtraCell"].body) == (
+        compact(pre_shortening["SC047ExtraCell"].body)[:-1]
+        + compact("| PGCellRoot [ī:{*ī} | ū:{*ū}]") + "]"
+    )
+    current = pre_shortening
     pre_u = parse_defines(subprocess.check_output(
         ["git", "show", "842b65c729547a9b93cc37a3c4f4616f59a3473e:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
     assert current.keys() - pre_u.keys() == {"EarlyDorsalWLossU"}
     assert pre_u.keys() <= current.keys()
-    compact = lambda body: "".join(body.split())
     assert {name for name, old in pre_u.items()
             if compact(old.body) != compact(current[name].body)} == {
                 "EnglishProtoToOE", "SC047ExtraCell",

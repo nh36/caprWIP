@@ -1,0 +1,27 @@
+{
+  "adjudication": "SC124",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc124-adjudication.md",
+  "transition_id": "final_high_shortening",
+  "previous_summary": {
+    "outputs_sha256": "83ed911f2030415c0daa469761977b866c7b5943f13d043c4ceefdcbfd8a0ced",
+    "lexical_outputs_sha256": "d8ee29936aaba95bf906680fa5489cb54d35a21c1eb8574bf4ba9e4fb4c2a156",
+    "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "additions": [
+    {
+      "row_id": "2347",
+      "concept": "fetter",
+      "proto": "*bándī",
+      "proto_norm": "bándī",
+      "fst_input": "bándī",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "bend",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "bend"
+    }
+  ]
+}

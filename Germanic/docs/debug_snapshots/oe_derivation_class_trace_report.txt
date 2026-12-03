@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (321) ===
+=== DERIVATION_CLASS: regular (322) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -20,6 +20,7 @@ SC047FinalOi [no-change]: *n*ḗ*d*r*ō*n
 PNWGmcAToUBeforeM [no-change]: *n*ḗ*d*r*ō*n
 PNWGmcLongELowering: *n*ā*d*r*ō*n
 PNWGmcNStemNLoss: *n*ā*d*r*ǭ
+PNWGmcFinalHighShort [no-change]: *n*ā*d*r*ǭ
 PWGmcEarlyIApocope [no-change]: *n*ā*d*r*ǭ
 PWGmcFinalOrLowering [no-change]: *n*ā*d*r*ǭ
 PWGmcCoronalWAssimilation [no-change]: *n*ā*d*r*ǭ
@@ -161,6 +162,7 @@ SC047FinalOi [no-change]: *b*á*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*á*k*a*n*ą
 PNWGmcLongELowering [no-change]: *b*á*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*á*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*á*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*á*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*á*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*á*k*a*n*ą
@@ -301,6 +303,7 @@ SC047FinalOi [no-change]: *b*é*r*g*ą
 PNWGmcAToUBeforeM [no-change]: *b*é*r*g*ą
 PNWGmcLongELowering [no-change]: *b*é*r*g*ą
 PNWGmcNStemNLoss [no-change]: *b*é*r*g*ą
+PNWGmcFinalHighShort [no-change]: *b*é*r*g*ą
 PWGmcEarlyIApocope [no-change]: *b*é*r*g*ą
 PWGmcFinalOrLowering [no-change]: *b*é*r*g*ą
 PWGmcCoronalWAssimilation [no-change]: *b*é*r*g*ą
@@ -441,6 +444,7 @@ SC047FinalOi [no-change]: *b*á*s*t*ą
 PNWGmcAToUBeforeM [no-change]: *b*á*s*t*ą
 PNWGmcLongELowering [no-change]: *b*á*s*t*ą
 PNWGmcNStemNLoss [no-change]: *b*á*s*t*ą
+PNWGmcFinalHighShort [no-change]: *b*á*s*t*ą
 PWGmcEarlyIApocope [no-change]: *b*á*s*t*ą
 PWGmcFinalOrLowering [no-change]: *b*á*s*t*ą
 PWGmcCoronalWAssimilation [no-change]: *b*á*s*t*ą
@@ -581,6 +585,7 @@ SC047FinalOi [no-change]: *b*á*θ*ą
 PNWGmcAToUBeforeM [no-change]: *b*á*θ*ą
 PNWGmcLongELowering [no-change]: *b*á*θ*ą
 PNWGmcNStemNLoss [no-change]: *b*á*θ*ą
+PNWGmcFinalHighShort [no-change]: *b*á*θ*ą
 PWGmcEarlyIApocope [no-change]: *b*á*θ*ą
 PWGmcFinalOrLowering [no-change]: *b*á*θ*ą
 PWGmcCoronalWAssimilation [no-change]: *b*á*θ*ą
@@ -721,6 +726,7 @@ SC047FinalOi [no-change]: *b*á*r*d*a*z
 PNWGmcAToUBeforeM [no-change]: *b*á*r*d*a*z
 PNWGmcLongELowering [no-change]: *b*á*r*d*a*z
 PNWGmcNStemNLoss [no-change]: *b*á*r*d*a*z
+PNWGmcFinalHighShort [no-change]: *b*á*r*d*a*z
 PWGmcEarlyIApocope [no-change]: *b*á*r*d*a*z
 PWGmcFinalOrLowering [no-change]: *b*á*r*d*a*z
 PWGmcCoronalWAssimilation [no-change]: *b*á*r*d*a*z
@@ -861,6 +867,7 @@ SC047FinalOi [no-change]: *b*é*b*r*u*z
 PNWGmcAToUBeforeM [no-change]: *b*é*b*r*u*z
 PNWGmcLongELowering [no-change]: *b*é*b*r*u*z
 PNWGmcNStemNLoss [no-change]: *b*é*b*r*u*z
+PNWGmcFinalHighShort [no-change]: *b*é*b*r*u*z
 PWGmcEarlyIApocope [no-change]: *b*é*b*r*u*z
 PWGmcFinalOrLowering [no-change]: *b*é*b*r*u*z
 PWGmcCoronalWAssimilation [no-change]: *b*é*b*r*u*z
@@ -1002,6 +1009,7 @@ SC047FinalOi [no-change]: *b*á*d*j*ē
 PNWGmcAToUBeforeM [no-change]: *b*á*d*j*ē
 PNWGmcLongELowering [no-change]: *b*á*d*j*ē
 PNWGmcNStemNLoss [no-change]: *b*á*d*j*ē
+PNWGmcFinalHighShort [no-change]: *b*á*d*j*ē
 PWGmcEarlyIApocope [no-change]: *b*á*d*j*ē
 PWGmcFinalOrLowering [no-change]: *b*á*d*j*ē
 PWGmcCoronalWAssimilation [no-change]: *b*á*d*j*ē
@@ -1143,6 +1151,7 @@ SC047FinalOi [no-change]: *b*ō*k*ō
 PNWGmcAToUBeforeM [no-change]: *b*ō*k*ō
 PNWGmcLongELowering [no-change]: *b*ō*k*ō
 PNWGmcNStemNLoss [no-change]: *b*ō*k*ō
+PNWGmcFinalHighShort [no-change]: *b*ō*k*ō
 PWGmcEarlyIApocope [no-change]: *b*ō*k*ō
 PWGmcFinalOrLowering [no-change]: *b*ō*k*ō
 PWGmcCoronalWAssimilation [no-change]: *b*ō*k*ō
@@ -1284,6 +1293,7 @@ SC047FinalOi [no-change]: *b*i*g*í*n*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*i*g*í*n*n*a*n*ą
 PNWGmcLongELowering [no-change]: *b*i*g*í*n*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*i*g*í*n*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*i*g*í*n*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*i*g*í*n*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*i*g*í*n*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*i*g*í*n*n*a*n*ą
@@ -1424,6 +1434,7 @@ SC047FinalOi [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *g*a*l*áu*b*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *g*a*l*áu*b*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *g*a*l*áu*b*i*j*a*n*ą
@@ -1564,6 +1575,7 @@ SC047FinalOi [no-change]: *b*á*l*g*i*z
 PNWGmcAToUBeforeM [no-change]: *b*á*l*g*i*z
 PNWGmcLongELowering [no-change]: *b*á*l*g*i*z
 PNWGmcNStemNLoss [no-change]: *b*á*l*g*i*z
+PNWGmcFinalHighShort [no-change]: *b*á*l*g*i*z
 PWGmcEarlyIApocope [no-change]: *b*á*l*g*i*z
 PWGmcFinalOrLowering [no-change]: *b*á*l*g*i*z
 PWGmcCoronalWAssimilation [no-change]: *b*á*l*g*i*z
@@ -1705,6 +1717,7 @@ SC047FinalOi [no-change]: *l*ḗ*w*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*ḗ*w*i*j*a*n*ą
 PNWGmcLongELowering: *l*ā*w*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*ā*w*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*ā*w*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*ā*w*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*ā*w*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ā*w*i*j*a*n*ą
@@ -1846,6 +1859,7 @@ SC047FinalOi [no-change]: *b*ḗ*r*ō
 PNWGmcAToUBeforeM [no-change]: *b*ḗ*r*ō
 PNWGmcLongELowering: *b*ā*r*ō
 PNWGmcNStemNLoss [no-change]: *b*ā*r*ō
+PNWGmcFinalHighShort [no-change]: *b*ā*r*ō
 PWGmcEarlyIApocope [no-change]: *b*ā*r*ō
 PWGmcFinalOrLowering [no-change]: *b*ā*r*ō
 PWGmcCoronalWAssimilation [no-change]: *b*ā*r*ō
@@ -1986,6 +2000,7 @@ SC047FinalOi [no-change]: *b*í*n*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*í*n*d*a*n*ą
 PNWGmcLongELowering [no-change]: *b*í*n*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*í*n*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*í*n*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*í*n*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*í*n*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*í*n*d*a*n*ą
@@ -2127,6 +2142,7 @@ SC047FinalOi [no-change]: *b*ú*r*d*i*z
 PNWGmcAToUBeforeM [no-change]: *b*ú*r*d*i*z
 PNWGmcLongELowering [no-change]: *b*ú*r*d*i*z
 PNWGmcNStemNLoss [no-change]: *b*ú*r*d*i*z
+PNWGmcFinalHighShort [no-change]: *b*ú*r*d*i*z
 PWGmcEarlyIApocope [no-change]: *b*ú*r*d*i*z
 PWGmcFinalOrLowering [no-change]: *b*ú*r*d*i*z
 PWGmcCoronalWAssimilation [no-change]: *b*ú*r*d*i*z
@@ -2267,6 +2283,7 @@ SC047FinalOi [no-change]: *b*l*ō*d*ą
 PNWGmcAToUBeforeM [no-change]: *b*l*ō*d*ą
 PNWGmcLongELowering [no-change]: *b*l*ō*d*ą
 PNWGmcNStemNLoss [no-change]: *b*l*ō*d*ą
+PNWGmcFinalHighShort [no-change]: *b*l*ō*d*ą
 PWGmcEarlyIApocope [no-change]: *b*l*ō*d*ą
 PWGmcFinalOrLowering [no-change]: *b*l*ō*d*ą
 PWGmcCoronalWAssimilation [no-change]: *b*l*ō*d*ą
@@ -2407,6 +2424,7 @@ SC047FinalOi [no-change]: *b*ú*r*d*ą
 PNWGmcAToUBeforeM [no-change]: *b*ú*r*d*ą
 PNWGmcLongELowering [no-change]: *b*ú*r*d*ą
 PNWGmcNStemNLoss [no-change]: *b*ú*r*d*ą
+PNWGmcFinalHighShort [no-change]: *b*ú*r*d*ą
 PWGmcEarlyIApocope [no-change]: *b*ú*r*d*ą
 PWGmcFinalOrLowering [no-change]: *b*ú*r*d*ą
 PWGmcCoronalWAssimilation [no-change]: *b*ú*r*d*ą
@@ -2548,6 +2566,7 @@ SC047FinalOi [no-change]: *b*ái*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*ái*n*ą
 PNWGmcLongELowering [no-change]: *b*ái*n*ą
 PNWGmcNStemNLoss [no-change]: *b*ái*n*ą
+PNWGmcFinalHighShort [no-change]: *b*ái*n*ą
 PWGmcEarlyIApocope [no-change]: *b*ái*n*ą
 PWGmcFinalOrLowering [no-change]: *b*ái*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*ái*n*ą
@@ -2688,6 +2707,7 @@ SC047FinalOi [no-change]: *b*ō*k
 PNWGmcAToUBeforeM [no-change]: *b*ō*k
 PNWGmcLongELowering [no-change]: *b*ō*k
 PNWGmcNStemNLoss [no-change]: *b*ō*k
+PNWGmcFinalHighShort [no-change]: *b*ō*k
 PWGmcEarlyIApocope [no-change]: *b*ō*k
 PWGmcFinalOrLowering [no-change]: *b*ō*k
 PWGmcCoronalWAssimilation [no-change]: *b*ō*k
@@ -2828,6 +2848,7 @@ SC047FinalOi [no-change]: *b*ú*r*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*ú*r*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *b*ú*r*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*ú*r*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*ú*r*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*ú*r*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*ú*r*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*ú*r*ō*j*a*n*ą
@@ -2968,6 +2989,7 @@ SC047FinalOi [no-change]: *b*ō*s*m*a*z
 PNWGmcAToUBeforeM [no-change]: *b*ō*s*m*a*z
 PNWGmcLongELowering [no-change]: *b*ō*s*m*a*z
 PNWGmcNStemNLoss [no-change]: *b*ō*s*m*a*z
+PNWGmcFinalHighShort [no-change]: *b*ō*s*m*a*z
 PWGmcEarlyIApocope [no-change]: *b*ō*s*m*a*z
 PWGmcFinalOrLowering [no-change]: *b*ō*s*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *b*ō*s*m*a*z
@@ -3109,6 +3131,7 @@ SC047FinalOi [no-change]: *b*ō
 PNWGmcAToUBeforeM [no-change]: *b*ō
 PNWGmcLongELowering [no-change]: *b*ō
 PNWGmcNStemNLoss [no-change]: *b*ō
+PNWGmcFinalHighShort [no-change]: *b*ō
 PWGmcEarlyIApocope [no-change]: *b*ō
 PWGmcFinalOrLowering [no-change]: *b*ō
 PWGmcCoronalWAssimilation [no-change]: *b*ō
@@ -3249,6 +3272,7 @@ SC047FinalOi [no-change]: *b*ō*g*u*z
 PNWGmcAToUBeforeM [no-change]: *b*ō*g*u*z
 PNWGmcLongELowering [no-change]: *b*ō*g*u*z
 PNWGmcNStemNLoss [no-change]: *b*ō*g*u*z
+PNWGmcFinalHighShort [no-change]: *b*ō*g*u*z
 PWGmcEarlyIApocope [no-change]: *b*ō*g*u*z
 PWGmcFinalOrLowering [no-change]: *b*ō*g*u*z
 PWGmcCoronalWAssimilation [no-change]: *b*ō*g*u*z
@@ -3390,6 +3414,7 @@ SC047FinalOi [no-change]: *b*áu*g*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*áu*g*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *b*áu*g*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*áu*g*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*áu*g*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*áu*g*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*áu*g*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*áu*g*i*j*a*n*ą
@@ -3530,6 +3555,7 @@ SC047FinalOi [no-change]: *b*ú*g*ô
 PNWGmcAToUBeforeM [no-change]: *b*ú*g*ô
 PNWGmcLongELowering [no-change]: *b*ú*g*ô
 PNWGmcNStemNLoss [no-change]: *b*ú*g*ô
+PNWGmcFinalHighShort [no-change]: *b*ú*g*ô
 PWGmcEarlyIApocope [no-change]: *b*ú*g*ô
 PWGmcFinalOrLowering [no-change]: *b*ú*g*ô
 PWGmcCoronalWAssimilation [no-change]: *b*ú*g*ô
@@ -3670,6 +3696,7 @@ SC047FinalOi [no-change]: *b*ū*r*ą
 PNWGmcAToUBeforeM [no-change]: *b*ū*r*ą
 PNWGmcLongELowering [no-change]: *b*ū*r*ą
 PNWGmcNStemNLoss [no-change]: *b*ū*r*ą
+PNWGmcFinalHighShort [no-change]: *b*ū*r*ą
 PWGmcEarlyIApocope [no-change]: *b*ū*r*ą
 PWGmcFinalOrLowering [no-change]: *b*ū*r*ą
 PWGmcCoronalWAssimilation [no-change]: *b*ū*r*ą
@@ -3810,6 +3837,7 @@ SC047FinalOi [no-change]: *b*r*áu*d*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*áu*d*ą
 PNWGmcLongELowering [no-change]: *b*r*áu*d*ą
 PNWGmcNStemNLoss [no-change]: *b*r*áu*d*ą
+PNWGmcFinalHighShort [no-change]: *b*r*áu*d*ą
 PWGmcEarlyIApocope [no-change]: *b*r*áu*d*ą
 PWGmcFinalOrLowering [no-change]: *b*r*áu*d*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*áu*d*ą
@@ -3950,6 +3978,7 @@ SC047FinalOi [no-change]: *b*r*é*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*é*k*a*n*ą
 PNWGmcLongELowering [no-change]: *b*r*é*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*r*é*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*r*é*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*r*é*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*r*é*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*é*k*a*n*ą
@@ -4091,6 +4120,7 @@ SC047FinalOi [no-change]: *b*r*ō*k*i*z
 PNWGmcAToUBeforeM [no-change]: *b*r*ō*k*i*z
 PNWGmcLongELowering [no-change]: *b*r*ō*k*i*z
 PNWGmcNStemNLoss [no-change]: *b*r*ō*k*i*z
+PNWGmcFinalHighShort [no-change]: *b*r*ō*k*i*z
 PWGmcEarlyIApocope [no-change]: *b*r*ō*k*i*z
 PWGmcFinalOrLowering [no-change]: *b*r*ō*k*i*z
 PWGmcCoronalWAssimilation [no-change]: *b*r*ō*k*i*z
@@ -4231,6 +4261,7 @@ SC047FinalOi [no-change]: *b*r*ū*d*i*z
 PNWGmcAToUBeforeM [no-change]: *b*r*ū*d*i*z
 PNWGmcLongELowering [no-change]: *b*r*ū*d*i*z
 PNWGmcNStemNLoss [no-change]: *b*r*ū*d*i*z
+PNWGmcFinalHighShort [no-change]: *b*r*ū*d*i*z
 PWGmcEarlyIApocope [no-change]: *b*r*ū*d*i*z
 PWGmcFinalOrLowering [no-change]: *b*r*ū*d*i*z
 PWGmcCoronalWAssimilation [no-change]: *b*r*ū*d*i*z
@@ -4371,6 +4402,7 @@ SC047FinalOi [no-change]: *b*r*í*n*g*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*í*n*g*a*n*ą
 PNWGmcLongELowering [no-change]: *b*r*í*n*g*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*r*í*n*g*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*r*í*n*g*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*r*í*n*g*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*r*í*n*g*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*í*n*g*a*n*ą
@@ -4511,6 +4543,7 @@ SC047FinalOi [no-change]: *b*r*ū*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*ū*k*a*n*ą
 PNWGmcLongELowering [no-change]: *b*r*ū*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*r*ū*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*r*ū*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*r*ū*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*r*ū*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*ū*k*a*n*ą
@@ -4651,6 +4684,7 @@ SC047FinalOi [no-change]: *b*r*é*s*t*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*é*s*t*a*n*ą
 PNWGmcLongELowering [no-change]: *b*r*é*s*t*a*n*ą
 PNWGmcNStemNLoss [no-change]: *b*r*é*s*t*a*n*ą
+PNWGmcFinalHighShort [no-change]: *b*r*é*s*t*a*n*ą
 PWGmcEarlyIApocope [no-change]: *b*r*é*s*t*a*n*ą
 PWGmcFinalOrLowering [no-change]: *b*r*é*s*t*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*é*s*t*a*n*ą
@@ -4792,6 +4826,7 @@ SC047FinalOi [no-change]: *k*á*l*b*a*z
 PNWGmcAToUBeforeM [no-change]: *k*á*l*b*a*z
 PNWGmcLongELowering [no-change]: *k*á*l*b*a*z
 PNWGmcNStemNLoss [no-change]: *k*á*l*b*a*z
+PNWGmcFinalHighShort [no-change]: *k*á*l*b*a*z
 PWGmcEarlyIApocope [no-change]: *k*á*l*b*a*z
 PWGmcFinalOrLowering [no-change]: *k*á*l*b*a*z
 PWGmcCoronalWAssimilation [no-change]: *k*á*l*b*a*z
@@ -4932,6 +4967,7 @@ SC047FinalOi [no-change]: *k*é*w*w*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *k*é*w*w*a*n*ą
 PNWGmcLongELowering [no-change]: *k*é*w*w*a*n*ą
 PNWGmcNStemNLoss [no-change]: *k*é*w*w*a*n*ą
+PNWGmcFinalHighShort [no-change]: *k*é*w*w*a*n*ą
 PWGmcEarlyIApocope [no-change]: *k*é*w*w*a*n*ą
 PWGmcFinalOrLowering [no-change]: *k*é*w*w*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *k*é*w*w*a*n*ą
@@ -5072,6 +5108,7 @@ SC047FinalOi [no-change]: *k*l*í*m*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *k*l*í*m*b*a*n*ą
 PNWGmcLongELowering [no-change]: *k*l*í*m*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *k*l*í*m*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *k*l*í*m*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *k*l*í*m*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *k*l*í*m*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *k*l*í*m*b*a*n*ą
@@ -5213,6 +5250,7 @@ SC047FinalOi [no-change]: *r*ú*k*k*a*z
 PNWGmcAToUBeforeM [no-change]: *r*ú*k*k*a*z
 PNWGmcLongELowering [no-change]: *r*ú*k*k*a*z
 PNWGmcNStemNLoss [no-change]: *r*ú*k*k*a*z
+PNWGmcFinalHighShort [no-change]: *r*ú*k*k*a*z
 PWGmcEarlyIApocope [no-change]: *r*ú*k*k*a*z
 PWGmcFinalOrLowering [no-change]: *r*ú*k*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *r*ú*k*k*a*z
@@ -5353,6 +5391,7 @@ SC047FinalOi [no-change]: *k*á*m*b*a*z
 PNWGmcAToUBeforeM [no-change]: *k*á*m*b*a*z
 PNWGmcLongELowering [no-change]: *k*á*m*b*a*z
 PNWGmcNStemNLoss [no-change]: *k*á*m*b*a*z
+PNWGmcFinalHighShort [no-change]: *k*á*m*b*a*z
 PWGmcEarlyIApocope [no-change]: *k*á*m*b*a*z
 PWGmcFinalOrLowering [no-change]: *k*á*m*b*a*z
 PWGmcCoronalWAssimilation [no-change]: *k*á*m*b*a*z
@@ -5494,6 +5533,7 @@ SC047FinalOi [no-change]: *k*ú*r*n*ą
 PNWGmcAToUBeforeM [no-change]: *k*ú*r*n*ą
 PNWGmcLongELowering [no-change]: *k*ú*r*n*ą
 PNWGmcNStemNLoss [no-change]: *k*ú*r*n*ą
+PNWGmcFinalHighShort [no-change]: *k*ú*r*n*ą
 PWGmcEarlyIApocope [no-change]: *k*ú*r*n*ą
 PWGmcFinalOrLowering [no-change]: *k*ú*r*n*ą
 PWGmcCoronalWAssimilation [no-change]: *k*ú*r*n*ą
@@ -5634,6 +5674,7 @@ SC047FinalOi [no-change]: *k*r*ú*p*p*a*z
 PNWGmcAToUBeforeM [no-change]: *k*r*ú*p*p*a*z
 PNWGmcLongELowering [no-change]: *k*r*ú*p*p*a*z
 PNWGmcNStemNLoss [no-change]: *k*r*ú*p*p*a*z
+PNWGmcFinalHighShort [no-change]: *k*r*ú*p*p*a*z
 PWGmcEarlyIApocope [no-change]: *k*r*ú*p*p*a*z
 PWGmcFinalOrLowering [no-change]: *k*r*ú*p*p*a*z
 PWGmcCoronalWAssimilation [no-change]: *k*r*ú*p*p*a*z
@@ -5774,6 +5815,7 @@ SC047FinalOi [no-change]: *d*á*l*a*z
 PNWGmcAToUBeforeM [no-change]: *d*á*l*a*z
 PNWGmcLongELowering [no-change]: *d*á*l*a*z
 PNWGmcNStemNLoss [no-change]: *d*á*l*a*z
+PNWGmcFinalHighShort [no-change]: *d*á*l*a*z
 PWGmcEarlyIApocope [no-change]: *d*á*l*a*z
 PWGmcFinalOrLowering [no-change]: *d*á*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *d*á*l*a*z
@@ -5915,6 +5957,7 @@ SC047FinalOi [no-change]: *s*k*ú*t*i*l*a*z
 PNWGmcAToUBeforeM [no-change]: *s*k*ú*t*i*l*a*z
 PNWGmcLongELowering [no-change]: *s*k*ú*t*i*l*a*z
 PNWGmcNStemNLoss [no-change]: *s*k*ú*t*i*l*a*z
+PNWGmcFinalHighShort [no-change]: *s*k*ú*t*i*l*a*z
 PWGmcEarlyIApocope [no-change]: *s*k*ú*t*i*l*a*z
 PWGmcFinalOrLowering [no-change]: *s*k*ú*t*i*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*k*ú*t*i*l*a*z
@@ -6055,6 +6098,7 @@ SC047FinalOi [no-change]: *d*á*g*a*z
 PNWGmcAToUBeforeM [no-change]: *d*á*g*a*z
 PNWGmcLongELowering [no-change]: *d*á*g*a*z
 PNWGmcNStemNLoss [no-change]: *d*á*g*a*z
+PNWGmcFinalHighShort [no-change]: *d*á*g*a*z
 PWGmcEarlyIApocope [no-change]: *d*á*g*a*z
 PWGmcFinalOrLowering [no-change]: *d*á*g*a*z
 PWGmcCoronalWAssimilation [no-change]: *d*á*g*a*z
@@ -6195,6 +6239,7 @@ SC047FinalOi [no-change]: *d*ái*l*i*z
 PNWGmcAToUBeforeM [no-change]: *d*ái*l*i*z
 PNWGmcLongELowering [no-change]: *d*ái*l*i*z
 PNWGmcNStemNLoss [no-change]: *d*ái*l*i*z
+PNWGmcFinalHighShort [no-change]: *d*ái*l*i*z
 PWGmcEarlyIApocope [no-change]: *d*ái*l*i*z
 PWGmcFinalOrLowering [no-change]: *d*ái*l*i*z
 PWGmcCoronalWAssimilation [no-change]: *d*ái*l*i*z
@@ -6336,6 +6381,7 @@ SC047FinalOi [no-change]: *d*ḗ*d*i*z
 PNWGmcAToUBeforeM [no-change]: *d*ḗ*d*i*z
 PNWGmcLongELowering: *d*ā*d*i*z
 PNWGmcNStemNLoss [no-change]: *d*ā*d*i*z
+PNWGmcFinalHighShort [no-change]: *d*ā*d*i*z
 PWGmcEarlyIApocope [no-change]: *d*ā*d*i*z
 PWGmcFinalOrLowering [no-change]: *d*ā*d*i*z
 PWGmcCoronalWAssimilation [no-change]: *d*ā*d*i*z
@@ -6476,6 +6522,7 @@ SC047FinalOi [no-change]: *d*éu*z*ô
 PNWGmcAToUBeforeM [no-change]: *d*éu*z*ô
 PNWGmcLongELowering [no-change]: *d*éu*z*ô
 PNWGmcNStemNLoss [no-change]: *d*éu*z*ô
+PNWGmcFinalHighShort [no-change]: *d*éu*z*ô
 PWGmcEarlyIApocope [no-change]: *d*éu*z*ô
 PWGmcFinalOrLowering [no-change]: *d*éu*z*ô
 PWGmcCoronalWAssimilation [no-change]: *d*éu*z*ô
@@ -6616,6 +6663,7 @@ SC047FinalOi [no-change]: *d*á*w*w*ō
 PNWGmcAToUBeforeM [no-change]: *d*á*w*w*ō
 PNWGmcLongELowering [no-change]: *d*á*w*w*ō
 PNWGmcNStemNLoss [no-change]: *d*á*w*w*ō
+PNWGmcFinalHighShort [no-change]: *d*á*w*w*ō
 PWGmcEarlyIApocope [no-change]: *d*á*w*w*ō
 PWGmcFinalOrLowering [no-change]: *d*á*w*w*ō
 PWGmcCoronalWAssimilation [no-change]: *d*á*w*w*ō
@@ -6756,6 +6804,7 @@ SC047FinalOi [no-change]: *d*ō*n*ą
 PNWGmcAToUBeforeM [no-change]: *d*ō*n*ą
 PNWGmcLongELowering [no-change]: *d*ō*n*ą
 PNWGmcNStemNLoss [no-change]: *d*ō*n*ą
+PNWGmcFinalHighShort [no-change]: *d*ō*n*ą
 PWGmcEarlyIApocope [no-change]: *d*ō*n*ą
 PWGmcFinalOrLowering [no-change]: *d*ō*n*ą
 PWGmcCoronalWAssimilation [no-change]: *d*ō*n*ą
@@ -6897,6 +6946,7 @@ SC047FinalOi [no-change]: *d*ú*r*ą
 PNWGmcAToUBeforeM [no-change]: *d*ú*r*ą
 PNWGmcLongELowering [no-change]: *d*ú*r*ą
 PNWGmcNStemNLoss [no-change]: *d*ú*r*ą
+PNWGmcFinalHighShort [no-change]: *d*ú*r*ą
 PWGmcEarlyIApocope [no-change]: *d*ú*r*ą
 PWGmcFinalOrLowering [no-change]: *d*ú*r*ą
 PWGmcCoronalWAssimilation [no-change]: *d*ú*r*ą
@@ -7037,6 +7087,7 @@ SC047FinalOi [no-change]: *d*ái*g*a*z
 PNWGmcAToUBeforeM [no-change]: *d*ái*g*a*z
 PNWGmcLongELowering [no-change]: *d*ái*g*a*z
 PNWGmcNStemNLoss [no-change]: *d*ái*g*a*z
+PNWGmcFinalHighShort [no-change]: *d*ái*g*a*z
 PWGmcEarlyIApocope [no-change]: *d*ái*g*a*z
 PWGmcFinalOrLowering [no-change]: *d*ái*g*a*z
 PWGmcCoronalWAssimilation [no-change]: *d*ái*g*a*z
@@ -7177,6 +7228,7 @@ SC047FinalOi [no-change]: *d*r*áu*m*a*z
 PNWGmcAToUBeforeM [no-change]: *d*r*áu*m*a*z
 PNWGmcLongELowering [no-change]: *d*r*áu*m*a*z
 PNWGmcNStemNLoss [no-change]: *d*r*áu*m*a*z
+PNWGmcFinalHighShort [no-change]: *d*r*áu*m*a*z
 PWGmcEarlyIApocope [no-change]: *d*r*áu*m*a*z
 PWGmcFinalOrLowering [no-change]: *d*r*áu*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *d*r*áu*m*a*z
@@ -7317,6 +7369,7 @@ SC047FinalOi [no-change]: *d*r*á*n*k*i*z
 PNWGmcAToUBeforeM [no-change]: *d*r*á*n*k*i*z
 PNWGmcLongELowering [no-change]: *d*r*á*n*k*i*z
 PNWGmcNStemNLoss [no-change]: *d*r*á*n*k*i*z
+PNWGmcFinalHighShort [no-change]: *d*r*á*n*k*i*z
 PWGmcEarlyIApocope [no-change]: *d*r*á*n*k*i*z
 PWGmcFinalOrLowering [no-change]: *d*r*á*n*k*i*z
 PWGmcCoronalWAssimilation [no-change]: *d*r*á*n*k*i*z
@@ -7457,6 +7510,7 @@ SC047FinalOi [no-change]: *d*r*í*n*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *d*r*í*n*k*a*n*ą
 PNWGmcLongELowering [no-change]: *d*r*í*n*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *d*r*í*n*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *d*r*í*n*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *d*r*í*n*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *d*r*í*n*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *d*r*í*n*k*a*n*ą
@@ -7597,6 +7651,7 @@ SC047FinalOi [no-change]: *d*r*ḯ*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *d*r*ḯ*b*a*n*ą
 PNWGmcLongELowering [no-change]: *d*r*ḯ*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *d*r*ḯ*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *d*r*ḯ*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *d*r*ḯ*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *d*r*ḯ*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *d*r*ḯ*b*a*n*ą
@@ -7737,6 +7792,7 @@ SC047FinalOi [no-change]: *é*r*θ*ō*n
 PNWGmcAToUBeforeM [no-change]: *é*r*θ*ō*n
 PNWGmcLongELowering [no-change]: *é*r*θ*ō*n
 PNWGmcNStemNLoss: *é*r*θ*ǭ
+PNWGmcFinalHighShort [no-change]: *é*r*θ*ǭ
 PWGmcEarlyIApocope [no-change]: *é*r*θ*ǭ
 PWGmcFinalOrLowering [no-change]: *é*r*θ*ǭ
 PWGmcCoronalWAssimilation [no-change]: *é*r*θ*ǭ
@@ -7877,6 +7933,7 @@ SC047FinalOi [no-change]: *é*t*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *é*t*a*n*ą
 PNWGmcLongELowering [no-change]: *é*t*a*n*ą
 PNWGmcNStemNLoss [no-change]: *é*t*a*n*ą
+PNWGmcFinalHighShort [no-change]: *é*t*a*n*ą
 PWGmcEarlyIApocope [no-change]: *é*t*a*n*ą
 PWGmcFinalOrLowering [no-change]: *é*t*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *é*t*a*n*ą
@@ -8017,6 +8074,7 @@ SC047FinalOi [no-change]: *ḗ*l*a*z
 PNWGmcAToUBeforeM [no-change]: *ḗ*l*a*z
 PNWGmcLongELowering: *ā*l*a*z
 PNWGmcNStemNLoss [no-change]: *ā*l*a*z
+PNWGmcFinalHighShort [no-change]: *ā*l*a*z
 PWGmcEarlyIApocope [no-change]: *ā*l*a*z
 PWGmcFinalOrLowering [no-change]: *ā*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *ā*l*a*z
@@ -8157,6 +8215,7 @@ SC047FinalOi [no-change]: *f*á*l*l*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*á*l*l*a*n*ą
 PNWGmcLongELowering [no-change]: *f*á*l*l*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*á*l*l*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*á*l*l*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*á*l*l*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*á*l*l*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*á*l*l*a*n*ą
@@ -8298,6 +8357,7 @@ SC047FinalOi [no-change]: *f*á*r*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*á*r*a*n*ą
 PNWGmcLongELowering [no-change]: *f*á*r*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*á*r*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*á*r*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*á*r*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*á*r*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*á*r*a*n*ą
@@ -8438,6 +8498,7 @@ SC047FinalOi [no-change]: *f*á*d*ē*r
 PNWGmcAToUBeforeM [no-change]: *f*á*d*ē*r
 PNWGmcLongELowering [no-change]: *f*á*d*ē*r
 PNWGmcNStemNLoss [no-change]: *f*á*d*ē*r
+PNWGmcFinalHighShort [no-change]: *f*á*d*ē*r
 PWGmcEarlyIApocope [no-change]: *f*á*d*ē*r
 PWGmcFinalOrLowering [no-change]: *f*á*d*ē*r
 PWGmcCoronalWAssimilation [no-change]: *f*á*d*ē*r
@@ -8579,6 +8640,7 @@ SC047FinalOi [no-change]: *f*é*l*l*ą
 PNWGmcAToUBeforeM [no-change]: *f*é*l*l*ą
 PNWGmcLongELowering [no-change]: *f*é*l*l*ą
 PNWGmcNStemNLoss [no-change]: *f*é*l*l*ą
+PNWGmcFinalHighShort [no-change]: *f*é*l*l*ą
 PWGmcEarlyIApocope [no-change]: *f*é*l*l*ą
 PWGmcFinalOrLowering [no-change]: *f*é*l*l*ą
 PWGmcCoronalWAssimilation [no-change]: *f*é*l*l*ą
@@ -8720,6 +8782,7 @@ SC047FinalOi [no-change]: *f*á*r*n*a*z
 PNWGmcAToUBeforeM [no-change]: *f*á*r*n*a*z
 PNWGmcLongELowering [no-change]: *f*á*r*n*a*z
 PNWGmcNStemNLoss [no-change]: *f*á*r*n*a*z
+PNWGmcFinalHighShort [no-change]: *f*á*r*n*a*z
 PWGmcEarlyIApocope [no-change]: *f*á*r*n*a*z
 PWGmcFinalOrLowering [no-change]: *f*á*r*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*á*r*n*a*z
@@ -8840,6 +8903,148 @@ OEWsPalatalGlide [no-change]: *f*ea*r*n
 OldEnglishRemoveStars: fearn
 OldEnglishSurface [no-change]: fearn
 
+--- fetter ---
+PROTO: *bándī
+EXPECTED: bend
+OUTPUTS: bend
+NOTE: Singular glossary citation bend ‘fetter’ in Ælfric’s Vocabulary; Wright–Wülcker I col.108 l.10.
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *b*á*n*d*ī
+PGmcGmSimplification [no-change]: *b*á*n*d*ī
+PGmcNasalLossBeforeX [no-change]: *b*á*n*d*ī
+RootNounNomZLoss [no-change]: *b*á*n*d*ī
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *b*á*n*d*ī
+SC047FinalOi [no-change]: *b*á*n*d*ī
+PNWGmcAToUBeforeM [no-change]: *b*á*n*d*ī
+PNWGmcLongELowering [no-change]: *b*á*n*d*ī
+PNWGmcNStemNLoss [no-change]: *b*á*n*d*ī
+PNWGmcFinalHighShort: *b*á*n*d*i
+PWGmcEarlyIApocope [no-change]: *b*á*n*d*i
+PWGmcFinalOrLowering [no-change]: *b*á*n*d*i
+PWGmcCoronalWAssimilation [no-change]: *b*á*n*d*i
+OEWWSimplification [no-change]: *b*á*n*d*i
+PWGmcIjContraction [no-change]: *b*á*n*d*i
+PNWGmcULowering [no-change]: *b*á*n*d*i
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *b*á*n*d*i
+PNWGmcFinalLongORaising [no-change]: *b*á*n*d*i
+EAFFinalZDeletion [no-change]: *b*á*n*d*i
+PWGmcFinalBareALoss [no-change]: *b*á*n*d*i
+FON [no-change]: *b*á*n*d*i
+OEHeavySyllableNasalApocope [no-change]: *b*á*n*d*i
+FNG [no-change]: *b*á*n*d*i
+PWGmcJGemination [no-change]: *b*á*n*d*i
+EarlyDorsalWLossU [no-change]: *b*á*n*d*i
+PWGmcSyllabicJ [no-change]: *b*á*n*d*i
+PNWGmcPreconsonantalXLoss [no-change]: *b*á*n*d*i
+EAFLThVoicing [no-change]: *b*á*n*d*i
+PWGmcDentalHardening [no-change]: *b*á*n*d*i
+FW [no-change]: *b*á*n*d*i
+PNWGmcILowering [no-change]: *b*á*n*d*i
+PNWGmcStressedMonosyllableORaising [no-change]: *b*á*n*d*i
+PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*n*d*i
+MonosyllabicFinalZLoss [no-change]: *b*á*n*d*i
+EAFRhotacism [no-change]: *b*á*n*d*i
+PNWGmcMnDissimilation [no-change]: *b*á*n*d*i
+EAFNasalSpirantLengthening [no-change]: *b*á*n*d*i
+EAFNasalSpirantLoss [no-change]: *b*á*n*d*i
+EAFHiatusWInsertion [no-change]: *b*á*n*d*i
+EAFLongANasalRounding [no-change]: *b*á*n*d*i
+EAFNasalizedLowRounding [no-change]: *b*á*n*d*i
+EAFLongAFronting [no-change]: *b*á*n*d*i
+OEStressFootContext [no-change]: *b*á*n*d*i
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *b*á*n*d*i
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *b*á*n*d*i
+OEAuBrightening [no-change]: *b*á*n*d*i
+OEEwLongDiphthong [no-change]: *b*á*n*d*i
+OEJWWSimplification [no-change]: *b*á*n*d*i
+OEJGlideIO [no-change]: *b*á*n*d*i
+OEDiphthongLeveling [no-change]: *b*á*n*d*i
+SC047NarrowAw [no-change]: *b*á*n*d*i
+OECompoundLinkingSyncope [no-change]: *b*á*n*d*i
+OEStripSecondaryStress [no-change]: *b*á*n*d*i
+OEInterStressRaising [no-change]: *b*á*n*d*i
+OEWICombinativeUUmlaut [no-change]: *b*á*n*d*i
+NWGmcInStemNLoss [no-change]: *b*á*n*d*i
+PWGmcSurvivingBimoricOUnrounding [no-change]: *b*á*n*d*i
+EAFBrighteningUnstressed [no-change]: *b*á*n*d*i
+EAFBrightening [no-change]: *b*á*n*d*i
+EAFBrighteningLongFinal [no-change]: *b*á*n*d*i
+OEBreaking [no-change]: *b*á*n*d*i
+OEVelarFricativePalatalization [no-change]: *b*á*n*d*i
+OEARestoration [no-change]: *b*á*n*d*i
+OESecondaryNasalization [no-change]: *b*á*n*d*i
+SieversLawSyncope [no-change]: *b*á*n*d*i
+OESkPalatalization [no-change]: *b*á*n*d*i
+OEVelarPalatalization [no-change]: *b*á*n*d*i
+OEPrefixAReduction [no-change]: *b*á*n*d*i
+OEPostVelarWLoss [no-change]: *b*á*n*d*i
+OEWsPalatalDiphthongization [no-change]: *b*á*n*d*i
+OEIUmlaut: *b*e*n*d*i
+OEWLossBeforeI [no-change]: *b*e*n*d*i
+SC047FinalIi [no-change]: *b*e*n*d*i
+OELatePalatalDiphthong [no-change]: *b*e*n*d*i
+OEJClusterCoalescence [no-change]: *b*e*n*d*i
+OEBackMutation [no-change]: *b*e*n*d*i
+OEWsPalatalUmlaut [no-change]: *b*e*n*d*i
+OEWeakTailNasalLoss [no-change]: *b*e*n*d*i
+OEWeightMarkers [no-change]: *b*e*n*d*i
+OENonHighSyn [no-change]: *b*e*n*d*i
+PGmcBAllophony [no-change]: *b*e*n*d*i
+OEMedLongShort [no-change]: *b*e*n*d*i
+OEHighVowelApocope: *b*e*n*d
+OEMedialSyncope [no-change]: *b*e*n*d
+OEHighLinkSyncope [no-change]: *b*e*n*d
+OELAdjacentSyncope [no-change]: *b*e*n*d
+OEHighStressDecode [no-change]: *b*e*n*d
+OEDentalAssimilation [no-change]: *b*e*n*d
+OEPreconsonantalDegemination [no-change]: *b*e*n*d
+OEEarlyOShortening [no-change]: *b*e*n*d
+OEUnstressedFrontingEarly [no-change]: *b*e*n*d
+OELateOShortening [no-change]: *b*e*n*d
+OEMedUnstressedORaising [no-change]: *b*e*n*d
+OEFinalUnstressedOLowering [no-change]: *b*e*n*d
+OEUnstressedLongVowelShortening [no-change]: *b*e*n*d
+OEUnstressedAEMerger [no-change]: *b*e*n*d
+OEMedUnstressedILowering1 [no-change]: *b*e*n*d
+OEMedUnstressedILowering [no-change]: *b*e*n*d
+OEMedUnstressedULowering [no-change]: *b*e*n*d
+OEPrefixIReduction [no-change]: *b*e*n*d
+OEWeakTailReduction [no-change]: *b*e*n*d
+OEJLossAfterHeavy [no-change]: *b*e*n*d
+OEFinalGeminateSimplification [no-change]: *b*e*n*d
+OEJStrengtheningAfterFrontDiphthong [no-change]: *b*e*n*d
+OEIntervocalicJVocalization [no-change]: *b*e*n*d
+OEUnstressedEIContraction [no-change]: *b*e*n*d
+OEWeightCleanup [no-change]: *b*e*n*d
+OEHLoss [no-change]: *b*e*n*d
+OEContraction [no-change]: *b*e*n*d
+OERMetathesis [no-change]: *b*e*n*d
+OEEpentheticVowel [no-change]: *b*e*n*d
+OELateUnstressedAgSuffix [no-change]: *b*e*n*d
+OEPalatalFricativeMerger [no-change]: *b*e*n*d
+OECjCleanup [no-change]: *b*e*n*d
+OEXsMerge [no-change]: *b*e*n*d
+OEWsIoMerger [no-change]: *b*e*n*d
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography [no-change]: *b*e*n*d
+OEWsPalatalGlide [no-change]: *b*e*n*d
+OldEnglishRemoveStars: bend
+OldEnglishSurface [no-change]: bend
+
 --- field ---
 PROTO: *félθuz
 EXPECTED: feld
@@ -8861,6 +9066,7 @@ SC047FinalOi [no-change]: *f*é*l*θ*u*z
 PNWGmcAToUBeforeM [no-change]: *f*é*l*θ*u*z
 PNWGmcLongELowering [no-change]: *f*é*l*θ*u*z
 PNWGmcNStemNLoss [no-change]: *f*é*l*θ*u*z
+PNWGmcFinalHighShort [no-change]: *f*é*l*θ*u*z
 PWGmcEarlyIApocope [no-change]: *f*é*l*θ*u*z
 PWGmcFinalOrLowering [no-change]: *f*é*l*θ*u*z
 PWGmcCoronalWAssimilation [no-change]: *f*é*l*θ*u*z
@@ -9001,6 +9207,7 @@ SC047FinalOi [no-change]: *f*é*x*t*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*é*x*t*a*n*ą
 PNWGmcLongELowering [no-change]: *f*é*x*t*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*é*x*t*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*é*x*t*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*é*x*t*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*é*x*t*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*é*x*t*a*n*ą
@@ -9142,6 +9349,7 @@ SC047FinalOi [no-change]: *s*ḯ*x
 PNWGmcAToUBeforeM [no-change]: *s*ḯ*x
 PNWGmcLongELowering [no-change]: *s*ḯ*x
 PNWGmcNStemNLoss [no-change]: *s*ḯ*x
+PNWGmcFinalHighShort [no-change]: *s*ḯ*x
 PWGmcEarlyIApocope [no-change]: *s*ḯ*x
 PWGmcFinalOrLowering [no-change]: *s*ḯ*x
 PWGmcCoronalWAssimilation [no-change]: *s*ḯ*x
@@ -9283,6 +9491,7 @@ SC047FinalOi [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcAToUBeforeM [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcLongELowering [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcNStemNLoss [no-change]: *f*ū*l*i*θ*ǭ
+PNWGmcFinalHighShort [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcEarlyIApocope [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcFinalOrLowering [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcCoronalWAssimilation [no-change]: *f*ū*l*i*θ*ǭ
@@ -9423,6 +9632,7 @@ SC047FinalOi [no-change]: *f*í*n*g*r*a*z
 PNWGmcAToUBeforeM [no-change]: *f*í*n*g*r*a*z
 PNWGmcLongELowering [no-change]: *f*í*n*g*r*a*z
 PNWGmcNStemNLoss [no-change]: *f*í*n*g*r*a*z
+PNWGmcFinalHighShort [no-change]: *f*í*n*g*r*a*z
 PWGmcEarlyIApocope [no-change]: *f*í*n*g*r*a*z
 PWGmcFinalOrLowering [no-change]: *f*í*n*g*r*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*í*n*g*r*a*z
@@ -9563,6 +9773,7 @@ SC047FinalOi [no-change]: *f*í*s*k*a*z
 PNWGmcAToUBeforeM [no-change]: *f*í*s*k*a*z
 PNWGmcLongELowering [no-change]: *f*í*s*k*a*z
 PNWGmcNStemNLoss [no-change]: *f*í*s*k*a*z
+PNWGmcFinalHighShort [no-change]: *f*í*s*k*a*z
 PWGmcEarlyIApocope [no-change]: *f*í*s*k*a*z
 PWGmcFinalOrLowering [no-change]: *f*í*s*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*í*s*k*a*z
@@ -9703,6 +9914,7 @@ SC047FinalOi [no-change]: *f*ū*x*s*t*i*z
 PNWGmcAToUBeforeM [no-change]: *f*ū*x*s*t*i*z
 PNWGmcLongELowering [no-change]: *f*ū*x*s*t*i*z
 PNWGmcNStemNLoss [no-change]: *f*ū*x*s*t*i*z
+PNWGmcFinalHighShort [no-change]: *f*ū*x*s*t*i*z
 PWGmcEarlyIApocope [no-change]: *f*ū*x*s*t*i*z
 PWGmcFinalOrLowering [no-change]: *f*ū*x*s*t*i*z
 PWGmcCoronalWAssimilation [no-change]: *f*ū*x*s*t*i*z
@@ -9844,6 +10056,7 @@ SC047FinalOi [no-change]: *f*l*á*s*k*ō*n*i*z
 PNWGmcAToUBeforeM [no-change]: *f*l*á*s*k*ō*n*i*z
 PNWGmcLongELowering [no-change]: *f*l*á*s*k*ō*n*i*z
 PNWGmcNStemNLoss [no-change]: *f*l*á*s*k*ō*n*i*z
+PNWGmcFinalHighShort [no-change]: *f*l*á*s*k*ō*n*i*z
 PWGmcEarlyIApocope: *f*l*á*s*k*ō*n*z
 PWGmcFinalOrLowering [no-change]: *f*l*á*s*k*ō*n*z
 PWGmcCoronalWAssimilation [no-change]: *f*l*á*s*k*ō*n*z
@@ -9984,6 +10197,7 @@ SC047FinalOi [no-change]: *f*l*á*x*s*ą
 PNWGmcAToUBeforeM [no-change]: *f*l*á*x*s*ą
 PNWGmcLongELowering [no-change]: *f*l*á*x*s*ą
 PNWGmcNStemNLoss [no-change]: *f*l*á*x*s*ą
+PNWGmcFinalHighShort [no-change]: *f*l*á*x*s*ą
 PWGmcEarlyIApocope [no-change]: *f*l*á*x*s*ą
 PWGmcFinalOrLowering [no-change]: *f*l*á*x*s*ą
 PWGmcCoronalWAssimilation [no-change]: *f*l*á*x*s*ą
@@ -10124,6 +10338,7 @@ SC047FinalOi [no-change]: *f*l*áu*x
 PNWGmcAToUBeforeM [no-change]: *f*l*áu*x
 PNWGmcLongELowering [no-change]: *f*l*áu*x
 PNWGmcNStemNLoss [no-change]: *f*l*áu*x
+PNWGmcFinalHighShort [no-change]: *f*l*áu*x
 PWGmcEarlyIApocope [no-change]: *f*l*áu*x
 PWGmcFinalOrLowering [no-change]: *f*l*áu*x
 PWGmcCoronalWAssimilation [no-change]: *f*l*áu*x
@@ -10264,6 +10479,7 @@ SC047FinalOi [no-change]: *f*l*éu*x*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*l*éu*x*a*n*ą
 PNWGmcLongELowering [no-change]: *f*l*éu*x*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*l*éu*x*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*l*éu*x*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*l*éu*x*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*l*éu*x*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*l*éu*x*a*n*ą
@@ -10404,6 +10620,7 @@ SC047FinalOi [no-change]: *f*l*ái*s*k*i*z
 PNWGmcAToUBeforeM [no-change]: *f*l*ái*s*k*i*z
 PNWGmcLongELowering [no-change]: *f*l*ái*s*k*i*z
 PNWGmcNStemNLoss [no-change]: *f*l*ái*s*k*i*z
+PNWGmcFinalHighShort [no-change]: *f*l*ái*s*k*i*z
 PWGmcEarlyIApocope [no-change]: *f*l*ái*s*k*i*z
 PWGmcFinalOrLowering [no-change]: *f*l*ái*s*k*i*z
 PWGmcCoronalWAssimilation [no-change]: *f*l*ái*s*k*i*z
@@ -10544,6 +10761,7 @@ SC047FinalOi [no-change]: *f*l*ō*d*u*z
 PNWGmcAToUBeforeM [no-change]: *f*l*ō*d*u*z
 PNWGmcLongELowering [no-change]: *f*l*ō*d*u*z
 PNWGmcNStemNLoss [no-change]: *f*l*ō*d*u*z
+PNWGmcFinalHighShort [no-change]: *f*l*ō*d*u*z
 PWGmcEarlyIApocope [no-change]: *f*l*ō*d*u*z
 PWGmcFinalOrLowering [no-change]: *f*l*ō*d*u*z
 PWGmcCoronalWAssimilation [no-change]: *f*l*ō*d*u*z
@@ -10685,6 +10903,7 @@ SC047FinalOi [no-change]: *f*l*éu*g*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*l*éu*g*a*n*ą
 PNWGmcLongELowering [no-change]: *f*l*éu*g*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*l*éu*g*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*l*éu*g*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*l*éu*g*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*l*éu*g*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*l*éu*g*a*n*ą
@@ -10825,6 +11044,7 @@ SC047FinalOi [no-change]: *f*ú*l*ô
 PNWGmcAToUBeforeM [no-change]: *f*ú*l*ô
 PNWGmcLongELowering [no-change]: *f*ú*l*ô
 PNWGmcNStemNLoss [no-change]: *f*ú*l*ô
+PNWGmcFinalHighShort [no-change]: *f*ú*l*ô
 PWGmcEarlyIApocope [no-change]: *f*ú*l*ô
 PWGmcFinalOrLowering [no-change]: *f*ú*l*ô
 PWGmcCoronalWAssimilation [no-change]: *f*ú*l*ô
@@ -10965,6 +11185,7 @@ SC047FinalOi [no-change]: *f*ō*d*r*ą
 PNWGmcAToUBeforeM [no-change]: *f*ō*d*r*ą
 PNWGmcLongELowering [no-change]: *f*ō*d*r*ą
 PNWGmcNStemNLoss [no-change]: *f*ō*d*r*ą
+PNWGmcFinalHighShort [no-change]: *f*ō*d*r*ą
 PWGmcEarlyIApocope [no-change]: *f*ō*d*r*ą
 PWGmcFinalOrLowering [no-change]: *f*ō*d*r*ą
 PWGmcCoronalWAssimilation [no-change]: *f*ō*d*r*ą
@@ -11105,6 +11326,7 @@ SC047FinalOi [no-change]: *f*á*l*θ*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*á*l*θ*a*n*ą
 PNWGmcLongELowering [no-change]: *f*á*l*θ*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*á*l*θ*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*á*l*θ*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*á*l*θ*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*á*l*θ*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*á*l*θ*a*n*ą
@@ -11245,6 +11467,7 @@ SC047FinalOi [no-change]: *f*ú*l*k*ą
 PNWGmcAToUBeforeM [no-change]: *f*ú*l*k*ą
 PNWGmcLongELowering [no-change]: *f*ú*l*k*ą
 PNWGmcNStemNLoss [no-change]: *f*ú*l*k*ą
+PNWGmcFinalHighShort [no-change]: *f*ú*l*k*ą
 PWGmcEarlyIApocope [no-change]: *f*ú*l*k*ą
 PWGmcFinalOrLowering [no-change]: *f*ú*l*k*ą
 PWGmcCoronalWAssimilation [no-change]: *f*ú*l*k*ą
@@ -11386,6 +11609,7 @@ SC047FinalOi [no-change]: *l*éu*s*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*éu*s*a*n*ą
 PNWGmcLongELowering [no-change]: *l*éu*s*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*éu*s*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*éu*s*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*éu*s*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*éu*s*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*éu*s*a*n*ą
@@ -11526,6 +11750,7 @@ SC047FinalOi [no-change]: *f*é*d*w*ō*r
 PNWGmcAToUBeforeM [no-change]: *f*é*d*w*ō*r
 PNWGmcLongELowering [no-change]: *f*é*d*w*ō*r
 PNWGmcNStemNLoss [no-change]: *f*é*d*w*ō*r
+PNWGmcFinalHighShort [no-change]: *f*é*d*w*ō*r
 PWGmcEarlyIApocope [no-change]: *f*é*d*w*ō*r
 PWGmcFinalOrLowering: *f*é*d*w*a*r
 PWGmcCoronalWAssimilation: *f*é*w*w*a*r
@@ -11666,6 +11891,7 @@ SC047FinalOi [no-change]: *f*ú*x*s*a*z
 PNWGmcAToUBeforeM [no-change]: *f*ú*x*s*a*z
 PNWGmcLongELowering [no-change]: *f*ú*x*s*a*z
 PNWGmcNStemNLoss [no-change]: *f*ú*x*s*a*z
+PNWGmcFinalHighShort [no-change]: *f*ú*x*s*a*z
 PWGmcEarlyIApocope [no-change]: *f*ú*x*s*a*z
 PWGmcFinalOrLowering [no-change]: *f*ú*x*s*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*ú*x*s*a*z
@@ -11806,6 +12032,7 @@ SC047FinalOi [no-change]: *f*r*éu*s*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*r*éu*s*a*n*ą
 PNWGmcLongELowering [no-change]: *f*r*éu*s*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*r*éu*s*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*r*éu*s*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*r*éu*s*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*r*éu*s*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*r*éu*s*a*n*ą
@@ -11946,6 +12173,7 @@ SC047FinalOi [no-change]: *f*r*í*j*ō*n*d*z
 PNWGmcAToUBeforeM [no-change]: *f*r*í*j*ō*n*d*z
 PNWGmcLongELowering [no-change]: *f*r*í*j*ō*n*d*z
 PNWGmcNStemNLoss [no-change]: *f*r*í*j*ō*n*d*z
+PNWGmcFinalHighShort [no-change]: *f*r*í*j*ō*n*d*z
 PWGmcEarlyIApocope [no-change]: *f*r*í*j*ō*n*d*z
 PWGmcFinalOrLowering [no-change]: *f*r*í*j*ō*n*d*z
 PWGmcCoronalWAssimilation [no-change]: *f*r*í*j*ō*n*d*z
@@ -12086,6 +12314,7 @@ SC047FinalOi [no-change]: *f*r*ú*s*t*ą
 PNWGmcAToUBeforeM [no-change]: *f*r*ú*s*t*ą
 PNWGmcLongELowering [no-change]: *f*r*ú*s*t*ą
 PNWGmcNStemNLoss [no-change]: *f*r*ú*s*t*ą
+PNWGmcFinalHighShort [no-change]: *f*r*ú*s*t*ą
 PWGmcEarlyIApocope [no-change]: *f*r*ú*s*t*ą
 PWGmcFinalOrLowering [no-change]: *f*r*ú*s*t*ą
 PWGmcCoronalWAssimilation [no-change]: *f*r*ú*s*t*ą
@@ -12226,6 +12455,7 @@ SC047FinalOi [no-change]: *f*ú*r*x
 PNWGmcAToUBeforeM [no-change]: *f*ú*r*x
 PNWGmcLongELowering [no-change]: *f*ú*r*x
 PNWGmcNStemNLoss [no-change]: *f*ú*r*x
+PNWGmcFinalHighShort [no-change]: *f*ú*r*x
 PWGmcEarlyIApocope [no-change]: *f*ú*r*x
 PWGmcFinalOrLowering [no-change]: *f*ú*r*x
 PWGmcCoronalWAssimilation [no-change]: *f*ú*r*x
@@ -12367,6 +12597,7 @@ SC047FinalOi [no-change]: *g*á*n*g*a*z
 PNWGmcAToUBeforeM [no-change]: *g*á*n*g*a*z
 PNWGmcLongELowering [no-change]: *g*á*n*g*a*z
 PNWGmcNStemNLoss [no-change]: *g*á*n*g*a*z
+PNWGmcFinalHighShort [no-change]: *g*á*n*g*a*z
 PWGmcEarlyIApocope [no-change]: *g*á*n*g*a*z
 PWGmcFinalOrLowering [no-change]: *g*á*n*g*a*z
 PWGmcCoronalWAssimilation [no-change]: *g*á*n*g*a*z
@@ -12507,6 +12738,7 @@ SC047FinalOi [no-change]: *g*ái*s*t*a*z
 PNWGmcAToUBeforeM [no-change]: *g*ái*s*t*a*z
 PNWGmcLongELowering [no-change]: *g*ái*s*t*a*z
 PNWGmcNStemNLoss [no-change]: *g*ái*s*t*a*z
+PNWGmcFinalHighShort [no-change]: *g*ái*s*t*a*z
 PWGmcEarlyIApocope [no-change]: *g*ái*s*t*a*z
 PWGmcFinalOrLowering [no-change]: *g*ái*s*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *g*ái*s*t*a*z
@@ -12648,6 +12880,7 @@ SC047FinalOi [no-change]: *g*í*f*t*i*z
 PNWGmcAToUBeforeM [no-change]: *g*í*f*t*i*z
 PNWGmcLongELowering [no-change]: *g*í*f*t*i*z
 PNWGmcNStemNLoss [no-change]: *g*í*f*t*i*z
+PNWGmcFinalHighShort [no-change]: *g*í*f*t*i*z
 PWGmcEarlyIApocope [no-change]: *g*í*f*t*i*z
 PWGmcFinalOrLowering [no-change]: *g*í*f*t*i*z
 PWGmcCoronalWAssimilation [no-change]: *g*í*f*t*i*z
@@ -12789,6 +13022,7 @@ SC047FinalOi [no-change]: *g*é*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *g*é*b*a*n*ą
 PNWGmcLongELowering [no-change]: *g*é*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *g*é*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *g*é*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *g*é*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *g*é*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *g*é*b*a*n*ą
@@ -12929,6 +13163,7 @@ SC047FinalOi [no-change]: *g*ú*d*ą
 PNWGmcAToUBeforeM [no-change]: *g*ú*d*ą
 PNWGmcLongELowering [no-change]: *g*ú*d*ą
 PNWGmcNStemNLoss [no-change]: *g*ú*d*ą
+PNWGmcFinalHighShort [no-change]: *g*ú*d*ą
 PWGmcEarlyIApocope [no-change]: *g*ú*d*ą
 PWGmcFinalOrLowering [no-change]: *g*ú*d*ą
 PWGmcCoronalWAssimilation [no-change]: *g*ú*d*ą
@@ -13070,6 +13305,7 @@ SC047FinalOi [no-change]: *g*ú*l*θ*ą
 PNWGmcAToUBeforeM [no-change]: *g*ú*l*θ*ą
 PNWGmcLongELowering [no-change]: *g*ú*l*θ*ą
 PNWGmcNStemNLoss [no-change]: *g*ú*l*θ*ą
+PNWGmcFinalHighShort [no-change]: *g*ú*l*θ*ą
 PWGmcEarlyIApocope [no-change]: *g*ú*l*θ*ą
 PWGmcFinalOrLowering [no-change]: *g*ú*l*θ*ą
 PWGmcCoronalWAssimilation [no-change]: *g*ú*l*θ*ą
@@ -13210,6 +13446,7 @@ SC047FinalOi [no-change]: *g*á*n*s
 PNWGmcAToUBeforeM [no-change]: *g*á*n*s
 PNWGmcLongELowering [no-change]: *g*á*n*s
 PNWGmcNStemNLoss [no-change]: *g*á*n*s
+PNWGmcFinalHighShort [no-change]: *g*á*n*s
 PWGmcEarlyIApocope [no-change]: *g*á*n*s
 PWGmcFinalOrLowering [no-change]: *g*á*n*s
 PWGmcCoronalWAssimilation [no-change]: *g*á*n*s
@@ -13350,6 +13587,7 @@ SC047FinalOi [no-change]: *g*r*á*s*ą
 PNWGmcAToUBeforeM [no-change]: *g*r*á*s*ą
 PNWGmcLongELowering [no-change]: *g*r*á*s*ą
 PNWGmcNStemNLoss [no-change]: *g*r*á*s*ą
+PNWGmcFinalHighShort [no-change]: *g*r*á*s*ą
 PWGmcEarlyIApocope [no-change]: *g*r*á*s*ą
 PWGmcFinalOrLowering [no-change]: *g*r*á*s*ą
 PWGmcCoronalWAssimilation [no-change]: *g*r*á*s*ą
@@ -13491,6 +13729,7 @@ SC047FinalOi [no-change]: *g*r*á*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *g*r*á*b*a*n*ą
 PNWGmcLongELowering [no-change]: *g*r*á*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *g*r*á*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *g*r*á*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *g*r*á*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *g*r*á*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *g*r*á*b*a*n*ą
@@ -13631,6 +13870,7 @@ SC047FinalOi [no-change]: *g*r*ḯ*p*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *g*r*ḯ*p*a*n*ą
 PNWGmcLongELowering [no-change]: *g*r*ḯ*p*a*n*ą
 PNWGmcNStemNLoss [no-change]: *g*r*ḯ*p*a*n*ą
+PNWGmcFinalHighShort [no-change]: *g*r*ḯ*p*a*n*ą
 PWGmcEarlyIApocope [no-change]: *g*r*ḯ*p*a*n*ą
 PWGmcFinalOrLowering [no-change]: *g*r*ḯ*p*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *g*r*ḯ*p*a*n*ą
@@ -13771,6 +14011,7 @@ SC047FinalOi [no-change]: *g*r*ú*n*d*u*z
 PNWGmcAToUBeforeM [no-change]: *g*r*ú*n*d*u*z
 PNWGmcLongELowering [no-change]: *g*r*ú*n*d*u*z
 PNWGmcNStemNLoss [no-change]: *g*r*ú*n*d*u*z
+PNWGmcFinalHighShort [no-change]: *g*r*ú*n*d*u*z
 PWGmcEarlyIApocope [no-change]: *g*r*ú*n*d*u*z
 PWGmcFinalOrLowering [no-change]: *g*r*ú*n*d*u*z
 PWGmcCoronalWAssimilation [no-change]: *g*r*ú*n*d*u*z
@@ -13912,6 +14153,7 @@ SC047FinalOi [no-change]: *g*á*s*t*i*z
 PNWGmcAToUBeforeM [no-change]: *g*á*s*t*i*z
 PNWGmcLongELowering [no-change]: *g*á*s*t*i*z
 PNWGmcNStemNLoss [no-change]: *g*á*s*t*i*z
+PNWGmcFinalHighShort [no-change]: *g*á*s*t*i*z
 PWGmcEarlyIApocope [no-change]: *g*á*s*t*i*z
 PWGmcFinalOrLowering [no-change]: *g*á*s*t*i*z
 PWGmcCoronalWAssimilation [no-change]: *g*á*s*t*i*z
@@ -14052,6 +14294,7 @@ SC047FinalOi [no-change]: *x*á*g*l*ą
 PNWGmcAToUBeforeM [no-change]: *x*á*g*l*ą
 PNWGmcLongELowering [no-change]: *x*á*g*l*ą
 PNWGmcNStemNLoss [no-change]: *x*á*g*l*ą
+PNWGmcFinalHighShort [no-change]: *x*á*g*l*ą
 PWGmcEarlyIApocope [no-change]: *x*á*g*l*ą
 PWGmcFinalOrLowering [no-change]: *x*á*g*l*ą
 PWGmcCoronalWAssimilation [no-change]: *x*á*g*l*ą
@@ -14193,6 +14436,7 @@ SC047FinalOi [no-change]: *x*ḗ*r*ą
 PNWGmcAToUBeforeM [no-change]: *x*ḗ*r*ą
 PNWGmcLongELowering: *x*ā*r*ą
 PNWGmcNStemNLoss [no-change]: *x*ā*r*ą
+PNWGmcFinalHighShort [no-change]: *x*ā*r*ą
 PWGmcEarlyIApocope [no-change]: *x*ā*r*ą
 PWGmcFinalOrLowering [no-change]: *x*ā*r*ą
 PWGmcCoronalWAssimilation [no-change]: *x*ā*r*ą
@@ -14333,6 +14577,7 @@ SC047FinalOi [no-change]: *x*á*l*l*ō
 PNWGmcAToUBeforeM [no-change]: *x*á*l*l*ō
 PNWGmcLongELowering [no-change]: *x*á*l*l*ō
 PNWGmcNStemNLoss [no-change]: *x*á*l*l*ō
+PNWGmcFinalHighShort [no-change]: *x*á*l*l*ō
 PWGmcEarlyIApocope [no-change]: *x*á*l*l*ō
 PWGmcFinalOrLowering [no-change]: *x*á*l*l*ō
 PWGmcCoronalWAssimilation [no-change]: *x*á*l*l*ō
@@ -14473,6 +14718,7 @@ SC047FinalOi [no-change]: *x*á*n*d*u*z
 PNWGmcAToUBeforeM [no-change]: *x*á*n*d*u*z
 PNWGmcLongELowering [no-change]: *x*á*n*d*u*z
 PNWGmcNStemNLoss [no-change]: *x*á*n*d*u*z
+PNWGmcFinalHighShort [no-change]: *x*á*n*d*u*z
 PWGmcEarlyIApocope [no-change]: *x*á*n*d*u*z
 PWGmcFinalOrLowering [no-change]: *x*á*n*d*u*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*n*d*u*z
@@ -14614,6 +14860,7 @@ SC047FinalOi [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*á*n*d*l*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*á*n*d*l*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*á*n*d*l*ō*j*a*n*ą
@@ -14754,6 +15001,7 @@ SC047FinalOi [no-change]: *x*á*r*m*a*z
 PNWGmcAToUBeforeM [no-change]: *x*á*r*m*a*z
 PNWGmcLongELowering [no-change]: *x*á*r*m*a*z
 PNWGmcNStemNLoss [no-change]: *x*á*r*m*a*z
+PNWGmcFinalHighShort [no-change]: *x*á*r*m*a*z
 PWGmcEarlyIApocope [no-change]: *x*á*r*m*a*z
 PWGmcFinalOrLowering [no-change]: *x*á*r*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*r*m*a*z
@@ -14895,6 +15143,7 @@ SC047FinalOi [no-change]: *x*á*r*b*i*s*t*u*z
 PNWGmcAToUBeforeM [no-change]: *x*á*r*b*i*s*t*u*z
 PNWGmcLongELowering [no-change]: *x*á*r*b*i*s*t*u*z
 PNWGmcNStemNLoss [no-change]: *x*á*r*b*i*s*t*u*z
+PNWGmcFinalHighShort [no-change]: *x*á*r*b*i*s*t*u*z
 PWGmcEarlyIApocope [no-change]: *x*á*r*b*i*s*t*u*z
 PWGmcFinalOrLowering [no-change]: *x*á*r*b*i*s*t*u*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*r*b*i*s*t*u*z
@@ -15035,6 +15284,7 @@ SC047FinalOi [no-change]: *x*á*g*ô
 PNWGmcAToUBeforeM [no-change]: *x*á*g*ô
 PNWGmcLongELowering [no-change]: *x*á*g*ô
 PNWGmcNStemNLoss [no-change]: *x*á*g*ô
+PNWGmcFinalHighShort [no-change]: *x*á*g*ô
 PWGmcEarlyIApocope [no-change]: *x*á*g*ô
 PWGmcFinalOrLowering [no-change]: *x*á*g*ô
 PWGmcCoronalWAssimilation [no-change]: *x*á*g*ô
@@ -15175,6 +15425,7 @@ SC047FinalOi [no-change]: *x*á*b*u*k*a*z
 PNWGmcAToUBeforeM [no-change]: *x*á*b*u*k*a*z
 PNWGmcLongELowering [no-change]: *x*á*b*u*k*a*z
 PNWGmcNStemNLoss [no-change]: *x*á*b*u*k*a*z
+PNWGmcFinalHighShort [no-change]: *x*á*b*u*k*a*z
 PWGmcEarlyIApocope [no-change]: *x*á*b*u*k*a*z
 PWGmcFinalOrLowering [no-change]: *x*á*b*u*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*b*u*k*a*z
@@ -15315,6 +15566,7 @@ SC047FinalOi [no-change]: *x*á*w*j*ą
 PNWGmcAToUBeforeM [no-change]: *x*á*w*j*ą
 PNWGmcLongELowering [no-change]: *x*á*w*j*ą
 PNWGmcNStemNLoss [no-change]: *x*á*w*j*ą
+PNWGmcFinalHighShort [no-change]: *x*á*w*j*ą
 PWGmcEarlyIApocope [no-change]: *x*á*w*j*ą
 PWGmcFinalOrLowering [no-change]: *x*á*w*j*ą
 PWGmcCoronalWAssimilation [no-change]: *x*á*w*j*ą
@@ -15455,6 +15707,7 @@ SC047FinalOi [no-change]: *x*á*s*l*a*z
 PNWGmcAToUBeforeM [no-change]: *x*á*s*l*a*z
 PNWGmcLongELowering [no-change]: *x*á*s*l*a*z
 PNWGmcNStemNLoss [no-change]: *x*á*s*l*a*z
+PNWGmcFinalHighShort [no-change]: *x*á*s*l*a*z
 PWGmcEarlyIApocope [no-change]: *x*á*s*l*a*z
 PWGmcFinalOrLowering [no-change]: *x*á*s*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*s*l*a*z
@@ -15595,6 +15848,7 @@ SC047FinalOi [no-change]: *x*áu*b*u*d*ą
 PNWGmcAToUBeforeM [no-change]: *x*áu*b*u*d*ą
 PNWGmcLongELowering [no-change]: *x*áu*b*u*d*ą
 PNWGmcNStemNLoss [no-change]: *x*áu*b*u*d*ą
+PNWGmcFinalHighShort [no-change]: *x*áu*b*u*d*ą
 PWGmcEarlyIApocope [no-change]: *x*áu*b*u*d*ą
 PWGmcFinalOrLowering [no-change]: *x*áu*b*u*d*ą
 PWGmcCoronalWAssimilation [no-change]: *x*áu*b*u*d*ą
@@ -15735,6 +15989,7 @@ SC047FinalOi [no-change]: *x*ái*l*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*ái*l*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *x*ái*l*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*ái*l*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*ái*l*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*ái*l*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*ái*l*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*ái*l*i*j*a*n*ą
@@ -15875,6 +16130,7 @@ SC047FinalOi [no-change]: *x*é*r*t*ō*n
 PNWGmcAToUBeforeM [no-change]: *x*é*r*t*ō*n
 PNWGmcLongELowering [no-change]: *x*é*r*t*ō*n
 PNWGmcNStemNLoss: *x*é*r*t*ǭ
+PNWGmcFinalHighShort [no-change]: *x*é*r*t*ǭ
 PWGmcEarlyIApocope [no-change]: *x*é*r*t*ǭ
 PWGmcFinalOrLowering [no-change]: *x*é*r*t*ǭ
 PWGmcCoronalWAssimilation [no-change]: *x*é*r*t*ǭ
@@ -16015,6 +16271,7 @@ SC047FinalOi [no-change]: *x*é*r*θ*a*z
 PNWGmcAToUBeforeM [no-change]: *x*é*r*θ*a*z
 PNWGmcLongELowering [no-change]: *x*é*r*θ*a*z
 PNWGmcNStemNLoss [no-change]: *x*é*r*θ*a*z
+PNWGmcFinalHighShort [no-change]: *x*é*r*θ*a*z
 PWGmcEarlyIApocope [no-change]: *x*é*r*θ*a*z
 PWGmcFinalOrLowering [no-change]: *x*é*r*θ*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*é*r*θ*a*z
@@ -16155,6 +16412,7 @@ SC047FinalOi [no-change]: *x*ái*θ*i*z
 PNWGmcAToUBeforeM [no-change]: *x*ái*θ*i*z
 PNWGmcLongELowering [no-change]: *x*ái*θ*i*z
 PNWGmcNStemNLoss [no-change]: *x*ái*θ*i*z
+PNWGmcFinalHighShort [no-change]: *x*ái*θ*i*z
 PWGmcEarlyIApocope [no-change]: *x*ái*θ*i*z
 PWGmcFinalOrLowering [no-change]: *x*ái*θ*i*z
 PWGmcCoronalWAssimilation [no-change]: *x*ái*θ*i*z
@@ -16296,6 +16554,7 @@ SC047FinalOi [no-change]: *x*á*g*j*ō
 PNWGmcAToUBeforeM [no-change]: *x*á*g*j*ō
 PNWGmcLongELowering [no-change]: *x*á*g*j*ō
 PNWGmcNStemNLoss [no-change]: *x*á*g*j*ō
+PNWGmcFinalHighShort [no-change]: *x*á*g*j*ō
 PWGmcEarlyIApocope [no-change]: *x*á*g*j*ō
 PWGmcFinalOrLowering [no-change]: *x*á*g*j*ō
 PWGmcCoronalWAssimilation [no-change]: *x*á*g*j*ō
@@ -16437,6 +16696,7 @@ SC047FinalOi [no-change]: *x*é*l*m*a*z
 PNWGmcAToUBeforeM [no-change]: *x*é*l*m*a*z
 PNWGmcLongELowering [no-change]: *x*é*l*m*a*z
 PNWGmcNStemNLoss [no-change]: *x*é*l*m*a*z
+PNWGmcFinalHighShort [no-change]: *x*é*l*m*a*z
 PWGmcEarlyIApocope [no-change]: *x*é*l*m*a*z
 PWGmcFinalOrLowering [no-change]: *x*é*l*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*é*l*m*a*z
@@ -16578,6 +16838,7 @@ SC047FinalOi [no-change]: *x*é*l*p*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*é*l*p*a*n*ą
 PNWGmcLongELowering [no-change]: *x*é*l*p*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*é*l*p*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*é*l*p*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*é*l*p*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*é*l*p*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*é*l*p*a*n*ą
@@ -16718,6 +16979,7 @@ SC047FinalOi [no-change]: *x*é*l*p*ō
 PNWGmcAToUBeforeM [no-change]: *x*é*l*p*ō
 PNWGmcLongELowering [no-change]: *x*é*l*p*ō
 PNWGmcNStemNLoss [no-change]: *x*é*l*p*ō
+PNWGmcFinalHighShort [no-change]: *x*é*l*p*ō
 PWGmcEarlyIApocope [no-change]: *x*é*l*p*ō
 PWGmcFinalOrLowering [no-change]: *x*é*l*p*ō
 PWGmcCoronalWAssimilation [no-change]: *x*é*l*p*ō
@@ -16858,6 +17120,7 @@ SC047FinalOi [no-change]: *x*é*r*d*ō
 PNWGmcAToUBeforeM [no-change]: *x*é*r*d*ō
 PNWGmcLongELowering [no-change]: *x*é*r*d*ō
 PNWGmcNStemNLoss [no-change]: *x*é*r*d*ō
+PNWGmcFinalHighShort [no-change]: *x*é*r*d*ō
 PWGmcEarlyIApocope [no-change]: *x*é*r*d*ō
 PWGmcFinalOrLowering [no-change]: *x*é*r*d*ō
 PWGmcCoronalWAssimilation [no-change]: *x*é*r*d*ō
@@ -16998,6 +17261,7 @@ SC047FinalOi [no-change]: *x*á*w*w*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*á*w*w*a*n*ą
 PNWGmcLongELowering [no-change]: *x*á*w*w*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*á*w*w*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*á*w*w*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*á*w*w*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*á*w*w*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*á*w*w*a*n*ą
@@ -17139,6 +17403,7 @@ SC047FinalOi [no-change]: *x*é*n*d*j*ō
 PNWGmcAToUBeforeM [no-change]: *x*é*n*d*j*ō
 PNWGmcLongELowering [no-change]: *x*é*n*d*j*ō
 PNWGmcNStemNLoss [no-change]: *x*é*n*d*j*ō
+PNWGmcFinalHighShort [no-change]: *x*é*n*d*j*ō
 PWGmcEarlyIApocope [no-change]: *x*é*n*d*j*ō
 PWGmcFinalOrLowering [no-change]: *x*é*n*d*j*ō
 PWGmcCoronalWAssimilation [no-change]: *x*é*n*d*j*ō
@@ -17279,6 +17544,7 @@ SC047FinalOi [no-change]: *x*ú*z*d*ą
 PNWGmcAToUBeforeM [no-change]: *x*ú*z*d*ą
 PNWGmcLongELowering [no-change]: *x*ú*z*d*ą
 PNWGmcNStemNLoss [no-change]: *x*ú*z*d*ą
+PNWGmcFinalHighShort [no-change]: *x*ú*z*d*ą
 PWGmcEarlyIApocope [no-change]: *x*ú*z*d*ą
 PWGmcFinalOrLowering [no-change]: *x*ú*z*d*ą
 PWGmcCoronalWAssimilation [no-change]: *x*ú*z*d*ą
@@ -17420,6 +17686,7 @@ SC047FinalOi [no-change]: *x*á*l*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*á*l*d*a*n*ą
 PNWGmcLongELowering [no-change]: *x*á*l*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*á*l*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*á*l*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*á*l*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*á*l*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*á*l*d*a*n*ą
@@ -17560,6 +17827,7 @@ SC047FinalOi [no-change]: *x*ái*m*a*z
 PNWGmcAToUBeforeM [no-change]: *x*ái*m*a*z
 PNWGmcLongELowering [no-change]: *x*ái*m*a*z
 PNWGmcNStemNLoss [no-change]: *x*ái*m*a*z
+PNWGmcFinalHighShort [no-change]: *x*ái*m*a*z
 PWGmcEarlyIApocope [no-change]: *x*ái*m*a*z
 PWGmcFinalOrLowering [no-change]: *x*ái*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*ái*m*a*z
@@ -17700,6 +17968,7 @@ SC047FinalOi [no-change]: *x*ú*n*a*g*ą
 PNWGmcAToUBeforeM [no-change]: *x*ú*n*a*g*ą
 PNWGmcLongELowering [no-change]: *x*ú*n*a*g*ą
 PNWGmcNStemNLoss [no-change]: *x*ú*n*a*g*ą
+PNWGmcFinalHighShort [no-change]: *x*ú*n*a*g*ą
 PWGmcEarlyIApocope [no-change]: *x*ú*n*a*g*ą
 PWGmcFinalOrLowering [no-change]: *x*ú*n*a*g*ą
 PWGmcCoronalWAssimilation [no-change]: *x*ú*n*a*g*ą
@@ -17840,6 +18109,7 @@ SC047FinalOi [no-change]: *x*ō*d*a*z
 PNWGmcAToUBeforeM [no-change]: *x*ō*d*a*z
 PNWGmcLongELowering [no-change]: *x*ō*d*a*z
 PNWGmcNStemNLoss [no-change]: *x*ō*d*a*z
+PNWGmcFinalHighShort [no-change]: *x*ō*d*a*z
 PWGmcEarlyIApocope [no-change]: *x*ō*d*a*z
 PWGmcFinalOrLowering [no-change]: *x*ō*d*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*ō*d*a*z
@@ -17980,6 +18250,7 @@ SC047FinalOi [no-change]: *x*ō*f*a*z
 PNWGmcAToUBeforeM [no-change]: *x*ō*f*a*z
 PNWGmcLongELowering [no-change]: *x*ō*f*a*z
 PNWGmcNStemNLoss [no-change]: *x*ō*f*a*z
+PNWGmcFinalHighShort [no-change]: *x*ō*f*a*z
 PWGmcEarlyIApocope [no-change]: *x*ō*f*a*z
 PWGmcFinalOrLowering [no-change]: *x*ō*f*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*ō*f*a*z
@@ -18121,6 +18392,7 @@ SC047FinalOi [no-change]: *x*ú*r*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*ú*r*n*ą
 PNWGmcLongELowering [no-change]: *x*ú*r*n*ą
 PNWGmcNStemNLoss [no-change]: *x*ú*r*n*ą
+PNWGmcFinalHighShort [no-change]: *x*ú*r*n*ą
 PWGmcEarlyIApocope [no-change]: *x*ú*r*n*ą
 PWGmcFinalOrLowering [no-change]: *x*ú*r*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*ú*r*n*ą
@@ -18261,6 +18533,7 @@ SC047FinalOi [no-change]: *x*ú*n*d*a*z
 PNWGmcAToUBeforeM [no-change]: *x*ú*n*d*a*z
 PNWGmcLongELowering [no-change]: *x*ú*n*d*a*z
 PNWGmcNStemNLoss [no-change]: *x*ú*n*d*a*z
+PNWGmcFinalHighShort [no-change]: *x*ú*n*d*a*z
 PWGmcEarlyIApocope [no-change]: *x*ú*n*d*a*z
 PWGmcFinalOrLowering [no-change]: *x*ú*n*d*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*ú*n*d*a*z
@@ -18402,6 +18675,7 @@ SC047FinalOi [no-change]: *x*í*w*j*a*s
 PNWGmcAToUBeforeM [no-change]: *x*í*w*j*a*s
 PNWGmcLongELowering [no-change]: *x*í*w*j*a*s
 PNWGmcNStemNLoss [no-change]: *x*í*w*j*a*s
+PNWGmcFinalHighShort [no-change]: *x*í*w*j*a*s
 PWGmcEarlyIApocope [no-change]: *x*í*w*j*a*s
 PWGmcFinalOrLowering [no-change]: *x*í*w*j*a*s
 PWGmcCoronalWAssimilation [no-change]: *x*í*w*j*a*s
@@ -18543,6 +18817,7 @@ SC047FinalOi [no-change]: *k*ú*n*j*a*s
 PNWGmcAToUBeforeM [no-change]: *k*ú*n*j*a*s
 PNWGmcLongELowering [no-change]: *k*ú*n*j*a*s
 PNWGmcNStemNLoss [no-change]: *k*ú*n*j*a*s
+PNWGmcFinalHighShort [no-change]: *k*ú*n*j*a*s
 PWGmcEarlyIApocope [no-change]: *k*ú*n*j*a*s
 PWGmcFinalOrLowering [no-change]: *k*ú*n*j*a*s
 PWGmcCoronalWAssimilation [no-change]: *k*ú*n*j*a*s
@@ -18683,6 +18958,7 @@ SC047FinalOi [no-change]: *k*n*é*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *k*n*é*d*a*n*ą
 PNWGmcLongELowering [no-change]: *k*n*é*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *k*n*é*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *k*n*é*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *k*n*é*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *k*n*é*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *k*n*é*d*a*n*ą
@@ -18823,6 +19099,7 @@ SC047FinalOi [no-change]: *l*á*n*d*ą
 PNWGmcAToUBeforeM [no-change]: *l*á*n*d*ą
 PNWGmcLongELowering [no-change]: *l*á*n*d*ą
 PNWGmcNStemNLoss [no-change]: *l*á*n*d*ą
+PNWGmcFinalHighShort [no-change]: *l*á*n*d*ą
 PWGmcEarlyIApocope [no-change]: *l*á*n*d*ą
 PWGmcFinalOrLowering [no-change]: *l*á*n*d*ą
 PWGmcCoronalWAssimilation [no-change]: *l*á*n*d*ą
@@ -18963,6 +19240,7 @@ SC047FinalOi [no-change]: *l*ái*s*t*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*ái*s*t*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *l*ái*s*t*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*ái*s*t*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*ái*s*t*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*ái*s*t*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*ái*s*t*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ái*s*t*i*j*a*n*ą
@@ -19104,6 +19382,7 @@ SC047FinalOi [no-change]: *l*ái*d*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*ái*d*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *l*ái*d*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*ái*d*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*ái*d*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*ái*d*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*ái*d*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ái*d*i*j*a*n*ą
@@ -19244,6 +19523,7 @@ SC047FinalOi [no-change]: *l*áu*b*ą
 PNWGmcAToUBeforeM [no-change]: *l*áu*b*ą
 PNWGmcLongELowering [no-change]: *l*áu*b*ą
 PNWGmcNStemNLoss [no-change]: *l*áu*b*ą
+PNWGmcFinalHighShort [no-change]: *l*áu*b*ą
 PWGmcEarlyIApocope [no-change]: *l*áu*b*ą
 PWGmcFinalOrLowering [no-change]: *l*áu*b*ą
 PWGmcCoronalWAssimilation [no-change]: *l*áu*b*ą
@@ -19385,6 +19665,7 @@ SC047FinalOi [no-change]: *l*í*z*n*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*í*z*n*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *l*í*z*n*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*í*z*n*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*í*z*n*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*í*z*n*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*í*z*n*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*í*z*n*ō*j*a*n*ą
@@ -19525,6 +19806,7 @@ SC047FinalOi [no-change]: *l*é*θ*r*ą
 PNWGmcAToUBeforeM [no-change]: *l*é*θ*r*ą
 PNWGmcLongELowering [no-change]: *l*é*θ*r*ą
 PNWGmcNStemNLoss [no-change]: *l*é*θ*r*ą
+PNWGmcFinalHighShort [no-change]: *l*é*θ*r*ą
 PWGmcEarlyIApocope [no-change]: *l*é*θ*r*ą
 PWGmcFinalOrLowering [no-change]: *l*é*θ*r*ą
 PWGmcCoronalWAssimilation [no-change]: *l*é*θ*r*ą
@@ -19665,6 +19947,7 @@ SC047FinalOi [no-change]: *l*áu*k*a*z
 PNWGmcAToUBeforeM [no-change]: *l*áu*k*a*z
 PNWGmcLongELowering [no-change]: *l*áu*k*a*z
 PNWGmcNStemNLoss [no-change]: *l*áu*k*a*z
+PNWGmcFinalHighShort [no-change]: *l*áu*k*a*z
 PWGmcEarlyIApocope [no-change]: *l*áu*k*a*z
 PWGmcFinalOrLowering [no-change]: *l*áu*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *l*áu*k*a*z
@@ -19805,6 +20088,7 @@ SC047FinalOi [no-change]: *l*ḗ*t*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*ḗ*t*a*n*ą
 PNWGmcLongELowering: *l*ā*t*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*ā*t*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*ā*t*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*ā*t*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*ā*t*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ā*t*a*n*ą
@@ -19945,6 +20229,7 @@ SC047FinalOi [no-change]: *l*í*k*k*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*í*k*k*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *l*í*k*k*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*í*k*k*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*í*k*k*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*í*k*k*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*í*k*k*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*í*k*k*ō*j*a*n*ą
@@ -20086,6 +20371,7 @@ SC047FinalOi [no-change]: *x*l*í*d*ą
 PNWGmcAToUBeforeM [no-change]: *x*l*í*d*ą
 PNWGmcLongELowering [no-change]: *x*l*í*d*ą
 PNWGmcNStemNLoss [no-change]: *x*l*í*d*ą
+PNWGmcFinalHighShort [no-change]: *x*l*í*d*ą
 PWGmcEarlyIApocope [no-change]: *x*l*í*d*ą
 PWGmcFinalOrLowering [no-change]: *x*l*í*d*ą
 PWGmcCoronalWAssimilation [no-change]: *x*l*í*d*ą
@@ -20226,6 +20512,7 @@ SC047FinalOi [no-change]: *l*ḯ*b*ą
 PNWGmcAToUBeforeM [no-change]: *l*ḯ*b*ą
 PNWGmcLongELowering [no-change]: *l*ḯ*b*ą
 PNWGmcNStemNLoss [no-change]: *l*ḯ*b*ą
+PNWGmcFinalHighShort [no-change]: *l*ḯ*b*ą
 PWGmcEarlyIApocope [no-change]: *l*ḯ*b*ą
 PWGmcFinalOrLowering [no-change]: *l*ḯ*b*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ḯ*b*ą
@@ -20367,6 +20654,7 @@ SC047FinalOi [no-change]: *l*éu*x*t*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *l*éu*x*t*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *l*éu*x*t*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *l*éu*x*t*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *l*éu*x*t*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *l*éu*x*t*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *l*éu*x*t*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *l*éu*x*t*i*j*a*n*ą
@@ -20507,6 +20795,7 @@ SC047FinalOi [no-change]: *l*ḯ*m*ą
 PNWGmcAToUBeforeM [no-change]: *l*ḯ*m*ą
 PNWGmcLongELowering [no-change]: *l*ḯ*m*ą
 PNWGmcNStemNLoss [no-change]: *l*ḯ*m*ą
+PNWGmcFinalHighShort [no-change]: *l*ḯ*m*ą
 PWGmcEarlyIApocope [no-change]: *l*ḯ*m*ą
 PWGmcFinalOrLowering [no-change]: *l*ḯ*m*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ḯ*m*ą
@@ -20648,6 +20937,7 @@ SC047FinalOi [no-change]: *l*í*n*d*ō
 PNWGmcAToUBeforeM [no-change]: *l*í*n*d*ō
 PNWGmcLongELowering [no-change]: *l*í*n*d*ō
 PNWGmcNStemNLoss [no-change]: *l*í*n*d*ō
+PNWGmcFinalHighShort [no-change]: *l*í*n*d*ō
 PWGmcEarlyIApocope [no-change]: *l*í*n*d*ō
 PWGmcFinalOrLowering [no-change]: *l*í*n*d*ō
 PWGmcCoronalWAssimilation [no-change]: *l*í*n*d*ō
@@ -20788,6 +21078,7 @@ SC047FinalOi [no-change]: *l*ḯ*n*ō*n
 PNWGmcAToUBeforeM [no-change]: *l*ḯ*n*ō*n
 PNWGmcLongELowering [no-change]: *l*ḯ*n*ō*n
 PNWGmcNStemNLoss: *l*ḯ*n*ǭ
+PNWGmcFinalHighShort [no-change]: *l*ḯ*n*ǭ
 PWGmcEarlyIApocope [no-change]: *l*ḯ*n*ǭ
 PWGmcFinalOrLowering [no-change]: *l*ḯ*n*ǭ
 PWGmcCoronalWAssimilation [no-change]: *l*ḯ*n*ǭ
@@ -20928,6 +21219,7 @@ SC047FinalOi [no-change]: *l*ḯ*s*t*ō*n
 PNWGmcAToUBeforeM [no-change]: *l*ḯ*s*t*ō*n
 PNWGmcLongELowering [no-change]: *l*ḯ*s*t*ō*n
 PNWGmcNStemNLoss: *l*ḯ*s*t*ǭ
+PNWGmcFinalHighShort [no-change]: *l*ḯ*s*t*ǭ
 PWGmcEarlyIApocope [no-change]: *l*ḯ*s*t*ǭ
 PWGmcFinalOrLowering [no-change]: *l*ḯ*s*t*ǭ
 PWGmcCoronalWAssimilation [no-change]: *l*ḯ*s*t*ǭ
@@ -21069,6 +21361,7 @@ SC047FinalOi [no-change]: *l*ū*t*i*l*ō
 PNWGmcAToUBeforeM [no-change]: *l*ū*t*i*l*ō
 PNWGmcLongELowering [no-change]: *l*ū*t*i*l*ō
 PNWGmcNStemNLoss [no-change]: *l*ū*t*i*l*ō
+PNWGmcFinalHighShort [no-change]: *l*ū*t*i*l*ō
 PWGmcEarlyIApocope [no-change]: *l*ū*t*i*l*ō
 PWGmcFinalOrLowering [no-change]: *l*ū*t*i*l*ō
 PWGmcCoronalWAssimilation [no-change]: *l*ū*t*i*l*ō
@@ -21209,6 +21502,7 @@ SC047FinalOi [no-change]: *l*í*b*r*ō
 PNWGmcAToUBeforeM [no-change]: *l*í*b*r*ō
 PNWGmcLongELowering [no-change]: *l*í*b*r*ō
 PNWGmcNStemNLoss [no-change]: *l*í*b*r*ō
+PNWGmcFinalHighShort [no-change]: *l*í*b*r*ō
 PWGmcEarlyIApocope [no-change]: *l*í*b*r*ō
 PWGmcFinalOrLowering [no-change]: *l*í*b*r*ō
 PWGmcCoronalWAssimilation [no-change]: *l*í*b*r*ō
@@ -21350,6 +21644,7 @@ SC047FinalOi [no-change]: *n*áu*t*ī*n*ō
 PNWGmcAToUBeforeM [no-change]: *n*áu*t*ī*n*ō
 PNWGmcLongELowering [no-change]: *n*áu*t*ī*n*ō
 PNWGmcNStemNLoss [no-change]: *n*áu*t*ī*n*ō
+PNWGmcFinalHighShort [no-change]: *n*áu*t*ī*n*ō
 PWGmcEarlyIApocope [no-change]: *n*áu*t*ī*n*ō
 PWGmcFinalOrLowering [no-change]: *n*áu*t*ī*n*ō
 PWGmcCoronalWAssimilation [no-change]: *n*áu*t*ī*n*ō
@@ -21490,6 +21785,7 @@ SC047FinalOi [no-change]: *l*ái*θ*a*z
 PNWGmcAToUBeforeM [no-change]: *l*ái*θ*a*z
 PNWGmcLongELowering [no-change]: *l*ái*θ*a*z
 PNWGmcNStemNLoss [no-change]: *l*ái*θ*a*z
+PNWGmcFinalHighShort [no-change]: *l*ái*θ*a*z
 PWGmcEarlyIApocope [no-change]: *l*ái*θ*a*z
 PWGmcFinalOrLowering [no-change]: *l*ái*θ*a*z
 PWGmcCoronalWAssimilation [no-change]: *l*ái*θ*a*z
@@ -21630,6 +21926,7 @@ SC047FinalOi [no-change]: *l*ú*k*ą
 PNWGmcAToUBeforeM [no-change]: *l*ú*k*ą
 PNWGmcLongELowering [no-change]: *l*ú*k*ą
 PNWGmcNStemNLoss [no-change]: *l*ú*k*ą
+PNWGmcFinalHighShort [no-change]: *l*ú*k*ą
 PWGmcEarlyIApocope [no-change]: *l*ú*k*ą
 PWGmcFinalOrLowering [no-change]: *l*ú*k*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ú*k*ą
@@ -21770,6 +22067,7 @@ SC047FinalOi [no-change]: *l*ú*k*k*a*z
 PNWGmcAToUBeforeM [no-change]: *l*ú*k*k*a*z
 PNWGmcLongELowering [no-change]: *l*ú*k*k*a*z
 PNWGmcNStemNLoss [no-change]: *l*ú*k*k*a*z
+PNWGmcFinalHighShort [no-change]: *l*ú*k*k*a*z
 PWGmcEarlyIApocope [no-change]: *l*ú*k*k*a*z
 PWGmcFinalOrLowering [no-change]: *l*ú*k*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *l*ú*k*k*a*z
@@ -21910,6 +22208,7 @@ SC047FinalOi [no-change]: *l*ū*s
 PNWGmcAToUBeforeM [no-change]: *l*ū*s
 PNWGmcLongELowering [no-change]: *l*ū*s
 PNWGmcNStemNLoss [no-change]: *l*ū*s
+PNWGmcFinalHighShort [no-change]: *l*ū*s
 PWGmcEarlyIApocope [no-change]: *l*ū*s
 PWGmcFinalOrLowering [no-change]: *l*ū*s
 PWGmcCoronalWAssimilation [no-change]: *l*ū*s
@@ -22050,6 +22349,7 @@ SC047FinalOi [no-change]: *l*ú*s*t*u*z
 PNWGmcAToUBeforeM [no-change]: *l*ú*s*t*u*z
 PNWGmcLongELowering [no-change]: *l*ú*s*t*u*z
 PNWGmcNStemNLoss [no-change]: *l*ú*s*t*u*z
+PNWGmcFinalHighShort [no-change]: *l*ú*s*t*u*z
 PWGmcEarlyIApocope [no-change]: *l*ú*s*t*u*z
 PWGmcFinalOrLowering [no-change]: *l*ú*s*t*u*z
 PWGmcCoronalWAssimilation [no-change]: *l*ú*s*t*u*z
@@ -22190,6 +22490,7 @@ SC047FinalOi [no-change]: *l*áu*g*ō
 PNWGmcAToUBeforeM [no-change]: *l*áu*g*ō
 PNWGmcLongELowering [no-change]: *l*áu*g*ō
 PNWGmcNStemNLoss [no-change]: *l*áu*g*ō
+PNWGmcFinalHighShort [no-change]: *l*áu*g*ō
 PWGmcEarlyIApocope [no-change]: *l*áu*g*ō
 PWGmcFinalOrLowering [no-change]: *l*áu*g*ō
 PWGmcCoronalWAssimilation [no-change]: *l*áu*g*ō
@@ -22330,6 +22631,7 @@ SC047FinalOi [no-change]: *m*á*k*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *m*á*k*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *m*á*k*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *m*á*k*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *m*á*k*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *m*á*k*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *m*á*k*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *m*á*k*ō*j*a*n*ą
@@ -22470,6 +22772,7 @@ SC047FinalOi [no-change]: *m*á*l*t*a*z
 PNWGmcAToUBeforeM [no-change]: *m*á*l*t*a*z
 PNWGmcLongELowering [no-change]: *m*á*l*t*a*z
 PNWGmcNStemNLoss [no-change]: *m*á*l*t*a*z
+PNWGmcFinalHighShort [no-change]: *m*á*l*t*a*z
 PWGmcEarlyIApocope [no-change]: *m*á*l*t*a*z
 PWGmcFinalOrLowering [no-change]: *m*á*l*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *m*á*l*t*a*z
@@ -22611,6 +22914,7 @@ SC047FinalOi [no-change]: *m*á*r*k*ō
 PNWGmcAToUBeforeM [no-change]: *m*á*r*k*ō
 PNWGmcLongELowering [no-change]: *m*á*r*k*ō
 PNWGmcNStemNLoss [no-change]: *m*á*r*k*ō
+PNWGmcFinalHighShort [no-change]: *m*á*r*k*ō
 PWGmcEarlyIApocope [no-change]: *m*á*r*k*ō
 PWGmcFinalOrLowering [no-change]: *m*á*r*k*ō
 PWGmcCoronalWAssimilation [no-change]: *m*á*r*k*ō
@@ -22751,6 +23055,7 @@ SC047FinalOi [no-change]: *m*á*s*t*a*z
 PNWGmcAToUBeforeM [no-change]: *m*á*s*t*a*z
 PNWGmcLongELowering [no-change]: *m*á*s*t*a*z
 PNWGmcNStemNLoss [no-change]: *m*á*s*t*a*z
+PNWGmcFinalHighShort [no-change]: *m*á*s*t*a*z
 PWGmcEarlyIApocope [no-change]: *m*á*s*t*a*z
 PWGmcFinalOrLowering [no-change]: *m*á*s*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *m*á*s*t*a*z
@@ -22891,6 +23196,7 @@ SC047FinalOi [no-change]: *m*ḗ*l*ą
 PNWGmcAToUBeforeM [no-change]: *m*ḗ*l*ą
 PNWGmcLongELowering: *m*ā*l*ą
 PNWGmcNStemNLoss [no-change]: *m*ā*l*ą
+PNWGmcFinalHighShort [no-change]: *m*ā*l*ą
 PWGmcEarlyIApocope [no-change]: *m*ā*l*ą
 PWGmcFinalOrLowering [no-change]: *m*ā*l*ą
 PWGmcCoronalWAssimilation [no-change]: *m*ā*l*ą
@@ -23031,6 +23337,7 @@ SC047FinalOi [no-change]: *m*ái*n*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *m*ái*n*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *m*ái*n*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *m*ái*n*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *m*ái*n*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *m*ái*n*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *m*ái*n*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *m*ái*n*i*j*a*n*ą
@@ -23171,6 +23478,7 @@ SC047FinalOi [no-change]: *m*á*x*t*i*z
 PNWGmcAToUBeforeM [no-change]: *m*á*x*t*i*z
 PNWGmcLongELowering [no-change]: *m*á*x*t*i*z
 PNWGmcNStemNLoss [no-change]: *m*á*x*t*i*z
+PNWGmcFinalHighShort [no-change]: *m*á*x*t*i*z
 PWGmcEarlyIApocope [no-change]: *m*á*x*t*i*z
 PWGmcFinalOrLowering [no-change]: *m*á*x*t*i*z
 PWGmcCoronalWAssimilation [no-change]: *m*á*x*t*i*z
@@ -23312,6 +23620,7 @@ SC047FinalOi [no-change]: *m*é*l*u*k*z
 PNWGmcAToUBeforeM [no-change]: *m*é*l*u*k*z
 PNWGmcLongELowering [no-change]: *m*é*l*u*k*z
 PNWGmcNStemNLoss [no-change]: *m*é*l*u*k*z
+PNWGmcFinalHighShort [no-change]: *m*é*l*u*k*z
 PWGmcEarlyIApocope [no-change]: *m*é*l*u*k*z
 PWGmcFinalOrLowering [no-change]: *m*é*l*u*k*z
 PWGmcCoronalWAssimilation [no-change]: *m*é*l*u*k*z
@@ -23452,6 +23761,7 @@ SC047FinalOi [no-change]: *m*ḗ*n*ō*θ*z
 PNWGmcAToUBeforeM [no-change]: *m*ḗ*n*ō*θ*z
 PNWGmcLongELowering: *m*ā*n*ō*θ*z
 PNWGmcNStemNLoss [no-change]: *m*ā*n*ō*θ*z
+PNWGmcFinalHighShort [no-change]: *m*ā*n*ō*θ*z
 PWGmcEarlyIApocope [no-change]: *m*ā*n*ō*θ*z
 PWGmcFinalOrLowering [no-change]: *m*ā*n*ō*θ*z
 PWGmcCoronalWAssimilation [no-change]: *m*ā*n*ō*θ*z
@@ -23592,6 +23902,7 @@ SC047FinalOi [no-change]: *m*ō*d*a*z
 PNWGmcAToUBeforeM [no-change]: *m*ō*d*a*z
 PNWGmcLongELowering [no-change]: *m*ō*d*a*z
 PNWGmcNStemNLoss [no-change]: *m*ō*d*a*z
+PNWGmcFinalHighShort [no-change]: *m*ō*d*a*z
 PWGmcEarlyIApocope [no-change]: *m*ō*d*a*z
 PWGmcFinalOrLowering [no-change]: *m*ō*d*a*z
 PWGmcCoronalWAssimilation [no-change]: *m*ō*d*a*z
@@ -23733,6 +24044,7 @@ SC047FinalOi [no-change]: *m*ō*d*ē*r
 PNWGmcAToUBeforeM [no-change]: *m*ō*d*ē*r
 PNWGmcLongELowering [no-change]: *m*ō*d*ē*r
 PNWGmcNStemNLoss [no-change]: *m*ō*d*ē*r
+PNWGmcFinalHighShort [no-change]: *m*ō*d*ē*r
 PWGmcEarlyIApocope [no-change]: *m*ō*d*ē*r
 PWGmcFinalOrLowering [no-change]: *m*ō*d*ē*r
 PWGmcCoronalWAssimilation [no-change]: *m*ō*d*ē*r
@@ -23873,6 +24185,7 @@ SC047FinalOi [no-change]: *n*á*g*l*a*z
 PNWGmcAToUBeforeM [no-change]: *n*á*g*l*a*z
 PNWGmcLongELowering [no-change]: *n*á*g*l*a*z
 PNWGmcNStemNLoss [no-change]: *n*á*g*l*a*z
+PNWGmcFinalHighShort [no-change]: *n*á*g*l*a*z
 PWGmcEarlyIApocope [no-change]: *n*á*g*l*a*z
 PWGmcFinalOrLowering [no-change]: *n*á*g*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *n*á*g*l*a*z
@@ -24014,6 +24327,7 @@ SC047FinalOi [no-change]: *n*á*k*w*u*d*a*z
 PNWGmcAToUBeforeM [no-change]: *n*á*k*w*u*d*a*z
 PNWGmcLongELowering [no-change]: *n*á*k*w*u*d*a*z
 PNWGmcNStemNLoss [no-change]: *n*á*k*w*u*d*a*z
+PNWGmcFinalHighShort [no-change]: *n*á*k*w*u*d*a*z
 PWGmcEarlyIApocope [no-change]: *n*á*k*w*u*d*a*z
 PWGmcFinalOrLowering [no-change]: *n*á*k*w*u*d*a*z
 PWGmcCoronalWAssimilation [no-change]: *n*á*k*w*u*d*a*z
@@ -24154,6 +24468,7 @@ SC047FinalOi [no-change]: *n*á*m*ô
 PNWGmcAToUBeforeM [no-change]: *n*á*m*ô
 PNWGmcLongELowering [no-change]: *n*á*m*ô
 PNWGmcNStemNLoss [no-change]: *n*á*m*ô
+PNWGmcFinalHighShort [no-change]: *n*á*m*ô
 PWGmcEarlyIApocope [no-change]: *n*á*m*ô
 PWGmcFinalOrLowering [no-change]: *n*á*m*ô
 PWGmcCoronalWAssimilation [no-change]: *n*á*m*ô
@@ -24294,6 +24609,7 @@ SC047FinalOi [no-change]: *n*á*b*ō
 PNWGmcAToUBeforeM [no-change]: *n*á*b*ō
 PNWGmcLongELowering [no-change]: *n*á*b*ō
 PNWGmcNStemNLoss [no-change]: *n*á*b*ō
+PNWGmcFinalHighShort [no-change]: *n*á*b*ō
 PWGmcEarlyIApocope [no-change]: *n*á*b*ō
 PWGmcFinalOrLowering [no-change]: *n*á*b*ō
 PWGmcCoronalWAssimilation [no-change]: *n*á*b*ō
@@ -24434,6 +24750,7 @@ SC047FinalOi [no-change]: *n*áu*d*i*z
 PNWGmcAToUBeforeM [no-change]: *n*áu*d*i*z
 PNWGmcLongELowering [no-change]: *n*áu*d*i*z
 PNWGmcNStemNLoss [no-change]: *n*áu*d*i*z
+PNWGmcFinalHighShort [no-change]: *n*áu*d*i*z
 PWGmcEarlyIApocope [no-change]: *n*áu*d*i*z
 PWGmcFinalOrLowering [no-change]: *n*áu*d*i*z
 PWGmcCoronalWAssimilation [no-change]: *n*áu*d*i*z
@@ -24574,6 +24891,7 @@ SC047FinalOi [no-change]: *n*í*s*t*ą
 PNWGmcAToUBeforeM [no-change]: *n*í*s*t*ą
 PNWGmcLongELowering [no-change]: *n*í*s*t*ą
 PNWGmcNStemNLoss [no-change]: *n*í*s*t*ą
+PNWGmcFinalHighShort [no-change]: *n*í*s*t*ą
 PWGmcEarlyIApocope [no-change]: *n*í*s*t*ą
 PWGmcFinalOrLowering [no-change]: *n*í*s*t*ą
 PWGmcCoronalWAssimilation [no-change]: *n*í*s*t*ą
@@ -24715,6 +25033,7 @@ SC047FinalOi [no-change]: *n*á*t*j*ē
 PNWGmcAToUBeforeM [no-change]: *n*á*t*j*ē
 PNWGmcLongELowering [no-change]: *n*á*t*j*ē
 PNWGmcNStemNLoss [no-change]: *n*á*t*j*ē
+PNWGmcFinalHighShort [no-change]: *n*á*t*j*ē
 PWGmcEarlyIApocope [no-change]: *n*á*t*j*ē
 PWGmcFinalOrLowering [no-change]: *n*á*t*j*ē
 PWGmcCoronalWAssimilation [no-change]: *n*á*t*j*ē
@@ -24855,6 +25174,7 @@ SC047FinalOi [no-change]: *n*á*t*i*l*ō*n
 PNWGmcAToUBeforeM [no-change]: *n*á*t*i*l*ō*n
 PNWGmcLongELowering [no-change]: *n*á*t*i*l*ō*n
 PNWGmcNStemNLoss: *n*á*t*i*l*ǭ
+PNWGmcFinalHighShort [no-change]: *n*á*t*i*l*ǭ
 PWGmcEarlyIApocope [no-change]: *n*á*t*i*l*ǭ
 PWGmcFinalOrLowering [no-change]: *n*á*t*i*l*ǭ
 PWGmcCoronalWAssimilation [no-change]: *n*á*t*i*l*ǭ
@@ -24996,6 +25316,7 @@ SC047FinalOi [no-change]: *m*á*r*ō*n
 PNWGmcAToUBeforeM [no-change]: *m*á*r*ō*n
 PNWGmcLongELowering [no-change]: *m*á*r*ō*n
 PNWGmcNStemNLoss: *m*á*r*ǭ
+PNWGmcFinalHighShort [no-change]: *m*á*r*ǭ
 PWGmcEarlyIApocope [no-change]: *m*á*r*ǭ
 PWGmcFinalOrLowering [no-change]: *m*á*r*ǭ
 PWGmcCoronalWAssimilation [no-change]: *m*á*r*ǭ
@@ -25136,6 +25457,7 @@ SC047FinalOi [no-change]: *n*í*g*u*n
 PNWGmcAToUBeforeM [no-change]: *n*í*g*u*n
 PNWGmcLongELowering [no-change]: *n*í*g*u*n
 PNWGmcNStemNLoss [no-change]: *n*í*g*u*n
+PNWGmcFinalHighShort [no-change]: *n*í*g*u*n
 PWGmcEarlyIApocope [no-change]: *n*í*g*u*n
 PWGmcFinalOrLowering [no-change]: *n*í*g*u*n
 PWGmcCoronalWAssimilation [no-change]: *n*í*g*u*n
@@ -25276,6 +25598,7 @@ SC047FinalOi [no-change]: *ái*n*a*z
 PNWGmcAToUBeforeM [no-change]: *ái*n*a*z
 PNWGmcLongELowering [no-change]: *ái*n*a*z
 PNWGmcNStemNLoss [no-change]: *ái*n*a*z
+PNWGmcFinalHighShort [no-change]: *ái*n*a*z
 PWGmcEarlyIApocope [no-change]: *ái*n*a*z
 PWGmcFinalOrLowering [no-change]: *ái*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *ái*n*a*z
@@ -25416,6 +25739,7 @@ SC047FinalOi [no-change]: *ú*f*n*a*z
 PNWGmcAToUBeforeM [no-change]: *ú*f*n*a*z
 PNWGmcLongELowering [no-change]: *ú*f*n*a*z
 PNWGmcNStemNLoss [no-change]: *ú*f*n*a*z
+PNWGmcFinalHighShort [no-change]: *ú*f*n*a*z
 PWGmcEarlyIApocope [no-change]: *ú*f*n*a*z
 PWGmcFinalOrLowering [no-change]: *ú*f*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *ú*f*n*a*z
@@ -25556,6 +25880,7 @@ SC047FinalOi [no-change]: *ú*x*s*ô
 PNWGmcAToUBeforeM [no-change]: *ú*x*s*ô
 PNWGmcLongELowering [no-change]: *ú*x*s*ô
 PNWGmcNStemNLoss [no-change]: *ú*x*s*ô
+PNWGmcFinalHighShort [no-change]: *ú*x*s*ô
 PWGmcEarlyIApocope [no-change]: *ú*x*s*ô
 PWGmcFinalOrLowering [no-change]: *ú*x*s*ô
 PWGmcCoronalWAssimilation [no-change]: *ú*x*s*ô
@@ -25697,6 +26022,7 @@ SC047FinalOi [no-change]: *g*á*r*w*i*d*ē
 PNWGmcAToUBeforeM [no-change]: *g*á*r*w*i*d*ē
 PNWGmcLongELowering [no-change]: *g*á*r*w*i*d*ē
 PNWGmcNStemNLoss [no-change]: *g*á*r*w*i*d*ē
+PNWGmcFinalHighShort [no-change]: *g*á*r*w*i*d*ē
 PWGmcEarlyIApocope [no-change]: *g*á*r*w*i*d*ē
 PWGmcFinalOrLowering [no-change]: *g*á*r*w*i*d*ē
 PWGmcCoronalWAssimilation [no-change]: *g*á*r*w*i*d*ē
@@ -25837,6 +26163,7 @@ SC047FinalOi [no-change]: *r*é*g*n*ą
 PNWGmcAToUBeforeM [no-change]: *r*é*g*n*ą
 PNWGmcLongELowering [no-change]: *r*é*g*n*ą
 PNWGmcNStemNLoss [no-change]: *r*é*g*n*ą
+PNWGmcFinalHighShort [no-change]: *r*é*g*n*ą
 PWGmcEarlyIApocope [no-change]: *r*é*g*n*ą
 PWGmcFinalOrLowering [no-change]: *r*é*g*n*ą
 PWGmcCoronalWAssimilation [no-change]: *r*é*g*n*ą
@@ -25977,6 +26304,7 @@ SC047FinalOi [no-change]: *r*é*g*n*a*b*ù*g*ô
 PNWGmcAToUBeforeM [no-change]: *r*é*g*n*a*b*ù*g*ô
 PNWGmcLongELowering [no-change]: *r*é*g*n*a*b*ù*g*ô
 PNWGmcNStemNLoss [no-change]: *r*é*g*n*a*b*ù*g*ô
+PNWGmcFinalHighShort [no-change]: *r*é*g*n*a*b*ù*g*ô
 PWGmcEarlyIApocope [no-change]: *r*é*g*n*a*b*ù*g*ô
 PWGmcFinalOrLowering [no-change]: *r*é*g*n*a*b*ù*g*ô
 PWGmcCoronalWAssimilation [no-change]: *r*é*g*n*a*b*ù*g*ô
@@ -26117,6 +26445,7 @@ SC047FinalOi [no-change]: *x*r*á*b*n*a*z
 PNWGmcAToUBeforeM [no-change]: *x*r*á*b*n*a*z
 PNWGmcLongELowering [no-change]: *x*r*á*b*n*a*z
 PNWGmcNStemNLoss [no-change]: *x*r*á*b*n*a*z
+PNWGmcFinalHighShort [no-change]: *x*r*á*b*n*a*z
 PWGmcEarlyIApocope [no-change]: *x*r*á*b*n*a*z
 PWGmcFinalOrLowering [no-change]: *x*r*á*b*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*r*á*b*n*a*z
@@ -26257,6 +26586,7 @@ SC047FinalOi [no-change]: *r*ḗ*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *r*ḗ*d*a*n*ą
 PNWGmcLongELowering: *r*ā*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *r*ā*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *r*ā*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *r*ā*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *r*ā*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *r*ā*d*a*n*ą
@@ -26397,6 +26727,7 @@ SC047FinalOi [no-change]: *r*ḯ*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *r*ḯ*d*a*n*ą
 PNWGmcLongELowering [no-change]: *r*ḯ*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *r*ḯ*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *r*ḯ*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *r*ḯ*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *r*ḯ*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *r*ḯ*d*a*n*ą
@@ -26537,6 +26868,7 @@ SC047FinalOi [no-change]: *r*í*n*d*ō
 PNWGmcAToUBeforeM [no-change]: *r*í*n*d*ō
 PNWGmcLongELowering [no-change]: *r*í*n*d*ō
 PNWGmcNStemNLoss [no-change]: *r*í*n*d*ō
+PNWGmcFinalHighShort [no-change]: *r*í*n*d*ō
 PWGmcEarlyIApocope [no-change]: *r*í*n*d*ō
 PWGmcFinalOrLowering [no-change]: *r*í*n*d*ō
 PWGmcCoronalWAssimilation [no-change]: *r*í*n*d*ō
@@ -26677,6 +27009,7 @@ SC047FinalOi [no-change]: *r*ō*d*ō
 PNWGmcAToUBeforeM [no-change]: *r*ō*d*ō
 PNWGmcLongELowering [no-change]: *r*ō*d*ō
 PNWGmcNStemNLoss [no-change]: *r*ō*d*ō
+PNWGmcFinalHighShort [no-change]: *r*ō*d*ō
 PWGmcEarlyIApocope [no-change]: *r*ō*d*ō
 PWGmcFinalOrLowering [no-change]: *r*ō*d*ō
 PWGmcCoronalWAssimilation [no-change]: *r*ō*d*ō
@@ -26817,6 +27150,7 @@ SC047FinalOi [no-change]: *r*ū*m*ą
 PNWGmcAToUBeforeM [no-change]: *r*ū*m*ą
 PNWGmcLongELowering [no-change]: *r*ū*m*ą
 PNWGmcNStemNLoss [no-change]: *r*ū*m*ą
+PNWGmcFinalHighShort [no-change]: *r*ū*m*ą
 PWGmcEarlyIApocope [no-change]: *r*ū*m*ą
 PWGmcFinalOrLowering [no-change]: *r*ū*m*ą
 PWGmcCoronalWAssimilation [no-change]: *r*ū*m*ą
@@ -26957,6 +27291,7 @@ SC047FinalOi [no-change]: *r*ái*p*ą
 PNWGmcAToUBeforeM [no-change]: *r*ái*p*ą
 PNWGmcLongELowering [no-change]: *r*ái*p*ą
 PNWGmcNStemNLoss [no-change]: *r*ái*p*ą
+PNWGmcFinalHighShort [no-change]: *r*ái*p*ą
 PWGmcEarlyIApocope [no-change]: *r*ái*p*ą
 PWGmcFinalOrLowering [no-change]: *r*ái*p*ą
 PWGmcCoronalWAssimilation [no-change]: *r*ái*p*ą
@@ -27097,6 +27432,7 @@ SC047FinalOi [no-change]: *r*ō*θ*r*a*z
 PNWGmcAToUBeforeM [no-change]: *r*ō*θ*r*a*z
 PNWGmcLongELowering [no-change]: *r*ō*θ*r*a*z
 PNWGmcNStemNLoss [no-change]: *r*ō*θ*r*a*z
+PNWGmcFinalHighShort [no-change]: *r*ō*θ*r*a*z
 PWGmcEarlyIApocope [no-change]: *r*ō*θ*r*a*z
 PWGmcFinalOrLowering [no-change]: *r*ō*θ*r*a*z
 PWGmcCoronalWAssimilation [no-change]: *r*ō*θ*r*a*z
@@ -27237,6 +27573,7 @@ SC047FinalOi [no-change]: *r*í*n*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *r*í*n*n*a*n*ą
 PNWGmcLongELowering [no-change]: *r*í*n*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *r*í*n*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *r*í*n*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *r*í*n*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *r*í*n*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *r*í*n*n*a*n*ą
@@ -27377,6 +27714,7 @@ SC047FinalOi [no-change]: *r*ú*g*i*z
 PNWGmcAToUBeforeM [no-change]: *r*ú*g*i*z
 PNWGmcLongELowering [no-change]: *r*ú*g*i*z
 PNWGmcNStemNLoss [no-change]: *r*ú*g*i*z
+PNWGmcFinalHighShort [no-change]: *r*ú*g*i*z
 PWGmcEarlyIApocope [no-change]: *r*ú*g*i*z
 PWGmcFinalOrLowering [no-change]: *r*ú*g*i*z
 PWGmcCoronalWAssimilation [no-change]: *r*ú*g*i*z
@@ -27517,6 +27855,7 @@ SC047FinalOi [no-change]: *s*é*g*l*ą
 PNWGmcAToUBeforeM [no-change]: *s*é*g*l*ą
 PNWGmcLongELowering [no-change]: *s*é*g*l*ą
 PNWGmcNStemNLoss [no-change]: *s*é*g*l*ą
+PNWGmcFinalHighShort [no-change]: *s*é*g*l*ą
 PWGmcEarlyIApocope [no-change]: *s*é*g*l*ą
 PWGmcFinalOrLowering [no-change]: *s*é*g*l*ą
 PWGmcCoronalWAssimilation [no-change]: *s*é*g*l*ą
@@ -27657,6 +27996,7 @@ SC047FinalOi [no-change]: *s*á*k*ō
 PNWGmcAToUBeforeM [no-change]: *s*á*k*ō
 PNWGmcLongELowering [no-change]: *s*á*k*ō
 PNWGmcNStemNLoss [no-change]: *s*á*k*ō
+PNWGmcFinalHighShort [no-change]: *s*á*k*ō
 PWGmcEarlyIApocope [no-change]: *s*á*k*ō
 PWGmcFinalOrLowering [no-change]: *s*á*k*ō
 PWGmcCoronalWAssimilation [no-change]: *s*á*k*ō
@@ -27797,6 +28137,7 @@ SC047FinalOi [no-change]: *s*á*l*t*ą
 PNWGmcAToUBeforeM [no-change]: *s*á*l*t*ą
 PNWGmcLongELowering [no-change]: *s*á*l*t*ą
 PNWGmcNStemNLoss [no-change]: *s*á*l*t*ą
+PNWGmcFinalHighShort [no-change]: *s*á*l*t*ą
 PWGmcEarlyIApocope [no-change]: *s*á*l*t*ą
 PWGmcFinalOrLowering [no-change]: *s*á*l*t*ą
 PWGmcCoronalWAssimilation [no-change]: *s*á*l*t*ą
@@ -27937,6 +28278,7 @@ SC047FinalOi [no-change]: *s*á*l*b*ō
 PNWGmcAToUBeforeM [no-change]: *s*á*l*b*ō
 PNWGmcLongELowering [no-change]: *s*á*l*b*ō
 PNWGmcNStemNLoss [no-change]: *s*á*l*b*ō
+PNWGmcFinalHighShort [no-change]: *s*á*l*b*ō
 PWGmcEarlyIApocope [no-change]: *s*á*l*b*ō
 PWGmcFinalOrLowering [no-change]: *s*á*l*b*ō
 PWGmcCoronalWAssimilation [no-change]: *s*á*l*b*ō
@@ -28077,6 +28419,7 @@ SC047FinalOi [no-change]: *s*áu*m*a*z
 PNWGmcAToUBeforeM [no-change]: *s*áu*m*a*z
 PNWGmcLongELowering [no-change]: *s*áu*m*a*z
 PNWGmcNStemNLoss [no-change]: *s*áu*m*a*z
+PNWGmcFinalHighShort [no-change]: *s*áu*m*a*z
 PWGmcEarlyIApocope [no-change]: *s*áu*m*a*z
 PWGmcFinalOrLowering [no-change]: *s*áu*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*áu*m*a*z
@@ -28218,6 +28561,7 @@ SC047FinalOi [no-change]: *s*é*x*w*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*é*x*w*a*n*ą
 PNWGmcLongELowering [no-change]: *s*é*x*w*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*é*x*w*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*é*x*w*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*é*x*w*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*é*x*w*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*é*x*w*a*n*ą
@@ -28358,6 +28702,7 @@ SC047FinalOi [no-change]: *s*ō*k*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*ō*k*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*ō*k*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*ō*k*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*ō*k*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*ō*k*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*ō*k*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*ō*k*i*j*a*n*ą
@@ -28498,6 +28843,7 @@ SC047FinalOi [no-change]: *s*á*n*d*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*á*n*d*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*á*n*d*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*á*n*d*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*á*n*d*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*á*n*d*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*á*n*d*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*á*n*d*i*j*a*n*ą
@@ -28638,6 +28984,7 @@ SC047FinalOi [no-change]: *s*á*t*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*á*t*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*á*t*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*á*t*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*á*t*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*á*t*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*á*t*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*á*t*j*a*n*ą
@@ -28778,6 +29125,7 @@ SC047FinalOi [no-change]: *s*é*b*u*n
 PNWGmcAToUBeforeM [no-change]: *s*é*b*u*n
 PNWGmcLongELowering [no-change]: *s*é*b*u*n
 PNWGmcNStemNLoss [no-change]: *s*é*b*u*n
+PNWGmcFinalHighShort [no-change]: *s*é*b*u*n
 PWGmcEarlyIApocope [no-change]: *s*é*b*u*n
 PWGmcFinalOrLowering [no-change]: *s*é*b*u*n
 PWGmcCoronalWAssimilation [no-change]: *s*é*b*u*n
@@ -28918,6 +29266,7 @@ SC047FinalOi [no-change]: *s*k*á*f*t*ą
 PNWGmcAToUBeforeM [no-change]: *s*k*á*f*t*ą
 PNWGmcLongELowering [no-change]: *s*k*á*f*t*ą
 PNWGmcNStemNLoss [no-change]: *s*k*á*f*t*ą
+PNWGmcFinalHighShort [no-change]: *s*k*á*f*t*ą
 PWGmcEarlyIApocope [no-change]: *s*k*á*f*t*ą
 PWGmcFinalOrLowering [no-change]: *s*k*á*f*t*ą
 PWGmcCoronalWAssimilation [no-change]: *s*k*á*f*t*ą
@@ -29058,6 +29407,7 @@ SC047FinalOi [no-change]: *s*k*á*m*ō
 PNWGmcAToUBeforeM [no-change]: *s*k*á*m*ō
 PNWGmcLongELowering [no-change]: *s*k*á*m*ō
 PNWGmcNStemNLoss [no-change]: *s*k*á*m*ō
+PNWGmcFinalHighShort [no-change]: *s*k*á*m*ō
 PWGmcEarlyIApocope [no-change]: *s*k*á*m*ō
 PWGmcFinalOrLowering [no-change]: *s*k*á*m*ō
 PWGmcCoronalWAssimilation [no-change]: *s*k*á*m*ō
@@ -29198,6 +29548,7 @@ SC047FinalOi [no-change]: *s*k*é*r*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*k*é*r*a*n*ą
 PNWGmcLongELowering [no-change]: *s*k*é*r*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*k*é*r*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*k*é*r*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*k*é*r*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*k*é*r*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*k*é*r*a*n*ą
@@ -29338,6 +29689,7 @@ SC047FinalOi [no-change]: *s*k*ái*θ*i*z
 PNWGmcAToUBeforeM [no-change]: *s*k*ái*θ*i*z
 PNWGmcLongELowering [no-change]: *s*k*ái*θ*i*z
 PNWGmcNStemNLoss [no-change]: *s*k*ái*θ*i*z
+PNWGmcFinalHighShort [no-change]: *s*k*ái*θ*i*z
 PWGmcEarlyIApocope [no-change]: *s*k*ái*θ*i*z
 PWGmcFinalOrLowering [no-change]: *s*k*ái*θ*i*z
 PWGmcCoronalWAssimilation [no-change]: *s*k*ái*θ*i*z
@@ -29479,6 +29831,7 @@ SC047FinalOi [no-change]: *s*k*ḗ*p*ą
 PNWGmcAToUBeforeM [no-change]: *s*k*ḗ*p*ą
 PNWGmcLongELowering: *s*k*ā*p*ą
 PNWGmcNStemNLoss [no-change]: *s*k*ā*p*ą
+PNWGmcFinalHighShort [no-change]: *s*k*ā*p*ą
 PWGmcEarlyIApocope [no-change]: *s*k*ā*p*ą
 PWGmcFinalOrLowering [no-change]: *s*k*ā*p*ą
 PWGmcCoronalWAssimilation [no-change]: *s*k*ā*p*ą
@@ -29619,6 +29972,7 @@ SC047FinalOi [no-change]: *s*k*é*l*d*u*z
 PNWGmcAToUBeforeM [no-change]: *s*k*é*l*d*u*z
 PNWGmcLongELowering [no-change]: *s*k*é*l*d*u*z
 PNWGmcNStemNLoss [no-change]: *s*k*é*l*d*u*z
+PNWGmcFinalHighShort [no-change]: *s*k*é*l*d*u*z
 PWGmcEarlyIApocope [no-change]: *s*k*é*l*d*u*z
 PWGmcFinalOrLowering [no-change]: *s*k*é*l*d*u*z
 PWGmcCoronalWAssimilation [no-change]: *s*k*é*l*d*u*z
@@ -29760,6 +30114,7 @@ SC047FinalOi [no-change]: *s*k*í*l*l*i*n*g*a*z
 PNWGmcAToUBeforeM [no-change]: *s*k*í*l*l*i*n*g*a*z
 PNWGmcLongELowering [no-change]: *s*k*í*l*l*i*n*g*a*z
 PNWGmcNStemNLoss [no-change]: *s*k*í*l*l*i*n*g*a*z
+PNWGmcFinalHighShort [no-change]: *s*k*í*l*l*i*n*g*a*z
 PWGmcEarlyIApocope [no-change]: *s*k*í*l*l*i*n*g*a*z
 PWGmcFinalOrLowering [no-change]: *s*k*í*l*l*i*n*g*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*k*í*l*l*i*n*g*a*z
@@ -29900,6 +30255,7 @@ SC047FinalOi [no-change]: *s*k*ḯ*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*k*ḯ*n*a*n*ą
 PNWGmcLongELowering [no-change]: *s*k*ḯ*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*k*ḯ*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*k*ḯ*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*k*ḯ*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*k*ḯ*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*k*ḯ*n*a*n*ą
@@ -30040,6 +30396,7 @@ SC047FinalOi [no-change]: *s*k*ú*f*l*ō
 PNWGmcAToUBeforeM [no-change]: *s*k*ú*f*l*ō
 PNWGmcLongELowering [no-change]: *s*k*ú*f*l*ō
 PNWGmcNStemNLoss [no-change]: *s*k*ú*f*l*ō
+PNWGmcFinalHighShort [no-change]: *s*k*ú*f*l*ō
 PWGmcEarlyIApocope [no-change]: *s*k*ú*f*l*ō
 PWGmcFinalOrLowering [no-change]: *s*k*ú*f*l*ō
 PWGmcCoronalWAssimilation [no-change]: *s*k*ú*f*l*ō
@@ -30181,6 +30538,7 @@ SC047FinalOi [no-change]: *s*k*á*w*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*k*á*w*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*k*á*w*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*k*á*w*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*k*á*w*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*k*á*w*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*k*á*w*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*k*á*w*ō*j*a*n*ą
@@ -30321,6 +30679,7 @@ SC047FinalOi [no-change]: *s*k*ū*r*ō
 PNWGmcAToUBeforeM [no-change]: *s*k*ū*r*ō
 PNWGmcLongELowering [no-change]: *s*k*ū*r*ō
 PNWGmcNStemNLoss [no-change]: *s*k*ū*r*ō
+PNWGmcFinalHighShort [no-change]: *s*k*ū*r*ō
 PWGmcEarlyIApocope [no-change]: *s*k*ū*r*ō
 PWGmcFinalOrLowering [no-change]: *s*k*ū*r*ō
 PWGmcCoronalWAssimilation [no-change]: *s*k*ū*r*ō
@@ -30461,6 +30820,7 @@ SC047FinalOi [no-change]: *s*ḯ*d*ō*n
 PNWGmcAToUBeforeM [no-change]: *s*ḯ*d*ō*n
 PNWGmcLongELowering [no-change]: *s*ḯ*d*ō*n
 PNWGmcNStemNLoss: *s*ḯ*d*ǭ
+PNWGmcFinalHighShort [no-change]: *s*ḯ*d*ǭ
 PWGmcEarlyIApocope [no-change]: *s*ḯ*d*ǭ
 PWGmcFinalOrLowering [no-change]: *s*ḯ*d*ǭ
 PWGmcCoronalWAssimilation [no-change]: *s*ḯ*d*ǭ
@@ -30601,6 +30961,7 @@ SC047FinalOi [no-change]: *s*í*n*g*w*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*í*n*g*w*a*n*ą
 PNWGmcLongELowering [no-change]: *s*í*n*g*w*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*í*n*g*w*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*í*n*g*w*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*í*n*g*w*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*í*n*g*w*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*í*n*g*w*a*n*ą
@@ -30741,6 +31102,7 @@ SC047FinalOi [no-change]: *s*á*n*g*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*á*n*g*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*á*n*g*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*á*n*g*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*á*n*g*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*á*n*g*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*á*n*g*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*á*n*g*i*j*a*n*ą
@@ -30881,6 +31243,7 @@ SC047FinalOi [no-change]: *s*w*é*s*t*ē*r
 PNWGmcAToUBeforeM [no-change]: *s*w*é*s*t*ē*r
 PNWGmcLongELowering [no-change]: *s*w*é*s*t*ē*r
 PNWGmcNStemNLoss [no-change]: *s*w*é*s*t*ē*r
+PNWGmcFinalHighShort [no-change]: *s*w*é*s*t*ē*r
 PWGmcEarlyIApocope [no-change]: *s*w*é*s*t*ē*r
 PWGmcFinalOrLowering [no-change]: *s*w*é*s*t*ē*r
 PWGmcCoronalWAssimilation [no-change]: *s*w*é*s*t*ē*r
@@ -31021,6 +31384,7 @@ SC047FinalOi [no-change]: *s*é*t*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*é*t*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*é*t*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*é*t*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*é*t*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*é*t*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*é*t*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*é*t*j*a*n*ą
@@ -31161,6 +31525,7 @@ SC047FinalOi [no-change]: *s*é*x*s
 PNWGmcAToUBeforeM [no-change]: *s*é*x*s
 PNWGmcLongELowering [no-change]: *s*é*x*s
 PNWGmcNStemNLoss [no-change]: *s*é*x*s
+PNWGmcFinalHighShort [no-change]: *s*é*x*s
 PWGmcEarlyIApocope [no-change]: *s*é*x*s
 PWGmcFinalOrLowering [no-change]: *s*é*x*s
 PWGmcCoronalWAssimilation [no-change]: *s*é*x*s
@@ -31301,6 +31666,7 @@ SC047FinalOi [no-change]: *s*l*á*x*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*l*á*x*a*n*ą
 PNWGmcLongELowering [no-change]: *s*l*á*x*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*l*á*x*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*l*á*x*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*l*á*x*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*l*á*x*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*l*á*x*a*n*ą
@@ -31442,6 +31808,7 @@ SC047FinalOi [no-change]: *s*l*ḗ*p*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*l*ḗ*p*a*n*ą
 PNWGmcLongELowering: *s*l*ā*p*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*l*ā*p*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*l*ā*p*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*l*ā*p*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*l*ā*p*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*l*ā*p*a*n*ą
@@ -31582,6 +31949,7 @@ SC047FinalOi [no-change]: *s*l*ḯ*m*ą
 PNWGmcAToUBeforeM [no-change]: *s*l*ḯ*m*ą
 PNWGmcLongELowering [no-change]: *s*l*ḯ*m*ą
 PNWGmcNStemNLoss [no-change]: *s*l*ḯ*m*ą
+PNWGmcFinalHighShort [no-change]: *s*l*ḯ*m*ą
 PWGmcEarlyIApocope [no-change]: *s*l*ḯ*m*ą
 PWGmcFinalOrLowering [no-change]: *s*l*ḯ*m*ą
 PWGmcCoronalWAssimilation [no-change]: *s*l*ḯ*m*ą
@@ -31723,6 +32091,7 @@ SC047FinalOi [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*m*é*r*w*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*m*é*r*w*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*m*é*r*w*i*j*a*n*ą
@@ -31863,6 +32232,7 @@ SC047FinalOi [no-change]: *s*n*ái*w*a*z
 PNWGmcAToUBeforeM [no-change]: *s*n*ái*w*a*z
 PNWGmcLongELowering [no-change]: *s*n*ái*w*a*z
 PNWGmcNStemNLoss [no-change]: *s*n*ái*w*a*z
+PNWGmcFinalHighShort [no-change]: *s*n*ái*w*a*z
 PWGmcEarlyIApocope [no-change]: *s*n*ái*w*a*z
 PWGmcFinalOrLowering [no-change]: *s*n*ái*w*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*n*ái*w*a*z
@@ -32003,6 +32373,7 @@ SC047FinalOi [no-change]: *s*ú*r*g*ō
 PNWGmcAToUBeforeM [no-change]: *s*ú*r*g*ō
 PNWGmcLongELowering [no-change]: *s*ú*r*g*ō
 PNWGmcNStemNLoss [no-change]: *s*ú*r*g*ō
+PNWGmcFinalHighShort [no-change]: *s*ú*r*g*ō
 PWGmcEarlyIApocope [no-change]: *s*ú*r*g*ō
 PWGmcFinalOrLowering [no-change]: *s*ú*r*g*ō
 PWGmcCoronalWAssimilation [no-change]: *s*ú*r*g*ō
@@ -32144,6 +32515,7 @@ SC047FinalOi [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcAToUBeforeM [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcLongELowering [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcNStemNLoss [no-change]: *s*ái*w*a*l*ǭ
+PNWGmcFinalHighShort [no-change]: *s*ái*w*a*l*ǭ
 PWGmcEarlyIApocope [no-change]: *s*ái*w*a*l*ǭ
 PWGmcFinalOrLowering [no-change]: *s*ái*w*a*l*ǭ
 PWGmcCoronalWAssimilation [no-change]: *s*ái*w*a*l*ǭ
@@ -32285,6 +32657,7 @@ SC047FinalOi [no-change]: *s*ḗ*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*ḗ*a*n*ą
 PNWGmcLongELowering: *s*ā*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*ā*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*ā*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*ā*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*ā*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*ā*a*n*ą
@@ -32426,6 +32799,7 @@ SC047FinalOi [no-change]: *s*p*á*n*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*p*á*n*n*a*n*ą
 PNWGmcLongELowering [no-change]: *s*p*á*n*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*p*á*n*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*p*á*n*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*p*á*n*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*p*á*n*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*p*á*n*n*a*n*ą
@@ -32567,6 +32941,7 @@ SC047FinalOi [no-change]: *s*p*á*r*r*ô
 PNWGmcAToUBeforeM [no-change]: *s*p*á*r*r*ô
 PNWGmcLongELowering [no-change]: *s*p*á*r*r*ô
 PNWGmcNStemNLoss [no-change]: *s*p*á*r*r*ô
+PNWGmcFinalHighShort [no-change]: *s*p*á*r*r*ô
 PWGmcEarlyIApocope [no-change]: *s*p*á*r*r*ô
 PWGmcFinalOrLowering [no-change]: *s*p*á*r*r*ô
 PWGmcCoronalWAssimilation [no-change]: *s*p*á*r*r*ô
@@ -32707,6 +33082,7 @@ SC047FinalOi [no-change]: *s*p*é*r*u
 PNWGmcAToUBeforeM [no-change]: *s*p*é*r*u
 PNWGmcLongELowering [no-change]: *s*p*é*r*u
 PNWGmcNStemNLoss [no-change]: *s*p*é*r*u
+PNWGmcFinalHighShort [no-change]: *s*p*é*r*u
 PWGmcEarlyIApocope [no-change]: *s*p*é*r*u
 PWGmcFinalOrLowering [no-change]: *s*p*é*r*u
 PWGmcCoronalWAssimilation [no-change]: *s*p*é*r*u
@@ -32847,6 +33223,7 @@ SC047FinalOi [no-change]: *s*p*í*n*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*p*í*n*n*a*n*ą
 PNWGmcLongELowering [no-change]: *s*p*í*n*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*p*í*n*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*p*í*n*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*p*í*n*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*p*í*n*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*p*í*n*n*a*n*ą
@@ -32988,6 +33365,7 @@ SC047FinalOi [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcAToUBeforeM [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcLongELowering [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcNStemNLoss [no-change]: *s*p*é*n*n*i*l*ǭ
+PNWGmcFinalHighShort [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcEarlyIApocope [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcFinalOrLowering [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcCoronalWAssimilation [no-change]: *s*p*é*n*n*i*l*ǭ
@@ -33128,6 +33506,7 @@ SC047FinalOi [no-change]: *s*p*ḗ*n*u*z
 PNWGmcAToUBeforeM [no-change]: *s*p*ḗ*n*u*z
 PNWGmcLongELowering: *s*p*ā*n*u*z
 PNWGmcNStemNLoss [no-change]: *s*p*ā*n*u*z
+PNWGmcFinalHighShort [no-change]: *s*p*ā*n*u*z
 PWGmcEarlyIApocope [no-change]: *s*p*ā*n*u*z
 PWGmcFinalOrLowering [no-change]: *s*p*ā*n*u*z
 PWGmcCoronalWAssimilation [no-change]: *s*p*ā*n*u*z
@@ -33268,6 +33647,7 @@ SC047FinalOi [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*p*r*ái*d*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*p*r*ái*d*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*p*r*ái*d*i*j*a*n*ą
@@ -33408,6 +33788,7 @@ SC047FinalOi [no-change]: *s*p*ú*r*ô
 PNWGmcAToUBeforeM [no-change]: *s*p*ú*r*ô
 PNWGmcLongELowering [no-change]: *s*p*ú*r*ô
 PNWGmcNStemNLoss [no-change]: *s*p*ú*r*ô
+PNWGmcFinalHighShort [no-change]: *s*p*ú*r*ô
 PWGmcEarlyIApocope [no-change]: *s*p*ú*r*ô
 PWGmcFinalOrLowering [no-change]: *s*p*ú*r*ô
 PWGmcCoronalWAssimilation [no-change]: *s*p*ú*r*ô
@@ -33548,6 +33929,7 @@ SC047FinalOi [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*ú*r*t*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*ú*r*t*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*ú*r*t*i*j*a*n*ą
@@ -33688,6 +34070,7 @@ SC047FinalOi [no-change]: *s*t*é*r*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*é*r*b*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*é*r*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*é*r*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*é*r*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*é*r*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*é*r*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*é*r*b*a*n*ą
@@ -33828,6 +34211,7 @@ SC047FinalOi [no-change]: *s*t*é*l*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*é*l*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*é*l*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*é*l*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*é*l*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*é*l*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*é*l*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*é*l*a*n*ą
@@ -33969,6 +34353,7 @@ SC047FinalOi [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*é*l*l*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*é*l*l*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*é*l*l*i*j*a*n*ą
@@ -34109,6 +34494,7 @@ SC047FinalOi [no-change]: *s*t*ú*k*k*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*ú*k*k*a*z
 PNWGmcLongELowering [no-change]: *s*t*ú*k*k*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*ú*k*k*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*ú*k*k*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*ú*k*k*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*ú*k*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*ú*k*k*a*z
@@ -34249,6 +34635,7 @@ SC047FinalOi [no-change]: *s*t*ái*n*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*ái*n*a*z
 PNWGmcLongELowering [no-change]: *s*t*ái*n*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*ái*n*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*ái*n*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*ái*n*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*ái*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*ái*n*a*z
@@ -34389,6 +34776,7 @@ SC047FinalOi [no-change]: *s*t*ō*l*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*ō*l*a*z
 PNWGmcLongELowering [no-change]: *s*t*ō*l*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*ō*l*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*ō*l*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*ō*l*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*ō*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*ō*l*a*z
@@ -34529,6 +34917,7 @@ SC047FinalOi [no-change]: *s*t*ú*r*k*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*ú*r*k*a*z
 PNWGmcLongELowering [no-change]: *s*t*ú*r*k*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*ú*r*k*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*ú*r*k*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*ú*r*k*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*ú*r*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*ú*r*k*a*z
@@ -34669,6 +35058,7 @@ SC047FinalOi [no-change]: *s*t*ú*r*m*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*ú*r*m*a*z
 PNWGmcLongELowering [no-change]: *s*t*ú*r*m*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*ú*r*m*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*ú*r*m*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*ú*r*m*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*ú*r*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*ú*r*m*a*z
@@ -34809,6 +35199,7 @@ SC047FinalOi [no-change]: *s*t*r*áu*m*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*r*áu*m*a*z
 PNWGmcLongELowering [no-change]: *s*t*r*áu*m*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*r*áu*m*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*r*áu*m*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*r*áu*m*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*r*áu*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*r*áu*m*a*z
@@ -34949,6 +35340,7 @@ SC047FinalOi [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*r*á*k*k*i*j*a*n*ą
@@ -35089,6 +35481,7 @@ SC047FinalOi [no-change]: *s*t*r*á*n*g*i*z
 PNWGmcAToUBeforeM [no-change]: *s*t*r*á*n*g*i*z
 PNWGmcLongELowering [no-change]: *s*t*r*á*n*g*i*z
 PNWGmcNStemNLoss [no-change]: *s*t*r*á*n*g*i*z
+PNWGmcFinalHighShort [no-change]: *s*t*r*á*n*g*i*z
 PWGmcEarlyIApocope [no-change]: *s*t*r*á*n*g*i*z
 PWGmcFinalOrLowering [no-change]: *s*t*r*á*n*g*i*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*r*á*n*g*i*z
@@ -35229,6 +35622,7 @@ SC047FinalOi [no-change]: *s*t*ō*d*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*ō*d*ą
 PNWGmcLongELowering [no-change]: *s*t*ō*d*ą
 PNWGmcNStemNLoss [no-change]: *s*t*ō*d*ą
+PNWGmcFinalHighShort [no-change]: *s*t*ō*d*ą
 PWGmcEarlyIApocope [no-change]: *s*t*ō*d*ą
 PWGmcFinalOrLowering [no-change]: *s*t*ō*d*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*ō*d*ą
@@ -35370,6 +35764,7 @@ SC047FinalOi [no-change]: *s*ú*m*a*r*a*z
 PNWGmcAToUBeforeM [no-change]: *s*ú*m*a*r*a*z
 PNWGmcLongELowering [no-change]: *s*ú*m*a*r*a*z
 PNWGmcNStemNLoss [no-change]: *s*ú*m*a*r*a*z
+PNWGmcFinalHighShort [no-change]: *s*ú*m*a*r*a*z
 PWGmcEarlyIApocope [no-change]: *s*ú*m*a*r*a*z
 PWGmcFinalOrLowering [no-change]: *s*ú*m*a*r*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*ú*m*a*r*a*z
@@ -35510,6 +35905,7 @@ SC047FinalOi [no-change]: *s*ú*n*n*ō*n
 PNWGmcAToUBeforeM [no-change]: *s*ú*n*n*ō*n
 PNWGmcLongELowering [no-change]: *s*ú*n*n*ō*n
 PNWGmcNStemNLoss: *s*ú*n*n*ǭ
+PNWGmcFinalHighShort [no-change]: *s*ú*n*n*ǭ
 PWGmcEarlyIApocope [no-change]: *s*ú*n*n*ǭ
 PWGmcFinalOrLowering [no-change]: *s*ú*n*n*ǭ
 PWGmcCoronalWAssimilation [no-change]: *s*ú*n*n*ǭ
@@ -35651,6 +36047,7 @@ SC047FinalOi [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*ú*n*d*r*ō*j*a*n*ą
@@ -35791,6 +36188,7 @@ SC047FinalOi [no-change]: *s*ū*p*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*ū*p*a*n*ą
 PNWGmcLongELowering [no-change]: *s*ū*p*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*ū*p*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*ū*p*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*ū*p*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*ū*p*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*ū*p*a*n*ą
@@ -35932,6 +36330,7 @@ SC047FinalOi [no-change]: *s*w*á*l*w*ō*n
 PNWGmcAToUBeforeM [no-change]: *s*w*á*l*w*ō*n
 PNWGmcLongELowering [no-change]: *s*w*á*l*w*ō*n
 PNWGmcNStemNLoss: *s*w*á*l*w*ǭ
+PNWGmcFinalHighShort [no-change]: *s*w*á*l*w*ǭ
 PWGmcEarlyIApocope [no-change]: *s*w*á*l*w*ǭ
 PWGmcFinalOrLowering [no-change]: *s*w*á*l*w*ǭ
 PWGmcCoronalWAssimilation [no-change]: *s*w*á*l*w*ǭ
@@ -36072,6 +36471,7 @@ SC047FinalOi [no-change]: *s*w*é*l*l*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*w*é*l*l*a*n*ą
 PNWGmcLongELowering [no-change]: *s*w*é*l*l*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*w*é*l*l*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*w*é*l*l*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*w*é*l*l*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*w*é*l*l*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*w*é*l*l*a*n*ą
@@ -36212,6 +36612,7 @@ SC047FinalOi [no-change]: *s*w*í*m*m*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*w*í*m*m*a*n*ą
 PNWGmcLongELowering [no-change]: *s*w*í*m*m*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*w*í*m*m*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*w*í*m*m*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*w*í*m*m*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*w*í*m*m*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*w*í*m*m*a*n*ą
@@ -36353,6 +36754,7 @@ SC047FinalOi [no-change]: *s*w*ḯ*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*w*ḯ*n*ą
 PNWGmcLongELowering [no-change]: *s*w*ḯ*n*ą
 PNWGmcNStemNLoss [no-change]: *s*w*ḯ*n*ą
+PNWGmcFinalHighShort [no-change]: *s*w*ḯ*n*ą
 PWGmcEarlyIApocope [no-change]: *s*w*ḯ*n*ą
 PWGmcFinalOrLowering [no-change]: *s*w*ḯ*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*w*ḯ*n*ą
@@ -36493,6 +36895,7 @@ SC047FinalOi [no-change]: *s*w*é*r*d*ą
 PNWGmcAToUBeforeM [no-change]: *s*w*é*r*d*ą
 PNWGmcLongELowering [no-change]: *s*w*é*r*d*ą
 PNWGmcNStemNLoss [no-change]: *s*w*é*r*d*ą
+PNWGmcFinalHighShort [no-change]: *s*w*é*r*d*ą
 PWGmcEarlyIApocope [no-change]: *s*w*é*r*d*ą
 PWGmcFinalOrLowering [no-change]: *s*w*é*r*d*ą
 PWGmcCoronalWAssimilation [no-change]: *s*w*é*r*d*ą
@@ -36633,6 +37036,7 @@ SC047FinalOi [no-change]: *t*áu*m*a*z
 PNWGmcAToUBeforeM [no-change]: *t*áu*m*a*z
 PNWGmcLongELowering [no-change]: *t*áu*m*a*z
 PNWGmcNStemNLoss [no-change]: *t*áu*m*a*z
+PNWGmcFinalHighShort [no-change]: *t*áu*m*a*z
 PWGmcEarlyIApocope [no-change]: *t*áu*m*a*z
 PWGmcFinalOrLowering [no-change]: *t*áu*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *t*áu*m*a*z
@@ -36773,6 +37177,7 @@ SC047FinalOi [no-change]: *θ*é*g*n*a*z
 PNWGmcAToUBeforeM [no-change]: *θ*é*g*n*a*z
 PNWGmcLongELowering [no-change]: *θ*é*g*n*a*z
 PNWGmcNStemNLoss [no-change]: *θ*é*g*n*a*z
+PNWGmcFinalHighShort [no-change]: *θ*é*g*n*a*z
 PWGmcEarlyIApocope [no-change]: *θ*é*g*n*a*z
 PWGmcFinalOrLowering [no-change]: *θ*é*g*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *θ*é*g*n*a*z
@@ -36913,6 +37318,7 @@ SC047FinalOi [no-change]: *θ*á*n*k*a*z
 PNWGmcAToUBeforeM [no-change]: *θ*á*n*k*a*z
 PNWGmcLongELowering [no-change]: *θ*á*n*k*a*z
 PNWGmcNStemNLoss [no-change]: *θ*á*n*k*a*z
+PNWGmcFinalHighShort [no-change]: *θ*á*n*k*a*z
 PWGmcEarlyIApocope [no-change]: *θ*á*n*k*a*z
 PWGmcFinalOrLowering [no-change]: *θ*á*n*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *θ*á*n*k*a*z
@@ -37053,6 +37459,7 @@ SC047FinalOi [no-change]: *θ*á*k*ą
 PNWGmcAToUBeforeM [no-change]: *θ*á*k*ą
 PNWGmcLongELowering [no-change]: *θ*á*k*ą
 PNWGmcNStemNLoss [no-change]: *θ*á*k*ą
+PNWGmcFinalHighShort [no-change]: *θ*á*k*ą
 PWGmcEarlyIApocope [no-change]: *θ*á*k*ą
 PWGmcFinalOrLowering [no-change]: *θ*á*k*ą
 PWGmcCoronalWAssimilation [no-change]: *θ*á*k*ą
@@ -37194,6 +37601,7 @@ SC047FinalOi [no-change]: *θ*á*r
 PNWGmcAToUBeforeM [no-change]: *θ*á*r
 PNWGmcLongELowering [no-change]: *θ*á*r
 PNWGmcNStemNLoss [no-change]: *θ*á*r
+PNWGmcFinalHighShort [no-change]: *θ*á*r
 PWGmcEarlyIApocope [no-change]: *θ*á*r
 PWGmcFinalOrLowering [no-change]: *θ*á*r
 PWGmcCoronalWAssimilation [no-change]: *θ*á*r
@@ -37334,6 +37742,7 @@ SC047FinalOi [no-change]: *θ*éu*b*a*z
 PNWGmcAToUBeforeM [no-change]: *θ*éu*b*a*z
 PNWGmcLongELowering [no-change]: *θ*éu*b*a*z
 PNWGmcNStemNLoss [no-change]: *θ*éu*b*a*z
+PNWGmcFinalHighShort [no-change]: *θ*éu*b*a*z
 PWGmcEarlyIApocope [no-change]: *θ*éu*b*a*z
 PWGmcFinalOrLowering [no-change]: *θ*éu*b*a*z
 PWGmcCoronalWAssimilation [no-change]: *θ*éu*b*a*z
@@ -37474,6 +37883,7 @@ SC047FinalOi [no-change]: *θ*í*n*g*ą
 PNWGmcAToUBeforeM [no-change]: *θ*í*n*g*ą
 PNWGmcLongELowering [no-change]: *θ*í*n*g*ą
 PNWGmcNStemNLoss [no-change]: *θ*í*n*g*ą
+PNWGmcFinalHighShort [no-change]: *θ*í*n*g*ą
 PWGmcEarlyIApocope [no-change]: *θ*í*n*g*ą
 PWGmcFinalOrLowering [no-change]: *θ*í*n*g*ą
 PWGmcCoronalWAssimilation [no-change]: *θ*í*n*g*ą
@@ -37615,6 +38025,7 @@ SC047FinalOi [no-change]: *θ*á*n*k*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *θ*á*n*k*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *θ*á*n*k*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *θ*á*n*k*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *θ*á*n*k*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *θ*á*n*k*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *θ*á*n*k*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *θ*á*n*k*i*j*a*n*ą
@@ -37755,6 +38166,7 @@ SC047FinalOi [no-change]: *θ*ú*r*s*t*u*z
 PNWGmcAToUBeforeM [no-change]: *θ*ú*r*s*t*u*z
 PNWGmcLongELowering [no-change]: *θ*ú*r*s*t*u*z
 PNWGmcNStemNLoss [no-change]: *θ*ú*r*s*t*u*z
+PNWGmcFinalHighShort [no-change]: *θ*ú*r*s*t*u*z
 PWGmcEarlyIApocope [no-change]: *θ*ú*r*s*t*u*z
 PWGmcFinalOrLowering [no-change]: *θ*ú*r*s*t*u*z
 PWGmcCoronalWAssimilation [no-change]: *θ*ú*r*s*t*u*z
@@ -37896,6 +38308,7 @@ SC047FinalOi [no-change]: *θ*ú*r*n*a*z
 PNWGmcAToUBeforeM [no-change]: *θ*ú*r*n*a*z
 PNWGmcLongELowering [no-change]: *θ*ú*r*n*a*z
 PNWGmcNStemNLoss [no-change]: *θ*ú*r*n*a*z
+PNWGmcFinalHighShort [no-change]: *θ*ú*r*n*a*z
 PWGmcEarlyIApocope [no-change]: *θ*ú*r*n*a*z
 PWGmcFinalOrLowering [no-change]: *θ*ú*r*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *θ*ú*r*n*a*z
@@ -38037,6 +38450,7 @@ SC047FinalOi [no-change]: *θ*ã*x*t*ē
 PNWGmcAToUBeforeM [no-change]: *θ*ã*x*t*ē
 PNWGmcLongELowering [no-change]: *θ*ã*x*t*ē
 PNWGmcNStemNLoss [no-change]: *θ*ã*x*t*ē
+PNWGmcFinalHighShort [no-change]: *θ*ã*x*t*ē
 PWGmcEarlyIApocope [no-change]: *θ*ã*x*t*ē
 PWGmcFinalOrLowering [no-change]: *θ*ã*x*t*ē
 PWGmcCoronalWAssimilation [no-change]: *θ*ã*x*t*ē
@@ -38177,6 +38591,7 @@ SC047FinalOi [no-change]: *θ*r*é*s*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *θ*r*é*s*k*a*n*ą
 PNWGmcLongELowering [no-change]: *θ*r*é*s*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *θ*r*é*s*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *θ*r*é*s*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *θ*r*é*s*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *θ*r*é*s*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *θ*r*é*s*k*a*n*ą
@@ -38317,6 +38732,7 @@ SC047FinalOi [no-change]: *θ*ú*n*r*a*z
 PNWGmcAToUBeforeM [no-change]: *θ*ú*n*r*a*z
 PNWGmcLongELowering [no-change]: *θ*ú*n*r*a*z
 PNWGmcNStemNLoss [no-change]: *θ*ú*n*r*a*z
+PNWGmcFinalHighShort [no-change]: *θ*ú*n*r*a*z
 PWGmcEarlyIApocope [no-change]: *θ*ú*n*r*a*z
 PWGmcFinalOrLowering [no-change]: *θ*ú*n*r*a*z
 PWGmcCoronalWAssimilation [no-change]: *θ*ú*n*r*a*z
@@ -38457,6 +38873,7 @@ SC047FinalOi [no-change]: *t*í*k*k*ô
 PNWGmcAToUBeforeM [no-change]: *t*í*k*k*ô
 PNWGmcLongELowering [no-change]: *t*í*k*k*ô
 PNWGmcNStemNLoss [no-change]: *t*í*k*k*ô
+PNWGmcFinalHighShort [no-change]: *t*í*k*k*ô
 PWGmcEarlyIApocope [no-change]: *t*í*k*k*ô
 PWGmcFinalOrLowering [no-change]: *t*í*k*k*ô
 PWGmcCoronalWAssimilation [no-change]: *t*í*k*k*ô
@@ -38598,6 +39015,7 @@ SC047FinalOi [no-change]: *t*ḯ*d*i*z
 PNWGmcAToUBeforeM [no-change]: *t*ḯ*d*i*z
 PNWGmcLongELowering [no-change]: *t*ḯ*d*i*z
 PNWGmcNStemNLoss [no-change]: *t*ḯ*d*i*z
+PNWGmcFinalHighShort [no-change]: *t*ḯ*d*i*z
 PWGmcEarlyIApocope [no-change]: *t*ḯ*d*i*z
 PWGmcFinalOrLowering [no-change]: *t*ḯ*d*i*z
 PWGmcCoronalWAssimilation [no-change]: *t*ḯ*d*i*z
@@ -38738,6 +39156,7 @@ SC047FinalOi [no-change]: *t*ái*x*ō*n
 PNWGmcAToUBeforeM [no-change]: *t*ái*x*ō*n
 PNWGmcLongELowering [no-change]: *t*ái*x*ō*n
 PNWGmcNStemNLoss: *t*ái*x*ǭ
+PNWGmcFinalHighShort [no-change]: *t*ái*x*ǭ
 PWGmcEarlyIApocope [no-change]: *t*ái*x*ǭ
 PWGmcFinalOrLowering [no-change]: *t*ái*x*ǭ
 PWGmcCoronalWAssimilation [no-change]: *t*ái*x*ǭ
@@ -38879,6 +39298,7 @@ SC047FinalOi [no-change]: *t*ái*k*n*ą
 PNWGmcAToUBeforeM [no-change]: *t*ái*k*n*ą
 PNWGmcLongELowering [no-change]: *t*ái*k*n*ą
 PNWGmcNStemNLoss [no-change]: *t*ái*k*n*ą
+PNWGmcFinalHighShort [no-change]: *t*ái*k*n*ą
 PWGmcEarlyIApocope [no-change]: *t*ái*k*n*ą
 PWGmcFinalOrLowering [no-change]: *t*ái*k*n*ą
 PWGmcCoronalWAssimilation [no-change]: *t*ái*k*n*ą
@@ -39019,6 +39439,7 @@ SC047FinalOi [no-change]: *t*á*n*g*ō
 PNWGmcAToUBeforeM [no-change]: *t*á*n*g*ō
 PNWGmcLongELowering [no-change]: *t*á*n*g*ō
 PNWGmcNStemNLoss [no-change]: *t*á*n*g*ō
+PNWGmcFinalHighShort [no-change]: *t*á*n*g*ō
 PWGmcEarlyIApocope [no-change]: *t*á*n*g*ō
 PWGmcFinalOrLowering [no-change]: *t*á*n*g*ō
 PWGmcCoronalWAssimilation [no-change]: *t*á*n*g*ō
@@ -39159,6 +39580,7 @@ SC047FinalOi [no-change]: *t*ú*n*g*ō*n
 PNWGmcAToUBeforeM [no-change]: *t*ú*n*g*ō*n
 PNWGmcLongELowering [no-change]: *t*ú*n*g*ō*n
 PNWGmcNStemNLoss: *t*ú*n*g*ǭ
+PNWGmcFinalHighShort [no-change]: *t*ú*n*g*ǭ
 PWGmcEarlyIApocope [no-change]: *t*ú*n*g*ǭ
 PWGmcFinalOrLowering [no-change]: *t*ú*n*g*ǭ
 PWGmcCoronalWAssimilation [no-change]: *t*ú*n*g*ǭ
@@ -39300,6 +39722,7 @@ SC047FinalOi [no-change]: *t*ū*n*ą
 PNWGmcAToUBeforeM [no-change]: *t*ū*n*ą
 PNWGmcLongELowering [no-change]: *t*ū*n*ą
 PNWGmcNStemNLoss [no-change]: *t*ū*n*ą
+PNWGmcFinalHighShort [no-change]: *t*ū*n*ą
 PWGmcEarlyIApocope [no-change]: *t*ū*n*ą
 PWGmcFinalOrLowering [no-change]: *t*ū*n*ą
 PWGmcCoronalWAssimilation [no-change]: *t*ū*n*ą
@@ -39440,6 +39863,7 @@ SC047FinalOi [no-change]: *t*r*é*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *t*r*é*d*a*n*ą
 PNWGmcLongELowering [no-change]: *t*r*é*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *t*r*é*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *t*r*é*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *t*r*é*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *t*r*é*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *t*r*é*d*a*n*ą
@@ -39580,6 +40004,7 @@ SC047FinalOi [no-change]: *t*r*ú*g*ą
 PNWGmcAToUBeforeM [no-change]: *t*r*ú*g*ą
 PNWGmcLongELowering [no-change]: *t*r*ú*g*ą
 PNWGmcNStemNLoss [no-change]: *t*r*ú*g*ą
+PNWGmcFinalHighShort [no-change]: *t*r*ú*g*ą
 PWGmcEarlyIApocope [no-change]: *t*r*ú*g*ą
 PWGmcFinalOrLowering [no-change]: *t*r*ú*g*ą
 PWGmcCoronalWAssimilation [no-change]: *t*r*ú*g*ą
@@ -39721,6 +40146,7 @@ SC047FinalOi [no-change]: *w*á*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*d*a*n*ą
 PNWGmcLongELowering [no-change]: *w*á*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*á*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*á*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*á*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*á*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*d*a*n*ą
@@ -39861,6 +40287,7 @@ SC047FinalOi [no-change]: *w*á*g*n*a*z
 PNWGmcAToUBeforeM [no-change]: *w*á*g*n*a*z
 PNWGmcLongELowering [no-change]: *w*á*g*n*a*z
 PNWGmcNStemNLoss [no-change]: *w*á*g*n*a*z
+PNWGmcFinalHighShort [no-change]: *w*á*g*n*a*z
 PWGmcEarlyIApocope [no-change]: *w*á*g*n*a*z
 PWGmcFinalOrLowering [no-change]: *w*á*g*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *w*á*g*n*a*z
@@ -40001,6 +40428,7 @@ SC047FinalOi [no-change]: *w*á*r*p*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*r*p*ą
 PNWGmcLongELowering [no-change]: *w*á*r*p*ą
 PNWGmcNStemNLoss [no-change]: *w*á*r*p*ą
+PNWGmcFinalHighShort [no-change]: *w*á*r*p*ą
 PWGmcEarlyIApocope [no-change]: *w*á*r*p*ą
 PWGmcFinalOrLowering [no-change]: *w*á*r*p*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*r*p*ą
@@ -40142,6 +40570,7 @@ SC047FinalOi [no-change]: *w*é*r*p*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*é*r*p*a*n*ą
 PNWGmcLongELowering [no-change]: *w*é*r*p*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*é*r*p*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*é*r*p*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*é*r*p*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*é*r*p*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*é*r*p*a*n*ą
@@ -40282,6 +40711,7 @@ SC047FinalOi [no-change]: *w*á*r*t*ō*n
 PNWGmcAToUBeforeM [no-change]: *w*á*r*t*ō*n
 PNWGmcLongELowering [no-change]: *w*á*r*t*ō*n
 PNWGmcNStemNLoss: *w*á*r*t*ǭ
+PNWGmcFinalHighShort [no-change]: *w*á*r*t*ǭ
 PWGmcEarlyIApocope [no-change]: *w*á*r*t*ǭ
 PWGmcFinalOrLowering [no-change]: *w*á*r*t*ǭ
 PWGmcCoronalWAssimilation [no-change]: *w*á*r*t*ǭ
@@ -40423,6 +40853,7 @@ SC047FinalOi [no-change]: *w*á*s*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*s*k*a*n*ą
 PNWGmcLongELowering [no-change]: *w*á*s*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*á*s*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*á*s*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*á*s*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*á*s*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*s*k*a*n*ą
@@ -40563,6 +40994,7 @@ SC047FinalOi [no-change]: *w*á*x*s*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*x*s*ą
 PNWGmcLongELowering [no-change]: *w*á*x*s*ą
 PNWGmcNStemNLoss [no-change]: *w*á*x*s*ą
+PNWGmcFinalHighShort [no-change]: *w*á*x*s*ą
 PWGmcEarlyIApocope [no-change]: *w*á*x*s*ą
 PWGmcFinalOrLowering [no-change]: *w*á*x*s*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*x*s*ą
@@ -40704,6 +41136,7 @@ SC047FinalOi [no-change]: *w*á*x*s*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*x*s*a*n*ą
 PNWGmcLongELowering [no-change]: *w*á*x*s*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*á*x*s*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*á*x*s*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*á*x*s*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*á*x*s*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*x*s*a*n*ą
@@ -40845,6 +41278,7 @@ SC047FinalOi [no-change]: *w*é*g*a*z
 PNWGmcAToUBeforeM [no-change]: *w*é*g*a*z
 PNWGmcLongELowering [no-change]: *w*é*g*a*z
 PNWGmcNStemNLoss [no-change]: *w*é*g*a*z
+PNWGmcFinalHighShort [no-change]: *w*é*g*a*z
 PWGmcEarlyIApocope [no-change]: *w*é*g*a*z
 PWGmcFinalOrLowering [no-change]: *w*é*g*a*z
 PWGmcCoronalWAssimilation [no-change]: *w*é*g*a*z
@@ -40986,6 +41420,7 @@ SC047FinalOi [no-change]: *w*ḗ*p*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*ḗ*p*n*ą
 PNWGmcLongELowering: *w*ā*p*n*ą
 PNWGmcNStemNLoss [no-change]: *w*ā*p*n*ą
+PNWGmcFinalHighShort [no-change]: *w*ā*p*n*ą
 PWGmcEarlyIApocope [no-change]: *w*ā*p*n*ą
 PWGmcFinalOrLowering [no-change]: *w*ā*p*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*ā*p*n*ą
@@ -41126,6 +41561,7 @@ SC047FinalOi [no-change]: *w*é*s*l*ō*n
 PNWGmcAToUBeforeM [no-change]: *w*é*s*l*ō*n
 PNWGmcLongELowering [no-change]: *w*é*s*l*ō*n
 PNWGmcNStemNLoss: *w*é*s*l*ǭ
+PNWGmcFinalHighShort [no-change]: *w*é*s*l*ǭ
 PWGmcEarlyIApocope [no-change]: *w*é*s*l*ǭ
 PWGmcFinalOrLowering [no-change]: *w*é*s*l*ǭ
 PWGmcCoronalWAssimilation [no-change]: *w*é*s*l*ǭ
@@ -41266,6 +41702,7 @@ SC047FinalOi [no-change]: *w*é*d*r*ą
 PNWGmcAToUBeforeM [no-change]: *w*é*d*r*ą
 PNWGmcLongELowering [no-change]: *w*é*d*r*ą
 PNWGmcNStemNLoss [no-change]: *w*é*d*r*ą
+PNWGmcFinalHighShort [no-change]: *w*é*d*r*ą
 PWGmcEarlyIApocope [no-change]: *w*é*d*r*ą
 PWGmcFinalOrLowering [no-change]: *w*é*d*r*ą
 PWGmcCoronalWAssimilation [no-change]: *w*é*d*r*ą
@@ -41406,6 +41843,7 @@ SC047FinalOi [no-change]: *w*é*b*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*é*b*a*n*ą
 PNWGmcLongELowering [no-change]: *w*é*b*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*é*b*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*é*b*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*é*b*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*é*b*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*é*b*a*n*ą
@@ -41547,6 +41985,7 @@ SC047FinalOi [no-change]: *w*é*s*t*ą
 PNWGmcAToUBeforeM [no-change]: *w*é*s*t*ą
 PNWGmcLongELowering [no-change]: *w*é*s*t*ą
 PNWGmcNStemNLoss [no-change]: *w*é*s*t*ą
+PNWGmcFinalHighShort [no-change]: *w*é*s*t*ą
 PWGmcEarlyIApocope [no-change]: *w*é*s*t*ą
 PWGmcFinalOrLowering [no-change]: *w*é*s*t*ą
 PWGmcCoronalWAssimilation [no-change]: *w*é*s*t*ą
@@ -41687,6 +42126,7 @@ SC047FinalOi [no-change]: *w*é*θ*r*u*z
 PNWGmcAToUBeforeM [no-change]: *w*é*θ*r*u*z
 PNWGmcLongELowering [no-change]: *w*é*θ*r*u*z
 PNWGmcNStemNLoss [no-change]: *w*é*θ*r*u*z
+PNWGmcFinalHighShort [no-change]: *w*é*θ*r*u*z
 PWGmcEarlyIApocope [no-change]: *w*é*θ*r*u*z
 PWGmcFinalOrLowering [no-change]: *w*é*θ*r*u*z
 PWGmcCoronalWAssimilation [no-change]: *w*é*θ*r*u*z
@@ -41828,6 +42268,7 @@ SC047FinalOi [no-change]: *x*w*á*r
 PNWGmcAToUBeforeM [no-change]: *x*w*á*r
 PNWGmcLongELowering [no-change]: *x*w*á*r
 PNWGmcNStemNLoss [no-change]: *x*w*á*r
+PNWGmcFinalHighShort [no-change]: *x*w*á*r
 PWGmcEarlyIApocope [no-change]: *x*w*á*r
 PWGmcFinalOrLowering [no-change]: *x*w*á*r
 PWGmcCoronalWAssimilation [no-change]: *x*w*á*r
@@ -41968,6 +42409,7 @@ SC047FinalOi [no-change]: *x*w*ḯ*l*ō
 PNWGmcAToUBeforeM [no-change]: *x*w*ḯ*l*ō
 PNWGmcLongELowering [no-change]: *x*w*ḯ*l*ō
 PNWGmcNStemNLoss [no-change]: *x*w*ḯ*l*ō
+PNWGmcFinalHighShort [no-change]: *x*w*ḯ*l*ō
 PWGmcEarlyIApocope [no-change]: *x*w*ḯ*l*ō
 PWGmcFinalOrLowering [no-change]: *x*w*ḯ*l*ō
 PWGmcCoronalWAssimilation [no-change]: *x*w*ḯ*l*ō
@@ -42109,6 +42551,7 @@ SC047FinalOi [no-change]: *x*w*á*z
 PNWGmcAToUBeforeM [no-change]: *x*w*á*z
 PNWGmcLongELowering [no-change]: *x*w*á*z
 PNWGmcNStemNLoss [no-change]: *x*w*á*z
+PNWGmcFinalHighShort [no-change]: *x*w*á*z
 PWGmcEarlyIApocope [no-change]: *x*w*á*z
 PWGmcFinalOrLowering [no-change]: *x*w*á*z
 PWGmcCoronalWAssimilation [no-change]: *x*w*á*z
@@ -42249,6 +42692,7 @@ SC047FinalOi [no-change]: *x*ō*r*ō*n
 PNWGmcAToUBeforeM [no-change]: *x*ō*r*ō*n
 PNWGmcLongELowering [no-change]: *x*ō*r*ō*n
 PNWGmcNStemNLoss: *x*ō*r*ǭ
+PNWGmcFinalHighShort [no-change]: *x*ō*r*ǭ
 PWGmcEarlyIApocope [no-change]: *x*ō*r*ǭ
 PWGmcFinalOrLowering [no-change]: *x*ō*r*ǭ
 PWGmcCoronalWAssimilation [no-change]: *x*ō*r*ǭ
@@ -42389,6 +42833,7 @@ SC047FinalOi [no-change]: *w*í*d*u*w*ō*n
 PNWGmcAToUBeforeM [no-change]: *w*í*d*u*w*ō*n
 PNWGmcLongELowering [no-change]: *w*í*d*u*w*ō*n
 PNWGmcNStemNLoss: *w*í*d*u*w*ǭ
+PNWGmcFinalHighShort [no-change]: *w*í*d*u*w*ǭ
 PWGmcEarlyIApocope [no-change]: *w*í*d*u*w*ǭ
 PWGmcFinalOrLowering [no-change]: *w*í*d*u*w*ǭ
 PWGmcCoronalWAssimilation [no-change]: *w*í*d*u*w*ǭ
@@ -42529,6 +42974,7 @@ SC047FinalOi [no-change]: *w*á*l*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*l*d*a*n*ą
 PNWGmcLongELowering [no-change]: *w*á*l*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*á*l*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*á*l*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*á*l*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*á*l*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*l*d*a*n*ą
@@ -42669,6 +43115,7 @@ SC047FinalOi [no-change]: *w*ḯ*b*ą
 PNWGmcAToUBeforeM [no-change]: *w*ḯ*b*ą
 PNWGmcLongELowering [no-change]: *w*ḯ*b*ą
 PNWGmcNStemNLoss [no-change]: *w*ḯ*b*ą
+PNWGmcFinalHighShort [no-change]: *w*ḯ*b*ą
 PWGmcEarlyIApocope [no-change]: *w*ḯ*b*ą
 PWGmcFinalOrLowering [no-change]: *w*ḯ*b*ą
 PWGmcCoronalWAssimilation [no-change]: *w*ḯ*b*ą
@@ -42809,6 +43256,7 @@ SC047FinalOi [no-change]: *w*é*x*t*i*z
 PNWGmcAToUBeforeM [no-change]: *w*é*x*t*i*z
 PNWGmcLongELowering [no-change]: *w*é*x*t*i*z
 PNWGmcNStemNLoss [no-change]: *w*é*x*t*i*z
+PNWGmcFinalHighShort [no-change]: *w*é*x*t*i*z
 PWGmcEarlyIApocope [no-change]: *w*é*x*t*i*z
 PWGmcFinalOrLowering [no-change]: *w*é*x*t*i*z
 PWGmcCoronalWAssimilation [no-change]: *w*é*x*t*i*z
@@ -42949,6 +43397,7 @@ SC047FinalOi [no-change]: *w*é*l*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*é*l*j*a*n*ą
 PNWGmcLongELowering [no-change]: *w*é*l*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*é*l*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*é*l*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*é*l*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*é*l*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*é*l*j*a*n*ą
@@ -43090,6 +43539,7 @@ SC047FinalOi [no-change]: *w*é*l*j*ô
 PNWGmcAToUBeforeM [no-change]: *w*é*l*j*ô
 PNWGmcLongELowering [no-change]: *w*é*l*j*ô
 PNWGmcNStemNLoss [no-change]: *w*é*l*j*ô
+PNWGmcFinalHighShort [no-change]: *w*é*l*j*ô
 PWGmcEarlyIApocope [no-change]: *w*é*l*j*ô
 PWGmcFinalOrLowering [no-change]: *w*é*l*j*ô
 PWGmcCoronalWAssimilation [no-change]: *w*é*l*j*ô
@@ -43231,6 +43681,7 @@ SC047FinalOi [no-change]: *w*í*n*d*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*í*n*d*a*n*ą
 PNWGmcLongELowering [no-change]: *w*í*n*d*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*í*n*d*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*í*n*d*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*í*n*d*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*í*n*d*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*í*n*d*a*n*ą
@@ -43371,6 +43822,7 @@ SC047FinalOi [no-change]: *w*í*n*t*r*u*z
 PNWGmcAToUBeforeM [no-change]: *w*í*n*t*r*u*z
 PNWGmcLongELowering [no-change]: *w*í*n*t*r*u*z
 PNWGmcNStemNLoss [no-change]: *w*í*n*t*r*u*z
+PNWGmcFinalHighShort [no-change]: *w*í*n*t*r*u*z
 PWGmcEarlyIApocope [no-change]: *w*í*n*t*r*u*z
 PWGmcFinalOrLowering [no-change]: *w*í*n*t*r*u*z
 PWGmcCoronalWAssimilation [no-change]: *w*í*n*t*r*u*z
@@ -43512,6 +43964,7 @@ SC047FinalOi [no-change]: *w*á*l*θ*u*z
 PNWGmcAToUBeforeM [no-change]: *w*á*l*θ*u*z
 PNWGmcLongELowering [no-change]: *w*á*l*θ*u*z
 PNWGmcNStemNLoss [no-change]: *w*á*l*θ*u*z
+PNWGmcFinalHighShort [no-change]: *w*á*l*θ*u*z
 PWGmcEarlyIApocope [no-change]: *w*á*l*θ*u*z
 PWGmcFinalOrLowering [no-change]: *w*á*l*θ*u*z
 PWGmcCoronalWAssimilation [no-change]: *w*á*l*θ*u*z
@@ -43652,6 +44105,7 @@ SC047FinalOi [no-change]: *w*ú*n*d*r*ą
 PNWGmcAToUBeforeM [no-change]: *w*ú*n*d*r*ą
 PNWGmcLongELowering [no-change]: *w*ú*n*d*r*ą
 PNWGmcNStemNLoss [no-change]: *w*ú*n*d*r*ą
+PNWGmcFinalHighShort [no-change]: *w*ú*n*d*r*ą
 PWGmcEarlyIApocope [no-change]: *w*ú*n*d*r*ą
 PWGmcFinalOrLowering [no-change]: *w*ú*n*d*r*ą
 PWGmcCoronalWAssimilation [no-change]: *w*ú*n*d*r*ą
@@ -43792,6 +44246,7 @@ SC047FinalOi [no-change]: *w*ú*r*d*ą
 PNWGmcAToUBeforeM [no-change]: *w*ú*r*d*ą
 PNWGmcLongELowering [no-change]: *w*ú*r*d*ą
 PNWGmcNStemNLoss [no-change]: *w*ú*r*d*ą
+PNWGmcFinalHighShort [no-change]: *w*ú*r*d*ą
 PWGmcEarlyIApocope [no-change]: *w*ú*r*d*ą
 PWGmcFinalOrLowering [no-change]: *w*ú*r*d*ą
 PWGmcCoronalWAssimilation [no-change]: *w*ú*r*d*ą
@@ -43933,6 +44388,7 @@ SC047FinalOi [no-change]: *w*í*r*à*l*d*i*z
 PNWGmcAToUBeforeM [no-change]: *w*í*r*à*l*d*i*z
 PNWGmcLongELowering [no-change]: *w*í*r*à*l*d*i*z
 PNWGmcNStemNLoss [no-change]: *w*í*r*à*l*d*i*z
+PNWGmcFinalHighShort [no-change]: *w*í*r*à*l*d*i*z
 PWGmcEarlyIApocope: *w*í*r*à*l*d*z
 PWGmcFinalOrLowering [no-change]: *w*í*r*à*l*d*z
 PWGmcCoronalWAssimilation [no-change]: *w*í*r*à*l*d*z
@@ -44073,6 +44529,7 @@ SC047FinalOi [no-change]: *w*ú*r*m*i*z
 PNWGmcAToUBeforeM [no-change]: *w*ú*r*m*i*z
 PNWGmcLongELowering [no-change]: *w*ú*r*m*i*z
 PNWGmcNStemNLoss [no-change]: *w*ú*r*m*i*z
+PNWGmcFinalHighShort [no-change]: *w*ú*r*m*i*z
 PWGmcEarlyIApocope [no-change]: *w*ú*r*m*i*z
 PWGmcFinalOrLowering [no-change]: *w*ú*r*m*i*z
 PWGmcCoronalWAssimilation [no-change]: *w*ú*r*m*i*z
@@ -44214,6 +44671,7 @@ SC047FinalOi [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcAToUBeforeM [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcLongELowering [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcNStemNLoss [no-change]: *w*ú*n*d*ō*d*ē
+PNWGmcFinalHighShort [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcEarlyIApocope [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcFinalOrLowering [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcCoronalWAssimilation [no-change]: *w*ú*n*d*ō*d*ē
@@ -44354,6 +44812,7 @@ SC047FinalOi [no-change]: *w*r*í*n*g*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*r*í*n*g*a*n*ą
 PNWGmcLongELowering [no-change]: *w*r*í*n*g*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*r*í*n*g*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*r*í*n*g*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*r*í*n*g*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*r*í*n*g*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*r*í*n*g*a*n*ą
@@ -44495,6 +44954,7 @@ SC047FinalOi [no-change]: *g*á*r*n*ą
 PNWGmcAToUBeforeM [no-change]: *g*á*r*n*ą
 PNWGmcLongELowering [no-change]: *g*á*r*n*ą
 PNWGmcNStemNLoss [no-change]: *g*á*r*n*ą
+PNWGmcFinalHighShort [no-change]: *g*á*r*n*ą
 PWGmcEarlyIApocope [no-change]: *g*á*r*n*ą
 PWGmcFinalOrLowering [no-change]: *g*á*r*n*ą
 PWGmcCoronalWAssimilation [no-change]: *g*á*r*n*ą
@@ -44635,6 +45095,7 @@ SC047FinalOi [no-change]: *j*ḗ*r*ą
 PNWGmcAToUBeforeM [no-change]: *j*ḗ*r*ą
 PNWGmcLongELowering: *j*ā*r*ą
 PNWGmcNStemNLoss [no-change]: *j*ā*r*ą
+PNWGmcFinalHighShort [no-change]: *j*ā*r*ą
 PWGmcEarlyIApocope [no-change]: *j*ā*r*ą
 PWGmcFinalOrLowering [no-change]: *j*ā*r*ą
 PWGmcCoronalWAssimilation [no-change]: *j*ā*r*ą
@@ -44775,6 +45236,7 @@ SC047FinalOi [no-change]: *j*ú*k*ą
 PNWGmcAToUBeforeM [no-change]: *j*ú*k*ą
 PNWGmcLongELowering [no-change]: *j*ú*k*ą
 PNWGmcNStemNLoss [no-change]: *j*ú*k*ą
+PNWGmcFinalHighShort [no-change]: *j*ú*k*ą
 PWGmcEarlyIApocope [no-change]: *j*ú*k*ą
 PWGmcFinalOrLowering [no-change]: *j*ú*k*ą
 PWGmcCoronalWAssimilation [no-change]: *j*ú*k*ą
@@ -44916,6 +45378,7 @@ SC047FinalOi [no-change]: *í*z*w*i*z
 PNWGmcAToUBeforeM [no-change]: *í*z*w*i*z
 PNWGmcLongELowering [no-change]: *í*z*w*i*z
 PNWGmcNStemNLoss [no-change]: *í*z*w*i*z
+PNWGmcFinalHighShort [no-change]: *í*z*w*i*z
 PWGmcEarlyIApocope [no-change]: *í*z*w*i*z
 PWGmcFinalOrLowering [no-change]: *í*z*w*i*z
 PWGmcCoronalWAssimilation: *í*w*w*i*z
@@ -45059,6 +45522,7 @@ SC047FinalOi [no-change]: *b*ú*t*t*m*a*z
 PNWGmcAToUBeforeM [no-change]: *b*ú*t*t*m*a*z
 PNWGmcLongELowering [no-change]: *b*ú*t*t*m*a*z
 PNWGmcNStemNLoss [no-change]: *b*ú*t*t*m*a*z
+PNWGmcFinalHighShort [no-change]: *b*ú*t*t*m*a*z
 PWGmcEarlyIApocope [no-change]: *b*ú*t*t*m*a*z
 PWGmcFinalOrLowering [no-change]: *b*ú*t*t*m*a*z
 PWGmcCoronalWAssimilation [no-change]: *b*ú*t*t*m*a*z
@@ -45199,6 +45663,7 @@ SC047FinalOi [no-change]: *b*r*á*n*d*a*s
 PNWGmcAToUBeforeM [no-change]: *b*r*á*n*d*a*s
 PNWGmcLongELowering [no-change]: *b*r*á*n*d*a*s
 PNWGmcNStemNLoss [no-change]: *b*r*á*n*d*a*s
+PNWGmcFinalHighShort [no-change]: *b*r*á*n*d*a*s
 PWGmcEarlyIApocope [no-change]: *b*r*á*n*d*a*s
 PWGmcFinalOrLowering [no-change]: *b*r*á*n*d*a*s
 PWGmcCoronalWAssimilation [no-change]: *b*r*á*n*d*a*s
@@ -45339,6 +45804,7 @@ SC047FinalOi [no-change]: *b*r*éu*s*t*ą
 PNWGmcAToUBeforeM [no-change]: *b*r*éu*s*t*ą
 PNWGmcLongELowering [no-change]: *b*r*éu*s*t*ą
 PNWGmcNStemNLoss [no-change]: *b*r*éu*s*t*ą
+PNWGmcFinalHighShort [no-change]: *b*r*éu*s*t*ą
 PWGmcEarlyIApocope [no-change]: *b*r*éu*s*t*ą
 PWGmcFinalOrLowering [no-change]: *b*r*éu*s*t*ą
 PWGmcCoronalWAssimilation [no-change]: *b*r*éu*s*t*ą
@@ -45480,6 +45946,7 @@ SC047FinalOi [no-change]: *k*r*á*f*t*a*z
 PNWGmcAToUBeforeM [no-change]: *k*r*á*f*t*a*z
 PNWGmcLongELowering [no-change]: *k*r*á*f*t*a*z
 PNWGmcNStemNLoss [no-change]: *k*r*á*f*t*a*z
+PNWGmcFinalHighShort [no-change]: *k*r*á*f*t*a*z
 PWGmcEarlyIApocope [no-change]: *k*r*á*f*t*a*z
 PWGmcFinalOrLowering [no-change]: *k*r*á*f*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *k*r*á*f*t*a*z
@@ -45621,6 +46088,7 @@ SC047FinalOi [no-change]: *d*é*l*i*z
 PNWGmcAToUBeforeM [no-change]: *d*é*l*i*z
 PNWGmcLongELowering [no-change]: *d*é*l*i*z
 PNWGmcNStemNLoss [no-change]: *d*é*l*i*z
+PNWGmcFinalHighShort [no-change]: *d*é*l*i*z
 PWGmcEarlyIApocope [no-change]: *d*é*l*i*z
 PWGmcFinalOrLowering [no-change]: *d*é*l*i*z
 PWGmcCoronalWAssimilation [no-change]: *d*é*l*i*z
@@ -45762,6 +46230,7 @@ SC047FinalOi [no-change]: *f*á*s*t*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*á*s*t*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *f*á*s*t*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*á*s*t*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*á*s*t*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*á*s*t*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*á*s*t*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*á*s*t*i*j*a*n*ą
@@ -45902,6 +46371,7 @@ SC047FinalOi [no-change]: *f*é*x
 PNWGmcAToUBeforeM [no-change]: *f*é*x
 PNWGmcLongELowering [no-change]: *f*é*x
 PNWGmcNStemNLoss [no-change]: *f*é*x
+PNWGmcFinalHighShort [no-change]: *f*é*x
 PWGmcEarlyIApocope [no-change]: *f*é*x
 PWGmcFinalOrLowering [no-change]: *f*é*x
 PWGmcCoronalWAssimilation [no-change]: *f*é*x
@@ -46043,6 +46513,7 @@ SC047FinalOi [no-change]: *f*ú*l*g*i*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *f*ú*l*g*i*j*a*n*ą
 PNWGmcLongELowering [no-change]: *f*ú*l*g*i*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *f*ú*l*g*i*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *f*ú*l*g*i*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *f*ú*l*g*i*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *f*ú*l*g*i*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *f*ú*l*g*i*j*a*n*ą
@@ -46183,6 +46654,7 @@ SC047FinalOi [no-change]: *g*á*l*l*ô
 PNWGmcAToUBeforeM [no-change]: *g*á*l*l*ô
 PNWGmcLongELowering [no-change]: *g*á*l*l*ô
 PNWGmcNStemNLoss [no-change]: *g*á*l*l*ô
+PNWGmcFinalHighShort [no-change]: *g*á*l*l*ô
 PWGmcEarlyIApocope [no-change]: *g*á*l*l*ô
 PWGmcFinalOrLowering [no-change]: *g*á*l*l*ô
 PWGmcCoronalWAssimilation [no-change]: *g*á*l*l*ô
@@ -46324,6 +46796,7 @@ SC047FinalOi [no-change]: *x*é*b*u*n
 PNWGmcAToUBeforeM [no-change]: *x*é*b*u*n
 PNWGmcLongELowering [no-change]: *x*é*b*u*n
 PNWGmcNStemNLoss [no-change]: *x*é*b*u*n
+PNWGmcFinalHighShort [no-change]: *x*é*b*u*n
 PWGmcEarlyIApocope [no-change]: *x*é*b*u*n
 PWGmcFinalOrLowering [no-change]: *x*é*b*u*n
 PWGmcCoronalWAssimilation [no-change]: *x*é*b*u*n
@@ -46465,6 +46938,7 @@ SC047FinalOi [no-change]: *k*n*é*x*t*a*z
 PNWGmcAToUBeforeM [no-change]: *k*n*é*x*t*a*z
 PNWGmcLongELowering [no-change]: *k*n*é*x*t*a*z
 PNWGmcNStemNLoss [no-change]: *k*n*é*x*t*a*z
+PNWGmcFinalHighShort [no-change]: *k*n*é*x*t*a*z
 PWGmcEarlyIApocope [no-change]: *k*n*é*x*t*a*z
 PWGmcFinalOrLowering [no-change]: *k*n*é*x*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *k*n*é*x*t*a*z
@@ -46606,6 +47080,7 @@ SC047FinalOi [no-change]: *x*l*á*ð*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*l*á*ð*a*n*ą
 PNWGmcLongELowering [no-change]: *x*l*á*ð*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*l*á*ð*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*l*á*ð*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*l*á*ð*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*l*á*ð*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*l*á*ð*a*n*ą
@@ -46746,6 +47221,7 @@ SC047FinalOi [no-change]: *l*á*p*p*ô
 PNWGmcAToUBeforeM [no-change]: *l*á*p*p*ô
 PNWGmcLongELowering [no-change]: *l*á*p*p*ô
 PNWGmcNStemNLoss [no-change]: *l*á*p*p*ô
+PNWGmcFinalHighShort [no-change]: *l*á*p*p*ô
 PWGmcEarlyIApocope [no-change]: *l*á*p*p*ô
 PWGmcFinalOrLowering [no-change]: *l*á*p*p*ô
 PWGmcCoronalWAssimilation [no-change]: *l*á*p*p*ô
@@ -46887,6 +47363,7 @@ SC047FinalOi [no-change]: *x*l*á*x*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*l*á*x*j*a*n*ą
 PNWGmcLongELowering [no-change]: *x*l*á*x*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*l*á*x*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*l*á*x*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*l*á*x*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*l*á*x*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*l*á*x*j*a*n*ą
@@ -47027,6 +47504,7 @@ SC047FinalOi [no-change]: *l*ái*m*ą
 PNWGmcAToUBeforeM [no-change]: *l*ái*m*ą
 PNWGmcLongELowering [no-change]: *l*ái*m*ą
 PNWGmcNStemNLoss [no-change]: *l*ái*m*ą
+PNWGmcFinalHighShort [no-change]: *l*ái*m*ą
 PWGmcEarlyIApocope [no-change]: *l*ái*m*ą
 PWGmcFinalOrLowering [no-change]: *l*ái*m*ą
 PWGmcCoronalWAssimilation [no-change]: *l*ái*m*ą
@@ -47168,6 +47646,7 @@ SC047FinalOi [no-change]: *l*ú*n*g*a*n*j*ō
 PNWGmcAToUBeforeM [no-change]: *l*ú*n*g*a*n*j*ō
 PNWGmcLongELowering [no-change]: *l*ú*n*g*a*n*j*ō
 PNWGmcNStemNLoss [no-change]: *l*ú*n*g*a*n*j*ō
+PNWGmcFinalHighShort [no-change]: *l*ú*n*g*a*n*j*ō
 PWGmcEarlyIApocope [no-change]: *l*ú*n*g*a*n*j*ō
 PWGmcFinalOrLowering [no-change]: *l*ú*n*g*a*n*j*ō
 PWGmcCoronalWAssimilation [no-change]: *l*ú*n*g*a*n*j*ō
@@ -47309,6 +47788,7 @@ SC047FinalOi [no-change]: *n*á*b*u*l*ô
 PNWGmcAToUBeforeM [no-change]: *n*á*b*u*l*ô
 PNWGmcLongELowering [no-change]: *n*á*b*u*l*ô
 PNWGmcNStemNLoss [no-change]: *n*á*b*u*l*ô
+PNWGmcFinalHighShort [no-change]: *n*á*b*u*l*ô
 PWGmcEarlyIApocope [no-change]: *n*á*b*u*l*ô
 PWGmcFinalOrLowering [no-change]: *n*á*b*u*l*ô
 PWGmcCoronalWAssimilation [no-change]: *n*á*b*u*l*ô
@@ -47449,6 +47929,7 @@ SC047FinalOi [no-change]: *x*n*é*k*k*ô
 PNWGmcAToUBeforeM [no-change]: *x*n*é*k*k*ô
 PNWGmcLongELowering [no-change]: *x*n*é*k*k*ô
 PNWGmcNStemNLoss [no-change]: *x*n*é*k*k*ô
+PNWGmcFinalHighShort [no-change]: *x*n*é*k*k*ô
 PWGmcEarlyIApocope [no-change]: *x*n*é*k*k*ô
 PWGmcFinalOrLowering [no-change]: *x*n*é*k*k*ô
 PWGmcCoronalWAssimilation [no-change]: *x*n*é*k*k*ô
@@ -47590,6 +48071,7 @@ SC047FinalOi [no-change]: *n*ḗ*ð*l*ō
 PNWGmcAToUBeforeM [no-change]: *n*ḗ*ð*l*ō
 PNWGmcLongELowering: *n*ā*ð*l*ō
 PNWGmcNStemNLoss [no-change]: *n*ā*ð*l*ō
+PNWGmcFinalHighShort [no-change]: *n*ā*ð*l*ō
 PWGmcEarlyIApocope [no-change]: *n*ā*ð*l*ō
 PWGmcFinalOrLowering [no-change]: *n*ā*ð*l*ō
 PWGmcCoronalWAssimilation [no-change]: *n*ā*ð*l*ō
@@ -47730,6 +48212,7 @@ SC047FinalOi [no-change]: *n*ú*s*ō
 PNWGmcAToUBeforeM [no-change]: *n*ú*s*ō
 PNWGmcLongELowering [no-change]: *n*ú*s*ō
 PNWGmcNStemNLoss [no-change]: *n*ú*s*ō
+PNWGmcFinalHighShort [no-change]: *n*ú*s*ō
 PWGmcEarlyIApocope [no-change]: *n*ú*s*ō
 PWGmcFinalOrLowering [no-change]: *n*ú*s*ō
 PWGmcCoronalWAssimilation [no-change]: *n*ú*s*ō
@@ -47871,6 +48354,7 @@ SC047FinalOi [no-change]: *s*á*p*ą
 PNWGmcAToUBeforeM [no-change]: *s*á*p*ą
 PNWGmcLongELowering [no-change]: *s*á*p*ą
 PNWGmcNStemNLoss [no-change]: *s*á*p*ą
+PNWGmcFinalHighShort [no-change]: *s*á*p*ą
 PWGmcEarlyIApocope [no-change]: *s*á*p*ą
 PWGmcFinalOrLowering [no-change]: *s*á*p*ą
 PWGmcCoronalWAssimilation [no-change]: *s*á*p*ą
@@ -48012,6 +48496,7 @@ SC047FinalOi [no-change]: *s*ái*w*i*z
 PNWGmcAToUBeforeM [no-change]: *s*ái*w*i*z
 PNWGmcLongELowering [no-change]: *s*ái*w*i*z
 PNWGmcNStemNLoss [no-change]: *s*ái*w*i*z
+PNWGmcFinalHighShort [no-change]: *s*ái*w*i*z
 PWGmcEarlyIApocope [no-change]: *s*ái*w*i*z
 PWGmcFinalOrLowering [no-change]: *s*ái*w*i*z
 PWGmcCoronalWAssimilation [no-change]: *s*ái*w*i*z
@@ -48152,6 +48637,7 @@ SC047FinalOi [no-change]: *s*í*b*i
 PNWGmcAToUBeforeM [no-change]: *s*í*b*i
 PNWGmcLongELowering [no-change]: *s*í*b*i
 PNWGmcNStemNLoss [no-change]: *s*í*b*i
+PNWGmcFinalHighShort [no-change]: *s*í*b*i
 PWGmcEarlyIApocope [no-change]: *s*í*b*i
 PWGmcFinalOrLowering [no-change]: *s*í*b*i
 PWGmcCoronalWAssimilation [no-change]: *s*í*b*i
@@ -48293,6 +48779,7 @@ SC047FinalOi [no-change]: *s*p*á*r*ō*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*p*á*r*ō*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*p*á*r*ō*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*p*á*r*ō*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*p*á*r*ō*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*p*á*r*ō*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*p*á*r*ō*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*p*á*r*ō*j*a*n*ą
@@ -48434,6 +48921,7 @@ SC047FinalOi [no-change]: *s*t*á*b*a*z
 PNWGmcAToUBeforeM [no-change]: *s*t*á*b*a*z
 PNWGmcLongELowering [no-change]: *s*t*á*b*a*z
 PNWGmcNStemNLoss [no-change]: *s*t*á*b*a*z
+PNWGmcFinalHighShort [no-change]: *s*t*á*b*a*z
 PWGmcEarlyIApocope [no-change]: *s*t*á*b*a*z
 PWGmcFinalOrLowering [no-change]: *s*t*á*b*a*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*á*b*a*z
@@ -48575,6 +49063,7 @@ SC047FinalOi [no-change]: *s*t*á*m*n*i*z
 PNWGmcAToUBeforeM [no-change]: *s*t*á*m*n*i*z
 PNWGmcLongELowering [no-change]: *s*t*á*m*n*i*z
 PNWGmcNStemNLoss [no-change]: *s*t*á*m*n*i*z
+PNWGmcFinalHighShort [no-change]: *s*t*á*m*n*i*z
 PWGmcEarlyIApocope [no-change]: *s*t*á*m*n*i*z
 PWGmcFinalOrLowering [no-change]: *s*t*á*m*n*i*z
 PWGmcCoronalWAssimilation [no-change]: *s*t*á*m*n*i*z
@@ -48715,6 +49204,7 @@ SC047FinalOi [no-change]: *s*w*á*n*a*s
 PNWGmcAToUBeforeM [no-change]: *s*w*á*n*a*s
 PNWGmcLongELowering [no-change]: *s*w*á*n*a*s
 PNWGmcNStemNLoss [no-change]: *s*w*á*n*a*s
+PNWGmcFinalHighShort [no-change]: *s*w*á*n*a*s
 PWGmcEarlyIApocope [no-change]: *s*w*á*n*a*s
 PWGmcFinalOrLowering [no-change]: *s*w*á*n*a*s
 PWGmcCoronalWAssimilation [no-change]: *s*w*á*n*a*s
@@ -48856,6 +49346,7 @@ SC047FinalOi [no-change]: *θ*ū*s*è*n*d*i
 PNWGmcAToUBeforeM [no-change]: *θ*ū*s*è*n*d*i
 PNWGmcLongELowering [no-change]: *θ*ū*s*è*n*d*i
 PNWGmcNStemNLoss [no-change]: *θ*ū*s*è*n*d*i
+PNWGmcFinalHighShort [no-change]: *θ*ū*s*è*n*d*i
 PWGmcEarlyIApocope: *θ*ū*s*è*n*d
 PWGmcFinalOrLowering [no-change]: *θ*ū*s*è*n*d
 PWGmcCoronalWAssimilation [no-change]: *θ*ū*s*è*n*d
@@ -48997,6 +49488,7 @@ SC047FinalOi [no-change]: *t*í*m*b*r*ą
 PNWGmcAToUBeforeM [no-change]: *t*í*m*b*r*ą
 PNWGmcLongELowering [no-change]: *t*í*m*b*r*ą
 PNWGmcNStemNLoss [no-change]: *t*í*m*b*r*ą
+PNWGmcFinalHighShort [no-change]: *t*í*m*b*r*ą
 PWGmcEarlyIApocope [no-change]: *t*í*m*b*r*ą
 PWGmcFinalOrLowering [no-change]: *t*í*m*b*r*ą
 PWGmcCoronalWAssimilation [no-change]: *t*í*m*b*r*ą
@@ -49138,6 +49630,7 @@ SC047FinalOi [no-change]: *w*á*k*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *w*á*k*a*n*ą
 PNWGmcLongELowering [no-change]: *w*á*k*a*n*ą
 PNWGmcNStemNLoss [no-change]: *w*á*k*a*n*ą
+PNWGmcFinalHighShort [no-change]: *w*á*k*a*n*ą
 PWGmcEarlyIApocope [no-change]: *w*á*k*a*n*ą
 PWGmcFinalOrLowering [no-change]: *w*á*k*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *w*á*k*a*n*ą
@@ -49279,6 +49772,7 @@ SC047FinalOi [no-change]: *w*á*t*ō*r
 PNWGmcAToUBeforeM [no-change]: *w*á*t*ō*r
 PNWGmcLongELowering [no-change]: *w*á*t*ō*r
 PNWGmcNStemNLoss [no-change]: *w*á*t*ō*r
+PNWGmcFinalHighShort [no-change]: *w*á*t*ō*r
 PWGmcEarlyIApocope [no-change]: *w*á*t*ō*r
 PWGmcFinalOrLowering: *w*á*t*a*r
 PWGmcCoronalWAssimilation [no-change]: *w*á*t*a*r
@@ -49420,6 +49914,7 @@ SC047FinalOi [no-change]: *x*w*á*l*a*z
 PNWGmcAToUBeforeM [no-change]: *x*w*á*l*a*z
 PNWGmcLongELowering [no-change]: *x*w*á*l*a*z
 PNWGmcNStemNLoss [no-change]: *x*w*á*l*a*z
+PNWGmcFinalHighShort [no-change]: *x*w*á*l*a*z
 PWGmcEarlyIApocope [no-change]: *x*w*á*l*a*z
 PWGmcFinalOrLowering [no-change]: *x*w*á*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*w*á*l*a*z
@@ -49560,6 +50055,7 @@ SC047FinalOi [no-change]: *x*w*ḯ*n*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *x*w*ḯ*n*a*n*ą
 PNWGmcLongELowering [no-change]: *x*w*ḯ*n*a*n*ą
 PNWGmcNStemNLoss [no-change]: *x*w*ḯ*n*a*n*ą
+PNWGmcFinalHighShort [no-change]: *x*w*ḯ*n*a*n*ą
 PWGmcEarlyIApocope [no-change]: *x*w*ḯ*n*a*n*ą
 PWGmcFinalOrLowering [no-change]: *x*w*ḯ*n*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *x*w*ḯ*n*a*n*ą
@@ -49701,6 +50197,7 @@ SC047FinalOi [no-change]: *w*ḯ*θ*a*g*ą
 PNWGmcAToUBeforeM [no-change]: *w*ḯ*θ*a*g*ą
 PNWGmcLongELowering [no-change]: *w*ḯ*θ*a*g*ą
 PNWGmcNStemNLoss [no-change]: *w*ḯ*θ*a*g*ą
+PNWGmcFinalHighShort [no-change]: *w*ḯ*θ*a*g*ą
 PWGmcEarlyIApocope [no-change]: *w*ḯ*θ*a*g*ą
 PWGmcFinalOrLowering [no-change]: *w*ḯ*θ*a*g*ą
 PWGmcCoronalWAssimilation [no-change]: *w*ḯ*θ*a*g*ą
@@ -49842,6 +50339,7 @@ SC047FinalOi [no-change]: *j*ú*g*u*n*θ
 PNWGmcAToUBeforeM [no-change]: *j*ú*g*u*n*θ
 PNWGmcLongELowering [no-change]: *j*ú*g*u*n*θ
 PNWGmcNStemNLoss [no-change]: *j*ú*g*u*n*θ
+PNWGmcFinalHighShort [no-change]: *j*ú*g*u*n*θ
 PWGmcEarlyIApocope [no-change]: *j*ú*g*u*n*θ
 PWGmcFinalOrLowering [no-change]: *j*ú*g*u*n*θ
 PWGmcCoronalWAssimilation [no-change]: *j*ú*g*u*n*θ
@@ -49985,6 +50483,7 @@ SC047FinalOi [no-change]: *b*á*n*n*a*s
 PNWGmcAToUBeforeM [no-change]: *b*á*n*n*a*s
 PNWGmcLongELowering [no-change]: *b*á*n*n*a*s
 PNWGmcNStemNLoss [no-change]: *b*á*n*n*a*s
+PNWGmcFinalHighShort [no-change]: *b*á*n*n*a*s
 PWGmcEarlyIApocope [no-change]: *b*á*n*n*a*s
 PWGmcFinalOrLowering [no-change]: *b*á*n*n*a*s
 PWGmcCoronalWAssimilation [no-change]: *b*á*n*n*a*s
@@ -50126,6 +50625,7 @@ SC047FinalOi [no-change]: *b*á*z*j*a*s
 PNWGmcAToUBeforeM [no-change]: *b*á*z*j*a*s
 PNWGmcLongELowering [no-change]: *b*á*z*j*a*s
 PNWGmcNStemNLoss [no-change]: *b*á*z*j*a*s
+PNWGmcFinalHighShort [no-change]: *b*á*z*j*a*s
 PWGmcEarlyIApocope [no-change]: *b*á*z*j*a*s
 PWGmcFinalOrLowering [no-change]: *b*á*z*j*a*s
 PWGmcCoronalWAssimilation [no-change]: *b*á*z*j*a*s
@@ -50267,6 +50767,7 @@ SC047FinalOi [no-change]: *b*ú*r*ō*θ*i
 PNWGmcAToUBeforeM [no-change]: *b*ú*r*ō*θ*i
 PNWGmcLongELowering [no-change]: *b*ú*r*ō*θ*i
 PNWGmcNStemNLoss [no-change]: *b*ú*r*ō*θ*i
+PNWGmcFinalHighShort [no-change]: *b*ú*r*ō*θ*i
 PWGmcEarlyIApocope: *b*ú*r*ō*θ
 PWGmcFinalOrLowering [no-change]: *b*ú*r*ō*θ
 PWGmcCoronalWAssimilation [no-change]: *b*ú*r*ō*θ
@@ -50408,6 +50909,7 @@ SC047FinalOi [no-change]: *b*ú*r*ô
 PNWGmcAToUBeforeM [no-change]: *b*ú*r*ô
 PNWGmcLongELowering [no-change]: *b*ú*r*ô
 PNWGmcNStemNLoss [no-change]: *b*ú*r*ô
+PNWGmcFinalHighShort [no-change]: *b*ú*r*ô
 PWGmcEarlyIApocope [no-change]: *b*ú*r*ô
 PWGmcFinalOrLowering [no-change]: *b*ú*r*ô
 PWGmcCoronalWAssimilation [no-change]: *b*ú*r*ô
@@ -50549,6 +51051,7 @@ SC047FinalOi [no-change]: *b*áu*g
 PNWGmcAToUBeforeM [no-change]: *b*áu*g
 PNWGmcLongELowering [no-change]: *b*áu*g
 PNWGmcNStemNLoss [no-change]: *b*áu*g
+PNWGmcFinalHighShort [no-change]: *b*áu*g
 PWGmcEarlyIApocope [no-change]: *b*áu*g
 PWGmcFinalOrLowering [no-change]: *b*áu*g
 PWGmcCoronalWAssimilation [no-change]: *b*áu*g
@@ -50690,6 +51193,7 @@ SC047FinalOi [no-change]: *k*ū*i
 PNWGmcAToUBeforeM [no-change]: *k*ū*i
 PNWGmcLongELowering [no-change]: *k*ū*i
 PNWGmcNStemNLoss [no-change]: *k*ū*i
+PNWGmcFinalHighShort [no-change]: *k*ū*i
 PWGmcEarlyIApocope [no-change]: *k*ū*i
 PWGmcFinalOrLowering [no-change]: *k*ū*i
 PWGmcCoronalWAssimilation [no-change]: *k*ū*i
@@ -50831,6 +51335,7 @@ SC047FinalOi [no-change]: *f*ú*n*ð*a*n*ē
 PNWGmcAToUBeforeM [no-change]: *f*ú*n*ð*a*n*ē
 PNWGmcLongELowering [no-change]: *f*ú*n*ð*a*n*ē
 PNWGmcNStemNLoss [no-change]: *f*ú*n*ð*a*n*ē
+PNWGmcFinalHighShort [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcEarlyIApocope [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcFinalOrLowering [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcCoronalWAssimilation [no-change]: *f*ú*n*ð*a*n*ē
@@ -50972,6 +51477,7 @@ SC047FinalOi [no-change]: *f*ú*r*x*t*ī*n*a*z
 PNWGmcAToUBeforeM [no-change]: *f*ú*r*x*t*ī*n*a*z
 PNWGmcLongELowering [no-change]: *f*ú*r*x*t*ī*n*a*z
 PNWGmcNStemNLoss [no-change]: *f*ú*r*x*t*ī*n*a*z
+PNWGmcFinalHighShort [no-change]: *f*ú*r*x*t*ī*n*a*z
 PWGmcEarlyIApocope [no-change]: *f*ú*r*x*t*ī*n*a*z
 PWGmcFinalOrLowering [no-change]: *f*ú*r*x*t*ī*n*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*ú*r*x*t*ī*n*a*z
@@ -51113,6 +51619,7 @@ SC047FinalOi [no-change]: *x*á*b*ē*θ*i
 PNWGmcAToUBeforeM [no-change]: *x*á*b*ē*θ*i
 PNWGmcLongELowering [no-change]: *x*á*b*ē*θ*i
 PNWGmcNStemNLoss [no-change]: *x*á*b*ē*θ*i
+PNWGmcFinalHighShort [no-change]: *x*á*b*ē*θ*i
 PWGmcEarlyIApocope: *x*á*b*ē*θ
 PWGmcFinalOrLowering [no-change]: *x*á*b*ē*θ
 PWGmcCoronalWAssimilation [no-change]: *x*á*b*ē*θ
@@ -51254,6 +51761,7 @@ SC047FinalOi [no-change]: *k*n*é*w*ē
 PNWGmcAToUBeforeM [no-change]: *k*n*é*w*ē
 PNWGmcLongELowering [no-change]: *k*n*é*w*ē
 PNWGmcNStemNLoss [no-change]: *k*n*é*w*ē
+PNWGmcFinalHighShort [no-change]: *k*n*é*w*ē
 PWGmcEarlyIApocope [no-change]: *k*n*é*w*ē
 PWGmcFinalOrLowering [no-change]: *k*n*é*w*ē
 PWGmcCoronalWAssimilation [no-change]: *k*n*é*w*ē
@@ -51395,6 +51903,7 @@ SC047FinalOi [no-change]: *l*í*z*n*ō*θ*i
 PNWGmcAToUBeforeM [no-change]: *l*í*z*n*ō*θ*i
 PNWGmcLongELowering [no-change]: *l*í*z*n*ō*θ*i
 PNWGmcNStemNLoss [no-change]: *l*í*z*n*ō*θ*i
+PNWGmcFinalHighShort [no-change]: *l*í*z*n*ō*θ*i
 PWGmcEarlyIApocope: *l*í*z*n*ō*θ
 PWGmcFinalOrLowering [no-change]: *l*í*z*n*ō*θ
 PWGmcCoronalWAssimilation [no-change]: *l*í*z*n*ō*θ
@@ -51536,6 +52045,7 @@ SC047FinalOi [no-change]: *l*í*z*n*ô
 PNWGmcAToUBeforeM [no-change]: *l*í*z*n*ô
 PNWGmcLongELowering [no-change]: *l*í*z*n*ô
 PNWGmcNStemNLoss [no-change]: *l*í*z*n*ô
+PNWGmcFinalHighShort [no-change]: *l*í*z*n*ô
 PWGmcEarlyIApocope [no-change]: *l*í*z*n*ô
 PWGmcFinalOrLowering [no-change]: *l*í*z*n*ô
 PWGmcCoronalWAssimilation [no-change]: *l*í*z*n*ô
@@ -51677,6 +52187,7 @@ SC047FinalOi [no-change]: *l*í*k*k*ō*θ*i
 PNWGmcAToUBeforeM [no-change]: *l*í*k*k*ō*θ*i
 PNWGmcLongELowering [no-change]: *l*í*k*k*ō*θ*i
 PNWGmcNStemNLoss [no-change]: *l*í*k*k*ō*θ*i
+PNWGmcFinalHighShort [no-change]: *l*í*k*k*ō*θ*i
 PWGmcEarlyIApocope: *l*í*k*k*ō*θ
 PWGmcFinalOrLowering [no-change]: *l*í*k*k*ō*θ
 PWGmcCoronalWAssimilation [no-change]: *l*í*k*k*ō*θ
@@ -51818,6 +52329,7 @@ SC047FinalOi [no-change]: *l*í*k*k*ô
 PNWGmcAToUBeforeM [no-change]: *l*í*k*k*ô
 PNWGmcLongELowering [no-change]: *l*í*k*k*ô
 PNWGmcNStemNLoss [no-change]: *l*í*k*k*ô
+PNWGmcFinalHighShort [no-change]: *l*í*k*k*ô
 PWGmcEarlyIApocope [no-change]: *l*í*k*k*ô
 PWGmcFinalOrLowering [no-change]: *l*í*k*k*ô
 PWGmcCoronalWAssimilation [no-change]: *l*í*k*k*ô
@@ -51959,6 +52471,7 @@ SC047FinalOi [no-change]: *l*í*b*ē*θ*i
 PNWGmcAToUBeforeM [no-change]: *l*í*b*ē*θ*i
 PNWGmcLongELowering [no-change]: *l*í*b*ē*θ*i
 PNWGmcNStemNLoss [no-change]: *l*í*b*ē*θ*i
+PNWGmcFinalHighShort [no-change]: *l*í*b*ē*θ*i
 PWGmcEarlyIApocope: *l*í*b*ē*θ
 PWGmcFinalOrLowering [no-change]: *l*í*b*ē*θ
 PWGmcCoronalWAssimilation [no-change]: *l*í*b*ē*θ
@@ -52100,6 +52613,7 @@ SC047FinalOi [no-change]: *m*á*k*ō*θ*i
 PNWGmcAToUBeforeM [no-change]: *m*á*k*ō*θ*i
 PNWGmcLongELowering [no-change]: *m*á*k*ō*θ*i
 PNWGmcNStemNLoss [no-change]: *m*á*k*ō*θ*i
+PNWGmcFinalHighShort [no-change]: *m*á*k*ō*θ*i
 PWGmcEarlyIApocope: *m*á*k*ō*θ
 PWGmcFinalOrLowering [no-change]: *m*á*k*ō*θ
 PWGmcCoronalWAssimilation [no-change]: *m*á*k*ō*θ
@@ -52241,6 +52755,7 @@ SC047FinalOi [no-change]: *m*á*k*ô
 PNWGmcAToUBeforeM [no-change]: *m*á*k*ô
 PNWGmcLongELowering [no-change]: *m*á*k*ô
 PNWGmcNStemNLoss [no-change]: *m*á*k*ô
+PNWGmcFinalHighShort [no-change]: *m*á*k*ô
 PWGmcEarlyIApocope [no-change]: *m*á*k*ô
 PWGmcFinalOrLowering [no-change]: *m*á*k*ô
 PWGmcCoronalWAssimilation [no-change]: *m*á*k*ô
@@ -52382,6 +52897,7 @@ SC047FinalOi [no-change]: *m*á*n*n*a*s
 PNWGmcAToUBeforeM [no-change]: *m*á*n*n*a*s
 PNWGmcLongELowering [no-change]: *m*á*n*n*a*s
 PNWGmcNStemNLoss [no-change]: *m*á*n*n*a*s
+PNWGmcFinalHighShort [no-change]: *m*á*n*n*a*s
 PWGmcEarlyIApocope [no-change]: *m*á*n*n*a*s
 PWGmcFinalOrLowering [no-change]: *m*á*n*n*a*s
 PWGmcCoronalWAssimilation [no-change]: *m*á*n*n*a*s
@@ -52523,6 +53039,7 @@ SC047FinalOi [no-change]: *m*í*z*d*ē
 PNWGmcAToUBeforeM [no-change]: *m*í*z*d*ē
 PNWGmcLongELowering [no-change]: *m*í*z*d*ē
 PNWGmcNStemNLoss [no-change]: *m*í*z*d*ē
+PNWGmcFinalHighShort [no-change]: *m*í*z*d*ē
 PWGmcEarlyIApocope [no-change]: *m*í*z*d*ē
 PWGmcFinalOrLowering [no-change]: *m*í*z*d*ē
 PWGmcCoronalWAssimilation [no-change]: *m*í*z*d*ē
@@ -52664,6 +53181,7 @@ SC047FinalOi [no-change]: *n*á*x*t*i
 PNWGmcAToUBeforeM [no-change]: *n*á*x*t*i
 PNWGmcLongELowering [no-change]: *n*á*x*t*i
 PNWGmcNStemNLoss [no-change]: *n*á*x*t*i
+PNWGmcFinalHighShort [no-change]: *n*á*x*t*i
 PWGmcEarlyIApocope [no-change]: *n*á*x*t*i
 PWGmcFinalOrLowering [no-change]: *n*á*x*t*i
 PWGmcCoronalWAssimilation [no-change]: *n*á*x*t*i
@@ -52805,6 +53323,7 @@ SC047FinalOi [no-change]: *r*á*s*t*ǭ
 PNWGmcAToUBeforeM [no-change]: *r*á*s*t*ǭ
 PNWGmcLongELowering [no-change]: *r*á*s*t*ǭ
 PNWGmcNStemNLoss [no-change]: *r*á*s*t*ǭ
+PNWGmcFinalHighShort [no-change]: *r*á*s*t*ǭ
 PWGmcEarlyIApocope [no-change]: *r*á*s*t*ǭ
 PWGmcFinalOrLowering [no-change]: *r*á*s*t*ǭ
 PWGmcCoronalWAssimilation [no-change]: *r*á*s*t*ǭ
@@ -52946,6 +53465,7 @@ SC047FinalOi [no-change]: *s*k*ú*l*d*r*a*m*i*z
 PNWGmcAToUBeforeM: *s*k*ú*l*d*r*u*m*i*z
 PNWGmcLongELowering [no-change]: *s*k*ú*l*d*r*u*m*i*z
 PNWGmcNStemNLoss [no-change]: *s*k*ú*l*d*r*u*m*i*z
+PNWGmcFinalHighShort [no-change]: *s*k*ú*l*d*r*u*m*i*z
 PWGmcEarlyIApocope: *s*k*ú*l*d*r*u*m*z
 PWGmcFinalOrLowering [no-change]: *s*k*ú*l*d*r*u*m*z
 PWGmcCoronalWAssimilation [no-change]: *s*k*ú*l*d*r*u*m*z
@@ -53087,6 +53607,7 @@ SC047FinalOi [no-change]: *s*k*áu*b
 PNWGmcAToUBeforeM [no-change]: *s*k*áu*b
 PNWGmcLongELowering [no-change]: *s*k*áu*b
 PNWGmcNStemNLoss [no-change]: *s*k*áu*b
+PNWGmcFinalHighShort [no-change]: *s*k*áu*b
 PWGmcEarlyIApocope [no-change]: *s*k*áu*b
 PWGmcFinalOrLowering [no-change]: *s*k*áu*b
 PWGmcCoronalWAssimilation [no-change]: *s*k*áu*b
@@ -53228,6 +53749,7 @@ SC047FinalOi [no-change]: *s*k*á*w*ō*θ*i
 PNWGmcAToUBeforeM [no-change]: *s*k*á*w*ō*θ*i
 PNWGmcLongELowering [no-change]: *s*k*á*w*ō*θ*i
 PNWGmcNStemNLoss [no-change]: *s*k*á*w*ō*θ*i
+PNWGmcFinalHighShort [no-change]: *s*k*á*w*ō*θ*i
 PWGmcEarlyIApocope: *s*k*á*w*ō*θ
 PWGmcFinalOrLowering [no-change]: *s*k*á*w*ō*θ
 PWGmcCoronalWAssimilation [no-change]: *s*k*á*w*ō*θ
@@ -53369,6 +53891,7 @@ SC047FinalOi [no-change]: *s*k*á*w*ô
 PNWGmcAToUBeforeM [no-change]: *s*k*á*w*ô
 PNWGmcLongELowering [no-change]: *s*k*á*w*ô
 PNWGmcNStemNLoss [no-change]: *s*k*á*w*ô
+PNWGmcFinalHighShort [no-change]: *s*k*á*w*ô
 PWGmcEarlyIApocope [no-change]: *s*k*á*w*ô
 PWGmcFinalOrLowering [no-change]: *s*k*á*w*ô
 PWGmcCoronalWAssimilation [no-change]: *s*k*á*w*ô
@@ -53510,6 +54033,7 @@ SC047FinalOi [no-change]: *s*p*á*n*n*ē
 PNWGmcAToUBeforeM [no-change]: *s*p*á*n*n*ē
 PNWGmcLongELowering [no-change]: *s*p*á*n*n*ē
 PNWGmcNStemNLoss [no-change]: *s*p*á*n*n*ē
+PNWGmcFinalHighShort [no-change]: *s*p*á*n*n*ē
 PWGmcEarlyIApocope [no-change]: *s*p*á*n*n*ē
 PWGmcFinalOrLowering [no-change]: *s*p*á*n*n*ē
 PWGmcCoronalWAssimilation [no-change]: *s*p*á*n*n*ē
@@ -53651,6 +54175,7 @@ SC047FinalOi [no-change]: *s*t*r*á*w*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*r*á*w*ą
 PNWGmcLongELowering [no-change]: *s*t*r*á*w*ą
 PNWGmcNStemNLoss [no-change]: *s*t*r*á*w*ą
+PNWGmcFinalHighShort [no-change]: *s*t*r*á*w*ą
 PWGmcEarlyIApocope [no-change]: *s*t*r*á*w*ą
 PWGmcFinalOrLowering [no-change]: *s*t*r*á*w*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*r*á*w*ą
@@ -53792,6 +54317,7 @@ SC047FinalOi [no-change]: *θ*í*s*t*i*l*a*s
 PNWGmcAToUBeforeM [no-change]: *θ*í*s*t*i*l*a*s
 PNWGmcLongELowering [no-change]: *θ*í*s*t*i*l*a*s
 PNWGmcNStemNLoss [no-change]: *θ*í*s*t*i*l*a*s
+PNWGmcFinalHighShort [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcEarlyIApocope [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcFinalOrLowering [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcCoronalWAssimilation [no-change]: *θ*í*s*t*i*l*a*s
@@ -53935,6 +54461,7 @@ SC047FinalOi [no-change]: *k*w*é*ð*u*z
 PNWGmcAToUBeforeM [no-change]: *k*w*é*ð*u*z
 PNWGmcLongELowering [no-change]: *k*w*é*ð*u*z
 PNWGmcNStemNLoss [no-change]: *k*w*é*ð*u*z
+PNWGmcFinalHighShort [no-change]: *k*w*é*ð*u*z
 PWGmcEarlyIApocope [no-change]: *k*w*é*ð*u*z
 PWGmcFinalOrLowering [no-change]: *k*w*é*ð*u*z
 PWGmcCoronalWAssimilation [no-change]: *k*w*é*ð*u*z
@@ -54076,6 +54603,7 @@ SC047FinalOi [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PNWGmcAToUBeforeM [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PNWGmcLongELowering [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PNWGmcNStemNLoss [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
+PNWGmcFinalHighShort [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcEarlyIApocope [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcFinalOrLowering [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcCoronalWAssimilation [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
@@ -54217,6 +54745,7 @@ SC047FinalOi [no-change]: *x*á*m*a*r*a*z
 PNWGmcAToUBeforeM [no-change]: *x*á*m*a*r*a*z
 PNWGmcLongELowering [no-change]: *x*á*m*a*r*a*z
 PNWGmcNStemNLoss [no-change]: *x*á*m*a*r*a*z
+PNWGmcFinalHighShort [no-change]: *x*á*m*a*r*a*z
 PWGmcEarlyIApocope [no-change]: *x*á*m*a*r*a*z
 PWGmcFinalOrLowering [no-change]: *x*á*m*a*r*a*z
 PWGmcCoronalWAssimilation [no-change]: *x*á*m*a*r*a*z
@@ -54358,6 +54887,7 @@ SC047FinalOi [no-change]: *t*é*x*u*n
 PNWGmcAToUBeforeM [no-change]: *t*é*x*u*n
 PNWGmcLongELowering [no-change]: *t*é*x*u*n
 PNWGmcNStemNLoss [no-change]: *t*é*x*u*n
+PNWGmcFinalHighShort [no-change]: *t*é*x*u*n
 PWGmcEarlyIApocope [no-change]: *t*é*x*u*n
 PWGmcFinalOrLowering [no-change]: *t*é*x*u*n
 PWGmcCoronalWAssimilation [no-change]: *t*é*x*u*n
@@ -54499,6 +55029,7 @@ SC047FinalOi [no-change]: *θ*r*é*j*e*z
 PNWGmcAToUBeforeM [no-change]: *θ*r*é*j*e*z
 PNWGmcLongELowering [no-change]: *θ*r*é*j*e*z
 PNWGmcNStemNLoss [no-change]: *θ*r*é*j*e*z
+PNWGmcFinalHighShort [no-change]: *θ*r*é*j*e*z
 PWGmcEarlyIApocope [no-change]: *θ*r*é*j*e*z
 PWGmcFinalOrLowering [no-change]: *θ*r*é*j*e*z
 PWGmcCoronalWAssimilation [no-change]: *θ*r*é*j*e*z
@@ -54640,6 +55171,7 @@ SC047FinalOi [no-change]: *w*á*b*s*a*z
 PNWGmcAToUBeforeM [no-change]: *w*á*b*s*a*z
 PNWGmcLongELowering [no-change]: *w*á*b*s*a*z
 PNWGmcNStemNLoss [no-change]: *w*á*b*s*a*z
+PNWGmcFinalHighShort [no-change]: *w*á*b*s*a*z
 PWGmcEarlyIApocope [no-change]: *w*á*b*s*a*z
 PWGmcFinalOrLowering [no-change]: *w*á*b*s*a*z
 PWGmcCoronalWAssimilation [no-change]: *w*á*b*s*a*z
@@ -54783,6 +55315,7 @@ SC047FinalOi [no-change]: *k*n*ú*b*b*ô
 PNWGmcAToUBeforeM [no-change]: *k*n*ú*b*b*ô
 PNWGmcLongELowering [no-change]: *k*n*ú*b*b*ô
 PNWGmcNStemNLoss [no-change]: *k*n*ú*b*b*ô
+PNWGmcFinalHighShort [no-change]: *k*n*ú*b*b*ô
 PWGmcEarlyIApocope [no-change]: *k*n*ú*b*b*ô
 PWGmcFinalOrLowering [no-change]: *k*n*ú*b*b*ô
 PWGmcCoronalWAssimilation [no-change]: *k*n*ú*b*b*ô
@@ -54924,6 +55457,7 @@ SC047FinalOi [no-change]: *r*áu*k*a*z
 PNWGmcAToUBeforeM [no-change]: *r*áu*k*a*z
 PNWGmcLongELowering [no-change]: *r*áu*k*a*z
 PNWGmcNStemNLoss [no-change]: *r*áu*k*a*z
+PNWGmcFinalHighShort [no-change]: *r*áu*k*a*z
 PWGmcEarlyIApocope [no-change]: *r*áu*k*a*z
 PWGmcFinalOrLowering [no-change]: *r*áu*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *r*áu*k*a*z
@@ -55065,6 +55599,7 @@ SC047FinalOi [no-change]: *s*t*r*á*w*j*a*n*ą
 PNWGmcAToUBeforeM [no-change]: *s*t*r*á*w*j*a*n*ą
 PNWGmcLongELowering [no-change]: *s*t*r*á*w*j*a*n*ą
 PNWGmcNStemNLoss [no-change]: *s*t*r*á*w*j*a*n*ą
+PNWGmcFinalHighShort [no-change]: *s*t*r*á*w*j*a*n*ą
 PWGmcEarlyIApocope [no-change]: *s*t*r*á*w*j*a*n*ą
 PWGmcFinalOrLowering [no-change]: *s*t*r*á*w*j*a*n*ą
 PWGmcCoronalWAssimilation [no-change]: *s*t*r*á*w*j*a*n*ą
@@ -55208,6 +55743,7 @@ SC047FinalOi [no-change]: *f*ū*r*i
 PNWGmcAToUBeforeM [no-change]: *f*ū*r*i
 PNWGmcLongELowering [no-change]: *f*ū*r*i
 PNWGmcNStemNLoss [no-change]: *f*ū*r*i
+PNWGmcFinalHighShort [no-change]: *f*ū*r*i
 PWGmcEarlyIApocope [no-change]: *f*ū*r*i
 PWGmcFinalOrLowering [no-change]: *f*ū*r*i
 PWGmcCoronalWAssimilation [no-change]: *f*ū*r*i
@@ -55349,6 +55885,7 @@ SC047FinalOi [no-change]: *t*á*p*p*ô
 PNWGmcAToUBeforeM [no-change]: *t*á*p*p*ô
 PNWGmcLongELowering [no-change]: *t*á*p*p*ô
 PNWGmcNStemNLoss [no-change]: *t*á*p*p*ô
+PNWGmcFinalHighShort [no-change]: *t*á*p*p*ô
 PWGmcEarlyIApocope [no-change]: *t*á*p*p*ô
 PWGmcFinalOrLowering [no-change]: *t*á*p*p*ô
 PWGmcCoronalWAssimilation [no-change]: *t*á*p*p*ô
@@ -55492,6 +56029,7 @@ SC047FinalOi [no-change]: *b*ú*k*k*a*z
 PNWGmcAToUBeforeM [no-change]: *b*ú*k*k*a*z
 PNWGmcLongELowering [no-change]: *b*ú*k*k*a*z
 PNWGmcNStemNLoss [no-change]: *b*ú*k*k*a*z
+PNWGmcFinalHighShort [no-change]: *b*ú*k*k*a*z
 PWGmcEarlyIApocope [no-change]: *b*ú*k*k*a*z
 PWGmcFinalOrLowering [no-change]: *b*ú*k*k*a*z
 PWGmcCoronalWAssimilation [no-change]: *b*ú*k*k*a*z
@@ -55633,6 +56171,7 @@ SC047FinalOi [no-change]: *f*ú*g*l*a*z
 PNWGmcAToUBeforeM [no-change]: *f*ú*g*l*a*z
 PNWGmcLongELowering [no-change]: *f*ú*g*l*a*z
 PNWGmcNStemNLoss [no-change]: *f*ú*g*l*a*z
+PNWGmcFinalHighShort [no-change]: *f*ú*g*l*a*z
 PWGmcEarlyIApocope [no-change]: *f*ú*g*l*a*z
 PWGmcFinalOrLowering [no-change]: *f*ú*g*l*a*z
 PWGmcCoronalWAssimilation [no-change]: *f*ú*g*l*a*z
@@ -55774,6 +56313,7 @@ SC047FinalOi [no-change]: *r*ú*s*t*a*z
 PNWGmcAToUBeforeM [no-change]: *r*ú*s*t*a*z
 PNWGmcLongELowering [no-change]: *r*ú*s*t*a*z
 PNWGmcNStemNLoss [no-change]: *r*ú*s*t*a*z
+PNWGmcFinalHighShort [no-change]: *r*ú*s*t*a*z
 PWGmcEarlyIApocope [no-change]: *r*ú*s*t*a*z
 PWGmcFinalOrLowering [no-change]: *r*ú*s*t*a*z
 PWGmcCoronalWAssimilation [no-change]: *r*ú*s*t*a*z
@@ -55915,6 +56455,7 @@ SC047FinalOi [no-change]: *w*ú*l*f*a*z
 PNWGmcAToUBeforeM [no-change]: *w*ú*l*f*a*z
 PNWGmcLongELowering [no-change]: *w*ú*l*f*a*z
 PNWGmcNStemNLoss [no-change]: *w*ú*l*f*a*z
+PNWGmcFinalHighShort [no-change]: *w*ú*l*f*a*z
 PWGmcEarlyIApocope [no-change]: *w*ú*l*f*a*z
 PWGmcFinalOrLowering [no-change]: *w*ú*l*f*a*z
 PWGmcCoronalWAssimilation [no-change]: *w*ú*l*f*a*z
@@ -56056,6 +56597,7 @@ SC047FinalOi [no-change]: *w*ú*l*l*ō
 PNWGmcAToUBeforeM [no-change]: *w*ú*l*l*ō
 PNWGmcLongELowering [no-change]: *w*ú*l*l*ō
 PNWGmcNStemNLoss [no-change]: *w*ú*l*l*ō
+PNWGmcFinalHighShort [no-change]: *w*ú*l*l*ō
 PWGmcEarlyIApocope [no-change]: *w*ú*l*l*ō
 PWGmcFinalOrLowering [no-change]: *w*ú*l*l*ō
 PWGmcCoronalWAssimilation [no-change]: *w*ú*l*l*ō

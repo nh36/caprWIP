@@ -4,7 +4,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 
 ## Summary
 
-- Foma blocks checked: 125.
+- Foma blocks checked: 126.
 - Blocks over the conservative 90-character threshold: 17.
 - Width-safe rendering protocol: `ReaderFacingFoma` uses `fvextra`/`Verbatim` with `breaklines=true`, `breakanywhere=true`, and `fontsize=\small` in the Docker XeLaTeX build.
 
@@ -135,6 +135,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 117-medial-long-vowel-shortening.md | SC117. Medial component of SC072 unstressed shortening (`OEMedLongShort`) {#rule-OEMedLongShort} | 5 | 99 | yes |
 | 118-ws-io-eo-merger.md | SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | 5 | 21 | no |
 | 123-early-labial-loss-before-u.md | SC123. Early labial loss in \emph{*kwu} (`EarlyDorsalWLossU`) {#rule-EarlyDorsalWLossU} | 5 | 47 | no |
+| 124-final-high-vowel-shortening.md | SC124. Early final high-vowel shortening (`PNWGmcFinalHighShort`) {#rule-PNWGmcFinalHighShort} | 5 | 67 | no |
 
 ## Lines that would have overflowed under the old rendering
 

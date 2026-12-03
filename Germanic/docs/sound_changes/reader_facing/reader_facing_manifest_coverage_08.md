@@ -4,7 +4,7 @@
 
 Authority: `registry/sc_registry.tsv` publication/lifecycle/source ownership and the canonical `oe_pipeline` stage sequence. The generated reader manifest and actual section sequence must agree exactly; omissions fail the build.
 
-Published identities: 105. Missing or erroneous omissions: 0.
+Published identities: 106. Missing or erroneous omissions: 0.
 
 | Reader position | Identity | Classification | Authoritative source |
 | --- | --- | --- | --- |
@@ -15,104 +15,105 @@ Published identities: 105. Missing or erroneous omissions: 0.
 | 5 | SC005 | published historical_sound_change | `005-unstressed-a-raising-before-final-m.md` |
 | 6 | SC024 | published historical_sound_change | `024-long-e-lowering.md` |
 | 7 | SC023 | published historical_sound_change | `023-n-stem-n-loss.md` |
-| 8 | SC006 | published historical_sound_change | `006-early-i-apocope.md` |
-| 9 | SC007 | published historical_sound_change | `007-final-o-lowering-before-r.md` |
-| 10 | SC008 | published historical_sound_change | `008-coronal-w-assimilation.md` |
-| 11 | SC031 | published historical_sound_change | `031-ww-simplification.md` |
-| 12 | SC009 | published historical_sound_change | `009-ij-contraction-in-friend.md` |
-| 13 | SC017 | published historical_sound_change | `017-nwgmc-u-lowering.md` |
-| 14 | SC112 | published historical_sound_change | `112-monosyllabic-final-r-lengthening.md` |
-| 15 | SC019 | published historical_sound_change | `019-nwgmc-final-long-o-raising.md` |
-| 16 | SC020 | published historical_sound_change | `020-wgmc-final-z-deletion.md` |
-| 17 | SC041 | published historical_sound_change | `041-final-bare-a-loss.md` |
-| 18 | SC047 | published historical_sound_change | `047-heavy-syllable-nasal-apocope.md` |
-| 19 | SC010 | published historical_sound_change | `010-west-germanic-j-gemination.md` |
-| 20 | SC123 | published historical_sound_change | `123-early-labial-loss-before-u.md` |
-| 21 | SC011 | published historical_sound_change | `011-syllabic-j-after-final-vowel-loss.md` |
-| 22 | SC028 | published historical_sound_change | `028-preconsonantal-x-loss.md` |
-| 23 | SC012 | published historical_sound_change | `012-lth-voicing.md` |
-| 24 | SC013 | published historical_sound_change | `013-dental-hardening.md` |
-| 25 | SC111 | published technical support | `111-endingless-aw-fragment.md` |
-| 26 | SC015 | published historical_sound_change | `015-stressed-i-lowering.md` |
-| 27 | SC018 | published historical_sound_change | `018-stressed-monosyllable-o-raising.md` |
-| 28 | SC098 | published historical_sound_change | `098-early-apocope-in-unstressed-words.md` |
-| 29 | SC097 | published historical_sound_change | `097-monosyllabic-final-z-loss.md` |
-| 30 | SC003 | published historical_sound_change | `003-west-germanic-rhotacism.md` |
-| 31 | SC022 | published historical_sound_change | `022-mn-dissimilation.md` |
-| 32 | SC026 | published historical_sound_change | `026-nasal-spirant-lengthening.md` |
-| 33 | SC027 | published historical_sound_change | `027-nasal-spirant-loss.md` |
-| 34 | SC102 | published historical_sound_change | `102-hiatus-w-insertion.md` |
-| 35 | SC025 | published historical_sound_change | `025-long-a-nasal-rounding.md` |
-| 36 | SC104 | published historical_sound_change | `104-nasalized-low-vowel-rounding.md` |
-| 37 | SC101 | published historical_sound_change | `101-long-a-fronting.md` |
-| 38 | SC004 | published historical_sound_change | `004-pwgmc-ai-monophthongization.md` |
-| 39 | SC029 | published historical_sound_change | `029-awj-resolution.md` |
-| 40 | SC030 | published historical_sound_change | `030-au-brightening.md` |
-| 41 | SC033 | published technical support | `033-long-eow-diphthong.md` |
-| 42 | SC106 | published technical support | `106-j-created-glide-compatibility.md` |
-| 43 | SC110 | published technical support | `110-palatalized-glide-io-support.md` |
-| 44 | SC032 | published historical_sound_change | `032-diphthong-leveling.md` |
-| 45 | SC034 | published technical support | `034-long-eaw-diphthong.md` |
-| 46 | SC037 | published technical support | `037-compound-linking-syncope.md` |
-| 47 | SC036 | published historical_sound_change | `036-inter-stress-raising.md` |
-| 48 | SC039 | published historical_sound_change | `039-combinative-u-umlaut.md` |
-| 49 | SC064 | published historical_sound_change | `064-stem-final-n-loss.md` |
-| 50 | SC042 | published historical_sound_change | `042-surviving-bimoric-o-unrounding.md` |
-| 51 | SC107 | published technical support | `107-unstressed-fronting-support.md` |
-| 52 | SC043 | published historical_sound_change | `043-anglo-frisian-brightening.md` |
-| 53 | SC108 | published technical support | `108-final-vowel-fronting-support.md` |
-| 54 | SC044 | published historical_sound_change | `044-breaking.md` |
-| 55 | SC045 | published historical_sound_change | `045-velar-fricative-palatalization.md` |
-| 56 | SC046 | published historical_sound_change | `046-a-restoration.md` |
-| 57 | SC048 | published historical_sound_change | `048-secondary-nasalization.md` |
-| 58 | SC050 | published historical_sound_change | `050-pwgmc-sievers-law-syncope.md` |
-| 59 | SC051 | published historical_sound_change | `051-sk-palatalization.md` |
-| 60 | SC052 | published historical_sound_change | `052-velar-palatalization.md` |
-| 61 | SC035 | published historical_sound_change | `035-pretonic-front-vowel-raising.md` |
-| 62 | SC053 | published historical_sound_change | `053-post-velar-w-loss.md` |
-| 63 | SC056 | published historical_sound_change | `056-west-saxon-palatal-diphthongization.md` |
-| 64 | SC055 | published historical_sound_change | `055-i-umlaut.md` |
-| 65 | SC054 | published historical_sound_change | `054-w-loss-before-final-i.md` |
-| 66 | SC105 | published technical support | `105-late-palatal-diphthongization-support.md` |
-| 67 | SC057 | published historical_sound_change | `057-j-cluster-coalescence.md` |
-| 68 | SC059 | published historical_sound_change | `059-oe-back-mutation.md` |
-| 69 | SC060 | published historical_sound_change | `060-ws-palatal-umlaut-note.md` |
-| 70 | SC061 | published historical_sound_change | `061-weak-tail-nasal-loss-note.md` |
-| 71 | SC114 | published historical_sound_change | `114-early-nonhigh-syncope.md` |
-| 72 | SC049 | published historical_sound_change | `049-pgmc-b-allophony.md` |
-| 73 | SC117 | published technical support | `117-medial-long-vowel-shortening.md` |
-| 74 | SC063 | published historical_sound_change | `063-high-vowel-apocope.md` |
-| 75 | SC065 | published technical support | `065-medial-syncope.md` |
-| 76 | SC115 | published technical support | `115-post-umlaut-high-syncope.md` |
-| 77 | SC066 | published historical_sound_change | `066-l-adjacent-syncope.md` |
-| 78 | SC116 | published technical support | `116-secondary-high-marker-decoding.md` |
-| 79 | SC067 | published historical_sound_change | `067-dental-assimilation.md` |
-| 80 | SC068 | published historical_sound_change | `068-preconsonantal-degemination.md` |
-| 81 | SC069 | published historical_sound_change | `069-early-o-shortening-context-note.md` |
-| 82 | SC070 | published historical_sound_change | `070-early-unstressed-fronting.md` |
-| 83 | SC071 | published historical_sound_change | `071-late-o-shortening.md` |
-| 84 | SC099 | published historical_sound_change | `099-medial-unstressed-o-raising.md` |
-| 85 | SC100 | published historical_sound_change | `100-final-unstressed-o-lowering.md` |
-| 86 | SC072 | published historical_sound_change | `072-unstressed-long-vowel-shortening.md` |
-| 87 | SC073 | published historical_sound_change | `073-unstressed-ae-merger.md` |
-| 88 | SC074 | published historical_sound_change | `074-medial-unstressed-i-lowering.md` |
-| 89 | SC075 | published historical_sound_change | `075-i-preservation-before-ng.md` |
-| 90 | SC040 | published historical_sound_change | `040-medial-unstressed-u-lowering.md` |
-| 91 | SC076 | published historical_sound_change | `076-prefix-i-reduction.md` |
-| 92 | SC078 | published historical_sound_change | `078-weak-tail-reduction.md` |
-| 93 | SC079 | published historical_sound_change | `079-j-loss-after-heavy-syllables.md` |
-| 94 | SC080 | published historical_sound_change | `080-final-geminate-simplification.md` |
-| 95 | SC081 | published historical_sound_change | `081-j-strengthening.md` |
-| 96 | SC082 | published historical_sound_change | `082-intervocalic-j-vocalization.md` |
-| 97 | SC083 | published historical_sound_change | `083-unstressed-ei-contraction.md` |
-| 98 | SC085 | published historical_sound_change | `085-h-loss.md` |
-| 99 | SC086 | published historical_sound_change | `086-contraction.md` |
-| 100 | SC087 | published historical_sound_change | `087-r-metathesis.md` |
-| 101 | SC088 | published historical_sound_change | `088-epenthetic-vowel.md` |
-| 102 | SC089 | published historical_sound_change | `089-late-unstressed-ag-suffix.md` |
-| 103 | SC109 | published technical support | `109-palatal-fricative-merger-support.md` |
-| 104 | SC118 | published historical_sound_change | `118-ws-io-eo-merger.md` |
-| 105 | SC016 | published orthography_surface | `016-west-saxon-palatal-glide.md` |
+| 8 | SC124 | published historical_sound_change | `124-final-high-vowel-shortening.md` |
+| 9 | SC006 | published historical_sound_change | `006-early-i-apocope.md` |
+| 10 | SC007 | published historical_sound_change | `007-final-o-lowering-before-r.md` |
+| 11 | SC008 | published historical_sound_change | `008-coronal-w-assimilation.md` |
+| 12 | SC031 | published historical_sound_change | `031-ww-simplification.md` |
+| 13 | SC009 | published historical_sound_change | `009-ij-contraction-in-friend.md` |
+| 14 | SC017 | published historical_sound_change | `017-nwgmc-u-lowering.md` |
+| 15 | SC112 | published historical_sound_change | `112-monosyllabic-final-r-lengthening.md` |
+| 16 | SC019 | published historical_sound_change | `019-nwgmc-final-long-o-raising.md` |
+| 17 | SC020 | published historical_sound_change | `020-wgmc-final-z-deletion.md` |
+| 18 | SC041 | published historical_sound_change | `041-final-bare-a-loss.md` |
+| 19 | SC047 | published historical_sound_change | `047-heavy-syllable-nasal-apocope.md` |
+| 20 | SC010 | published historical_sound_change | `010-west-germanic-j-gemination.md` |
+| 21 | SC123 | published historical_sound_change | `123-early-labial-loss-before-u.md` |
+| 22 | SC011 | published historical_sound_change | `011-syllabic-j-after-final-vowel-loss.md` |
+| 23 | SC028 | published historical_sound_change | `028-preconsonantal-x-loss.md` |
+| 24 | SC012 | published historical_sound_change | `012-lth-voicing.md` |
+| 25 | SC013 | published historical_sound_change | `013-dental-hardening.md` |
+| 26 | SC111 | published technical support | `111-endingless-aw-fragment.md` |
+| 27 | SC015 | published historical_sound_change | `015-stressed-i-lowering.md` |
+| 28 | SC018 | published historical_sound_change | `018-stressed-monosyllable-o-raising.md` |
+| 29 | SC098 | published historical_sound_change | `098-early-apocope-in-unstressed-words.md` |
+| 30 | SC097 | published historical_sound_change | `097-monosyllabic-final-z-loss.md` |
+| 31 | SC003 | published historical_sound_change | `003-west-germanic-rhotacism.md` |
+| 32 | SC022 | published historical_sound_change | `022-mn-dissimilation.md` |
+| 33 | SC026 | published historical_sound_change | `026-nasal-spirant-lengthening.md` |
+| 34 | SC027 | published historical_sound_change | `027-nasal-spirant-loss.md` |
+| 35 | SC102 | published historical_sound_change | `102-hiatus-w-insertion.md` |
+| 36 | SC025 | published historical_sound_change | `025-long-a-nasal-rounding.md` |
+| 37 | SC104 | published historical_sound_change | `104-nasalized-low-vowel-rounding.md` |
+| 38 | SC101 | published historical_sound_change | `101-long-a-fronting.md` |
+| 39 | SC004 | published historical_sound_change | `004-pwgmc-ai-monophthongization.md` |
+| 40 | SC029 | published historical_sound_change | `029-awj-resolution.md` |
+| 41 | SC030 | published historical_sound_change | `030-au-brightening.md` |
+| 42 | SC033 | published technical support | `033-long-eow-diphthong.md` |
+| 43 | SC106 | published technical support | `106-j-created-glide-compatibility.md` |
+| 44 | SC110 | published technical support | `110-palatalized-glide-io-support.md` |
+| 45 | SC032 | published historical_sound_change | `032-diphthong-leveling.md` |
+| 46 | SC034 | published technical support | `034-long-eaw-diphthong.md` |
+| 47 | SC037 | published technical support | `037-compound-linking-syncope.md` |
+| 48 | SC036 | published historical_sound_change | `036-inter-stress-raising.md` |
+| 49 | SC039 | published historical_sound_change | `039-combinative-u-umlaut.md` |
+| 50 | SC064 | published historical_sound_change | `064-stem-final-n-loss.md` |
+| 51 | SC042 | published historical_sound_change | `042-surviving-bimoric-o-unrounding.md` |
+| 52 | SC107 | published technical support | `107-unstressed-fronting-support.md` |
+| 53 | SC043 | published historical_sound_change | `043-anglo-frisian-brightening.md` |
+| 54 | SC108 | published technical support | `108-final-vowel-fronting-support.md` |
+| 55 | SC044 | published historical_sound_change | `044-breaking.md` |
+| 56 | SC045 | published historical_sound_change | `045-velar-fricative-palatalization.md` |
+| 57 | SC046 | published historical_sound_change | `046-a-restoration.md` |
+| 58 | SC048 | published historical_sound_change | `048-secondary-nasalization.md` |
+| 59 | SC050 | published historical_sound_change | `050-pwgmc-sievers-law-syncope.md` |
+| 60 | SC051 | published historical_sound_change | `051-sk-palatalization.md` |
+| 61 | SC052 | published historical_sound_change | `052-velar-palatalization.md` |
+| 62 | SC035 | published historical_sound_change | `035-pretonic-front-vowel-raising.md` |
+| 63 | SC053 | published historical_sound_change | `053-post-velar-w-loss.md` |
+| 64 | SC056 | published historical_sound_change | `056-west-saxon-palatal-diphthongization.md` |
+| 65 | SC055 | published historical_sound_change | `055-i-umlaut.md` |
+| 66 | SC054 | published historical_sound_change | `054-w-loss-before-final-i.md` |
+| 67 | SC105 | published technical support | `105-late-palatal-diphthongization-support.md` |
+| 68 | SC057 | published historical_sound_change | `057-j-cluster-coalescence.md` |
+| 69 | SC059 | published historical_sound_change | `059-oe-back-mutation.md` |
+| 70 | SC060 | published historical_sound_change | `060-ws-palatal-umlaut-note.md` |
+| 71 | SC061 | published historical_sound_change | `061-weak-tail-nasal-loss-note.md` |
+| 72 | SC114 | published historical_sound_change | `114-early-nonhigh-syncope.md` |
+| 73 | SC049 | published historical_sound_change | `049-pgmc-b-allophony.md` |
+| 74 | SC117 | published technical support | `117-medial-long-vowel-shortening.md` |
+| 75 | SC063 | published historical_sound_change | `063-high-vowel-apocope.md` |
+| 76 | SC065 | published technical support | `065-medial-syncope.md` |
+| 77 | SC115 | published technical support | `115-post-umlaut-high-syncope.md` |
+| 78 | SC066 | published historical_sound_change | `066-l-adjacent-syncope.md` |
+| 79 | SC116 | published technical support | `116-secondary-high-marker-decoding.md` |
+| 80 | SC067 | published historical_sound_change | `067-dental-assimilation.md` |
+| 81 | SC068 | published historical_sound_change | `068-preconsonantal-degemination.md` |
+| 82 | SC069 | published historical_sound_change | `069-early-o-shortening-context-note.md` |
+| 83 | SC070 | published historical_sound_change | `070-early-unstressed-fronting.md` |
+| 84 | SC071 | published historical_sound_change | `071-late-o-shortening.md` |
+| 85 | SC099 | published historical_sound_change | `099-medial-unstressed-o-raising.md` |
+| 86 | SC100 | published historical_sound_change | `100-final-unstressed-o-lowering.md` |
+| 87 | SC072 | published historical_sound_change | `072-unstressed-long-vowel-shortening.md` |
+| 88 | SC073 | published historical_sound_change | `073-unstressed-ae-merger.md` |
+| 89 | SC074 | published historical_sound_change | `074-medial-unstressed-i-lowering.md` |
+| 90 | SC075 | published historical_sound_change | `075-i-preservation-before-ng.md` |
+| 91 | SC040 | published historical_sound_change | `040-medial-unstressed-u-lowering.md` |
+| 92 | SC076 | published historical_sound_change | `076-prefix-i-reduction.md` |
+| 93 | SC078 | published historical_sound_change | `078-weak-tail-reduction.md` |
+| 94 | SC079 | published historical_sound_change | `079-j-loss-after-heavy-syllables.md` |
+| 95 | SC080 | published historical_sound_change | `080-final-geminate-simplification.md` |
+| 96 | SC081 | published historical_sound_change | `081-j-strengthening.md` |
+| 97 | SC082 | published historical_sound_change | `082-intervocalic-j-vocalization.md` |
+| 98 | SC083 | published historical_sound_change | `083-unstressed-ei-contraction.md` |
+| 99 | SC085 | published historical_sound_change | `085-h-loss.md` |
+| 100 | SC086 | published historical_sound_change | `086-contraction.md` |
+| 101 | SC087 | published historical_sound_change | `087-r-metathesis.md` |
+| 102 | SC088 | published historical_sound_change | `088-epenthetic-vowel.md` |
+| 103 | SC089 | published historical_sound_change | `089-late-unstressed-ag-suffix.md` |
+| 104 | SC109 | published technical support | `109-palatal-fricative-merger-support.md` |
+| 105 | SC118 | published historical_sound_change | `118-ws-io-eo-merger.md` |
+| 106 | SC016 | published orthography_surface | `016-west-saxon-palatal-glide.md` |
 
 ## Retired and deliberately unpublished identities
 
@@ -195,4 +196,4 @@ Published identities: 105. Missing or erroneous omissions: 0.
 | 085-086 | SC085: published historical_sound_change; SC086: published historical_sound_change |
 | 087 | SC087: published historical_sound_change |
 
-Published identities outside that historical report population: SC002, SC103, SC096, SC112, SC123, SC111, SC098, SC097, SC102, SC104, SC101, SC106, SC110, SC107, SC108, SC105, SC114, SC117, SC115, SC116, SC099, SC100, SC088, SC089, SC109, SC118.
+Published identities outside that historical report population: SC002, SC103, SC096, SC124, SC112, SC123, SC111, SC098, SC097, SC102, SC104, SC101, SC106, SC110, SC107, SC108, SC105, SC114, SC117, SC115, SC116, SC099, SC100, SC088, SC089, SC109, SC118.

@@ -1,18 +1,18 @@
 # Old English lexeme-report coverage audit
 
-- Total OE rows with real counterpart: 400
+- Total OE rows with real counterpart: 401
 - Manifest entries loaded: 12
-- Rows requiring lexeme report: 179
-- Required rows with published SOURCE: 42
+- Rows requiring lexeme report: 180
+- Required rows with published SOURCE: 43
 - Required rows with no published SOURCE: 137
-- Rows selected independently for philological discussion: 32
+- Rows selected independently for philological discussion: 33
 - Required rows with manifest-backed production reports: 11
-- Required rows with source material available but no manifest-backed production report: 167
+- Required rows with source material available but no manifest-backed production report: 168
 - Required rows with no source material found: 1
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 96
+- Regular rows with NOTE (report required): 97
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -24,7 +24,7 @@
 | known_unmodelled | 2 | 2 | 2 | 0 | 0 |
 | late_analogy | 28 | 28 | 4 | 24 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 321 | 100 | 0 | 99 | 1 |
+| regular | 322 | 101 | 0 | 100 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -63,6 +63,7 @@
 | 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
 | 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 | 2346 | naked | nacod | regular | yes | certified_editorial_source | - | model_entries/2346-naked-nacod.model.md | NOTE, philological=naked-u-and-a-formation |
+| 2347 | fetter | bend | regular | yes | certified_editorial_source | - | model_entries/2347-fetter-bend.model.md | NOTE, philological=fetter-inherited-final-i |
 
 ## Required rows with manifest-backed production reports
 
@@ -251,6 +252,7 @@
 | 2344 | filter | sēoh | regular | yes | certified_editorial_source | - | model_entries/2344-filter-sēoh.model.md | NOTE, philological=filter-voiceless-and-voiced |
 | 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 | 2346 | naked | nacod | regular | yes | certified_editorial_source | - | model_entries/2346-naked-nacod.model.md | NOTE, philological=naked-u-and-a-formation |
+| 2347 | fetter | bend | regular | yes | certified_editorial_source | - | model_entries/2347-fetter-bend.model.md | NOTE, philological=fetter-inherited-final-i |
 
 ## Required rows with no source material found
 

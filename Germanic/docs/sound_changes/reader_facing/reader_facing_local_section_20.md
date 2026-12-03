@@ -529,6 +529,63 @@ sets out the adopted late-shortening route to *flascan* and the
 alternative raising-and-redistribution account
 [@Ringe2017, pp. 312--313; @RingeTaylor2014, pp. 117--118, 163--164].
 
+## Early final high-vowel shortening
+
+### SC124. Early final high-vowel shortening (`PNWGmcFinalHighShort`) {#rule-PNWGmcFinalHighShort}
+
+```foma
+define PNWGmcFinalHighShort Ctx([
+    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
+    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+]);
+```
+
+In Northwest Germanic, inherited long high vowels shortened at the
+end of unstressed syllables when those syllables were word-final.
+The strongest North Germanic evidence is Old Norse *vil* ‘wants’:
+a long vowel after the light initial syllable of \emph{*wilī}
+would have survived. The form instead presupposes \emph{*wili}
+and subsequent loss. In West Germanic the best parallel evidence
+comes from the small class of feminine nouns with inherited
+\emph{*-isī}, notably ‘axe’ and ‘bliss’. Their histories involve
+additional changes and, for ‘axe’, competing stem reconstructions.
+Gothic *bandi* ‘fetter’ would not preserve its last vowel if it
+had originally been short. Old English *bend* ‘fetter’ behaves as
+if it had a short ending: the vowel causes front mutation and
+then disappears after the heavy root. An analogically renewed
+ending could have had the same fate, so this English noun agrees
+with the inherited account but does not independently exclude all
+remodeling [@RingeTaylor2014, pp. 14--16, 24, 286, 293].
+
+The contrast is with forms whose long vowel was not yet final.
+Proto-Germanic \emph{*gastīz} ‘guests’ kept a vowel that appears
+in Old High German *gesti* ‘guests’; the consonant originally
+shielded it. Proto-Germanic \emph{*andijaz} ‘end’ acquired
+final long \emph{*ī} only after loss and coalescence. The
+surviving vowel of Old English *ende* ‘end’ and Old High German
+*enti* ‘end’ shows that this younger vowel escaped the early
+shortening. The two forms are not exceptions to the sound law.
+They show that it had ceased before West Germanic ending loss
+exposed or created the younger final vowels. By contrast,
+[SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening)
+affected final vowels too late to feed quantitative apocope
+[@RingeTaylor2014, pp. 14--15, 298--300].
+
+Ringe and Taylor connect shortening to the well-attested Northwest
+Germanic change of oral bimoric final \emph{*ō} to \emph{*u}.
+They prefer raising to \emph{*ū} followed by the same shortening
+that affected \emph{*ī}; shortening to \emph{*o} followed by its
+reinterpretation as \emph{*u} is also possible. There is no secure
+independent example of inherited unstressed final \emph{*ū} to
+decide between the accounts. The grammar retains the combined
+mapping in [SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising)
+and applies the high-vowel mapping directly where the input
+already has a long high vowel. It places this step before
+[SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope); the two
+operations are not equivalent, and the short vowel of ‘fetter’
+survives until the later quantitative loss
+[@RingeTaylor2014, pp. 15--16, 24, 55--56, 285--286].
+
 ## Early i-apocope
 
 ### Historical discussion

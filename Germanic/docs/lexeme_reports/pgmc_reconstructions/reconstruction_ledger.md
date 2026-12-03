@@ -4,8 +4,8 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 407 OE rows; 400 runnable.
-Required source/row targets: 1417; retained actual consultations: 39; unchecked targets: 0; declared verification gaps: 0.
+Population: 408 OE rows; 401 runnable.
+Required source/row targets: 1419; retained actual consultations: 42; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -11642,3 +11642,20 @@ Runnable: 1; derivation class: regular.
 | naked-orel-2346 | Orel2003 pp.280 | *nakwađaz *nakweđaz | pgmc_dictionary_context / word / Two comparative adjective citations | *nakwađaz *nakweđaz Retain both source alternatives. Names the English adjective among the reflexes but does not assign it a separate u-formation. | text_checked |
 
 Coverage: 4 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2347"></a>
+
+## 2347: fetter / bend
+
+Current citation: *bándī (pgmc); selected input: *bándī (pgmc; variety: none; equality_convention).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| fetter-ringe-nom-2347 | Ringe2017 pp.97,312 | *bandī | pgmc / word / Feminine nominative singular | *bándī CAPR adds primary accent. The sample paradigm distinguishes accusative *bandijǭ. | text_checked |
+| fetter-rt-shortening-2347 | RingeTaylor2014 pp.14-15,286 | *bandī | pgmc / word / Feminine nominative singular | *bándī CAPR adds primary accent. Explicit development to bend; replacement by *-iju or *-iz is possible. | text_checked |
+| fetter-fulk-gothic-2347 | Fulk2018 pp.156-157 | bandi | goth / word / Feminine nominative singular | bandi Source spelling retained. Gothic heavy jō-stem paradigm, compared with West Germanic rod. | text_checked |
+| fetter-kroonen-2347 | Kroonen2013 pp.51 | *bandi- | pgmc_dictionary_context / stem / Feminine noun stem | *bandi- Retain the stem hyphen and source spelling. Explicitly compares English feminine bend with Gothic bandi and reconstructs an ih₂ stem. | text_checked |
+| fetter-orel-2347 | Orel2003 pp.35 | *banđiz | wgmc / word / West Germanic comparison for English bend | *bandiz Normalize the dental glyph to d only. The English, Frisian and Saxon forms are compared under short-final West Germanic *-iz, separately from the Gothic jō-stem. | text_checked |
+
+Coverage: 5 checks; 0 unchecked; 0 verification gaps.

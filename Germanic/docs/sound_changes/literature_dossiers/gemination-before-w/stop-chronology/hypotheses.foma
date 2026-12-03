@@ -1,0 +1,15 @@
+define GwdShort Ctx([
+    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
+    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+]);
+define GwdLongStop Ctx([
+    {*k} -> {*k} {*k} || GwAccent _ {*w} EnglishStarLongVowel
+]);
+define GwdNewCells pgrmOnset [pgrmShortVowel | pgrmLongVowel] [
+    pgrmCoda [ī:{*ī} | ū:{*ū} | ī:{*ī} z:{*z}] |
+    pgrmCoda i:{*i} s:{*s} ī:{*ī} |
+    [k:{*k} w:{*w} | k:{*k} u:{*u}] i:{*i} z:{*z} a:{*a} z:{*z}
+];
+define GwdProto [GwbProto | _unambpart([[GwdNewCells.u - GwbProto.u] .o. GwdNewCells])];
+define GwdKeepI [?* [{*i}|{*u}] PGmcStarConsonant {*i} [0|{*z}]];
+define GwdEarlyI [GwdKeepI | [[?* - GwdKeepI] .o. PWGmcEarlyIApocope]];

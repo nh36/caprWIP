@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2644
-- Internal production unique forms: 1302
-- Printed main occurrences: 2553
-- Printed main unique forms: 1292
+- Internal production occurrences: 2647
+- Internal production unique forms: 1304
+- Printed main occurrences: 2556
+- Printed main unique forms: 1294
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,8 +15,8 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1302 | 562 |
-| Proto-Germanic | 1063 | 594 |
+| Old English | 1303 | 563 |
+| Proto-Germanic | 1065 | 595 |
 | Proto-Northwest Germanic | 2 | 1 |
 | Proto-West Germanic | 20 | 10 |
 | Northern West Germanic | 8 | 4 |
@@ -36,9 +36,9 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 433 |
-| source_protoform | 418 |
-| selected_input | 569 |
+| target_form | 434 |
+| source_protoform | 419 |
+| selected_input | 570 |
 | comparison_form | 905 |
 | evidence_form | 228 |
 
@@ -53,19 +53,19 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 305
+- `diagnostic_comparator`: 307
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 139
-- `notation_or_segment`: 1158
+- `notation_or_segment`: 1168
 - `yielded_output`: 51
 
-- Reader-facing include_in_example_index=yes: 609
-- Reader-facing include_in_example_index=no: 1158
+- Reader-facing include_in_example_index=yes: 611
+- Reader-facing include_in_example_index=no: 1168
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1310
+- Unique printed entries: 1312
 - Print anomaly rows: 51
 - Hard print anomalies: 0
 
@@ -108,6 +108,7 @@
 | pgmc | `*bákaną` | bakana | 4 | evidence_form; selected_input; source_protoform |
 | pgmc | `*bakanan` | bakanan | 1 | evidence_form |
 | pgmc | `*bálgiz` | balgiz | 1 | selected_input |
+| pgmc | `*bándī` | bandi | 2 | selected_input; source_protoform |
 | pgmc | `*bánną` | banna | 3 | source_protoform |
 | pgmc | `*bannan` | bannan | 1 | source_protoform |
 | pgmc | `*bánnas` | bannas | 5 | selected_input; source_protoform |
@@ -117,7 +118,6 @@
 | pgmc | `*báθą` | batha | 1 | selected_input |
 | pgmc | `*báug` | baug | 5 | evidence_form; selected_input; source_protoform |
 | pgmc | `*báugijaną` | baugijana | 2 | selected_input; source_protoform |
-| pgmc | `*bazja-` | bazja | 1 | source_protoform |
 
 ## Unique printed entries: small language indexes (all)
 
@@ -161,7 +161,7 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 305
+- `diagnostic_comparator`: 307
 - `example_input`: 58
 - `expected_output`: 56
 - `model_stage`: 139
@@ -179,7 +179,7 @@
 - `ohg`: 10
 - `on`: 15
 - `os`: 3
-- `pgmc`: 141
+- `pgmc`: 143
 - `pie`: 5
 - `pnwgmc`: 2
 - `preoe`: 67
@@ -187,10 +187,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 450
+- `no`: 452
 - `yes`: 159
 
-- Included whole-form rows with asterisks: 434
+- Included whole-form rows with asterisks: 436
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
@@ -235,10 +235,10 @@ _None._
 ## Reader-facing example rows (sample)
 
 - `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
+- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1001)
 - `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1012)
-- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1019)
-- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
-- `*z` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)
-- `*rast` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1040)
-- `*ǭ` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1043)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1014)
+- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1051)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1069)
+- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1076)
+- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1091)

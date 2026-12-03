@@ -1,18 +1,18 @@
 {
   "alignment_statuses": {
-    "bounded_limit": 407
+    "bounded_limit": 408
   },
   "inputs": {
     "Germanic/data/entry_context_metadata.tsv": "6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914",
     "Germanic/data/entry_stage_metadata.tsv": "9282e0553fc610b8a769706e25a47866fbde4fd15f01987a74fa663223849b6c",
-    "Germanic/data/germanic-aligned-final.tsv": "e5ef435dab99cfb82d2c8aea7ce26b71e5a9d9fe327f7994d51ee0ae60987162",
+    "Germanic/data/germanic-aligned-final.tsv": "8dc866a2c1c9664b261a480f841e0b93b3d97e4bf69511fc95fe7b5596cab75d",
     "Germanic/docs/lexeme_reports/model_entries/2040-gift-\u0121ift.model.md": "53960957958afadcea0f3b4b788d7e25d6ccd45723cfc5f21d2ae4f64ae101de",
     "Germanic/docs/lexeme_reports/model_entries/2332-hue-h\u012bew.source_ledger.md": "662b2a26e5ed09d34fb4c986768bb47730be0a72c981883b3ec3509643921a1d",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/analyses.tsv": "e6159c09846607a93045f05677369b263dc69fd113cc8be04c77868e96488a5d",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/analyses.tsv": "d6e2e300dca48baf96f99d8196dd9f26c04688284d2c5f96f5a5d0e882ce47d0",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/commentary.md": "4063546ab31ce95d11823fff85f2e267a13b5f57900b03df7750630f7bcd0ebd",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/comparisons.tsv": "38c43988034d288d70e3f06922801088752ed42b977c5ba3a7be681100b3b500",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/coverage.tsv": "80972e3d0043d8d03f0dca7ce8eae0d5acdaf534f36d5eb0843681713915a6ea",
-    "Germanic/docs/lexeme_reports/pgmc_reconstructions/forms.tsv": "9dc1d16115b6ec76143caec82f3ec13b8a6bc0447c2ad4f5761657e26186c107",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/comparisons.tsv": "e03e6aa5bf9a282dbc9607e8a2ef11d82e4af47864f6a7c8917f5134c63bcff8",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/coverage.tsv": "456eb6dcc282d7f13175e15295c026279681097c58bb70e02040b96081edd5b2",
+    "Germanic/docs/lexeme_reports/pgmc_reconstructions/forms.tsv": "577e2c10efdac7938a65bc437567606ba3f6bdebb90aef6a69878f0d4efc476a",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/rationales.tsv": "4681edd9924e336e654099a77ff5be047b692f1e5c12558675ba7744fd7acec9",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/alignment-1941-1949-amendments.tsv": "1f0a5f4a0a499654de6ffc6f262ee72bc17366320ea225e0dc4e67ee660ec4be",
     "Germanic/docs/lexeme_reports/pgmc_reconstructions/reading_accountability/alignment-1941-1949-occurrences.tsv": "64a7f810df445749df9866114a25d33b991a4581d90b89eb3fe7f35518f6a978",
@@ -1002,7 +1002,7 @@
     "docs/references/waxenberger_2019_absolute_chronology_pre_oe_runic.txt": "94cbe811cf7b74d6f178dacc6795850d334e761112760fc857a756fff2474ab7",
     "docs/refs.bib": "e37e0e6fa350f1e34cb74237e8bc66d21deb2acf99206fb6aad19afb7f32ea71"
   },
-  "population": 407,
+  "population": 408,
   "reading_scope_statuses": {
     "reviewed": 27
   },
@@ -1011,8 +1011,8 @@
     "divergence_explanation": 41,
     "position_support": 1194
   },
-  "required_reading_targets": 1417,
-  "source_row_checks": 1456,
+  "required_reading_targets": 1419,
+  "source_row_checks": 1461,
   "status": "incomplete",
   "three_source_reading_pending": false,
   "unreviewed_analytical_rows": 0

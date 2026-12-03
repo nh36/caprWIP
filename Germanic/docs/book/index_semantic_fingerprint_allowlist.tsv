@@ -513,3 +513,6 @@ add	pwgmc	*gárwiþi	comparison_form	override	Germanic/docs/lexeme_reports/model
 add	oe	nacod	target_form	lexical_heading	naked — OE nacod	SC123 early labial loss: attested masculine nominative.	
 add	pgmc	*nákwudaz	selected_input	trace_proto_input	naked — OE nacod	SC123 early labial loss: inherited u-suffix nominative.	
 add	pgmc	*nákwudaz	source_protoform	lexical_protoform	naked — OE nacod	SC123 early labial loss: inherited u-suffix nominative.	
+add	oe	bend	target_form	lexical_heading	fetter — OE bend	SC124 high-vowel shortening: attested singular glossary form.	
+add	pgmc	*bándī	selected_input	trace_proto_input	fetter — OE bend	SC124 high-vowel shortening: inherited feminine nominative.	
+add	pgmc	*bándī	source_protoform	lexical_protoform	fetter — OE bend	SC124 high-vowel shortening: inherited feminine nominative.	

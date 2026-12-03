@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (321) ===
+=== DERIVATION_CLASS: regular (322) ===
 
 
 
@@ -1502,6 +1502,31 @@ English Proto Input: *fárnaz
 Outcome: fearn
 
 NOTE: Proto: oblique *farnăn→farnăz (m. a-stem nom.sg.; Kroonen)
+
+
+
+# fetter
+PROTO: *bándī
+EXPECTED: bend
+OUTPUTS: bend
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *bándī
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc Final High Short: *bándi<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE I Umlaut: *bendi<br>OE High Vowel Apocope: *bend |
+
+
+
+### Orthography & surface
+
+Outcome: bend
+
+NOTE: Singular glossary citation bend ‘fetter’ in Ælfric’s Vocabulary; Wright–Wülcker I col.108 l.10.
 
 
 

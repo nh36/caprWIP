@@ -3896,6 +3896,10 @@ define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 define SC047NarrowAw OEAwLongDiphthong;
 define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
 define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
+define PNWGmcFinalHighShort Ctx([
+    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
+    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+]);
 define EarlyDorsalWLossU Ctx([
     {*w} -> 0 || EnglishStarVocalic {*k} _ {*u}
 ]);
@@ -3905,7 +3909,8 @@ define SC047ExtraCell [pgrmPrefix | 0] [
          i:{*i} d:{*d} ē:{*ē}] |
     pgrmOnset pgrmShortVowel n:{*n} x:{*x} a:{*a} n:{*n} ą:{*ą} |
     pgrmOnset [pgrmShortVowel | pgrmLongVowel] k:{*k} w:{*w}
-        [a:{*a} | u:{*u}] [d:{*d} | ð:{*ð}] [a:{*a} [0 | z:{*z}] | ō:{*ō}]
+        [a:{*a} | u:{*u}] [d:{*d} | ð:{*ð}] [a:{*a} [0 | z:{*z}] | ō:{*ō}] |
+    PGCellRoot [ī:{*ī} | ū:{*ū}]
 ];
 define SC047ProtoInput [EnglishProtoInput |
     _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];
@@ -3931,6 +3936,7 @@ define EnglishProtoToOE [ # capr:bundle
     .o. PNWGmcAToUBeforeM
     .o. PNWGmcLongELowering
     .o. PNWGmcNStemNLoss
+    .o. PNWGmcFinalHighShort
     .o. PWGmcEarlyIApocope
     .o. PWGmcFinalOrLowering
     .o. PWGmcCoronalWAssimilation

@@ -1,0 +1,24 @@
+id	entry	input	basis
+thick-old-feminine	input	θíkwī	Ringe–Taylor 2014:49,214; inherited feminine, not renewed jō
+thick-old-masculine	input	θékuz	Ringe–Taylor 2014:49; inherited masculine, no labial
+naked-u	input	nákwudaz	SC123; selected u-suffix masculine
+naked-a	input	nákwadaz	Ringe–Taylor 2014:49; independent adverse formation
+alive-inherited	input	kwíkwaz	Ringe–Taylor 2014:48–49,322–323; ancestor of the vocalized direct
+horse-inherited	input	éxwaz	Ringe–Taylor 2014:178; ancestor of the vocalized direct
+axe-labial	input	ákwisī	Ringe 2017, printed pp. 301–302; inherited long-final comparison
+axe-rounded	input	ákusī	Rounded stem and inherited long ending; tests history before labial exposure
+water-monster-i	input	níkwizaz	EWA s.v. nichus, col. 956; complete thematic nominative
+water-monster-a	input	níkwazaz	Kroonen's a-grade stem; counterpart to the EWA comparison
+water-monster-rounded	input	níkuzaz	Rounded thematic sensitivity; no segmental labial; not an independently established English thematic nominative
+water-monster-rounded-s	input	níkusaz	EWA s.v. nichus, col. 956; rounded High German formation, not an English input hypothesis
+bliss	input	blḯθisī	Ringe–Taylor 2014:14,293; inherited -isī
+fetter	input	bándī	Ringe–Taylor 2014:14–15; alternative remodeled endings possible
+end	input	ándijaz	Ringe–Taylor 2014:15; later secondary final ī must not be shortened here
+guests	input	gástīz	Ringe–Taylor 2014:15; long vowel made final by later z-loss
+guest	input	gástiz	Ringe–Taylor 2014:15; short-z final singular distinct from the reconstructed plural
+want	input	wílī	Ringe–Taylor 2014:14; ancestral form of ON vil, not a selected English witness
+thick-short-control	PWGmcEarlyIApocope	*θ*í*k*w*i	Phonological comparison only: otherwise matched with short following i
+axe-rounded-pwg	PWGmcFinalOrLowering	*á*k*u*s*i	Ringe–Taylor 2014:14, §6.6.4; post-shortening and post-early-apocope PWGmc stage
+axe-labial-pwg	PWGmcFinalOrLowering	*á*k*w*i*s*i	Ringe–Taylor 2014:§6.6.4; labial-bearing West Germanic antecedent
+alive-vocalized	OEHeavySyllableNasalApocope	*k*w*í*k*u	Ringe–Taylor 2014:48–49,323; entry after FON
+horse-vocalized	OEHeavySyllableNasalApocope	*é*x*u	Ringe–Taylor 2014:178; entry after FON
