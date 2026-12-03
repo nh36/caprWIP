@@ -321,7 +321,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
     source = {row["row_id"]: row for row in load_rows(active_source)}
     shared = {"2069", "2138", "2152", "2332", "2340", "2341"}
     common_mismatches = {
-        "1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300",
+        "1973", "2013", "2030", "2162", "2183", "2224", "2240", "2298", "2300",
     }
     for model, value in result["models"].items():
         historical = reference["models"][model]
@@ -362,15 +362,30 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "b97407eb13abee1ff02a6912e52486428e4393df:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    post_shortening = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "3b7aee11c8d571264564fc161f137e2f86971064:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
+        shortened_rows = {row["row_id"]: row for row in corpus(post_shortening, arm)}
         live_rows = {row["row_id"]: row for row in corpus(result, arm)}
-        assert {key: row for key, row in live_rows.items() if key != "2347"} == {
+        assert {key: row for key, row in shortened_rows.items() if key != "2347"} == {
             row["row_id"]: row for row in corpus(pre_shortening, arm)
         }
-        assert {key: row for key, row in live_rows.items()
+        assert {key: row for key, row in shortened_rows.items()
                 if key not in {"2346", "2347"}} == previous_rows
+        assert {key: row for key, row in live_rows.items() if key != "2183"} == {
+            key: row for key, row in shortened_rows.items() if key != "2183"
+        }
+        shoulder = live_rows["2183"]
+        assert shoulder["counterpart"] == shortened_rows["2183"]["counterpart"] == "sċuldrum"
+        assert shoulder["fst_input"] == shortened_rows["2183"]["fst_input"] == "skúldramiz"
+        assert shoulder["outputs"] == ["sċyldreme"]
+        trace = dict(shoulder["trace"])
+        assert "PWGmcEarlyIApocope" not in trace
+        assert trace["OEIUmlaut"] == ["*ʃ*y*l*d*r*y*m*i"]
         fetter = live_rows["2347"]
         assert fetter["outputs"] == ["bend"]
         assert dict(fetter["trace"])["PNWGmcFinalHighShort"] == ["*b*á*n*d*i"]
@@ -380,7 +395,17 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert trace["PWGmcFinalBareALoss"] == ["*n*á*k*w*u*d"]
         assert trace["EarlyDorsalWLossU"] == ["*n*á*k*u*d"]
         probes = result["models"][arm]["queries"]
-        assert probes[:-1] == before_u["models"][arm]["queries"]
+        shortened_probes = post_shortening["models"][arm]["queries"]
+        assert shortened_probes[:-1] == before_u["models"][arm]["queries"]
+        assert {new["input"]: (old["outputs"], new["outputs"])
+                for old, new in zip(shortened_probes, probes, strict=True) if old != new} == {
+            "bádjamiz": (["beddum"], ["beddeme"]),
+            "gakáwiθi": (["ġeceiþ"], ["ġeceiþe"]),
+        }
+        assert {new["input"]: (old["outputs"], new["outputs"])
+                for old, new in zip(post_shortening["models"][arm]["paradigms"],
+                                    result["models"][arm]["paradigms"], strict=True)
+                if old != new} == {"nátjamiz": (["nettum"], ["netteme"])}
         retention = probes[-1]
         assert retention["input"] == "nákwadaz"
         assert retention["outputs"] == ["næcwed"]
@@ -449,7 +474,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         queries = {probe["input"]: probe for probe in value["queries"]}
         order = value["order"]
         earlier = set(order[:order.index(stage)])
-        for form, suffix in (("gakáwiθi", "θ"), ("gakáwid", "d")):
+        for form, suffix in (("gakáwiθi", "θ*e"), ("gakáwid", "d")):
             trace = queries[form]["trace"]
             assert next(outputs for name, outputs in reversed(trace) if name in earlier) == [
                 f"*ᶠ*ʝ*e*k*e*i*{suffix}"]
@@ -482,7 +507,7 @@ for requested, model, expected in (
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
     for form, output in (("nátjai", "nette"), ("xíwjas", "hīewes"), ("bádjai", "bedde"),
                          ("kúnjas", "cynnes"), ("xágjō", "heġġ"), ("rástǭ", "ræste"),
-                         ("gakáwiθi", "ġeceiþ"), ("gakáwid", "ġeceid"),
+                         ("gakáwiθi", "ġeceiþe"), ("gakáwid", "ġeceid"),
                          ("séxwaną", "sēon"), ("sḯx", "sēoh")):
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
     board = client.post("/new-board", json={"dataPath": "germanic-aligned-final.tsv",

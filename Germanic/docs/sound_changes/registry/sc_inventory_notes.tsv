@@ -28,7 +28,7 @@ SC002	Gm Simplification	not_started		sandbox stage GmSimplification applies PGmc
 SC003	Rhotacism	not_started		sandbox stage Rhotacism applies EAFRhotacism	West Germanic rhotacism (R/T vol.2 §3.3.1 p.98; Hogg p.37; Crist2002 §6: parallel WGmc/NGmc innovation, non-uniform). Medial *z>*r; final *-z deleted (SC020), never rhotacized. Identifier EAFRhotacism retained as stable impl name; display stage is WGmc, not PGmc.	no
 SC004	English stressed ai contraction	adjudicated		Completed English daughter contraction, not a diffusion mechanism (Campbell 1939 pp.90-91; Ringe-Taylor pp.170-171; Versloot 2017 pp.295-297,318). Conditioned ancestral onset and runic premises remain qualified. Unchanged stressed atomic law, order and confidence B; SC014 remains separate. Loam is a selected pre-OE transponent; roe has no target. Soul supplies a model-local SC036 dependency, not an inherited-event proof. Stable EAF identifier/alias retained.		no
 SC005	NWGmc A To U Before M	not_started			NWGmc-labeled rule remains inside the PWGmcChanges pipeline bundle; preserve bundle order but flag the historical label split.	yes
-SC006	PWGmc Early I Apocope	not_started				no
+SC006	Early i-apocope	adjudicated	youth; show; shoulder	Early i-loss survives; short high vowel plus one nonsyllabic protects final i.	Unprotected u, wider prosody and later instrumental developments remain open.	yes
 SC007	PWGmc Final Or Lowering	not_started				no
 SC008	PWGmc Coronal W Assimilation	not_started				no
 SC009	PWGmc Ij Contraction	not_started				no

@@ -35,10 +35,17 @@ def west_saxon_sources():
 
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    compact = lambda body: "".join(body.split())
+    pre_apocope = parse_defines(subprocess.check_output(
+        ["git", "show", "3b7aee11c8d571264564fc161f137e2f86971064:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    assert current.keys() == pre_apocope.keys()
+    assert {name for name, old in pre_apocope.items()
+            if compact(old.body) != compact(current[name].body)} == {"PWGmcEarlyIApocope"}
+    current = pre_apocope
     pre_shortening = parse_defines(subprocess.check_output(
         ["git", "show", "b97407eb13abee1ff02a6912e52486428e4393df:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
-    compact = lambda body: "".join(body.split())
     assert current.keys() - pre_shortening.keys() == {"PNWGmcFinalHighShort"}
     assert pre_shortening.keys() <= current.keys()
     assert {name for name, old in pre_shortening.items()

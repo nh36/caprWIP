@@ -9129,7 +9129,7 @@ NOTE: Feminine ō-stem accusative singular; ræste is the direct object in Blick
 # shoulder
 PROTO: *skúldramiz
 EXPECTED: sċuldrum
-OUTPUTS: sċuldrum
+OUTPUTS: sċyldreme
 
 
 
@@ -9139,14 +9139,14 @@ English Proto Input: *skúldramiz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumiz<br>PWGmc Early I Apocope: *skúldrumz<br>EAF Final Z Deletion: *skúldrum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrum |
+| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumiz<br>EAF Final Z Deletion: *skúldrumi<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrumi<br>OE I Umlaut: *ʃyldrymi<br>OE High Link Syncope: *ʃyldrimi<br>OE Med Unstressed I Lowering1: *ʃyldreme |
 
 
 
 ### Orthography & surface
 
-Old English Orthography: sċ*úldrum
-Outcome: sċuldrum
+Old English Orthography: sċ*yldreme
+Outcome: sċyldreme
 
 NOTE: DatPl encoding: PROTOFORM is PGmc-proper *-amiz (inst.pl. branch of dat./inst. merger). See DEV_NOTES §17.41.
 

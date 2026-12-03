@@ -17,7 +17,7 @@ SC005	PNWGmcAToUBeforeM	historical_sound_change	Proto-West Germanic developments
 SC024	PNWGmcLongELowering	historical_sound_change	Northwest Germanic developments	NWGmc Long E1 Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT/REFORMULATE/REORDER	8	6
 SC023	PNWGmcNStemNLoss	historical_sound_change	Before early i-apocope	Proto-Germanic Word-Final N Loss	pgmc	pan_germanic	A	adjudicated	REFORMULATE/RETAIN/REORDER	9	7
 SC124	PNWGmcFinalHighShort	historical_sound_change	Northwest Germanic developments	Early final high-vowel shortening	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT	10	8
-SC006	PWGmcEarlyIApocope	historical_sound_change	Proto-West Germanic developments	PWGmc Early I Apocope	pwgmc	pan_wgmc	A	unadjudicated		11	9
+SC006	PWGmcEarlyIApocope	historical_sound_change	Proto-West Germanic developments	Early i-apocope	pwgmc	pan_wgmc	A	adjudicated	RESTRICT	11	9
 SC007	PWGmcFinalOrLowering	historical_sound_change	Proto-West Germanic developments	PWGmc Final Or Lowering	pwgmc	pan_wgmc	A	unadjudicated		12	10
 SC008	PWGmcCoronalWAssimilation	historical_sound_change	Proto-West Germanic developments	PWGmc Coronal W Assimilation	pwgmc	pan_wgmc	A	unadjudicated		13	11
 SC031	OEWWSimplification	historical_sound_change	West Germanic	Inherited short-Vww reanalysis	pwgmc	pan_wgmc	A	adjudicated	SPLIT/REORDER	14	12

@@ -1,5 +1,15 @@
 # SC006 Early i-apocope — book dossier
 
+The [current chapter](../reader_facing/006-early-i-apocope.md) distinguishes
+retention after short *i/u* plus a singleton from early loss after a
+cluster or long vowel. The [adjudication](../audits/sc006-adjudication.md)
+records the sources and the changed instrumental comparison of
+‘shoulder’. Final *u*, disyllabic retention, and later loss are discussed
+separately. The notes below record the previous account; they do not
+supersede the current verdict.
+
+## Earlier dossier (before restriction)
+
 ## Historical phenomenon
 
 SC006 isolates the early loss of final `*i` after unstressed syllables before later i-umlaut can operate.

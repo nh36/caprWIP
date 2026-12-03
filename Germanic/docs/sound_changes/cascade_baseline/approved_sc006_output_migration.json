@@ -1,0 +1,31 @@
+{
+  "adjudication": "SC006",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc006-adjudication.md",
+  "previous_summary": {
+    "outputs_sha256": "58a02bf0d99c54f81bf79b6ff9c02189bcf36e3ccde261c988c45819269f1199",
+    "lexical_outputs_sha256": "5021472efa8dff32ebdae34f70fd1a7ffaa5198c1ae10601645cc5dd76ce7fdc",
+    "legacy_subset_sha256": "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "changes": [
+    {
+      "row_id": "2183",
+      "before": {
+        "proto": "*skúldramiz",
+        "proto_norm": "skúldramiz",
+        "fst_input": "skúldramiz",
+        "counterpart": "sċuldrum",
+        "outputs": "sċuldrum",
+        "match": "1"
+      },
+      "after": {
+        "proto": "*skúldramiz",
+        "proto_norm": "skúldramiz",
+        "fst_input": "skúldramiz",
+        "counterpart": "sċuldrum",
+        "outputs": "sċyldreme",
+        "match": "0"
+      }
+    }
+  ]
+}

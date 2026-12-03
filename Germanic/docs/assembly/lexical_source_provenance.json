@@ -7,7 +7,7 @@
     "Germanic/docs/assembly/build_full_lexical_volume.py": "5ae8765caa2b0e934e442ae81766b72629862a8feb976d1febd8024928664063",
     "Germanic/docs/assembly/lexical_editorial_order.tsv": "7cdafe042fb24f8be02533b762841917351e0e10037a7f79f23096cdc2240a5d",
     "Germanic/docs/assembly/section_introductions_draft.md": "5206dcea5ecbc91a6fc4433fecbb914eb8c684dd7baf67a3c8fd183032c5539e",
-    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "2257348480c2f784420b28f48ab229faa49c954c8862b52e4fe4777a453c763e",
+    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "4b91bc0575e8bd2be331d1b5532313a8c8a76681f2e9f82e5370ff4cb8fca6a2",
     "Germanic/docs/lexeme_reports/model_entries/1933-adder-n\u01e3dre.model.md": "52549a9050ba8eb79643b769ec290b5ba323de44c757b9641ae0ed35ed04fb98",
     "Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md": "bc4f7dd538d229bd655340269ba18dc7fa34653949f6873ea8fb8725e43e52e0",
     "Germanic/docs/lexeme_reports/model_entries/1936-ban-bannes.model.md": "e14c2eb8eaa31c708bca41b5d2e1d6d147e3b3bffd66a323f3daa9c4f74d6164",
@@ -113,7 +113,7 @@
     "Germanic/docs/lexeme_reports/model_entries/2169-sea-s\u01e3.model.md": "b99d7c3524bc990f95d79f73ae2299bae03c86e236b296f29704f7d221e74ae1",
     "Germanic/docs/lexeme_reports/model_entries/2179-sheep-s\u010b\u0113ap.model.md": "47b3c7f06e3801f82162f39407ea94402564565e9982f187579b7e99ec8b761f",
     "Germanic/docs/lexeme_reports/model_entries/2181-shilling-s\u010billing.model.md": "d5e9e4ca038ceb0ca341fa7dfba4b57770ad74d54ccdebb4541733c3ecc66191",
-    "Germanic/docs/lexeme_reports/model_entries/2183-shoulder-s\u010buldrum.model.md": "82a5ee3738d3cec96377d7874f43bde4661d2f553ffc67538a785a1e9803b3a9",
+    "Germanic/docs/lexeme_reports/model_entries/2183-shoulder-s\u010buldrum.model.md": "861d0d5ee2815097a9197af37551f3503d205b57af2d754f91f54d58da39f576",
     "Germanic/docs/lexeme_reports/model_entries/2184-shove-s\u010b\u0113af.model.md": "3d93d606b01fc4a85f856f37a0f3095d1abe5dee78e06fec7ff40b03f8988af5",
     "Germanic/docs/lexeme_reports/model_entries/2185-shovel-s\u010bofl.model.md": "528c001442c46bb71aadc3f5e71c34f4b87756b000c3bd9420c40655851497ee",
     "Germanic/docs/lexeme_reports/model_entries/2186-show-s\u010b\u0113awian.model.md": "823a7afae9ddddcdbcfd84f47001351915eeb0141be2cf96b056690d10d6647d",
@@ -201,7 +201,7 @@
     "Germanic/docs/lexeme_reports/model_entries/2345-prepare-\u0121ierede.model.md": "e05b165f3b7d2bea87f012b03f0fa9ac4b2395b1f0eae7a6d9fa48586c18fa0a",
     "Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md": "6d86e2ec95dfa97211aa8d5820d7b4bcf86a305d75159b69aac8f20ce8b83e6e",
     "Germanic/docs/lexeme_reports/model_entries/2347-fetter-bend.model.md": "fac97359c641a5f4534ba012806bc716d8d45ac9150a09613e838f9c36876c91",
-    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "3fd82e0c948e9749a7273848314eebabc006c7ff76e2d4abbff0c7c94b97de12",
+    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "5be1ea02b78cbcaa225abc8eabe9680fa5ad739614f1bdd7a3a8cb0745afcf4a",
     "Germanic/fsts/old_english_sandbox.txt": "15cd9b97bd862ef6c43d55865297f8ac69dde01c897f5c4c8c3d509b2cbe8881",
     "Germanic/tools/artifact_graph.py": "054eeb0b680338e66076d9b9288c48449ac6880d54414a99a6bc8e2e738b9c79",
     "Germanic/tools/compact_trace_report.py": "c9891c25dc3beddc33403eae7191487ffb511af56f22f11602cc5bb560ef8dbc",
@@ -212,17 +212,17 @@
     "backend/oe_input_context.py": "d5ffa81382d7117d59a3ca031a038d98ef64e94d24e03a8152815f46c88d9b67"
   },
   "outputs": {
-    "Germanic/docs/assembly/lexical_volume_alpha_01.md": "76151c5a662981167bbacdacbf7b1501e594a8c6d3750fc2608d70ce6fc13aa1",
-    "Germanic/docs/assembly/manifest_all_by_class.tsv": "e0e676eb0df92dc12ce548a59882627d2bcd64e1e3b34d47aff5cafa8754155d",
+    "Germanic/docs/assembly/lexical_volume_alpha_01.md": "726ab1cc407c548944bc801bf06b54fcd86bc5ca9b0becf111fc39d4e469c63f",
+    "Germanic/docs/assembly/manifest_all_by_class.tsv": "2642c7a1689f1afad93764d76c9b7d323c1532848b1a955237b824e6e3a3eb40",
     "Germanic/docs/assembly/manifest_attested_variant.tsv": "07f772e7caabdcf0142637f12a1d236e0ff605a6c8471e55801d38652a4c5b74",
     "Germanic/docs/assembly/manifest_early_analogy.tsv": "93b504a621fb36b31b510b833c531119a37e3a401e308b76cc91078cf818c0bb",
     "Germanic/docs/assembly/manifest_known_unmodelled.tsv": "645f669beb0702a418acf85965b872f72fab747fd4db445bd54b53d64fde363f",
-    "Germanic/docs/assembly/manifest_late_analogy.tsv": "172d9bb0313b5b2a51895f309fa30a2e25d0a6cc483e11ca2c64b3ef2e91365b",
+    "Germanic/docs/assembly/manifest_late_analogy.tsv": "6ed7908553eb475b408116b84d39930bf959bf8689f38aef21f4659e2efec34a",
     "Germanic/docs/assembly/manifest_reconstructed_oe.tsv": "88c3d994e91c4d00c42259bc8658d5593b57fe59f90d94e0250347453a5abb18",
     "Germanic/docs/assembly/manifest_regular.tsv": "ccd4e220f56b700c0414301df1dec281f93e8edfd18f5ac9f2ba9d35001dd61a",
     "Germanic/docs/assembly/manifest_summary.md": "be861ba7d9d1d787f52805ddf9ec3cc3065dcfd4abb66fa4315a5effa0a186e1",
     "Germanic/docs/assembly/manifest_unexplained.tsv": "a09996a2fd48b9f73963157b72c714dc19b576586719a1ea7d6e387771d02f03",
-    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.compact.md": "c2bdc5051bacaa4fda3fbbcf5e2758081c2aa708c1b2443037881436f0f8051d",
-    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.txt": "271264b0111c4c904ea7bfd83b3d599c7f0ac97061aa15bc90442903eeffb164"
+    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.compact.md": "81d6e8575aeb11d1f14c7b7b88aee2e6d9e570979816e7c8daf10822914aa4eb",
+    "Germanic/docs/debug_snapshots/oe_derivation_class_trace_report.txt": "170763df01112ea5b90b8721ee9589713b6f22c989d854a3df6cd196152c1c20"
   }
 }

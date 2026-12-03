@@ -1,0 +1,28 @@
+define Sc6V [PGmcStarVocalic | {*ḯ}];
+define Sc6Stress [PGmcStarStressedVowel | PGmcStarAcuteVowel | {*ái}];
+define Sc6C PGmcStarConsonant;
+define Sc6High [{*i}|{*u}];
+define Sc6Nasal [{*į}|{*ų}];
+define Sc6KeepI [?* Sc6High Sc6C {*i} [0|{*z}]];
+define Sc6OldI [Sc6KeepI | [[?* - Sc6KeepI] .o. PWGmcEarlyIApocope]];
+define Sc6Left [Sc6Stress [Sc6C* Sc6V]* Sc6C* Sc6V Sc6C*];
+define Sc6IProtected Ctx([
+    {*i} -> 0 || Sc6Left _ .#.,
+    {*i} -> 0 || Sc6Left _ {*z} .#.
+]);
+define Sc6Candidate [Sc6KeepI | [[?* - Sc6KeepI] .o. Sc6IProtected]];
+define Sc6Loss Ctx([Sc6High -> 0 || Sc6Left _ .#.]);
+define Sc6Protect [?* Sc6High Sc6C Sc6High];
+define Sc6Literal [Sc6Protect | [[?* - Sc6Protect] .o. Sc6Loss]];
+define Sc6Ends Ctx([
+    Sc6High -> 0 || Sc6Left _ .#.,
+    Sc6High -> 0 || Sc6Left _ {*z} .#.,
+    Sc6Nasal -> 0 || Sc6Left _ .#.
+]);
+define Sc6Keep [?* Sc6High Sc6C [Sc6High [0|{*z}] | Sc6Nasal]];
+define Sc6Proxy [Sc6Keep | [[?* - Sc6Keep] .o. Sc6Ends]];
+define Sc6EarlyZ EAFFinalZDeletion;
+define Sc6NasalHigh [
+    {*į} -> {*i} || _ .#.
+  .o. {*ų} -> {*u} || _ .#.
+];

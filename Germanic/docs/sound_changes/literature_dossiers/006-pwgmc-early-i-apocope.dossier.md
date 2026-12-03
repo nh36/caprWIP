@@ -1,5 +1,20 @@
 # SC006 Early i-apocope — literature dossier
 
+## Current verdict
+
+The [ordinary adjudication](../audits/sc006-adjudication.md) supersedes the
+unrestricted historical and executable definitions below. Ringe and Taylor
+(2014:55–58) distinguish protected *-iCi, -iCu, -uCi, -uCu* from, for example,
+the clusters of ‘youth’ and the long vowels of the class-II weak endings.
+Sievers–Brunner (1965:123–124) supports early *i*-loss and recognizes
+retention contrasts but explicitly leaves the date of comparable *u*-loss
+unclear. Retention and eventual later loss are different claims; Fulk's
+critique (2010:132–136) concerns the explanation of the latter. The current
+rule protects final *i* after short *i/u* plus one nonsyllabic, retains the
+represented final-*z* proxy and does not add early *u*-loss.
+
+## Earlier dossier (before restriction)
+
 ## Historical phenomenon
 
 This dossier concerns the early loss of final `*i` after unstressed syllables before later i-umlaut, especially in inflectional endings and in the `youth` family.

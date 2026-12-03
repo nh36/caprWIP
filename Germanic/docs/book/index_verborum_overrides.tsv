@@ -1,4 +1,6 @@
 action	language	variety	form	display	sort_key	source_scope	source_ref	note
+ignore			sċyldreme				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49	Predicted instrumental output, not an attested Old English form.
+ignore			*skúldrum				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50	Computed later dative comparison, not an independently cited lexical reconstruction.
 ignore			*nákud				Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:40	Computed intermediate after SC123, not an independent Proto-Germanic citation.
 ignore			*reġneafoga				Germanic/docs/lexeme_reports/model_entries/2148-rainbow-reġnboga.model.md:163	Computed counterfactual Old English endpoint under the SC046-only intervention, not an attested form or Proto-Germanic citation.
 ignore			xçj				Germanic/docs/lexeme_reports/model_entries/2092-laugh-hliehhan.model.md:51	Consonantal checkpoint notation in the SC044/SC045 comparison, not a lexical form.

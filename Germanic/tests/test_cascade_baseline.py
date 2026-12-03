@@ -87,14 +87,11 @@ class BaselineArtifactTests(unittest.TestCase):
 
 
 class LegacySubsetTests(unittest.TestCase):
-    """Corpus-maturation baseline policy: the original 380-row corpus is a
-    frozen legacy subset. Corpus expansion may change the whole-corpus
-    fingerprint, but every legacy row must persist byte-identically and the
-    legacy-subset hash must reproduce the frozen constant."""
+    """Keep the original 380-row archive frozen and the live transitions exact."""
 
     LEGACY_TSV = BASELINE_DIR / "cascade_baseline_outputs_legacy380.tsv"
     LEGACY_SHA = "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf"
-    ACTIVE_SHA = "1b53e382bb320caf05c795218fe626bf7d0fd8f4e19da3af7f4ef6190d7892ee"
+    ACTIVE_SHA = "8d6e29fde9586537d90ba04f99ab1b585d1373999de3f676e6d5711e9647407b"
 
     def setUp(self):
         self.assertTrue(self.LEGACY_TSV.exists(), f"missing {self.LEGACY_TSV}")
@@ -126,7 +123,8 @@ class LegacySubsetTests(unittest.TestCase):
                          ["2040", "2085", "2224", "2162", "2283", "2095", "2313", "2314",
                           "2302", "2011", "2201", "2282", "2053", "2335", "2208", "2006",
                           "2141", "2016", "2141", "2016",
-                          "1988", "2069", "2138", "2152", "2332", "2342", "2343", "2344"])
+                          "1988", "2069", "2138", "2152", "2332", "2342", "2343", "2344",
+                          "2183"])
         import hashlib
         digest = hashlib.sha256()
         for row in selected:
@@ -510,7 +508,12 @@ class LegacySubsetTests(unittest.TestCase):
             BASELINE_DIR / "cascade_baseline_summary_pre_sc124_final_high_shortening.json")
         mod.validate_expansion_transition(pre_u, pre_shortening, naked)
         fetter = json.loads((BASELINE_DIR / "approved_sc124_fetter_expansion.json").read_text())
-        mod.validate_expansion_transition(pre_shortening, live, fetter)
+        pre_apocope = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc006.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc006.json")
+        mod.validate_expansion_transition(pre_shortening, pre_apocope, fetter)
+        apocope = json.loads((BASELINE_DIR / "approved_sc006_output_migration.json").read_text())
+        mod.validate_cell_transition(pre_apocope, live, apocope)
         with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
             rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
         old_rows = {r["ID"]: r for r in after}
@@ -597,7 +600,7 @@ class LegacySubsetTests(unittest.TestCase):
             [m for m in migrations if m["row_id"] not in {
                 "2224", "2162", "2283", "2095", "2313", "2314", "2302",
                 "2011", "2201", "2282", "2053", "2208", "2335", "2006", "2141", "2016",
-                "1988", "2069", "2138", "2152", "2332", "2342", "2343", "2344"}],
+                "1988", "2069", "2138", "2152", "2332", "2342", "2343", "2344", "2183"}],
         )), 387)
 
 

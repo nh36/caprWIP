@@ -25,3 +25,9 @@ the book-style prose was rewritten.
 ## Citation locator source-preparation triage 01
 
 - Citation locator tightened or source status reclassified after source-preparation triage; verified against `BosworthToller1898, 85 and 699`.
+
+## SC006 verification
+
+- Ringe and Taylor (2014:58) distinguish dative `*-um` from instrumental `*-umi`, and reconstruct spread of the dative ending into the instrumental. Their singular `*skuldru` is on p. 127. Neither passage establishes transfer of a mutated root in ‘shoulder’.
+- Toller (1921), s.v. *byrþen*, cites *Pastoral Care* 53.1 for `sculdrum`; the weak feminine `sculdra` is in the same Supplement under *sculdor*. The earlier combined citation key is retained above as a historical locator record.
+- Sievers–Brunner §92.2.a and Luick §§253–254 (pp. 229–230) group northern `scyldrum` with fronting after palatal `sc`. The Lindisfarne Matthew 23:4 and Luke 15:5 forms do not by themselves distinguish that process from retention of a mutated instrumental root. The earlier label “i-mutated” above is not a verified historical diagnosis.

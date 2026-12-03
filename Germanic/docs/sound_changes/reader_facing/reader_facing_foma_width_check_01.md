@@ -5,7 +5,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 ## Summary
 
 - Foma blocks checked: 126.
-- Blocks over the conservative 90-character threshold: 17.
+- Blocks over the conservative 90-character threshold: 16.
 - Width-safe rendering protocol: `ReaderFacingFoma` uses `fvextra`/`Verbatim` with `breaklines=true`, `breakanywhere=true`, and `fontsize=\small` in the Docker XeLaTeX build.
 
 | File | Rule section | Start line | Longest line | Over threshold under old rendering |
@@ -14,7 +14,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 003-west-germanic-rhotacism.md | SC003. West Germanic rhotacism (`EAFRhotacism`) {#rule-EAFRhotacism} | 13 | 42 | no |
 | 004-pwgmc-ai-monophthongization.md | SC004. English stressed ai contraction (`EAFAiMonophthongization`) {#rule-EAFAiMonophthongization} | 40 | 36 | no |
 | 005-unstressed-a-raising-before-final-m.md | SC005. Unstressed \emph{*a}-raising before final \emph{*m} (`PNWGmcAToUBeforeM`) {#rule-PNWGmcAToUBeforeM} | 12 | 87 | no |
-| 006-early-i-apocope.md | SC006. Early i-apocope (`PWGmcEarlyIApocope`) {#rule-PWGmcEarlyIApocope} | 11 | 103 | yes |
+| 006-early-i-apocope.md | SC006. Early i-apocope (`PWGmcEarlyIApocope`) {#rule-PWGmcEarlyIApocope} | 9 | 67 | no |
 | 007-final-o-lowering-before-r.md | SC007. Lowering of final bimoric \emph{*ō} before \emph{*r} (`PWGmcFinalOrLowering`) {#rule-PWGmcFinalOrLowering} | 12 | 33 | no |
 | 008-coronal-w-assimilation.md | SC008. Assimilation of coronal consonants before \emph{*w} (`PWGmcCoronalWAssimilation`) {#rule-PWGmcCoronalWAssimilation} | 11 | 38 | no |
 | 009-ij-contraction-in-friend.md | SC009. \emph{ij}-contraction in \emph{friend} (`PWGmcIjContraction`) {#rule-PWGmcIjContraction} | 11 | 54 | no |
@@ -138,11 +138,6 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 124-final-high-vowel-shortening.md | SC124. Early final high-vowel shortening (`PNWGmcFinalHighShort`) {#rule-PNWGmcFinalHighShort} | 5 | 67 | no |
 
 ## Lines that would have overflowed under the old rendering
-
-### 006-early-i-apocope.md:11 — SC006. Early i-apocope (`PWGmcEarlyIApocope`) {#rule-PWGmcEarlyIApocope}
-
-- `99` chars — `    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ .#.,`
-- `103` chars — `    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ {*z} .#.`
 
 ### 020-wgmc-final-z-deletion.md:15 — SC020. West Germanic final \emph{*z}-deletion (`EAFFinalZDeletion`) {#rule-EAFFinalZDeletion}
 

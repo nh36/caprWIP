@@ -1811,15 +1811,9 @@ define PNWGmcAToUBeforeM Ctx([
 # proving the final *-i was already lost before i-umlaut applied.
 # R/T p.141: "*jugunþi > *juguþ > OE geoguþ ~ iuguþ"
 #
-# Pattern: stressed-V + C+ + V + C+ + final *i [+ optional *z] → delete the *i
-# This targets the 3rd syllable position (σ́.σ.σi[z]).
-#
-# The optional *-z right-context handles dat./inst.pl. *-amiz / *-umiz
-# (and parallel *-imiz / *-umiz / *-ōmiz across stem classes), where
-# the chain is *-Vmiz → *-Vmz → *-Vm (Polomé 1967 p. 808;
-# Fulk §5.1; Stentoften runic borumʀ). The *z drops separately by
-# EAFFinalZDeletion (later in the pipeline). See DEV_NOTES §17.41
-# and dossier-datpl-route-xy-deepdive-2026.md.
+# Retain *-i after a short high vowel and a single nonsyllabic
+# (R/T 2014:55–58). Final *z is still present in the executable
+# representation, though historically absent at the relevant edge.
 define PGmcStarStressedVowel [
     {*á} | {*é} | {*í} | {*ó} | {*ú} |
     # Long vowels in root position (stressed by default in PGmc roots).
@@ -1846,10 +1840,10 @@ define PNWGmcNStemNLoss [
 ];
 
 define PWGmcEarlyIApocope Ctx([
-    [
-    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ .#.,
-    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ {*z} .#.
-]
+    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+
+        [[[PGmcStarVocalic - [{*i}|{*u}]] PGmcStarConsonant+]
+          | [PGmcStarVocalic PGmcStarConsonant PGmcStarConsonant+]]
+        _ [0|{*z}] .#.
 ]);
 
 # PWGmc: *ijō contraction (R/T §3.1.5, p. 62; Luick 1914-40: 118).

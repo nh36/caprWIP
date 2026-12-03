@@ -188,6 +188,18 @@ def assert_weak_preterite_index_delta(rows):
 
 
 def without_early_labial_and_shortening_index_deltas(rows):
+    apocope = [r for r in rows if r["note"].startswith("SC006 discussion:")]
+    assert len(apocope) == 4 and {r["form"] for r in apocope} == {
+        "duguþ", "geoguþ", "sculdrum", "scyldrum",
+    }
+    assert all(
+        (r["action"], r["language"], r["form_role"], r["source_scope"],
+         r["source_ref"], r["variety"]) == (
+            "add", "oe", "evidence_form", "explicit_tag",
+            "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md", "")
+        for r in apocope
+    )
+    rows = [r for r in rows if r not in apocope]
     evidence = [r for r in rows if r["note"].startswith("Comparative index consolidation:")]
     key_fields = ("language", "form", "form_role", "source_scope", "source_ref", "variety")
     keys = sorted(tuple(r[field] for field in key_fields) for r in evidence)

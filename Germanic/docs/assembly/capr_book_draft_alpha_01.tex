@@ -1250,14 +1250,17 @@ define PNWGmcAToUBeforeM Ctx([
 ]);
 \end{ReaderFacingFoma}
 
-Here the witness word and the comparative evidence serve different
-purposes. If raising is delayed until after
-\hyperref[rule-PNWGmcULowering]{SC017 PNWGmcULowering}, PGmc
-\Recon{skúldramiz} `shoulders' yields \Pred{sċoldrum} rather than
-expected OE \emph{sċuldrum} `shoulders'; earlier placements converge on
-the expected output. The scope of the change is established by
-inflectional evidence across multiple paradigm types: a-stem dative
-plural ON
+The instrumental plural \Recon{skúldramiz} `shoulders' witnesses raising
+within the model. The raised vowel protects instrumental \emph{i} from
+\hyperref[rule-PWGmcEarlyIApocope]{SC006 PWGmcEarlyIApocope}. The result
+is not the attested unmutated \emph{sċuldrum} `shoulders', which has a
+separately inherited dative history. The older displacement of raising
+against \hyperref[rule-PNWGmcULowering]{SC017 PNWGmcULowering} was
+measured with broader early \emph{i}-loss and does not establish a
+boundary for the revised history.
+
+The scope of the change is established by inflectional evidence across
+multiple paradigm types: a-stem dative plural ON
 {\emph{dǫgum}}\index[iv]{09on@\ivlangheader{Old Norse}{}!dogum@\iventry{dǫgum}{}}
 `days', OE
 {\emph{dagum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!dagum@\iventry{dagum}{}}
@@ -1282,11 +1285,8 @@ present ON
 {\emph{berumēs}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!berumes@\iventry{berumēs}{}}
 `we carry', beside Gothic
 {\emph{baíram}}\index[iv]{12goth@\ivlangheader{Gothic}{}!bairam@\iventry{baíram}{}}
-`we carry'. Across these sets, North/West Germanic shows unstressed
-\emph{-um} where Gothic preserves \emph{-am}. The derivation of
-\emph{sċuldrum} `shoulders' supplies a CAPR ordering witness for the
-relative chronology, but the cognate set for `shoulder' does not
-contribute comparative evidence for the rule's historical scope.
+`we carry'. Across these sets, North and West Germanic show unstressed
+\emph{-um} where Gothic preserves \emph{-am}.
 
 \section{\texorpdfstring{Northwest Germanic lowering of long
 \emph{ē}}{Northwest Germanic lowering of long }}\label{northwest-germanic-lowering-of-long}
@@ -1558,42 +1558,118 @@ and Taylor 2014, 15--16, 24, 55--56, 285--86}).
 
 \subsection{Historical discussion}\label{historical-discussion-5}
 
-Sievers/Brunner treats the early loss of final \emph{*i} after
-unstressed syllables as established by the fact that these endings no
-longer trigger later i-umlaut in Old English, and Ringe and Taylor make
-the same point through the pathway to \emph{geoguþ} `youth'
-(\citeproc{ref-SieversBrunner1965}{Brunner 1965, §§ 145--146};
-\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 141}). Campbell's
-\emph{dugup} `troop' and \emph{geogup} `youth' examples belong to the
-same pattern (\citeproc{ref-Campbell1959}{Campbell 1959, § 332}).
-
-The ending vowel disappears in a weak suffixal environment early enough
-to block later umlaut. This anti-umlaut chronology distinguishes the
-change from later final-vowel losses.
+Old English
+{\emph{geoguþ}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!geoguth@\iventry{geoguþ}{}}
+`youth' and
+{\emph{duguþ}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!duguth@\iventry{duguþ}{}}
+`troop' have no trace of the i-mutation expected from their inherited
+final \emph{i}. In `youth', the sequence \emph{*jugunþi} lost the last
+vowel before medial nasal loss. The case is evidence from the unchanged
+vowels, not merely from the absence of an ending. Sievers and Brunner
+infer early loss of \emph{i} in the third and fourth syllables, whether
+originally final or followed by \emph{z}, but note Anglian reflexes of
+\emph{*miluki} `milk' and \emph{*aluþi} `ale' with evidence of a
+surviving trigger. They find the date of comparable \emph{u}-loss less
+secure because it cannot be diagnosed by front mutation
+(\citeproc{ref-SieversBrunner1965}{Brunner 1965, 123--24};
+\citeproc{ref-Campbell1959}{Campbell 1959, 140};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 141}).
 
 \subsection{\texorpdfstring{SC006. Early i-apocope
 (\texttt{PWGmcEarlyIApocope})}{SC006. Early i-apocope (PWGmcEarlyIApocope)}}\label{rule-PWGmcEarlyIApocope}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define PWGmcEarlyIApocope Ctx([
-    [
-    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ .#.,
-    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+ PGmcStarVocalic PGmcStarConsonant+ _ {*z} .#.
-]
+    {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+
+        [[[PGmcStarVocalic - [{*i}|{*u}]] PGmcStarConsonant+]
+          | [PGmcStarVocalic PGmcStarConsonant PGmcStarConsonant+]]
+        _ [0|{*z}] .#.
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
-The absence of umlaut in \emph{geoguþ} `youth' provides the historical
-argument for early deletion. The ordered derivation supplies a different
-test: if apocope is delayed until after
-\hyperref[rule-OEAwLongDiphthong]{SC034 OEAwLongDiphthong}, PGmc
-\Recon{skáwōθi} `shows' yields \Pred{sċēaweþ} rather than expected OE
-\emph{sċēawaþ} `shows'.
+\subsubsection{The protected sequences}\label{the-protected-sequences}
 
-Early i-apocope must therefore precede the long-diphthong development.
-Moving it earlier within the tested range leaves every output unchanged;
-its early date rests on the anti-umlaut evidence, not on a lower
-boundary supplied by the witness words.
+Ringe and Taylor propose that in Proto-West Germanic, word-final short
+high vowels in the third and later syllables escaped loss when a single
+nonsyllabic intervened between two short high vowels. Their four
+protected sequences are \emph{*-iCi}, \emph{*-iCu}, \emph{*-uCi}, and
+\emph{*-uCu}. A consonantal glide counts as one nonsyllabic:
+\emph{*-iju} is protected, and in the unremodeled oblique of `son' the
+continental evidence supports \emph{*-iwi}. The northern West Germanic
+replacement \emph{*-awi} permits loss instead. A group of two
+consonants, including two glides if both survive, is not a singleton.
+The \emph{nþ} of `youth' therefore permits loss even after short
+\emph{u}. Present plural \emph{*-anþi} and weak class-II singular
+\emph{*-ōsi, *-ōþi} likewise permit it; the latter have a long preceding
+vowel rather than a short high one. The early loss in \Recon{skáwōθi}
+`shows' precedes the environment seen in
+\hyperref[rule-OEAwLongDiphthong]{SC034 OEAwLongDiphthong}; mere
+movement of the executable rule does not establish a lower chronology
+bound (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 55--58}).
+
+The old analysis treated early loss as more general, including the final
+\emph{i} of plural instrumental endings. Ringe and Taylor distinguish
+instrumental \emph{*-umi, *-imi} from \emph{*-ōmi}, and the inherited
+instrumental from dative \emph{*-um}. Old English \emph{twǣm} `two' and
+\emph{þǣm} `those' attest mutation in the instrumental family, although
+neither is trisyllabic. In `shoulder', the retained instrumental vowel
+can mutate the root. The inherited dative instead supplies the unmutated
+stem and ending of
+{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
+`shoulders'. Northumbrian
+{\emph{scyldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!scyldrum@\iventry{scyldrum}{}}
+`shoulders' is not decisive: Sievers and Brunner and Luick treat it
+under fronting after palatal \emph{sc}, a competing explanation that
+does not require the former instrumental trigger. The case merger could
+spread a dative ending to an instrumental cell, but the English
+spellings do not establish that the two sources were actually combined
+in this word (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66};
+\citeproc{ref-Luick1914}{Luick 1914-\/-1940, 229--30}).
+
+\subsubsection{Early survival and later
+loss}\label{early-survival-and-later-loss}
+
+Inherited strong present \emph{*-isi, *-iþi} and the endings in
+\emph{*-iju} (including the heavy-root class-I weak first singular and
+certain nominal cells) are retention comparisons, not exceptions based
+on word class. The later retention or deletion of both weak vowels in a
+particular English dialect poses a different problem. Ringe and Taylor
+derive the syncopated strong forms by medial syncope and quantitative
+apocope, followed where needed by analogical renewal; Fulk argues that
+pronoun-conditioned erosion and dialect-specific leveling explain
+important parts of that distribution. The early-retention hypothesis can
+be tested independently of adopting one universal later order. The
+nominal suffix in \emph{*strangiþu} `strength' supplies a corresponding
+\emph{*-iCu} comparison. Conversely an inferred late restoration of
+final \emph{u}, such as the model of short nominatives supplying the
+ending in `soul', is not evidence that the earlier vowel actually
+survived (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 55--57,
+292--93}; \citeproc{ref-Fulk2010}{Fulk 2010, 132--36};
+\citeproc{ref-Fulk2018}{2018, 91--94}).
+
+Historically, final \emph{z}-loss and loss of nasalization had already
+exposed or merged endings before this change, as in Proto-West Germanic
+\emph{*gasti} `guest' and \emph{*sunu} `son'. These disyllables do not
+undergo early deletion. The executable rule still sees \emph{z} on some
+forms and treats it as an edge proxy; it does not assert that early loss
+happened before historical \emph{z}-loss. The adopted restriction
+implements the independently supported short-high protection against
+early \emph{i}-loss in the represented third-syllable environment. The
+broader loss of unprotected \emph{u} and the exact behavior in longer or
+compound prosodic domains are not implemented.
+\hyperref[rule-PNWGmcFinalHighShort]{SC124 PNWGmcFinalHighShort} can
+supply short \emph{i} before this point. In
+{\emph{bend}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!bend@\iventry{bend}{}}
+`fetter' its disyllabic position protects it here, but it still triggers
+mutation and is lost by \hyperref[rule-OEHighVowelApocope]{SC063
+OEHighVowelApocope}. The inherited formation of `bliss' reaches early
+retention too, but requires additional later syncope and cluster
+history; it is not a selected application
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 14--15, 55--58,
+285--86, 292--93}).
 
 \section{\texorpdfstring{Final \emph{*ō}-lowering before
 \emph{*r}}{Final -lowering before }}\label{final--lowering-before}
@@ -28552,13 +28628,14 @@ accusative; it does not describe that cell's regular derivation.
 \index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldro@\iventry{*skuldrō}{}}
 
 Derivation: citation reconstruction \emph{*skuldrō}; form followed here
-\emph{*skúldramiz} \textgreater{} \emph{sċuldrum} (late analogy).
+\emph{*skúldramiz} yields \Recon{sċyldreme}; the Old English form here
+is \emph{sċuldrum} (late analogy).
 
 \subsection{Derivation trace}\label{derivation-trace-176}
 
-Model A: \texttt{skúldramiz} → \texttt{skúldrumiz} → \texttt{skúldrumz}
-→ \texttt{skúldrum} → \texttt{ʃúldrum} → \texttt{sċúldrum} →
-\texttt{sċuldrum}
+Model A: \texttt{skúldramiz} → \texttt{skúldrumiz} → \texttt{skúldrumi}
+→ \texttt{ʃúldrumi} → \texttt{ʃyldrymi} → \texttt{ʃyldrimi} →
+\texttt{ʃyldreme} → \texttt{sċyldreme}
 
 \subsection{Reconstruction and comparative
 evidence}\label{reconstruction-and-comparative-evidence-141}
@@ -28584,17 +28661,17 @@ a masculine a-stem, and derives the Old High German feminine forms from
 PWGmc
 \Recon{skuldru}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skuldru}{}}
 `shoulder' for the Old English branch
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 142}).
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 127}).
 
 These forms imply different stem classes and different expectations for
 the Old English inflection. The question is which inflectional cell best
 aligns with the Old English evidence.
 
-A dative/instrumental plural form
+The instrumental plural
 \Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-`shoulder' aligns with the inherited plural ending that later yields Old
-English \emph{-um}, and it corresponds directly to the attested dative
-plural discussed below.
+`shoulder' is the selected comparison. It is not identical to the
+inherited dative plural: the two cases merged later, and the final
+\emph{i} of the instrumental is potentially diagnostic of this history.
 
 \subsection{Old English evidence}\label{old-english-evidence-143}
 
@@ -28611,19 +28688,21 @@ also preserves the dative plural
 
 Bosworth-Toller's Supplement records a weak-feminine
 {\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
-`shoulder' (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898,
-699}), so
-{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
-`shoulder' belongs to the Old English record beside the stronger
-masculine paradigm headed by
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder'. Brunner and Luick also record later spellings such as
+`shoulder' beside the strong masculine (\citeproc{ref-Toller1921}{Toller
+1921}, s.v.~\emph{sculdor}). Sievers and Brunner and Luick distinguish
+late West Saxon
 {\emph{sceoldor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sceoldor@\iventry{sceoldor}{}}
-`shoulder' and the i-mutated dative plural
+`shoulder' and a northern development after palatal \emph{sc}, including
+Northumbrian dative plural
 {\emph{scyldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!scyldrum@\iventry{scyldrum}{}}
-`shoulder', which reflect secondary phonological and analogical
-reshaping within Old English (\citeproc{ref-SieversBrunner1965}{Brunner
-1965, § 92.2.a}; \citeproc{ref-Luick1914}{Luick 1914-\/-1940, 230}).
+`shoulders' in Lindisfarne and Rushworth. The latter spelling is not
+unambiguous evidence of inherited i-mutation: these authors compare
+northern fronting after \emph{sc} in words without instrumental
+\emph{i}. Unmutated \emph{sculdrum} `shoulders' occurs in the
+\emph{Pastoral Care} (53.1, cited under \emph{byrþen})
+(\citeproc{ref-Toller1921}{Toller 1921}, s.v.~\emph{byrþen};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66};
+\citeproc{ref-Luick1914}{Luick 1914-\/-1940, 229--30}).
 
 The singular and plural evidence point to different parts of the
 paradigm. The relevant comparison form here is the attested dative
@@ -28635,27 +28714,30 @@ representation of the same Old English initial cluster.
 \subsection{Development to Old
 English}\label{development-to-old-english-142}
 
-Proto-Germanic \Recon{skúldramiz} `shoulder' can be interpreted as a
-dative/instrumental plural form. In this environment the post-tonic
-\emph{a} before \emph{m} is raised to \emph{u}, giving a form of the
-\Recon{skúldrumiz} `shoulder' type. Unstressed \emph{u} is regularly
-preserved before \emph{m}, especially in the dative plural ending
-\emph{-um}: Campbell states this explicitly, and Hogg formulates the
-same condition for the dative plural inflexion
-(\citeproc{ref-Campbell1959}{Campbell 1959, § 373};
-\citeproc{ref-HoggPhonology1992}{Hogg 1992b, § 3.3.1.3}). Brunner
-points in the same direction by excluding \emph{m} from the environments
-in which medial \emph{o} became general in West Saxon
-(\citeproc{ref-SieversBrunner1965}{Brunner 1965, § 44} Anm. 7).
+In instrumental plural \Recon{skúldramiz} `shoulder', post-tonic
+\emph{a} before \emph{m} is raised to \emph{u}, giving
+\Recon{skúldrumiz} `shoulder'. \hyperref[rule-PWGmcEarlyIApocope]{SC006
+PWGmcEarlyIApocope} retains the \emph{i} of the resulting \emph{*-umi}
+sequence. After loss of \emph{z}, the final vowel mutates both the root
+and the medial vowel. Later lowering in the model gives
+\Pred{sċyldreme}, not attested \emph{scyldrum} `shoulders'. In the
+parallel inherited dative, \emph{u} in \emph{-um} is regularly preserved
+before \emph{m}, with no final \emph{i} to mutate the root
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
+\citeproc{ref-Campbell1959}{Campbell 1959, § 373};
+\citeproc{ref-HoggPhonology1992}{Hogg 1992b, § 3.3.1.3}).
 
-Subsequent reduction of the ending removes the final \emph{*i} and
-\emph{*z}, so that the inflectional ending appears in Old English as
-\emph{-um}. The initial cluster is written here as \emph{sċ-}, and the
-development is \Recon{skúldramiz} `shoulder' \textgreater{}
-\Recon{skúldrumiz} `shoulder' \textgreater{} \Recon{skúldrum} `shoulder'
-\textgreater{}
+The separate unmutated dative comparison \Recon{skúldrum} `shoulder'
+gives
 {\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulder'.
+`shoulder'. Generalization of the dative ending into the instrumental
+would supply a route to \emph{-um} on the mutated stem, but the northern
+spellings do not show whether that stem was inherited from the
+instrumental or arose from local palatal fronting. The direction of
+ending replacement has independent comparative support; replacement of
+the root vowel in either direction is not established
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66}).
 
 \subsection{Paradigm comparison}\label{paradigm-comparison-18}
 
@@ -28692,20 +28774,23 @@ singular-oriented citation input &
 {\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
 `shoulder' & fails: the singular output has root \emph{o}, not the
 attested \emph{u} \\
-serious plural-based singular alternative &
+West Germanic singular &
 {\emph{*skúldru}}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skúldru}{}}
 & probe output: {\emph{sċuldor}} &
 {\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder' & close formally, but it compares a plural-stage input with a
-singular form \\
-dat./inst.pl. input &
+`shoulder' & agrees with the unmutated singular, not evidence for the
+instrumental \\
+inherited instrumental plural &
 \Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-`shoulder' & regular output:
+`shoulder' & \Pred{sċyldreme} &
 {\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulder (dat.pl.)' &
+`shoulder (dat.pl.)' & regular prediction has a mutated root and
+unresolved ending \\
+inherited dative plural & West Germanic \emph{*skúldrum} &
+\emph{sċuldrum} &
 {\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
-`shoulder' & matches both the output and the dative plural comparison
-form \\
+`shoulder' & predicts the attested unmutated stem and dative ending,
+independently of the instrumental \\
 later weak-feminine singular & --- & OE
 {\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
 `shoulder' &
@@ -28715,11 +28800,11 @@ inherited target \\
 \end{longtable}
 }
 
-The dative plural line is decisive because it matches both the output
-and the paradigm cell of Old English
-{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
-`shoulder'. Singular-oriented candidates either lower the root vowel or
-compare unlike cells.
+The instrumental input and attested dative target remain selected as a
+comparison across the later case merger. The attested ending has a
+separate source; the regular simulation of the instrumental is not a
+derivation of the attested form. Substituting either an unmutated dative
+input or a northern target would conceal that distinction.
 
 \section{\texorpdfstring{shove --- OE
 \emph{sċēaf}}{shove --- OE sċēaf}}\label{shove-oe-sux10bux113af}
@@ -30545,7 +30630,7 @@ its complete computational pathway remains unmodeled
 \section{Active model outputs}\label{active-model-outputs}
 
 A and B2 use the same selected inputs and targets. Current selected
-matches: A 392/401, B2 393/401.
+matches: A 391/401, B2 392/401.
 
 A and B2 both derive the six common selections for net, hue, bed, kin,
 hedge and rest. Hay remains a direct comparison in both models,

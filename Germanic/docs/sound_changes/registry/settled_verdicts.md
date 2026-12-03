@@ -7,6 +7,7 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | --- | --- | --- | --- | --- |
 | SC001 | Proto Input | active | REFORMULATE/RESTRICT | `Germanic/docs/sound_changes/audits/sc001-lexical-nucleus-adoption.md` |
 | SC004 | English stressed ai contraction | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc004-adjudication.md` |
+| SC006 | Early i-apocope | active | RESTRICT | `Germanic/docs/sound_changes/audits/sc006-adjudication.md` |
 | SC015 | Northwest Germanic consonant-conditioned I Lowering | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc015-adjudication.md` |
 | SC016 | OE Ws Palatal Glide | active | REFORMULATE/REORDER | `Germanic/docs/sound_changes/audits/sc016-017-adjudication.md` |
 | SC017 | Proto-Northwest Germanic U Lowering | active | REFORMULATE/RETAIN | `Germanic/docs/sound_changes/audits/rainbow-2148-adoption.md` |
