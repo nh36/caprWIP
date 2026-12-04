@@ -377,6 +377,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "bc1f81b83513805dc021af43e988f44048488f58:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    pre_show = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "0aac4f1fb00d1057170c93f0425e6e0b41e53587:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
@@ -391,8 +395,17 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert {key: row for key, row in accepted_rows.items() if key != "2183"} == {
             key: row for key, row in shortened_rows.items() if key != "2183"
         }
-        assert live_rows.keys() - accepted_rows.keys() == {"2348", "2349"}
-        assert {key: live_rows[key] for key in accepted_rows} == accepted_rows
+        labial_rows = {row["row_id"]: row for row in corpus(pre_show, arm)}
+        assert labial_rows.keys() - accepted_rows.keys() == {"2348", "2349"}
+        assert {key: labial_rows[key] for key in accepted_rows} == accepted_rows
+        assert live_rows.keys() == labial_rows.keys()
+        changed = {"2186", "2224", "2317", "2318"}
+        assert {key for key, row in labial_rows.items() if live_rows[key] != row} == changed
+        for key in changed:
+            assert live_rows[key]["outputs"] == labial_rows[key]["outputs"]
+        straw_trace = dict(live_rows["2224"]["trace"])
+        assert straw_trace["FW"] == ["*s*t*r*á*u"]
+        assert straw_trace["LabJoin"] == ["*s*t*r*áu"]
         historical_shoulder = next(row for row in corpus(post_apocope, arm) if row["row_id"] == "2183")
         assert historical_shoulder["counterpart"] == shortened_rows["2183"]["counterpart"] == "sċuldrum"
         assert historical_shoulder["fst_input"] == shortened_rows["2183"]["fst_input"] == "skúldramiz"

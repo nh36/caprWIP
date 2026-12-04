@@ -24,7 +24,7 @@ EXPECTED = {
     "áeu": {
         "1944", "1961", "1962", "1966", "1989", "1995", "2018", "2061",
         "2063", "2074", "2094", "2097", "2116", "2135", "2151", "2170",
-        "2184", "2224", "2225", "2227", "2241", "2338",
+        "2184", "2186", "2224", "2225", "2227", "2241", "2317", "2318", "2338",
     },
     "éu": {"1968", "1976", "1988", "2019", "2022", "2028", "2029",
            "2032", "2102", "2246"},
@@ -138,7 +138,12 @@ class SC032AdjudicationTests(unittest.TestCase):
             legacy = {(row["concept"], row["proto"])
                       for row in csv.DictReader(handle, delimiter="\t")}
         firing_ids = set().union(*EXPECTED.values())
-        original_inputs = {"1988": ("deer", "*déuzą")}
+        original_inputs = {
+            "1988": ("deer", "*déuzą"),
+            "2186": ("show", "*skáwōjaną"),
+            "2317": ("show (iptv.2sg)", "*skáwô"),
+            "2318": ("show (3sg)", "*skáwōθi"),
+        }
         original = {identifier for identifier in firing_ids
                     if original_inputs.get(identifier, self.records[identifier][:2]) in legacy}
         self.assertEqual(original, firing_ids - {"2326", "2338"})
@@ -169,7 +174,7 @@ class SC032AdjudicationTests(unittest.TestCase):
         self.assertEqual(you["OEDiphthongLeveling"], "*ēo*w")
         self.assertEqual(you["OEIUmlaut"], "*ēo*w")
 
-    def test_hue_knee_and_singleton_aw_are_negative_controls(self):
+    def test_hue_and_knee_are_negative_controls_for_straw_realization(self):
         hue = self.records["2332"][2]
         self.assertEqual(hue["OEEwLongDiphthong"], "*x*íu*w*j*a*s")
         self.assertEqual(hue["OEJGlideIO"], "*x*īo*w*j*a*s")
@@ -178,11 +183,8 @@ class SC032AdjudicationTests(unittest.TestCase):
         knee = self.records["2085"][2]
         self.assertEqual(knee["OEDiphthongLeveling"], "*k*n*é*w*ē")
         self.assertEqual(knee["OEBreaking"], "*k*n*éo*w*ē")
-        for identifier in ("2186", "2317", "2318"):
-            forms = self.records[identifier][2]
-            self.assertEqual(forms["OEJGlideIO"], forms["OEDiphthongLeveling"])
         straw = self.records["2224"][2]
-        self.assertEqual(straw["FW"], "*s*t*r*áu")
+        self.assertEqual(straw["LabJoin"], "*s*t*r*áu")
         self.assertEqual(straw["OEJGlideIO"], "*s*t*r*áeu")
         self.assertEqual(straw["OEDiphthongLeveling"], "*s*t*r*ēa")
 

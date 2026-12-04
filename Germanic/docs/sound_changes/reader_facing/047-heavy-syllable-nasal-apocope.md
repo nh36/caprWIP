@@ -109,7 +109,7 @@ by the later palatal-glide treatment. Endpoint agreement alone therefore
 does not establish an unchanged derivation.
 
 The old lower-bound test depended on the superseded straw proxy:
-moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
+moving apocope before the now-retired singleton-\emph{aw} proxy
 gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
 The adopted regular endingless branch now reaches reconstructed
 \emph{*strēa} through

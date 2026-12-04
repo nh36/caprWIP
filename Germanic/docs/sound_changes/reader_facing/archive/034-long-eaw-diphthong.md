@@ -1,4 +1,9 @@
-# Endingless \emph{aw} and the retained show proxy
+# Historical record: endingless \emph{aw} and the former show proxy
+
+This superseded draft records the former Old English support approximation.
+The [SC034 reconsideration](../../audits/sc034-adjudication.md) retires the proxy;
+the live accounts are SC031 (geminate simplification), SC111 (ending loss)
+and SC126 (incorporation). The legacy Modern English export is separate.
 
 ## Historical discussion
 

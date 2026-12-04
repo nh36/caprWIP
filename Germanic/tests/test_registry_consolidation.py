@@ -385,8 +385,13 @@ class FingerprintGuardTests(unittest.TestCase):
                 encoding="utf-8"))
         self.assertEqual(before_dative["legacy_subset_sha256"],
                          "8d6e29fde9586537d90ba04f99ab1b585d1373999de3f676e6d5711e9647407b")
-        self.assertEqual(data["legacy_subset_sha256"],
+        before_show = json.loads(
+            (BASELINE / "cascade_baseline_summary_pre_sc034_show_geminate.json").read_text(
+                encoding="utf-8"))
+        self.assertEqual(before_show["legacy_subset_sha256"],
                          "943161d1f30a75707a6893cd7d31f5e08a507bf9f2284ba663d012a0386807d4")
+        self.assertEqual(data["legacy_subset_sha256"],
+                         "9fe482c605175b72de6424a5bfb829b85f57f9ac14bac8c253d0485c6f6478b3")
         before_medial = json.loads(
             (BASELINE / "cascade_baseline_summary_pre_sc083_call_admission.json").read_text(
                 encoding="utf-8"))

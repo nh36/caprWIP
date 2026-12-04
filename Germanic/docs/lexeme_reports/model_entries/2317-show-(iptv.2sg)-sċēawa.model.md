@@ -1,25 +1,24 @@
 # show (iptv.2sg) — OE sċēawa
 
-PROTO: *skawōną
-PROTOFORM: *skáwô
+PROTO: *skáwwōjaną
+PROTOFORM: *skáwwô
 COUNTERPART: sċēawa
-DERIVATION_CLASS: late_analogy
+DERIVATION_CLASS: regular
 
 ### Transducer input and output
 
 | Item | Value |
 | :--- | :--- |
 | lexical item | show (iptv.2sg) |
-| finite-stem label | *skawōną |
-| lexeme-level citation form | *skáwōjaną |
-| selected input form | *skáwô |
+| lexeme-level citation form | *skáwwōjaną |
+| selected input form | *skáwwô |
 | Old English target | sċēawa |
-| classification | late_analogy |
-| documented output | *skáwô -> sċēawa |
+| classification | regular |
+| documented output | *skáwwô -> sċēawa |
 
 ### Reconstruction and comparative evidence
 
-Orel reconstructs the verb as [skawōjanan]{.recon} ‘show’ and cites Old English `sceáwian` 'show' beside Old Frisian `skawia` 'show', Old Saxon `skawōn` 'show', and Old High German `scouwōn` 'show' [@Orel2003, p. 337]. This is infinitive-family evidence, not a quotation of the selected imperative. CAPR assembles imperative singular [skáwô]{.recon} ‘show (iptv.2sg)’, using the finite class-II cell with imperative `-a < *-ō` [@RingeTaylor2014, p. 314].
+Orel reconstructs the singleton verb [skawōjanan]{.recon} ‘show’ and cites Old English `sceáwian` 'show' beside Old Frisian `skawia` 'show', Old Saxon `skawōn` 'show', and Old High German `scouwōn` 'show' [@Orel2003, p. 337]. This is infinitive-family evidence, not a quotation of the selected imperative. The complete finite input is CAPR's assembly.
 
 The imperative singular provides the direct comparison with the Old English form. The lexical history still belongs to the `sceáwian` 'show' verb, but the selected cell isolates the finite `-a` outcome more clearly than the citation form does.
 
@@ -31,9 +30,9 @@ The spelling used in this entry is normalized `sċēawa` 'show', while Bright's 
 
 ### Development to Old English
 
-The infinitive entry and [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) distinguish the dictionary singleton stem from Campbell and Brunner's inherited-geminate analysis. The same computational proxy is retained here; successful finite output does not resolve that prehistoric root history [@Orel2003, p. 337; @Campbell1959, p. 45; @SieversBrunner1965, p. 49].
+The selected imperative [skáwwô]{.iv .recon lang=pgmc sort=skawwo role=selected_input} 'show!' shares the inherited geminate with the infinitive. [SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification) supplies the diphthong with retained consonantal \emph{w}; the ending contains no following \emph{j} [@Campbell1959, p. 45; @SieversBrunner1965, p. 49].
 
-Ringe and Taylor's class-II weak imperative singular `-a < *-ō` supports the finite ending that yields `sċēawa` 'show' [@RingeTaylor2014, p. 314]. The ending comparison is therefore justified independently of the unresolved root quantity history. The inherited `late_analogy` corpus classification is not changed by this root-only adjudication; it does not make the proxy a demonstrated analogical sound law.
+Ringe and Taylor's class-II weak imperative singular `-a < *-ō` supports the finite ending independently of the stem's quantity [@RingeTaylor2014, p. 314]. Neither the inherited stem nor the selected ending requires analogical remodelling in this comparison.
 
 ### Paradigm comparison
 
@@ -41,6 +40,6 @@ The comparison below is manual.
 
 | PGmc cell / interpretation | Candidate input | Old English outcome or comparison | OE comparison form | Result |
 | :--- | :--- | :--- | :--- | :--- |
-| lexeme-level infinitive | [`*skáwōjaną`]{.iv lang=pgmc sort=skawojana} | manual probe output [`sċēawian`]{.iv lang=oe sort=sceawian} | [`scēawian`]{.iv lang=oe sort=sceawian} 'show' | ordinary dictionary headword of the verb, but not the selected finite cell |
-| selected imperative singular | [`*skáwô`]{.iv lang=pgmc sort=skawo} | manual probe output [`sċēawa`]{.iv lang=oe sort=sceawa} 'show' | [`scēawa`]{.iv lang=oe sort=sceawa} 'show' / normalized [`sċēawa`]{.iv lang=oe sort=sceawa} 'show' | exact match between the chosen input and the selected target |
-| present third singular companion | [`*skáwōθi`]{.iv lang=pgmc sort=skawothi} | manual probe output [`sċēawaþ`]{.iv lang=oe sort=sceawath} 'show' | [`sċēawaþ`]{.iv lang=oe sort=sceawath} 'show' | useful family control, but not the target of this entry |
+| lexeme-level infinitive | [skáwwōjaną]{.iv .recon lang=pgmc sort=skawwojana role=comparison_form} | [sċēawian]{.iv lang=oe sort=sceawian role=comparison_form} 'show' | [scēawian]{.iv lang=oe sort=sceawian role=comparison_form} 'show' | simplex citation cell |
+| selected imperative singular | [skáwwô]{.iv .recon lang=pgmc sort=skawwo role=selected_input} | [sċēawa]{.iv lang=oe sort=sceawa role=target_form} 'show!' | [scēawa]{.iv lang=oe sort=sceawa role=evidence_form} 'show!' | attested finite cell |
+| present third singular companion | [skáwwōθi]{.iv .recon lang=pgmc sort=skawwothi role=comparison_form} | [sċēawaþ]{.iv lang=oe sort=sceawath role=comparison_form} 'shows' | prefixed *geondscēawað* 'surveys' | the primary witness is prefixed |

@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (325) ===
+=== DERIVATION_CLASS: regular (327) ===
 
 
 
@@ -5939,7 +5939,7 @@ English Proto Input: *skúflō
 Old English Orthography: sċ*ófl
 Outcome: sċofl
 # show
-PROTO: *skáwōjaną
+PROTO: *skáwwōjaną
 EXPECTED: sċēawian
 OUTPUTS: sċēawian
 
@@ -5947,18 +5947,60 @@ OUTPUTS: sċēawian
 
 ### Proto-Germanic consonant inheritance
 
-English Proto Input: *skáwōjaną
+English Proto Input: *skáwwōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skáwōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōjan<br>OE Secondary Nasalization: *skḗawōjąn<br>OE Sk Palatalization: *ʃḗawōjąn<br>OE I Umlaut: *ʃḗawējąn<br>OE Med Long Short: *ʃḗawejąn<br>OE Weak Tail Reduction: *ʃḗawejan<br>OE Intervocalic J Vocalization: *ʃḗaweian<br>OE Unstressed EI Contraction: *ʃḗawian |
+| **Northwest and West Germanic**<br>OE WW Simplification: *skáuwōjaną<br>OE Heavy Syllable Nasal Apocope: *skáuwōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwōjan<br>OE Diphthong Leveling: *skēawōjan<br>OE Secondary Nasalization: *skēawōjąn<br>OE Sk Palatalization: *ʃēawōjąn<br>OE I Umlaut: *ʃēawējąn<br>OE Med Long Short: *ʃēawejąn<br>OE Weak Tail Reduction: *ʃēawejan<br>OE Intervocalic J Vocalization: *ʃēaweian<br>OE Unstressed EI Contraction: *ʃēawian |
 
 
 
 ### Orthography & surface
 
-Old English Orthography: sċ*ḗawian
+Old English Orthography: sċ*ēawian
 Outcome: sċēawian
+# show (3sg)
+PROTO: *skáwwōθi
+EXPECTED: sċēawaþ
+OUTPUTS: sċēawaþ
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skáwwōθi
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwwōθ<br>OE WW Simplification: *skáuwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwōθ<br>OE Diphthong Leveling: *skēawōθ<br>OE Sk Palatalization: *ʃēawōθ<br>OE Late O Shortening: *ʃēawoθ<br>OE Final Unstressed O Lowering: *ʃēawaθ |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*ēawaþ
+Outcome: sċēawaþ
+# show (iptv.2sg)
+PROTO: *skáwwô
+EXPECTED: sċēawa
+OUTPUTS: sċēawa
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skáwwô
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>OE WW Simplification: *skáuwô<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwô<br>OE Diphthong Leveling: *skēawô<br>OE Sk Palatalization: *ʃēawô<br>OE Unstressed Long Vowel Shortening: *ʃēawa |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*ēawa
+Outcome: sċēawa
 # shower
 PROTO: *skūrō
 EXPECTED: sċūr
@@ -7620,7 +7662,8 @@ in a protected cell. The full inherited comparison
 \emph{*tréwamaz} retains the glide and predicts
 [*treowum*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56:1"} in the model's principal English output,
 not the dialectal vowel spelling of that witness.
-Vespasian also has a *w*-bearing direct plural, *trew wuda*
+Vespasian also has a *w*-bearing direct plural,
+[trew]{.iv lang=oe variety=merc sort=trew role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:59" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:59:1"} *wuda*
 ‘trees of the woods’, beside *treo*. The coexistence of
 these forms and the availability of a protected consonantal
 stem support renewal into a direct cell; they do not
@@ -9475,7 +9518,7 @@ English Proto Input: *júgunθ
 Old English Orthography: ġ*úguþ
 OE Ws Palatal Glide: ġ*éoguþ
 Outcome: ġeoguþ
-=== DERIVATION_CLASS: late_analogy (27) ===
+=== DERIVATION_CLASS: late_analogy (25) ===
 
 
 
@@ -10241,48 +10284,6 @@ English Proto Input: *skáub
 
 Old English Orthography: sċ*ēaβ
 Outcome: sċēaf
-# show (3sg)
-PROTO: *skáwōθi
-EXPECTED: sċēawaþ
-OUTPUTS: sċēawaþ
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skáwōθi
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōθ<br>OE Sk Palatalization: *ʃḗawōθ<br>OE Late O Shortening: *ʃḗawoθ<br>OE Final Unstressed O Lowering: *ʃḗawaθ |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*ḗawaþ
-Outcome: sċēawaþ
-# show (iptv.2sg)
-PROTO: *skáwô
-EXPECTED: sċēawa
-OUTPUTS: sċēawa
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skáwô
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawô<br>OE Sk Palatalization: *ʃḗawô<br>OE Unstressed Long Vowel Shortening: *ʃḗawa |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*ḗawa
-Outcome: sċēawa
 # span
 PROTO: *spánnai
 EXPECTED: spanne
@@ -10356,7 +10357,7 @@ English Proto Input: *stráwą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráw<br>Endingless Aw Vocalization: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráw<br>Endingless Aw Vocalization: *stráu<br>Lab Join: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
 
 
 

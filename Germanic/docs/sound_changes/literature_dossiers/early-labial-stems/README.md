@@ -45,3 +45,24 @@ python3 Germanic/docs/sound_changes/literature_dossiers/early-labial-stems/run.p
 
 See the [adjudication](../../audits/sc125-adjudication.md)
 for historical verdicts and protected comparisons.
+
+## SC034 follow-up
+
+The [retirement adjudication](../../audits/sc034-adjudication.md) compares
+four arms pinned to `0aac4f1fb00d1057170c93f0425e6e0b41e53587`.
+The current arm reproduces all 403 selected traces in each model.
+Ablation shortens only the three selected ‘show’ cells; the independent
+geminate reconstructions restore their outcomes without the proxy.
+The split final-glide arm leaves all selected endpoints unchanged.
+The combined arm records all protected-cell traces, including the
+short-vowel predictions that still differ in fronting or ending.
+
+Uncompressed SHA-256 of `sc034-a-b2-traces.json.gz` (the successful
+experiment's stdout):
+`d1053eed9133383825190b22972e1eb82a2d7e7f348041fd7758461740ce1424`.
+Replay with the accepted FST and capture and the follow-up runner:
+
+```sh
+python3 Germanic/docs/sound_changes/literature_dossiers/early-labial-stems/sc034-retest.py \
+  sc034-pinned-resolution /path/to/experiment-logs
+```

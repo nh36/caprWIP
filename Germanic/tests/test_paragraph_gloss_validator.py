@@ -122,6 +122,19 @@ class ParagraphGlossValidatorTests(unittest.TestCase):
         result = self.validate(prefix + paragraph.replace("'rainbow'", ""))
         self.assertEqual(result.returncode, 2, result.stderr)
 
+    def test_indexed_mercian_word_uses_the_gloss_of_its_attested_phrase(self):
+        phrase = "[trew]{.iv lang=oe variety=merc} *wuda* 'trees of the woods'."
+        result = self.validate(phrase)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for invalid in (
+            phrase.replace("'trees of the woods'", ""),
+            phrase.replace("variety=merc", "variety=north"),
+        ):
+            with self.subTest(phrase=invalid):
+                result = self.validate(invalid)
+                self.assertEqual(result.returncode, 2, result.stderr)
+                self.assertIn("missing gloss for *trew*", result.stderr)
+
     def test_hvd_repeated_controls_require_prior_gloss_and_exact_reader_context(self):
         for form, gloss, context in (
             ("lȳtelu", "little", "The foil fails while the short-medial *lȳtelu* is unaffected."),

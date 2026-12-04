@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (325) ===
+=== DERIVATION_CLASS: regular (327) ===
 
 
 
@@ -5229,7 +5229,7 @@ Outcome: sċofl
 
 
 # show
-PROTO: *skáwōjaną
+PROTO: *skáwwōjaną
 EXPECTED: sċēawian
 OUTPUTS: sċēawian
 
@@ -5237,20 +5237,72 @@ OUTPUTS: sċēawian
 
 ### Proto-Germanic consonant inheritance
 
-English Proto Input: *skáwōjaną
+English Proto Input: *skáwwōjaną
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *skáwōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōjan<br>OE Secondary Nasalization: *skḗawōjąn<br>OE Sk Palatalization: *ʃḗawōjąn<br>OE I Umlaut: *ʃḗawējąn<br>OE Med Long Short: *ʃḗawejąn<br>OE Weak Tail Reduction: *ʃḗawejan<br>OE Intervocalic J Vocalization: *ʃḗaweian<br>OE Unstressed EI Contraction: *ʃḗawian |
+| **Northwest and West Germanic**<br>OE WW Simplification: *skáuwōjaną<br>OE Heavy Syllable Nasal Apocope: *skáuwōjan<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwōjan<br>OE Diphthong Leveling: *skēawōjan<br>OE Secondary Nasalization: *skēawōjąn<br>OE Sk Palatalization: *ʃēawōjąn<br>OE I Umlaut: *ʃēawējąn<br>OE Med Long Short: *ʃēawejąn<br>OE Weak Tail Reduction: *ʃēawejan<br>OE Intervocalic J Vocalization: *ʃēaweian<br>OE Unstressed EI Contraction: *ʃēawian |
 
 
 
 ### Orthography & surface
 
-Old English Orthography: sċ*ḗawian
+Old English Orthography: sċ*ēawian
 Outcome: sċēawian
 
-NOTE: Editorial sċ normalization. SC034 retained show support proxy, not a general singleton-aw law: dictionary singleton stems (Orel 2003 p.337; Kroonen 2013 p.442) differ from inherited-geminate handbook history (Campbell 1959 p.45; Brunner 1965 p.49). Root premise deferred; selected input, target and class unchanged.
+NOTE: Class II infinitive on the inherited geminate account (Campbell 1959 p.45; Brunner 1965 p.49; Luick §97). SC031/030/032 give the long nucleus with retained w. The singleton dictionary reconstructions remain comparative.
+
+
+
+# show (3sg)
+PROTO: *skáwwōθi
+EXPECTED: sċēawaþ
+OUTPUTS: sċēawaþ
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skáwwōθi
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwwōθ<br>OE WW Simplification: *skáuwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwōθ<br>OE Diphthong Leveling: *skēawōθ<br>OE Sk Palatalization: *ʃēawōθ<br>OE Late O Shortening: *ʃēawoθ<br>OE Final Unstressed O Lowering: *ʃēawaθ |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*ēawaþ
+Outcome: sċēawaþ
+
+NOTE: Class II present 3sg CAPR input assembly with inherited geminate; stable -aþ (Campbell 1959 p.148; Ringe-Taylor 2014 p.80). Bright 1917 p.161 attests prefixed geondscēawað, not this normalized simplex quotation.
+
+
+
+# show (iptv.2sg)
+PROTO: *skáwwô
+EXPECTED: sċēawa
+OUTPUTS: sċēawa
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skáwwô
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>OE WW Simplification: *skáuwô<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *skáeuwô<br>OE Diphthong Leveling: *skēawô<br>OE Sk Palatalization: *ʃēawô<br>OE Unstressed Long Vowel Shortening: *ʃēawa |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*ēawa
+Outcome: sċēawa
+
+NOTE: Class II imperative singular CAPR input assembly with inherited geminate; -a < *ō (Ringe-Taylor 2014 p.314), attested scēawa (Bright 1917 p.71). Editorial sċ normalization.
 
 
 
@@ -8665,7 +8717,7 @@ NOTE: PROTOFORM *jugunθ (without -iz): (1) Early i-apocope: R/T §6.8.1 shows f
 
 
 
-=== DERIVATION_CLASS: late_analogy (27) ===
+=== DERIVATION_CLASS: late_analogy (25) ===
 
 
 
@@ -9229,58 +9281,6 @@ NOTE: 1/3 sg pret. of *sċūfan 'to shove, push' (class II strong). Retargeted f
 
 
 
-# show (3sg)
-PROTO: *skáwōθi
-EXPECTED: sċēawaþ
-OUTPUTS: sċēawaþ
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skáwōθi
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Early I Apocope: *skáwōθ<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawōθ<br>OE Sk Palatalization: *ʃḗawōθ<br>OE Late O Shortening: *ʃḗawoθ<br>OE Final Unstressed O Lowering: *ʃḗawaθ |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*ḗawaþ
-Outcome: sċēawaþ
-
-NOTE: Class II present 3sg CAPR input assembly; stable -aþ (Campbell 1959 p.148; Ringe-Taylor 2014 p.80). Compiled final i is lost before SC034; absence of j alone is not the derivational explanation. Bright 1917 p.161 attests prefixed geondscēawað, not this normalized simplex quotation. SC034 root proxy retained with singleton/geminate premise deferred.
-
-
-
-# show (iptv.2sg)
-PROTO: *skáwô
-EXPECTED: sċēawa
-OUTPUTS: sċēawa
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skáwô
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>[no change]<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>Retained Show Long-Diphthong Proxy: *skḗawô<br>OE Sk Palatalization: *ʃḗawô<br>OE Unstressed Long Vowel Shortening: *ʃḗawa |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*ḗawa
-Outcome: sċēawa
-
-NOTE: Class II imperative singular CAPR input assembly; -a < *ō (Ringe-Taylor 2014 p.314), attested scēawa (Bright 1917 p.71). SC034 root proxy retained with singleton/geminate premise deferred. Editorial sċ normalization; selected input, target and class unchanged.
-
-
-
 # span
 PROTO: *spánnai
 EXPECTED: spanne
@@ -9319,7 +9319,7 @@ English Proto Input: *stráwą
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráw<br>Endingless Aw Vocalization: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
+| **Northwest and West Germanic**<br>OE Heavy Syllable Nasal Apocope: *stráw<br>Endingless Aw Vocalization: *stráu<br>Lab Join: *stráu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Au Brightening: *stráeu<br>OE Diphthong Leveling: *strēa |
 
 
 

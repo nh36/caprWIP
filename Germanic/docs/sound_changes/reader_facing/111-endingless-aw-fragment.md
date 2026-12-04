@@ -24,11 +24,8 @@ Its narrow matcher does not make general final-vowel loss
 ## SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW}
 
 ```foma
-define FW PWGmcEndinglessAw .o. [
-    {*a} {*w} -> {*au} || _ .#.,
-    {*á} {*w} -> {*áu} || _ .#.
-] .o. Ctx([
-    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+define FW PWGmcEndinglessAw .o. Ctx([
+    {*w} -> {*u} || [{*a}|{*á}|{*e}|{*é}] _ .#.
 ]);
 ```
 
@@ -36,8 +33,7 @@ define FW PWGmcEndinglessAw .o. [
 
 ```foma
 define PWGmcEndinglessAw [
-    {*a} {*w} {*ą} -> {*au} || _ .#. ,
-    {*á} {*w} {*ą} -> {*áu} || _ .#.
+    {*w} {*ą} -> {*w} || [{*a}|{*á}] _ .#.
 ];
 ```
 
@@ -50,7 +46,8 @@ including the Vespasian singular gloss of *servus*. The
 corresponding inherited dative with an overt ending retains
 the consonant, furnishing a donor for
 [þēow]{.iv lang=oe sort=theow role=comparison_form} 'servant'.
-The separate weak masculine *þēowa* 'servant' and feminine *þēowu*
+The separate weak masculine *þēowa* 'servant' and feminine
+[þēowu]{.iv lang=oe sort=theowu role=comparison_form}
 'maidservant' need not continue this same nominative. Gothic strong plurals
 retain the \emph{w}-bearing stem and help establish a strong
 comparative formation independently of English levelling
@@ -70,14 +67,11 @@ vowel of other renewed forms was already present in the
 protected donor [@HoggGrammar2011, p. 58, §3.19;
 @RingeTaylor2014, pp. 174, 387].
 
-The new \emph{*e.u} product feeds
-[SC126 LabJoin](#rule-LabJoin) explicitly.
-The older treatment of the low-vowel branch represents both
-vocalization and incorporation together: \emph{*au} feeds
+The split products \emph{*a.u} and \emph{*e.u} both feed
+[SC126 LabJoin](#rule-LabJoin). Incorporated \emph{*au} feeds
 [SC030 OEAuBrightening](#rule-OEAuBrightening) and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
-not the retained ‘show’ proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
-This narrower representation preserves the established
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling).
+This separation preserves the established
 ‘straw’ result in both models. It is not evidence that
 apocope was conditioned by \emph{w}, or for strict order
 against unrelated dental hardening. The comparative

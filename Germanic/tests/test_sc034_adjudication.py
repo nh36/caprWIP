@@ -23,9 +23,9 @@ from oe_full_trace_report import trace_provenance_problems  # noqa: E402
 SC = GERMANIC / "docs/sound_changes"
 RESEARCH_COMMIT = "812cc437ea467296a056c04618fa792df2e2c139"
 EXPECTED = {
-    "2186": ("*s*k*á*w*ō*j*a*n", "*s*k*ḗa*w*ō*j*a*n"),
-    "2317": ("*s*k*á*w*ô", "*s*k*ḗa*w*ô"),
-    "2318": ("*s*k*á*w*ō*θ", "*s*k*ḗa*w*ō*θ"),
+    "2186": ("*s*k*áu*w*ō*j*a*n*ą", "*s*k*ēa*w*ō*j*a*n"),
+    "2317": ("*s*k*áu*w*ô", "*s*k*ēa*w*ô"),
+    "2318": ("*s*k*áu*w*ō*θ", "*s*k*ēa*w*ō*θ"),
 }
 
 
@@ -34,23 +34,19 @@ class SC034AdjudicationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.records = trace_records()
 
-    def test_fresh_complete_trace_and_actual_applications(self):
+    def test_fresh_complete_trace_and_geminate_replacement(self):
         trace = (GERMANIC / "docs/debug_snapshots/oe_full_trace_report.txt").read_text(
             encoding="utf-8"
         )
         self.assertEqual(trace_provenance_problems(trace), [])
         self.assertEqual(len(self.records), 403)
-        self.assertEqual({"2333", "2334"} <= set(self.records), True)
-        for identifier in ("2333", "2334"):
-            forms = self.records[identifier][2]
-            self.assertEqual(forms["OEDiphthongLeveling"], forms["SC047NarrowAw"])
-        actual = {}
-        for identifier, (_, _, forms) in self.records.items():
-            before = forms["OEDiphthongLeveling"]
-            after = forms["SC047NarrowAw"]
-            if before != after:
-                actual[identifier] = before, after
-        self.assertEqual(actual, EXPECTED)
+        self.assertTrue(all("SC047NarrowAw" not in forms
+                            for _, _, forms in self.records.values()))
+        for identifier, expected in EXPECTED.items():
+            with self.subTest(row=identifier):
+                forms = self.records[identifier][2]
+                self.assertEqual((forms["OEWWSimplification"],
+                                  forms["OEDiphthongLeveling"]), expected)
 
     def test_dew_and_hew_have_already_completed_the_inherited_geminate_path(self):
         for identifier, reanalysis, realization in (
@@ -61,14 +57,13 @@ class SC034AdjudicationTests(unittest.TestCase):
                 forms = self.records[identifier][2]
                 self.assertEqual(forms["OEWWSimplification"], reanalysis)
                 self.assertEqual(forms["OEDiphthongLeveling"], realization)
-                self.assertEqual(forms["SC047NarrowAw"], realization)
 
     def test_straws_regular_branch_retains_attested_target_as_mismatch(self):
         forms = self.records["2224"][2]
-        self.assertEqual(forms["FW"], "*s*t*r*áu")
+        self.assertEqual(forms["FW"], "*s*t*r*á*u")
+        self.assertEqual(forms["LabJoin"], "*s*t*r*áu")
         self.assertEqual(forms["OEAuBrightening"], "*s*t*r*áeu")
         self.assertEqual(forms["OEDiphthongLeveling"], "*s*t*r*ēa")
-        self.assertEqual(forms["SC047NarrowAw"], "*s*t*r*ēa")
         self.assertEqual(forms["OEHeavySyllableNasalApocope"], "*s*t*r*á*w")
         with (SC / "cascade_baseline/cascade_baseline_outputs.tsv").open() as handle:
             row = next(row for row in csv.DictReader(handle, delimiter="\t")
@@ -138,7 +133,8 @@ class SC034AdjudicationTests(unittest.TestCase):
         self.assertEqual(rows["SC034"]["entry_type"], "support_stage")
         for field in ("hist_stage", "hist_scope", "confidence"):
             self.assertEqual(rows["SC034"][field], "")
-        self.assertEqual(rows["SC034"]["verdict"], "REFORMULATE/DEFER")
+        self.assertEqual((rows["SC034"]["lifecycle_status"], rows["SC034"]["verdict"]),
+                         ("retired", "RETIRE"))
         self.assertEqual(rows["SC111"]["entry_type"], "historical_sound_change")
         self.assertEqual(rows["SC111"]["hist_scope"], "english_specific")
         self.assertEqual((rows["SC111"]["include_in_volume"], rows["SC111"]["is_reader_facing"]),

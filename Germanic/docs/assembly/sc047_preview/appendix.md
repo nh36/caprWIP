@@ -35,9 +35,11 @@ capture. The alternative input gate makes additional final \emph{ōi}
 and \emph{ōmiz} cells runnable; it is not a historical operation.
 The early final \emph{ōi} contraction and late marked final
 \emph{i.i} fusion are shared by A and B2. The endingless \emph{aw}
-component accommodates the earlier loss of oral \emph{a}. The
-bounded long-\emph{aw} treatment [SC034](#rule-OEAwLongDiphthong)
-has one shared definition; its trace label is `SC047NarrowAw`.
+component accommodates earlier ending loss and leaves split
+\emph{a.u} for [SC126 incorporation](#rule-LabJoin).
+Both orders derive the long nucleus of ‘show’ through
+[SC031 geminate simplification](#rule-OEWWSimplification)
+and ordinary diphthong realization, without the former singleton proxy.
 
 The shared early sequence applies u-lowering, final-r lengthening,
 long-ō raising and final z-loss in that order before early oral

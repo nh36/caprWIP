@@ -28,6 +28,27 @@ description specifies inherited geminates after short vowels. The
 parallel inherited \emph{jj} development is independently governed and
 is not changed here ([@RingeTaylor2014, pp. 65--66; @Fulk2018, p. 117]).
 
+### The inherited stem of ‘show’
+
+The infinitive [sċēawian]{.iv lang=oe sort=sceawian role=comparison_form}
+'show' belongs with the retained-glide examples in Campbell and
+Brunner. Old Saxon [skauwon]{.iv lang=os sort=skauwon role=comparison_form}
+'show' in Luick's comparison and Old High German
+[scouwōn]{.iv lang=ohg sort=scouwon role=comparison_form} 'show'
+preserve evidence for an offglide followed by consonantal \emph{w}
+outside English. The variant Old Saxon spelling *skawon* 'show'
+does not independently measure the duration of the ancestral glide.
+Orel and Kroonen prefer a singleton derivative alongside Gothic
+*us-skaws* 'sober'; the adjective establishes neither that the
+verb had the same consonant quantity nor when its geminate arose.
+The relevant class-II vowel separates the root from \emph{j} in the
+infinitive, and the two finite forms have no \emph{j} to trigger
+gemination. The geminate account explains all three through the
+existing reanalysis; there is no general lengthening of short
+prevocalic \emph{aw}
+[@Campbell1959, p. 45; @SieversBrunner1965, p. 49;
+@Luick1914, pp. 115--116; @Orel2003, p. 337; @Kroonen2013, p. 442].
+
 ## SC031. Inherited short-Vww reanalysis (`OEWWSimplification`) {#rule-OEWWSimplification}
 
 ```foma

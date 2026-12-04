@@ -118,145 +118,143 @@ define S051OEJGlideIO S050OEJWWSimplification
     .o. OEJGlideIO;
 define S052OEDiphthongLeveling S051OEJGlideIO
     .o. OEDiphthongLeveling;
-define S053SC047NarrowAw S052OEDiphthongLeveling
-    .o. SC047NarrowAw;
-define S054OECompoundLinkingSyncope S053SC047NarrowAw
+define S053OECompoundLinkingSyncope S052OEDiphthongLeveling
     .o. OECompoundLinkingSyncope;
-define S055OEStripSecondaryStress S054OECompoundLinkingSyncope
+define S054OEStripSecondaryStress S053OECompoundLinkingSyncope
     .o. OEStripSecondaryStress;
-define S056OEInterStressRaising S055OEStripSecondaryStress
+define S055OEInterStressRaising S054OEStripSecondaryStress
     .o. OEInterStressRaising;
-define S057OEWICombinativeUUmlaut S056OEInterStressRaising
+define S056OEWICombinativeUUmlaut S055OEInterStressRaising
     .o. OEWICombinativeUUmlaut;
-define S058NWGmcInStemNLoss S057OEWICombinativeUUmlaut
+define S057NWGmcInStemNLoss S056OEWICombinativeUUmlaut
     .o. NWGmcInStemNLoss;
-define S059PWGmcSurvivingBimoricOUnrounding S058NWGmcInStemNLoss
+define S058PWGmcSurvivingBimoricOUnrounding S057NWGmcInStemNLoss
     .o. PWGmcSurvivingBimoricOUnrounding;
-define S060EAFBrighteningUnstressed S059PWGmcSurvivingBimoricOUnrounding
+define S059EAFBrighteningUnstressed S058PWGmcSurvivingBimoricOUnrounding
     .o. EAFBrighteningUnstressed;
-define S061EAFBrightening S060EAFBrighteningUnstressed
+define S060EAFBrightening S059EAFBrighteningUnstressed
     .o. EAFBrightening;
-define S062EAFBrighteningLongFinal S061EAFBrightening
+define S061EAFBrighteningLongFinal S060EAFBrightening
     .o. EAFBrighteningLongFinal;
-define S063OEBreaking S062EAFBrighteningLongFinal
+define S062OEBreaking S061EAFBrighteningLongFinal
     .o. OEBreaking;
-define S064OEVelarFricativePalatalization S063OEBreaking
+define S063OEVelarFricativePalatalization S062OEBreaking
     .o. OEVelarFricativePalatalization;
-define S065OEARestoration S064OEVelarFricativePalatalization
+define S064OEARestoration S063OEVelarFricativePalatalization
     .o. OEARestoration;
-define S066OESecondaryNasalization S065OEARestoration
+define S065OESecondaryNasalization S064OEARestoration
     .o. OESecondaryNasalization;
-define S067SieversLawSyncope S066OESecondaryNasalization
+define S066SieversLawSyncope S065OESecondaryNasalization
     .o. SieversLawSyncope;
-define S068OESkPalatalization S067SieversLawSyncope
+define S067OESkPalatalization S066SieversLawSyncope
     .o. OESkPalatalization;
-define S069OEVelarPalatalization S068OESkPalatalization
+define S068OEVelarPalatalization S067OESkPalatalization
     .o. OEVelarPalatalization;
-define S070OEPrefixAReduction S069OEVelarPalatalization
+define S069OEPrefixAReduction S068OEVelarPalatalization
     .o. OEPrefixAReduction;
-define S071OEPostVelarWLoss S070OEPrefixAReduction
+define S070OEPostVelarWLoss S069OEPrefixAReduction
     .o. OEPostVelarWLoss;
-define S072OEWsPalatalDiphthongization S071OEPostVelarWLoss
+define S071OEWsPalatalDiphthongization S070OEPostVelarWLoss
     .o. OEWsPalatalDiphthongization;
-define S073OEIUmlaut S072OEWsPalatalDiphthongization
+define S072OEIUmlaut S071OEWsPalatalDiphthongization
     .o. OEIUmlaut;
-define S074OEWLossBeforeI S073OEIUmlaut
+define S073OEWLossBeforeI S072OEIUmlaut
     .o. OEWLossBeforeI;
-define S075SC047FinalIi S074OEWLossBeforeI
+define S074SC047FinalIi S073OEWLossBeforeI
     .o. SC047FinalIi;
-define S076OELatePalatalDiphthong S075SC047FinalIi
+define S075OELatePalatalDiphthong S074SC047FinalIi
     .o. OELatePalatalDiphthong;
-define S077OEJClusterCoalescence S076OELatePalatalDiphthong
+define S076OEJClusterCoalescence S075OELatePalatalDiphthong
     .o. OEJClusterCoalescence;
-define S078OEBackMutation S077OEJClusterCoalescence
+define S077OEBackMutation S076OEJClusterCoalescence
     .o. OEBackMutation;
-define S079OEWsPalatalUmlaut S078OEBackMutation
+define S078OEWsPalatalUmlaut S077OEBackMutation
     .o. OEWsPalatalUmlaut;
-define S080OEWeakTailNasalLoss S079OEWsPalatalUmlaut
+define S079OEWeakTailNasalLoss S078OEWsPalatalUmlaut
     .o. OEWeakTailNasalLoss;
-define S081OEWeightMarkers S080OEWeakTailNasalLoss
+define S080OEWeightMarkers S079OEWeakTailNasalLoss
     .o. OEWeightMarkers;
-define S082OENonHighSyn S081OEWeightMarkers
+define S081OENonHighSyn S080OEWeightMarkers
     .o. OENonHighSyn;
-define S083PGmcBAllophony S082OENonHighSyn
+define S082PGmcBAllophony S081OENonHighSyn
     .o. PGmcBAllophony;
-define S084OEMedLongShort S083PGmcBAllophony
+define S083OEMedLongShort S082PGmcBAllophony
     .o. OEMedLongShort;
-define S085OEHighVowelApocope S084OEMedLongShort
+define S084OEHighVowelApocope S083OEMedLongShort
     .o. OEHighVowelApocope;
-define S086OEMedialSyncope S085OEHighVowelApocope
+define S085OEMedialSyncope S084OEHighVowelApocope
     .o. OEMedialSyncope;
-define S087OEHighLinkSyncope S086OEMedialSyncope
+define S086OEHighLinkSyncope S085OEMedialSyncope
     .o. OEHighLinkSyncope;
-define S088OELAdjacentSyncope S087OEHighLinkSyncope
+define S087OELAdjacentSyncope S086OEHighLinkSyncope
     .o. OELAdjacentSyncope;
-define S089OEHighStressDecode S088OELAdjacentSyncope
+define S088OEHighStressDecode S087OELAdjacentSyncope
     .o. OEHighStressDecode;
-define S090OEDentalAssimilation S089OEHighStressDecode
+define S089OEDentalAssimilation S088OEHighStressDecode
     .o. OEDentalAssimilation;
-define S091OEPreconsonantalDegemination S090OEDentalAssimilation
+define S090OEPreconsonantalDegemination S089OEDentalAssimilation
     .o. OEPreconsonantalDegemination;
-define S092OEEarlyOShortening S091OEPreconsonantalDegemination
+define S091OEEarlyOShortening S090OEPreconsonantalDegemination
     .o. OEEarlyOShortening;
-define S093OEUnstressedFrontingEarly S092OEEarlyOShortening
+define S092OEUnstressedFrontingEarly S091OEEarlyOShortening
     .o. OEUnstressedFrontingEarly;
-define S094OELateOShortening S093OEUnstressedFrontingEarly
+define S093OELateOShortening S092OEUnstressedFrontingEarly
     .o. OELateOShortening;
-define S095OEMedUnstressedORaising S094OELateOShortening
+define S094OEMedUnstressedORaising S093OELateOShortening
     .o. OEMedUnstressedORaising;
-define S096OEFinalUnstressedOLowering S095OEMedUnstressedORaising
+define S095OEFinalUnstressedOLowering S094OEMedUnstressedORaising
     .o. OEFinalUnstressedOLowering;
-define S097OEUnstressedLongVowelShortening S096OEFinalUnstressedOLowering
+define S096OEUnstressedLongVowelShortening S095OEFinalUnstressedOLowering
     .o. OEUnstressedLongVowelShortening;
-define S098OEUnstressedAEMerger S097OEUnstressedLongVowelShortening
+define S097OEUnstressedAEMerger S096OEUnstressedLongVowelShortening
     .o. OEUnstressedAEMerger;
-define S099OEMedUnstressedILowering1 S098OEUnstressedAEMerger
+define S098OEMedUnstressedILowering1 S097OEUnstressedAEMerger
     .o. OEMedUnstressedILowering1;
-define S100OEMedUnstressedILowering S099OEMedUnstressedILowering1
+define S099OEMedUnstressedILowering S098OEMedUnstressedILowering1
     .o. OEMedUnstressedILowering;
-define S101OEMedUnstressedULowering S100OEMedUnstressedILowering
+define S100OEMedUnstressedULowering S099OEMedUnstressedILowering
     .o. OEMedUnstressedULowering;
-define S102OEPrefixIReduction S101OEMedUnstressedULowering
+define S101OEPrefixIReduction S100OEMedUnstressedULowering
     .o. OEPrefixIReduction;
-define S103OEWeakTailReduction S102OEPrefixIReduction
+define S102OEWeakTailReduction S101OEPrefixIReduction
     .o. OEWeakTailReduction;
-define S104OEJLossAfterHeavy S103OEWeakTailReduction
+define S103OEJLossAfterHeavy S102OEWeakTailReduction
     .o. OEJLossAfterHeavy;
-define S105OEFinalGeminateSimplification S104OEJLossAfterHeavy
+define S104OEFinalGeminateSimplification S103OEJLossAfterHeavy
     .o. OEFinalGeminateSimplification;
-define S106OEJStrengtheningAfterFrontDiphthong S105OEFinalGeminateSimplification
+define S105OEJStrengtheningAfterFrontDiphthong S104OEFinalGeminateSimplification
     .o. OEJStrengtheningAfterFrontDiphthong;
-define S107OEIntervocalicJVocalization S106OEJStrengtheningAfterFrontDiphthong
+define S106OEIntervocalicJVocalization S105OEJStrengtheningAfterFrontDiphthong
     .o. OEIntervocalicJVocalization;
-define S108OEUnstressedEIContraction S107OEIntervocalicJVocalization
+define S107OEUnstressedEIContraction S106OEIntervocalicJVocalization
     .o. OEUnstressedEIContraction;
-define S109OEWeightCleanup S108OEUnstressedEIContraction
+define S108OEWeightCleanup S107OEUnstressedEIContraction
     .o. OEWeightCleanup;
-define S110OEHLoss S109OEWeightCleanup
+define S109OEHLoss S108OEWeightCleanup
     .o. OEHLoss;
-define S111OEContraction S110OEHLoss
+define S110OEContraction S109OEHLoss
     .o. OEContraction;
-define S112OERMetathesis S111OEContraction
+define S111OERMetathesis S110OEContraction
     .o. OERMetathesis;
-define S113OEEpentheticVowel S112OERMetathesis
+define S112OEEpentheticVowel S111OERMetathesis
     .o. OEEpentheticVowel;
-define S114OELateUnstressedAgSuffix S113OEEpentheticVowel
+define S113OELateUnstressedAgSuffix S112OEEpentheticVowel
     .o. OELateUnstressedAgSuffix;
-define S115OEPalatalFricativeMerger S114OELateUnstressedAgSuffix
+define S114OEPalatalFricativeMerger S113OELateUnstressedAgSuffix
     .o. OEPalatalFricativeMerger;
-define S116OECjCleanup S115OEPalatalFricativeMerger
+define S115OECjCleanup S114OEPalatalFricativeMerger
     .o. OECjCleanup;
-define S117OEXsMerge S116OECjCleanup
+define S116OEXsMerge S115OECjCleanup
     .o. OEXsMerge;
-define S118OEWsIoMerger S117OEXsMerge
+define S117OEWsIoMerger S116OEXsMerge
     .o. OEWsIoMerger;
-define S119OldEnglishOrthography S118OEWsIoMerger
+define S118OldEnglishOrthography S117OEWsIoMerger
     .o. OldEnglishOrthography;
-define S120OEWsPalatalGlide S119OldEnglishOrthography
+define S119OEWsPalatalGlide S118OldEnglishOrthography
     .o. OEWsPalatalGlide;
-define S121OldEnglishRemoveStars S120OEWsPalatalGlide
+define S120OldEnglishRemoveStars S119OEWsPalatalGlide
     .o. OldEnglishRemoveStars;
-define S122OldEnglishSurface S121OldEnglishRemoveStars
+define S121OldEnglishSurface S120OldEnglishRemoveStars
     .o. OldEnglishSurface;
 
 clear stack
@@ -468,281 +466,277 @@ regex S052OEDiphthongLeveling;
 save stack old_english_sandbox_after_oe_diphthong_leveling.bin
 
 clear stack
-regex S053SC047NarrowAw;
-save stack old_english_sandbox_after_sc_047_narrow_aw.bin
-
-clear stack
-regex S054OECompoundLinkingSyncope;
+regex S053OECompoundLinkingSyncope;
 save stack old_english_sandbox_after_oe_compound_linking_syncope.bin
 
 clear stack
-regex S055OEStripSecondaryStress;
+regex S054OEStripSecondaryStress;
 save stack old_english_sandbox_after_oe_strip_secondary_stress.bin
 
 clear stack
-regex S056OEInterStressRaising;
+regex S055OEInterStressRaising;
 save stack old_english_sandbox_after_oe_inter_stress_raising.bin
 
 clear stack
-regex S057OEWICombinativeUUmlaut;
+regex S056OEWICombinativeUUmlaut;
 save stack old_english_sandbox_after_oe_wi_combinative_u_umlaut.bin
 
 clear stack
-regex S058NWGmcInStemNLoss;
+regex S057NWGmcInStemNLoss;
 save stack old_english_sandbox_after_nwgmc_in_stem_n_loss.bin
 
 clear stack
-regex S059PWGmcSurvivingBimoricOUnrounding;
+regex S058PWGmcSurvivingBimoricOUnrounding;
 save stack old_english_sandbox_after_pwgmc_surviving_bimoric_o_unrounding.bin
 
 clear stack
-regex S060EAFBrighteningUnstressed;
+regex S059EAFBrighteningUnstressed;
 save stack old_english_sandbox_after_eaf_brightening_unstressed.bin
 
 clear stack
-regex S061EAFBrightening;
+regex S060EAFBrightening;
 save stack old_english_sandbox_after_eaf_brightening.bin
 
 clear stack
-regex S062EAFBrighteningLongFinal;
+regex S061EAFBrighteningLongFinal;
 save stack old_english_sandbox_after_eaf_brightening_long_final.bin
 
 clear stack
-regex S063OEBreaking;
+regex S062OEBreaking;
 save stack old_english_sandbox_after_oe_breaking.bin
 
 clear stack
-regex S064OEVelarFricativePalatalization;
+regex S063OEVelarFricativePalatalization;
 save stack old_english_sandbox_after_oe_velar_fricative_palatalization.bin
 
 clear stack
-regex S065OEARestoration;
+regex S064OEARestoration;
 save stack old_english_sandbox_after_oe_a_restoration.bin
 
 clear stack
-regex S066OESecondaryNasalization;
+regex S065OESecondaryNasalization;
 save stack old_english_sandbox_after_oe_secondary_nasalization.bin
 
 clear stack
-regex S067SieversLawSyncope;
+regex S066SieversLawSyncope;
 save stack old_english_sandbox_after_sievers_law_syncope.bin
 
 clear stack
-regex S068OESkPalatalization;
+regex S067OESkPalatalization;
 save stack old_english_sandbox_after_oe_sk_palatalization.bin
 
 clear stack
-regex S069OEVelarPalatalization;
+regex S068OEVelarPalatalization;
 save stack old_english_sandbox_after_oe_velar_palatalization.bin
 
 clear stack
-regex S070OEPrefixAReduction;
+regex S069OEPrefixAReduction;
 save stack old_english_sandbox_after_oe_prefix_a_reduction.bin
 
 clear stack
-regex S071OEPostVelarWLoss;
+regex S070OEPostVelarWLoss;
 save stack old_english_sandbox_after_oe_post_velar_w_loss.bin
 
 clear stack
-regex S072OEWsPalatalDiphthongization;
+regex S071OEWsPalatalDiphthongization;
 save stack old_english_sandbox_after_oe_ws_palatal_diphthongization.bin
 
 clear stack
-regex S073OEIUmlaut;
+regex S072OEIUmlaut;
 save stack old_english_sandbox_after_oe_i_umlaut.bin
 
 clear stack
-regex S074OEWLossBeforeI;
+regex S073OEWLossBeforeI;
 save stack old_english_sandbox_after_oe_w_loss_before_i.bin
 
 clear stack
-regex S075SC047FinalIi;
+regex S074SC047FinalIi;
 save stack old_english_sandbox_after_sc_047_final_ii.bin
 
 clear stack
-regex S076OELatePalatalDiphthong;
+regex S075OELatePalatalDiphthong;
 save stack old_english_sandbox_after_oe_late_palatal_diphthong.bin
 
 clear stack
-regex S077OEJClusterCoalescence;
+regex S076OEJClusterCoalescence;
 save stack old_english_sandbox_after_oe_j_cluster_coalescence.bin
 
 clear stack
-regex S078OEBackMutation;
+regex S077OEBackMutation;
 save stack old_english_sandbox_after_oe_back_mutation.bin
 
 clear stack
-regex S079OEWsPalatalUmlaut;
+regex S078OEWsPalatalUmlaut;
 save stack old_english_sandbox_after_oe_ws_palatal_umlaut.bin
 
 clear stack
-regex S080OEWeakTailNasalLoss;
+regex S079OEWeakTailNasalLoss;
 save stack old_english_sandbox_after_oe_weak_tail_nasal_loss.bin
 
 clear stack
-regex S081OEWeightMarkers;
+regex S080OEWeightMarkers;
 save stack old_english_sandbox_after_oe_weight_markers.bin
 
 clear stack
-regex S082OENonHighSyn;
+regex S081OENonHighSyn;
 save stack old_english_sandbox_after_oe_non_high_syn.bin
 
 clear stack
-regex S083PGmcBAllophony;
+regex S082PGmcBAllophony;
 save stack old_english_sandbox_after_pgmc_b_allophony.bin
 
 clear stack
-regex S084OEMedLongShort;
+regex S083OEMedLongShort;
 save stack old_english_sandbox_after_oe_med_long_short.bin
 
 clear stack
-regex S085OEHighVowelApocope;
+regex S084OEHighVowelApocope;
 save stack old_english_sandbox_after_oe_high_vowel_apocope.bin
 
 clear stack
-regex S086OEMedialSyncope;
+regex S085OEMedialSyncope;
 save stack old_english_sandbox_after_oe_medial_syncope.bin
 
 clear stack
-regex S087OEHighLinkSyncope;
+regex S086OEHighLinkSyncope;
 save stack old_english_sandbox_after_oe_high_link_syncope.bin
 
 clear stack
-regex S088OELAdjacentSyncope;
+regex S087OELAdjacentSyncope;
 save stack old_english_sandbox_after_oe_l_adjacent_syncope.bin
 
 clear stack
-regex S089OEHighStressDecode;
+regex S088OEHighStressDecode;
 save stack old_english_sandbox_after_oe_high_stress_decode.bin
 
 clear stack
-regex S090OEDentalAssimilation;
+regex S089OEDentalAssimilation;
 save stack old_english_sandbox_after_oe_dental_assimilation.bin
 
 clear stack
-regex S091OEPreconsonantalDegemination;
+regex S090OEPreconsonantalDegemination;
 save stack old_english_sandbox_after_oe_preconsonantal_degemination.bin
 
 clear stack
-regex S092OEEarlyOShortening;
+regex S091OEEarlyOShortening;
 save stack old_english_sandbox_after_oe_early_o_shortening.bin
 
 clear stack
-regex S093OEUnstressedFrontingEarly;
+regex S092OEUnstressedFrontingEarly;
 save stack old_english_sandbox_after_oe_unstressed_fronting_early.bin
 
 clear stack
-regex S094OELateOShortening;
+regex S093OELateOShortening;
 save stack old_english_sandbox_after_oe_late_o_shortening.bin
 
 clear stack
-regex S095OEMedUnstressedORaising;
+regex S094OEMedUnstressedORaising;
 save stack old_english_sandbox_after_oe_med_unstressed_o_raising.bin
 
 clear stack
-regex S096OEFinalUnstressedOLowering;
+regex S095OEFinalUnstressedOLowering;
 save stack old_english_sandbox_after_oe_final_unstressed_o_lowering.bin
 
 clear stack
-regex S097OEUnstressedLongVowelShortening;
+regex S096OEUnstressedLongVowelShortening;
 save stack old_english_sandbox_after_oe_unstressed_long_vowel_shortening.bin
 
 clear stack
-regex S098OEUnstressedAEMerger;
+regex S097OEUnstressedAEMerger;
 save stack old_english_sandbox_after_oe_unstressed_ae_merger.bin
 
 clear stack
-regex S099OEMedUnstressedILowering1;
+regex S098OEMedUnstressedILowering1;
 save stack old_english_sandbox_after_oe_med_unstressed_i_lowering_1.bin
 
 clear stack
-regex S100OEMedUnstressedILowering;
+regex S099OEMedUnstressedILowering;
 save stack old_english_sandbox_after_oe_med_unstressed_i_lowering.bin
 
 clear stack
-regex S101OEMedUnstressedULowering;
+regex S100OEMedUnstressedULowering;
 save stack old_english_sandbox_after_oe_med_unstressed_u_lowering.bin
 
 clear stack
-regex S102OEPrefixIReduction;
+regex S101OEPrefixIReduction;
 save stack old_english_sandbox_after_oe_prefix_i_reduction.bin
 
 clear stack
-regex S103OEWeakTailReduction;
+regex S102OEWeakTailReduction;
 save stack old_english_sandbox_after_oe_weak_tail_reduction.bin
 
 clear stack
-regex S104OEJLossAfterHeavy;
+regex S103OEJLossAfterHeavy;
 save stack old_english_sandbox_after_oe_j_loss_after_heavy.bin
 
 clear stack
-regex S105OEFinalGeminateSimplification;
+regex S104OEFinalGeminateSimplification;
 save stack old_english_sandbox_after_oe_final_geminate_simplification.bin
 
 clear stack
-regex S106OEJStrengtheningAfterFrontDiphthong;
+regex S105OEJStrengtheningAfterFrontDiphthong;
 save stack old_english_sandbox_after_oe_j_strengthening_after_front_diphthong.bin
 
 clear stack
-regex S107OEIntervocalicJVocalization;
+regex S106OEIntervocalicJVocalization;
 save stack old_english_sandbox_after_oe_intervocalic_j_vocalization.bin
 
 clear stack
-regex S108OEUnstressedEIContraction;
+regex S107OEUnstressedEIContraction;
 save stack old_english_sandbox_after_oe_unstressed_ei_contraction.bin
 
 clear stack
-regex S109OEWeightCleanup;
+regex S108OEWeightCleanup;
 save stack old_english_sandbox_after_oe_weight_cleanup.bin
 
 clear stack
-regex S110OEHLoss;
+regex S109OEHLoss;
 save stack old_english_sandbox_after_oe_h_loss.bin
 
 clear stack
-regex S111OEContraction;
+regex S110OEContraction;
 save stack old_english_sandbox_after_oe_contraction.bin
 
 clear stack
-regex S112OERMetathesis;
+regex S111OERMetathesis;
 save stack old_english_sandbox_after_oe_r_metathesis.bin
 
 clear stack
-regex S113OEEpentheticVowel;
+regex S112OEEpentheticVowel;
 save stack old_english_sandbox_after_oe_epenthetic_vowel.bin
 
 clear stack
-regex S114OELateUnstressedAgSuffix;
+regex S113OELateUnstressedAgSuffix;
 save stack old_english_sandbox_after_oe_late_unstressed_ag_suffix.bin
 
 clear stack
-regex S115OEPalatalFricativeMerger;
+regex S114OEPalatalFricativeMerger;
 save stack old_english_sandbox_after_oe_palatal_fricative_merger.bin
 
 clear stack
-regex S116OECjCleanup;
+regex S115OECjCleanup;
 save stack old_english_sandbox_after_oe_cj_cleanup.bin
 
 clear stack
-regex S117OEXsMerge;
+regex S116OEXsMerge;
 save stack old_english_sandbox_after_oe_xs_merge.bin
 
 clear stack
-regex S118OEWsIoMerger;
+regex S117OEWsIoMerger;
 save stack old_english_sandbox_after_oe_ws_io_merger.bin
 
 clear stack
-regex S119OldEnglishOrthography;
+regex S118OldEnglishOrthography;
 save stack old_english_sandbox_after_old_english_orthography.bin
 
 clear stack
-regex S120OEWsPalatalGlide;
+regex S119OEWsPalatalGlide;
 save stack old_english_sandbox_after_oe_ws_palatal_glide.bin
 
 clear stack
-regex S121OldEnglishRemoveStars;
+regex S120OldEnglishRemoveStars;
 save stack old_english_sandbox_after_old_english_remove_stars.bin
 
 clear stack
-regex S122OldEnglishSurface;
+regex S121OldEnglishSurface;
 save stack old_english_sandbox_after_old_english_surface.bin

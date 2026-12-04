@@ -150,7 +150,7 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(links)
         self.assertEqual(links - anchors, set())
         self.assertIn("rule-PWGmcEndinglessAw", anchors)
-        self.assertIn("rule-OEAwLongDiphthong", links)
+        self.assertNotIn("rule-OEAwLongDiphthong", anchors | links)
 
     def test_both_standalone_wrappers_share_render_filters_and_gate(self):
         for suffix in (".sh", "_docker.sh"):

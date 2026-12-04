@@ -10,10 +10,10 @@
 
 | Derivation class | Count |
 | :--- | ---: |
-| `regular` (Regular derivations) | 117 |
+| `regular` (Regular derivations) | 119 |
 | `attested_variant` (Attested variants and selected comparison forms) | 6 |
 | `early_analogy` (Early analogy and pre-Old-English input selection) | 35 |
-| `late_analogy` (Late analogy and paradigm-cell selection) | 27 |
+| `late_analogy` (Late analogy and paradigm-cell selection) | 25 |
 | `reconstructed_oe` (Reconstructed Old English comparators) | 3 |
 | `known_unmodelled` (Known but unmodelled remodellings) | 2 |
 | `unexplained_unmodelled` (Unexplained or deliberately unmodelled exceptions) | 5 |

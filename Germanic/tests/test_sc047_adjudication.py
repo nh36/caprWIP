@@ -36,6 +36,17 @@ def west_saxon_sources():
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
     compact = lambda body: "".join(body.split())
+    pre_show = parse_defines(subprocess.check_output(
+        ["git", "show", "0aac4f1fb00d1057170c93f0425e6e0b41e53587:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    assert pre_show.keys() - current.keys() == {"SC047NarrowAw"}
+    assert current.keys() <= pre_show.keys()
+    assert {name for name in current
+            if compact(current[name].body) != compact(pre_show[name].body)} == {
+                "EnglishProtoToOE", "FW", "PWGmcEndinglessAw"}
+    assert compact(current["EnglishProtoToOE"].body) == compact(
+        pre_show["EnglishProtoToOE"].body).replace(".o.SC047NarrowAw", "")
+    current = pre_show
     pre_labial = parse_defines(subprocess.check_output(
         ["git", "show", "bc1f81b83513805dc021af43e988f44048488f58:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))

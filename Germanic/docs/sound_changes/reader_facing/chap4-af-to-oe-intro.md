@@ -263,10 +263,11 @@ unattested; the compound *strēaberige* 'strawberry' is not substituted
 for the selected noun
 [@Campbell1959, pp. 232--233; @SieversBrunner1965, pp. 49, 110;
 @RingeTaylor2014, pp. 172--173, 387].
-[SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) retains only the
-three show cells as a disclosed proxy. Dictionary singleton stems and
-the inherited-geminate handbook analysis remain distinct, unresolved
-premises [@Orel2003, p. 337; @Kroonen2013, p. 442;
+The three ‘show’ cells instead follow the inherited geminate through
+[SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification).
+The singleton dictionary stems are separate comparative proposals,
+not evidence for the retired singleton-lengthening proxy
+[@Orel2003, p. 337; @Kroonen2013, p. 442;
 @Campbell1959, p. 45; @SieversBrunner1965, p. 49]. The unchanged
 [SC106 OEJWWSimplification](#rule-OEJWWSimplification) remains a
 technical compatibility operation, but hue now reaches it with

@@ -134,8 +134,8 @@
 | 2314 | learn (3sg) | leornaþ | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2315 | lick (iptv.2sg) | licca | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2316 | lick (3sg) | liccaþ | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
-| 2317 | show (iptv.2sg) | sċēawa | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
-| 2318 | show (3sg) | sċēawaþ | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
+| 2317 | show (iptv.2sg) | sċēawa | regular | yes | NOTE |
+| 2318 | show (3sg) | sċēawaþ | regular | yes | NOTE |
 | 2322 | who | hwā | regular | yes | NOTE |
 | 2333 | there | þǣr | regular | yes | NOTE |
 | 2334 | where | hwǣr | regular | yes | NOTE |

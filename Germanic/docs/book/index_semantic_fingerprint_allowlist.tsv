@@ -1,4 +1,52 @@
 action	language	form	form_role	source_scope	source_ref	note	variety
+add	oe	clawum	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Protected short dative plural.	
+add	oe	geondscēawað	comparison_form	table_semantic_auto	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Actual prefixed witness.	
+add	oe	scēawian	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Show paradigm comparison.	
+add	oe	sċēawa	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Normalized imperative target.	
+add	oe	sċēawaþ	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Show paradigm comparison.	
+add	oe	sċēawian	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Show paradigm comparison.	
+add	oe	sċēawian	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC031 inherited-geminate comparison.	
+add	oe	þēowu	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Distinct feminine comparison.	
+add	oe	trew	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Mercian Vespasian plural.	merc
+add	ohg	scouwōn	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Continental show comparison.	
+add	os	skauwon	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Continental show comparison.	
+add	pgmc	*skáwwô	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	SC034 geminate imperative.	
+add	pgmc	*skáwwô	selected_input	trace_proto_input	show (iptv.2sg) — OE sċēawa	SC034 geminate imperative.	
+add	pgmc	*skáwwô	source_protoform	lexical_protoform	show (iptv.2sg) — OE sċēawa	SC034 geminate imperative.	
+add	pgmc	*skáwwōjaną	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	SC034 geminate infinitive.	
+add	pgmc	*skáwwōjaną	selected_input	trace_proto_input	show — OE sċēawian	SC034 geminate infinitive.	
+add	pgmc	*skáwwōjaną	source_protoform	lexical_proto	show (3sg) — OE sċēawaþ	SC034 geminate citation.	
+add	pgmc	*skáwwōjaną	source_protoform	lexical_proto	show (iptv.2sg) — OE sċēawa	SC034 geminate citation.	
+add	pgmc	*skáwwōjaną	source_protoform	lexical_protoform	show — OE sċēawian	SC034 geminate infinitive.	
+add	pgmc	*skáwwōθi	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	SC034 geminate third singular.	
+add	pgmc	*skáwwōθi	selected_input	trace_proto_input	show (3sg) — OE sċēawaþ	SC034 geminate third singular.	
+add	pgmc	*skáwwōθi	source_protoform	lexical_protoform	show (3sg) — OE sċēawaþ	SC034 geminate third singular.	
+add	pgmc	skáwwô	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	SC034 geminate imperative.	
+add	pgmc	skáwwōjaną	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	SC034 geminate infinitive.	
+add	pgmc	skáwwōjaną	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md	SC034 geminate infinitive.	
+add	pgmc	skáwwōθi	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	SC034 geminate third singular.	
+add	pgmc	skáwwōθi	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	SC034 geminate third singular.	
+remove	oe	sceawað	comparison_form	table_semantic_auto	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Replaced by the actual prefixed witness.	
+remove	oe	scēawian	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Role now comparison form.	
+remove	oe	sċēawa	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Role now normalized target.	
+remove	oe	sċēawaþ	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Role now comparison form.	
+remove	oe	sċēawian	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Role now comparison form.	
+remove	pgmc	*skawōną	source_protoform	lexical_proto	show (3sg) — OE sċēawaþ	Former singleton citation.	
+remove	pgmc	*skawōną	source_protoform	lexical_proto	show (iptv.2sg) — OE sċēawa	Former singleton citation.	
+remove	pgmc	*skáwô	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Former singleton imperative.	
+remove	pgmc	*skáwô	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Former singleton imperative.	
+remove	pgmc	*skáwô	selected_input	trace_proto_input	show (iptv.2sg) — OE sċēawa	Former singleton imperative.	
+remove	pgmc	*skáwô	source_protoform	lexical_protoform	show (iptv.2sg) — OE sċēawa	Former singleton imperative.	
+remove	pgmc	*skáwōjaną	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Former singleton infinitive.	
+remove	pgmc	*skáwōjaną	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Former singleton infinitive.	
+remove	pgmc	*skáwōjaną	selected_input	trace_proto_input	show — OE sċēawian	Former singleton infinitive.	
+remove	pgmc	*skáwōjaną	source_protoform	lexical_protoform	show — OE sċēawian	Former singleton infinitive.	
+remove	pgmc	*skáwōθi	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md	Former singleton third singular.	
+remove	pgmc	*skáwōθi	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Former singleton third singular.	
+remove	pgmc	*skáwōθi	selected_input	trace_proto_input	show (3sg) — OE sċēawaþ	Former singleton third singular.	
+remove	pgmc	*skáwōθi	source_protoform	lexical_protoform	show (3sg) — OE sċēawaþ	Former singleton third singular.	
+remove	pgmc	skáwōjaną	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md	Former singleton infinitive.	
+remove	pgmc	skáwōθi	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md	Former singleton third singular.	
 add	oe	borian	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/1956-bore-borian.model.md	SC083/SC053 lexical publication: selected infinitive.	
 add	oe	borian	target_form	lexical_heading	bore — OE borian	SC083/SC053 lexical publication: chapter headword.	
 add	oe	geceð	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2342-call-ġeċēð.model.md	SC083/SC053 lexical publication: diplomatic Mercian witness.	

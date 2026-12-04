@@ -1870,11 +1870,10 @@ define PWGmcDentalHardening Ctx([
 ]);
 
 # SC111: corpus-visible endingless-aw fragment (Ringe-Taylor pp.172-173).
-# Combines final-a loss and final-w vocalization; general final-a loss
+# Represents final-a loss in this branch; general final-a loss
 # was not w-conditioned. This holding site does not date it against SC013.
 define PWGmcEndinglessAw [
-    {*a} {*w} {*ą} -> {*au} || _ .#. ,
-    {*á} {*w} {*ą} -> {*áu} || _ .#.
+    {*w} {*ą} -> {*w} || [{*a}|{*á}] _ .#.
 ];
 
 # NOTE: PWGmcPreFinalRShortening was here but has been consolidated into
@@ -2234,10 +2233,7 @@ define OEJGlideIO Ctx([
     [{*iu}|{*íu}] -> {*īo} || _ {*w} {*j}
 ]);
 
-# SC034: retained show proxy, not an established singleton-aw sound law.
-# Dictionary singleton inputs (Orel p.337; Kroonen p.442) differ from
-# Campbell p.45/Brunner p.49 inherited-geminate analysis; history deferred.
-# Straw now follows SC111 -> SC030 -> SC032 to reconstructed strea.
+# Legacy Modern English export only. Retired as SC034 in both OE models.
 define OEAwLongDiphthong Ctx([
     {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
     # Stressed variant (prosodic tier):
@@ -3855,9 +3851,7 @@ define EnglishReflexes EnglishPreModernCore
 
 define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 
-# Shared Old English model components. Keep the published stage labels
-# (especially SC047NarrowAw) so archived derivations remain comparable.
-define SC047NarrowAw OEAwLongDiphthong;
+# Shared Old English model components.
 define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
 define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
 define PNWGmcFinalHighShort Ctx([
@@ -3879,11 +3873,8 @@ define SC047ExtraCell [pgrmPrefix | 0] [
 ];
 define SC047ProtoInput [EnglishProtoInput |
     _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];
-define FW PWGmcEndinglessAw .o. [
-    {*a} {*w} -> {*au} || _ .#.,
-    {*á} {*w} -> {*áu} || _ .#.
-] .o. Ctx([
-    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+define FW PWGmcEndinglessAw .o. Ctx([
+    {*w} -> {*u} || [{*a}|{*á}|{*e}|{*é}] _ .#.
 ]);
 define LabOpenLoss Ctx([
     {*w} -> 0 || [{*a}|{*á}|{*e}|{*é}] _ {*u} .#.
@@ -3955,7 +3946,6 @@ define EnglishProtoToOE [ # capr:bundle
     .o. OEJWWSimplification
     .o. OEJGlideIO
     .o. OEDiphthongLeveling
-    .o. SC047NarrowAw
     .o. OECompoundLinkingSyncope
     .o. OEStripSecondaryStress
     .o. OEInterStressRaising

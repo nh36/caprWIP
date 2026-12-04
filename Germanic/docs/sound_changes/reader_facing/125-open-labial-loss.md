@@ -47,7 +47,8 @@ by the Vespasian accusative plural
 'claws'. The attested inflected [clawe]{.iv lang=oe sort=clawe role=comparison_form}
 'claw' has a metrically short first syllable, and renewed
 [clawu]{.iv lang=oe sort=clawu role=comparison_form} 'claw'
-has a consonant available from such protected cells.
+has a consonant available from protected cells such as
+[clawum]{.iv lang=oe sort=clawum role=comparison_form} 'claws (dat. pl.)'.
 The early gloss of *arpago* is ‘hook’ and is not unambiguous
 evidence for the anatomical nominative.
 The English direct endpoint cannot choose between the

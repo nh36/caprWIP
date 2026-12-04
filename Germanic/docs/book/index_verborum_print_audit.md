@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2807
-- Internal production unique forms: 1422
-- Printed main occurrences: 2716
-- Printed main unique forms: 1412
+- Internal production occurrences: 2811
+- Internal production unique forms: 1425
+- Printed main occurrences: 2720
+- Printed main unique forms: 1415
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,17 +15,17 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1395 | 623 |
-| Proto-Germanic | 1090 | 614 |
+| Old English | 1397 | 626 |
+| Proto-Germanic | 1090 | 613 |
 | Proto-Northwest Germanic | 3 | 2 |
 | Proto-West Germanic | 24 | 14 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
 | Old Norse | 35 | 26 |
-| Old High German | 39 | 34 |
+| Old High German | 40 | 34 |
 | Old Frisian | 16 | 15 |
 | Gothic | 27 | 25 |
-| Old Saxon | 28 | 21 |
+| Old Saxon | 29 | 22 |
 | Dutch | 3 | 2 |
 | German | 7 | 5 |
 | Latin | 1 | 1 |
@@ -38,11 +38,11 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 437 |
+| target_form | 438 |
 | source_protoform | 433 |
-| selected_input | 572 |
-| comparison_form | 968 |
-| evidence_form | 306 |
+| selected_input | 573 |
+| comparison_form | 978 |
+| evidence_form | 298 |
 
 ## Internal-only rows by reason
 
@@ -55,19 +55,19 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 310
+- `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 54
-- `model_stage`: 149
-- `notation_or_segment`: 1204
+- `model_stage`: 148
+- `notation_or_segment`: 1205
 - `yielded_output`: 49
 
-- Reader-facing include_in_example_index=yes: 620
-- Reader-facing include_in_example_index=no: 1204
+- Reader-facing include_in_example_index=yes: 614
+- Reader-facing include_in_example_index=no: 1205
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1432
+- Unique printed entries: 1435
 - Print anomaly rows: 53
 - Hard print anomalies: 0
 
@@ -177,20 +177,20 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 310
+- `diagnostic_comparator`: 305
 - `example_input`: 58
 - `expected_output`: 54
-- `model_stage`: 149
+- `model_stage`: 148
 - `yielded_output`: 49
 
 ### Included rows by inferred language
 
-- `unknown`: 206
+- `unknown`: 202
 - `german`: 1
 - `goth`: 17
 - `lat`: 1
 - `nsgmc`: 5
-- `oe`: 114
+- `oe`: 112
 - `ofris`: 4
 - `ohg`: 11
 - `on`: 15
@@ -203,11 +203,11 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 460
-- `yes`: 160
+- `no`: 455
+- `yes`: 159
 
-- Included whole-form rows with asterisks: 445
-- Included whole-form rows without asterisks: 175
+- Included whole-form rows with asterisks: 441
+- Included whole-form rows without asterisks: 173
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
 
@@ -251,10 +251,10 @@ _None._
 ## Reader-facing example rows (sample)
 
 - `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
-- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1003)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1006)
-- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1020)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1031)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1033)
+- `*z` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1002)
+- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1024)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1025)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1025)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1027)
+- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1041)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1052)

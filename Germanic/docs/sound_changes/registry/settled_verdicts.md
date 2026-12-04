@@ -27,7 +27,7 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC031 | Inherited short-Vww reanalysis | active | SPLIT/REORDER | `Germanic/docs/sound_changes/audits/sc031-glide-reanalysis-adjudication.md` |
 | SC032 | Quantity-distinct English diphthong realization | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc032-adjudication.md` |
 | SC033 | J-created palatalized-glide reanalysis | active | REFORMULATE/SPLIT | `Germanic/docs/sound_changes/audits/sc033-adjudication.md` |
-| SC034 | Retained show long-diphthong proxy | active | REFORMULATE/DEFER | `Germanic/docs/sound_changes/audits/sc034-adjudication.md` |
+| SC034 | Retired singleton-aw show proxy | retired | RETIRE | `Germanic/docs/sound_changes/audits/sc034-adjudication.md` |
 | SC035 | Pretonic front-vowel raising after a palatal fricative | active | RETAIN | `Germanic/docs/sound_changes/audits/sc035-literature-adjudication.md` |
 | SC036 | OE weak medial vocalism | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc036-adjudication.md` |
 | SC037 | Former compound-syncope trace anchor | active | REFORMULATE/REORDER | `Germanic/docs/sound_changes/audits/sc065-adjudication.md` |

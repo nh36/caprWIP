@@ -2,16 +2,16 @@
 
 ## Current SC034 source review
 
-Orel2003 p.337 quotes the infinitive family, not selected *skáwô.
+Orel2003 p.337 quotes the singleton infinitive family, not selected *skáwwô.
 The latter is CAPR's finite assembly using the imperative ending account
 in RingeTaylor2014 p.314. Bright1917 p.71 supplies actual scēawa in the
 held fourth-edition reader; the former Cassidy/Ringler1971 p.346
 attribution does not identify this holding. Campbell1959 p.45 discusses
 the inherited-geminate sequence, not a lexical imperative named auw;
-Brunner1965 p.49 corroborates that class. The singleton/geminate root
-premise remains unresolved and the selected input/target/class remain
-unchanged. The historical record below is superseded on these exact
-attributions, locators and root-history claims.
+Brunner1965 p.49 corroborates that class. The inherited geminate is
+shared with the infinitive (see the source ledger for 2186); the
+imperative ending contains no j. The new input derives the unchanged
+target regularly. The historical record below preserves the singleton trial.
 
 ## Earlier extraction record (superseded where specified above)
 

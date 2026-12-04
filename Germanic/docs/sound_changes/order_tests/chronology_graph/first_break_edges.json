@@ -208,13 +208,13 @@
     },
     {
       "change_id": "SC034",
-      "display_name": "Retained show long-diphthong proxy",
-      "lifecycle_status": "active",
+      "display_name": "Retired singleton-aw show proxy",
+      "lifecycle_status": "retired",
       "rule_name": "SC047NarrowAw",
       "card_path": "Germanic/docs/sound_changes/order_tests/chronology_cards/SC034-oe-aw-long-diphthong.md",
-      "card_type": "boundary_observation",
+      "card_type": "retired",
       "has_reciprocal_boundary": "no",
-      "short_summary": "Three show applications retained; straw follows the approved regular endingless branch. Old straw/SC047 and geminate displacement records are superseded proxy observations, not historical dates."
+      "short_summary": "Old straw/SC047 and geminate displacement records describe the superseded proxy."
     },
     {
       "change_id": "SC035",
@@ -2873,12 +2873,12 @@
       "direction_basis": "later_boundary",
       "evidence_basis": "stage_entailed",
       "witness_role": "feeding",
-      "representative_lexemes": "servant",
-      "representative_forms": "*þéw > *þé.u > *þéu",
+      "representative_lexemes": "servant; straw",
+      "representative_forms": "*þéw > *þé.u > *þéu; *stráw > *strá.u > *stráu",
       "strength": "stage_entailed",
       "interpretation_category": "stage_entailed",
       "reciprocal_group_id": "",
-      "notes": "Edge vocalization supplies split *e.u for incorporation. Hogg 2011 p.58 §3.19; Ringe-Taylor 2014 pp.172–174. The dependency does not fix a historical interval."
+      "notes": "Edge vocalization supplies split *a.u and *e.u for incorporation. Hogg 2011 p.58 §3.19; Ringe-Taylor 2014 pp.172–174. The dependency does not fix a historical interval."
     },
     {
       "source_change_id": "SC125",

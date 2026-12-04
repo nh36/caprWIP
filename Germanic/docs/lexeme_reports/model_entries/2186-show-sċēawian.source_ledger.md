@@ -2,17 +2,19 @@
 
 ## Current SC034 source review
 
-The model now distinguishes successful output from the unresolved root
-history. Orel2003 p.337 and Kroonen2013 p.442 print singleton stems;
+The model selects *skáwwōjaną rather than the singleton input. Orel2003
+p.337 and Kroonen2013 p.442 print singleton stems;
 Campbell1959 p.45 and Brunner1965 p.49 include show among inherited
 geminates. Brunner's late West Saxon scāwian discussion is pp.106–107.
 Bright's actual held fourth edition is Bright1917: infinitive and
 imperative occur on printed p.71, prefixed third singular on p.161.
 Kroonen482 was a PDF sheet, not the printed page; the former
 BrightCassidyRingler1971 attribution is not supported by this holding.
-The selected input, target and class are unchanged. The earlier
-extraction/review record below is preserved as history and is superseded
-on these locators and on its claim of a fully defended regular root path.
+Luick pp.115–116 adduces Old Saxon skauwon beside hauwan; OHG scouwōn
+also preserves both a vocalic offglide and consonantal w. The forms
+support Campbell and Brunner independently of the English output without
+directly measuring prehistoric duration. The target and regular class
+are unchanged. The earlier record below preserves the singleton trial.
 
 ## Earlier extraction record (superseded where specified above)
 

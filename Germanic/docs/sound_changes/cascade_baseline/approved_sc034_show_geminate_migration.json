@@ -1,0 +1,28 @@
+{
+  "adjudication": "SC034",
+  "transition_id": "show_geminate",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc034-adjudication.md",
+  "previous_summary": {
+    "outputs_sha256": "1a06b8da691f001cae6fdc47ce118e9a97c17c0c33f68037a2937a54d06f0183",
+    "lexical_outputs_sha256": "4046169436dda44d951324fd59f864815fbb2031adde94ed29e1781c6d0e7be1",
+    "legacy_subset_sha256": "943161d1f30a75707a6893cd7d31f5e08a507bf9f2284ba663d012a0386807d4"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "changes": [
+    {
+      "row_id": "2186",
+      "before": {"proto": "*skáwōjaną", "proto_norm": "skáwōjaną", "fst_input": "skáwōjaną", "counterpart": "sċēawian", "outputs": "sċēawian"},
+      "after": {"proto": "*skáwwōjaną", "proto_norm": "skáwwōjaną", "fst_input": "skáwwōjaną", "counterpart": "sċēawian", "outputs": "sċēawian"}
+    },
+    {
+      "row_id": "2317",
+      "before": {"proto": "*skáwô", "proto_norm": "skáwô", "fst_input": "skáwô", "counterpart": "sċēawa", "outputs": "sċēawa"},
+      "after": {"proto": "*skáwwô", "proto_norm": "skáwwô", "fst_input": "skáwwô", "counterpart": "sċēawa", "outputs": "sċēawa"}
+    },
+    {
+      "row_id": "2318",
+      "before": {"proto": "*skáwōθi", "proto_norm": "skáwōθi", "fst_input": "skáwōθi", "counterpart": "sċēawaþ", "outputs": "sċēawaþ"},
+      "after": {"proto": "*skáwwōθi", "proto_norm": "skáwwōθi", "fst_input": "skáwwōθi", "counterpart": "sċēawaþ", "outputs": "sċēawaþ"}
+    }
+  ]
+}

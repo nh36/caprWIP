@@ -612,7 +612,7 @@ define PWGmcEarlyIApocope Ctx([
 
 #### The protected sequences
 
-Ringe and Taylor propose that in Proto-West Germanic, word-final short high vowels in the third and later syllables escaped loss when a single nonsyllabic intervened between two short high vowels. Their four protected sequences are \emph{*-iCi}, \emph{*-iCu}, \emph{*-uCi}, and \emph{*-uCu}. A consonantal glide counts as one nonsyllabic: \emph{*-iju} is protected, and in the unremodeled oblique of ‘son’ the continental evidence supports \emph{*-iwi}. The northern West Germanic replacement \emph{*-awi} permits loss instead. A group of two consonants, including two glides if both survive, is not a singleton. The *nþ* of ‘youth’ therefore permits loss even after short *u*. Present plural \emph{*-anþi} and weak class-II singular \emph{*-ōsi, *-ōþi} likewise permit it; the latter have a long preceding vowel rather than a short high one. The early loss in [skáwōθi]{.recon} ‘shows’ precedes the environment seen in [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong); mere movement of the executable rule does not establish a lower chronology bound [@RingeTaylor2014, pp. 55--58].
+Ringe and Taylor propose that in Proto-West Germanic, word-final short high vowels in the third and later syllables escaped loss when a single nonsyllabic intervened between two short high vowels. Their four protected sequences are \emph{*-iCi}, \emph{*-iCu}, \emph{*-uCi}, and \emph{*-uCu}. A consonantal glide counts as one nonsyllabic: \emph{*-iju} is protected, and in the unremodeled oblique of ‘son’ the continental evidence supports \emph{*-iwi}. The northern West Germanic replacement \emph{*-awi} permits loss instead. A group of two consonants, including two glides if both survive, is not a singleton. The *nþ* of ‘youth’ therefore permits loss even after short *u*. Present plural \emph{*-anþi} and weak class-II singular \emph{*-ōsi, *-ōþi} likewise permit it; the latter have a long preceding vowel rather than a short high one. The early loss in [skáwwōθi]{.recon} ‘shows’ concerns the ending, independently of the inherited root history in [SC031 OEWWSimplification](#rule-OEWWSimplification). Displacement against the former singleton proxy does not establish a lower chronology bound [@RingeTaylor2014, pp. 55--58].
 
 The old analysis treated early loss as more general, including the final *i* of plural instrumental endings. Ringe and Taylor distinguish instrumental \emph{*-umi, *-imi} from \emph{*-ōmi}, and the inherited instrumental from dative \emph{*-um}. Old English *twǣm* ‘two’ and *þǣm* ‘those’ attest mutation in the instrumental family, although neither is trisyllabic. In ‘shoulder’, the retained instrumental vowel can mutate the root. The inherited dative instead supplies the unmutated stem and ending of [sculdrum]{.iv lang=oe sort=sculdrum role=evidence_form} ‘shoulders’. Northumbrian [scyldrum]{.iv lang=oe variety=north sort=scyldrum role=evidence_form} ‘shoulders’ is not decisive: Sievers and Brunner and Luick treat it under fronting after palatal *sc*, a competing explanation that does not require the former instrumental trigger. The case merger could spread a dative ending to an instrumental cell, but the English spellings do not establish that the two sources were actually combined in this word [@RingeTaylor2014, p. 58; @SieversBrunner1965, p. 66; @Luick1914, pp. 229--230].
 
@@ -703,6 +703,27 @@ quantity as independently certain. Hypothetical inherited long-vowel-plus-
 description specifies inherited geminates after short vowels. The
 parallel inherited \emph{jj} development is independently governed and
 is not changed here ([@RingeTaylor2014, pp. 65--66; @Fulk2018, p. 117]).
+
+#### The inherited stem of ‘show’
+
+The infinitive [sċēawian]{.iv lang=oe sort=sceawian role=comparison_form}
+'show' belongs with the retained-glide examples in Campbell and
+Brunner. Old Saxon [skauwon]{.iv lang=os sort=skauwon role=comparison_form}
+'show' in Luick's comparison and Old High German
+[scouwōn]{.iv lang=ohg sort=scouwon role=comparison_form} 'show'
+preserve evidence for an offglide followed by consonantal \emph{w}
+outside English. The variant Old Saxon spelling *skawon* 'show'
+does not independently measure the duration of the ancestral glide.
+Orel and Kroonen prefer a singleton derivative alongside Gothic
+*us-skaws* 'sober'; the adjective establishes neither that the
+verb had the same consonant quantity nor when its geminate arose.
+The relevant class-II vowel separates the root from \emph{j} in the
+infinitive, and the two finite forms have no \emph{j} to trigger
+gemination. The geminate account explains all three through the
+existing reanalysis; there is no general lengthening of short
+prevocalic \emph{aw}
+[@Campbell1959, p. 45; @SieversBrunner1965, p. 49;
+@Luick1914, pp. 115--116; @Orel2003, p. 337; @Kroonen2013, p. 442].
 
 ### SC031. Inherited short-Vww reanalysis (`OEWWSimplification`) {#rule-OEWWSimplification}
 
@@ -1958,7 +1979,7 @@ by the later palatal-glide treatment. Endpoint agreement alone therefore
 does not establish an unchanged derivation.
 
 The old lower-bound test depended on the superseded straw proxy:
-moving apocope before [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong)
+moving apocope before the now-retired singleton-\emph{aw} proxy
 gave predicted \emph{*stræw} rather than attested OE *strēaw* 'straw'.
 The adopted regular endingless branch now reaches reconstructed
 \emph{*strēa} through
@@ -2328,11 +2349,8 @@ Its narrow matcher does not make general final-vowel loss
 ### SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW}
 
 ```foma
-define FW PWGmcEndinglessAw .o. [
-    {*a} {*w} -> {*au} || _ .#.,
-    {*á} {*w} -> {*áu} || _ .#.
-] .o. Ctx([
-    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+define FW PWGmcEndinglessAw .o. Ctx([
+    {*w} -> {*u} || [{*a}|{*á}|{*e}|{*é}] _ .#.
 ]);
 ```
 
@@ -2340,8 +2358,7 @@ define FW PWGmcEndinglessAw .o. [
 
 ```foma
 define PWGmcEndinglessAw [
-    {*a} {*w} {*ą} -> {*au} || _ .#. ,
-    {*á} {*w} {*ą} -> {*áu} || _ .#.
+    {*w} {*ą} -> {*w} || [{*a}|{*á}] _ .#.
 ];
 ```
 
@@ -2354,7 +2371,8 @@ including the Vespasian singular gloss of *servus*. The
 corresponding inherited dative with an overt ending retains
 the consonant, furnishing a donor for
 [þēow]{.iv lang=oe sort=theow role=comparison_form} 'servant'.
-The separate weak masculine *þēowa* 'servant' and feminine *þēowu*
+The separate weak masculine *þēowa* 'servant' and feminine
+[þēowu]{.iv lang=oe sort=theowu role=comparison_form}
 'maidservant' need not continue this same nominative. Gothic strong plurals
 retain the \emph{w}-bearing stem and help establish a strong
 comparative formation independently of English levelling
@@ -2374,14 +2392,11 @@ vowel of other renewed forms was already present in the
 protected donor [@HoggGrammar2011, p. 58, §3.19;
 @RingeTaylor2014, pp. 174, 387].
 
-The new \emph{*e.u} product feeds
-[SC126 LabJoin](#rule-LabJoin) explicitly.
-The older treatment of the low-vowel branch represents both
-vocalization and incorporation together: \emph{*au} feeds
+The split products \emph{*a.u} and \emph{*e.u} both feed
+[SC126 LabJoin](#rule-LabJoin). Incorporated \emph{*au} feeds
 [SC030 OEAuBrightening](#rule-OEAuBrightening) and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
-not the retained ‘show’ proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
-This narrower representation preserves the established
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling).
+This separation preserves the established
 ‘straw’ result in both models. It is not evidence that
 apocope was conditioned by \emph{w}, or for strict order
 against unrelated dental hardening. The comparative
@@ -2439,7 +2454,8 @@ by the Vespasian accusative plural
 'claws'. The attested inflected [clawe]{.iv lang=oe sort=clawe role=comparison_form}
 'claw' has a metrically short first syllable, and renewed
 [clawu]{.iv lang=oe sort=clawu role=comparison_form} 'claw'
-has a consonant available from such protected cells.
+has a consonant available from protected cells such as
+[clawum]{.iv lang=oe sort=clawum role=comparison_form} 'claws (dat. pl.)'.
 The early gloss of *arpago* is ‘hook’ and is not unambiguous
 evidence for the anatomical nominative.
 The English direct endpoint cannot choose between the
@@ -3867,10 +3883,11 @@ unattested; the compound *strēaberige* 'strawberry' is not substituted
 for the selected noun
 [@Campbell1959, pp. 232--233; @SieversBrunner1965, pp. 49, 110;
 @RingeTaylor2014, pp. 172--173, 387].
-[SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) retains only the
-three show cells as a disclosed proxy. Dictionary singleton stems and
-the inherited-geminate handbook analysis remain distinct, unresolved
-premises [@Orel2003, p. 337; @Kroonen2013, p. 442;
+The three ‘show’ cells instead follow the inherited geminate through
+[SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification).
+The singleton dictionary stems are separate comparative proposals,
+not evidence for the retired singleton-lengthening proxy
+[@Orel2003, p. 337; @Kroonen2013, p. 442;
 @Campbell1959, p. 45; @SieversBrunner1965, p. 49]. The unchanged
 [SC106 OEJWWSimplification](#rule-OEJWWSimplification) remains a
 technical compatibility operation, but hue now reaches it with
@@ -4568,7 +4585,7 @@ short breaking and back-umlaut diphthongs from their long equivalents,
 but his account does not specify these computational token boundaries
 [@Campbell1959, pp. 116--118].
 
-All 32 current applications use atomic long-tier inputs. The unaccented
+All 38 current applications use atomic long-tier inputs. The unaccented
 atomic alternatives and all three split-symbol clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,
@@ -4601,87 +4618,6 @@ conditioned the lowering. Campbell records both *hēafud* and *hēafod*,
 with varying preservation of protected unstressed u
 [@Campbell1959, pp. 155--156]. No historical order for the entire
 nine-clause bundle follows from that one computational dependency.
-
-## Endingless \emph{aw} and the retained show proxy
-
-### Historical discussion
-
-The attested long nucleus does not establish one general law changing
-singleton \emph{aw} to \emph{ēaw} before every following vowel.
-For straw, the inherited nominative/accusative \emph{*stráwą} loses its
-ending and vocalizes final \emph{w}, giving \emph{*strau}; the ordinary
-English development then gives reconstructed \emph{*strēa}. Attested
-*strēaw* 'straw' combines that long diphthong with \emph{w} restored
-from inflected forms. Conversely, the long diphthong spreads into those
-forms. The regular free simplex and short obliques are explicitly
-unattested, although the endingless pattern survives in the compound
-*strēaberige* 'strawberry'
-[@Campbell1959, pp. 46--47, 232--233;
-@SieversBrunner1965, pp. 49, 110, 204--205;
-@RingeTaylor2014, pp. 172--173, 387].
-
-The model retains attested *strēaw* 'straw' as its comparison target and produces
-reconstructed \emph{*strēa} through the regular cascade. This is an
-explicit mismatch, not an attested reconstructed endpoint or a sound law
-for analogical restoration.
-[SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) supplies the narrow
-endingless fragment; it does not imply that general final-vowel loss
-was conditioned by an adjacent \emph{w}.
-
-The inherited geminates of *dēaw* 'dew' and *hēawan* 'hew' instead undergo
-early
-[SC031 OEWWSimplification](#rule-OEWWSimplification), producing
-\emph{*au} plus retained \emph{*w}, followed by English fronting and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling).
-Campbell distinguishes the glide histories; Ringe and Taylor distinguish
-earlier reanalysis from later English realization
-[@Campbell1959, pp. 45--47, 53--54; @RingeTaylor2014, pp. 65--66, 171--175].
-These retained-glide histories differ from endingless straw.
-
-For *sċēawian* 'show', Orel and Kroonen print singleton dictionary
-inputs, while Campbell and Brunner include the verb among inherited
-geminate examples. The class-II suffix places a vowel between root
-\emph{w} and \emph{j}; this excludes direct root \emph{aw+j}
-gemination but does not resolve the different root histories
-[@Orel2003, p. 337; @Kroonen2013, p. 442;
-@Campbell1959, p. 45; @SieversBrunner1965, p. 49].
-[SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) therefore remains
-a disclosed support proxy for the three selected show cells, not an
-established general singleton sound law or a newly dated West Saxon event.
-Both Old English models call the same relation through the stage label
-`SC047NarrowAw`; the label does not denote a second treatment.
-
-### SC034. Retained show long-diphthong stage (`SC047NarrowAw`) {#rule-SC047NarrowAw}
-
-```foma
-define SC047NarrowAw OEAwLongDiphthong;
-```
-
-### SC034. Shared show long-diphthong relation (`OEAwLongDiphthong`) {#rule-OEAwLongDiphthong}
-
-```foma
-define OEAwLongDiphthong Ctx([
-    {*a} {*w} -> {*ēa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}],
-    # Stressed variant (prosodic tier):
-    {*á} {*w} -> {*ḗa} {*w} || _ [[EnglishStarVocalic - [{*i}|{*ī}]] | {*ô}]
-]);
-```
-
-The current operation changes the show infinitive, imperative singular
-and present third singular. Straw already has its regular long nucleus
-without \emph{w} and is unchanged here. Dew and
-hew no longer demonstrate a local simplification-then-lengthening chain
-here: their earlier reanalysis has already removed that input shape.
-The older displacement results for those geminates describe the superseded
-representation, not independent dates for the adopted early event.
-The proxy excludes the high-front environment where the inherited
-finite stem of *ċīeġan* ‘call’ instead had a short vowel before loss
-of the labial. All three show applications remain, but their results
-do not decide the unresolved singleton-versus-geminate source premise
-[@RingeTaylor2014, pp. 247, 260].
-The old straw displacement observation measured dependence on a
-following vowel in the superseded proxy, not independent historical order
-[@Campbell1959, pp. 45--47; @RingeTaylor2014, pp. 171--175].
 
 ## Former compound-syncope trace anchor
 

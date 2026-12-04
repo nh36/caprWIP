@@ -55,7 +55,8 @@ in a protected cell. The full inherited comparison
 \emph{*tréwamaz} retains the glide and predicts
 [*treowum*]{.pred} in the model's principal English output,
 not the dialectal vowel spelling of that witness.
-Vespasian also has a *w*-bearing direct plural, *trew wuda*
+Vespasian also has a *w*-bearing direct plural,
+[trew]{.iv lang=oe variety=merc sort=trew role=evidence_form} *wuda*
 ‘trees of the woods’, beside *treo*. The coexistence of
 these forms and the availability of a protected consonantal
 stem support renewal into a direct cell; they do not

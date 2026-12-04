@@ -29,3 +29,6 @@ row_id	concept	counterpart	new_counterpart	old_proto	new_proto	old_outputs	new_o
 2344	filter	sēoh	sēoh	*sḯx	*sḯx	sīoh	sēoh	Germanic/docs/sound_changes/audits/sc086-adjudication.md
 2183	shoulder	sċuldrum	sċuldrum	*skúldramiz	*skúldramiz	sċuldrum	sċyldreme	Germanic/docs/sound_changes/audits/sc006-adjudication.md
 2183	shoulder	sċuldrum	sċuldrum	*skúldramiz	*skúldramaz	sċyldreme	sċuldrum	Germanic/docs/sound_changes/audits/sc005-adjudication.md
+2186	show	sċēawian	sċēawian	*skáwōjaną	*skáwwōjaną	sċēawian	sċēawian	Germanic/docs/sound_changes/audits/sc034-adjudication.md
+2317	show (iptv.2sg)	sċēawa	sċēawa	*skáwô	*skáwwô	sċēawa	sċēawa	Germanic/docs/sound_changes/audits/sc034-adjudication.md
+2318	show (3sg)	sċēawaþ	sċēawaþ	*skáwōθi	*skáwwōθi	sċēawaþ	sċēawaþ	Germanic/docs/sound_changes/audits/sc034-adjudication.md

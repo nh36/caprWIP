@@ -12,7 +12,7 @@
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 100
+- Regular rows with NOTE (report required): 102
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -22,9 +22,9 @@
 | attested_variant | 6 | 6 | 1 | 5 | 0 |
 | early_analogy | 35 | 35 | 2 | 33 | 0 |
 | known_unmodelled | 2 | 2 | 2 | 0 | 0 |
-| late_analogy | 27 | 27 | 4 | 23 | 0 |
+| late_analogy | 25 | 25 | 4 | 21 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 325 | 104 | 0 | 103 | 1 |
+| regular | 327 | 106 | 0 | 105 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -232,8 +232,8 @@
 | 2314 | learn (3sg) | leornaþ | late_analogy | yes | source_material | - | research_memos/2314-learn-(3sg)-liornaþ.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 2315 | lick (iptv.2sg) | licca | late_analogy | yes | source_material | - | archive/dev_notes_slices/2315-lick-iptv-2sg-licca.md, archive/packets/2315-lick-(iptv.2sg)-licca.md, model_entries/2315-lick-(iptv.2sg)-licca.source_ledger.md, research_memos/2315-lick-(iptv.2sg)-licca.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 2316 | lick (3sg) | liccaþ | late_analogy | yes | source_material | - | archive/dev_notes_slices/2316-lick-(3sg)-liccaþ.md, model_entries/2316-lick-(3sg)-liccaþ.source_ledger.md, research_memos/2316-lick-(3sg)-liccaþ.md | NOTE, DERIVATION_CLASS=late_analogy |
-| 2317 | show (iptv.2sg) | sċēawa | late_analogy | yes | source_material | - | archive/dev_notes_slices/2317-show-(iptv.2sg)-sċēawa.md, archive/packets/2317-show-(iptv.2sg)-sċēawa.md, model_entries/2317-show-(iptv.2sg)-sċēawa.model.md, model_entries/2317-show-(iptv.2sg)-sċēawa.source_ledger.md, research_memos/2317-show-(iptv.2sg)-sċēawa.md | NOTE, DERIVATION_CLASS=late_analogy |
-| 2318 | show (3sg) | sċēawaþ | late_analogy | yes | source_material | - | archive/dev_notes_slices/2318-show-(3sg)-sċēawaþ.md, model_entries/2318-show-(3sg)-sċēawaþ.model.md, model_entries/2318-show-(3sg)-sċēawaþ.source_ledger.md, research_memos/2318-show-(3sg)-sċēawaþ.md | NOTE, DERIVATION_CLASS=late_analogy |
+| 2317 | show (iptv.2sg) | sċēawa | regular | yes | source_material | - | archive/dev_notes_slices/2317-show-(iptv.2sg)-sċēawa.md, archive/packets/2317-show-(iptv.2sg)-sċēawa.md, model_entries/2317-show-(iptv.2sg)-sċēawa.model.md, model_entries/2317-show-(iptv.2sg)-sċēawa.source_ledger.md, research_memos/2317-show-(iptv.2sg)-sċēawa.md | NOTE |
+| 2318 | show (3sg) | sċēawaþ | regular | yes | source_material | - | archive/dev_notes_slices/2318-show-(3sg)-sċēawaþ.md, model_entries/2318-show-(3sg)-sċēawaþ.model.md, model_entries/2318-show-(3sg)-sċēawaþ.source_ledger.md, research_memos/2318-show-(3sg)-sċēawaþ.md | NOTE |
 | 2322 | who | hwā | regular | yes | source_material | - | model_entries/2322-who-hwā.model.md, model_entries/2322-who-hwā.source_ledger.md, research_memos/2322-who-hwā.md | NOTE |
 | 2326 | you | ēow | regular | yes | certified_editorial_source | - | model_entries/2326-you-ēow.model.md | NOTE, philological=you-oblique-origin |
 | 2327 | wound | wundude | regular | yes | certified_editorial_source | - | model_entries/2327-wound-wundude.model.md | NOTE, philological=wound-weak-past-quantity |

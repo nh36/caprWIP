@@ -39,10 +39,10 @@ Four objects must be distinguished in every derivation: the citation reconstruct
 
 The lexical catalogue is ordered by seven derivation classes and, within each class, alphabetically by headword. Counts in this alpha are:
 
-- Regular derivations: 117
+- Regular derivations: 119
 - Attested variants: 6
 - Early analogy: 35
-- Late analogy: 27
+- Late analogy: 25
 - Reconstructed Old English comparators: 3
 - Known but unmodelled developments: 2
 - Unexplained or deliberately unmodelled exceptions: 5
@@ -7027,11 +7027,11 @@ alongside wool and the other ō-stems, belongs to
 
 ### show — OE _sċēawian_
 
-Derivation: _\*skáwōjaną_ > _sċēawian_ (regular).
+Derivation: _\*skáwwōjaną_ > _sċēawian_ (regular).
 
 #### Derivation trace
 
-Proto input: _\*skáwōjaną_
+Proto input: _\*skáwwōjaną_
 
 \begingroup
 \setlength{\fboxsep}{6pt}
@@ -7046,8 +7046,9 @@ Proto input: _\*skáwōjaną_
 \centering\textbf{Northwest and West Germanic}\par
 \raggedright
 \vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-OE Heavy Syllable Nasal Apocope & \emph{*skáwōjan} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE WW Simplification} & \emph{*skáuwōjaną} \\
+OE Heavy Syllable Nasal Apocope & \emph{*skáuwōjan} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par
@@ -7060,15 +7061,16 @@ OE Heavy Syllable Nasal Apocope & \emph{*skáwōjan} \\
 \centering\textbf{Old English changes}\par
 \vspace{0.35em}
 \raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-Retained Show Long-Diphthong Proxy & \emph{*skḗawōjan} \\
-\mbox{OE Secondary Nasalization} & \emph{*skḗawōjąn} \\
-\mbox{OE Sk Palatalization} & \emph{*ʃḗawōjąn} \\
-\mbox{OE I Umlaut} & \emph{*ʃḗawējąn} \\
-\mbox{OE Med Long Short} & \emph{*ʃḗawejąn} \\
-\mbox{OE Weak Tail Reduction} & \emph{*ʃḗawejan} \\
-OE Intervocalic J Vocalization & \emph{*ʃḗaweian} \\
-\mbox{OE Unstressed EI Contraction} & \emph{*ʃḗawian} \\
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.26\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Au Brightening} & \emph{*skáeuwōjan} \\
+\mbox{OE Diphthong Leveling} & \emph{*skēawōjan} \\
+\mbox{OE Secondary Nasalization} & \emph{*skēawōjąn} \\
+\mbox{OE Sk Palatalization} & \emph{*ʃēawōjąn} \\
+\mbox{OE I Umlaut} & \emph{*ʃēawējąn} \\
+\mbox{OE Med Long Short} & \emph{*ʃēawejąn} \\
+\mbox{OE Weak Tail Reduction} & \emph{*ʃēawejan} \\
+OE Intervocalic J Vocalization & \emph{*ʃēaweian} \\
+\mbox{OE Unstressed EI Contraction} & \emph{*ʃēawian} \\
 \end{tabularx}
 \end{minipage}
 \\
@@ -7089,13 +7091,172 @@ The held fourth edition of Bright's reader contains [_scēawian_]{.iv lang=oe so
 
 #### Development to Old English
 
-From [skáwōjaną]{.iv .recon lang=pgmc sort=skawojana role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29:1"} 'show', the transducer retains [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) as a computational proxy mapping to long _ea+w_ before the class-II suffix. Its _\*ō_ separates root _\*w_ from _\*j_, excluding direct _aw+j_ gemination. Neither that exclusion nor the successful [_sċēawian_]{.iv lang=oe sort=sceawian role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29:2"} 'show' output establishes an exceptionless singleton lengthening law. The derivational input and _regular_ computational classification remain unchanged, conditional on this retained proxy; their historical basis is provisional, not a resolution of the root-history premise. Campbell and Brunner's inherited-geminate account differs from the dictionary singleton stem [@Campbell1959, pp. 45--46; @SieversBrunner1965, p. 49; @Orel2003, p. 337; @Kroonen2013, p. 442].
+From [skáwwōjaną]{.iv .recon lang=pgmc sort=skawwojana role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29:1"} 'show', [SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification) supplies nuclear \emph{*au} plus consonantal \emph{*w}. English fronting and realization then give [sċēawian]{.iv lang=oe sort=sceawian role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:29:2"} 'show'. The intervening class-II vowel excludes direct root \emph{w+j} gemination. The selected quantity follows the handbook analysis and the Continental comparisons discussed under SC031, not the fact that the English output matches. The origin of the ancestral geminate remains open
+[@Campbell1959, pp. 45--46; @SieversBrunner1965, p. 49; @Luick1914, pp. 115--116].
 
 The finite companions select an imperative singular and a present third singular, not alternative dictionary infinitives. Their class-II endings are independently supported even though successful root outputs cannot decide the disputed prehistoric quantity [@RingeTaylor2014, pp. 80, 314; @Campbell1959, p. 148].
 
 #### Form note
 
-The difference between [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:35" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:35:1"} 'show' and [_sċēawian_]{.iv lang=oe sort=sceawian role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:35" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:35:2"} 'show' is CAPR's editorial normalization of initial <_sc_>, not a different lexeme or paradigm cell. It does not itself settle the consonant's prehistoric articulation.
+The difference between [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:36" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:36:1"} 'show' and [_sċēawian_]{.iv lang=oe sort=sceawian role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:36" occ_id="Germanic/docs/lexeme_reports/model_entries/2186-show-sċēawian.model.md:36:2"} 'show' is CAPR's editorial normalization of initial <_sc_>, not a different lexeme or paradigm cell. It does not itself settle the consonant's prehistoric articulation.
+
+### show (3sg) — OE _sċēawaþ_
+
+Derivation: citation reconstruction _\*skáwwōjaną_; form followed here _\*skáwwōθi_ > _sċēawaþ_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*skáwwōθi_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{PWGmc Early I Apocope} & \emph{*skáwwōθ} \\
+\mbox{OE WW Simplification} & \emph{*skáuwōθ} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Au Brightening} & \emph{*skáeuwōθ} \\
+\mbox{OE Diphthong Leveling} & \emph{*skēawōθ} \\
+\mbox{OE Sk Palatalization} & \emph{*ʃēawōθ} \\
+\mbox{OE Late O Shortening} & \emph{*ʃēawoθ} \\
+OE Final Unstressed O Lowering & \emph{*ʃēawaθ} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _sċēawaþ_
+
+#### Reconstruction and comparative evidence
+
+Orel reconstructs the singleton verb [skawōjanan]{.iv .recon lang=pgmc sort=skawojanan role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21:1"} ‘show’ and cites Old English [_sceáwian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21:2"} 'show' beside Old Frisian [_skawia_]{.iv lang=ofris sort=skawia role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21:3"} 'show', Old Saxon [_skawōn_]{.iv lang=os sort=skawon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21:4"} 'show', and Old High German [_scouwōn_]{.iv lang=ohg sort=scouwon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:21:5"} 'show' [@Orel2003, p. 337]. This is infinitive-family evidence, not a quotation of a finite input; CAPR assembles the latter.
+
+Campbell states the class-II present endings as lufas, _-aþ_ (< _-ōsi_, _-ōþi)_ in his late-shortening discussion [@Campbell1959, p. 148]. Ringe and Taylor likewise note that class-II weak present 2sg. _-as(t)_ and 3sg. _-aþ_ have stable _a_ [@RingeTaylor2014, p. 80]. The relevant comparison is therefore the 3sg cell itself, not an i-umlauted alternative.
+
+#### Old English evidence
+
+The held fourth edition of Bright's reader contains the simplex infinitive [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:27:1"} 'show' and imperative [_scēawa_]{.iv lang=oe sort=sceawa role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:27:2"} 'show' in the Blickling homily [@Bright1917, p. 71]. The Wanderer contains prefixed _geondscēawað_ 'surveys' [@Bright1917, p. 161]. This supports the finite ending pattern, not a separately quoted unprefixed third singular or a passage in the separate Cassidy/Ringler edition.
+
+The form written here as [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:29:1"} 'shows' is the normalized simplex comparison form for that weak class-II pattern. It is therefore not a dictionary headword but a finite comparison form aligned with the attested _scēaw-_ evidence and the directly cited prefixed _geondscēawað_ 'surveys' ending pattern.
+
+#### Development to Old English
+
+The selected third singular [skáwwōθi]{.iv .recon lang=pgmc sort=skawwothi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:33:1"} ‘shows’ shares the inherited geminate with the infinitive. [SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification) supplies the diphthong with retained consonantal \emph{w} [@Campbell1959, p. 45; @SieversBrunner1965, p. 49].
+
+Early apocope removes final \emph{i} before geminate reanalysis, so absence of \emph{j} alone does not explain the lack of mutation. Campbell's late-shortening account and Ringe and Taylor's stable-\emph{a} discussion independently support \emph{-aþ}, not \emph{-eþ} [@Campbell1959, p. 148; @RingeTaylor2014, p. 80].
+
+#### Paradigm comparison
+
+The comparison below sets the relevant forms side by side.
+
+| PGmc cell / interpretation | Candidate input | Old English outcome or comparison | OE comparison form | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| lexeme-level infinitive | [_\*skáwwōjaną_]{.iv lang=pgmc sort=skawwojana role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43:1"} | regular output [_sċēawian_]{.iv lang=oe sort=sceawian role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43:2"} | [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:43:3"} 'show' | ordinary dictionary headword of the verb, but not the finite form compared here |
+| imperative singular companion | [_\*skáwwô_]{.iv lang=pgmc sort=skawwo role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:1"} | regular output [_sċēawa_]{.iv lang=oe sort=sceawa role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:2"} 'show' | [_scēawa_]{.iv lang=oe sort=sceawa role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:3"} 'show' | useful family control, but not the target of this entry |
+| present third singular | [_\*skáwwōθi_]{.iv lang=pgmc sort=skawwothi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:1"} | regular output [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:2"} 'shows' | normalized [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:3"} 'shows'; Bright's prefixed _geondscēawað_ supplies the source-side comparison | exact match for the normalized finite target |
+
+### show (iptv.2sg) — OE _sċēawa_
+
+Derivation: citation reconstruction _\*skáwwōjaną_; form followed here _\*skáwwô_ > _sċēawa_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*skáwwô_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE WW Simplification} & \emph{*skáuwô} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Au Brightening} & \emph{*skáeuwô} \\
+\mbox{OE Diphthong Leveling} & \emph{*skēawô} \\
+\mbox{OE Sk Palatalization} & \emph{*ʃēawô} \\
+OE Unstressed Long Vowel Shortening & \emph{*ʃēawa} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _sċēawa_
+
+#### Reconstruction and comparative evidence
+
+Orel reconstructs the singleton verb [skawōjanan]{.recon} ‘show’ and cites Old English _sceáwian_ 'show' beside Old Frisian _skawia_ 'show', Old Saxon _skawōn_ 'show', and Old High German _scouwōn_ 'show' [@Orel2003, p. 337]. This is infinitive-family evidence, not a quotation of the selected imperative. The complete finite input is CAPR's assembly.
+
+The imperative singular provides the direct comparison with the Old English form. The lexical history still belongs to the _sceáwian_ 'show' verb, but the cell compared here isolates the finite _-a_ outcome more clearly than the citation form does.
+
+#### Old English evidence
+
+The held fourth edition of Bright's reader contains _scēawian_ 'show' and the imperative singular _scēawa_ 'show' in the Blickling homily [@Bright1917, p. 71]. The form treated here is therefore an attested finite paradigm form, not a reconstructed convenience form; it is not attributed to an unverified passage in the separate Cassidy/Ringler edition.
+
+The spelling used in this entry is normalized _sċēawa_ 'show', while Bright's cited text gives source spelling _scēawa_ 'show'. The ordinary Old English headword remains _scēawian_ 'show'; _sċēawa_ 'show' is the imperative singular chosen beside it.
+
+#### Development to Old English
+
+The selected imperative [skáwwô]{.iv .recon lang=pgmc sort=skawwo role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:33:1"} 'show!' shares the inherited geminate with the infinitive. [SC031 Inherited short-Vww reanalysis](#rule-OEWWSimplification) supplies the diphthong with retained consonantal \emph{w}; the ending contains no following \emph{j} [@Campbell1959, p. 45; @SieversBrunner1965, p. 49].
+
+Ringe and Taylor's class-II weak imperative singular -a < _\*-ō_ supports the finite ending independently of the stem's quantity [@RingeTaylor2014, p. 314]. Neither the inherited stem nor the selected ending requires analogical remodelling in this comparison.
+
+#### Paradigm comparison
+
+The comparison below sets the relevant forms side by side.
+
+| PGmc cell / interpretation | Candidate input | Old English outcome or comparison | OE comparison form | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| lexeme-level infinitive | [skáwwōjaną]{.iv .recon lang=pgmc sort=skawwojana role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43:1"} | [sċēawian]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43:2"} 'show' | [scēawian]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:43:3"} 'show' | simplex citation cell |
+| imperative singular | [skáwwô]{.iv .recon lang=pgmc sort=skawwo role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:1"} | [sċēawa]{.iv lang=oe sort=sceawa role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:2"} 'show!' | [scēawa]{.iv lang=oe sort=sceawa role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:3"} 'show!' | attested finite cell |
+| present third singular companion | [skáwwōθi]{.iv .recon lang=pgmc sort=skawwothi role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:1"} | [sċēawaþ]{.iv lang=oe sort=sceawath role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:2"} 'shows' | prefixed *geondscēawað* 'surveys' | the primary witness is prefixed |
 
 ### sleep — OE _slǣpan_
 
@@ -8702,7 +8863,8 @@ in a protected cell. The full inherited comparison
 \emph{*tréwamaz} retains the glide and predicts
 [*treowum*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56:1"} in the model's principal English output,
 not the dialectal vowel spelling of that witness.
-Vespasian also has a *w*-bearing direct plural, *trew wuda*
+Vespasian also has a *w*-bearing direct plural,
+[trew]{.iv lang=oe variety=merc sort=trew role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:59" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:59:1"} *wuda*
 ‘trees of the woods’, beside *treo*. The coexistence of
 these forms and the availability of a protected consonantal
 stem support renewal into a direct cell; they do not
@@ -16544,159 +16706,6 @@ below is manual.
 | preterite plural | [_\*skúbun_]{.iv lang=pgmc sort=skubun role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51:1"} | later leveled plural [_scufon_]{.iv lang=oe sort=scufon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51:2"} 'shove' beside expected [_sċufun_]{.iv lang=oe sort=scufun role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51:3"} under the corrected cascade | [_scufon_]{.iv lang=oe sort=scufon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:51:4"} 'shove' | poorer comparison for the singular-preterite target |
 | past participle | [_\*skúbanaz_]{.iv lang=pgmc sort=skubanaz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52:1"} | attested participial line [_scofen_]{.iv lang=oe sort=scofen role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52:2"} 'shove' | [_scofen_]{.iv lang=oe sort=scofen role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2184-shove-sċēaf.model.md:52:3"} 'shove' | valid alternative cell, but not the form compared here |
 
-### show (3sg) — OE _sċēawaþ_
-
-Derivation: citation reconstruction _\*skawōną_; form followed here _\*skáwōθi_ > _sċēawaþ_ (late analogy).
-
-#### Derivation trace
-
-Proto input: _\*skáwōθi_
-
-\begingroup
-\setlength{\fboxsep}{6pt}
-\noindent\fbox{%
-\begin{minipage}{0.97\linewidth}
-\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Earlier Germanic changes}\par
-\vspace{0.35em}
-\raggedright
-\centering\textbf{Northwest and West Germanic}\par
-\raggedright
-\vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PWGmc Early I Apocope} & \emph{*skáwōθ} \\
-\end{tabularx}
-\vspace{0.6em}
-\centering\textbf{Early Anglo-Frisian}\par
-\raggedright
-\vspace{0.2em}
-\raggedright [no change]\par
-\end{minipage}
-&
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Old English changes}\par
-\vspace{0.35em}
-\raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.18\linewidth}@{\hspace{0.25em}}}
-Retained Show Long-Diphthong Proxy & \emph{*skḗawōθ} \\
-\mbox{OE Sk Palatalization} & \emph{*ʃḗawōθ} \\
-\mbox{OE Late O Shortening} & \emph{*ʃḗawoθ} \\
-OE Final Unstressed O Lowering & \emph{*ʃḗawaθ} \\
-\end{tabularx}
-\end{minipage}
-\\
-\end{tabular}
-\end{minipage}%
-}
-\endgroup
-
-Old English form: _sċēawaþ_
-
-#### Reconstruction and comparative evidence
-
-Orel reconstructs the verb as [skawōjanan]{.iv .recon lang=pgmc sort=skawojanan role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:1"} ‘show’ and cites Old English [_sceáwian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:2"} 'show' beside Old Frisian [_skawia_]{.iv lang=ofris sort=skawia role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:3"} 'show', Old Saxon [_skawōn_]{.iv lang=os sort=skawon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:4"} 'show', and Old High German [_scouwōn_]{.iv lang=ohg sort=scouwon role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:5"} 'show' [@Orel2003, p. 337]. This is infinitive-family evidence. CAPR assembles the present third singular [skáwōθi]{.iv .recon lang=pgmc sort=skawothi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:22:6"} ‘show (3sg)’, a finite class-II cell with stable _a_ in the 3sg ending [@RingeTaylor2014, p. 80].
-
-Campbell states the class-II present endings as lufas, _-aþ_ (< _-ōsi_, _-ōþi)_ in his late-shortening discussion [@Campbell1959, p. 148]. Ringe and Taylor likewise note that class-II weak present 2sg. _-as(t)_ and 3sg. _-aþ_ have stable _a_ [@RingeTaylor2014, p. 80]. The relevant comparison is therefore the 3sg cell itself, not an i-umlauted alternative.
-
-#### Old English evidence
-
-The held fourth edition of Bright's reader contains the simplex infinitive [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:28" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:28:1"} 'show' and imperative [_scēawa_]{.iv lang=oe sort=sceawa role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:28" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:28:2"} 'show' in the Blickling homily [@Bright1917, p. 71]. The Wanderer contains prefixed _geondscēawað_ 'surveys' [@Bright1917, p. 161]. This supports the finite ending pattern, not a separately quoted unprefixed third singular or a passage in the separate Cassidy/Ringler edition.
-
-The form written here as [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:30" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:30:1"} 'shows' is the normalized simplex comparison form for that weak class-II pattern. It is therefore not a dictionary headword but a finite comparison form aligned with the attested _scēaw-_ evidence and the directly cited prefixed _geondscēawað_ 'surveys' ending pattern.
-
-#### Development to Old English
-
-The infinitive entry and [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) explain the dictionary-singleton versus handbook-geminate root premise. The same computational proxy remains here without claiming that output fit resolves it [@Orel2003, p. 337; @Kroonen2013, p. 442; @Campbell1959, p. 45; @SieversBrunner1965, p. 49].
-
-The complete trace of [skáwōθi]{.iv .recon lang=pgmc sort=skawothi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:36" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:36:1"} ‘show (3sg)’ has already lost final _i_ before that proxy: the actual checkpoint is _\*s\*k\*á\*w\*ō\*θ_. Thus absence of _j_ alone is not the explanation of the compiled lack of mutation. Campbell's late-shortening account and Ringe and Taylor's stable-_a_ discussion independently support _-aþ_, not _-eþ_ [@Campbell1959, p. 148; @RingeTaylor2014, p. 80].
-
-#### Paradigm comparison
-
-The comparison below sets the relevant forms side by side.
-
-| PGmc cell / interpretation | Candidate input | Old English outcome or comparison | OE comparison form | Result |
-| :--- | :--- | :--- | :--- | :--- |
-| lexeme-level infinitive | [_\*skáwōjaną_]{.iv lang=pgmc sort=skawojana role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:1"} | regular output [_sċēawian_]{.iv lang=oe sort=sceawian role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:2"} | [_scēawian_]{.iv lang=oe sort=sceawian role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:44:3"} 'show' | ordinary dictionary headword of the verb, but not the finite form compared here |
-| imperative singular companion | [_\*skáwô_]{.iv lang=pgmc sort=skawo role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:1"} | regular output [_sċēawa_]{.iv lang=oe sort=sceawa role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:2"} 'show' | [_scēawa_]{.iv lang=oe sort=sceawa role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:45:3"} 'show' | useful family control, but not the target of this entry |
-| present third singular | [_\*skáwōθi_]{.iv lang=pgmc sort=skawothi role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46:1"} | regular output [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46:2"} 'shows' | normalized [_sċēawaþ_]{.iv lang=oe sort=sceawath role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2318-show-(3sg)-sċēawaþ.model.md:46:3"} 'shows'; source-side pattern _sceawað_ | exact match for the finite form compared here |
-
-### show (iptv.2sg) — OE _sċēawa_
-
-Derivation: citation reconstruction _\*skawōną_; form followed here _\*skáwô_ > _sċēawa_ (late analogy).
-
-#### Derivation trace
-
-Proto input: _\*skáwô_
-
-\begingroup
-\setlength{\fboxsep}{6pt}
-\noindent\fbox{%
-\begin{minipage}{0.97\linewidth}
-\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.359\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.611\linewidth}@{}}
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Earlier Germanic changes}\par
-\vspace{0.35em}
-\raggedright
-\centering\textbf{Northwest and West Germanic}\par
-\raggedright
-\vspace{0.2em}
-\raggedright [no change]\par
-\vspace{0.6em}
-\centering\textbf{Early Anglo-Frisian}\par
-\raggedright
-\vspace{0.2em}
-\raggedright [no change]\par
-\end{minipage}
-&
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Old English changes}\par
-\vspace{0.35em}
-\raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
-Retained Show Long-Diphthong Proxy & \emph{*skḗawô} \\
-\mbox{OE Sk Palatalization} & \emph{*ʃḗawô} \\
-OE Unstressed Long Vowel Shortening & \emph{*ʃḗawa} \\
-\end{tabularx}
-\end{minipage}
-\\
-\end{tabular}
-\end{minipage}%
-}
-\endgroup
-
-Old English form: _sċēawa_
-
-#### Reconstruction and comparative evidence
-
-Orel reconstructs the verb as [skawōjanan]{.recon} ‘show’ and cites Old English _sceáwian_ 'show' beside Old Frisian _skawia_ 'show', Old Saxon _skawōn_ 'show', and Old High German _scouwōn_ 'show' [@Orel2003, p. 337]. This is infinitive-family evidence, not a quotation of the selected imperative. CAPR assembles imperative singular [skáwô]{.recon} ‘show (iptv.2sg)’, using the finite class-II cell with imperative -a < _\*-ō_ [@RingeTaylor2014, p. 314].
-
-The imperative singular provides the direct comparison with the Old English form. The lexical history still belongs to the _sceáwian_ 'show' verb, but the cell compared here isolates the finite _-a_ outcome more clearly than the citation form does.
-
-#### Old English evidence
-
-The held fourth edition of Bright's reader contains _scēawian_ 'show' and the imperative singular _scēawa_ 'show' in the Blickling homily [@Bright1917, p. 71]. The form treated here is therefore an attested finite paradigm form, not a reconstructed convenience form; it is not attributed to an unverified passage in the separate Cassidy/Ringler edition.
-
-The spelling used in this entry is normalized _sċēawa_ 'show', while Bright's cited text gives source spelling _scēawa_ 'show'. The ordinary Old English headword remains _scēawian_ 'show'; _sċēawa_ 'show' is the imperative singular chosen beside it.
-
-#### Development to Old English
-
-The infinitive entry and [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong) distinguish the dictionary singleton stem from Campbell and Brunner's inherited-geminate analysis. The same computational proxy is retained here; successful finite output does not resolve that prehistoric root history [@Orel2003, p. 337; @Campbell1959, p. 45; @SieversBrunner1965, p. 49].
-
-Ringe and Taylor's class-II weak imperative singular -a < _\*-ō_ supports the finite ending that yields _sċēawa_ 'show' [@RingeTaylor2014, p. 314]. The ending comparison is therefore justified independently of the unresolved root quantity history. The inherited _late_analogy_ corpus classification is not changed by this root-only adjudication; it does not make the proxy a demonstrated analogical sound law.
-
-#### Paradigm comparison
-
-The comparison below sets the relevant forms side by side.
-
-| PGmc cell / interpretation | Candidate input | Old English outcome or comparison | OE comparison form | Result |
-| :--- | :--- | :--- | :--- | :--- |
-| lexeme-level infinitive | [_\*skáwōjaną_]{.iv lang=pgmc sort=skawojana source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:1"} | regular output [_sċēawian_]{.iv lang=oe sort=sceawian source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:2"} | [_scēawian_]{.iv lang=oe sort=sceawian source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:44:3"} 'show' | ordinary dictionary headword of the verb, but not the finite form compared here |
-| imperative singular | [_\*skáwô_]{.iv lang=pgmc sort=skawo source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:1"} | regular output [_sċēawa_]{.iv lang=oe sort=sceawa source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:2"} 'show' | [_scēawa_]{.iv lang=oe sort=sceawa source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:3"} 'show' / normalized [_sċēawa_]{.iv lang=oe sort=sceawa source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:45:4"} 'show' | exact match between the derivational input and the Old English form here |
-| present third singular companion | [_\*skáwōθi_]{.iv lang=pgmc sort=skawothi source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46:1"} | regular output [_sċēawaþ_]{.iv lang=oe sort=sceawath source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46:2"} 'show' | [_sċēawaþ_]{.iv lang=oe sort=sceawath source_ref="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46" occ_id="Germanic/docs/lexeme_reports/model_entries/2317-show-(iptv.2sg)-sċēawa.model.md:46:3"} 'show' | useful family control, but not the target of this entry |
-
 ### span — OE _spanne_
 
 Derivation: citation reconstruction _\*spannō_; form followed here _\*spánnai_ > _spanne_ (late analogy).
@@ -16798,6 +16807,7 @@ Proto input: _\*stráwą_
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
 OE Heavy Syllable Nasal Apocope & \emph{*stráw} \\
 \mbox{Endingless Aw Vocalization} & \emph{*stráu} \\
+\mbox{Lab Join} & \emph{*stráu} \\
 \end{tabularx}
 \vspace{0.6em}
 \centering\textbf{Early Anglo-Frisian}\par

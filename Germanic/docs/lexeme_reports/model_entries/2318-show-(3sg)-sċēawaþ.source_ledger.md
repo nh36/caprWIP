@@ -3,17 +3,17 @@
 ## Current SC034 source review
 
 Orel2003 p.337 supplies infinitive-family evidence, not a full quotation
-of selected *skáwōθi. Campbell1959 p.148 (late shortening, §355.4,
+of selected *skáwwōθi. Campbell1959 p.148 (late shortening, §355.4,
 not the former §356.4 locator) and RingeTaylor2014 p.80 support stable
-class-II -aþ. In the actual cascade final i has already disappeared
-before SC034; absence of j alone does not explain the compiled lack of
+class-II -aþ. In the actual cascade final i has disappeared before
+i-mutation; absence of j alone does not explain the compiled lack of
 mutation. Bright1917 p.161 supplies prefixed geondscēawað, not a separately
 quoted simplex sċēawaþ; p.71 has infinitive/imperative. The former
 Cassidy/Ringler edition attribution is superseded. Campbell1959 p.45,
-Brunner1965 p.49 and Kroonen2013 p.442 preserve the unresolved root
-geminate/singleton distinction. Input, target and class remain unchanged.
-The earlier extraction record below is retained as history, not authority
-for the superseded attributions, locator or settled-history claims.
+Brunner1965 p.49 support the inherited geminate against the singleton
+recorded by Kroonen2013 p.442; see the independent continental evidence
+in the source ledger for 2186. The new input derives the unchanged
+target regularly. The historical record below preserves the singleton trial.
 
 ## Earlier extraction record (superseded where specified above)
 

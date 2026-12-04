@@ -119,6 +119,11 @@ local function has_gloss_after(content, idx)
     local nxt = content[j]
     if nxt.t == 'Space' or nxt.t == 'SoftBreak' then
       j = j + 1
+    elseif nxt.t == 'Emph' and utils.stringify(nxt) == 'wuda'
+        and content[idx].t == 'Span' and content[idx].attributes.variety == 'merc'
+        and utils.stringify(content[idx]) == 'trew' then
+      -- The indexed noun is the first word of the glossed Vespasian phrase.
+      j = j + 1
     elseif nxt.t == 'Str' then
       -- Skip a leading comma or semicolon so that "form, 'gloss'" patterns
       -- (mechanically introduced by the volume builder) satisfy the check.

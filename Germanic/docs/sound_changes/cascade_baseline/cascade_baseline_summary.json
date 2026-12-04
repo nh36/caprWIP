@@ -2,11 +2,11 @@
   "accepted": 403,
   "ambiguous_outputs": 0,
   "legacy_subset_count": 380,
-  "legacy_subset_sha256": "943161d1f30a75707a6893cd7d31f5e08a507bf9f2284ba663d012a0386807d4",
-  "lexical_outputs_sha256": "4046169436dda44d951324fd59f864815fbb2031adde94ed29e1781c6d0e7be1",
+  "legacy_subset_sha256": "9fe482c605175b72de6424a5bfb829b85f57f9ac14bac8c253d0485c6f6478b3",
+  "lexical_outputs_sha256": "bf2f5cb1a7c394aa7f1245b2f239cc73a4fce2c2ca6e7c3053c53deae476250f",
   "matched": 395,
   "mismatched": 8,
-  "outputs_sha256": "1a06b8da691f001cae6fdc47ce118e9a97c17c0c33f68037a2937a54d06f0183",
+  "outputs_sha256": "744a26fea4e251e5a25a0d3a68c6435b55788df076abc27b1116426bbb0bf61e",
   "rejected": 0,
   "total_lexemes": 403
 }

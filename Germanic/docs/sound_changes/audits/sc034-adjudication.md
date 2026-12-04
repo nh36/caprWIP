@@ -1,5 +1,115 @@
 # SC034 adjudication: singleton-aw proxy and paradigm history
 
+## Follow-up at `0aac4f1fb00d1057170c93f0425e6e0b41e53587`
+
+**Question and baseline.** Does the inherited weak verb already have a
+geminate stem, allowing the Old English singleton proxy to be retired?
+An independently established short singleton before the branch-specific
+developments, or an incompatible result from a complete geminate cell,
+would undermine this account. The fresh A and B2 census has exactly
+three firings (2186, 2317, 2318), replacing short stressed *a* with
+long *ea* while retaining *w*. The three retain different suffixes:
+*-ōjan* (infinitive), *-ô* (imperative) and *-ōθ* (third singular after
+early final-*i* loss). None is a witness for general short singleton
+lengthening. Straw and the inherited geminates dew and hew are
+nonapplications. The rest of this memo records the earlier adjudication.
+
+**Literature and chronology.** Campbell (1959:45–46 §120) and Brunner
+(1965:49 §76, 204–205 §173) put ‘show’ with the inherited geminates, not
+with apocopated ‘straw’ or with the reversible *awj* group. Luick
+(1914–1940:115–116 §97) expressly reconstructs the geminate and adduces
+Old Saxon *skauwon* beside *hauwan*. Kluge–Seebold (25th ed.,
+s.v. *schauen*) gives Old Saxon *skawon, skawoian* but reconstructs
+Germanic *skauw-ō-* from the wider family, including Old High German
+*scouwōn*. The differing Saxon spellings are not independent measurements
+of duration. The high- and low-German material supports an old nuclear
+offglide plus retained consonant outside English; neither automatic
+English palatal developments nor an English-only analogy explains it.
+Orel (2003:337) and Kroonen (2013:442) instead derive a singleton
+*skawōjan-* beside the singleton adjective, Gothic *us-skaws*.
+That adjective establishes a plausible etymological base, not the
+quantity of *w* in the weak derivative. The continental evidence
+favours the inherited geminate or its reanalysed continuation for the
+verb, without dating the creation of the geminate or proving it was
+present in every Germanic variety. The class-II vowel excludes direct
+root *w+j* gemination in all three cells; class II itself is not a
+condition for doubling. No early reanalysis of an inherited *ww* is
+newly dated here; the existing SC031 → SC030 → SC032 path suffices.
+
+**Diagnosis and verdict.** The pinned `sc034-retest.py` replays each
+accepted 403-row model exactly. Omission alone changes all three show
+finals to short *a*. Their complete geminate counterparts restore the
+same three final forms through *áww → áuw → áeuw → ēaw*, with no
+proxy, lexical exception, or new sound law. The older singleton
+analysis remains a documented comparison, not a scored input.
+Representing edge vocalization as split *a.u* or *e.u* before SC126
+preserves every endpoint. Four selected histories change: the
+three show rows (changed inputs and nucleus history), and straw (SC111
+now supplies *á.u* before SC126). The private runner also reports
+servant because it renames the final-glide stage; in production both
+the stage name and servant's intermediates are unchanged. The legacy
+Modern English export is outside this verdict.
+
+At the SC125 boundary, the two spellings of each short root vowel
+condition the same replacement of *w*, which does not alter that vowel.
+At SC126 the corresponding joins preserve the accent annotation on the
+new atomic nucleus. Accent variants of the complete servant nominative
+and short claw accusative converge. The unaccented claw nominative probe
+is rejected at input and therefore says nothing about either boundary.
+These are representational alternatives, not evidence for a development
+in historically unstressed syllables.
+
+**Protected pl/sg comparisons.** With the proxy omitted, short ‘claw’
+accusative and dative singular and the protected direct-plural probe
+lose spurious length but predict *clæwe*, not metrical short *clawe*:
+ordinary fronting applies and restoration does not recover the
+attested *a* in these outputs. The dative-plural probe gives *clawem*
+instead of *clēawem*, leaving a separate ending problem against
+*clawum*. Campbell (1959 §§120.3, 236.2) interprets *clawum* as a
+renewed dative beside *clēam* and the *Phoenix* form *clām* as a
+subsequent contraction; Hogg (1992:178 §5.143 n. 1) discusses that
+account and notes Brunner's objection (§128 Anm. 1). The attested
+consonantal singular supplies a possible donor for renewal into the
+dative, but the variant *clām* does not settle the earlier labial-loss
+environment or the inherited ending. Long *clāwe* is unchanged.
+The protected threat accusative
+gives *þræwe*, not reconstructed *þrawe*; the reconstructed straw
+dative and genitive give *stræwe, stræwes*, not the handbook's short
+unfronted reconstructions. They are not direct primary attestations.
+The replaced-ending few probe gives *fawum*, not attested *feam*;
+it proves neither closed loss nor an inherited dative history.
+Short direct ‘claw’, ‘threat’, ‘few’, ‘knee’ and ‘tree’, plus the
+long ‘claw’ and protected ‘knee’, ‘tree’ and ‘servant’ controls,
+retain their old predictions. Straw remains *strēa* versus attested
+*strēaw*. Protected stems remain the source of the renewed
+consonant; spread of long nuclei in the opposite direction is a
+separate paradigm development, not sound change SC034.
+
+| Unselected comparison | With proxy | Without proxy (A and B2) |
+| --- | --- | --- |
+| Short ‘claw’, singular accusative (either root annotation), dative diagnostic and protected direct plural | clēawe | clæwe |
+| ‘Claw’, plural dative | clēawem | clawem |
+| ‘Threat’, accusative | þrēawe | þræwe |
+| ‘Straw’, dative and genitive | strēawe, strēawes | stræwe, stræwes |
+| ‘Few’, closed replaced-ending probe | fēawum | fawum |
+| ‘Claw’, short direct and long nominative/accusative | clēa; clāw, clāwe | same |
+| ‘Threat’, nominative; ‘few’, neuter direct plural | þrēa; fēa | same |
+| ‘Knee’, direct singular/plural and dative | cnēo, cnēo; cneowe | same |
+| ‘Tree’, direct singular/plural and plural dative | trēo, trēo; treowum | same |
+| ‘Servant’, strong nominative (either annotation) and dative | þēo; þeowe | same |
+| ‘Naked’ and ‘shoulder’ retention controls | nacod; sċoldor | same |
+
+**Propagation and residue.** Retire the Old English support stage;
+replace only the three selected show inputs through an exact cell
+transition. Preserve the earlier proxy observations, capsules and
+approved straw migration. No broadening of SC043/046, no repaired
+endings and no new chronology for unrelated operations are warranted.
+No new evidence orders short-*wi* fusion against gemination.
+
+Registry-verdict: SC034=RETIRE
+
+## Earlier adjudication (historical record)
+
 ## Identity
 
 - SC id: SC034.
@@ -307,7 +417,7 @@ has been established [@Orel2003, p. 337; @Kroonen2013, p. 442;
 
 ## Verdict
 
-Registry-verdict: SC034=REFORMULATE/DEFER
+Earlier registry verdict: `SC034=REFORMULATE/DEFER`.
 
 REFORMULATE the historical-law claim as an explicitly retained show
 support proxy; DEFER only the unresolved singleton-versus-geminate show

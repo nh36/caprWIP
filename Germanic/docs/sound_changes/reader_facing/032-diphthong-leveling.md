@@ -65,7 +65,7 @@ short breaking and back-umlaut diphthongs from their long equivalents,
 but his account does not specify these computational token boundaries
 [@Campbell1959, pp. 116--118].
 
-All 32 current applications use atomic long-tier inputs. The unaccented
+All 38 current applications use atomic long-tier inputs. The unaccented
 atomic alternatives and all three split-symbol clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,

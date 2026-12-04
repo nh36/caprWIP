@@ -7215,7 +7215,7 @@ Coverage: 2 checks; 0 unchecked; 0 verification gaps.
 
 ## 2186: show / sċēawian
 
-Current citation: *skáwōjaną (pgmc); selected input: *skáwōjaną (pgmc; variety: none; equality_convention).
+Current citation: *skáwwōjaną (pgmc); selected input: *skáwwōjaną (pgmc; variety: none; equality_convention).
 Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
@@ -11108,8 +11108,8 @@ Coverage: 4 checks; 0 unchecked; 0 verification gaps.
 
 ## 2317: show (iptv.2sg) / sċēawa
 
-Current citation: *skawōną (pgmc); selected input: *skáwô (pgmc; variety: none; explicit_sidecar).
-Runnable: 1; derivation class: late_analogy.
+Current citation: *skáwwōjaną (pgmc); selected input: *skáwwô (pgmc; variety: none; explicit_sidecar).
+Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |
@@ -11126,8 +11126,8 @@ Coverage: 2 checks; 0 unchecked; 0 verification gaps.
 
 ## 2318: show (3sg) / sċēawaþ
 
-Current citation: *skawōną (pgmc); selected input: *skáwōθi (pgmc; variety: none; explicit_sidecar).
-Runnable: 1; derivation class: late_analogy.
+Current citation: *skáwwōjaną (pgmc); selected input: *skáwwōθi (pgmc; variety: none; explicit_sidecar).
+Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |

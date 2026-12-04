@@ -74,18 +74,22 @@ class ContextAdoptionTests(unittest.TestCase):
     def test_fresh_canonical_census_and_source_supported_feeders(self):
         text = (ROOT / "Germanic/docs/debug_snapshots/oe_full_trace_report.txt").read_text()
         summary = load_firing_summary(text)
-        self.assertEqual(summary["OEWWSimplification"], (5, ["chew", "dew", "four", "hew", "you"]))
+        count, lexemes = summary["OEWWSimplification"]
+        self.assertEqual(count, 8)
+        self.assertEqual(set(lexemes), {"chew", "dew", "four", "hew", "you",
+                                       "show", "show (iptv.2sg)", "show (3sg)"})
         self.assertEqual(summary["OEEwLongDiphthong"], (1, ["hue"]))
         self.assertEqual(summary.get("OEJWWSimplification", (0, [])), (0, []))
         self.assertEqual(summary["OEJGlideIO"], (1, ["hue"]))
-        self.assertEqual(summary["OEDiphthongLeveling"][0], 35)
+        self.assertEqual(summary["OEDiphthongLeveling"][0], 38)
         self.assertNotIn("hay", summary["OEDiphthongLeveling"][1])
         self.assertIn("livestock", summary["OEDiphthongLeveling"][1])
-        self.assertEqual(summary["SC047NarrowAw"],
-                         (3, ["show", "show (iptv.2sg)", "show (3sg)"]))
+        self.assertNotIn("SC047NarrowAw", summary)
         self.assertEqual(summary["FW"], (2, ["servant", "straw"]))
         self.assertEqual(summary["LabOpenLoss"], (1, ["tree"]))
-        self.assertEqual(summary["LabJoin"], (2, ["tree", "servant"]))
+        count, lexemes = summary["LabJoin"]
+        self.assertEqual(count, 3)
+        self.assertEqual(set(lexemes), {"tree", "servant", "straw"})
         for concept in ("four", "you"):
             block = text.split(f"--- {concept} ---\n", 1)[1].split("\n--- ", 1)[0]
             self.assertRegex(block, r"(?m)^PWGmcCoronalWAssimilation: .*")
