@@ -1,9 +1,9 @@
 # shoulder — OE sċuldrum
 
 PROTO: *skuldrō
-PROTOFORM: *skúldramiz
+PROTOFORM: *skúldramaz
 COUNTERPART: sċuldrum
-DERIVATION_CLASS: late_analogy
+DERIVATION_CLASS: regular
 
 ### Transducer input and output
 
@@ -11,10 +11,10 @@ DERIVATION_CLASS: late_analogy
 | :--- | :--- |
 | lexical item | shoulder |
 | citation reconstruction / lexeme label | *skuldrō |
-| input form | *skúldramiz |
+| input form | *skúldramaz |
 | Old English target | sċuldrum |
-| classification | late_analogy |
-| documented output | *skúldramiz -> sċyldreme |
+| classification | regular |
+| documented output | *skúldramaz -> sċuldrum |
 
 ### Reconstruction and comparative evidence
 
@@ -22,7 +22,7 @@ The handbooks do not agree on the reconstruction of the Germanic word. Orel give
 
 These forms imply different stem classes and different expectations for the Old English inflection. The question is which inflectional cell best aligns with the Old English evidence.
 
-The instrumental plural [skúldramiz]{.iv .recon lang=pgmc sort=skuldramiz role=selected_input} ‘shoulder’ is the selected comparison. It is not identical to the inherited dative plural: the two cases merged later, and the final *i* of the instrumental is potentially diagnostic of this history.
+The selected dative plural [skúldramaz]{.iv .recon lang=pgmc sort=skuldramaz role=selected_input} ‘shoulders’ combines Kroonen's masculine stem with the independently reconstructed Proto-Germanic a-stem dative \emph{*-amaz}. It is a full projection at the pre-raising stage, not a quoted Proto-Germanic word or evidence that the masculine formation already had wider circulation. Neither Orel's alternative feminine stem nor the West Germanic singular \emph{*skuldru} establishes a masculine u-stem dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 127].
 
 ### Old English evidence
 
@@ -30,11 +30,13 @@ The ordinary Old English headword is [`sculdor`]{.iv lang=oe sort=sculdor role=c
 
 Bosworth-Toller's Supplement records a weak-feminine [`sculdra`]{.iv lang=oe sort=sculdra role=comparison_form} 'shoulder' beside the strong masculine [@Toller1921, s.v. *sculdor*]. Sievers and Brunner and Luick distinguish late West Saxon [`sceoldor`]{.iv lang=oe variety=lws sort=sceoldor role=comparison_form} ‘shoulder’ and a northern development after palatal *sc*, including Northumbrian dative plural [`scyldrum`]{.iv lang=oe variety=north sort=scyldrum role=comparison_form} ‘shoulders’ in Lindisfarne and Rushworth. The latter spelling is not unambiguous evidence of inherited i-mutation: these authors compare northern fronting after *sc* in words without instrumental *i*. Unmutated *sculdrum* ‘shoulders’ occurs in the *Pastoral Care* (53.1, cited under *byrþen*) [@Toller1921, s.v. *byrþen*; @SieversBrunner1965, p. 66; @Luick1914, pp. 229--230].
 
-The singular and plural evidence point to different parts of the paradigm. The relevant comparison form here is the attested dative plural [`sċuldrum`]{.iv lang=oe sort=sculdrum role=target_form} 'shoulder (dat.pl.)'. The spelling with `sċ-` is a normalized representation of the same Old English initial cluster.
+The selected [`sċuldrum`]{.iv lang=oe sort=sculdrum role=target_form} ‘shoulders (dat.pl.)’ normalizes Cotton *mid hiora sculdrum* ‘with their shoulders’. The phrase has instrumental function, but its inflection is the merged Old English dative plural, not an independently surviving inherited instrumental ending [@Sweet1871, p. 52, l. 1].
 
 ### Development to Old English
 
-In instrumental plural [skúldramiz]{.recon} ‘shoulder’, post-tonic *a* before *m* is raised to *u*, giving [skúldrumiz]{.recon} ‘shoulder’. [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope) retains the *i* of the resulting \emph{*-umi} sequence. After loss of *z*, the final vowel mutates both the root and the medial vowel. Later lowering in the model gives [*sċyldreme*]{.pred}, not attested *scyldrum* ‘shoulders’. In the parallel inherited dative, *u* in *-um* is regularly preserved before *m*, with no final *i* to mutate the root [@RingeTaylor2014, p. 58; @Campbell1959, §373; @HoggPhonology1992, §3.3.1.3].
+In the inherited dative, [SC005 Unstressed raising before *m*](#rule-PNWGmcAToUBeforeM) gives \emph{*skúldrumaz}; final \emph{*z} and \emph{*a} are lost. The raised vowel protects the root against lowering, and there is no final *i* to mutate it. The resulting \emph{*-um} retains *u* before *m* [@RingeTaylor2014, pp. 17, 58; @Campbell1959, p. 156, §373].
+
+The former selected instrumental [skúldramiz]{.recon .iv lang=pgmc sort=skuldramiz role=comparison_form} 'shoulders' raises to \emph{*skúldrumiz}. The original simulation deleted instrumental *i* and obtained *sċuldrum*; [SC006 Early i-apocope](#rule-PWGmcEarlyIApocope) now correctly protects *i* in \emph{*-umi}. After *z*-loss it mutates both vowels. Later lowering gives [*sċyldreme*]{.pred}, not attested *scyldrum* 'shoulders'. This exposes the unresolved instrumental ending, not a reason to suppress its regular retention.
 
 The separate unmutated dative comparison [skúldrum]{.recon} ‘shoulder’ gives [`sċuldrum`]{.iv lang=oe sort=sculdrum role=comparison_form} ‘shoulder’. Generalization of the dative ending into the instrumental would supply a route to *-um* on the mutated stem, but the northern spellings do not show whether that stem was inherited from the instrumental or arose from local palatal fronting. The direction of ending replacement has independent comparative support; replacement of the root vowel in either direction is not established [@RingeTaylor2014, p. 58; @SieversBrunner1965, p. 66].
 
@@ -46,8 +48,8 @@ A paradigm comparison identifies the Proto-Germanic inflectional cell that corre
 | :--- | :--- | :--- | :--- | :--- |
 | singular-oriented citation input | [`*skúldrō`]{.iv lang=pgmc sort=skuldro role=comparison_form} | probe output: [`sċoldor`]{.iv lang=oe sort=scoldor role=regular_output} | [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' | fails: the singular output has root `o`, not the attested `u` |
 | West Germanic singular | [`*skúldru`]{.iv lang=pwgmc sort=skuldru role=comparison_form} | probe output: [`sċuldor`]{.iv lang=oe sort=sculdor role=regular_output} | [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' | agrees with the unmutated singular, not evidence for the instrumental |
-| inherited instrumental plural | [skúldramiz]{.iv .recon lang=pgmc sort=skuldramiz role=selected_input} 'shoulder' | [*sċyldreme*]{.pred} | [`sċuldrum`]{.iv lang=oe sort=sculdrum role=target_form} 'shoulder (dat.pl.)' | regular prediction has a mutated root and unresolved ending |
-| inherited dative plural | West Germanic \emph{*skúldrum} | *sċuldrum* | [`sculdrum`]{.iv lang=oe sort=sculdrum role=comparison_form} 'shoulder' | predicts the attested unmutated stem and dative ending, independently of the instrumental |
+| inherited instrumental plural | \emph{*skúldramiz} | [*sċyldreme*]{.pred} | no distinct inherited instrumental attestation | regular prediction has a mutated root and unresolved ending |
+| inherited dative plural | \emph{*skúldramaz} | *sċuldrum* | [`sculdrum`]{.iv lang=oe sort=sculdrum role=comparison_form} 'shoulders' | predicts the attested unmutated stem and merged dative ending |
 | later weak-feminine singular | — | OE [`sculdra`]{.iv lang=oe sort=sculdra role=comparison_form} 'shoulder' | [`sculdra`]{.iv lang=oe sort=sculdra role=comparison_form} 'shoulder' | secondary doublet, useful as a control rather than the inherited target |
 
-The instrumental input and attested dative target remain selected as a comparison across the later case merger. The attested ending has a separate source; the regular simulation of the instrumental is not a derivation of the attested form. Substituting either an unmutated dative input or a northern target would conceal that distinction.
+Both models select the inherited dative as the regular source of the attested unmutated form. They retain the full instrumental as a separate comparison; neither its inherited history nor a possible later merger is entered as a sound rule.

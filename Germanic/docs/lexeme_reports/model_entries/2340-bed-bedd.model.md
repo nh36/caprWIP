@@ -18,3 +18,5 @@ The Paris Psalter has *tō his bedde* ‘to his bed’ and *eall his* [bedd]{.iv
 ### Development to Old English
 
 Both histories select the dative [bádjai]{.recon} ‘to a bed’. Unstressed *ai* monophthongizes, the retained vowel protects *j* through gemination, and the double survives umlaut, shortening, and glide loss: \emph{*bádjai → bádjē → báddjē → bedde}. The inherited direct [bádją]{.recon} ‘bed’ gives A \emph{*bede} and B2 *bedd*. In A the attested direct double can come from protected forms or the direct plural; the availability of those donors does not establish transfer [@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23].
+
+The full dative plural [bádjamaz]{.recon .iv lang=pgmc sort=badjamaz role=comparison_form} 'beds' raises before *m* and gives *beddum* in both histories. The separate instrumental [bádjamiz]{.recon .iv lang=pgmc sort=badjamiz role=comparison_form} 'beds' retains *i* and gives predicted [*beddeme*]{.pred}. The two coordinated plurals in *Beowulf* have instrumental function, but their inflection reflects the merged Old English case; the line does not attest a distinct instrumental ending [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 58].

@@ -1,5 +1,9 @@
 # Dossier — Route X vs. Route Y for the dat./inst. pl. *-amaz/*-amiz → -um
 
+**Historical experiment.** This dossier predates the SC006 restriction.
+The [SC005 adjudication](sound_changes/audits/sc005-adjudication.md)
+gives the current distinct histories of inherited *-amaz* and *-amiz*.
+
 **Compiled:** 2026 (follow-up to `dossier-datpl-umiz-development-2026.md`).
 **Scope:** Resolve the relative chronology of *-i apocope and *-z loss in the
 PGmc → PNWGmc → PWGmc → OE development of the a-stem dat.(-inst.) pl.

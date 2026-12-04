@@ -1,5 +1,11 @@
 # SC005 A-to-u before m — literature dossier
 
+This is the pre-adjudication literature record. See the
+[current SC005 adjudication](../audits/sc005-adjudication.md) and its
+[comparative capture](sc005-plural-case/README.md) for the full
+dative and instrumental histories, historical scope, and current
+executable proxy.
+
 ## Historical phenomenon
 
 This dossier concerns the raising of unstressed noninitial `*a` to `*u` before final `*m` in inflectional environments, currently represented in the inventory by the `shoulder` family and by the dat.pl.-type ending evidence discussed in the handbooks.

@@ -79,7 +79,7 @@
 | 2169 | sea | sǣ | early_analogy | yes | NOTE, DERIVATION_CLASS=early_analogy |
 | 2179 | sheep | sċēap | regular | yes | NOTE |
 | 2181 | shilling | sċilling | regular | yes | NOTE |
-| 2183 | shoulder | sċuldrum | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
+| 2183 | shoulder | sċuldrum | regular | yes | NOTE |
 | 2184 | shove | sċēaf | late_analogy | yes | NOTE, DERIVATION_CLASS=late_analogy |
 | 2186 | show | sċēawian | regular | yes | NOTE |
 | 2189 | sieve | sife | early_analogy | no | DERIVATION_CLASS=early_analogy |

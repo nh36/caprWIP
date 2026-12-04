@@ -359,7 +359,10 @@ def assert_explicit_tags() -> None:
     tags = explicit_tag_occurrences()
     rel = INTRO_PATH.relative_to(REPO_ROOT).as_posix() + ":"
     assert any(row["display"] == "sċuldrum" and row["language"] == "oe" and row["source_ref"].startswith(rel) for row in tags)
-    assert any(row["display"] == "*skúldramiz" and row["language"] == "pgmc" and row["source_ref"].startswith(rel) for row in tags)
+    assert any(row["display"] == "*skúldramaz" and row["language"] == "pgmc" and row["source_ref"].startswith(rel) for row in tags)
+    assert any(row["display"] == "*skúldramiz" and row["language"] == "pgmc"
+               and row["form_role"] == "comparison_form"
+               and "2183-shoulder-" in row["source_ref"] for row in tags)
 
 
 def assert_production_rows() -> None:

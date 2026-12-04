@@ -1,5 +1,11 @@
 # Inherited and protected cells in the SC047 comparison
 
+**Historical comparison.** The *nátjamiz* row preserves the old run and
+its old label, not a current inherited dative prediction. The
+[SC005 adjudication](../../../audits/sc005-adjudication.md) separates
+the inherited dative *nátjamaz → nettum* from the instrumental
+*nátjamiz → netteme*, with parallel results for ‘bed’.
+
 Inputs are in CAPR notation (an initial reconstruction asterisk is implicit); A/B columns are **regular executable predictions**, not transcriptions or alternative corpus targets. Unless marked otherwise, the input was admitted by both arms. **Yes** means a plausible historical discriminator only if the inherited cell can be identified before transfer. **Conditional** means class or downstream history must first be established. **—** means no lookup/output or no verified token, as indicated. A protected donor supplies a stem, not proof that it spread. For sources and edition/manuscript qualifications, see [the source audit](cell-sources.md), [English cells](morphology/english-cells.md), and [early witnesses](morphology/early-oe-witnesses.md). The original [traces](parallel/matched-cells.tsv) and the [supplementary assay](cell-probes.json) are separate from this historical interpretation.
 
 | Etymon / inherited class | Cell | Input | A | B | Edited OE witness and context | Donor, operation, confidence | Distinguishes? |

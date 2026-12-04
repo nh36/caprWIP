@@ -4,12 +4,18 @@ net	2138	acc.sg	nátją	nett	B2	Lindisfarne John 21:6 accusative nett; direct en
 net	2138	gen.sg	nátjas			Reconstruction; no independently verified token
 net	2138	dat.sg	nátjai	nette	A	Paris Psalter 89.10 nette; preserved doubled stem is not proof of transfer
 net	2138	nom.acc.pl	nátjō	nett		Matthew 4:22; Lindisfarne has netta
-net	2138	dat.pl	nátjamiz	nettum		Ælfric Colloquy 21.21–22.11 and 25.11 mid nettum
+net	2138	dat.pl	nátjamaz	nettum		Ælfric Colloquy 21.21–22.11 and 25.11 mid nettum; merged OE ending
+net	2138	inst.pl	nátjamiz			Inherited instrumental; netteme is predicted, not separately attested
 bed		nom.sg	bádją	bedd		Direct ending reconstructed; Épinal–Erfurt 243 bedd is not case-secure
 bed		acc.sg	bádją	bedd		Paris Psalter 40.3 direct object bedd
 bed		gen.sg	bádjas	beddes		Beowulf 1791 and Judith 63
 bed		dat.sg	bádjai	bedde		Paris Psalter 40.3 tō his bedde
 bed		nom.acc.pl	bádjō	bedd		OE Bede IV.25, Schipper 500.12, bedd/bed
+bed	2340	dat.pl	bádjamaz	beddum		Beowulf 1240 beddum and bolstrum; merged OE ending
+bed	2340	inst.pl	bádjamiz			Inherited instrumental; beddeme is predicted, not separately attested
+shoulder	2183	dat.pl	skúldramaz	sċuldrum		Sweet 1871 p. 52 l. 1 Cotton sculdrum; active corpus selects this inherited source
+shoulder	2183	inst.pl	skúldramiz			Former selected input; SC006 retention yields predicted sċyldreme
+day	1985	dat.pl	dágamaz	dagum		Ringe–Taylor p. 17; Sweet 1871 p. 39 l. 5 Hatton æfter his dagum
 pledge		nom.sg	wádją	wedd		Ælfric, Thorpe II 272.6–8 subject wedd
 pledge		acc.sg	wádją	wed		Ælfric, Thorpe II 272.6–8 object wed; spelling variant
 pledge		gen.sg	wádjas	weddes		Genesis 9:12; Edmund B.6

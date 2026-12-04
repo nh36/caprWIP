@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (322) ===
+=== DERIVATION_CLASS: regular (323) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -30376,6 +30376,148 @@ OEWsPalatalGlide [no-change]: sċ*ḯ*n*a*n
 OldEnglishRemoveStars: sċīnan
 OldEnglishSurface [no-change]: sċīnan
 
+--- shoulder ---
+PROTO: *skúldramaz
+EXPECTED: sċuldrum
+OUTPUTS: sċuldrum
+NOTE: Dative plural of the masculine a-stem; Cotton Pastoral Care, Sweet 1871 p. 52 l. 1.
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *s*k*ú*l*d*r*a*m*a*z
+PGmcGmSimplification [no-change]: *s*k*ú*l*d*r*a*m*a*z
+PGmcNasalLossBeforeX [no-change]: *s*k*ú*l*d*r*a*m*a*z
+RootNounNomZLoss [no-change]: *s*k*ú*l*d*r*a*m*a*z
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *s*k*ú*l*d*r*a*m*a*z
+SC047FinalOi [no-change]: *s*k*ú*l*d*r*a*m*a*z
+PNWGmcAToUBeforeM: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcLongELowering [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcNStemNLoss [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcFinalHighShort [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PWGmcEarlyIApocope [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PWGmcFinalOrLowering [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PWGmcCoronalWAssimilation [no-change]: *s*k*ú*l*d*r*u*m*a*z
+OEWWSimplification [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PWGmcIjContraction [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcULowering [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *s*k*ú*l*d*r*u*m*a*z
+PNWGmcFinalLongORaising [no-change]: *s*k*ú*l*d*r*u*m*a*z
+EAFFinalZDeletion: *s*k*ú*l*d*r*u*m*a
+PWGmcFinalBareALoss: *s*k*ú*l*d*r*u*m
+FON [no-change]: *s*k*ú*l*d*r*u*m
+OEHeavySyllableNasalApocope [no-change]: *s*k*ú*l*d*r*u*m
+FNG [no-change]: *s*k*ú*l*d*r*u*m
+PWGmcJGemination [no-change]: *s*k*ú*l*d*r*u*m
+EarlyDorsalWLossU [no-change]: *s*k*ú*l*d*r*u*m
+PWGmcSyllabicJ [no-change]: *s*k*ú*l*d*r*u*m
+PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*l*d*r*u*m
+EAFLThVoicing [no-change]: *s*k*ú*l*d*r*u*m
+PWGmcDentalHardening [no-change]: *s*k*ú*l*d*r*u*m
+FW [no-change]: *s*k*ú*l*d*r*u*m
+PNWGmcILowering [no-change]: *s*k*ú*l*d*r*u*m
+PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ú*l*d*r*u*m
+PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ú*l*d*r*u*m
+MonosyllabicFinalZLoss [no-change]: *s*k*ú*l*d*r*u*m
+EAFRhotacism [no-change]: *s*k*ú*l*d*r*u*m
+PNWGmcMnDissimilation [no-change]: *s*k*ú*l*d*r*u*m
+EAFNasalSpirantLengthening [no-change]: *s*k*ú*l*d*r*u*m
+EAFNasalSpirantLoss [no-change]: *s*k*ú*l*d*r*u*m
+EAFHiatusWInsertion [no-change]: *s*k*ú*l*d*r*u*m
+EAFLongANasalRounding [no-change]: *s*k*ú*l*d*r*u*m
+EAFNasalizedLowRounding [no-change]: *s*k*ú*l*d*r*u*m
+EAFLongAFronting [no-change]: *s*k*ú*l*d*r*u*m
+OEStressFootContext [no-change]: *s*k*ú*l*d*r*u*m
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *s*k*ú*l*d*r*u*m
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *s*k*ú*l*d*r*u*m
+OEAuBrightening [no-change]: *s*k*ú*l*d*r*u*m
+OEEwLongDiphthong [no-change]: *s*k*ú*l*d*r*u*m
+OEJWWSimplification [no-change]: *s*k*ú*l*d*r*u*m
+OEJGlideIO [no-change]: *s*k*ú*l*d*r*u*m
+OEDiphthongLeveling [no-change]: *s*k*ú*l*d*r*u*m
+SC047NarrowAw [no-change]: *s*k*ú*l*d*r*u*m
+OECompoundLinkingSyncope [no-change]: *s*k*ú*l*d*r*u*m
+OEStripSecondaryStress [no-change]: *s*k*ú*l*d*r*u*m
+OEInterStressRaising [no-change]: *s*k*ú*l*d*r*u*m
+OEWICombinativeUUmlaut [no-change]: *s*k*ú*l*d*r*u*m
+NWGmcInStemNLoss [no-change]: *s*k*ú*l*d*r*u*m
+PWGmcSurvivingBimoricOUnrounding [no-change]: *s*k*ú*l*d*r*u*m
+EAFBrighteningUnstressed [no-change]: *s*k*ú*l*d*r*u*m
+EAFBrightening [no-change]: *s*k*ú*l*d*r*u*m
+EAFBrighteningLongFinal [no-change]: *s*k*ú*l*d*r*u*m
+OEBreaking [no-change]: *s*k*ú*l*d*r*u*m
+OEVelarFricativePalatalization [no-change]: *s*k*ú*l*d*r*u*m
+OEARestoration [no-change]: *s*k*ú*l*d*r*u*m
+OESecondaryNasalization [no-change]: *s*k*ú*l*d*r*u*m
+SieversLawSyncope [no-change]: *s*k*ú*l*d*r*u*m
+OESkPalatalization: *ʃ*ú*l*d*r*u*m
+OEVelarPalatalization [no-change]: *ʃ*ú*l*d*r*u*m
+OEPrefixAReduction [no-change]: *ʃ*ú*l*d*r*u*m
+OEPostVelarWLoss [no-change]: *ʃ*ú*l*d*r*u*m
+OEWsPalatalDiphthongization [no-change]: *ʃ*ú*l*d*r*u*m
+OEIUmlaut [no-change]: *ʃ*ú*l*d*r*u*m
+OEWLossBeforeI [no-change]: *ʃ*ú*l*d*r*u*m
+SC047FinalIi [no-change]: *ʃ*ú*l*d*r*u*m
+OELatePalatalDiphthong [no-change]: *ʃ*ú*l*d*r*u*m
+OEJClusterCoalescence [no-change]: *ʃ*ú*l*d*r*u*m
+OEBackMutation [no-change]: *ʃ*ú*l*d*r*u*m
+OEWsPalatalUmlaut [no-change]: *ʃ*ú*l*d*r*u*m
+OEWeakTailNasalLoss [no-change]: *ʃ*ú*l*d*r*u*m
+OEWeightMarkers [no-change]: *ʃ*ú*l*d*r*u*m
+OENonHighSyn [no-change]: *ʃ*ú*l*d*r*u*m
+PGmcBAllophony [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedLongShort [no-change]: *ʃ*ú*l*d*r*u*m
+OEHighVowelApocope [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedialSyncope [no-change]: *ʃ*ú*l*d*r*u*m
+OEHighLinkSyncope [no-change]: *ʃ*ú*l*d*r*u*m
+OELAdjacentSyncope [no-change]: *ʃ*ú*l*d*r*u*m
+OEHighStressDecode [no-change]: *ʃ*ú*l*d*r*u*m
+OEDentalAssimilation [no-change]: *ʃ*ú*l*d*r*u*m
+OEPreconsonantalDegemination [no-change]: *ʃ*ú*l*d*r*u*m
+OEEarlyOShortening [no-change]: *ʃ*ú*l*d*r*u*m
+OEUnstressedFrontingEarly [no-change]: *ʃ*ú*l*d*r*u*m
+OELateOShortening [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedUnstressedORaising [no-change]: *ʃ*ú*l*d*r*u*m
+OEFinalUnstressedOLowering [no-change]: *ʃ*ú*l*d*r*u*m
+OEUnstressedLongVowelShortening [no-change]: *ʃ*ú*l*d*r*u*m
+OEUnstressedAEMerger [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedUnstressedILowering1 [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedUnstressedILowering [no-change]: *ʃ*ú*l*d*r*u*m
+OEMedUnstressedULowering [no-change]: *ʃ*ú*l*d*r*u*m
+OEPrefixIReduction [no-change]: *ʃ*ú*l*d*r*u*m
+OEWeakTailReduction [no-change]: *ʃ*ú*l*d*r*u*m
+OEJLossAfterHeavy [no-change]: *ʃ*ú*l*d*r*u*m
+OEFinalGeminateSimplification [no-change]: *ʃ*ú*l*d*r*u*m
+OEJStrengtheningAfterFrontDiphthong [no-change]: *ʃ*ú*l*d*r*u*m
+OEIntervocalicJVocalization [no-change]: *ʃ*ú*l*d*r*u*m
+OEUnstressedEIContraction [no-change]: *ʃ*ú*l*d*r*u*m
+OEWeightCleanup [no-change]: *ʃ*ú*l*d*r*u*m
+OEHLoss [no-change]: *ʃ*ú*l*d*r*u*m
+OEContraction [no-change]: *ʃ*ú*l*d*r*u*m
+OERMetathesis [no-change]: *ʃ*ú*l*d*r*u*m
+OEEpentheticVowel [no-change]: *ʃ*ú*l*d*r*u*m
+OELateUnstressedAgSuffix [no-change]: *ʃ*ú*l*d*r*u*m
+OEPalatalFricativeMerger [no-change]: *ʃ*ú*l*d*r*u*m
+OECjCleanup [no-change]: *ʃ*ú*l*d*r*u*m
+OEXsMerge [no-change]: *ʃ*ú*l*d*r*u*m
+OEWsIoMerger [no-change]: *ʃ*ú*l*d*r*u*m
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography: sċ*ú*l*d*r*u*m
+OEWsPalatalGlide [no-change]: sċ*ú*l*d*r*u*m
+OldEnglishRemoveStars: sċuldrum
+OldEnglishSurface [no-change]: sċuldrum
+
 --- shovel ---
 PROTO: *skúflō
 EXPECTED: sċofl
@@ -50460,7 +50602,7 @@ OEWsPalatalGlide: ġ*éo*g*uþ
 OldEnglishRemoveStars: ġeoguþ
 OldEnglishSurface [no-change]: ġeoguþ
 
-=== DERIVATION_CLASS: late_analogy (28) ===
+=== DERIVATION_CLASS: late_analogy (27) ===
 
 --- ban ---
 PROTO: *bánnas
@@ -53443,148 +53585,6 @@ OldEnglishOrthography [no-change]: *r*æ*s*t*e
 OEWsPalatalGlide [no-change]: *r*æ*s*t*e
 OldEnglishRemoveStars: ræste
 OldEnglishSurface [no-change]: ræste
-
---- shoulder ---
-PROTO: *skúldramiz
-EXPECTED: sċuldrum
-OUTPUTS: sċyldreme
-NOTE: DatPl encoding: PROTOFORM is PGmc-proper *-amiz (inst.pl. branch of dat./inst. merger). See DEV_NOTES §17.41.
-
-
-## Section 1: Proto-Germanic consonant inheritance
-
-SC047ProtoInput: *s*k*ú*l*d*r*a*m*i*z
-PGmcGmSimplification [no-change]: *s*k*ú*l*d*r*a*m*i*z
-PGmcNasalLossBeforeX [no-change]: *s*k*ú*l*d*r*a*m*i*z
-RootNounNomZLoss [no-change]: *s*k*ú*l*d*r*a*m*i*z
-
-## Section 2: Northwest and West Germanic developments
-
-PNWGmcUnstressedAiMonophthongization [no-change]: *s*k*ú*l*d*r*a*m*i*z
-SC047FinalOi [no-change]: *s*k*ú*l*d*r*a*m*i*z
-PNWGmcAToUBeforeM: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcLongELowering [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcNStemNLoss [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcFinalHighShort [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PWGmcEarlyIApocope [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PWGmcFinalOrLowering [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PWGmcCoronalWAssimilation [no-change]: *s*k*ú*l*d*r*u*m*i*z
-OEWWSimplification [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PWGmcIjContraction [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcULowering [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcMonosyllabicFinalRLengthening [no-change]: *s*k*ú*l*d*r*u*m*i*z
-PNWGmcFinalLongORaising [no-change]: *s*k*ú*l*d*r*u*m*i*z
-EAFFinalZDeletion: *s*k*ú*l*d*r*u*m*i
-PWGmcFinalBareALoss [no-change]: *s*k*ú*l*d*r*u*m*i
-FON [no-change]: *s*k*ú*l*d*r*u*m*i
-OEHeavySyllableNasalApocope [no-change]: *s*k*ú*l*d*r*u*m*i
-FNG [no-change]: *s*k*ú*l*d*r*u*m*i
-PWGmcJGemination [no-change]: *s*k*ú*l*d*r*u*m*i
-EarlyDorsalWLossU [no-change]: *s*k*ú*l*d*r*u*m*i
-PWGmcSyllabicJ [no-change]: *s*k*ú*l*d*r*u*m*i
-PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFLThVoicing [no-change]: *s*k*ú*l*d*r*u*m*i
-PWGmcDentalHardening [no-change]: *s*k*ú*l*d*r*u*m*i
-FW [no-change]: *s*k*ú*l*d*r*u*m*i
-PNWGmcILowering [no-change]: *s*k*ú*l*d*r*u*m*i
-PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ú*l*d*r*u*m*i
-PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ú*l*d*r*u*m*i
-MonosyllabicFinalZLoss [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFRhotacism [no-change]: *s*k*ú*l*d*r*u*m*i
-PNWGmcMnDissimilation [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFNasalSpirantLengthening [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFNasalSpirantLoss [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFHiatusWInsertion [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFLongANasalRounding [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFNasalizedLowRounding [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFLongAFronting [no-change]: *s*k*ú*l*d*r*u*m*i
-OEStressFootContext [no-change]: *s*k*ú*l*d*r*u*m*i
-
-## Section 3: Early Anglo-Frisian (North Sea Germanic)
-
-EAFAiMonophthongization [no-change]: *s*k*ú*l*d*r*u*m*i
-
-## Section 4: Old English
-
-OEAwwjResolution [no-change]: *s*k*ú*l*d*r*u*m*i
-OEAuBrightening [no-change]: *s*k*ú*l*d*r*u*m*i
-OEEwLongDiphthong [no-change]: *s*k*ú*l*d*r*u*m*i
-OEJWWSimplification [no-change]: *s*k*ú*l*d*r*u*m*i
-OEJGlideIO [no-change]: *s*k*ú*l*d*r*u*m*i
-OEDiphthongLeveling [no-change]: *s*k*ú*l*d*r*u*m*i
-SC047NarrowAw [no-change]: *s*k*ú*l*d*r*u*m*i
-OECompoundLinkingSyncope [no-change]: *s*k*ú*l*d*r*u*m*i
-OEStripSecondaryStress [no-change]: *s*k*ú*l*d*r*u*m*i
-OEInterStressRaising [no-change]: *s*k*ú*l*d*r*u*m*i
-OEWICombinativeUUmlaut [no-change]: *s*k*ú*l*d*r*u*m*i
-NWGmcInStemNLoss [no-change]: *s*k*ú*l*d*r*u*m*i
-PWGmcSurvivingBimoricOUnrounding [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFBrighteningUnstressed [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFBrightening [no-change]: *s*k*ú*l*d*r*u*m*i
-EAFBrighteningLongFinal [no-change]: *s*k*ú*l*d*r*u*m*i
-OEBreaking [no-change]: *s*k*ú*l*d*r*u*m*i
-OEVelarFricativePalatalization [no-change]: *s*k*ú*l*d*r*u*m*i
-OEARestoration [no-change]: *s*k*ú*l*d*r*u*m*i
-OESecondaryNasalization [no-change]: *s*k*ú*l*d*r*u*m*i
-SieversLawSyncope [no-change]: *s*k*ú*l*d*r*u*m*i
-OESkPalatalization: *ʃ*ú*l*d*r*u*m*i
-OEVelarPalatalization [no-change]: *ʃ*ú*l*d*r*u*m*i
-OEPrefixAReduction [no-change]: *ʃ*ú*l*d*r*u*m*i
-OEPostVelarWLoss [no-change]: *ʃ*ú*l*d*r*u*m*i
-OEWsPalatalDiphthongization [no-change]: *ʃ*ú*l*d*r*u*m*i
-OEIUmlaut: *ʃ*y*l*d*r*y*m*i
-OEWLossBeforeI [no-change]: *ʃ*y*l*d*r*y*m*i
-SC047FinalIi [no-change]: *ʃ*y*l*d*r*y*m*i
-OELatePalatalDiphthong [no-change]: *ʃ*y*l*d*r*y*m*i
-OEJClusterCoalescence [no-change]: *ʃ*y*l*d*r*y*m*i
-OEBackMutation [no-change]: *ʃ*y*l*d*r*y*m*i
-OEWsPalatalUmlaut [no-change]: *ʃ*y*l*d*r*y*m*i
-OEWeakTailNasalLoss [no-change]: *ʃ*y*l*d*r*y*m*i
-OEWeightMarkers [no-change]: *ʃ*y*l*d*r*y*m*i
-OENonHighSyn [no-change]: *ʃ*y*l*d*r*y*m*i
-PGmcBAllophony [no-change]: *ʃ*y*l*d*r*y*m*i
-OEMedLongShort [no-change]: *ʃ*y*l*d*r*y*m*i
-OEHighVowelApocope [no-change]: *ʃ*y*l*d*r*y*m*i
-OEMedialSyncope [no-change]: *ʃ*y*l*d*r*y*m*i
-OEHighLinkSyncope: *ʃ*y*l*d*r*i*m*i
-OELAdjacentSyncope [no-change]: *ʃ*y*l*d*r*i*m*i
-OEHighStressDecode [no-change]: *ʃ*y*l*d*r*i*m*i
-OEDentalAssimilation [no-change]: *ʃ*y*l*d*r*i*m*i
-OEPreconsonantalDegemination [no-change]: *ʃ*y*l*d*r*i*m*i
-OEEarlyOShortening [no-change]: *ʃ*y*l*d*r*i*m*i
-OEUnstressedFrontingEarly [no-change]: *ʃ*y*l*d*r*i*m*i
-OELateOShortening [no-change]: *ʃ*y*l*d*r*i*m*i
-OEMedUnstressedORaising [no-change]: *ʃ*y*l*d*r*i*m*i
-OEFinalUnstressedOLowering [no-change]: *ʃ*y*l*d*r*i*m*i
-OEUnstressedLongVowelShortening [no-change]: *ʃ*y*l*d*r*i*m*i
-OEUnstressedAEMerger [no-change]: *ʃ*y*l*d*r*i*m*i
-OEMedUnstressedILowering1: *ʃ*y*l*d*r*e*m*e
-OEMedUnstressedILowering [no-change]: *ʃ*y*l*d*r*e*m*e
-OEMedUnstressedULowering [no-change]: *ʃ*y*l*d*r*e*m*e
-OEPrefixIReduction [no-change]: *ʃ*y*l*d*r*e*m*e
-OEWeakTailReduction [no-change]: *ʃ*y*l*d*r*e*m*e
-OEJLossAfterHeavy [no-change]: *ʃ*y*l*d*r*e*m*e
-OEFinalGeminateSimplification [no-change]: *ʃ*y*l*d*r*e*m*e
-OEJStrengtheningAfterFrontDiphthong [no-change]: *ʃ*y*l*d*r*e*m*e
-OEIntervocalicJVocalization [no-change]: *ʃ*y*l*d*r*e*m*e
-OEUnstressedEIContraction [no-change]: *ʃ*y*l*d*r*e*m*e
-OEWeightCleanup [no-change]: *ʃ*y*l*d*r*e*m*e
-OEHLoss [no-change]: *ʃ*y*l*d*r*e*m*e
-OEContraction [no-change]: *ʃ*y*l*d*r*e*m*e
-OERMetathesis [no-change]: *ʃ*y*l*d*r*e*m*e
-OEEpentheticVowel [no-change]: *ʃ*y*l*d*r*e*m*e
-OELateUnstressedAgSuffix [no-change]: *ʃ*y*l*d*r*e*m*e
-OEPalatalFricativeMerger [no-change]: *ʃ*y*l*d*r*e*m*e
-OECjCleanup [no-change]: *ʃ*y*l*d*r*e*m*e
-OEXsMerge [no-change]: *ʃ*y*l*d*r*e*m*e
-OEWsIoMerger [no-change]: *ʃ*y*l*d*r*e*m*e
-
-## Section 5: Orthography & surface
-
-OldEnglishOrthography: sċ*y*l*d*r*e*m*e
-OEWsPalatalGlide [no-change]: sċ*y*l*d*r*e*m*e
-OldEnglishRemoveStars: sċyldreme
-OldEnglishSurface [no-change]: sċyldreme
 
 --- shove ---
 PROTO: *skáub

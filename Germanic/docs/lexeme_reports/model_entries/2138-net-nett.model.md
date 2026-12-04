@@ -31,3 +31,7 @@ In both models, [nátjai]{.recon} ‘to a net’ gives \emph{*nátjē} by monoph
 ### Form note
 
 The direct spelling remains the citation form and a control rather than the selected target.
+
+### Inherited plural obliques
+
+The inherited dative plural [nátjamaz]{.recon .iv lang=pgmc sort=natjamaz role=comparison_form} 'nets' raises before *m* and gives [*nettum*]{.iv lang=oe sort=nettum role=comparison_form} 'nets' in both models. Ælfric's *Colloquy* 21.21–22.11 and 25.11 has *mid nettum* 'with nets', with instrumental function and the merged Old English ending. The inherited instrumental [nátjamiz]{.recon .iv lang=pgmc sort=natjamiz role=comparison_form} 'nets' retains *i* and gives predicted [*netteme*]{.pred}, not a separately attested instrumental. Neither plural replaces the selected singular dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 58].

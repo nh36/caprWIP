@@ -1,5 +1,10 @@
 # Shoulder paradigm survey 2026: cell-by-cell PROTOFORM ↔ COUNTERPART probe of `*skuldra-`
 
+**Historical survey.** The case labels and executable comparisons below
+predate the SC006 restriction and the [SC005 adjudication](sound_changes/audits/sc005-adjudication.md).
+The selected dative is `*skúldramaz → sċuldrum`; the earlier instrumental
+comparison is retained with its corrected prediction `*skúldramiz → sċyldreme`.
+
 A research dossier for TSV row 2183 (`*skúldrō` ↔ `sċuldra`).
 
 **Reframed question.** The TSV row must satisfy

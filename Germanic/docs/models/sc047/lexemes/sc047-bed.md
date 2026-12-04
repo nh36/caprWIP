@@ -23,10 +23,13 @@ accusative lose *ą* before gemination: \emph{*badj} becomes
 \emph{*bede}. In B2 the glide is still prevocalic at gemination;
 \emph{*baddją} ultimately gives *bedd* after heavy-stem apocope.
 Both models give protected *bedde*, *beddes* and direct plural
-*bedd*. The separate inherited instrumental plural probe
-\emph{*bádjamiz} keeps its final *i* and gives [*beddeme*]{.pred}
-in both models; the attested dative plural *beddum* does not
-establish that derivation. A selects the attested singular dative,
+*bedd*. Both models derive the dative plural *beddum* from full
+\emph{*bádjamaz}, with raising before *m*. The distinct inherited
+instrumental \emph{*bádjamiz} keeps its final *i* and gives
+[*beddeme*]{.pred}; the merged plural in *Beowulf* does not attest
+this prediction or show how long the old ending survived
+[@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 58].
+A selects the attested singular dative,
 not a direct form.
 Its possible sources for the surviving direct stem include the
 protected obliques and the endingless plural. The attested

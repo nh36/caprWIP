@@ -1,5 +1,9 @@
 # OE DatPl `-um` vs FST output `-om`: lautgesetzlich descent or analogical levelling?
 
+**Historical experiment.** The current selected dative and the separate
+instrumental diagnostic are documented in the
+[SC005 adjudication](sound_changes/audits/sc005-adjudication.md).
+
 A research dossier for the FST cascade modelling PGmc → OE, prompted
 by row 2183 of `Germanic/data/germanic-aligned-final.tsv`
 (`*skúldrō` ↔ `sċuldra`). Companion to

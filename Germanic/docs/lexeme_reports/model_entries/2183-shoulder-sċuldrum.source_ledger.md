@@ -31,3 +31,8 @@ the book-style prose was rewritten.
 - Ringe and Taylor (2014:58) distinguish dative `*-um` from instrumental `*-umi`, and reconstruct spread of the dative ending into the instrumental. Their singular `*skuldru` is on p. 127. Neither passage establishes transfer of a mutated root in ‘shoulder’.
 - Toller (1921), s.v. *byrþen*, cites *Pastoral Care* 53.1 for `sculdrum`; the weak feminine `sculdra` is in the same Supplement under *sculdor*. The earlier combined citation key is retained above as a historical locator record.
 - Sievers–Brunner §92.2.a and Luick §§253–254 (pp. 229–230) group northern `scyldrum` with fronting after palatal `sc`. The Lindisfarne Matthew 23:4 and Luke 15:5 forms do not by themselves distinguish that process from retention of a mutated instrumental root. The earlier label “i-mutated” above is not a verified historical diagnosis.
+
+## SC005 verification
+
+- Sweet (1871:52.1, Cotton) prints *mid hiora sculdrum*, grammatically plural and instrumental in function. Its inherited formal source is the dative, not a distinct Old English instrumental ending.
+- Ringe (2017:300) gives a-stem dative `*-amaz` and instrumental `*-amiz`. Ringe and Taylor (2014:17, 58) distinguish raising and later merger. The full selected `*skúldramaz` combines the former ending with the independently reconstructed masculine stem in Kroonen (2013:478). This is a projection to the model's early input layer, not a form quoted by Kroonen.

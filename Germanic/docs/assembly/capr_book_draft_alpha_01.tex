@@ -311,11 +311,12 @@ desired output would empty the exercise of historical meaning.
 
 The distinction is concrete in Old English
 {\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulders, dative plural'. Its inflectional history requires an input
-of the type
-\Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-`shoulders, reconstructed dative-plural input'; the singular headword
-represents a different paradigm cell.
+`shoulders, dative plural'. Its regular inherited source is the
+reconstructed dative
+\Recon{skúldramaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramaz@\iventry{*skúldramaz}{}}
+`shoulders', not the singular headword or the inherited instrumental
+\emph{*skúldramiz}. The latter retained a vowel capable of mutating the
+root; the two cases later merged.
 
 The target also requires judgment. Old English spelling varies by date,
 dialect, manuscript, and editorial practice. The cascade may produce an
@@ -1222,45 +1223,72 @@ PNWGmcUnstressedAiMonophthongization} must come before
 \hyperref[rule-OEUnstressedLongVowelShortening]{SC072
 OEUnstressedLongVowelShortening} in the modeled sequence.
 
-\section{\texorpdfstring{Unstressed \emph{*a}-raising before final
-\emph{*m}}{Unstressed -raising before final }}\label{unstressed--raising-before-final}
+\section{\texorpdfstring{Unstressed \emph{*a}-raising before
+\emph{*m}}{Unstressed -raising before }}\label{unstressed--raising-before}
 
 \subsection{Historical discussion}\label{historical-discussion-2}
 
-Campbell notes that unstressed \emph{u} is especially well preserved
-before \emph{m}, with dat.pl. \emph{-um} and related endings as the
-clearest evidence (\citeproc{ref-Campbell1959}{Campbell 1959, 156},
-§373). Fulk likewise includes the development of early unstressed
-\emph{*o} to \emph{u} before \emph{m} among the similarities shared by
-North and West Germanic (\citeproc{ref-Fulk2018}{Fulk 2018, 16}, §5.2).
+North and West Germanic agree in raising the short unstressed vowel
+immediately before \emph{*m}. I follow Ringe and Taylor in identifying
+the input as \emph{*a} after the merger of short \emph{*a} and
+\emph{*o}. Fulk instead describes early unstressed \emph{*o} as the
+input; the comparative reflexes establish raising more securely than
+they date it against the earlier vowel merger. Gothic normally preserves
+the lower vowel. Its exceptional
+{\emph{ainummehun}}\index[iv]{12goth@\ivlangheader{Gothic}{}!ainummehun@\iventry{ainummehun}{}}
+`anyone' beside
+{\emph{ainamma}}\index[iv]{12goth@\ivlangheader{Gothic}{}!ainamma@\iventry{ainamma}{}}
+`one' could reflect separate raising or a more limited precursor in a
+weakly stressed position (\citeproc{ref-RingeTaylor2014}{Ringe and
+Taylor 2014, 17--18}; \citeproc{ref-Fulk2018}{Fulk 2018, 16, 81--82}).
 
-I restrict the change to unstressed vowels in inflectional material
-because the strongest evidence concerns noninitial unstressed material
-before final \emph{*m}. Final \emph{*m} conditions the raising.
+The best controls are independently reconstructed a-stem dative plural
+\Recon{dágamaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!dagamaz@\iventry{*dágamaz}{}}
+`days' and instrumental plural
+\Recon{dágamiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!dagamiz@\iventry{*dágamiz}{}}
+`days'. In Northwest Germanic they had \emph{*-umaz} and \emph{*-umiz};
+after West Germanic loss of final \emph{*z}, the dative lost final
+\emph{*a} and the instrumental initially retained final \emph{*i}. The
+later merged case usually shows the dative ending. Neither a form that
+already contained \emph{*u} nor a form that acquired \emph{-um} by
+levelling need have undergone this raising. Campbell's account of
+preserving unstressed \emph{u} before \emph{m} concerns that later
+survival, not the ancestry of every merged plural
+(\citeproc{ref-Ringe2017}{Ringe 2017, 300};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 17, 55--58};
+\citeproc{ref-Campbell1959}{Campbell 1959, 156}, §373).
 
 \subsection{\texorpdfstring{SC005. Unstressed \emph{*a}-raising before
-final \emph{*m}
-(\texttt{PNWGmcAToUBeforeM})}{SC005. Unstressed -raising before final  (PNWGmcAToUBeforeM)}}\label{rule-PNWGmcAToUBeforeM}
+\emph{*m}
+(\texttt{PNWGmcAToUBeforeM})}{SC005. Unstressed -raising before  (PNWGmcAToUBeforeM)}}\label{rule-PNWGmcAToUBeforeM}
 
 \begin{ReaderFacingFoma}
 define PNWGmcAToUBeforeM Ctx([
     [
-    {*a} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ {*m} ({*i})? ({*z})? .#.
+    {*a} -> {*u} ||
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
 ]
 ]);
 \end{ReaderFacingFoma}
 
-The instrumental plural \Recon{skúldramiz} `shoulders' witnesses raising
-within the model. The raised vowel protects instrumental \emph{i} from
-\hyperref[rule-PWGmcEarlyIApocope]{SC006 PWGmcEarlyIApocope}. The result
-is not the attested unmutated \emph{sċuldrum} `shoulders', which has a
-separately inherited dative history. The older displacement of raising
-against \hyperref[rule-PNWGmcULowering]{SC017 PNWGmcULowering} was
-measured with broader early \emph{i}-loss and does not establish a
-boundary for the revised history.
+The selected dative
+\Recon{skúldramaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramaz@\iventry{*skúldramaz}{}}
+`shoulders' raises to \emph{*skúldrumaz}. It yields attested
+{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
+`shoulders' after loss of the final \emph{*z} and \emph{*a}. Starting
+with the already raised \emph{*skúldrumaz} would miss the operation. In
+the parallel instrumental
+\Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
+`shoulders', the raised vowel protects final \emph{i} from
+\hyperref[rule-PWGmcEarlyIApocope]{SC006 PWGmcEarlyIApocope}; the model
+predicts \Pred{sċyldreme}, not a separate attestation. The dative
+preserves the unmutated root; the northern spelling \emph{scyldrum}
+`shoulders' is also susceptible to independent postpalatal fronting
+(\citeproc{ref-Sweet1871}{Sweet 1871, 52, l}. 1;
+\citeproc{ref-Kroonen2013}{Kroonen 2013, 478};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66}).
 
-The scope of the change is established by inflectional evidence across
-multiple paradigm types: a-stem dative plural ON
+The independent nominal example is ON
 {\emph{dǫgum}}\index[iv]{09on@\ivlangheader{Old Norse}{}!dogum@\iventry{dǫgum}{}}
 `days', OE
 {\emph{dagum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!dagum@\iventry{dagum}{}}
@@ -1270,23 +1298,35 @@ multiple paradigm types: a-stem dative plural ON
 {\emph{tagum}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!tagum@\iventry{tagum}{}}
 `days', beside Gothic
 {\emph{dagam}}\index[iv]{12goth@\ivlangheader{Gothic}{}!dagam@\iventry{dagam}{}}
-`days'; strong-adjective dative singular ON
+`days'. Hatton \emph{æfter his dagum} `after his days' supplies a
+syntactic dative, not just another spelling of the lemma
+(\citeproc{ref-Sweet1871}{Sweet 1871, 39, l}. 5).
+
+The strong-adjective dative singular ON
 {\emph{góðum}}\index[iv]{09on@\ivlangheader{Old Norse}{}!godum@\iventry{góðum}{}}
 `good', OE
 {\emph{gōdum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!godum@\iventry{gōdum}{}}
-`good', OS
+`good' and OS
 {\emph{gōdum}}\index[iv]{13os@\ivlangheader{Old Saxon}{}!godum@\iventry{gōdum}{}}
-`good', beside Gothic
+`good' compare with Gothic
 {\emph{godamma}}\index[iv]{12goth@\ivlangheader{Gothic}{}!godamma@\iventry{godamma}{}}
-`good' (OS also shows variant forms gōdumu and -un); and first-plural
-present ON
+`good'. This has the same immediately following nasal, but in inherited
+\emph{*-ammai}; loss of the last syllable remains a separate problem,
+and OHG remodelled its ending on the determiner. First-plural ON
 {\emph{berum}}\index[iv]{09on@\ivlangheader{Old Norse}{}!berum@\iventry{berum}{}}
-`we carry', OHG
+`we carry' and OHG
 {\emph{berumēs}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!berumes@\iventry{berumēs}{}}
-`we carry', beside Gothic
+`we carry' compare with Gothic
 {\emph{baíram}}\index[iv]{12goth@\ivlangheader{Gothic}{}!bairam@\iventry{baíram}{}}
-`we carry'. Across these sets, North and West Germanic show unstressed
-\emph{-um} where Gothic preserves \emph{-am}.
+`we carry'. The northern West Germanic languages generalized the
+third-plural form, so an Old English first plural is not a direct
+witness of the old verbal ending (\citeproc{ref-RingeTaylor2014}{Ringe
+and Taylor 2014, 17}).
+
+The definition implements the narrower word-edge shapes needed for the
+inherited plurals. The adjective and verbal parallels support the
+conditioning and Northwest Germanic scope; they do not justify adding an
+unconditioned repair for their later English endings.
 
 \section{\texorpdfstring{Northwest Germanic lowering of long
 \emph{ē}}{Northwest Germanic lowering of long }}\label{northwest-germanic-lowering-of-long}
@@ -1631,6 +1671,12 @@ in this word (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
 
 \subsubsection{Early survival and later
 loss}\label{early-survival-and-later-loss}
+
+The regular dative of `shoulder' is now selected; the instrumental
+remains an independent test of protection. The same distinction holds
+for `net' and `bed': the inherited instrumental plural retains \emph{i},
+whereas the inherited dative supplies the attested ending without that
+trigger. See \hyperref[rule-PNWGmcAToUBeforeM]{SC005 PNWGmcAToUBeforeM}.
 
 Inherited strong present \emph{*-isi, *-iþi} and the endings in
 \emph{*-iju} (including the heavy-root class-I weak first singular and
@@ -12639,13 +12685,13 @@ each class, alphabetically by headword. Counts in this alpha are:
 \begin{itemize}
 \tightlist
 \item
-  Regular derivations: 114
+  Regular derivations: 115
 \item
   Attested variants: 6
 \item
   Early analogy: 35
 \item
-  Late analogy: 28
+  Late analogy: 27
 \item
   Reconstructed Old English comparators: 3
 \item
@@ -12899,6 +12945,18 @@ attested direct double can come from protected forms or the direct
 plural; the availability of those donors does not establish transfer
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 44--47};
 \citeproc{ref-HoggFulk2011}{Hogg and Fulk 2011, § 2.23}).
+
+The full dative plural
+\Recon{bádjamaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!badjamaz@\iventry{*bádjamaz}{}}
+`beds' raises before \emph{m} and gives \emph{beddum} in both histories.
+The separate instrumental
+\Recon{bádjamiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!badjamiz@\iventry{*bádjamiz}{}}
+`beds' retains \emph{i} and gives predicted \Pred{beddeme}. The two
+coordinated plurals in \emph{Beowulf} have instrumental function, but
+their inflection reflects the merged Old English case; the line does not
+attest a distinct instrumental ending (\citeproc{ref-Ringe2017}{Ringe
+2017, 300}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 17,
+58}).
 
 \section{\texorpdfstring{beech --- OE
 \emph{bōc}}{beech --- OE bōc}}\label{beech-oe-bux14dc}
@@ -17904,6 +17962,21 @@ Taylor 2014, 44--47}; \citeproc{ref-HoggFulk2011}{Hogg and Fulk 2011,
 The direct spelling remains the citation form and a control rather than
 the Old English form here.
 
+\subsection{Inherited plural obliques}\label{inherited-plural-obliques}
+
+The inherited dative plural
+\Recon{nátjamaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!natjamaz@\iventry{*nátjamaz}{}}
+`nets' raises before \emph{m} and gives
+{\emph{nettum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!nettum@\iventry{nettum}{}}
+`nets' in both models. Ælfric's \emph{Colloquy} 21.21--22.11 and 25.11
+has \emph{mid nettum} `with nets', with instrumental function and the
+merged Old English ending. The inherited instrumental
+\Recon{nátjamiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!natjamiz@\iventry{*nátjamiz}{}}
+`nets' retains \emph{i} and gives predicted \Pred{netteme}, not a
+separately attested instrumental. Neither plural replaces the selected
+singular dative (\citeproc{ref-Ringe2017}{Ringe 2017, 300};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 17, 58}).
+
 \section{\texorpdfstring{nightmare --- OE
 \emph{mære}}{nightmare --- OE mære}}\label{nightmare-oe-muxe6re}
 
@@ -18453,6 +18526,197 @@ background of the cognate set. The derivational input \Recon{skíllingaz}
 `shilling' is the specific form used for the derivation represented here
 (\citeproc{ref-Kroonen2013}{Kroonen 2013}).
 
+\section{\texorpdfstring{shoulder --- OE
+\emph{sċuldrum}}{shoulder --- OE sċuldrum}}\label{shoulder-oe-sux10buldrum}
+
+\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramaz@\iventry{*skúldramaz}{}}
+\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldro@\iventry{*skuldrō}{}}
+
+Derivation: citation reconstruction \emph{*skuldrō}; form followed here
+\emph{*skúldramaz} \textgreater{} \emph{sċuldrum} (regular).
+
+\subsection{Derivation trace}\label{derivation-trace-75}
+
+Model A: \texttt{skúldramaz} → \texttt{skúldrumaz} → \texttt{skúldruma}
+→ \texttt{skúldrum} → \texttt{ʃúldrum} → \texttt{sċúldrum} →
+\texttt{sċuldrum}
+
+\subsection{Reconstruction and comparative
+evidence}\label{reconstruction-and-comparative-evidence-52}
+
+The handbooks do not agree on the reconstruction of the Germanic word.
+Orel gives \emph{*skuldr(j)ō} as a feminine ō-/jō-stem and explicitly
+notes that Old English
+{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
+`shoulder' is masculine beside OFrisian
+{\emph{skulder}}\index[iv]{11ofris@\ivlangheader{Old Frisian}{}!skulder@\iventry{skulder}{}}
+`shoulder', Middle Low German
+{schulder}\index[iv]{24mlg@\ivlangheader{Middle Low German}{}!schulder@\iventry{schulder}{}}
+`shoulder', and Old High German
+{\emph{scultra}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!scultra@\iventry{scultra}{}}
+`shoulder',
+{\emph{scultirra}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!scultirra@\iventry{scultirra}{}}
+`shoulder' (\citeproc{ref-Orel2003}{Orel 2003, 345}). Kroonen
+reconstructs
+{\emph{*skuldra-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldra@\iventry{*skuldra-}{}},
+a masculine a-stem, and derives the Old High German feminine forms from
+{\emph{*skuldrjōn-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldrjon@\iventry{*skuldrjōn-}{}}
+(\citeproc{ref-Kroonen2013}{Kroonen 2013, 478}). Ringe and Taylor cite
+PWGmc
+\Recon{skuldru}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skuldru}{}}
+`shoulder' for the Old English branch
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 127}).
+
+These forms imply different stem classes and different expectations for
+the Old English inflection. The question is which inflectional cell best
+aligns with the Old English evidence.
+
+The selected dative plural
+\Recon{skúldramaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramaz@\iventry{*skúldramaz}{}}
+`shoulders' combines Kroonen's masculine stem with the independently
+reconstructed Proto-Germanic a-stem dative \emph{*-amaz}. It is a full
+projection at the pre-raising stage, not a quoted Proto-Germanic word or
+evidence that the masculine formation already had wider circulation.
+Neither Orel's alternative feminine stem nor the West Germanic singular
+\emph{*skuldru} establishes a masculine u-stem dative
+(\citeproc{ref-Ringe2017}{Ringe 2017, 300};
+\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 17, 127}).
+
+\subsection{Old English evidence}\label{old-english-evidence-54}
+
+The ordinary Old English headword is
+{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
+`shoulder'. Clark Hall lemmatizes
+{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
+`shoulder' as the normal dictionary form
+(\citeproc{ref-ClarkHall1960}{Clark Hall 1960, 257}). Bosworth-Toller
+also preserves the dative plural
+{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
+`shoulder' (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898,
+85}).
+
+Bosworth-Toller's Supplement records a weak-feminine
+{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
+`shoulder' beside the strong masculine (\citeproc{ref-Toller1921}{Toller
+1921}, s.v.~\emph{sculdor}). Sievers and Brunner and Luick distinguish
+late West Saxon
+{\emph{sceoldor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sceoldor~03@\iventry{sceoldor}{LWS}}
+`shoulder' and a northern development after palatal \emph{sc}, including
+Northumbrian dative plural
+{\emph{scyldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!scyldrum~06@\iventry{scyldrum}{North.}}
+`shoulders' in Lindisfarne and Rushworth. The latter spelling is not
+unambiguous evidence of inherited i-mutation: these authors compare
+northern fronting after \emph{sc} in words without instrumental
+\emph{i}. Unmutated \emph{sculdrum} `shoulders' occurs in the
+\emph{Pastoral Care} (53.1, cited under \emph{byrþen})
+(\citeproc{ref-Toller1921}{Toller 1921}, s.v.~\emph{byrþen};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66};
+\citeproc{ref-Luick1914}{Luick 1914-\/-1940, 229--30}).
+
+The selected
+{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
+`shoulders (dat.pl.)' normalizes Cotton \emph{mid hiora sculdrum} `with
+their shoulders'. The phrase has instrumental function, but its
+inflection is the merged Old English dative plural, not an independently
+surviving inherited instrumental ending (\citeproc{ref-Sweet1871}{Sweet
+1871, 52, l}. 1).
+
+\subsection{Development to Old
+English}\label{development-to-old-english-53}
+
+In the inherited dative, \hyperref[rule-PNWGmcAToUBeforeM]{SC005
+Unstressed raising before \emph{m}} gives \emph{*skúldrumaz}; final
+\emph{*z} and \emph{*a} are lost. The raised vowel protects the root
+against lowering, and there is no final \emph{i} to mutate it. The
+resulting \emph{*-um} retains \emph{u} before \emph{m}
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 17, 58};
+\citeproc{ref-Campbell1959}{Campbell 1959, 156}, §373).
+
+The former selected instrumental
+\Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
+`shoulders' raises to \emph{*skúldrumiz}. The original simulation
+deleted instrumental \emph{i} and obtained \emph{sċuldrum};
+\hyperref[rule-PWGmcEarlyIApocope]{SC006 Early i-apocope} now correctly
+protects \emph{i} in \emph{*-umi}. After \emph{z}-loss it mutates both
+vowels. Later lowering gives \Pred{sċyldreme}, not attested
+\emph{scyldrum} `shoulders'. This exposes the unresolved instrumental
+ending, not a reason to suppress its regular retention.
+
+The separate unmutated dative comparison \Recon{skúldrum} `shoulder'
+gives
+{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
+`shoulder'. Generalization of the dative ending into the instrumental
+would supply a route to \emph{-um} on the mutated stem, but the northern
+spellings do not show whether that stem was inherited from the
+instrumental or arose from local palatal fronting. The direction of
+ending replacement has independent comparative support; replacement of
+the root vowel in either direction is not established
+(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
+\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66}).
+
+\subsection{Paradigm comparison}\label{paradigm-comparison}
+
+A paradigm comparison identifies the Proto-Germanic inflectional cell
+that corresponds to an established Old English paradigm form. The
+comparison below sets the relevant forms side by side.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+PGmc cell / interpretation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Candidate input
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+OE output or comparison
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+OE comparison form
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Result
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+singular-oriented citation input &
+{\emph{*skúldrō}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldro@\iventry{*skúldrō}{}}
+& probe output: {\emph{sċoldor}} &
+{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
+`shoulder' & fails: the singular output has root \emph{o}, not the
+attested \emph{u} \\
+West Germanic singular &
+{\emph{*skúldru}}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skúldru}{}}
+& probe output: {\emph{sċuldor}} &
+{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
+`shoulder' & agrees with the unmutated singular, not evidence for the
+instrumental \\
+inherited instrumental plural & \emph{*skúldramiz} & \Pred{sċyldreme} &
+no distinct inherited instrumental attestation & regular prediction has
+a mutated root and unresolved ending \\
+inherited dative plural & \emph{*skúldramaz} & \emph{sċuldrum} &
+{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
+`shoulders' & predicts the attested unmutated stem and merged dative
+ending \\
+later weak-feminine singular & --- & OE
+{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
+`shoulder' &
+{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
+`shoulder' & secondary doublet, useful as a control rather than the
+inherited target \\
+\end{longtable}
+}
+
+Both models select the inherited dative as the regular source of the
+attested unmutated form. They retain the full instrumental as a separate
+comparison; neither its inherited history nor a possible later merger is
+entered as a sound rule.
+
 \section{\texorpdfstring{shovel --- OE
 \emph{sċofl}}{shovel --- OE sċofl}}\label{shovel-oe-sux10bofl}
 
@@ -18461,7 +18725,7 @@ background of the cognate set. The derivational input \Recon{skíllingaz}
 
 Derivation: \emph{*skúflō} \textgreater{} \emph{sċofl} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-75}
+\subsection{Derivation trace}\label{derivation-trace-76}
 
 Model A: \texttt{skúflō} → \texttt{skóflō} → \texttt{skóflu} →
 \texttt{ʃóflu} → \texttt{ʃófl} → \texttt{sċófl} → \texttt{sċofl}
@@ -18494,7 +18758,7 @@ PNWGmcFinalLongORaising}.
 
 Derivation: \emph{*skáwōjaną} \textgreater{} \emph{sċēawian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-76}
+\subsection{Derivation trace}\label{derivation-trace-77}
 
 Model A: \texttt{skáwōjaną} → \texttt{skáwōjan} → \texttt{skḗawōjan} →
 \texttt{skḗawōjąn} → \texttt{ʃḗawōjąn} → \texttt{ʃḗawējąn} →
@@ -18502,7 +18766,7 @@ Model A: \texttt{skáwōjaną} → \texttt{skáwōjan} → \texttt{skḗawōjan}
 \texttt{ʃḗawian} → \texttt{sċḗawian} → \texttt{sċēawian}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-52}
+evidence}\label{reconstruction-and-comparative-evidence-53}
 
 Orel and Kroonen cite a Class II verb of the type
 {\emph{*skawōjan-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skawojan@\iventry{*skawōjan-}{}},
@@ -18519,7 +18783,7 @@ records the later West Saxon variant
 for the same prehistoric singleton quantity
 (\citeproc{ref-SieversBrunner1965}{Brunner 1965, 106--7}).
 
-\subsection{Old English evidence}\label{old-english-evidence-54}
+\subsection{Old English evidence}\label{old-english-evidence-55}
 
 The held fourth edition of Bright's reader contains
 {\emph{scēawian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sceawian@\iventry{scēawian}{}}
@@ -18534,7 +18798,7 @@ Cassidy/Ringler edition. The sources use
 `show' supplies CAPR's normalized spelling.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-53}
+English}\label{development-to-old-english-54}
 
 From
 \Recon{skáwōjaną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skawojana@\iventry{*skáwōjaną}{}}
@@ -18580,13 +18844,13 @@ articulation.
 
 Derivation: \emph{*slḗpaną} \textgreater{} \emph{slǣpan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-77}
+\subsection{Derivation trace}\label{derivation-trace-78}
 
 Model A: \texttt{slḗpaną} → \texttt{slāpaną} → \texttt{slāpan} →
 \texttt{slǣpan} → \texttt{slǣpąn} → \texttt{slǣpan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-53}
+evidence}\label{reconstruction-and-comparative-evidence-54}
 
 Kroonen preserves the comparative verb as \emph{*slēpan-}, and Fulk
 cites the same family under root \emph{*slēb-}
@@ -18594,7 +18858,7 @@ cites the same family under root \emph{*slēb-}
 2018, 120}). The derivational input \Recon{slḗpaną} `sleep' is the
 infinitive-style form used here for that inherited sleep-verb.
 
-\subsection{Old English evidence}\label{old-english-evidence-55}
+\subsection{Old English evidence}\label{old-english-evidence-56}
 
 Clark Hall gives
 {\emph{slæpan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!slaepan@\iventry{slæpan}{}}
@@ -18611,7 +18875,7 @@ represented here is therefore the normalized infinitive \emph{slǣpan}
 `sleep'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-54}
+English}\label{development-to-old-english-55}
 
 From \Recon{slḗpaną} `sleep', Northwest Germanic lowering gives
 \Recon{slǣpaną} `sleep'. The later OE tail developments then yield
@@ -18644,14 +18908,14 @@ this row represents the verb \emph{slǣpan} `sleep', whereas \emph{slǣp}
 
 Derivation: \emph{*smérwijaną} \textgreater{} \emph{smierwan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-78}
+\subsection{Derivation trace}\label{derivation-trace-79}
 
 Model A: \texttt{smérwijaną} → \texttt{smérwijan} → \texttt{sméorwijan}
 → \texttt{sméorwijąn} → \texttt{sméorwjąn} → \texttt{smíerwjąn} →
 \texttt{smíerwjan} → \texttt{smíerwan} → \texttt{smierwan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-54}
+evidence}\label{reconstruction-and-comparative-evidence-55}
 
 Kroonen gives the comparative headword as \emph{*smerwjan-}
 (\citeproc{ref-Kroonen2013}{Kroonen 2013}). Ringe and Taylor instead
@@ -18666,7 +18930,7 @@ derivational input \Recon{smérwijaną} `smear' therefore represents the
 Kroonen-aligned PGmc layer, while the later-stage dialect split belongs
 to a different chronological level.
 
-\subsection{Old English evidence}\label{old-english-evidence-56}
+\subsection{Old English evidence}\label{old-english-evidence-57}
 
 The target represented here is the West Saxon citation form
 {\emph{smierwan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!smierwan@\iventry{smierwan}{}}
@@ -18680,7 +18944,7 @@ and preterite \emph{smyrode} (\citeproc{ref-Campbell1959}{Campbell
 \citeproc{ref-BrightCassidyRingler1971}{Bright 1971}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-55}
+English}\label{development-to-old-english-56}
 
 From \Recon{smérwijaną} `smear', breaking before \emph{r + consonant}
 yields \emph{eo}, and later i-umlaut produces \emph{ie}. The result is
@@ -18712,7 +18976,7 @@ family:
 
 Derivation: \emph{*súrgō} \textgreater{} \emph{sorg} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-79}
+\subsection{Derivation trace}\label{derivation-trace-80}
 
 Model A: \texttt{súrgō} → \texttt{sórgō} → \texttt{sórgu} →
 \texttt{sórg} → \texttt{sorg}
@@ -18747,14 +19011,14 @@ The comparative economy argument and its limits are developed in
 Derivation: citation reconstruction \emph{*sáiwalō}; form followed here
 \emph{*sáiwalǭ} \textgreater{} \emph{sāwle} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-80}
+\subsection{Derivation trace}\label{derivation-trace-81}
 
 Model A: \texttt{sáiwalǭ} → \texttt{sāwalǭ} → \texttt{sāwalā} →
 \texttt{sāwælā} → \texttt{sāwælǣ} → \texttt{sāwlǣ} → \texttt{sāwlæ} →
 \texttt{sāwle}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-55}
+evidence}\label{reconstruction-and-comparative-evidence-56}
 
 The feminine soul formation is represented by Orel's \emph{*saiwalō} and
 Kroonen's \emph{*saiwalō-}. Orel's sea/sacred-lake account and the
@@ -18770,7 +19034,7 @@ accusative
 The latter is an inherited inflectional reconstruction in CAPR notation,
 not a quotation of a dictionary's whole accented accusative.
 
-\subsection{Old English evidence}\label{old-english-evidence-57}
+\subsection{Old English evidence}\label{old-english-evidence-58}
 
 Luke12:20 supplies the selected accusative: \emph{hig feccað þine sawle
 fram þe}, `they will demand your soul from you'. Skeat prints it in the
@@ -18790,7 +19054,7 @@ argument deserves separate weight from such spellings
 (\citeproc{ref-Fulk2010}{Fulk 2010, 133--39}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-56}
+English}\label{development-to-old-english-57}
 
 Monophthongization of atomic stressed \emph{ai} gives long \emph{ā}.
 Unstressed brightening and restoration lead to
@@ -18847,7 +19111,7 @@ to an unchanged whole paradigm.
 
 Derivation: \emph{*sḗaną} \textgreater{} \emph{sāwan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-81}
+\subsection{Derivation trace}\label{derivation-trace-82}
 
 Model A: \texttt{sḗaną} → \texttt{sāaną} → \texttt{sāan} →
 \texttt{sāwan} → \texttt{sāwąn} → \texttt{sāwan}
@@ -18899,13 +19163,13 @@ phonetic insertion between the two low vowels
 
 Derivation: \emph{*spánnaną} \textgreater{} \emph{spannan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-82}
+\subsection{Derivation trace}\label{derivation-trace-83}
 
 Model A: \texttt{spánnaną} → \texttt{spánnan} → \texttt{spánnąn} →
 \texttt{spánnan} → \texttt{spannan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-56}
+evidence}\label{reconstruction-and-comparative-evidence-57}
 
 Kroonen cites the inherited verb as \emph{*spannan-}, with OE
 {\emph{spannan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!spannan@\iventry{spannan}{}}
@@ -18913,7 +19177,7 @@ Kroonen cites the inherited verb as \emph{*spannan-}, with OE
 2013}). The derivational input \Recon{spánnaną} `span' is the
 infinitive-style form used here for that same verbal lexeme.
 
-\subsection{Old English evidence}\label{old-english-evidence-58}
+\subsection{Old English evidence}\label{old-english-evidence-59}
 
 Clark Hall lists noun \emph{spann} and verb
 {\emph{spannan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!spannan@\iventry{spannan}{}}
@@ -18923,7 +19187,7 @@ Clark Hall lists noun \emph{spann} and verb
 the strong-verb infinitive, not the noun.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-57}
+English}\label{development-to-old-english-58}
 
 From \Recon{spánnaną} `span', the final nasal ending is lost and the
 regular OE weak-tail steps surface
@@ -18947,13 +19211,13 @@ material. The form represented here is the verb
 
 Derivation: \emph{*spárrô} \textgreater{} \emph{spearra} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-83}
+\subsection{Derivation trace}\label{derivation-trace-84}
 
 Model A: \texttt{spárrô} → \texttt{spærrô} → \texttt{spearrô} →
 \texttt{spearra}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-57}
+evidence}\label{reconstruction-and-comparative-evidence-58}
 
 Kroonen and Orel place this noun in the beam or rafter set
 \emph{*spar(r)an-}, with cognates such as Old Saxon and Old High German
@@ -18963,7 +19227,7 @@ Kroonen and Orel place this noun in the beam or rafter set
 \Recon{spárrô} `spar' is the OE-facing nominal form used here for that
 same lexeme.
 
-\subsection{Old English evidence}\label{old-english-evidence-59}
+\subsection{Old English evidence}\label{old-english-evidence-60}
 
 The noun is
 {\emph{spearra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!spearra@\iventry{spearra}{}}
@@ -18971,7 +19235,7 @@ The noun is
 \emph{sperran} `to bar', which does not belong to this row.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-58}
+English}\label{development-to-old-english-59}
 
 From \Recon{spárrô} `spar', Anglo-Frisian brightening gives
 \Recon{spærrô} `spar', and OE breaking before geminate \emph{rr} yields
@@ -19000,7 +19264,7 @@ This entry concerns the noun
 Derivation: citation reconstruction \emph{*spénnilō}; form followed here
 \emph{*spénnilǭ} \textgreater{} \emph{spinle} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-84}
+\subsection{Derivation trace}\label{derivation-trace-85}
 
 Model A: \texttt{spénnilǭ} → \texttt{spénnilā} → \texttt{spénnilǣ} →
 \texttt{spinnilǣ} → \texttt{spinnlǣ} → \texttt{spinlǣ} → \texttt{spinlæ}
@@ -19096,14 +19360,14 @@ second productive heavy-root deletion.
 
 Derivation: \emph{*stéllijaną} \textgreater{} \emph{stillan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-85}
+\subsection{Derivation trace}\label{derivation-trace-86}
 
 Model A: \texttt{stéllijaną} → \texttt{stéllijan} → \texttt{stéllijąn} →
 \texttt{stélljąn} → \texttt{stilljąn} → \texttt{stilljan} →
 \texttt{stillan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-58}
+evidence}\label{reconstruction-and-comparative-evidence-59}
 
 The wider West Germanic family includes adjective
 {\emph{still}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!still@\iventry{still}{}}
@@ -19112,7 +19376,7 @@ The wider West Germanic family includes adjective
 \Recon{stéllijaną} `still' represents the verbal j-formation used for
 the OE row.
 
-\subsection{Old English evidence}\label{old-english-evidence-60}
+\subsection{Old English evidence}\label{old-english-evidence-61}
 
 Clark Hall gives \emph{stillan} as the verb and separately
 {\emph{stille}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!stille@\iventry{stille}{}}
@@ -19123,7 +19387,7 @@ family under \emph{ge-stillan} `still, stop' and related forms
 Old English form here is the verb \emph{stillan}, not the adjective.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-59}
+English}\label{development-to-old-english-60}
 
 As a heavy-stem Class I weak verb, \Recon{stéllijaną} `still' undergoes
 the expected syncope and i-umlaut, and later loss of \emph{j} after a
@@ -19147,13 +19411,13 @@ is the verb represented here, while
 
 Derivation: \emph{*súmaraz} \textgreater{} \emph{sumer} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-86}
+\subsection{Derivation trace}\label{derivation-trace-87}
 
 Model A: \texttt{súmaraz} → \texttt{súmara} → \texttt{súmar} →
 \texttt{súmær} → \texttt{súmer} → \texttt{sumer}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-59}
+evidence}\label{reconstruction-and-comparative-evidence-60}
 
 Kroonen gives the lexeme as \emph{*sumara-}, and Ringe and Taylor
 likewise use \Recon{sumaraz} `summer', while Orel preserves an alternate
@@ -19163,7 +19427,7 @@ likewise use \Recon{sumaraz} `summer', while Orel preserves an alternate
 \Recon{súmaraz} `summer' follows the \emph{*a} vocalism that underlies
 the regular development represented here.
 
-\subsection{Old English evidence}\label{old-english-evidence-61}
+\subsection{Old English evidence}\label{old-english-evidence-62}
 
 Clark Hall gives
 {\emph{sumor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sumor@\iventry{sumor}{}}
@@ -19185,7 +19449,7 @@ tradition therefore preserves both
 \emph{e}.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-60}
+English}\label{development-to-old-english-61}
 
 From \Recon{súmaraz} `summer', loss of final \emph{-az} is followed by
 fronting and merger in the unstressed second syllable, yielding
@@ -19220,14 +19484,14 @@ English (\citeproc{ref-ClarkHall1960}{Clark Hall 1960};
 
 Derivation: \emph{*súndrōjaną} \textgreater{} \emph{sundrian} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-87}
+\subsection{Derivation trace}\label{derivation-trace-88}
 
 Model A: \texttt{súndrōjaną} → \texttt{súndrōjan} → \texttt{súndrōjąn} →
 \texttt{súndrējąn} → \texttt{súndrejąn} → \texttt{súndrejan} →
 \texttt{súndreian} → \texttt{súndrian} → \texttt{sundrian}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-60}
+evidence}\label{reconstruction-and-comparative-evidence-61}
 
 Orel distinguishes three related formations: adverbial \Recon{sunþraz}
 `asunder' \textgreater{}
@@ -19246,7 +19510,7 @@ Kluge-Seebold aligns the cognate set with German
 `separate', so this entry belongs with the Class II verb, not the adverb
 (\citeproc{ref-KlugeSeebold2011}{Kluge 2011}).
 
-\subsection{Old English evidence}\label{old-english-evidence-62}
+\subsection{Old English evidence}\label{old-english-evidence-63}
 
 Clark Hall and Bosworth-Toller list \emph{sundrian} `sunder' and
 \emph{syndrian} `sunder' separately from adverbial \emph{sundor}
@@ -19256,7 +19520,7 @@ Clark Hall and Bosworth-Toller list \emph{sundrian} `sunder' and
 is therefore the weak verb \emph{sundrian} `sunder'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-61}
+English}\label{development-to-old-english-62}
 
 From \Recon{súndrōjaną} `sunder', the Class II weak-verb suffix yields
 regular OE \emph{-ian}, producing \emph{sundrian} `sunder'. Because this
@@ -19283,14 +19547,14 @@ Class II verb \emph{sundrian} (\citeproc{ref-Orel2003}{Orel 2003};
 
 Derivation: \emph{*swálwōn} \textgreater{} \emph{swealwe} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-88}
+\subsection{Derivation trace}\label{derivation-trace-89}
 
 Model A: \texttt{swálwōn} → \texttt{swálwǭ} → \texttt{swálwā} →
 \texttt{swælwā} → \texttt{swælwǣ} → \texttt{swealwǣ} → \texttt{swealwæ}
 → \texttt{swealwe}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-61}
+evidence}\label{reconstruction-and-comparative-evidence-62}
 
 Kroonen gives the bird name as \emph{*swalwōn-}, and Ringe and Taylor
 cite the later West Germanic stage \Recon{swalwa} `swallow', from which
@@ -19303,7 +19567,7 @@ West Saxon
 selected etymological comparison belongs to the swallow-bird family, not
 to the verb \emph{swelgan}.
 
-\subsection{Old English evidence}\label{old-english-evidence-63}
+\subsection{Old English evidence}\label{old-english-evidence-64}
 
 Clark Hall records \emph{swealwe (a, o)} as the noun headword
 (\citeproc{ref-ClarkHall1960}{Clark Hall 1960}). Campbell and Brunner
@@ -19314,7 +19578,7 @@ here (\citeproc{ref-Campbell1959}{Campbell 1959};
 \citeproc{ref-SieversBrunner1965}{Brunner 1965}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-62}
+English}\label{development-to-old-english-63}
 
 From \Recon{swálwōn} `swallow', brightening yields \emph{*swælw-}, and
 breaking before \emph{lw} gives \emph{*swealw-}. The later noun ending
@@ -19332,12 +19596,12 @@ Taylor 2014, 200}; \citeproc{ref-Kroonen2013}{Kroonen 2013, 535}).
 Derivation: citation reconstruction \emph{*swī́ną}; form followed here
 \emph{*swī́ną} \textgreater{} \emph{swīn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-89}
+\subsection{Derivation trace}\label{derivation-trace-90}
 
 Model A: \texttt{swḯną} → \texttt{swḯn} → \texttt{swīn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-62}
+evidence}\label{reconstruction-and-comparative-evidence-63}
 
 Kroonen cites the noun as \emph{*swina-} `pig'
 (\citeproc{ref-Kroonen2013}{Kroonen 2013}). The selected comparative
@@ -19345,7 +19609,7 @@ form here is the bare neuter citation cell \Recon{swī́ną} `swine', which
 matches the singular noun aimed at in Old English rather than an oblique
 stem form.
 
-\subsection{Old English evidence}\label{old-english-evidence-64}
+\subsection{Old English evidence}\label{old-english-evidence-65}
 
 Clark Hall records \emph{swin (y)} as the ordinary noun headword
 (\citeproc{ref-ClarkHall1960}{Clark Hall 1960}). The target here is that
@@ -19353,7 +19617,7 @@ singular citation form \emph{swīn} `swine', not a plural glossed in
 Modern English as \emph{swine}.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-63}
+English}\label{development-to-old-english-64}
 
 From derivational input \Recon{swī́ną} `swine', loss of the final nasal
 vowel yields
@@ -19375,11 +19639,11 @@ represent the same lexical form.
 
 Derivation: \emph{*θár} \textgreater{} \emph{þǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-90}
+\subsection{Derivation trace}\label{derivation-trace-91}
 
 Model A: \texttt{θár} → \texttt{θār} → \texttt{θǣr} → \texttt{þǣr}
 
-\subsection{Old English evidence}\label{old-english-evidence-65}
+\subsection{Old English evidence}\label{old-english-evidence-66}
 
 Old English
 {\emph{þǣr}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!thaer@\iventry{þǣr}{}}
@@ -19395,7 +19659,7 @@ lexical and dialect forms, rather than diplomatic transcriptions of
 individual manuscripts.
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-63}
+evidence}\label{reconstruction-and-comparative-evidence-64}
 
 Kroonen reconstructs
 \Recon{þar}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!thar@\iventry{*þar}{}}
@@ -19419,7 +19683,7 @@ contrast to support lengthening in monosyllables ending in inherited
 \emph{r} (\citeproc{ref-Hill2017}{Hill 2017, 142--48}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-64}
+English}\label{development-to-old-english-65}
 
 The adopted derivation applies
 \hyperref[rule-PNWGmcMonosyllabicFinalRLengthening]{SC112, stressed
@@ -19449,14 +19713,14 @@ cannot independently order SC015 relative to lengthening.
 
 Derivation: \emph{*θánkijaną} \textgreater{} \emph{þenċan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-91}
+\subsection{Derivation trace}\label{derivation-trace-92}
 
 Model A: \texttt{θánkijaną} → \texttt{θánkijan} → \texttt{θánkijąn} →
 \texttt{θánkjąn} → \texttt{θánʧjąn} → \texttt{θenʧjąn} →
 \texttt{θenʧjan} → \texttt{θenʧan} → \texttt{þenċan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-64}
+evidence}\label{reconstruction-and-comparative-evidence-65}
 
 Kroonen gives the verb as \emph{*þankjan-} `to think', and Ringe and
 Taylor cite fully inflected \Recon{þankijaną} `think' beside OE
@@ -19465,7 +19729,7 @@ Taylor cite fully inflected \Recon{þankijaną} `think' beside OE
 \Recon{þankaz} `think' belongs only to the wider derivational
 background.
 
-\subsection{Old English evidence}\label{old-english-evidence-66}
+\subsection{Old English evidence}\label{old-english-evidence-67}
 
 Bosworth-Toller preserves the verb under \emph{þencan} `think' /
 \emph{geþencan} `think', and the citation form here is the ordinary
@@ -19473,7 +19737,7 @@ infinitive \emph{þenċan} `think'
 (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-65}
+English}\label{development-to-old-english-66}
 
 From \Recon{θánkijaną} `think', palatalization before \emph{*j} and
 i-umlaut produce \emph{þenċan} `think'. The infinitive is therefore a
@@ -19494,13 +19758,13 @@ Campbell's assibilation discussion uses the same verb \emph{þencan}
 
 Derivation: \emph{*θúrnaz} \textgreater{} \emph{þorn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-92}
+\subsection{Derivation trace}\label{derivation-trace-93}
 
 Model A: \texttt{θúrnaz} → \texttt{θórnaz} → \texttt{θórna} →
 \texttt{θórn} → \texttt{þórn} → \texttt{þorn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-65}
+evidence}\label{reconstruction-and-comparative-evidence-66}
 
 Kroonen gives \emph{*þurna-} `thorn, briar', while Orel preserves the
 masculine pair \Recon{þurnuz} `thorn' and \Recon{þurnaz} `thorn'
@@ -19508,7 +19772,7 @@ masculine pair \Recon{þurnuz} `thorn' and \Recon{þurnaz} `thorn'
 2003}). The derivational input \Recon{θúrnaz} `thorn' belongs to that
 same comparative family.
 
-\subsection{Old English evidence}\label{old-english-evidence-67}
+\subsection{Old English evidence}\label{old-english-evidence-68}
 
 Bright lists \emph{þorn} `thorn' (m.) and Clark Hall likewise treats
 \emph{þorn} `thorn' as the ordinary noun headword
@@ -19516,7 +19780,7 @@ Bright lists \emph{þorn} `thorn' (m.) and Clark Hall likewise treats
 \citeproc{ref-ClarkHall1960}{Clark Hall 1960}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-66}
+English}\label{development-to-old-english-67}
 
 The inherited stem shows regular lowering of \emph{u} to \emph{o} before
 \emph{r}, and final loss yields \emph{þorn} `thorn'. The noun is
@@ -19537,13 +19801,13 @@ Old English target itself is simply the citation form \emph{þorn}
 
 Derivation: \emph{*θánxtē} \textgreater{} \emph{þōhte} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-93}
+\subsection{Derivation trace}\label{derivation-trace-94}
 
 Model A: \texttt{θánxtē} → \texttt{θãxtē} → \texttt{θōxtē} →
 \texttt{θōxte} → \texttt{þōhte}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-66}
+evidence}\label{reconstruction-and-comparative-evidence-67}
 
 The derivational input is the class I weak preterite third singular of
 the verb `think', PGmc
@@ -19601,7 +19865,7 @@ rounding phonology does not explain the connector's absence. The
 inherited reconstruction is secure within this account while that
 formation-level premise remains qualified.
 
-\subsection{Old English evidence}\label{old-english-evidence-68}
+\subsection{Old English evidence}\label{old-english-evidence-69}
 
 West Saxon
 {\emph{þōhte}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!thohte@\iventry{þōhte}{}}
@@ -19621,7 +19885,7 @@ Frisian counterpart
 English innovation.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-67}
+English}\label{development-to-old-english-68}
 
 The diagnostic root-vowel history consists of nasal loss and rounding.
 Loss of the nasal before the dorsal fricative nasalizes and lengthens
@@ -19666,19 +19930,19 @@ entailment to an independently demonstrated ordering. See
 Derivation: citation reconstruction \emph{*tī́diz}; form followed here
 \emph{*tī́diz} \textgreater{} \emph{tīd} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-94}
+\subsection{Derivation trace}\label{derivation-trace-95}
 
 Model A: \texttt{tḯdiz} → \texttt{tḯdi} → \texttt{tḯd} → \texttt{tīd}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-67}
+evidence}\label{reconstruction-and-comparative-evidence-68}
 
 Kroonen gives \emph{*tīdi-} `time', and Orel's \Recon{tīđiz} `tide'
 points to the same feminine noun (\citeproc{ref-Kroonen2013}{Kroonen
 2013}; \citeproc{ref-Orel2003}{Orel 2003}). The related verb
 \emph{tīdan} `happen' is separate.
 
-\subsection{Old English evidence}\label{old-english-evidence-69}
+\subsection{Old English evidence}\label{old-english-evidence-70}
 
 Bright records \emph{tīd} `tide' with singular \emph{tīde} `tide' and
 plural \emph{tīda} `tides', and Clark Hall treats \emph{tīd} `tide' as
@@ -19687,7 +19951,7 @@ the ordinary noun `time, period, season'
 \citeproc{ref-ClarkHall1960}{Clark Hall 1960, 309}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-68}
+English}\label{development-to-old-english-69}
 
 From \Recon{tī́diz} `tide', final \emph{z} is lost and the high final
 vowel drops, leaving \emph{tīd} `tide'. The development is
@@ -19706,13 +19970,13 @@ English \emph{tide} can also lead to the separate weak verb \emph{tīdan}
 
 Derivation: \emph{*táikną} \textgreater{} \emph{tācn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-95}
+\subsection{Derivation trace}\label{derivation-trace-96}
 
 Model A: \texttt{táikną} → \texttt{táikn} → \texttt{tākn} →
 \texttt{tācn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-68}
+evidence}\label{reconstruction-and-comparative-evidence-69}
 
 Kroonen cites \emph{*taikna-} and Orel \Recon{taiknan} `token' for the
 noun `sign, token' (\citeproc{ref-Kroonen2013}{Kroonen 2013};
@@ -19720,7 +19984,7 @@ noun `sign, token' (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 \Recon{táikną} `token' is the simple citation-form noun used for the
 derivation.
 
-\subsection{Old English evidence}\label{old-english-evidence-70}
+\subsection{Old English evidence}\label{old-english-evidence-71}
 
 Campbell and Sievers-Brunner preserve both unbroken \emph{tācn} `token'
 and broken \emph{tācen} `token', with oblique \emph{tācnes} `token'
@@ -19728,7 +19992,7 @@ remaining unbroken (\citeproc{ref-Campbell1959}{Campbell 1959};
 \citeproc{ref-SieversBrunner1965}{Brunner 1965}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-69}
+English}\label{development-to-old-english-70}
 
 Monophthongization of \emph{ai} yields \emph{ā}, and loss of the final
 nasal vowel leaves \emph{tācn} `token'. The unbroken form is therefore a
@@ -19750,12 +20014,12 @@ that does not displace the older unbroken form
 
 Derivation: \emph{*tūną} \textgreater{} \emph{tūn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-96}
+\subsection{Derivation trace}\label{derivation-trace-97}
 
 Model A: \texttt{tūną} → \texttt{tūn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-69}
+evidence}\label{reconstruction-and-comparative-evidence-70}
 
 Kroonen cites \emph{*tūna-} `fenced area', while Orel gives
 \Recon{tūnan} `town' and \Recon{tūnaz} `town'
@@ -19763,14 +20027,14 @@ Kroonen cites \emph{*tūna-} `fenced area', while Orel gives
 2003, 452}). The derivational input \Recon{tūną} `town' is the simple
 citation-form noun used in the derivation.
 
-\subsection{Old English evidence}\label{old-english-evidence-71}
+\subsection{Old English evidence}\label{old-english-evidence-72}
 
 Clark Hall records \emph{tūn} `town' as the ordinary headword
 `enclosure, yard, village, town' (\citeproc{ref-ClarkHall1960}{Clark
 Hall 1960}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-70}
+English}\label{development-to-old-english-71}
 
 The inherited long \emph{ū} is preserved, and loss of the final nasal
 vowel yields \emph{tūn} `town' regularly
@@ -19790,13 +20054,13 @@ direct citation form \emph{tūn} `town', not an oblique \Recon{tūnăn}
 
 Derivation: \emph{*wádaną} \textgreater{} \emph{wadan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-97}
+\subsection{Derivation trace}\label{derivation-trace-98}
 
 Model A: \texttt{wádaną} → \texttt{wádan} → \texttt{wædan} →
 \texttt{wadan} → \texttt{wadąn} → \texttt{wadan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-70}
+evidence}\label{reconstruction-and-comparative-evidence-71}
 
 Campbell and Ringe and Taylor describe A-restoration before a following
 back vowel, and Luick explicitly includes
@@ -19806,7 +20070,7 @@ back vowel, and Luick explicitly includes
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014};
 \citeproc{ref-Luick1914}{Luick 1914-\/-1940, 239}).
 
-\subsection{Old English evidence}\label{old-english-evidence-72}
+\subsection{Old English evidence}\label{old-english-evidence-73}
 
 Clark Hall gives
 {\emph{wadan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!wadan@\iventry{wadan}{}}
@@ -19816,7 +20080,7 @@ Bright lists the same infinitive in the strong-verb paradigm
 \citeproc{ref-BrightCassidyRingler1971}{Bright 1971}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-71}
+English}\label{development-to-old-english-72}
 
 From \Recon{wádaną} `wade', Anglo-Frisian brightening first gives
 \Recon{wædaną} `wade'. A-restoration before the back-vocalic infinitive
@@ -19839,20 +20103,20 @@ output.
 
 Derivation: \emph{*wérpaną} \textgreater{} \emph{weorpan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-98}
+\subsection{Derivation trace}\label{derivation-trace-99}
 
 Model A: \texttt{wérpaną} → \texttt{wérpan} → \texttt{wéorpan} →
 \texttt{wéorpąn} → \texttt{wéorpan} → \texttt{weorpan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-71}
+evidence}\label{reconstruction-and-comparative-evidence-72}
 
 Ringe and Taylor distinguish preterite \Recon{warp} `warp' from
 infinitive \Recon{werpana} `warp', and the derivational input here is
 the verbal form \Recon{wérpaną} `warp'
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014}).
 
-\subsection{Old English evidence}\label{old-english-evidence-73}
+\subsection{Old English evidence}\label{old-english-evidence-74}
 
 Clark Hall records \emph{weorpan} as the strong verb headword and
 separately lists \emph{wearp} as both noun and preterite. Bright gives
@@ -19861,7 +20125,7 @@ the paradigm \emph{weorpan, wearp, wurpon, worpen}
 \citeproc{ref-BrightCassidyRingler1971}{Bright 1971}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-72}
+English}\label{development-to-old-english-73}
 
 Breaking before \emph{r + C} yields \emph{weor-}, and the infinitive
 develops regularly to \emph{weorpan}
@@ -19881,13 +20145,13 @@ target is the infinitive \emph{weorpan}.
 
 Derivation: \emph{*wáskaną} \textgreater{} \emph{wascan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-99}
+\subsection{Derivation trace}\label{derivation-trace-100}
 
 Model A: \texttt{wáskaną} → \texttt{wáskan} → \texttt{wæskan} →
 \texttt{waskan} → \texttt{waskąn} → \texttt{waskan} → \texttt{wascan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-72}
+evidence}\label{reconstruction-and-comparative-evidence-73}
 
 Kroonen cites \emph{*waskan-}, Orel \Recon{waskanan} `wash', and Ringe
 and Taylor likewise derive Old English \emph{wascan} from the same verb
@@ -19895,7 +20159,7 @@ family (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 \citeproc{ref-Orel2003}{Orel 2003, 489};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 142}).
 
-\subsection{Old English evidence}\label{old-english-evidence-74}
+\subsection{Old English evidence}\label{old-english-evidence-75}
 
 Clark Hall heads the verb as \emph{wascan} `wash', while Sievers-Brunner
 also notes the variant \emph{wæscan} `wash'
@@ -19903,7 +20167,7 @@ also notes the variant \emph{wæscan} `wash'
 \citeproc{ref-SieversBrunner1965}{Brunner 1965}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-73}
+English}\label{development-to-old-english-74}
 
 From \Recon{wáskaną} `wash', brightening gives \Recon{wæskaną} `wash'.
 A-restoration before the \emph{sC} cluster restores \emph{a}, and medial
@@ -19926,14 +20190,14 @@ entry.
 
 Derivation: \emph{*wáxsaną} \textgreater{} \emph{weaxan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-100}
+\subsection{Derivation trace}\label{derivation-trace-101}
 
 Model A: \texttt{wáxsaną} → \texttt{wáxsan} → \texttt{wæxsan} →
 \texttt{weaxsan} → \texttt{weaxsąn} → \texttt{weaxsan} →
 \texttt{weaXSan} → \texttt{weaxan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-73}
+evidence}\label{reconstruction-and-comparative-evidence-74}
 
 Kroonen cites the verb as \emph{*wahs(j)an-}, Orel as \Recon{waxsanan}
 `wax', and Ringe and Taylor discuss the prehistory of Old English
@@ -19941,7 +20205,7 @@ Kroonen cites the verb as \emph{*wahs(j)an-}, Orel as \Recon{waxsanan}
 (\citeproc{ref-Kroonen2013}{Kroonen 2013}; \citeproc{ref-Orel2003}{Orel
 2003, 478}; \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014}).
 
-\subsection{Old English evidence}\label{old-english-evidence-75}
+\subsection{Old English evidence}\label{old-english-evidence-76}
 
 Clark Hall gives \emph{weaxan} `wax' as the verb headword and separately
 records bare \emph{wax} `wax' as a preterite form; Bright likewise
@@ -19950,7 +20214,7 @@ treats \emph{weaxan} `wax' as the infinitive
 \citeproc{ref-BrightCassidyRingler1971}{Bright 1971}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-74}
+English}\label{development-to-old-english-75}
 
 From \Recon{wáxsaną} `wax', brightening and breaking yield \emph{weax-},
 and the infinitive develops regularly to \emph{weaxan}. The cluster is
@@ -19973,13 +20237,13 @@ lexical or paradigm slots.
 
 Derivation: \emph{*wégaz} \textgreater{} \emph{weġ} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-101}
+\subsection{Derivation trace}\label{derivation-trace-102}
 
 Model A: \texttt{wégaz} → \texttt{wéga} → \texttt{wég} → \texttt{wéʝ} →
 \texttt{wéj} → \texttt{wéġ} → \texttt{weġ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-74}
+evidence}\label{reconstruction-and-comparative-evidence-75}
 
 Kroonen cites the noun as \emph{*wega-} `way, road', while the selected
 derivational form here is nominative-singular \Recon{wégaz} `way'
@@ -19990,7 +20254,7 @@ palatal \emph{weġ} `way' and inflected \emph{wegas} / \emph{wegum}
 \citeproc{ref-HoggGrammar1992}{Hogg 1992a};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 341}).
 
-\subsection{Old English evidence}\label{old-english-evidence-76}
+\subsection{Old English evidence}\label{old-english-evidence-77}
 
 The Old English singular is the ordinary noun \emph{weg} `way', here
 normalized as \emph{weġ} `way' to show the palatal final. The
@@ -20000,7 +20264,7 @@ contrasting plural and oblique forms \emph{wegas} `ways', \emph{wegum}
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 341}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-75}
+English}\label{development-to-old-english-76}
 
 From \Recon{wégaz} `way', final \emph{*z} is lost and the weak tail
 apocopates, leaving word-final \emph{*g} after a front vowel. In that
@@ -20024,12 +20288,12 @@ evidence for `way'.
 
 Derivation: \emph{*wḗpną} \textgreater{} \emph{wǣpn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-102}
+\subsection{Derivation trace}\label{derivation-trace-103}
 
 Model A: \texttt{wḗpną} → \texttt{wāpną} → \texttt{wāpn} → \texttt{wǣpn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-75}
+evidence}\label{reconstruction-and-comparative-evidence-76}
 
 Kroonen reconstructs a double-stem noun \emph{*wēbna-} \textasciitilde{}
 \emph{*wēpna-} and cites OE \emph{wæpn} `weapon' among its reflexes
@@ -20037,7 +20301,7 @@ Kroonen reconstructs a double-stem noun \emph{*wēbna-} \textasciitilde{}
 \Recon{wḗpną} `weapon' represents the unbroken citation-form noun rather
 than the later broken simplex.
 
-\subsection{Old English evidence}\label{old-english-evidence-77}
+\subsection{Old English evidence}\label{old-english-evidence-78}
 
 Campbell's cluster-noun discussion preserves unbroken \emph{wépn}
 `weapon' beside broken \emph{wépen} `weapon'-type forms
@@ -20051,7 +20315,7 @@ compounds and related spellings
 \citeproc{ref-ClarkHall1960}{Clark Hall 1960, 355}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-76}
+English}\label{development-to-old-english-77}
 
 Northwest Germanic lowering gives \emph{wǣpn} `weapon', and loss of the
 final nasal vowel leaves the unbroken cluster word-finally. The Old
@@ -20076,12 +20340,12 @@ remains the regular unbroken oblique comparator
 
 Derivation: \emph{*wéstą} \textgreater{} \emph{west} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-103}
+\subsection{Derivation trace}\label{derivation-trace-104}
 
 Model A: \texttt{wéstą} → \texttt{wést} → \texttt{west}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-76}
+evidence}\label{reconstruction-and-comparative-evidence-77}
 
 Orel distinguishes a source-labelled neuter \emph{*westan} from the
 directional \emph{*westanē̆} formation. They are related words, not
@@ -20100,7 +20364,7 @@ reported by Orel remain qualified comparative evidence
 \citeproc{ref-Orel2003}{Orel 2003, 459}). They do not require treating
 the neuter base as the former selected from-the-west derivative.
 
-\subsection{Old English evidence}\label{old-english-evidence-78}
+\subsection{Old English evidence}\label{old-english-evidence-79}
 
 {\emph{west}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!west@\iventry{west}{}}
 `west, westwards' is an ordinary attested Old English adverb. Toller
@@ -20124,7 +20388,7 @@ target is an evidential correction, not a claim that the wider
 directional paradigm is solved.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-77}
+English}\label{development-to-old-english-78}
 
 The selected
 \Recon{wéstą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!westa@\iventry{*wéstą}{}}
@@ -20150,7 +20414,7 @@ depend on resolving those wider questions.
 
 Derivation: \emph{*wéθruz} \textgreater{} \emph{weþer} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-104}
+\subsection{Derivation trace}\label{derivation-trace-105}
 
 Model A: \texttt{wéθruz} → \texttt{wéθru} → \texttt{wéθr} →
 \texttt{wéθer} → \texttt{wéþer} → \texttt{weþer}
@@ -20225,11 +20489,11 @@ masculine \emph{u}-stem reconstruction.
 
 Derivation: \emph{*xwár} \textgreater{} \emph{hwǣr} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-105}
+\subsection{Derivation trace}\label{derivation-trace-106}
 
 Model A: \texttt{xwár} → \texttt{xwār} → \texttt{xwǣr} → \texttt{hwǣr}
 
-\subsection{Old English evidence}\label{old-english-evidence-79}
+\subsection{Old English evidence}\label{old-english-evidence-80}
 
 Clark Hall records
 {\emph{hwǣr}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hwaer@\iventry{hwǣr}{}}
@@ -20243,7 +20507,7 @@ alone. The macrons belong to normalized scholarly forms; they do not
 imply that every manuscript token explicitly marks quantity.
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-77}
+evidence}\label{reconstruction-and-comparative-evidence-78}
 
 Kroonen gives
 \Recon{hwar}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!hwar@\iventry{*hwar}{}}
@@ -20271,7 +20535,7 @@ leaves quantity ambiguous in writing (\citeproc{ref-Hill2017}{Hill 2017,
 142, 147--48}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-78}
+English}\label{development-to-old-english-79}
 
 From short \emph{*hwar},
 \hyperref[rule-PNWGmcMonosyllabicFinalRLengthening]{SC112, stressed
@@ -20303,12 +20567,12 @@ lowering of inherited \emph{*ē₁} in SC024.
 
 Derivation: \emph{*xwáz} \textgreater{} \emph{hwā} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-106}
+\subsection{Derivation trace}\label{derivation-trace-107}
 
 Model A: \texttt{xwáz} → \texttt{xwā} → \texttt{hwā}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-78}
+evidence}\label{reconstruction-and-comparative-evidence-79}
 
 The derivational input is the nominative singular masculine of the
 interrogative pronoun, PGmc
@@ -20323,7 +20587,7 @@ nominative is the natural citation cell of the interrogative and the
 direct ancestor of the Old English headword form, so no paradigm-cell
 retargeting is involved.
 
-\subsection{Old English evidence}\label{old-english-evidence-80}
+\subsection{Old English evidence}\label{old-english-evidence-81}
 
 West Saxon
 {\emph{hwā}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hwa@\iventry{hwā}{}}
@@ -20337,7 +20601,7 @@ does not exist'' --- and Sievers-Brunner records the same restriction
 p.~129).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-79}
+English}\label{development-to-old-english-80}
 
 The derivation is two historical steps. First, the later northern West
 Germanic loss of word-final *-z in stressed monosyllables removed the
@@ -20386,13 +20650,13 @@ See
 
 Derivation: \emph{*wéljô} \textgreater{} \emph{willa} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-107}
+\subsection{Derivation trace}\label{derivation-trace-108}
 
 Model A: \texttt{wéljô} → \texttt{wélljô} → \texttt{willjô} →
 \texttt{willja} → \texttt{willa}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-79}
+evidence}\label{reconstruction-and-comparative-evidence-80}
 
 Kroonen separates noun \Recon{weljan} `will, wish' from verb
 \Recon{weljan} `to want', while Orel and Kluge represent the noun as
@@ -20401,7 +20665,7 @@ Kroonen separates noun \Recon{weljan} `will, wish' from verb
 \citeproc{ref-KlugeSeebold2011}{Kluge 2011}). The selected derivational
 form \Recon{wéljô} `will' is the noun-side input used for this row.
 
-\subsection{Old English evidence}\label{old-english-evidence-81}
+\subsection{Old English evidence}\label{old-english-evidence-82}
 
 Clark Hall lemmatizes noun \emph{willa m.} separately from verb
 {\emph{willan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!willan@\iventry{willan}{}}
@@ -20409,7 +20673,7 @@ Clark Hall lemmatizes noun \emph{willa m.} separately from verb
 Old English form here is the noun citation form, not the related verb.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-80}
+English}\label{development-to-old-english-81}
 
 From \Recon{wéljô} `will', j-gemination yields a heavy stem, i-umlaut
 gives \emph{will-}, and later shortening plus j-loss produce
@@ -20432,13 +20696,13 @@ for the noun row (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 
 Derivation: \emph{*wíndaną} \textgreater{} \emph{windan} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-108}
+\subsection{Derivation trace}\label{derivation-trace-109}
 
 Model A: \texttt{wíndaną} → \texttt{wíndan} → \texttt{wíndąn} →
 \texttt{wíndan} → \texttt{windan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-80}
+evidence}\label{reconstruction-and-comparative-evidence-81}
 
 Kroonen distinguishes noun \emph{*winda-} from verb \emph{*windan-}, and
 the present row belongs to the verb (\citeproc{ref-Kroonen2013}{Kroonen
@@ -20447,7 +20711,7 @@ the present row belongs to the verb (\citeproc{ref-Kroonen2013}{Kroonen
 (\citeproc{ref-Fulk2018}{Fulk 2018};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014}).
 
-\subsection{Old English evidence}\label{old-english-evidence-82}
+\subsection{Old English evidence}\label{old-english-evidence-83}
 
 Clark Hall and Bosworth-Toller record
 {\emph{windan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!windan@\iventry{windan}{}}
@@ -20457,7 +20721,7 @@ Hall 1960}; \citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898,
 strong verb.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-81}
+English}\label{development-to-old-english-82}
 
 The derivational input \Recon{wíndaną} `wind' yields the regular
 infinitive \emph{windan} by ordinary heavy-syllable apocope and
@@ -20478,13 +20742,13 @@ class-III verb, not the noun (\citeproc{ref-Kroonen2013}{Kroonen 2013};
 
 Derivation: \emph{*wálθuz} \textgreater{} \emph{weald} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-109}
+\subsection{Derivation trace}\label{derivation-trace-110}
 
 Model A: \texttt{wálθuz} → \texttt{wálθu} → \texttt{wáldu} →
 \texttt{wældu} → \texttt{wealdu} → \texttt{weald}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-81}
+evidence}\label{reconstruction-and-comparative-evidence-82}
 
 Kroonen reconstructs the noun as \emph{*walþu-} and gives OE
 {\emph{weald}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!weald@\iventry{weald}{}}
@@ -20494,7 +20758,7 @@ Kroonen reconstructs the noun as \emph{*walþu-} and gives OE
 derivational input \Recon{wálθuz} `wold' is the nominative singular used
 for the derivation.
 
-\subsection{Old English evidence}\label{old-english-evidence-83}
+\subsection{Old English evidence}\label{old-english-evidence-84}
 
 Clark Hall makes
 {\emph{weald}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!weald@\iventry{weald}{}}
@@ -20508,7 +20772,7 @@ Northumbrian and Vespasian Psalter (Mercian) --- making this an
 explicitly dialect-labelled Anglian form.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-82}
+English}\label{development-to-old-english-83}
 
 \emph{*lþ} voices to \emph{ld}, Anglo-Frisian brightening yields
 \emph{wæld-}, and breaking before the cluster gives \emph{weald-};
@@ -20538,14 +20802,14 @@ English form here is normalized
 Derivation: citation reconstruction \emph{*wíra-àldiz}; form followed
 here \emph{*wír-àldiz} \textgreater{} \emph{weorold} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-110}
+\subsection{Derivation trace}\label{derivation-trace-111}
 
 Model A: \texttt{wír-àldiz} → \texttt{wíràldiz} → \texttt{wíràldz} →
 \texttt{wíràld} → \texttt{wéràld} → \texttt{wéruld} → \texttt{wéoruld} →
 \texttt{wéorold} → \texttt{weorold}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-82}
+evidence}\label{reconstruction-and-comparative-evidence-83}
 
 The word is the old compound `age of men'. Orel reconstructs
 \emph{*wira-alđiz}, with the older first-element vowel, while Ringe and
@@ -20612,7 +20876,7 @@ ordering argument (\citeproc{ref-Orel2003}{Orel 2003, 462};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 326};
 \citeproc{ref-Hill2017}{Hill 2017, 153--56}).
 
-\subsection{Old English evidence}\label{old-english-evidence-84}
+\subsection{Old English evidence}\label{old-english-evidence-85}
 
 Old English does not preserve a single isolated form. Ringe and Taylor
 give West Saxon
@@ -20851,7 +21115,7 @@ line \\
 Derivation: citation reconstruction \emph{*wúndôną}; form followed here
 \emph{*wúndōdē} \textgreater{} \emph{wundude} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-111}
+\subsection{Derivation trace}\label{derivation-trace-112}
 
 Model A: \texttt{wúndōdē} → \texttt{wúndodē} → \texttt{wúndudē} →
 \texttt{wúndude} → \texttt{wundude}
@@ -20903,13 +21167,13 @@ the same medial quality persists in every tradition
 
 Derivation: \emph{*gárną} \textgreater{} \emph{ġearn} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-112}
+\subsection{Derivation trace}\label{derivation-trace-113}
 
 Model A: \texttt{gárną} → \texttt{gárn} → \texttt{gærn} → \texttt{gearn}
 → \texttt{ʝearn} → \texttt{jearn} → \texttt{ġearn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-83}
+evidence}\label{reconstruction-and-comparative-evidence-84}
 
 Kroonen cites the noun as \emph{*garna-}, and Ringe and Taylor give the
 early chain \Recon{garna} `yarn' \textgreater{} \Recon{geern} `yarn'
@@ -20921,7 +21185,7 @@ derivational input \Recon{gárną} `yarn' is the nominal citation form
 used here, while oblique \Recon{garnăn} `yarn' belongs only to
 comparative background.
 
-\subsection{Old English evidence}\label{old-english-evidence-85}
+\subsection{Old English evidence}\label{old-english-evidence-86}
 
 Clark Hall records \emph{gearn (e) n.} `yarn, spun wool', and
 Bosworth-Toller glosses
@@ -20931,7 +21195,7 @@ Bosworth-Toller glosses
 \citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-83}
+English}\label{development-to-old-english-84}
 
 From \Recon{gárną} `yarn', brightening and breaking before \emph{rn}
 yield \emph{gearn} `yarn'; palatalization of initial \emph{g} before the
@@ -20953,13 +21217,13 @@ to the same noun. The comparative stem \emph{*garna-} and oblique
 
 Derivation: \emph{*ízwiz} \textgreater{} \emph{ēow} (regular).
 
-\subsection{Derivation trace}\label{derivation-trace-113}
+\subsection{Derivation trace}\label{derivation-trace-114}
 
 Model A: \texttt{ízwiz} → \texttt{ᵘízwiz} → \texttt{ᵘíwwiz} →
 \texttt{ᵘíuwiz} → \texttt{ᵘíuwi} → \texttt{íuw} → \texttt{ēow}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-84}
+evidence}\label{reconstruction-and-comparative-evidence-85}
 
 The derivational input is the dative(-accusative) plural of the
 second-person plural pronoun, PGmc
@@ -21001,7 +21265,7 @@ sandhi and case formation. The regular English path and its
 independently selected weak-final context cannot settle that earlier
 morphology.
 
-\subsection{Old English evidence}\label{old-english-evidence-86}
+\subsection{Old English evidence}\label{old-english-evidence-87}
 
 West Saxon
 {\emph{ēow}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!eow@\iventry{ēow}{}}
@@ -21012,7 +21276,7 @@ West Saxon
 corpus targets the West Saxon citation form.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-84}
+English}\label{development-to-old-english-85}
 
 Coronal-w assimilation first supplies the geminate in \emph{*ízwiz}
 \textgreater{} \emph{*íwwiz}. Early inherited-glide reanalysis then
@@ -21069,13 +21333,13 @@ normalized away.
 Derivation: citation reconstruction \emph{*kwíθuz}; form followed here
 \emph{*kwéðuz} \textgreater{} \emph{cwedu} (attested variant).
 
-\subsection{Derivation trace}\label{derivation-trace-114}
+\subsection{Derivation trace}\label{derivation-trace-115}
 
 Model A: \texttt{kwéðuz} → \texttt{kwéðu} → \texttt{kwédu} →
 \texttt{cwedu}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-85}
+evidence}\label{reconstruction-and-comparative-evidence-86}
 
 Kroonen gives the resin word under homonym 2 of \Recon{kwedu-} `cud' and
 supplies Old English variants
@@ -21098,7 +21362,7 @@ quotation of Kroonen's masculine u-stem (\citeproc{ref-Orel2003}{Orel
 either dictionary's complete form. Its relationship to the different
 citation reconstruction above remains under comparative review.
 
-\subsection{Old English evidence}\label{old-english-evidence-87}
+\subsection{Old English evidence}\label{old-english-evidence-88}
 
 The Old English word survives in a wider variant set than one dictionary
 headword suggests. Ringe and Taylor discuss
@@ -21120,7 +21384,7 @@ claim that CAPR's comparison is the conservative attested variant needs
 further source verification; these passages do not establish it.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-85}
+English}\label{development-to-old-english-86}
 
 The current modeled chain takes
 \Recon{kwéðuz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!kweduz@\iventry{*kwéðuz}{}}
@@ -21184,7 +21448,7 @@ Derivation: citation reconstruction \emph{*érθa-kùnðaz}; form followed
 here \emph{*érθa-kùnðǭ} \textgreater{} \emph{eorþcunde} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-115}
+\subsection{Derivation trace}\label{derivation-trace-116}
 
 Model A: \texttt{érθa-kùnðǭ} → \texttt{érθakùnðǭ} → \texttt{érθakùndǭ} →
 \texttt{érθakùndā} → \texttt{érθækùndā} → \texttt{érθækùndǣ} →
@@ -21497,13 +21761,13 @@ final-overheavy protection, nor an additional analogy.
 Derivation: \emph{*xámaraz} \textgreater{} \emph{hamer} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-116}
+\subsection{Derivation trace}\label{derivation-trace-117}
 
 Model A: \texttt{xámaraz} → \texttt{xámara} → \texttt{xámar} →
 \texttt{xámær} → \texttt{xámer} → \texttt{hámer} → \texttt{hamer}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-86}
+evidence}\label{reconstruction-and-comparative-evidence-87}
 
 The masculine a-stem
 \Recon{xámaraz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xamaraz@\iventry{*xámaraz}{}}
@@ -21525,7 +21789,7 @@ Old English
 former preserves a complete regular inherited span without claiming that
 the latter or its obliques have thereby been explained.
 
-\subsection{Old English evidence}\label{old-english-evidence-88}
+\subsection{Old English evidence}\label{old-english-evidence-89}
 
 The Cleopatra glossary prints \emph{Malleus, hamer.} The edition's
 heading identifies Cotton Cleopatra A.III, folio 76r, with a
@@ -21551,7 +21815,7 @@ coexistence of these forms requires explanation beyond this selected
 citation; it is not a reason to discard any of them.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-86}
+English}\label{development-to-old-english-87}
 
 Final \emph{z} disappears, and early loss of bare final \emph{a} reduces
 \Recon{xámaraz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xamaraz@\iventry{*xámaraz}{}}
@@ -21571,7 +21835,7 @@ actual output is \emph{hamres}, not attested
 The previous claim that brightening alone supplied a complete regular
 genitive history is therefore not retained.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison}
+\subsection{Paradigm comparison}\label{paradigm-comparison-1}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -21627,13 +21891,13 @@ that the sound law varies by word.
 
 Derivation: \emph{*téxun} \textgreater{} \emph{tēon} (attested variant).
 
-\subsection{Derivation trace}\label{derivation-trace-117}
+\subsection{Derivation trace}\label{derivation-trace-118}
 
 Model A: \texttt{téxun} → \texttt{téoxun} → \texttt{téoxon} →
 \texttt{téoon} → \texttt{tḗon} → \texttt{tēon}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-87}
+evidence}\label{reconstruction-and-comparative-evidence-88}
 
 \Recon{tēon} `ten' is the bare cardinal form. Fulk states that Old
 English \emph{tien} `ten' shows umlaut from the inflected forms, whereas
@@ -21648,7 +21912,7 @@ different, umlauted branch of the numeral history
 The comparison form \emph{tēon} `ten' therefore represents the bare
 cardinal's un-umlauted line, not the later umlauted simplex tradition.
 
-\subsection{Old English evidence}\label{old-english-evidence-89}
+\subsection{Old English evidence}\label{old-english-evidence-90}
 
 The attested simplex forms are varied. Campbell gives \emph{tien} `ten',
 north-western West Saxon \emph{tēn} `ten', and late Northumbrian
@@ -21667,7 +21931,7 @@ than those spellings. The un-umlauted stem is, however, explicit in
 base.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-87}
+English}\label{development-to-old-english-88}
 
 From \Recon{téxun} `ten', lowering of medial unstressed \emph{u} gives
 \Recon{téxon} `ten', breaking gives \Recon{téoxon} `ten', loss of
@@ -21722,13 +21986,13 @@ form \\
 Derivation: \emph{*θréjez} \textgreater{} \emph{þrīe} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-118}
+\subsection{Derivation trace}\label{derivation-trace-119}
 
 Model A: \texttt{θréjez} → \texttt{θréje} → \texttt{θrije} →
 \texttt{θriie} → \texttt{θrīe} → \texttt{þrīe}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-88}
+evidence}\label{reconstruction-and-comparative-evidence-89}
 
 Kroonen cites the numeral under a broader stem-style reconstruction
 rather than under one Old English-ready paradigm cell
@@ -21742,7 +22006,7 @@ paradigm. The masculine singular line must be kept apart from
 feminine-neuter \emph{þrēo} `three' and from later reduced spellings of
 the masculine form.
 
-\subsection{Old English evidence}\label{old-english-evidence-90}
+\subsection{Old English evidence}\label{old-english-evidence-91}
 
 Campbell gives masculine nominative-accusative
 {\emph{þrīe}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!thrie@\iventry{þrīe}{}}
@@ -21766,7 +22030,7 @@ headword-style citation, whereas
 `three' is the conservative masculine nominative-accusative form.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-88}
+English}\label{development-to-old-english-89}
 
 From \Recon{θréjez} `three', loss of final \emph{-z} leaves
 \Recon{θréje} `three' as an intermediate form. The following
@@ -21822,13 +22086,13 @@ the cell compared here \\
 Derivation: \emph{*wábsaz} \textgreater{} \emph{wæfs} (attested
 variant).
 
-\subsection{Derivation trace}\label{derivation-trace-119}
+\subsection{Derivation trace}\label{derivation-trace-120}
 
 Model A: \texttt{wábsaz} → \texttt{wábsa} → \texttt{wábs} →
 \texttt{wæbs} → \texttt{wæβs} → \texttt{wæfs}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-89}
+evidence}\label{reconstruction-and-comparative-evidence-90}
 
 The Proto-Germanic form
 \Recon{wábsaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!wabsaz@\iventry{*wábsaz}{}}
@@ -21850,7 +22114,7 @@ Brunner then make the chronology more explicit by deriving later
 metatheses (\citeproc{ref-Bulbring1902}{Bülbring 1902, § 484} Anm.
 3; \citeproc{ref-SieversBrunner1965}{Brunner 1965, §§ 193, 204}).
 
-\subsection{Old English evidence}\label{old-english-evidence-91}
+\subsection{Old English evidence}\label{old-english-evidence-92}
 
 The earliest directly cited Old English form is
 {\emph{wæfs}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!waefs@\iventry{wæfs}{}}
@@ -21877,7 +22141,7 @@ habit.
 form and also the one that matches the regular development most closely.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-89}
+English}\label{development-to-old-english-90}
 
 From
 \Recon{wábsaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!wabsaz@\iventry{*wábsaz}{}}
@@ -21951,13 +22215,13 @@ independently of the successful output.
 Derivation: citation reconstruction \emph{*búdmaz}; form followed here
 \emph{*búttmaz} \textgreater{} \emph{botm} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-120}
+\subsection{Derivation trace}\label{derivation-trace-121}
 
 Model A: \texttt{búttmaz} → \texttt{bóttmaz} → \texttt{bóttma} →
 \texttt{bóttm} → \texttt{bótm} → \texttt{botm}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-90}
+evidence}\label{reconstruction-and-comparative-evidence-91}
 
 Kroonen reconstructs the word as a stem complex \Recon{budmō} `bottom'
 with genitive \Recon{buttaz} `bottom', summarized as \emph{*budman-}
@@ -21974,7 +22238,7 @@ Orel likewise preserves both sides of the comparison under
 (\citeproc{ref-Orel2003}{Orel 2003, 100}). The derivational input is
 thus a historical stem choice, not an arbitrary respelling.
 
-\subsection{Old English evidence}\label{old-english-evidence-92}
+\subsection{Old English evidence}\label{old-english-evidence-93}
 
 The Old English noun itself is secure. Clark Hall gives
 {\emph{botm}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!botm@\iventry{botm}{}}
@@ -21988,7 +22252,7 @@ lemma (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898,
 112}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-90}
+English}\label{development-to-old-english-91}
 
 Once the oblique \emph{*butt-} stem has been generalized, the
 derivational input \Recon{búttmaz} `bottom' develops regularly to
@@ -22007,13 +22271,13 @@ English paradigm cells.
 Derivation: citation reconstruction \emph{*brándaz}; form followed here
 \emph{*brándas} \textgreater{} \emph{brandes} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-121}
+\subsection{Derivation trace}\label{derivation-trace-122}
 
 Model A: \texttt{brándas} → \texttt{brándæs} → \texttt{brándes} →
 \texttt{brandes}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-91}
+evidence}\label{reconstruction-and-comparative-evidence-92}
 
 The inherited noun is the masculine a-stem
 \Recon{brándaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!brandaz@\iventry{*brándaz}{}}
@@ -22029,7 +22293,7 @@ Both forms belong to the same root and stem class but occupy different
 inherited inflectional cells. The derivational input is the oblique
 cell.
 
-\subsection{Old English evidence}\label{old-english-evidence-93}
+\subsection{Old English evidence}\label{old-english-evidence-94}
 
 Old English dictionaries lemmatize the noun as
 {\emph{brand}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!brand@\iventry{brand}{}}
@@ -22051,7 +22315,7 @@ therefore an inferred Old English paradigm form rather than the ordinary
 dictionary headword.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-91}
+English}\label{development-to-old-english-92}
 
 From
 \Recon{brándas}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!brandas@\iventry{*brándas}{}}
@@ -22129,12 +22393,12 @@ entry is that
 Derivation: citation reconstruction \emph{*brústz}; form followed here
 \emph{*bréustą} \textgreater{} \emph{brēost} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-122}
+\subsection{Derivation trace}\label{derivation-trace-123}
 
 Model A: \texttt{bréustą} → \texttt{bréust} → \texttt{brēost}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-92}
+evidence}\label{reconstruction-and-comparative-evidence-93}
 
 The word family shows two related but distinct Proto-Germanic
 formations. The root noun
@@ -22161,7 +22425,7 @@ The derivational input
 the root noun. The morphological choice comes before the Old English
 sound changes themselves.
 
-\subsection{Old English evidence}\label{old-english-evidence-94}
+\subsection{Old English evidence}\label{old-english-evidence-95}
 
 Clark Hall records the noun as
 {\emph{brēost}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!breost@\iventry{brēost}{}}
@@ -22179,7 +22443,7 @@ English noun
 `breast'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-92}
+English}\label{development-to-old-english-93}
 
 From
 \Recon{bréustą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!breusta@\iventry{*bréustą}{}}
@@ -22253,13 +22517,13 @@ branch, not of the root noun
 Derivation: citation reconstruction \emph{*kráftiz}; form followed here
 \emph{*kráftaz} \textgreater{} \emph{cræft} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-123}
+\subsection{Derivation trace}\label{derivation-trace-124}
 
 Model A: \texttt{kráftaz} → \texttt{kráfta} → \texttt{kráft} →
 \texttt{kræft} → \texttt{cræft}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-93}
+evidence}\label{reconstruction-and-comparative-evidence-94}
 
 Comparative sources disagree about the older stem class. Kroonen gives a
 u-stem \emph{*kraftu-}, while Orel prints \Recon{kraftiz} `craft' and
@@ -22269,7 +22533,7 @@ u-stem \emph{*kraftu-}, while Orel prints \Recon{kraftiz} `craft' and
 while \Recon{kráftaz} `craft' is the pre-Old-English form used for the
 Old English derivation.
 
-\subsection{Old English evidence}\label{old-english-evidence-95}
+\subsection{Old English evidence}\label{old-english-evidence-96}
 
 The Old English noun itself is secure. Clark Hall and Bosworth-Toller
 both give \emph{cræft} `craft' as the headword
@@ -22277,7 +22541,7 @@ both give \emph{cræft} `craft' as the headword
 \citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898, 145}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-93}
+English}\label{development-to-old-english-94}
 
 The comparison is between possible pre-Old-English inputs. The i-stem
 comparator \Recon{kráftiz} `craft' gives \emph{creft}, while the u-stem
@@ -22315,12 +22579,12 @@ Candidate input & OE output & Result \\
 Derivation: citation reconstruction \emph{*déljaz}; form followed here
 \emph{*déliz} \textgreater{} \emph{dile} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-124}
+\subsection{Derivation trace}\label{derivation-trace-125}
 
 Model A: \texttt{déliz} → \texttt{déli} → \texttt{dili} → \texttt{dile}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-94}
+evidence}\label{reconstruction-and-comparative-evidence-95}
 
 Comparative evidence preserves both an i-stem and a ja-stem formation,
 with Old English
@@ -22343,7 +22607,7 @@ English noun shows a single \emph{l}. Fulk's discussion of ja-stems
 transferred to the i-stems provides the relevant morphological
 background for the OE side (\citeproc{ref-Fulk2018}{Fulk 2018, 170}).
 
-\subsection{Old English evidence}\label{old-english-evidence-96}
+\subsection{Old English evidence}\label{old-english-evidence-97}
 
 Old English dictionaries record the plant name as
 {\emph{dile}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!dile@\iventry{dile}{}}
@@ -22363,7 +22627,7 @@ reflected in OE is the i-stem type
 `dill' outcome.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-94}
+English}\label{development-to-old-english-95}
 
 From
 \Recon{déliz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!deliz@\iventry{*déliz}{}}
@@ -22434,14 +22698,14 @@ ja-stem branch.
 Derivation: citation reconstruction \emph{*fastēną}; form followed here
 \emph{*fástijaną} \textgreater{} \emph{festan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-125}
+\subsection{Derivation trace}\label{derivation-trace-126}
 
 Model A: \texttt{fástijaną} → \texttt{fástijan} → \texttt{fæstijan} →
 \texttt{fæstijąn} → \texttt{fæstjąn} → \texttt{festjąn} →
 \texttt{festjan} → \texttt{festan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-95}
+evidence}\label{reconstruction-and-comparative-evidence-96}
 
 Kroonen places the verb within the wider
 {\emph{*fastu-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!fastu@\iventry{*fastu-}{}}
@@ -22461,7 +22725,7 @@ Old English, whereas the citation label
 \Recon{fastēną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!fastena@\iventry{*fastēną}{}}
 `fast' belongs to the broader comparative presentation of the lexeme.
 
-\subsection{Old English evidence}\label{old-english-evidence-97}
+\subsection{Old English evidence}\label{old-english-evidence-98}
 
 Old English dictionaries record forms such as
 {\emph{festan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!festan@\iventry{festan}{}}
@@ -22484,7 +22748,7 @@ under the adjective
 `fast' is the regular inherited class-I comparison form.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-95}
+English}\label{development-to-old-english-96}
 
 From
 \Recon{fástijaną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!fastijana@\iventry{*fástijaną}{}}
@@ -22569,12 +22833,12 @@ layer.
 Derivation: citation reconstruction \emph{*féxu}; form followed here
 \emph{*féx} \textgreater{} \emph{feoh} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-126}
+\subsection{Derivation trace}\label{derivation-trace-127}
 
 Model A: \texttt{féx} → \texttt{féox} → \texttt{féoh} → \texttt{feoh}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-96}
+evidence}\label{reconstruction-and-comparative-evidence-97}
 
 The inherited comparative lexeme is the neuter u-stem
 \Recon{féxu}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!fexu@\iventry{*féxu}{}}
@@ -22585,7 +22849,7 @@ antecedent for Old English (\citeproc{ref-Kroonen2013}{Kroonen 2013,
 preserved as an alternative source formation, not silently reinterpreted
 as proof of an inherited n-stem.
 
-\subsection{Old English evidence}\label{old-english-evidence-98}
+\subsection{Old English evidence}\label{old-english-evidence-99}
 
 Old English
 {\emph{feoh}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!feoh@\iventry{feoh}{}}
@@ -22611,7 +22875,7 @@ different historical stages; the a-stem is not reconstructed as
 inherited Proto-Germanic.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-96}
+English}\label{development-to-old-english-97}
 
 The transferred \emph{feh} precedes breaking, which yields \emph{feoh}.
 Its endingless cell compared here supplies no intervocalic high vowel to
@@ -22644,14 +22908,14 @@ remain unchanged.
 Derivation: citation reconstruction \emph{*fulgēną}; form followed here
 \emph{*fúlgijaną} \textgreater{} \emph{fylġan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-127}
+\subsection{Derivation trace}\label{derivation-trace-128}
 
 Model A: \texttt{fúlgijaną} → \texttt{fúlgijan} → \texttt{fúlgijąn} →
 \texttt{fúlgjąn} → \texttt{fúlʝjąn} → \texttt{fylʝjąn} →
 \texttt{fylʝjan} → \texttt{fylʝan} → \texttt{fyljan} → \texttt{fylġan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-97}
+evidence}\label{reconstruction-and-comparative-evidence-98}
 
 Kroonen reconstructs the verb as \emph{*fulgen-} and gives Old English
 {\emph{fylgan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!fylgan@\iventry{fylgan}{}}
@@ -22683,7 +22947,7 @@ branch; the citation form
 {\emph{folgian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!folgian@\iventry{folgian}{}}
 `follow'.
 
-\subsection{Old English evidence}\label{old-english-evidence-99}
+\subsection{Old English evidence}\label{old-english-evidence-100}
 
 The Old English evidence preserves both formations. Clark Hall lists
 {\emph{fylgan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!fylgan@\iventry{fylgan}{}}
@@ -22716,7 +22980,7 @@ here normalized as
 front-vocalic environment.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-97}
+English}\label{development-to-old-english-98}
 
 \Recon{fúlgijaną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!fulgijana@\iventry{*fúlgijaną}{}}
 `follow' is a class-I weak-verb formation. In the class-I branch the
@@ -22805,13 +23069,13 @@ The relevant point is the class split.
 Derivation: citation reconstruction \emph{*gállą}; form followed here
 \emph{*gállô} \textgreater{} \emph{ġealla} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-128}
+\subsection{Derivation trace}\label{derivation-trace-129}
 
 Model A: \texttt{gállô} → \texttt{gællô} → \texttt{geallô} →
 \texttt{ʝeallô} → \texttt{ʝealla} → \texttt{jealla} → \texttt{ġealla}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-98}
+evidence}\label{reconstruction-and-comparative-evidence-99}
 
 The wider cognate family can be presented under a form such as
 \Recon{gállą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!galla@\iventry{*gállą}{}}
@@ -22827,7 +23091,7 @@ pathway preserves the ending needed for \emph{ġealla} `gall', whereas a
 simple strong-noun headword does not align as closely with the attested
 OE noun.
 
-\subsection{Old English evidence}\label{old-english-evidence-100}
+\subsection{Old English evidence}\label{old-english-evidence-101}
 
 Old English dictionaries record the noun as
 {\emph{gealla}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!gealla@\iventry{gealla}{}}
@@ -22852,7 +23116,7 @@ target of this entry is the West Saxon type
 `gall'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-98}
+English}\label{development-to-old-english-99}
 
 From
 \Recon{gállô}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!gallo@\iventry{*gállô}{}}
@@ -22928,7 +23192,7 @@ serves only as a family heading.
 Derivation: citation reconstruction \emph{*xémenaz}; form followed here
 \emph{*xébun} \textgreater{} \emph{heofon} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-129}
+\subsection{Derivation trace}\label{derivation-trace-130}
 
 Model A: \texttt{xébun} → \texttt{çébun} → \texttt{çéobun} →
 \texttt{çéoβun} → \texttt{çéoβon} → \texttt{héoβon} → \texttt{heofon}
@@ -23227,13 +23491,13 @@ implementation audit
 Derivation: citation reconstruction \emph{*kníxtaz}; form followed here
 \emph{*knéxtaz} \textgreater{} \emph{cniht} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-130}
+\subsection{Derivation trace}\label{derivation-trace-131}
 
 Model A: \texttt{knéxtaz} → \texttt{knéxta} → \texttt{knéxt} →
 \texttt{knéoxt} → \texttt{knixt} → \texttt{kniht} → \texttt{cniht}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-99}
+evidence}\label{reconstruction-and-comparative-evidence-100}
 
 The comparative sources align on an \emph{e}-grade reconstruction for
 this noun. Ringe and Taylor cite \Recon{kneht} `knight', and Orel gives
@@ -23253,7 +23517,7 @@ below is based on
 \Recon{knéxtaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!knextaz@\iventry{*knéxtaz}{}}
 `knight'.
 
-\subsection{Old English evidence}\label{old-english-evidence-101}
+\subsection{Old English evidence}\label{old-english-evidence-102}
 
 Old English dictionaries record the noun as
 {\emph{cniht}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!cniht@\iventry{cniht}{}}
@@ -23269,7 +23533,7 @@ The target is therefore an ordinary attested Old English noun. No
 reconstructed OE comparator is needed here.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-99}
+English}\label{development-to-old-english-100}
 
 From
 \Recon{knéxtaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!knextaz@\iventry{*knéxtaz}{}}
@@ -23344,14 +23608,14 @@ here cell \\
 Derivation: citation reconstruction \emph{*laθōjaną}; form followed here
 \emph{*xláðaną} \textgreater{} \emph{hladan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-131}
+\subsection{Derivation trace}\label{derivation-trace-132}
 
 Model A: \texttt{xláðaną} → \texttt{xláðan} → \texttt{xládan} →
 \texttt{xlædan} → \texttt{xladan} → \texttt{xladąn} → \texttt{xladan} →
 \texttt{hladan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-100}
+evidence}\label{reconstruction-and-comparative-evidence-101}
 
 Ringe and Taylor cite the strong verb
 {\emph{hladan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hladan@\iventry{hladan}{}}
@@ -23364,7 +23628,7 @@ The derivational input therefore marks an early stem choice. The entry
 follows the strong Verner-grade form that reaches Old English
 \emph{hladan} directly.
 
-\subsection{Old English evidence}\label{old-english-evidence-102}
+\subsection{Old English evidence}\label{old-english-evidence-103}
 
 Bosworth-Toller records the verb as \emph{hladan} and preserves the
 expected strong-verb paradigm material around it
@@ -23378,7 +23642,7 @@ For this entry the relevant comparison form is the infinitive
 relates to the broader comparative family.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-100}
+English}\label{development-to-old-english-101}
 
 From \Recon{xláðaną} `lade', the verb passes through the expected early
 voiced stop stage, Anglo-Frisian brightening, and the later
@@ -23438,13 +23702,13 @@ attested OE infinitive \\
 Derivation: citation reconstruction \emph{*lábbaz}; form followed here
 \emph{*láppô} \textgreater{} \emph{lappa} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-132}
+\subsection{Derivation trace}\label{derivation-trace-133}
 
 Model A: \texttt{láppô} → \texttt{læppô} → \texttt{lappô} →
 \texttt{lappa}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-101}
+evidence}\label{reconstruction-and-comparative-evidence-102}
 
 The comparative sources point to a weak noun with \emph{pp}: Orel gives
 \Recon{lappōn} `lap', and the Old English dictionary tradition preserves
@@ -23457,7 +23721,7 @@ for the word family, but the cited handbooks do not make it the direct
 source of the Old English weak noun. The form relevant to the OE
 development is the weak masculine input \Recon{láppô} `lap'.
 
-\subsection{Old English evidence}\label{old-english-evidence-103}
+\subsection{Old English evidence}\label{old-english-evidence-104}
 
 Campbell cites \emph{lappa} `lap' as a case of restored \emph{a}
 (\citeproc{ref-Campbell1959}{Campbell 1959, § 158}). Sievers-Brunner
@@ -23473,7 +23737,7 @@ remain part of the Old English record and help frame the noun's vowel
 history.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-101}
+English}\label{development-to-old-english-102}
 
 Campbell explicitly lists \emph{lappa} `lap' among the forms with
 restored \emph{a} (\citeproc{ref-Campbell1959}{Campbell 1959, § 158}). Sievers-Brunner records \emph{lappa} `lap' beside variant
@@ -23535,7 +23799,7 @@ within the same OE tradition \\
 Derivation: citation reconstruction \emph{*lákaną}; form followed here
 \emph{*xláxjaną} \textgreater{} \emph{hliehhan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-133}
+\subsection{Derivation trace}\label{derivation-trace-134}
 
 Model A: \texttt{xláxjaną} → \texttt{xláxjan} → \texttt{xláxxjan} →
 \texttt{xlæxxjan} → \texttt{xleaxxjan} → \texttt{xleaxçjan} →
@@ -23546,7 +23810,7 @@ For the alternative derivation, see \hyperref[sc047-b2-selected]{Model
 B2}.
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-102}
+evidence}\label{reconstruction-and-comparative-evidence-103}
 
 The wider Germanic family includes a non-j branch represented here by
 the citation label \Recon{lákaną} `laugh', while the derivational input
@@ -23558,7 +23822,7 @@ This branch supplies the geminate fricative and the vowel development
 characteristic of the Old English verb. The comparative family label and
 the OE-facing input are therefore related but not identical.
 
-\subsection{Old English evidence}\label{old-english-evidence-104}
+\subsection{Old English evidence}\label{old-english-evidence-105}
 
 Bosworth-Toller records
 {\emph{hlihhan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hlihhan@\iventry{hlihhan}{}}
@@ -23579,7 +23843,7 @@ The variants belong to the same background, but the attested lemma
 `laugh' supplies the evidence followed here.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-102}
+English}\label{development-to-old-english-103}
 
 From \Recon{xláxjaną} `laugh', West Germanic j-gemination yields the
 doubled consonant (\citeproc{ref-Campbell1959}{Campbell 1959, § 407}). Ringe and Taylor derive Old English
@@ -23651,12 +23915,12 @@ evidence, but secondary to the form compared here \\
 Derivation: citation reconstruction \emph{*laimōn}; form followed here
 \emph{*láimą} \textgreater{} \emph{lām} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-134}
+\subsection{Derivation trace}\label{derivation-trace-135}
 
 Model A: \texttt{láimą} → \texttt{láim} → \texttt{lām}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-103}
+evidence}\label{reconstruction-and-comparative-evidence-104}
 
 The inherited comparative noun is given as \Recon{laimōn} `loam' or
 \emph{*laiman-}, and both Orel and Kroonen identify Old English
@@ -23670,7 +23934,7 @@ directly.
 This is therefore a class shift within the history of the English branch
 rather than a dispute about the OE target itself.
 
-\subsection{Old English evidence}\label{old-english-evidence-105}
+\subsection{Old English evidence}\label{old-english-evidence-106}
 
 Old English dictionaries record the noun as \emph{lām} `loam', a neuter
 word for `loam, clay, mud' (\citeproc{ref-BosworthToller1898}{Bosworth
@@ -23683,7 +23947,7 @@ but which inherited formation best accounts for that attested neuter
 noun.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-103}
+English}\label{development-to-old-english-104}
 
 From \Recon{láimą} `loam', regular monophthongization of \emph{ai} and
 the later loss of the final nasal syllable yield \emph{lām} `loam'. With
@@ -23736,14 +24000,14 @@ attested OE noun \\
 Derivation: citation reconstruction \emph{*lungō}; form followed here
 \emph{*lúnganjō} \textgreater{} \emph{lungen} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-135}
+\subsection{Derivation trace}\label{derivation-trace-136}
 
 Model A: \texttt{lúnganjō} → \texttt{lúnganju} → \texttt{lúngannju} →
 \texttt{lúngennju} → \texttt{lúngennj} → \texttt{lúngenn} →
 \texttt{lúngen} → \texttt{lungen}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-104}
+evidence}\label{reconstruction-and-comparative-evidence-105}
 
 Kroonen treats the basic noun as \emph{*lungōn-} and also cites an
 OE-facing derivative \emph{*lungunjō-}, continued by Old English
@@ -23760,7 +24024,7 @@ therefore derivational. Old English
 `lung' is not a direct reflex of the bare base noun \Recon{lungō}
 `lung'; it belongs to an expanded feminine formation.
 
-\subsection{Old English evidence}\label{old-english-evidence-106}
+\subsection{Old English evidence}\label{old-english-evidence-107}
 
 Old English dictionaries record the noun as
 {\emph{lungen}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!lungen@\iventry{lungen}{}}
@@ -23774,7 +24038,7 @@ The target is an attested Old English lexeme with its own paradigm, not
 a rescued inflectional cell.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-104}
+English}\label{development-to-old-english-105}
 
 From the selected derived input, the expected derivational consonant and
 vowel adjustments lead to
@@ -23835,13 +24099,13 @@ normalized input form used here \\
 Derivation: citation reconstruction \emph{*nablô}; form followed here
 \emph{*nábulô} \textgreater{} \emph{nafola} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-136}
+\subsection{Derivation trace}\label{derivation-trace-137}
 
 Model A: \texttt{nábulô} → \texttt{næbulô} → \texttt{nabulô} →
 \texttt{naβulô} → \texttt{naβula} → \texttt{naβola} → \texttt{nafola}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-105}
+evidence}\label{reconstruction-and-comparative-evidence-106}
 
 Kroonen instead gives a nasal-suffix navel formation with Old English
 {\emph{nafela}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!nafela@\iventry{nafela}{}}
@@ -23858,7 +24122,7 @@ the derivational input
 For the Old English comparison, the crucial point is simply that the
 pre-OE form still contains a medial vowel.
 
-\subsection{Old English evidence}\label{old-english-evidence-107}
+\subsection{Old English evidence}\label{old-english-evidence-108}
 
 Ringe and Taylor note the early West Saxon shift
 {\emph{nafola}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!nafola@\iventry{nafola}{}}
@@ -23882,7 +24146,7 @@ same lexical history, but this entry is centered on
 `navel'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-105}
+English}\label{development-to-old-english-106}
 
 Ringe and Taylor give the pre-OE line \Recon{nabulō} `navel'
 \textgreater{} \Recon{næbula} `navel' \textgreater{} OE \emph{nafola}
@@ -23957,13 +24221,13 @@ later OE reduction stages & same lexical history & attested
 Derivation: citation reconstruction \emph{*xnákkaz}; form followed here
 \emph{*xnékkô} \textgreater{} \emph{hnecca} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-137}
+\subsection{Derivation trace}\label{derivation-trace-138}
 
 Model A: \texttt{xnékkô} → \texttt{xnékka} → \texttt{hnékka} →
 \texttt{hnecca}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-106}
+evidence}\label{reconstruction-and-comparative-evidence-107}
 
 The noun belongs to an ablauting n-stem family. Kroonen reconstructs a
 paradigm with nominative \Recon{hnekkō} `neck', genitive \Recon{hnukkaz}
@@ -23983,7 +24247,7 @@ derivational input
 \Recon{xnékkô}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xnekko@\iventry{*xnékkô}{}}
 `neck', however, is the form that matches the Old English branch.
 
-\subsection{Old English evidence}\label{old-english-evidence-108}
+\subsection{Old English evidence}\label{old-english-evidence-109}
 
 Clark Hall records the weak masculine noun
 {\emph{hnecca}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hnecca@\iventry{hnecca}{}}
@@ -23999,7 +24263,7 @@ attested noun already shows that the branch continued an e-grade form
 rather than the a-grade seen in much of the continental material.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-106}
+English}\label{development-to-old-english-107}
 
 From
 \Recon{xnékkô}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xnekko@\iventry{*xnékkô}{}}
@@ -24079,13 +24343,13 @@ oblique paradigm background &
 Derivation: citation reconstruction \emph{*nḗθlō}; form followed here
 \emph{*nḗðlō} \textgreater{} \emph{nǣdl} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-138}
+\subsection{Derivation trace}\label{derivation-trace-139}
 
 Model A: \texttt{nḗðlō} → \texttt{nāðlō} → \texttt{nāðlu} →
 \texttt{nādlu} → \texttt{nǣdlu} → \texttt{nǣdl}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-107}
+evidence}\label{reconstruction-and-comparative-evidence-108}
 
 Ringe and Taylor treat the word as a voiced/voiceless alternant, citing
 \Recon{nēþlō} `needle' \textasciitilde{} \Recon{nēdlō} `needle'
@@ -24101,7 +24365,7 @@ comparison, while the citation form
 The development discussed here follows the Ringe-Taylor alternant
 framework.
 
-\subsection{Old English evidence}\label{old-english-evidence-109}
+\subsection{Old English evidence}\label{old-english-evidence-110}
 
 Clark Hall records the attested citation form \emph{nǣdl} `needle'
 (\citeproc{ref-ClarkHall1960}{Clark Hall 1960, 210}). Campbell lists
@@ -24114,7 +24378,7 @@ The target is therefore an attested citation form. No oblique-cell
 substitution is involved in this entry.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-107}
+English}\label{development-to-old-english-108}
 
 Ringe and Taylor give the historical line \Recon{nēþlō} `needle'
 \textasciitilde{} \Recon{nēdlō} `needle' \textgreater{} OE \emph{nédl}
@@ -24184,12 +24448,12 @@ Proto-Germanic form followed here \\
 Derivation: citation reconstruction \emph{*nasō}; form followed here
 \emph{*núsō} \textgreater{} \emph{nosu} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-139}
+\subsection{Derivation trace}\label{derivation-trace-140}
 
 Model A: \texttt{núsō} → \texttt{nósō} → \texttt{nósu} → \texttt{nosu}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-108}
+evidence}\label{reconstruction-and-comparative-evidence-109}
 
 Kroonen reconstructs a Germanic ablaut pair \emph{*nasō-}
 \textasciitilde{} \emph{*nusō-} and adds that the root \emph{*nus-} is
@@ -24207,7 +24471,7 @@ continued by the Old English form discussed here. Orel's \Recon{nasō}
 full-grade notation and shows that the two lines should not be collapsed
 without comment (\citeproc{ref-Orel2003}{Orel 2003, 320}).
 
-\subsection{Old English evidence}\label{old-english-evidence-110}
+\subsection{Old English evidence}\label{old-english-evidence-111}
 
 \emph{Nosu} `nose' is an attested Old English noun. Ringe and Taylor
 list it among the few surviving early Old English feminine u-stems
@@ -24224,7 +24488,7 @@ reconstructed placeholder. The lexicographical record also gives
 `nose' for the full-grade side of the tradition.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-108}
+English}\label{development-to-old-english-109}
 
 From \Recon{núsō} `nose', the regular path is the one documented by the
 current trace: \Recon{núsō} `nose' \textgreater{} \Recon{nósō} `nose'
@@ -24296,12 +24560,12 @@ noun \\
 Derivation: citation reconstruction \emph{*sapōn}; form followed here
 \emph{*sápą} \textgreater{} \emph{sæp} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-140}
+\subsection{Derivation trace}\label{derivation-trace-141}
 
 Model A: \texttt{sápą} → \texttt{sáp} → \texttt{sæp}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-109}
+evidence}\label{reconstruction-and-comparative-evidence-110}
 
 The comparative sources do not give one uniform inherited stem. Kroonen
 preserves the word family as \Recon{saf} `sap' / \emph{*ppan-}, with Old
@@ -24314,7 +24578,7 @@ The derivational input
 `sap' therefore does not replace those comparative labels. It identifies
 the OE-facing stem shape that yields the attested noun treated here.
 
-\subsection{Old English evidence}\label{old-english-evidence-111}
+\subsection{Old English evidence}\label{old-english-evidence-112}
 
 Clark Hall records
 {\emph{sæp}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!saep@\iventry{sæp}{}}
@@ -24326,7 +24590,7 @@ spelling adopted here for the Old English form
 (\citeproc{ref-Orel2003}{Orel 2003, 319}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-109}
+English}\label{development-to-old-english-110}
 
 From
 \Recon{sápą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sapa@\iventry{*sápą}{}}
@@ -24411,13 +24675,13 @@ selected a-stem input &
 Derivation: citation reconstruction \emph{*sái}; form followed here
 \emph{*sáiwiz} \textgreater{} \emph{sǣ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-141}
+\subsection{Derivation trace}\label{derivation-trace-142}
 
 Model A: \texttt{sáiwiz} → \texttt{sáiwi} → \texttt{sāwi} →
 \texttt{sǣwi} → \texttt{sǣi} → \texttt{sǣ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-110}
+evidence}\label{reconstruction-and-comparative-evidence-111}
 
 Kroonen gives the noun in stem notation as \emph{*saiwi-}, an i-stem
 whose English reflex is cited as OE
@@ -24436,7 +24700,7 @@ the English history:
 `sea' preserves the medial \emph{*w} and the final high vowel that
 control the later development.
 
-\subsection{Old English evidence}\label{old-english-evidence-112}
+\subsection{Old English evidence}\label{old-english-evidence-113}
 
 The Old English noun is the ordinary word for `sea'. Kroonen cites it as
 {\emph{sæ}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sae@\iventry{sæ}{}}
@@ -24448,7 +24712,7 @@ treats \emph{sea} as continuing the same \Recon{saiui} `sea'
 before \emph{i} (\citeproc{ref-Campbell1959}{Campbell 1959, § 406}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-110}
+English}\label{development-to-old-english-111}
 
 Once the fuller i-stem input is chosen, the development is regular.
 After Proto-West-Germanic monophthongization \Recon{sáiwiz} `sea'
@@ -24517,12 +24781,12 @@ selected i-stem input &
 Derivation: citation reconstruction \emph{*síbaz}; form followed here
 \emph{*síbi} \textgreater{} \emph{sife} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-142}
+\subsection{Derivation trace}\label{derivation-trace-143}
 
 Model A: \texttt{síbi} → \texttt{síβi} → \texttt{síβe} → \texttt{sife}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-111}
+evidence}\label{reconstruction-and-comparative-evidence-112}
 
 Kluge-Seebold gives wg. \emph{*sibi-} n.~\ldots{} ae. \emph{sife}, and
 Campbell groups
@@ -24546,7 +24810,7 @@ lexeme that yields Old English
 does not fit the Old English form treated here
 (\citeproc{ref-Orel2003}{Orel 2003, 328}).
 
-\subsection{Old English evidence}\label{old-english-evidence-113}
+\subsection{Old English evidence}\label{old-english-evidence-114}
 
 Clark Hall gives
 {\emph{sibi}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sibi@\iventry{sibi}{}}
@@ -24563,7 +24827,7 @@ normalized Old English target is therefore \emph{sife} `sieve', while
 separate lexeme.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-111}
+English}\label{development-to-old-english-112}
 
 From
 \Recon{síbi}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sibi@\iventry{*síbi}{}}
@@ -24639,7 +24903,7 @@ evidence \\
 Derivation: citation reconstruction \emph{*sparēną}; form followed here
 \emph{*spárōjaną} \textgreater{} \emph{sparian} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-143}
+\subsection{Derivation trace}\label{derivation-trace-144}
 
 Model A: \texttt{spárōjaną} → \texttt{spárōjan} → \texttt{spærōjan} →
 \texttt{sparōjan} → \texttt{sparōjąn} → \texttt{sparējąn} →
@@ -24647,7 +24911,7 @@ Model A: \texttt{spárōjaną} → \texttt{spárōjan} → \texttt{spærōjan} �
 \texttt{sparian}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-112}
+evidence}\label{reconstruction-and-comparative-evidence-113}
 
 Kroonen keeps the inherited verb under class-III
 {\emph{*sparēn-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sparen@\iventry{*sparēn-}{}}
@@ -24670,7 +24934,7 @@ Old English
 \Recon{sparēną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!sparena@\iventry{*sparēną}{}}
 `spare' remains the inherited comparative headword.
 
-\subsection{Old English evidence}\label{old-english-evidence-114}
+\subsection{Old English evidence}\label{old-english-evidence-115}
 
 Campbell says that
 {\emph{sparian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sparian@\iventry{sparian}{}}
@@ -24700,7 +24964,7 @@ likewise records Northumbrian
 alternative headwords of equal status.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-112}
+English}\label{development-to-old-english-113}
 
 Once the class-II formation
 \Recon{spárōjaną}\index[iv]{08preoe@\ivlangheader{Pre-Old English / prehistoric English}{}!sparojana~01@\iventry{*spárōjaną}{transp.}}
@@ -24787,13 +25051,13 @@ citation form \\
 Derivation: citation reconstruction \emph{*stábiz}; form followed here
 \emph{*stábaz} \textgreater{} \emph{stæf} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-144}
+\subsection{Derivation trace}\label{derivation-trace-145}
 
 Model A: \texttt{stábaz} → \texttt{stába} → \texttt{stáb} →
 \texttt{stæb} → \texttt{stæβ} → \texttt{stæf}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-113}
+evidence}\label{reconstruction-and-comparative-evidence-114}
 
 The comparative dictionaries do not give one uniform stem class. Kroonen
 reconstructs an a-stem \emph{*staba-}
@@ -24805,7 +25069,7 @@ reconstructs an a-stem \emph{*staba-}
 in \Recon{-iz} `staff' would predict i-mutation in Old English, whereas
 the attested noun keeps \emph{æ}.
 
-\subsection{Old English evidence}\label{old-english-evidence-115}
+\subsection{Old English evidence}\label{old-english-evidence-116}
 
 The Old English noun itself is the ordinary citation form
 {\emph{stæf}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!staef@\iventry{stæf}{}}
@@ -24823,7 +25087,7 @@ The normalized form here is therefore \emph{stæf}; later English
 history.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-113}
+English}\label{development-to-old-english-114}
 
 With the selected a-stem input, the development is regular. Final
 \emph{*-z} disappears, bare final \emph{-a} is lost, Anglo-Frisian
@@ -24891,13 +25155,13 @@ selected a-stem input &
 Derivation: citation reconstruction \emph{*stámnaz}; form followed here
 \emph{*stámniz} \textgreater{} \emph{stefn} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-145}
+\subsection{Derivation trace}\label{derivation-trace-146}
 
 Model A: \texttt{stámniz} → \texttt{stámni} → \texttt{stáβni} →
 \texttt{stæβni} → \texttt{steβni} → \texttt{steβn} → \texttt{stefn}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-114}
+evidence}\label{reconstruction-and-comparative-evidence-115}
 
 Orel reconstructs the Proto-Germanic source as
 \Recon{stámnaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!stamnaz@\iventry{*stámnaz}{}}
@@ -24924,7 +25188,7 @@ group attested in Old High German, Dutch, and German, without
 reconstructing a separate `prow' proto-form
 (\citeproc{ref-Kroonen2013}{Kroonen 2013, 479--80}).
 
-\subsection{Old English evidence}\label{old-english-evidence-116}
+\subsection{Old English evidence}\label{old-english-evidence-117}
 
 Clark Hall records
 {\emph{stefn}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!stefn@\iventry{stefn}{}}
@@ -24956,7 +25220,7 @@ semantic range relevant to English \emph{stem}. The n-stem
 specialization.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-114}
+English}\label{development-to-old-english-115}
 
 The derivation of OE
 {\emph{stefn}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!stefn@\iventry{stefn}{}}
@@ -25103,13 +25367,13 @@ be used as row 2216's derivational input} \\
 Derivation: citation reconstruction \emph{*swánaz}; form followed here
 \emph{*swánas} \textgreater{} \emph{swanes} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-146}
+\subsection{Derivation trace}\label{derivation-trace-147}
 
 Model A: \texttt{swánas} → \texttt{swánæs} → \texttt{swánes} →
 \texttt{swanes}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-115}
+evidence}\label{reconstruction-and-comparative-evidence-116}
 
 The Germanic noun is ordinarily cited as the masculine a-stem
 \Recon{swánaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!swanaz@\iventry{*swánaz}{}}
@@ -25130,7 +25394,7 @@ history. The citation form remains
 {\emph{swanes}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!swanes@\iventry{swanes}{}}
 `swan'.
 
-\subsection{Old English evidence}\label{old-english-evidence-117}
+\subsection{Old English evidence}\label{old-english-evidence-118}
 
 Bright's glossary records the ordinary noun as
 {\emph{swan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!swan@\iventry{swan}{}}
@@ -25143,7 +25407,7 @@ The target is therefore an attested Old English genitive singular, not a
 reconstruction or the ordinary citation lemma.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-115}
+English}\label{development-to-old-english-116}
 
 From \Recon{swánas} `swan', Anglo-Frisian brightening gives
 \Recon{swánæs} `swan', and subsequent merger of unstressed \emph{æ} with
@@ -25205,13 +25469,13 @@ genitive singular &
 Derivation: citation reconstruction \emph{*θūs-undī}; form followed here
 \emph{*θūs-èndi} \textgreater{} \emph{þūsend} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-147}
+\subsection{Derivation trace}\label{derivation-trace-148}
 
 Model A: \texttt{θūs-èndi} → \texttt{θūsèndi} → \texttt{θūsènd} →
 \texttt{θūsend} → \texttt{þūsend}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-116}
+evidence}\label{reconstruction-and-comparative-evidence-117}
 
 Kroonen reconstructs the Germanic numeral as
 {\emph{*þūsundī-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!thusundi@\iventry{*þūsundī-}{}}
@@ -25230,7 +25494,7 @@ The chronology must explain why Old English shows
 keep \emph{u} in the second syllable?
 (\citeproc{ref-Kroonen2013}{Kroonen 2013, 554}).
 
-\subsection{Old English evidence}\label{old-english-evidence-118}
+\subsection{Old English evidence}\label{old-english-evidence-119}
 
 Old English \emph{þūsend} `thousand' is an ordinary citation form, not a
 selected oblique or paradigm cell. Campbell treats it as a neuter noun
@@ -25238,7 +25502,7 @@ with normal case forms (\citeproc{ref-Campbell1959}{Campbell 1959, § 689}). The
 lexical status.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-116}
+English}\label{development-to-old-english-117}
 
 If the old final \emph{-ī} had remained long enough to trigger ordinary
 double umlaut, Campbell's rule would point toward a form of the
@@ -25316,13 +25580,13 @@ input \\
 Derivation: citation reconstruction \emph{*tímrą}; form followed here
 \emph{*tímbrą} \textgreater{} \emph{timber} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-148}
+\subsection{Derivation trace}\label{derivation-trace-149}
 
 Model A: \texttt{tímbrą} → \texttt{tímbr} → \texttt{tímber} →
 \texttt{timber}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-117}
+evidence}\label{reconstruction-and-comparative-evidence-118}
 
 Kroonen reconstructs the noun as
 {\emph{*timbra-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!timbra@\iventry{*timbra-}{}}
@@ -25340,7 +25604,7 @@ The difference is therefore not over the Old English noun itself. It
 concerns whether medial \emph{b} belongs in the comparative citation
 form or appears in an early pre-Old-English stage of the cluster.
 
-\subsection{Old English evidence}\label{old-english-evidence-119}
+\subsection{Old English evidence}\label{old-english-evidence-120}
 
 Clark Hall lemmatizes the noun as
 {\emph{timber}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!timber@\iventry{timber}{}}
@@ -25351,7 +25615,7 @@ Clark Hall lemmatizes the noun as
 a selected oblique cell or a reconstructed convenience form.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-117}
+English}\label{development-to-old-english-118}
 
 With the consonantal frame \Recon{timbr-} `timber' in place, the rest of
 the development is straightforward. Loss of final \emph{-ą} leaves
@@ -25414,13 +25678,13 @@ modeled input &
 Derivation: citation reconstruction \emph{*wakēną}; form followed here
 \emph{*wákaną} \textgreater{} \emph{wacan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-149}
+\subsection{Derivation trace}\label{derivation-trace-150}
 
 Model A: \texttt{wákaną} → \texttt{wákan} → \texttt{wækan} →
 \texttt{wakan} → \texttt{wakąn} → \texttt{wakan} → \texttt{wacan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-118}
+evidence}\label{reconstruction-and-comparative-evidence-119}
 
 Kroonen gives the strong verb as \emph{*wakan-} with Old English
 {\emph{wacan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!wacan@\iventry{wacan}{}}
@@ -25436,7 +25700,7 @@ The difference is therefore lexical and class-based, not graphic. Strong
 {\emph{wacian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!wacian@\iventry{wacian}{}}
 `wake' `be awake, watch' belong to related but distinct histories.
 
-\subsection{Old English evidence}\label{old-english-evidence-120}
+\subsection{Old English evidence}\label{old-english-evidence-121}
 
 Clark Hall lists
 {\emph{wacan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!wacan@\iventry{wacan}{}}
@@ -25458,7 +25722,7 @@ the verb family, not as a directly quoted simplex infinitive. It still
 remains the correct Old English comparison form for the strong branch.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-118}
+English}\label{development-to-old-english-119}
 
 With strong
 \Recon{wákaną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!wakana@\iventry{*wákaną}{}}
@@ -25521,13 +25785,13 @@ infinitive \\
 Derivation: citation reconstruction \emph{*wátną}; form followed here
 \emph{*wátōr} \textgreater{} \emph{wæter} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-150}
+\subsection{Derivation trace}\label{derivation-trace-151}
 
 Model A: \texttt{wátōr} → \texttt{wátar} → \texttt{wátær} →
 \texttt{wætær} → \texttt{wæter}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-119}
+evidence}\label{reconstruction-and-comparative-evidence-120}
 
 Kroonen reconstructs a heteroclitic noun \emph{*watar-}
 \textasciitilde{} \emph{*watan-} and states that the Proto-Germanic
@@ -25545,7 +25809,7 @@ singular
 \Recon{wátōr}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!wator@\iventry{*wátōr}{}}
 `water'.
 
-\subsection{Old English evidence}\label{old-english-evidence-121}
+\subsection{Old English evidence}\label{old-english-evidence-122}
 
 Bright gives the noun as
 {\emph{wæter}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!waeter@\iventry{wæter}{}}
@@ -25567,7 +25831,7 @@ normal paradigm. The complication lies on the comparative side of the
 lexeme, not in Old English attestation.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-119}
+English}\label{development-to-old-english-120}
 
 From \Recon{wátōr} `water', pre-final \emph{ō} becomes \emph{a},
 yielding \Recon{watar} `water' (\citeproc{ref-RingeTaylor2014}{Ringe and
@@ -25626,13 +25890,13 @@ inherited singular input &
 Derivation: citation reconstruction \emph{*wálaz}; form followed here
 \emph{*xwálaz} \textgreater{} \emph{hwæl} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-151}
+\subsection{Derivation trace}\label{derivation-trace-152}
 
 Model A: \texttt{xwálaz} → \texttt{xwála} → \texttt{xwál} →
 \texttt{xwæl} → \texttt{hwæl}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-120}
+evidence}\label{reconstruction-and-comparative-evidence-121}
 
 The comparative sources are not uniform. Orel gives
 \Recon{xwalaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xwalaz@\iventry{*xwalaz}{}}
@@ -25647,7 +25911,7 @@ Both notations agree on inherited initial \emph{hw-/xw-}, but they
 differ in stem label. The a-stem-like input followed here is closer to
 Orel's notation than to Kroonen's citation form.
 
-\subsection{Old English evidence}\label{old-english-evidence-122}
+\subsection{Old English evidence}\label{old-english-evidence-123}
 
 Clark Hall lemmatizes the noun as
 {\emph{hwal}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hwal@\iventry{hwal}{}}
@@ -25667,7 +25931,7 @@ The plural
 `whale' in a closed monosyllable.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-120}
+English}\label{development-to-old-english-121}
 
 From \Recon{xwálaz} `whale', final \emph{-z} disappears and bare final
 \emph{-a} is lost. Anglo-Frisian fronting then yields \emph{æ} in the
@@ -25731,13 +25995,13 @@ branch \\
 Derivation: citation reconstruction \emph{*wainōjaną}; form followed
 here \emph{*xwī́naną} \textgreater{} \emph{hwīnan} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-152}
+\subsection{Derivation trace}\label{derivation-trace-153}
 
 Model A: \texttt{xwḯnaną} → \texttt{xwḯnan} → \texttt{xwḯnąn} →
 \texttt{xwḯnan} → \texttt{hwḯnan} → \texttt{hwīnan}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-121}
+evidence}\label{reconstruction-and-comparative-evidence-122}
 
 The citation reconstruction preserved in the header belongs to the
 lament-family verb seen in German
@@ -25768,7 +26032,7 @@ The derivational input
 `whine' therefore represents a competing comparative identification
 rather than a hidden cell of \Recon{wainōjaną} `whine'.
 
-\subsection{Old English evidence}\label{old-english-evidence-123}
+\subsection{Old English evidence}\label{old-english-evidence-124}
 
 Clark Hall records
 {\emph{hwinan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!hwinan@\iventry{hwinan}{}}
@@ -25786,7 +26050,7 @@ dictionary spelling
 `whine'; it does not turn an unattested verb into a reconstructed one.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-121}
+English}\label{development-to-old-english-122}
 
 Once the strong-verb input
 \Recon{xwī́naną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xwinana@\iventry{*xwī́naną}{}}
@@ -25869,14 +26133,14 @@ behind ON
 Derivation: citation reconstruction \emph{*wáiθiz}; form followed here
 \emph{*wī́θagą} \textgreater{} \emph{wīþiġ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-153}
+\subsection{Derivation trace}\label{derivation-trace-154}
 
 Model A: \texttt{wḯθagą} → \texttt{wḯθag} → \texttt{wḯθæg} →
 \texttt{wḯθæʝ} → \texttt{wḯθeʝ} → \texttt{wḯθiʝ} → \texttt{wḯθij} →
 \texttt{wḯþiġ} → \texttt{wīþiġ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-122}
+evidence}\label{reconstruction-and-comparative-evidence-123}
 
 The comparative evidence groups the word with Germanic forms of the
 \Recon{wīþja} `withy' (or \emph{*wīþjō-} variant) or \emph{*wiþ-} type
@@ -25894,7 +26158,7 @@ derivational \emph{*-ag-} sequence rather than a heavy ja-stem
 `withy' is thus a formation choice rather than a mere respelling of the
 comparative headword.
 
-\subsection{Old English evidence}\label{old-english-evidence-124}
+\subsection{Old English evidence}\label{old-english-evidence-125}
 
 Clark Hall records the noun as
 {\emph{wiðig}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!withig@\iventry{wiðig}{}}
@@ -25912,7 +26176,7 @@ explanation is why the selected Proto-Germanic input is
 type.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-122}
+English}\label{development-to-old-english-123}
 
 From
 \Recon{wī́θagą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!withaga@\iventry{*wī́θagą}{}}
@@ -25985,13 +26249,13 @@ Campbell/Adamczyk-style heavy ja-stem \emph{-e} / zero outcome &
 Derivation: citation reconstruction \emph{*júgunθiz}; form followed here
 \emph{*júgunθ} \textgreater{} \emph{ġeoguþ} (early analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-154}
+\subsection{Derivation trace}\label{derivation-trace-155}
 
 Model A: \texttt{júgunθ} → \texttt{júgūnθ} → \texttt{júgūθ} →
 \texttt{júguθ} → \texttt{ġúguþ} → \texttt{ġéoguþ} → \texttt{ġeoguþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-123}
+evidence}\label{reconstruction-and-comparative-evidence-124}
 
 The wider etymological tradition reconstructs an earlier form of the
 word as
@@ -26011,7 +26275,7 @@ Ringe and Taylor explicitly give the sequence \Recon{jugunþi} `youth'
 comparative headword because the Old English development must begin
 after early loss of final \emph{-i}.
 
-\subsection{Old English evidence}\label{old-english-evidence-125}
+\subsection{Old English evidence}\label{old-english-evidence-126}
 
 The Old English noun is attested with varying spellings. Ringe and
 Taylor cite
@@ -26030,7 +26294,7 @@ should be chosen. The relevant Old English comparison form is the noun
 `youth' itself.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-123}
+English}\label{development-to-old-english-124}
 
 The decisive early step is the loss of final \emph{-i} before the Old
 English umlaut stage. If that high vowel remained, the word would
@@ -26124,13 +26388,13 @@ identified.
 Derivation: citation reconstruction \emph{*bánną}; form followed here
 \emph{*bánnas} \textgreater{} \emph{bannes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-155}
+\subsection{Derivation trace}\label{derivation-trace-156}
 
 Model A: \texttt{bánnas} → \texttt{bánnæs} → \texttt{bánnes} →
 \texttt{bannes}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-124}
+evidence}\label{reconstruction-and-comparative-evidence-125}
 
 Orel cites a bann-noun under
 \Recon{bannan}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!bannan@\iventry{*bannan}{}}
@@ -26148,7 +26412,7 @@ singular
 
 The analysis therefore depends on medial, not final, gemination.
 
-\subsection{Old English evidence}\label{old-english-evidence-126}
+\subsection{Old English evidence}\label{old-english-evidence-127}
 
 Old English lexicographic evidence securely supports the noun itself.
 Bosworth-Toller records the noun under nominative
@@ -26163,7 +26427,7 @@ here as the regular genitive form used for comparison rather than as a
 dictionary headword.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-124}
+English}\label{development-to-old-english-125}
 
 From
 \Recon{bánnas}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!bannas@\iventry{*bánnas}{}}
@@ -26176,7 +26440,7 @@ nominative
 `ban', the ordinary nominative form of the same noun, rather than
 against a directly cited genitive headword.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-1}
+\subsection{Paradigm comparison}\label{paradigm-comparison-2}
 
 The comparison below sets the relevant forms side by side. It shows why
 the genitive singular is the conservative cell used for the entry.
@@ -26226,13 +26490,13 @@ genitive singular &
 Derivation: citation reconstruction \emph{*bázją}; form followed here
 \emph{*bázjas} \textgreater{} \emph{berġes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-156}
+\subsection{Derivation trace}\label{derivation-trace-157}
 
 Model A: \texttt{bázjas} → \texttt{bárjas} → \texttt{bárjæs} →
 \texttt{bærjæs} → \texttt{berjæs} → \texttt{berjes} → \texttt{berġes}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-125}
+evidence}\label{reconstruction-and-comparative-evidence-126}
 
 Kroonen reconstructs the berry noun as
 {\emph{*basja-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!basja@\iventry{*basja-}{}}
@@ -26252,7 +26516,7 @@ Germanic. Ringe and Taylor's
 English paradigm without any hidden gemination repair
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 181}).
 
-\subsection{Old English evidence}\label{old-english-evidence-127}
+\subsection{Old English evidence}\label{old-english-evidence-128}
 
 Campbell cites feminine
 {\emph{berige}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!berige@\iventry{berige}{}}
@@ -26265,7 +26529,7 @@ exact genitive
 rather than as a dictionary headword.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-125}
+English}\label{development-to-old-english-126}
 
 Citation
 \Recon{bázją}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!bazja@\iventry{*bázją}{}}
@@ -26283,7 +26547,7 @@ and Taylor cite
 This points to paradigm choice rather than to an extra phonological
 rule.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-2}
+\subsection{Paradigm comparison}\label{paradigm-comparison-3}
 
 The comparison below sets the relevant forms side by side. It shows the
 contrast between the citation form and the genitive singular cell.
@@ -26336,13 +26600,13 @@ genitive singular &
 Derivation: citation reconstruction \emph{*burōną}; form followed here
 \emph{*búrōθi} \textgreater{} \emph{boraþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-157}
+\subsection{Derivation trace}\label{derivation-trace-158}
 
 Model A: \texttt{búrōθi} → \texttt{búrōθ} → \texttt{bórōθ} →
 \texttt{bóroθ} → \texttt{bóraθ} → \texttt{bóraþ} → \texttt{boraþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-126}
+evidence}\label{reconstruction-and-comparative-evidence-127}
 
 Kroonen reconstructs the bore-family verb as \emph{*burojan-} and cites
 Old English
@@ -26357,7 +26621,7 @@ in finite forms make this 3sg cell the relevant comparison form for the
 ending (\citeproc{ref-Campbell1959}{Campbell 1959, § 356.4};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 80}).
 
-\subsection{Old English evidence}\label{old-english-evidence-128}
+\subsection{Old English evidence}\label{old-english-evidence-129}
 
 Clark Hall lemmatizes the verb as
 {\emph{borian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!borian@\iventry{borian}{}}
@@ -26374,7 +26638,7 @@ regular comparison form for this non-\emph{j} 3sg cell is
 `bores'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-126}
+English}\label{development-to-old-english-127}
 
 From \Recon{búrōθi} `bores', loss of final \emph{-i} first gives
 \Recon{búrōθ} `bores'. Northwest Germanic lowering then produces
@@ -26389,7 +26653,7 @@ stable \emph{a} in finite non-\emph{j} cells support this sequence
 (\citeproc{ref-Campbell1959}{Campbell 1959, § 356.4};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 80}).
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-3}
+\subsection{Paradigm comparison}\label{paradigm-comparison-4}
 
 The comparison below sets the relevant forms side by side. It
 distinguishes the selected 3sg cell from the bore-family lemma and from
@@ -26450,12 +26714,12 @@ imperative singular companion &
 Derivation: citation reconstruction \emph{*burōną}; form followed here
 \emph{*búrô} \textgreater{} \emph{bora} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-158}
+\subsection{Derivation trace}\label{derivation-trace-159}
 
 Model A: \texttt{búrô} → \texttt{bórô} → \texttt{bóra} → \texttt{bora}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-127}
+evidence}\label{reconstruction-and-comparative-evidence-128}
 
 Kroonen reconstructs the bore-family verb as \emph{*burojan-} and cites
 Old English
@@ -26468,7 +26732,7 @@ Taylor 2014, 314}).
 The derivational input \Recon{búrô} `bore (iptv.2sg)' is therefore an
 imperative cell of the same family, not the citation form of the verb.
 
-\subsection{Old English evidence}\label{old-english-evidence-129}
+\subsection{Old English evidence}\label{old-english-evidence-130}
 
 Clark Hall lemmatizes the verb as
 {\emph{borian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!borian@\iventry{borian}{}}
@@ -26482,7 +26746,7 @@ dictionary lemma. It is the most direct Old English comparator for the
 non-\emph{j} finite cell represented by \Recon{búrô} `bore (iptv.2sg)'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-127}
+English}\label{development-to-old-english-128}
 
 Northwest Germanic lowering first gives \Recon{bórô} `bore (iptv.2sg)'
 from \Recon{búrô} `bore (iptv.2sg)', and late shortening of the
@@ -26495,7 +26759,7 @@ Ringe and Taylor's class-II imperative singular -a \textless{}
 compared here therefore isolates the regular finite-cell development
 more cleanly than the remodelled infinitive does.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-4}
+\subsection{Paradigm comparison}\label{paradigm-comparison-5}
 
 The comparison below sets the relevant forms side by side. It
 distinguishes the selected imperative cell from the bore-family lemma
@@ -26556,12 +26820,12 @@ imperative singular &
 Derivation: citation reconstruction \emph{*béuganą}; form followed here
 \emph{*báug} \textgreater{} \emph{bēag} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-159}
+\subsection{Derivation trace}\label{derivation-trace-160}
 
 Model A: \texttt{báug} → \texttt{báeug} → \texttt{bēag}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-128}
+evidence}\label{reconstruction-and-comparative-evidence-129}
 
 The inherited verb belongs to the class-II strong-verb family
 \Recon{béuganą}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!beugana@\iventry{*béuganą}{}}
@@ -26583,7 +26847,7 @@ the separate history behind
 {\emph{būgan}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!bugan@\iventry{būgan}{}}
 `to bow' (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 55}).
 
-\subsection{Old English evidence}\label{old-english-evidence-130}
+\subsection{Old English evidence}\label{old-english-evidence-131}
 
 Bosworth-Toller and Clark Hall both record
 {\emph{bēag}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!beag@\iventry{bēag}{}}
@@ -26603,7 +26867,7 @@ singular preterite
 \emph{*au} grade is preserved most directly.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-128}
+English}\label{development-to-old-english-129}
 
 From
 \Recon{báug}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!baug@\iventry{*báug}{}}
@@ -26621,7 +26885,7 @@ present stem seen in
 because the regular inherited pathway survives more transparently in the
 preterite than in the infinitive.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-5}
+\subsection{Paradigm comparison}\label{paradigm-comparison-6}
 
 The comparison below sets the relevant forms side by side. It
 distinguishes the regular singular preterite from the more familiar
@@ -26689,12 +26953,12 @@ undergone later leveling.
 Derivation: citation reconstruction \emph{*kōz}; form followed here
 \emph{*kūi} \textgreater{} \emph{cȳ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-160}
+\subsection{Derivation trace}\label{derivation-trace-161}
 
 Model A: \texttt{kūi} → \texttt{kȳi} → \texttt{kȳ} → \texttt{cȳ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-129}
+evidence}\label{reconstruction-and-comparative-evidence-130}
 
 Kroonen reconstructs a root noun with the inherited alternation
 \emph{*kō-} \textasciitilde{} \emph{*ku-}, explicitly nom.
@@ -26710,7 +26974,7 @@ Ringe and Taylor also posit a later PNWGmc nominative \Recon{kūaz} `cow'
 form cȳ `cow' depends on the oblique \emph{*kū-} stem and a following
 \emph{*i}.
 
-\subsection{Old English evidence}\label{old-english-evidence-131}
+\subsection{Old English evidence}\label{old-english-evidence-132}
 
 Clark Hall lemmatizes the noun under
 {\emph{cū}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!cu@\iventry{cū}{}}
@@ -26751,7 +27015,7 @@ nominative-accusative plural. The genitive singular is less stable, with
 `cow (gen.sg.)' all appearing in the local source record.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-129}
+English}\label{development-to-old-english-130}
 
 \Recon{kūi} `cow' is the dative singular of the oblique \emph{*kū-}
 stem. The following \emph{*i} triggers i-umlaut, so \emph{ū} becomes
@@ -26769,7 +27033,7 @@ the ordinary headword is
 {\emph{cū}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!cu@\iventry{cū}{}}
 `cow'.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-6}
+\subsection{Paradigm comparison}\label{paradigm-comparison-7}
 
 A paradigm comparison identifies the Proto-Germanic inflectional cell
 that corresponds to an established Old English paradigm form. The
@@ -26836,13 +27100,13 @@ path to attested
 Derivation: citation reconstruction \emph{*fínθaną}; form followed here
 \emph{*fúnðanai} \textgreater{} \emph{fundne} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-161}
+\subsection{Derivation trace}\label{derivation-trace-162}
 
 Model A: \texttt{fúnðanai} → \texttt{fúnðanē} → \texttt{fúndanē} →
 \texttt{fúndnē} → \texttt{fúndne} → \texttt{fundne}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-130}
+evidence}\label{reconstruction-and-comparative-evidence-131}
 
 The inherited strong verb
 \Recon{fínθaną}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!finthana@\iventry{*fínθaną}{}}
@@ -26865,7 +27129,7 @@ inherited \emph{-in-}; he does not print this whole accented word
 choice is therefore not a claim that every Old English participial
 \emph{-en-} must result from analogy.
 
-\subsection{Old English evidence}\label{old-english-evidence-132}
+\subsection{Old English evidence}\label{old-english-evidence-133}
 
 The selected
 {\emph{fundne}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!fundne@\iventry{fundne}{}}
@@ -26890,7 +27154,7 @@ background (\citeproc{ref-ClarkHall1960}{Clark Hall 1960, 124}). None is
 suppressed by selecting the independently attested syncopated plural.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-130}
+English}\label{development-to-old-english-131}
 
 Unstressed final \emph{ai} first becomes long \emph{ē}. Dental hardening
 gives
@@ -26908,7 +27172,7 @@ The relationship of the competing inherited suffixes, the longer plural
 and subsequent levelling remains a separate problem. A regular cell does
 not by itself settle that paradigm.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-7}
+\subsection{Paradigm comparison}\label{paradigm-comparison-8}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -26973,14 +27237,14 @@ invalidate the independently supported nominative plural.
 Derivation: citation reconstruction \emph{*furxtīn}; form followed here
 \emph{*fúrxtīnaz} \textgreater{} \emph{fyrhte} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-162}
+\subsection{Derivation trace}\label{derivation-trace-163}
 
 Model A: \texttt{fúrxtīnaz} → \texttt{fúrxtīna} → \texttt{fúrxtīn} →
 \texttt{fúrxtī} → \texttt{fyrxtī} → \texttt{fyrxti} → \texttt{fyrxte} →
 \texttt{fyrhte}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-131}
+evidence}\label{reconstruction-and-comparative-evidence-132}
 
 The noun belongs to the inherited in-stem abstract
 \Recon{furxtīn}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!furxtin@\iventry{*furxtīn}{}}
@@ -26998,7 +27262,7 @@ Ringe and Taylor treat the later nominative forms with \emph{-u} or
 therefore use the oblique in-stem form, which continues the older
 formation rather than the remodeled nominative.
 
-\subsection{Old English evidence}\label{old-english-evidence-133}
+\subsection{Old English evidence}\label{old-english-evidence-134}
 
 Bosworth-Toller records
 {\emph{fyrhte}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!fyrhte@\iventry{fyrhte}{}}
@@ -27019,7 +27283,7 @@ evidence, but the Old English form here of this entry is the oblique
 cell.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-131}
+English}\label{development-to-old-english-132}
 
 From
 \Recon{fúrxtīnaz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!furxtinaz@\iventry{*fúrxtīnaz}{}}
@@ -27042,7 +27306,7 @@ subsequent analogical reshaping of the paradigm. The Old English form
 here is earlier in that sense: it is the attested OE cell in which the
 inherited in-stem development remains most transparent.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-8}
+\subsection{Paradigm comparison}\label{paradigm-comparison-9}
 
 The comparison below sets the relevant forms side by side. It separates
 the attested oblique form from the later remodeled nominative line.
@@ -27107,14 +27371,14 @@ later analogical layer.
 Derivation: citation reconstruction \emph{*xabēną}; form followed here
 \emph{*xábēθi} \textgreater{} \emph{hæfeþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-163}
+\subsection{Derivation trace}\label{derivation-trace-164}
 
 Model A: \texttt{xábēθi} → \texttt{xábēθ} → \texttt{xæbēθ} →
 \texttt{çæbēθ} → \texttt{çæβēθ} → \texttt{çæβeθ} → \texttt{hæβeþ} →
 \texttt{hæfeþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-132}
+evidence}\label{reconstruction-and-comparative-evidence-133}
 
 The verb belongs to the inherited class-III weak paradigm usually cited
 under
@@ -27135,7 +27399,7 @@ The derivational input
 infinitive. For the present analysis, that finite cell is the cleaner
 comparator for the inherited non-geminating stem.
 
-\subsection{Old English evidence}\label{old-english-evidence-134}
+\subsection{Old English evidence}\label{old-english-evidence-135}
 
 The ordinary Old English headword is
 {\emph{habban}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!habban@\iventry{habban}{}}
@@ -27154,7 +27418,7 @@ present stem more directly than
 `have' does.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-132}
+English}\label{development-to-old-english-133}
 
 From
 \Recon{xábēθi}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!xabethi@\iventry{*xábēθi}{}}
@@ -27175,7 +27439,7 @@ The wider lexeme is less straightforward only because the infinitive
 `have' shows later leveling. The 3sg present cell is therefore the
 closer comparison form.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-9}
+\subsection{Paradigm comparison}\label{paradigm-comparison-10}
 
 The comparison below sets the relevant forms side by side. It separates
 the analogically leveled citation form from the regular 3sg present
@@ -27238,7 +27502,7 @@ here \\
 Derivation: citation reconstruction \emph{*knéwą}; form followed here
 \emph{*knéwai} \textgreater{} \emph{cneowe} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-164}
+\subsection{Derivation trace}\label{derivation-trace-165}
 
 Model A: \texttt{knéwai} → \texttt{knéwē} → \texttt{knéowē} →
 \texttt{knéowe} → \texttt{cneowe}
@@ -27441,7 +27705,7 @@ of the lexeme's paradigm from the sound-law path of the chosen cell.
 Derivation: citation reconstruction \emph{*liznōjaną}; form followed
 here \emph{*líznōθi} \textgreater{} \emph{leornaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-165}
+\subsection{Derivation trace}\label{derivation-trace-166}
 
 Model A: \texttt{líznōθi} → \texttt{líznōθ} → \texttt{léznōθ} →
 \texttt{lérnōθ} → \texttt{léornōθ} → \texttt{léornoθ} → \texttt{léornaθ}
@@ -27500,7 +27764,7 @@ selected vowel itself requires analogical replacement
 Derivation: citation reconstruction \emph{*liznōjaną}; form followed
 here \emph{*líznô} \textgreater{} \emph{leorna} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-166}
+\subsection{Derivation trace}\label{derivation-trace-167}
 
 Model A: \texttt{líznô} → \texttt{léznô} → \texttt{lérnô} →
 \texttt{léornô} → \texttt{léorna} → \texttt{leorna}
@@ -27553,13 +27817,13 @@ selection or an extra replacement needed for this imperative
 Derivation: citation reconstruction \emph{*likkōną}; form followed here
 \emph{*líkkōθi} \textgreater{} \emph{liccaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-167}
+\subsection{Derivation trace}\label{derivation-trace-168}
 
 Model A: \texttt{líkkōθi} → \texttt{líkkōθ} → \texttt{líkkoθ} →
 \texttt{líkkaθ} → \texttt{líkkaþ} → \texttt{liccaþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-133}
+evidence}\label{reconstruction-and-comparative-evidence-134}
 
 Ringe and Taylor give PWGmc \Recon{ekkōn} `lick (3sg.)' continuing as
 Old English
@@ -27582,7 +27846,7 @@ states the class-II present endings as lufas, \emph{-aþ} (\textless{}
 2sg. \emph{-as(t)} and 3sg. \emph{-aþ} have stable \emph{a}
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 80}).
 
-\subsection{Old English evidence}\label{old-english-evidence-135}
+\subsection{Old English evidence}\label{old-english-evidence-136}
 
 Bosworth-Toller lemmatizes the verb as \emph{liccian} `lick'
 (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898, 614}). The
@@ -27601,7 +27865,7 @@ The form treated here is the present third singular
 `lick', not a separately lemmatized headword.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-133}
+English}\label{development-to-old-english-134}
 
 \Recon{líkkōθi}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!likkothi@\iventry{*líkkōθi}{}}
 `licks' first loses final \emph{-i}, giving \Recon{líkkōθ} `licks'.
@@ -27613,7 +27877,7 @@ Taylor likewise note stable \emph{a} in the class-II 2sg and 3sg
 this ending never contains \emph{-j-}, the form does not pass through an
 i-umlauted \emph{-eþ} stage.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-10}
+\subsection{Paradigm comparison}\label{paradigm-comparison-11}
 
 The comparison below sets the relevant forms side by side.
 
@@ -27672,12 +27936,12 @@ form here \\
 Derivation: citation reconstruction \emph{*likkōną}; form followed here
 \emph{*líkkô} \textgreater{} \emph{licca} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-168}
+\subsection{Derivation trace}\label{derivation-trace-169}
 
 Model A: \texttt{líkkô} → \texttt{líkka} → \texttt{licca}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-134}
+evidence}\label{reconstruction-and-comparative-evidence-135}
 
 Ringe and Taylor give PWGmc \Recon{ekkōn} `lick (3sg.)' continuing as
 Old English
@@ -27701,7 +27965,7 @@ Taylor likewise note that class-II weak present 2sg. \emph{-as(t)} and
 treated here is therefore not that remodeled infinitive but a finite
 cell in bare trimoric \emph{*-ō}.
 
-\subsection{Old English evidence}\label{old-english-evidence-136}
+\subsection{Old English evidence}\label{old-english-evidence-137}
 
 Bosworth-Toller lemmatizes the verb as \emph{liccian} `lick'
 (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898, 614}).
@@ -27721,7 +27985,7 @@ The Old English form here in this entry is the imperative singular
 `licks', not a separately lemmatized citation word.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-134}
+English}\label{development-to-old-english-135}
 
 With the stem \emph{licc-} established, the remaining development is
 brief. Campbell's class-II present endings lufas, \emph{-aþ}
@@ -27732,7 +27996,7 @@ Ringe and Taylor likewise note stable \emph{a} in the class-II 2sg and
 same stem consonantism that appears in \emph{liccian} `lick' is
 preserved here, giving \emph{cc} throughout the finite form.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-11}
+\subsection{Paradigm comparison}\label{paradigm-comparison-12}
 
 The comparison below sets the relevant forms side by side.
 
@@ -27793,13 +28057,13 @@ present third singular companion &
 Derivation: citation reconstruction \emph{*libēną}; form followed here
 \emph{*líbēθi} \textgreater{} \emph{lifeþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-169}
+\subsection{Derivation trace}\label{derivation-trace-170}
 
 Model A: \texttt{líbēθi} → \texttt{líbēθ} → \texttt{líβēθ} →
 \texttt{líβeθ} → \texttt{líβeþ} → \texttt{lifeþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-135}
+evidence}\label{reconstruction-and-comparative-evidence-136}
 
 The inherited verb belongs to the class-III weak family cited by Kroonen
 under \emph{*libēn-}, reflected in Old English
@@ -27819,7 +28083,7 @@ forms such as
 {\emph{lifian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!lifian@\iventry{lifian}{}}
 `live'.
 
-\subsection{Old English evidence}\label{old-english-evidence-137}
+\subsection{Old English evidence}\label{old-english-evidence-138}
 
 The ordinary lemma tradition centers on
 {\emph{libban}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!libban@\iventry{libban}{}}
@@ -27838,7 +28102,7 @@ lemma. It preserves the older present-stem history more clearly than the
 remodeled lemma tradition does.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-135}
+English}\label{development-to-old-english-136}
 
 From
 \Recon{líbēθi}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!libethi@\iventry{*líbēθi}{}}
@@ -27849,7 +28113,7 @@ the unstressed vowel yield {\emph{lifeþ}} `lives'. The attested spelling
 (\citeproc{ref-Campbell1959}{Campbell 1959, § 762};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 364}).
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-12}
+\subsection{Paradigm comparison}\label{paradigm-comparison-13}
 
 The comparison below sets the relevant forms side by side. It separates
 the archaic finite cell from the ordinary infinitival and later
@@ -27912,14 +28176,14 @@ and related finite remodeling &
 Derivation: citation reconstruction \emph{*makōną}; form followed here
 \emph{*mákōθi} \textgreater{} \emph{macaþ} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-170}
+\subsection{Derivation trace}\label{derivation-trace-171}
 
 Model A: \texttt{mákōθi} → \texttt{mákōθ} → \texttt{mækōθ} →
 \texttt{makōθ} → \texttt{makoθ} → \texttt{makaθ} → \texttt{makaþ} →
 \texttt{macaþ}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-136}
+evidence}\label{reconstruction-and-comparative-evidence-137}
 
 Kroonen derives the Old English verb from
 {\emph{*makōjan-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!makojan@\iventry{*makōjan-}{}}
@@ -27935,7 +28199,7 @@ The derivational input
 `makes' is therefore a finite 3sg cell of the same family, not the
 citation form of the verb.
 
-\subsection{Old English evidence}\label{old-english-evidence-138}
+\subsection{Old English evidence}\label{old-english-evidence-139}
 
 Clark Hall lemmatizes the verb as
 {\emph{macian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!macian@\iventry{macian}{}}
@@ -27956,7 +28220,7 @@ traditions (\citeproc{ref-Campbell1959}{Campbell 1959, § 356.4};
 cell.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-136}
+English}\label{development-to-old-english-137}
 
 After early loss of final \emph{-i}, \Recon{mákōθi} `makes' →
 \Recon{mákōθ} `makes' after loss of final -i. Anglo-Frisian brightening
@@ -27973,7 +28237,7 @@ discussion of stable class-II\_a\_in finite non-\_j` cells support this
 sequence (\citeproc{ref-Campbell1959}{Campbell 1959, § 356.4};
 \citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 80}).
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-13}
+\subsection{Paradigm comparison}\label{paradigm-comparison-14}
 
 The comparison below sets the relevant forms side by side. It
 distinguishes the selected 3sg cell from the make-family lemma and from
@@ -28035,13 +28299,13 @@ imperative singular companion &
 Derivation: citation reconstruction \emph{*makōną}; form followed here
 \emph{*mákô} \textgreater{} \emph{maca} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-171}
+\subsection{Derivation trace}\label{derivation-trace-172}
 
 Model A: \texttt{mákô} → \texttt{mækô} → \texttt{makô} → \texttt{maka} →
 \texttt{maca}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-137}
+evidence}\label{reconstruction-and-comparative-evidence-138}
 
 The make-family belongs to the Old English class-II weak verbs. Campbell
 cites \emph{lapian,}
@@ -28065,7 +28329,7 @@ singular as -a \textless{} \emph{*-ō}, which makes this cell the
 relevant comparison point for the Old English form treated here
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 314}).
 
-\subsection{Old English evidence}\label{old-english-evidence-139}
+\subsection{Old English evidence}\label{old-english-evidence-140}
 
 The dictionary headword is
 {\emph{macian}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!macian@\iventry{macian}{}}
@@ -28084,7 +28348,7 @@ finite cell isolates the regular outcome of trimoric \emph{*ō} more
 cleanly than the citation form does.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-137}
+English}\label{development-to-old-english-138}
 
 From \Recon{mákô} `make (iptv.2sg)', Anglo-Frisian brightening first
 gives \Recon{mækô} `make (iptv.2sg)'. Campbell cites \emph{macian}
@@ -28100,7 +28364,7 @@ The same development explains why earlier fronted forms of the
 imperative singular falls into line with the broader \emph{macian}
 `make' family.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-14}
+\subsection{Paradigm comparison}\label{paradigm-comparison-15}
 
 A paradigm comparison identifies which finite cell of the make-family
 matches the Old English form chosen here. The comparison below sets the
@@ -28163,13 +28427,13 @@ present third singular companion &
 Derivation: citation reconstruction \emph{*mánnaz}; form followed here
 \emph{*mánnas} \textgreater{} \emph{mannes} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-172}
+\subsection{Derivation trace}\label{derivation-trace-173}
 
 Model A: \texttt{mánnas} → \texttt{mánnæs} → \texttt{mánnes} →
 \texttt{mannes}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-138}
+evidence}\label{reconstruction-and-comparative-evidence-139}
 
 The lexeme-level reconstruction is not uniform. Kroonen cites
 \emph{*mannan-}, and Orel has \Recon{mannz} `man'
@@ -28182,7 +28446,7 @@ chosen for the Old English comparison.
 The target is not the ordinary citation form. Its medial geminate
 precedes the genitive ending.
 
-\subsection{Old English evidence}\label{old-english-evidence-140}
+\subsection{Old English evidence}\label{old-english-evidence-141}
 
 Campbell gives the paradigm
 {\emph{mann}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!mann@\iventry{mann}{}}
@@ -28214,7 +28478,7 @@ The relevant comparison form is therefore the attested genitive singular
 'man'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-138}
+English}\label{development-to-old-english-139}
 
 Campbell's paradigm \emph{mann}, \emph{man} / \emph{mannes} /
 {\emph{menn}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!menn@\iventry{menn}{}}
@@ -28226,7 +28490,7 @@ the geminate remains medial before \emph{-es}. The citation form behaves
 differently because word-final gemination was simplified in Old English
 (\citeproc{ref-SieversBrunner1965}{Brunner 1965, § 231}).
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-15}
+\subsection{Paradigm comparison}\label{paradigm-comparison-16}
 
 The comparison below sets the relevant forms side by side. It separates
 the citation-form line from the genitive singular.
@@ -28289,13 +28553,13 @@ genitive singular &
 Derivation: citation reconstruction \emph{*mizdō}; form followed here
 \emph{*mízdai} \textgreater{} \emph{meorde} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-173}
+\subsection{Derivation trace}\label{derivation-trace-174}
 
 Model A: \texttt{mízdai} → \texttt{mízdē} → \texttt{mézdē} →
 \texttt{mérdē} → \texttt{méordē} → \texttt{méorde} → \texttt{meorde}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-139}
+evidence}\label{reconstruction-and-comparative-evidence-140}
 
 The lexeme-level reconstruction is
 \Recon{mizdō}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!mizdo@\iventry{*mizdō}{}}
@@ -28315,7 +28579,7 @@ some form of \emph{z}-loss and compensatory lengthening
 analysis (\citeproc{ref-Orel2003}{Orel 2003, 272}). The comparison here
 concerns the attested oblique line \emph{meorde}.
 
-\subsection{Old English evidence}\label{old-english-evidence-141}
+\subsection{Old English evidence}\label{old-english-evidence-142}
 
 The directly attested forms are obliques:
 {\emph{meorde}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!meorde@\iventry{meorde}{}}
@@ -28339,7 +28603,7 @@ The target of this entry is therefore the attested oblique
 `meed'.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-139}
+English}\label{development-to-old-english-140}
 
 Ringe and Taylor give the broader noun history as \Recon{mizdo} `reward'
 \textgreater{} \Recon{mizdu} `reward' \textgreater{} OE meord
@@ -28373,7 +28637,7 @@ establish the entire history of the rival nominative or the absolute
 date of every lowering environment (\citeproc{ref-Hill2017}{Hill 2017,
 153}; \citeproc{ref-Crist2002}{Crist 2002, 3--6}).
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-16}
+\subsection{Paradigm comparison}\label{paradigm-comparison-17}
 
 The comparison below sets the relevant forms side by side. It
 distinguishes the attested oblique target from the broader lemma
@@ -28440,13 +28704,13 @@ singular target \\
 Derivation: citation reconstruction \emph{*náxtz}; form followed here
 \emph{*náxti} \textgreater{} \emph{niht} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-174}
+\subsection{Derivation trace}\label{derivation-trace-175}
 
 Model A: \texttt{náxti} → \texttt{næxti} → \texttt{neaxti} →
 \texttt{niexti} → \texttt{nixti} → \texttt{nixt} → \texttt{niht}
 
 \subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-140}
+evidence}\label{reconstruction-and-comparative-evidence-141}
 
 Ringe and Taylor cite gen.sg. \Recon{nahtiz} `night', dat.sg.
 \Recon{nahti} `night', and nom.pl. \Recon{nahtiz} `night' for the
@@ -28466,7 +28730,7 @@ explicitly explain forms such as
 `day' by analogy with dat.sg. niht \textless{} \Recon{nahti} `night'
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 380}).
 
-\subsection{Old English evidence}\label{old-english-evidence-142}
+\subsection{Old English evidence}\label{old-english-evidence-143}
 
 Clark Hall lemmatizes
 {\emph{niht}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!niht@\iventry{niht}{}}
@@ -28494,7 +28758,7 @@ record still preserves the non-umlauted side of the paradigm in
 `night'-type forms.
 
 \subsection{Development to Old
-English}\label{development-to-old-english-140}
+English}\label{development-to-old-english-141}
 
 Ringe and Taylor derive West Saxon \emph{niht} `night' from
 \Recon{nahti} `night' via \Recon{nehti} `night' and \Recon{neahti}
@@ -28510,7 +28774,7 @@ The modeled path is therefore \Recon{náxti} `night' \textgreater{}
 \textgreater{} \Recon{niexti} `night' \textgreater{} \Recon{nixti}
 `night' \textgreater{} niht.
 
-\subsection{Paradigm comparison}\label{paradigm-comparison-17}
+\subsection{Paradigm comparison}\label{paradigm-comparison-18}
 
 The comparison below sets the relevant forms side by side. It identifies
 the inherited cell that matches the attested Old English form.
@@ -28561,7 +28825,7 @@ selected dative singular &
 Derivation: citation reconstruction \emph{*rastō}; form followed here
 \emph{*rástǭ} \textgreater{} \emph{ræste} (late analogy).
 
-\subsection{Derivation trace}\label{derivation-trace-175}
+\subsection{Derivation trace}\label{derivation-trace-176}
 
 Model A: \texttt{rástǭ} → \texttt{rástā} → \texttt{ræstā} →
 \texttt{ræstǣ} → \texttt{ræstæ} → \texttt{ræste}
@@ -28592,7 +28856,7 @@ rest', without using that less secure cell as the selected comparison
 s.v.~\emph{ræst}; \citeproc{ref-ClarkHall1960}{Clark Hall 1960, 239}).
 
 \subsection{Development to Old
-English}\label{development-to-old-english-141}
+English}\label{development-to-old-english-142}
 
 The accusative long nasal ending does not undergo final short nasal
 apocope or the raising of final oral long \emph{ō}. Its front-vocalic
@@ -28619,192 +28883,6 @@ about the lemma's paradigm, not an analogy required to derive the
 selected accusative in either A or B2. The \emph{late\_analogy}
 classification explains the choice of an independently attested
 accusative; it does not describe that cell's regular derivation.
-
-\section{\texorpdfstring{shoulder --- OE
-\emph{sċuldrum}}{shoulder --- OE sċuldrum}}\label{shoulder-oe-sux10buldrum}
-
-\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldro@\iventry{*skuldrō}{}}
-
-Derivation: citation reconstruction \emph{*skuldrō}; form followed here
-\emph{*skúldramiz} yields \Recon{sċyldreme}; the Old English form here
-is \emph{sċuldrum} (late analogy).
-
-\subsection{Derivation trace}\label{derivation-trace-176}
-
-Model A: \texttt{skúldramiz} → \texttt{skúldrumiz} → \texttt{skúldrumi}
-→ \texttt{ʃúldrumi} → \texttt{ʃyldrymi} → \texttt{ʃyldrimi} →
-\texttt{ʃyldreme} → \texttt{sċyldreme}
-
-\subsection{Reconstruction and comparative
-evidence}\label{reconstruction-and-comparative-evidence-141}
-
-The handbooks do not agree on the reconstruction of the Germanic word.
-Orel gives \emph{*skuldr(j)ō} as a feminine ō-/jō-stem and explicitly
-notes that Old English
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder' is masculine beside OFrisian
-{\emph{skulder}}\index[iv]{11ofris@\ivlangheader{Old Frisian}{}!skulder@\iventry{skulder}{}}
-`shoulder', Middle Low German
-{schulder}\index[iv]{24mlg@\ivlangheader{Middle Low German}{}!schulder@\iventry{schulder}{}}
-`shoulder', and Old High German
-{\emph{scultra}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!scultra@\iventry{scultra}{}}
-`shoulder',
-{\emph{scultirra}}\index[iv]{10ohg@\ivlangheader{Old High German}{}!scultirra@\iventry{scultirra}{}}
-`shoulder' (\citeproc{ref-Orel2003}{Orel 2003, 345}). Kroonen
-reconstructs
-{\emph{*skuldra-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldra@\iventry{*skuldra-}{}},
-a masculine a-stem, and derives the Old High German feminine forms from
-{\emph{*skuldrjōn-}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldrjon@\iventry{*skuldrjōn-}{}}
-(\citeproc{ref-Kroonen2013}{Kroonen 2013, 478}). Ringe and Taylor cite
-PWGmc
-\Recon{skuldru}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skuldru}{}}
-`shoulder' for the Old English branch
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 127}).
-
-These forms imply different stem classes and different expectations for
-the Old English inflection. The question is which inflectional cell best
-aligns with the Old English evidence.
-
-The instrumental plural
-\Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-`shoulder' is the selected comparison. It is not identical to the
-inherited dative plural: the two cases merged later, and the final
-\emph{i} of the instrumental is potentially diagnostic of this history.
-
-\subsection{Old English evidence}\label{old-english-evidence-143}
-
-The ordinary Old English headword is
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder'. Clark Hall lemmatizes
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder' as the normal dictionary form
-(\citeproc{ref-ClarkHall1960}{Clark Hall 1960, 257}). Bosworth-Toller
-also preserves the dative plural
-{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
-`shoulder' (\citeproc{ref-BosworthToller1898}{Bosworth and Toller 1898,
-85}).
-
-Bosworth-Toller's Supplement records a weak-feminine
-{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
-`shoulder' beside the strong masculine (\citeproc{ref-Toller1921}{Toller
-1921}, s.v.~\emph{sculdor}). Sievers and Brunner and Luick distinguish
-late West Saxon
-{\emph{sceoldor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sceoldor~03@\iventry{sceoldor}{LWS}}
-`shoulder' and a northern development after palatal \emph{sc}, including
-Northumbrian dative plural
-{\emph{scyldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!scyldrum~06@\iventry{scyldrum}{North.}}
-`shoulders' in Lindisfarne and Rushworth. The latter spelling is not
-unambiguous evidence of inherited i-mutation: these authors compare
-northern fronting after \emph{sc} in words without instrumental
-\emph{i}. Unmutated \emph{sculdrum} `shoulders' occurs in the
-\emph{Pastoral Care} (53.1, cited under \emph{byrþen})
-(\citeproc{ref-Toller1921}{Toller 1921}, s.v.~\emph{byrþen};
-\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66};
-\citeproc{ref-Luick1914}{Luick 1914-\/-1940, 229--30}).
-
-The singular and plural evidence point to different parts of the
-paradigm. The relevant comparison form here is the attested dative
-plural
-{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulder (dat.pl.)'. The spelling with \emph{sċ-} is a normalized
-representation of the same Old English initial cluster.
-
-\subsection{Development to Old
-English}\label{development-to-old-english-142}
-
-In instrumental plural \Recon{skúldramiz} `shoulder', post-tonic
-\emph{a} before \emph{m} is raised to \emph{u}, giving
-\Recon{skúldrumiz} `shoulder'. \hyperref[rule-PWGmcEarlyIApocope]{SC006
-PWGmcEarlyIApocope} retains the \emph{i} of the resulting \emph{*-umi}
-sequence. After loss of \emph{z}, the final vowel mutates both the root
-and the medial vowel. Later lowering in the model gives
-\Pred{sċyldreme}, not attested \emph{scyldrum} `shoulders'. In the
-parallel inherited dative, \emph{u} in \emph{-um} is regularly preserved
-before \emph{m}, with no final \emph{i} to mutate the root
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
-\citeproc{ref-Campbell1959}{Campbell 1959, § 373};
-\citeproc{ref-HoggPhonology1992}{Hogg 1992b, § 3.3.1.3}).
-
-The separate unmutated dative comparison \Recon{skúldrum} `shoulder'
-gives
-{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulder'. Generalization of the dative ending into the instrumental
-would supply a route to \emph{-um} on the mutated stem, but the northern
-spellings do not show whether that stem was inherited from the
-instrumental or arose from local palatal fronting. The direction of
-ending replacement has independent comparative support; replacement of
-the root vowel in either direction is not established
-(\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 58};
-\citeproc{ref-SieversBrunner1965}{Brunner 1965, 66}).
-
-\subsection{Paradigm comparison}\label{paradigm-comparison-18}
-
-A paradigm comparison identifies the Proto-Germanic inflectional cell
-that corresponds to an established Old English paradigm form. The
-comparison below sets the relevant forms side by side.
-
-{\def\LTcaptype{none} % do not increment counter
-\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-PGmc cell / interpretation
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Candidate input
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-OE output or comparison
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-OE comparison form
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Result
-\end{minipage} \\
-\midrule\noalign{}
-\endhead
-\bottomrule\noalign{}
-\endlastfoot
-singular-oriented citation input &
-{\emph{*skúldrō}}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldro@\iventry{*skúldrō}{}}
-& probe output: {\emph{sċoldor}} &
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder' & fails: the singular output has root \emph{o}, not the
-attested \emph{u} \\
-West Germanic singular &
-{\emph{*skúldru}}\index[iv]{05pwgmc@\ivlangheader{Proto-West Germanic}{}!skuldru@\iventry{*skúldru}{}}
-& probe output: {\emph{sċuldor}} &
-{\emph{sculdor}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdor@\iventry{sculdor}{}}
-`shoulder' & agrees with the unmutated singular, not evidence for the
-instrumental \\
-inherited instrumental plural &
-\Recon{skúldramiz}\index[iv]{03pgmc@\ivlangheader{Proto-Germanic}{}!skuldramiz@\iventry{*skúldramiz}{}}
-`shoulder' & \Pred{sċyldreme} &
-{\emph{sċuldrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sċuldrum}{}}
-`shoulder (dat.pl.)' & regular prediction has a mutated root and
-unresolved ending \\
-inherited dative plural & West Germanic \emph{*skúldrum} &
-\emph{sċuldrum} &
-{\emph{sculdrum}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdrum@\iventry{sculdrum}{}}
-`shoulder' & predicts the attested unmutated stem and dative ending,
-independently of the instrumental \\
-later weak-feminine singular & --- & OE
-{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
-`shoulder' &
-{\emph{sculdra}}\index[iv]{02oe@\ivlangheader{Old English}{West Saxon normalization unmarked}!sculdra@\iventry{sculdra}{}}
-`shoulder' & secondary doublet, useful as a control rather than the
-inherited target \\
-\end{longtable}
-}
-
-The instrumental input and attested dative target remain selected as a
-comparison across the later case merger. The attested ending has a
-separate source; the regular simulation of the instrumental is not a
-derivation of the attested form. Substituting either an unmutated dative
-input or a northern target would conceal that distinction.
 
 \section{\texorpdfstring{shove --- OE
 \emph{sċēaf}}{shove --- OE sċēaf}}\label{shove-oe-sux10bux113af}
@@ -30630,7 +30708,7 @@ its complete computational pathway remains unmodeled
 \section{Active model outputs}\label{active-model-outputs}
 
 A and B2 use the same selected inputs and targets. Current selected
-matches: A 391/401, B2 392/401.
+matches: A 392/401, B2 393/401.
 
 A and B2 both derive the six common selections for net, hue, bed, kin,
 hedge and rest. Hay remains a direct comparison in both models,

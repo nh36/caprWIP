@@ -39,10 +39,10 @@ Four objects must be distinguished in every derivation: the citation reconstruct
 
 The lexical catalogue is ordered by seven derivation classes and, within each class, alphabetically by headword. Counts in this alpha are:
 
-- Regular derivations: 114
+- Regular derivations: 115
 - Attested variants: 6
 - Early analogy: 35
-- Late analogy: 28
+- Late analogy: 27
 - Reconstructed Old English comparators: 3
 - Known but unmodelled developments: 2
 - Unexplained or deliberately unmodelled exceptions: 5
@@ -296,6 +296,8 @@ The Paris Psalter has *tō his bedde* ‘to his bed’ and *eall his* [bedd]{.iv
 #### Development to Old English
 
 Both histories select the dative [bádjai]{.recon} ‘to a bed’. Unstressed *ai* monophthongizes, the retained vowel protects *j* through gemination, and the double survives umlaut, shortening, and glide loss: \emph{*bádjai → bádjē → báddjē → bedde}. The inherited direct [bádją]{.recon} ‘bed’ gives A \emph{*bede} and B2 *bedd*. In A the attested direct double can come from protected forms or the direct plural; the availability of those donors does not establish transfer [@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23].
+
+The full dative plural [bádjamaz]{.recon .iv lang=pgmc sort=badjamaz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22:1"} 'beds' raises before *m* and gives *beddum* in both histories. The separate instrumental [bádjamiz]{.recon .iv lang=pgmc sort=badjamiz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22:2"} 'beds' retains *i* and gives predicted [*beddeme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22" occ_id="Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md:22:3"}. The two coordinated plurals in *Beowulf* have instrumental function, but their inflection reflects the merged Old English case; the line does not attest a distinct instrumental ending [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 58].
 
 ### beech — OE _bōc_
 
@@ -6130,6 +6132,10 @@ In both models, [nátjai]{.recon} ‘to a net’ gives \emph{*nátjē} by monoph
 
 The direct spelling remains the citation form and a control rather than the Old English form here.
 
+#### Inherited plural obliques
+
+The inherited dative plural [nátjamaz]{.recon .iv lang=pgmc sort=natjamaz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37:1"} 'nets' raises before *m* and gives [*nettum*]{.iv lang=oe sort=nettum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37:2"} 'nets' in both models. Ælfric's *Colloquy* 21.21–22.11 and 25.11 has *mid nettum* 'with nets', with instrumental function and the merged Old English ending. The inherited instrumental [nátjamiz]{.recon .iv lang=pgmc sort=natjamiz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37:3"} 'nets' retains *i* and gives predicted [*netteme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md:37:4"}, not a separately attested instrumental. Neither plural replaces the selected singular dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 58].
+
 ### nightmare — OE _mære_
 
 Derivation: _\*márōn_ > _mære_ (regular).
@@ -6756,6 +6762,93 @@ From [skíllingaz]{.recon} ‘shilling’, loss of final _-az_ yields [skílling
 #### Form note
 
 Kroonen's _\*skellinga-_ ~ _\*skillinga-_ and his internal analysis _\*skeld-linga-_ belong to the etymological background of the cognate set. The derivational input [skíllingaz]{.recon} ‘shilling’ is the specific form used for the derivation represented here [@Kroonen2013].
+
+### shoulder — OE _sċuldrum_
+
+Derivation: citation reconstruction _\*skuldrō_; form followed here _\*skúldramaz_ > _sċuldrum_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*skúldramaz_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.630\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.339\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{PNWGmc A To U Before M} & \emph{*skúldrumaz} \\
+\mbox{EAF Final Z Deletion} & \emph{*skúldruma} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*skúldrum} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Sk Palatalization} & \emph{*ʃúldrum} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _sċuldrum_
+
+#### Reconstruction and comparative evidence
+
+The handbooks do not agree on the reconstruction of the Germanic word. Orel gives _\*skuldr(j)ō_ as a feminine ō-/jō-stem and explicitly notes that Old English [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:1"} 'shoulder' is masculine beside OFrisian [_skulder_]{.iv lang=ofris sort=skulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:2"} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:3"} 'shoulder', and Old High German [_scultra_]{.iv lang=ohg sort=scultra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:4"} 'shoulder', [_scultirra_]{.iv lang=ohg sort=scultirra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:5"} 'shoulder' [@Orel2003, 345]. Kroonen reconstructs [_\*skuldra-_]{.iv lang=pgmc sort=skuldra role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:6"}, a masculine a-stem, and derives the Old High German feminine forms from [_\*skuldrjōn-_]{.iv lang=pgmc sort=skuldrjon role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:7"} [@Kroonen2013, 478]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:8"} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
+
+These forms imply different stem classes and different expectations for the Old English inflection. The question is which inflectional cell best aligns with the Old English evidence.
+
+The selected dative plural [skúldramaz]{.iv .recon lang=pgmc sort=skuldramaz role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25:1"} ‘shoulders’ combines Kroonen's masculine stem with the independently reconstructed Proto-Germanic a-stem dative \emph{*-amaz}. It is a full projection at the pre-raising stage, not a quoted Proto-Germanic word or evidence that the masculine formation already had wider circulation. Neither Orel's alternative feminine stem nor the West Germanic singular \emph{*skuldru} establishes a masculine u-stem dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 127].
+
+#### Old English evidence
+
+The ordinary Old English headword is [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:1"} 'shoulder'. Clark Hall lemmatizes [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:2"} 'shoulder' as the normal dictionary form [@ClarkHall1960, 257]. Bosworth-Toller also preserves the dative plural [_sculdrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:3"} 'shoulder' [@BosworthToller1898, 85].
+
+Bosworth-Toller's Supplement records a weak-feminine [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:1"} 'shoulder' beside the strong masculine [@Toller1921, s.v. *sculdor*]. Sievers and Brunner and Luick distinguish late West Saxon [_sceoldor_]{.iv lang=oe variety=lws sort=sceoldor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:2"} ‘shoulder’ and a northern development after palatal *sc*, including Northumbrian dative plural [_scyldrum_]{.iv lang=oe variety=north sort=scyldrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:3"} ‘shoulders’ in Lindisfarne and Rushworth. The latter spelling is not unambiguous evidence of inherited i-mutation: these authors compare northern fronting after *sc* in words without instrumental *i*. Unmutated *sculdrum* ‘shoulders’ occurs in the *Pastoral Care* (53.1, cited under *byrþen*) [@Toller1921, s.v. *byrþen*; @SieversBrunner1965, p. 66; @Luick1914, pp. 229--230].
+
+The selected [_sċuldrum_]{.iv lang=oe sort=sculdrum role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:33:1"} ‘shoulders (dat.pl.)’ normalizes Cotton *mid hiora sculdrum* ‘with their shoulders’. The phrase has instrumental function, but its inflection is the merged Old English dative plural, not an independently surviving inherited instrumental ending [@Sweet1871, p. 52, l. 1].
+
+#### Development to Old English
+
+In the inherited dative, [SC005 Unstressed raising before *m*](#rule-PNWGmcAToUBeforeM) gives \emph{*skúldrumaz}; final \emph{*z} and \emph{*a} are lost. The raised vowel protects the root against lowering, and there is no final *i* to mutate it. The resulting \emph{*-um} retains *u* before *m* [@RingeTaylor2014, pp. 17, 58; @Campbell1959, p. 156, §373].
+
+The former selected instrumental [skúldramiz]{.recon .iv lang=pgmc sort=skuldramiz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39:1"} 'shoulders' raises to \emph{*skúldrumiz}. The original simulation deleted instrumental *i* and obtained *sċuldrum*; [SC006 Early i-apocope](#rule-PWGmcEarlyIApocope) now correctly protects *i* in \emph{*-umi}. After *z*-loss it mutates both vowels. Later lowering gives [*sċyldreme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39:2"}, not attested *scyldrum* 'shoulders'. This exposes the unresolved instrumental ending, not a reason to suppress its regular retention.
+
+The separate unmutated dative comparison [skúldrum]{.recon} ‘shoulder’ gives [_sċuldrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:41" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:41:1"} ‘shoulder’. Generalization of the dative ending into the instrumental would supply a route to *-um* on the mutated stem, but the northern spellings do not show whether that stem was inherited from the instrumental or arose from local palatal fronting. The direction of ending replacement has independent comparative support; replacement of the root vowel in either direction is not established [@RingeTaylor2014, p. 58; @SieversBrunner1965, p. 66].
+
+#### Paradigm comparison
+
+A paradigm comparison identifies the Proto-Germanic inflectional cell that corresponds to an established Old English paradigm form. The comparison below sets the relevant forms side by side.
+
+| PGmc cell / interpretation | Candidate input | OE output or comparison | OE comparison form | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| singular-oriented citation input | [_\*skúldrō_]{.iv lang=pgmc sort=skuldro role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:1"} | probe output: [_sċoldor_]{.iv lang=oe sort=scoldor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:3"} 'shoulder' | fails: the singular output has root _o_, not the attested _u_ |
+| West Germanic singular | [_\*skúldru_]{.iv lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:1"} | probe output: [_sċuldor_]{.iv lang=oe sort=sculdor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:3"} 'shoulder' | agrees with the unmutated singular, not evidence for the instrumental |
+| inherited instrumental plural | \emph{*skúldramiz} | [*sċyldreme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51:1"} | no distinct inherited instrumental attestation | regular prediction has a mutated root and unresolved ending |
+| inherited dative plural | \emph{*skúldramaz} | *sċuldrum* | [_sculdrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:52:1"} 'shoulders' | predicts the attested unmutated stem and merged dative ending |
+| later weak-feminine singular | — | OE [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:53" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:53:1"} 'shoulder' | [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:53" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:53:2"} 'shoulder' | secondary doublet, useful as a control rather than the inherited target |
+
+Both models select the inherited dative as the regular source of the attested unmutated form. They retain the full instrumental as a separate comparison; neither its inherited history nor a possible later merger is entered as a sound rule.
 
 ### shovel — OE _sċofl_
 
@@ -16149,95 +16242,6 @@ The direct object [þā ēcean ræste]{.ex} ‘the eternal rest’ in *Blickling
 The accusative long nasal ending does not undergo final short nasal apocope or the raising of final oral long *ō*. Its front-vocalic ending in the English derivation preserves root fronting and becomes *-e*, giving [_ræste_]{.iv lang=oe sort=raeste role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:1"} ‘rest’. The reconstructed dative takes a different route, Proto-Germanic [rástōi]{.iv .recon lang=pgmc sort=rastoi role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:2"} ‘to rest’ to West Germanic [rástē]{.iv .recon lang=pwgmc sort=raste role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:3"} ‘to rest’; both active models admit the earlier input and implement the monophthongization. In the separate bimoric genitive [rástōz]{.iv .recon lang=pgmc sort=rastoz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2152-rest-ræste.model.md:27:4"} ‘of rest’, final *z* protects the oral vowel through raising in both models. Only the archived reversed order exposes the genitive ending prematurely [@RingeTaylor2014, pp. 61, 299–300].
 
 The archived compatibility cascade gave reconstructed \emph{*rast} for the citation nominative [rastō]{.recon} ‘rest’. The attested *ræst* can be explained by extension of the independently attested front-vocalic oblique stem into the nominative. This is a hypothesis about the lemma’s paradigm, not an analogy required to derive the selected accusative in either A or B2. The _late_analogy_ classification explains the choice of an independently attested accusative; it does not describe that cell's regular derivation.
-
-### shoulder — OE _sċuldrum_
-
-Derivation: citation reconstruction _\*skuldrō_; form followed here _\*skúldramiz_ yields [sċyldreme]{.recon form_role=regular_output}; the Old English form here is _sċuldrum_ (late analogy).
-
-#### Derivation trace
-
-Proto input: _\*skúldramiz_
-
-\begingroup
-\setlength{\fboxsep}{6pt}
-\noindent\fbox{%
-\begin{minipage}{0.97\linewidth}
-\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.388\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.582\linewidth}@{}}
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Earlier Germanic changes}\par
-\vspace{0.35em}
-\raggedright
-\centering\textbf{Northwest and West Germanic}\par
-\raggedright
-\vspace{0.2em}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.24\linewidth}@{\hspace{0.25em}}}
-\mbox{PNWGmc A To U Before M} & \emph{*skúldrumiz} \\
-\mbox{EAF Final Z Deletion} & \emph{*skúldrumi} \\
-\end{tabularx}
-\vspace{0.6em}
-\centering\textbf{Early Anglo-Frisian}\par
-\raggedright
-\vspace{0.2em}
-\raggedright [no change]\par
-\end{minipage}
-&
-\begin{minipage}[t]{\linewidth}
-\centering\textbf{Old English changes}\par
-\vspace{0.35em}
-\raggedright
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.20\linewidth}@{\hspace{0.25em}}}
-\mbox{OE Sk Palatalization} & \emph{*ʃúldrumi} \\
-\mbox{OE I Umlaut} & \emph{*ʃyldrymi} \\
-\mbox{OE High Link Syncope} & \emph{*ʃyldrimi} \\
-OE Med Unstressed I Lowering1 & \emph{*ʃyldreme} \\
-\end{tabularx}
-\end{minipage}
-\\
-\end{tabular}
-\end{minipage}%
-}
-\endgroup
-
-Regular outcome: [sċyldreme]{.recon form_role=regular_output}
-
-Old English form: _sċuldrum_
-
-#### Reconstruction and comparative evidence
-
-The handbooks do not agree on the reconstruction of the Germanic word. Orel gives _\*skuldr(j)ō_ as a feminine ō-/jō-stem and explicitly notes that Old English [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:1"} 'shoulder' is masculine beside OFrisian [_skulder_]{.iv lang=ofris sort=skulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:2"} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:3"} 'shoulder', and Old High German [_scultra_]{.iv lang=ohg sort=scultra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:4"} 'shoulder', [_scultirra_]{.iv lang=ohg sort=scultirra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:5"} 'shoulder' [@Orel2003, 345]. Kroonen reconstructs [_\*skuldra-_]{.iv lang=pgmc sort=skuldra role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:6"}, a masculine a-stem, and derives the Old High German feminine forms from [_\*skuldrjōn-_]{.iv lang=pgmc sort=skuldrjon role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:7"} [@Kroonen2013, 478]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:8"} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
-
-These forms imply different stem classes and different expectations for the Old English inflection. The question is which inflectional cell best aligns with the Old English evidence.
-
-The instrumental plural [skúldramiz]{.iv .recon lang=pgmc sort=skuldramiz role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25:1"} ‘shoulder’ is the selected comparison. It is not identical to the inherited dative plural: the two cases merged later, and the final *i* of the instrumental is potentially diagnostic of this history.
-
-#### Old English evidence
-
-The ordinary Old English headword is [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:1"} 'shoulder'. Clark Hall lemmatizes [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:2"} 'shoulder' as the normal dictionary form [@ClarkHall1960, 257]. Bosworth-Toller also preserves the dative plural [_sculdrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:29:3"} 'shoulder' [@BosworthToller1898, 85].
-
-Bosworth-Toller's Supplement records a weak-feminine [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:1"} 'shoulder' beside the strong masculine [@Toller1921, s.v. *sculdor*]. Sievers and Brunner and Luick distinguish late West Saxon [_sceoldor_]{.iv lang=oe variety=lws sort=sceoldor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:2"} ‘shoulder’ and a northern development after palatal *sc*, including Northumbrian dative plural [_scyldrum_]{.iv lang=oe variety=north sort=scyldrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:31:3"} ‘shoulders’ in Lindisfarne and Rushworth. The latter spelling is not unambiguous evidence of inherited i-mutation: these authors compare northern fronting after *sc* in words without instrumental *i*. Unmutated *sculdrum* ‘shoulders’ occurs in the *Pastoral Care* (53.1, cited under *byrþen*) [@Toller1921, s.v. *byrþen*; @SieversBrunner1965, p. 66; @Luick1914, pp. 229--230].
-
-The singular and plural evidence point to different parts of the paradigm. The relevant comparison form here is the attested dative plural [_sċuldrum_]{.iv lang=oe sort=sculdrum role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:33:1"} 'shoulder (dat.pl.)'. The spelling with _sċ-_ is a normalized representation of the same Old English initial cluster.
-
-#### Development to Old English
-
-In instrumental plural [skúldramiz]{.recon} ‘shoulder’, post-tonic *a* before *m* is raised to *u*, giving [skúldrumiz]{.recon} ‘shoulder’. [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope) retains the *i* of the resulting \emph{*-umi} sequence. After loss of *z*, the final vowel mutates both the root and the medial vowel. Later lowering in the model gives [*sċyldreme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:37" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:37:1"}, not attested *scyldrum* ‘shoulders’. In the parallel inherited dative, *u* in *-um* is regularly preserved before *m*, with no final *i* to mutate the root [@RingeTaylor2014, p. 58; @Campbell1959, §373; @HoggPhonology1992, §3.3.1.3].
-
-The separate unmutated dative comparison [skúldrum]{.recon} ‘shoulder’ gives [_sċuldrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:39:1"} ‘shoulder’. Generalization of the dative ending into the instrumental would supply a route to *-um* on the mutated stem, but the northern spellings do not show whether that stem was inherited from the instrumental or arose from local palatal fronting. The direction of ending replacement has independent comparative support; replacement of the root vowel in either direction is not established [@RingeTaylor2014, p. 58; @SieversBrunner1965, p. 66].
-
-#### Paradigm comparison
-
-A paradigm comparison identifies the Proto-Germanic inflectional cell that corresponds to an established Old English paradigm form. The comparison below sets the relevant forms side by side.
-
-| PGmc cell / interpretation | Candidate input | OE output or comparison | OE comparison form | Result |
-| :--- | :--- | :--- | :--- | :--- |
-| singular-oriented citation input | [_\*skúldrō_]{.iv lang=pgmc sort=skuldro role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47:1"} | probe output: [_sċoldor_]{.iv lang=oe sort=scoldor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:47:3"} 'shoulder' | fails: the singular output has root _o_, not the attested _u_ |
-| West Germanic singular | [_\*skúldru_]{.iv lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48:1"} | probe output: [_sċuldor_]{.iv lang=oe sort=sculdor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:48:3"} 'shoulder' | agrees with the unmutated singular, not evidence for the instrumental |
-| inherited instrumental plural | [skúldramiz]{.iv .recon lang=pgmc sort=skuldramiz role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:1"} 'shoulder' | [*sċyldreme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:2"} | [_sċuldrum_]{.iv lang=oe sort=sculdrum role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:3"} 'shoulder (dat.pl.)' | regular prediction has a mutated root and unresolved ending |
-| inherited dative plural | West Germanic \emph{*skúldrum} | *sċuldrum* | [_sculdrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:1"} 'shoulder' | predicts the attested unmutated stem and dative ending, independently of the instrumental |
-| later weak-feminine singular | — | OE [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51:1"} 'shoulder' | [_sculdra_]{.iv lang=oe sort=sculdra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51:2"} 'shoulder' | secondary doublet, useful as a control rather than the inherited target |
-
-The instrumental input and attested dative target remain selected as a comparison across the later case merger. The attested ending has a separate source; the regular simulation of the instrumental is not a derivation of the attested form. Substituting either an unmutated dative input or a northern target would conceal that distinction.
 
 ### shove — OE _sċēaf_
 

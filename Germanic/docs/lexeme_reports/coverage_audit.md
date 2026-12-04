@@ -12,7 +12,7 @@
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 97
+- Regular rows with NOTE (report required): 98
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -22,9 +22,9 @@
 | attested_variant | 6 | 6 | 1 | 5 | 0 |
 | early_analogy | 35 | 35 | 2 | 33 | 0 |
 | known_unmodelled | 2 | 2 | 2 | 0 | 0 |
-| late_analogy | 28 | 28 | 4 | 24 | 0 |
+| late_analogy | 27 | 27 | 4 | 23 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 322 | 101 | 0 | 100 | 1 |
+| regular | 323 | 102 | 0 | 101 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -170,7 +170,7 @@
 | 2169 | sea | sǣ | early_analogy | yes | source_material | - | archive/dev_notes_slices/2169-sea-sǣ.md, archive/packets/2169-sea-sǣ.md, model_entries/2169-sea-sǣ.model.md, model_entries/2169-sea-sǣ.source_ledger.md, research_memos/2169-sea-sǣ.md | NOTE, DERIVATION_CLASS=early_analogy |
 | 2179 | sheep | sċēap | regular | yes | source_material | - | archive/dev_notes_slices/2179-sheep-sċēap.md, archive/packets/2179-sheep-sċēap.md, model_entries/2179-sheep-sċēap.model.md, model_entries/2179-sheep-sċēap.source_ledger.md, research_memos/2179-sheep-sċēap.md | NOTE |
 | 2181 | shilling | sċilling | regular | yes | source_material | - | archive/dev_notes_slices/2181-shilling-sċilling.md, archive/dev_notes_slices/2218-stilt-stilte.md, archive/packets/2181-shilling-sċilling.md, model_entries/2181-shilling-sċilling.model.md, model_entries/2181-shilling-sċilling.source_ledger.md, research_memos/2181-shilling-sċilling.md | NOTE |
-| 2183 | shoulder | sċuldrum | late_analogy | yes | source_material | - | archive/dev_notes_slices/2183-shoulder-sċuldrum.md, archive/packets/2183-shoulder-sċuldrum.md, research_memos/2183-shoulder-sċuldrum.md | NOTE, DERIVATION_CLASS=late_analogy |
+| 2183 | shoulder | sċuldrum | regular | yes | source_material | - | archive/dev_notes_slices/2183-shoulder-sċuldrum.md, archive/packets/2183-shoulder-sċuldrum.md, research_memos/2183-shoulder-sċuldrum.md | NOTE |
 | 2184 | shove | sċēaf | late_analogy | yes | source_material | - | archive/dev_notes_slices/2184-shove-sċēaf.md, archive/packets/2184-shove-sċēaf.md, model_entries/2184-shove-sċēaf.model.md, model_entries/2184-shove-sċēaf.source_ledger.md, research_memos/2184-shove-sċēaf.md | NOTE, DERIVATION_CLASS=late_analogy |
 | 2186 | show | sċēawian | regular | yes | source_material | - | archive/dev_notes_slices/2186-show-sċēawian.md, model_entries/2186-show-sċēawian.model.md, model_entries/2186-show-sċēawian.source_ledger.md, research_memos/2186-show-sċēawian.md | NOTE |
 | 2189 | sieve | sife | early_analogy | no | source_material | - | archive/dev_notes_slices/2189-sieve-sife.md, archive/packets/2189-sieve-sife.md, model_entries/2189-sieve-sife.model.md, model_entries/2189-sieve-sife.source_ledger.md, research_memos/2189-sieve-sife.md | DERIVATION_CLASS=early_analogy |

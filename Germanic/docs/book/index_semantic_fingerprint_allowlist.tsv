@@ -622,3 +622,24 @@ remove	oe	sceoldor	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/mod
 add	oe	sceoldor	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: Late West Saxon comparison.	lws
 remove	oe	scyldrum	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: replace unlabelled Northumbrian comparison.	
 add	oe	scyldrum	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC006 discussion: Northumbrian comparison.	north
+add	goth	ainamma	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: Gothic comparison.	
+add	goth	ainummehun	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: Gothic comparison.	
+add	oe	nettum	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md	SC005 inherited plurals: merged Old English case.	
+add	oe	sċuldrum	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: selected witness.	
+add	pgmc	*skúldramaz	selected_input	trace_proto_input	shoulder — OE sċuldrum	SC005 inherited plurals: new selected dative.	
+add	pgmc	*skúldramaz	source_protoform	lexical_protoform	shoulder — OE sċuldrum	SC005 inherited plurals: new selected dative.	
+add	pgmc	bádjamaz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md	SC005 inherited plurals: inherited dative.	
+add	pgmc	bádjamiz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2340-bed-bedd.model.md	SC005 inherited plurals: inherited instrumental.	
+add	pgmc	dágamaz	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: inherited dative.	
+add	pgmc	dágamiz	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: inherited instrumental.	
+add	pgmc	nátjamaz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md	SC005 inherited plurals: inherited dative.	
+add	pgmc	nátjamiz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2138-net-nett.model.md	SC005 inherited plurals: inherited instrumental.	
+add	pgmc	skúldramaz	evidence_form	explicit_tag	Germanic/docs/assembly/capr_book_intro_alpha_01.md	SC005 inherited plurals: new selected dative.	
+add	pgmc	skúldramaz	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: new selected dative.	
+add	pgmc	skúldramaz	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC005 inherited plurals: new selected dative.	
+add	pgmc	skúldramiz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC005 inherited plurals: preserved instrumental control.	
+add	pgmc	skúldramiz	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC005 inherited plurals: preserved instrumental control.	
+remove	pgmc	*skúldramiz	selected_input	trace_proto_input	shoulder — OE sċuldrum	SC005 inherited plurals: instrumental no longer selected.	
+remove	pgmc	*skúldramiz	source_protoform	lexical_protoform	shoulder — OE sċuldrum	SC005 inherited plurals: instrumental no longer selected.	
+remove	pgmc	skúldramiz	evidence_form	explicit_tag	Germanic/docs/assembly/capr_book_intro_alpha_01.md	SC005 inherited plurals: replace with selected dative.	
+remove	pgmc	skúldramiz	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC005 inherited plurals: instrumental indexed as a comparison.	

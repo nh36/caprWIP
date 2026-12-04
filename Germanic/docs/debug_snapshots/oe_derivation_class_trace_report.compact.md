@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (322) ===
+=== DERIVATION_CLASS: regular (323) ===
 
 
 
@@ -5152,6 +5152,32 @@ Outcome: sċīnan
 
 
 
+# shoulder
+PROTO: *skúldramaz
+EXPECTED: sċuldrum
+OUTPUTS: sċuldrum
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skúldramaz
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumaz<br>EAF Final Z Deletion: *skúldruma<br>PWGmc Final Bare A Loss: *skúldrum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrum |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*úldrum
+Outcome: sċuldrum
+
+NOTE: Dative plural of the masculine a-stem; Cotton Pastoral Care, Sweet 1871 p. 52 l. 1.
+
+
+
 # shovel
 PROTO: *skúflō
 EXPECTED: sċofl
@@ -8588,7 +8614,7 @@ NOTE: PROTOFORM *jugunθ (without -iz): (1) Early i-apocope: R/T §6.8.1 shows f
 
 
 
-=== DERIVATION_CLASS: late_analogy (28) ===
+=== DERIVATION_CLASS: late_analogy (27) ===
 
 
 
@@ -9123,32 +9149,6 @@ English Proto Input: *rástǭ
 Outcome: ræste
 
 NOTE: Feminine ō-stem accusative singular; ræste is the direct object in Blickling Homilies 101.26 (Morris). The nominative ræst can reflect extension of oblique ræst-; the accusative itself is regular.
-
-
-
-# shoulder
-PROTO: *skúldramiz
-EXPECTED: sċuldrum
-OUTPUTS: sċyldreme
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skúldramiz
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumiz<br>EAF Final Z Deletion: *skúldrumi<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrumi<br>OE I Umlaut: *ʃyldrymi<br>OE High Link Syncope: *ʃyldrimi<br>OE Med Unstressed I Lowering1: *ʃyldreme |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*yldreme
-Outcome: sċyldreme
-
-NOTE: DatPl encoding: PROTOFORM is PGmc-proper *-amiz (inst.pl. branch of dat./inst. merger). See DEV_NOTES §17.41.
 
 
 

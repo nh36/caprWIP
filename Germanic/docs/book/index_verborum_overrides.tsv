@@ -1,6 +1,7 @@
 action	language	variety	form	display	sort_key	source_scope	source_ref	note
-ignore			sċyldreme				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49	Predicted instrumental output, not an attested Old English form.
-ignore			*skúldrum				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50	Computed later dative comparison, not an independently cited lexical reconstruction.
+ignore			sċyldreme				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51	Predicted instrumental output, not an attested Old English form.
+ignore			*skúldramiz				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51	Table repeat of the explicitly indexed inherited instrumental comparison.
+ignore			*skúldramaz				Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:52	Table repeat of the explicitly indexed selected dative.
 ignore			*nákud				Germanic/docs/lexeme_reports/model_entries/2346-naked-nacod.model.md:40	Computed intermediate after SC123, not an independent Proto-Germanic citation.
 ignore			*reġneafoga				Germanic/docs/lexeme_reports/model_entries/2148-rainbow-reġnboga.model.md:163	Computed counterfactual Old English endpoint under the SC046-only intervention, not an attested form or Proto-Germanic citation.
 ignore			xçj				Germanic/docs/lexeme_reports/model_entries/2092-laugh-hliehhan.model.md:51	Consonantal checkpoint notation in the SC044/SC045 comparison, not a lexical form.
@@ -75,7 +76,8 @@ ignore			*bækaną				Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan
 ignore			*bigínnan				Germanic/docs/lexeme_reports/model_entries/1943-begin-beġinnan.model.md:33	Mechanical intermediate trace state in derivational prose, not a cited evidence form.
 ignore			*bāną				Germanic/docs/lexeme_reports/model_entries/1954-bone-bān.model.md:33	Mechanical intermediate trace state in derivational prose, not a cited evidence form.
 ignore			*fláux				Germanic/docs/lexeme_reports/model_entries/2018-flea-flēah.model.md:56	Intermediate developmental stage in derivational prose, not a cited evidence form.
-ignore			*skúldramiz				Germanic/docs/assembly/capr_book_intro_alpha_01.md:33	Display-attribute duplicate of the indexed .iv span on the same line; already indexed at this ref.
+ignore			*skúldramaz				Germanic/docs/assembly/capr_book_intro_alpha_01.md:33	Display-attribute duplicate of the indexed .iv span on the same line; already indexed at this ref.
+ignore			*skúldramiz				Germanic/docs/assembly/capr_book_intro_alpha_01.md:33	Incidental repeat of the distinct instrumental already indexed as a lexical and SC005 comparison.
 ignore			cascade				Germanic/docs/lexeme_reports/model_entries/2040-gift-ġift.model.md:167	Ordinary English description of the computational pipeline, not a historical form.
 ignore			date				Germanic/docs/lexeme_reports/model_entries/2040-gift-ġift.model.md:150	Ordinary English discussion of historical dating, not a reconstructed form.
 ignore			date				Germanic/docs/lexeme_reports/model_entries/2040-gift-ġift.model.md:215	Ordinary English discussion of historical dating, not a reconstructed form.

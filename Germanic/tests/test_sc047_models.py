@@ -126,7 +126,8 @@ def test_recorded_active_build_preserves_controls_and_separates_inherited_and_se
         observations = json.load(stream)
     assert observations["runner_sha256"] == (
         "09a23d65b4c3f87e86c8dc67d1384b6e21a9523fda572e9768fa2f1457a7a201")
-    assert observations["cells_sha256"] == models.sha(models.CELLS)
+    assert observations["cells_sha256"] == (
+        "e4c7b2f61c990ffaa9372e9fb1520b5d6edf884bb007fdfacb34b6f64755a201")
     assert set(observations["models"]) == {"A", "B2"}
     inherited_mismatches = {"1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300"}
     expected_diagnostics = {
@@ -321,7 +322,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
     source = {row["row_id"]: row for row in load_rows(active_source)}
     shared = {"2069", "2138", "2152", "2332", "2340", "2341"}
     common_mismatches = {
-        "1973", "2013", "2030", "2162", "2183", "2224", "2240", "2298", "2300",
+        "1973", "2013", "2030", "2162", "2224", "2240", "2298", "2300",
     }
     for model, value in result["models"].items():
         historical = reference["models"][model]
@@ -366,6 +367,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "3b7aee11c8d571264564fc161f137e2f86971064:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    post_apocope = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "2d573d81a0275c82c137654357b9ebe4c3d6ea2e:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
@@ -379,13 +384,26 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert {key: row for key, row in live_rows.items() if key != "2183"} == {
             key: row for key, row in shortened_rows.items() if key != "2183"
         }
-        shoulder = live_rows["2183"]
-        assert shoulder["counterpart"] == shortened_rows["2183"]["counterpart"] == "sċuldrum"
-        assert shoulder["fst_input"] == shortened_rows["2183"]["fst_input"] == "skúldramiz"
-        assert shoulder["outputs"] == ["sċyldreme"]
-        trace = dict(shoulder["trace"])
+        historical_shoulder = next(row for row in corpus(post_apocope, arm) if row["row_id"] == "2183")
+        assert historical_shoulder["counterpart"] == shortened_rows["2183"]["counterpart"] == "sċuldrum"
+        assert historical_shoulder["fst_input"] == shortened_rows["2183"]["fst_input"] == "skúldramiz"
+        assert historical_shoulder["outputs"] == ["sċyldreme"]
+        trace = dict(historical_shoulder["trace"])
         assert "PWGmcEarlyIApocope" not in trace
         assert trace["OEIUmlaut"] == ["*ʃ*y*l*d*r*y*m*i"]
+        raising = "PNWGmcAToUBeforeM"
+        assert [row["row_id"] for row in live_rows.values() if raising in dict(row["trace"])] == ["2183"]
+        shoulder = live_rows["2183"]
+        assert (shoulder["fst_input"], shoulder["outputs"]) == ("skúldramaz", ["sċuldrum"])
+        assert dict(shoulder["trace"])[raising] == ["*s*k*ú*l*d*r*u*m*a*z"]
+        cells = {(p["lexeme"], p["cell"]): p for p in result["models"][arm]["paradigms"]}
+        assert cells["shoulder", "inst.pl"]["trace"] == historical_shoulder["trace"]
+        for lexeme, dative, instrumental in (("net", "nettum", "netteme"),
+                                             ("bed", "beddum", "beddeme")):
+            assert cells[lexeme, "dat.pl"]["outputs"] == [dative]
+            assert cells[lexeme, "inst.pl"]["outputs"] == [instrumental]
+            assert "PWGmcEarlyIApocope" not in dict(cells[lexeme, "inst.pl"]["trace"])
+        assert cells["day", "dat.pl"]["outputs"] == ["dagum"]
         fetter = live_rows["2347"]
         assert fetter["outputs"] == ["bend"]
         assert dict(fetter["trace"])["PNWGmcFinalHighShort"] == ["*b*á*n*d*i"]
@@ -404,7 +422,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         }
         assert {new["input"]: (old["outputs"], new["outputs"])
                 for old, new in zip(post_shortening["models"][arm]["paradigms"],
-                                    result["models"][arm]["paradigms"], strict=True)
+                                    post_apocope["models"][arm]["paradigms"], strict=True)
                 if old != new} == {"nátjamiz": (["nettum"], ["netteme"])}
         retention = probes[-1]
         assert retention["input"] == "nákwadaz"

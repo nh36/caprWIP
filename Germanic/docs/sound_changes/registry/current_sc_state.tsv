@@ -13,7 +13,7 @@ SC103	PGmcNasalLossBeforeX	historical_sound_change	Proto-Germanic	Proto-Germanic
 SC096	RootNounNomZLoss	historical_sound_change	Northwest Germanic developments	Root-noun nominative *-z* loss	pnwgmc	pan_pnwgmc	B	unadjudicated		4	2
 SC014	PNWGmcUnstressedAiMonophthongization	historical_sound_change	Northwest Germanic developments	Proto-Northwest Germanic Unstressed Ai Monophthongization	pnwgmc	pan_pnwgmc	A	unadjudicated		5	3
 SC119	SC047FinalOi	support_stage	Proto-West Germanic developments	Final dative contraction				unadjudicated		6	4
-SC005	PNWGmcAToUBeforeM	historical_sound_change	Proto-West Germanic developments	Proto-Northwest Germanic A To U Before M	pnwgmc	pan_pnwgmc	A	unadjudicated		7	5
+SC005	PNWGmcAToUBeforeM	historical_sound_change	Proto-West Germanic developments	Proto-Northwest Germanic A To U Before M	pnwgmc	pan_pnwgmc	A	adjudicated	REFORMULATE	7	5
 SC024	PNWGmcLongELowering	historical_sound_change	Northwest Germanic developments	NWGmc Long E1 Lowering	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT/REFORMULATE/REORDER	8	6
 SC023	PNWGmcNStemNLoss	historical_sound_change	Before early i-apocope	Proto-Germanic Word-Final N Loss	pgmc	pan_germanic	A	adjudicated	REFORMULATE/RETAIN/REORDER	9	7
 SC124	PNWGmcFinalHighShort	historical_sound_change	Northwest Germanic developments	Early final high-vowel shortening	pnwgmc	pan_pnwgmc	B	adjudicated	SPLIT	10	8

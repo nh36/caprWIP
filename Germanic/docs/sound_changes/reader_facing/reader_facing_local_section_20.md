@@ -453,28 +453,32 @@ define PNWGmcUnstressedAiMonophthongization Ctx([
 
 The dative-singular endings span [spánnai]{.recon} 'span' and meed [mízdai]{.recon} 'meed' carry this change; both give a final \emph{*ē}. If [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) is delayed until after [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening), the \emph{*ē} is no longer present for shortening, so PGmc [spánnai]{.recon} 'span' yields [*spannē*]{.pred} rather than expected OE *spanne* 'span'. This shows that [SC014 PNWGmcUnstressedAiMonophthongization](#rule-PNWGmcUnstressedAiMonophthongization) must come before [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) in the modeled sequence.
 
-## Unstressed \emph{*a}-raising before final \emph{*m}
+## Unstressed \emph{*a}-raising before \emph{*m}
 
 ### Historical discussion
 
-Campbell notes that unstressed \emph{u} is especially well preserved before \emph{m}, with dat.pl. \emph{-um} and related endings as the clearest evidence [@Campbell1959, p. 156, §373]. Fulk likewise includes the development of early unstressed \emph{*o} to \emph{u} before \emph{m} among the similarities shared by North and West Germanic [@Fulk2018, p. 16, §5.2].
+North and West Germanic agree in raising the short unstressed vowel immediately before \emph{*m}. I follow Ringe and Taylor in identifying the input as \emph{*a} after the merger of short \emph{*a} and \emph{*o}. Fulk instead describes early unstressed \emph{*o} as the input; the comparative reflexes establish raising more securely than they date it against the earlier vowel merger. Gothic normally preserves the lower vowel. Its exceptional [*ainummehun*]{.iv lang=goth sort=ainummehun role=evidence_form} ‘anyone’ beside [*ainamma*]{.iv lang=goth sort=ainamma role=evidence_form} ‘one’ could reflect separate raising or a more limited precursor in a weakly stressed position [@RingeTaylor2014, pp. 17--18; @Fulk2018, pp. 16, 81--82].
 
-I restrict the change to unstressed vowels in inflectional material because the strongest evidence concerns noninitial unstressed material before final \emph{*m}.
-Final \emph{*m} conditions the raising.
+The best controls are independently reconstructed a-stem dative plural [dágamaz]{.recon .iv lang=pgmc sort=dagamaz role=comparison_form} 'days' and instrumental plural [dágamiz]{.recon .iv lang=pgmc sort=dagamiz role=comparison_form} 'days'. In Northwest Germanic they had \emph{*-umaz} and \emph{*-umiz}; after West Germanic loss of final \emph{*z}, the dative lost final \emph{*a} and the instrumental initially retained final \emph{*i}. The later merged case usually shows the dative ending. Neither a form that already contained \emph{*u} nor a form that acquired \emph{-um} by levelling need have undergone this raising. Campbell's account of preserving unstressed \emph{u} before \emph{m} concerns that later survival, not the ancestry of every merged plural [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 55--58; @Campbell1959, p. 156, §373].
 
-### SC005. Unstressed \emph{*a}-raising before final \emph{*m} (`PNWGmcAToUBeforeM`) {#rule-PNWGmcAToUBeforeM}
+### SC005. Unstressed \emph{*a}-raising before \emph{*m} (`PNWGmcAToUBeforeM`) {#rule-PNWGmcAToUBeforeM}
 
 ```foma
 define PNWGmcAToUBeforeM Ctx([
     [
-    {*a} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ {*m} ({*i})? ({*z})? .#.
+    {*a} -> {*u} ||
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
 ]
 ]);
 ```
 
-The instrumental plural [skúldramiz]{.recon} ‘shoulders’ witnesses raising within the model. The raised vowel protects instrumental *i* from [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope). The result is not the attested unmutated *sċuldrum* ‘shoulders’, which has a separately inherited dative history. The older displacement of raising against [SC017 PNWGmcULowering](#rule-PNWGmcULowering) was measured with broader early *i*-loss and does not establish a boundary for the revised history.
+The selected dative [skúldramaz]{.recon .iv lang=pgmc sort=skuldramaz role=evidence_form} 'shoulders' raises to \emph{*skúldrumaz}. It yields attested [*sċuldrum*]{.iv lang=oe sort=sculdrum role=evidence_form} 'shoulders' after loss of the final \emph{*z} and \emph{*a}. Starting with the already raised \emph{*skúldrumaz} would miss the operation. In the parallel instrumental [skúldramiz]{.recon .iv lang=pgmc sort=skuldramiz role=comparison_form} 'shoulders', the raised vowel protects final *i* from [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope); the model predicts [*sċyldreme*]{.pred}, not a separate attestation. The dative preserves the unmutated root; the northern spelling *scyldrum* 'shoulders' is also susceptible to independent postpalatal fronting [@Sweet1871, p. 52, l. 1; @Kroonen2013, p. 478; @SieversBrunner1965, p. 66].
 
-The scope of the change is established by inflectional evidence across multiple paradigm types: a-stem dative plural ON [*dǫgum*]{.iv lang=on sort=dogum role=evidence_form} 'days', OE [*dagum*]{.iv lang=oe sort=dagum role=evidence_form} 'days', OS [*dagun*]{.iv lang=os sort=dagun role=evidence_form} 'days', OHG [*tagum*]{.iv lang=ohg sort=tagum role=evidence_form} 'days', beside Gothic [*dagam*]{.iv lang=goth sort=dagam role=evidence_form} 'days'; strong-adjective dative singular ON [*góðum*]{.iv lang=on sort=godum role=evidence_form} 'good', OE [*gōdum*]{.iv lang=oe sort=godum role=evidence_form} 'good', OS [*gōdum*]{.iv lang=os sort=godum role=evidence_form} 'good', beside Gothic [*godamma*]{.iv lang=goth sort=godamma role=evidence_form} 'good' (OS also shows variant forms gōdumu and -un); and first-plural present ON [*berum*]{.iv lang=on sort=berum role=evidence_form} 'we carry', OHG [*berumēs*]{.iv lang=ohg sort=berumes role=evidence_form} 'we carry', beside Gothic [*baíram*]{.iv lang=goth sort=bairam role=evidence_form} 'we carry'. Across these sets, North and West Germanic show unstressed \emph{-um} where Gothic preserves \emph{-am}.
+The independent nominal example is ON [*dǫgum*]{.iv lang=on sort=dogum role=evidence_form} 'days', OE [*dagum*]{.iv lang=oe sort=dagum role=evidence_form} 'days', OS [*dagun*]{.iv lang=os sort=dagun role=evidence_form} 'days', OHG [*tagum*]{.iv lang=ohg sort=tagum role=evidence_form} 'days', beside Gothic [*dagam*]{.iv lang=goth sort=dagam role=evidence_form} 'days'. Hatton *æfter his dagum* ‘after his days’ supplies a syntactic dative, not just another spelling of the lemma [@Sweet1871, p. 39, l. 5].
+
+The strong-adjective dative singular ON [*góðum*]{.iv lang=on sort=godum role=evidence_form} 'good', OE [*gōdum*]{.iv lang=oe sort=godum role=evidence_form} 'good' and OS [*gōdum*]{.iv lang=os sort=godum role=evidence_form} 'good' compare with Gothic [*godamma*]{.iv lang=goth sort=godamma role=evidence_form} 'good'. This has the same immediately following nasal, but in inherited \emph{*-ammai}; loss of the last syllable remains a separate problem, and OHG remodelled its ending on the determiner. First-plural ON [*berum*]{.iv lang=on sort=berum role=evidence_form} 'we carry' and OHG [*berumēs*]{.iv lang=ohg sort=berumes role=evidence_form} 'we carry' compare with Gothic [*baíram*]{.iv lang=goth sort=bairam role=evidence_form} 'we carry'. The northern West Germanic languages generalized the third-plural form, so an Old English first plural is not a direct witness of the old verbal ending [@RingeTaylor2014, p. 17].
+
+The definition implements the narrower word-edge shapes needed for the inherited plurals. The adjective and verbal parallels support the conditioning and Northwest Germanic scope; they do not justify adding an unconditioned repair for their later English endings.
 
 ## Northwest Germanic lowering of long \emph{ē}
 
@@ -613,6 +617,12 @@ Ringe and Taylor propose that in Proto-West Germanic, word-final short high vowe
 The old analysis treated early loss as more general, including the final *i* of plural instrumental endings. Ringe and Taylor distinguish instrumental \emph{*-umi, *-imi} from \emph{*-ōmi}, and the inherited instrumental from dative \emph{*-um}. Old English *twǣm* ‘two’ and *þǣm* ‘those’ attest mutation in the instrumental family, although neither is trisyllabic. In ‘shoulder’, the retained instrumental vowel can mutate the root. The inherited dative instead supplies the unmutated stem and ending of [sculdrum]{.iv lang=oe sort=sculdrum role=evidence_form} ‘shoulders’. Northumbrian [scyldrum]{.iv lang=oe variety=north sort=scyldrum role=evidence_form} ‘shoulders’ is not decisive: Sievers and Brunner and Luick treat it under fronting after palatal *sc*, a competing explanation that does not require the former instrumental trigger. The case merger could spread a dative ending to an instrumental cell, but the English spellings do not establish that the two sources were actually combined in this word [@RingeTaylor2014, p. 58; @SieversBrunner1965, p. 66; @Luick1914, pp. 229--230].
 
 #### Early survival and later loss
+
+The regular dative of ‘shoulder’ is now selected; the instrumental
+remains an independent test of protection. The same distinction holds
+for ‘net’ and ‘bed’: the inherited instrumental plural retains *i*,
+whereas the inherited dative supplies the attested ending without that
+trigger. See [SC005 PNWGmcAToUBeforeM](#rule-PNWGmcAToUBeforeM).
 
 Inherited strong present \emph{*-isi, *-iþi} and the endings in \emph{*-iju} (including the heavy-root class-I weak first singular and certain nominal cells) are retention comparisons, not exceptions based on word class. The later retention or deletion of both weak vowels in a particular English dialect poses a different problem. Ringe and Taylor derive the syncopated strong forms by medial syncope and quantitative apocope, followed where needed by analogical renewal; Fulk argues that pronoun-conditioned erosion and dialect-specific leveling explain important parts of that distribution. The early-retention hypothesis can be tested independently of adopting one universal later order. The nominal suffix in \emph{*strangiþu} ‘strength’ supplies a corresponding \emph{*-iCu} comparison. Conversely an inferred late restoration of final *u*, such as the model of short nominatives supplying the ending in ‘soul’, is not evidence that the earlier vowel actually survived [@RingeTaylor2014, pp. 55--57, 292--293; @Fulk2010, pp. 132--136; @Fulk2018, pp. 91--94].
 

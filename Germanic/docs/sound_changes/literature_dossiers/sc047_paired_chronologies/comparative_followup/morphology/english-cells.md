@@ -1,5 +1,11 @@
 # English neuter ja-stems: cells, donors and exclusions
 
+**Historical comparison.** The *nettum* and *beddum* attestations below
+remain valid, but the old *nátjamiz → nettum* run used an inherited
+instrumental input before the SC006 restriction. For the distinct
+inherited cases and current predictions, see the
+[SC005 adjudication](../../../../audits/sc005-adjudication.md).
+
 The stem reconstructions `*natja-`, `*badja-`, `*wadja-` and
 `*kunja-` have comparative support independent of the English doublets
 (Kroonen, s.vv.; Gothic *nati, badi, wadi, kuni*). The inherited

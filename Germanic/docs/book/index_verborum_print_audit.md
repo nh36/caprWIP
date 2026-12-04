@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2749
-- Internal production unique forms: 1379
-- Printed main occurrences: 2658
-- Printed main unique forms: 1369
+- Internal production occurrences: 2760
+- Internal production unique forms: 1389
+- Printed main occurrences: 2669
+- Printed main unique forms: 1379
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,8 +15,8 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1367 | 606 |
-| Proto-Germanic | 1072 | 600 |
+| Old English | 1368 | 607 |
+| Proto-Germanic | 1080 | 607 |
 | Proto-Northwest Germanic | 3 | 2 |
 | Proto-West Germanic | 22 | 12 |
 | Northern West Germanic | 8 | 4 |
@@ -24,7 +24,7 @@
 | Old Norse | 33 | 24 |
 | Old High German | 39 | 34 |
 | Old Frisian | 15 | 14 |
-| Gothic | 21 | 19 |
+| Gothic | 23 | 21 |
 | Old Saxon | 27 | 20 |
 | Dutch | 3 | 2 |
 | German | 7 | 5 |
@@ -38,11 +38,11 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 434 |
+| target_form | 433 |
 | source_protoform | 426 |
-| selected_input | 570 |
-| comparison_form | 935 |
-| evidence_form | 293 |
+| selected_input | 569 |
+| comparison_form | 944 |
+| evidence_form | 297 |
 
 ## Internal-only rows by reason
 
@@ -55,19 +55,19 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 306
-- `example_input`: 57
+- `diagnostic_comparator`: 307
+- `example_input`: 56
 - `expected_output`: 54
-- `model_stage`: 142
-- `notation_or_segment`: 1181
+- `model_stage`: 147
+- `notation_or_segment`: 1188
 - `yielded_output`: 49
 
-- Reader-facing include_in_example_index=yes: 608
-- Reader-facing include_in_example_index=no: 1181
+- Reader-facing include_in_example_index=yes: 613
+- Reader-facing include_in_example_index=no: 1188
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1389
+- Unique printed entries: 1399
 - Print anomaly rows: 53
 - Hard print anomalies: 0
 
@@ -105,6 +105,8 @@
 | pgmc | `*badja-` | badja | 1 | comparison_form |
 | pgmc | `*bádją` | badja | 1 | source_protoform |
 | pgmc | `*bádjai` | badjai | 2 | selected_input; source_protoform |
+| pgmc | `*bádjamaz` | badjamaz | 1 | comparison_form |
+| pgmc | `*bádjamiz` | badjamiz | 1 | comparison_form |
 | pgmc | `*baina-` | baina | 2 | evidence_form |
 | pgmc | `*báiną` | baina | 3 | evidence_form; selected_input; source_protoform |
 | pgmc | `*bainan` | bainan | 2 | evidence_form |
@@ -118,8 +120,6 @@
 | pgmc | `*bánnas` | bannas | 5 | selected_input; source_protoform |
 | pgmc | `*bárdaz` | bardaz | 1 | selected_input |
 | pgmc | `*basja-` | basja | 1 | source_protoform |
-| pgmc | `*bástą` | basta | 1 | selected_input |
-| pgmc | `*báθą` | batha | 1 | selected_input |
 
 ## Unique printed entries: small language indexes (all)
 
@@ -137,6 +137,8 @@
 | pwgmc | `*skúldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*timbr` | timbr | 2 | comparison_form |
 | pwgmc | `*wúndōdē` | wundode | 2 | selected_input; source_protoform |
+| goth | `ainamma` | ainamma | 1 | evidence_form |
+| goth | `ainummehun` | ainummehun | 1 | evidence_form |
 | goth | `badi` | badi | 1 | comparison_form |
 | goth | `baíram` | bairam | 1 | evidence_form |
 | goth | `bandi` | bandi | 2 | evidence_form |
@@ -169,22 +171,22 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 306
-- `example_input`: 57
+- `diagnostic_comparator`: 307
+- `example_input`: 56
 - `expected_output`: 54
-- `model_stage`: 142
+- `model_stage`: 147
 - `yielded_output`: 49
 
 ### Included rows by inferred language
 
-- `unknown`: 195
+- `unknown`: 199
 - `german`: 1
 - `goth`: 17
 - `lat`: 1
 - `nsgmc`: 5
 - `oe`: 114
 - `ofris`: 4
-- `ohg`: 10
+- `ohg`: 11
 - `on`: 15
 - `os`: 3
 - `pgmc`: 139
@@ -195,11 +197,11 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 448
+- `no`: 453
 - `yes`: 160
 
-- Included whole-form rows with asterisks: 434
-- Included whole-form rows without asterisks: 174
+- Included whole-form rows with asterisks: 438
+- Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30
 
@@ -243,10 +245,10 @@ _None._
 ## Reader-facing example rows (sample)
 
 - `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
-- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1010)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1021)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1023)
-- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1060)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1078)
-- `*-az` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1085)
-- `*rástōz` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1100)
+- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1003)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1006)
+- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1020)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1031)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1033)

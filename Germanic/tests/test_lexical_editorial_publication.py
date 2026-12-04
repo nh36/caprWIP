@@ -188,6 +188,15 @@ def assert_weak_preterite_index_delta(rows):
 
 
 def without_early_labial_and_shortening_index_deltas(rows):
+    plurals = [r for r in rows if r["note"].startswith("SC005 inherited plurals:")]
+    plural_fields = ("action", "language", "variety", "form", "form_role",
+                     "source_scope", "source_ref")
+    keys = sorted(tuple(r[field] for field in plural_fields) for r in plurals)
+    assert len(keys) == 21
+    assert hashlib.sha256(json.dumps(keys, ensure_ascii=False).encode()).hexdigest() == (
+        "fe2dccd44689fd1edb3e8a4b61f14b1dd82b0685229644d1f3b6750ccba2b496"
+    )
+    rows = [r for r in rows if r not in plurals]
     apocope = [r for r in rows if r["note"].startswith("SC006 discussion:")]
     reader = "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md"
     shoulder = "Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md"

@@ -91,7 +91,7 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
             "1956", "2055", "2099", "2117", "2343", "2344",
             "2120", "2327", "2328", "2329", "2345", "2346", "2347"})
         self.assertEqual(set(old) - set(now), set())
-        self.assertEqual(sum(r["derivation_class"] == "regular" for r in current), 114)
+        self.assertEqual(sum(r["derivation_class"] == "regular" for r in current), 115)
         # Positions are editorial (see test_lexical_editorial_order); every
         # scientific column of every pre-existing entry must be unchanged.
         presentation = {"global_order", "class_order"}
@@ -128,7 +128,10 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
             if row_id == "2152":
                 before = dict(before, protoform="*rástǭ")
             if row_id == "2183":
-                before = dict(before, trace_match_basis="lexical item + PROTOFORM + EXPECTED")
+                before = dict(before, protoform="*skúldramaz",
+                              derivation_class="regular", class_bucket="regular",
+                              section_title="Regular derivations",
+                              trace_match_basis="lexical item + PROTOFORM + EXPECTED + OUTPUTS")
             if row_id in {"2138", "2332"}:
                 protoform, target = {
                     "2138": ("*nátjai", "nette"), "2332": ("*xíwjas", "hīewes"),

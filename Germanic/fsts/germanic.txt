@@ -407,24 +407,10 @@ define pgrmWeakTailVowel [
     u:{*u} w:{*w} ō:{*ō} n:{*n} |
     w:{*w} ō:{*ō} n:{*n} |
     u:{*u} z:{*z} |
-    # Dat.pl. of a-stem masc./neut. — full PGmc-proper form *-amiz
-    # (the inst.pl. branch of the dat./inst. merger).
-    # PGmc *-amiz → NWGmc *-umiz (R1, PNWGmcAToUBeforeM, Campbell §331(6))
-    #              → *-umz (R2, PWGmcEarlyIApocope, 3rd-syllable *-i loss)
-    #              → *-um (EAFFinalZDeletion).
-    # Used for inputs encoded with the historical PGmc form, e.g.
-    # *skúldramiz → sċuldrum. See DEV_NOTES §17.41 and
-    # dossier-datpl-route-xy-deepdive-2026.md.
+    # Full a-stem instrumental plural: SC005 raises *a and SC006
+    # protects the final *i in *-umiz.
     a:{*a} m:{*m} i:{*i} z:{*z} |
-    # Dat.pl. of a-stem masc./neut.: PGmc *-umiz → PWGmc *-um → OE -um
-    # (Ringe-Taylor §6.6, Brunner §237). The high *u in this suffix blocks
-    # PNWGmcULowering (Campbell §§115-118), so the root *u is preserved through
-    # to OE -u-. Encoded as the post-apocope form *-um (paralleling the
-    # *-onų / *-unþ patterns above) because the cascade's apocope and
-    # weak-tail-reduction rules were built for NSg/AccSg morphology and
-    # mishandle full *-umiz (unstressed-u fronting + final *-iz reduction
-    # both fire incorrectly). See DEV_NOTES §17.41 and
-    # dossier-shoulder-paradigm-survey-2026.md.
+    # Later dative shape following final *z and *a loss.
     u:{*u} m:{*m} |
     ą:{*ą} |
     # ja-stem neuter nom/acc sg (2026-03-18): *-ją, e.g. *natją 'net'
@@ -1774,29 +1760,13 @@ define PWGmcDenasalization [
     {*ų} -> {*u} || _ .#.
 ];
 
-# NWGmc raising *a → *u / _m in unstressed inflectional endings (R1).
-# Campbell §331(6): "earlier than this [PGmc -mz > -m], in inflexional
-# endings, a > o > u before m: thus dat. pl. *daȝa-mz > daȝum, pres.
-# ind. 1 pl. *bero-miz (Goth. baíram) > beraþ (with influence of pl.
-# ending of pret.), 1 pl. pret. *bērum < *bērun-mz < *bēru-miz".
-# Brunner §44: "in unbetonten Endsilben war *-am- → *-um- ...".
-# Fulk §5.5: "PIE *-omis to PGmc. *-o-m(i)z, with *o → *u in unstressed
-# inflectional endings before *m".
-#
-# Scope: targets *a in non-initial (post-stress) syllables before *m
-# at the end of an inflectional ending (*m, *mz, *miz, with optional
-# *iz tail). Restricted by the V+C+ left-context to avoid catching
-# stem-internal *am sequences. Fires before R2 (PWGmcEarlyIApocope)
-# so that the chain is *-amiz → *-umiz → *-umz → *-um (EAFFinalZDeletion).
-#
-# Probes (see DEV_NOTES §17.41):
-#   *dagamiz → dagum, *stainamiz → stānum, *skuldramiz → sċuldrum,
-#   *gebōmiz → giefum (no *a, doesn't fire), *winimiz/*gastimiz/
-#   *sunumiz (no *a, doesn't fire), *beramiz → †berum (regular outcome;
-#   OE -aþ is analogical from pret.pl., per Campbell §331(6) as quoted).
+# NWGmc unstressed raising before *m (Ringe–Taylor 2014:17–18).
+# This word-edge proxy covers the distinct *-amaz and *-amiz tails.
+# After raising the dative loses *z and *a; SC006 protects instrumental *i.
 define PNWGmcAToUBeforeM Ctx([
     [
-    {*a} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ {*m} ({*i})? ({*z})? .#.
+    {*a} -> {*u} ||
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
 ]
 ]);
 
@@ -3900,7 +3870,8 @@ define EarlyDorsalWLossU Ctx([
 define SC047ExtraCell [pgrmPrefix | 0] [
     PGCellRoot PGCellStem*
         [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] |
-         i:{*i} d:{*d} ē:{*ē}] |
+         i:{*i} d:{*d} ē:{*ē} |
+         [a:{*a} | u:{*u}] m:{*m} [a:{*a} | i:{*i}] z:{*z}] |
     pgrmOnset pgrmShortVowel n:{*n} x:{*x} a:{*a} n:{*n} ą:{*ą} |
     pgrmOnset [pgrmShortVowel | pgrmLongVowel] k:{*k} w:{*w}
         [a:{*a} | u:{*u}] [d:{*d} | ð:{*ð}] [a:{*a} [0 | z:{*z}] | ō:{*ō}] |

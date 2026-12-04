@@ -150,8 +150,11 @@ Both models derive *-em* from ō-stem *-ōmaz/-ōmiz*, against the
 usual Old English dative plural *-um*. Analogical extension of
 *-um* from other declensions is plausible, not demonstrated.
 Ringe and Taylor (2014, pp. 57–58, 115) discuss early *i*-loss
-and the dative–instrumental merger. In contrast, the separate
-*bádjamiz* probe does yield attested *beddum*: the shorter vowel
-undergoes raising before *m*. The probe uses the model's
-inherited *-amiz* representation, not a reconstruction abstracted
-from *Beowulf* alone. No special *-em → -um* change is warranted.
+and the dative–instrumental merger. The former *bádjamiz → beddum*
+prediction preceded the SC006 restriction. Now *bádjamiz* and
+*nátjamiz* retain instrumental *i* and yield *beddeme* and *netteme*.
+The independently reconstructed datives *bádjamaz* and *nátjamaz*
+raise before *m* under SC005 and yield attested *beddum* and *nettum*
+in both models. The attested plurals have the merged ending; they
+do not establish the disappearance of instrumental *i* by phonology.
+No special *-em → -um* change is warranted.

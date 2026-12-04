@@ -54,8 +54,12 @@ prefix and root accent. A and B2 exclude this high-front environment
 from the retained long-diphthong proxy.
 Fronting and mutation feed loss of the labial before the high front
 vowel, leaving root hiatus in both models; neither resolves it
-to the West Saxon paradigm. Both yield *ġeceiþ*, as did the last
-compatibility cascade. Its earlier prediction was *ġecēaiþ*.
+to the West Saxon paradigm. Both now yield [*ġeceiþe*]{.pred}:
+SC006 retains the final short *i* after *iþ*, and later lowering
+turns it into *e*. The stressed hiatus still survives the SC083
+boundary. The certified pre-SC006 output was *ġeceiþ*, also the
+last compatibility output; the earlier compatibility prediction was
+*ġecēaiþ*. These are predictions, not additional attestations.
 
 The fuller infinitive is an independent donor comparison.
 Both native models give *ċīeġan* from the simplex \emph{*káwjaną}.

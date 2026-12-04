@@ -4,13 +4,13 @@ MODEL A
 OE KNOWN PROBLEMS / MISMATCH TRIAGE REPORT
 ========================================================================
 
-Total mismatches:         10
+Total mismatches:         9
   Tractable (no ledger):  1
   exception               3
-  open                    1
+  open                    0
   parked                  0
   wontfix                 5
-Stale ledger entries:     1
+Stale ledger entries:     2
 
 Tractable = candidate for the mismatch-loop methodology.
 Parked    = investigated, recorded as notable finding, no fix.
@@ -81,22 +81,19 @@ EXCEPTION  (3)
     added:  2026-10-13
 
 ========================================================================
-OPEN  (1)
+OPEN  (0)
 ========================================================================
---- instrumental_plural_merger (1) ---
-  *skúldramiz        -> sċyldreme            (expected sċuldrum)
-    reason: SC006 retains instrumental i and both models give sċyldreme. The distinct inherited dative gives sċuldrum; Northumbrian scyldrum does not prove instrumental mutation because palatal fronting is also possible.
-    refs:   RingeTaylor2014 p.58;SieversBrunner1965 §92.2.a;Luick1914 pp.229–230;Germanic/docs/sound_changes/audits/sc006-adjudication.md
-    added:  2026-12-03
+  (none)
 
 ========================================================================
-STALE LEDGER ENTRIES  (1)
+STALE LEDGER ENTRIES  (2)
 ========================================================================
 Ledger protos that no longer appear in the mismatch report.
 These may indicate fixed mismatches whose ledger entry should be
 removed, or proto-string drift between TSV and ledger.
 
   *gakáwiθi           status=open  category=west_saxon_g_stem_extension
+  *skúldramiz         status=open  category=instrumental_plural_merger
 
 
 MODEL B2
@@ -105,13 +102,13 @@ MODEL B2
 OE KNOWN PROBLEMS / MISMATCH TRIAGE REPORT
 ========================================================================
 
-Total mismatches:         9
+Total mismatches:         8
   Tractable (no ledger):  0
   exception               3
-  open                    1
+  open                    0
   parked                  0
   wontfix                 5
-Stale ledger entries:     1
+Stale ledger entries:     2
 
 Tractable = candidate for the mismatch-loop methodology.
 Parked    = investigated, recorded as notable finding, no fix.
@@ -181,20 +178,17 @@ EXCEPTION  (3)
     added:  2026-10-13
 
 ========================================================================
-OPEN  (1)
+OPEN  (0)
 ========================================================================
---- instrumental_plural_merger (1) ---
-  *skúldramiz        -> sċyldreme            (expected sċuldrum)
-    reason: SC006 retains instrumental i and both models give sċyldreme. The distinct inherited dative gives sċuldrum; Northumbrian scyldrum does not prove instrumental mutation because palatal fronting is also possible.
-    refs:   RingeTaylor2014 p.58;SieversBrunner1965 §92.2.a;Luick1914 pp.229–230;Germanic/docs/sound_changes/audits/sc006-adjudication.md
-    added:  2026-12-03
+  (none)
 
 ========================================================================
-STALE LEDGER ENTRIES  (1)
+STALE LEDGER ENTRIES  (2)
 ========================================================================
 Ledger protos that no longer appear in the mismatch report.
 These may indicate fixed mismatches whose ledger entry should be
 removed, or proto-string drift between TSV and ledger.
 
   *gakáwiθi           status=open  category=west_saxon_g_stem_extension
+  *skúldramiz         status=open  category=instrumental_plural_merger
 

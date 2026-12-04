@@ -1,5 +1,11 @@
 # SC005 A-to-u before m — book dossier
 
+The following is the pre-adjudication dossier. The
+[current verdict](../audits/sc005-adjudication.md) distinguishes dative
+*-amaz* and instrumental *-amiz*, with SC005 selected in the inherited
+dative of ‘shoulder’. The old displacement and classifications below
+do not describe the current model.
+
 ## Historical phenomenon
 
 SC005 isolates a narrow pre-`m` raising in unstressed endings, currently represented in the trace by `shoulder` and by the dat.pl.-type morphological evidence discussed in the handbooks.

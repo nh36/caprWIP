@@ -1,0 +1,8 @@
+define Sc5Dative Ctx([
+    {*a} -> {*u} ||
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
+]);
+define Sc5BeforeM Ctx([
+    {*a} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ {*m}
+]);
+define Sc5Identity ?*;

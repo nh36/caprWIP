@@ -91,7 +91,7 @@ class LegacySubsetTests(unittest.TestCase):
 
     LEGACY_TSV = BASELINE_DIR / "cascade_baseline_outputs_legacy380.tsv"
     LEGACY_SHA = "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf"
-    ACTIVE_SHA = "8d6e29fde9586537d90ba04f99ab1b585d1373999de3f676e6d5711e9647407b"
+    ACTIVE_SHA = "943161d1f30a75707a6893cd7d31f5e08a507bf9f2284ba663d012a0386807d4"
 
     def setUp(self):
         self.assertTrue(self.LEGACY_TSV.exists(), f"missing {self.LEGACY_TSV}")
@@ -124,7 +124,7 @@ class LegacySubsetTests(unittest.TestCase):
                           "2302", "2011", "2201", "2282", "2053", "2335", "2208", "2006",
                           "2141", "2016", "2141", "2016",
                           "1988", "2069", "2138", "2152", "2332", "2342", "2343", "2344",
-                          "2183"])
+                          "2183", "2183"])
         import hashlib
         digest = hashlib.sha256()
         for row in selected:
@@ -513,13 +513,20 @@ class LegacySubsetTests(unittest.TestCase):
             BASELINE_DIR / "cascade_baseline_summary_pre_sc006.json")
         mod.validate_expansion_transition(pre_shortening, pre_apocope, fetter)
         apocope = json.loads((BASELINE_DIR / "approved_sc006_output_migration.json").read_text())
-        mod.validate_cell_transition(pre_apocope, live, apocope)
+        pre_dative = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc005_shoulder_dative.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc005_shoulder_dative.json")
+        mod.validate_cell_transition(pre_apocope, pre_dative, apocope)
+        dative = json.loads((BASELINE_DIR / "approved_sc005_shoulder_dative_migration.json").read_text())
+        mod.validate_cell_transition(pre_dative, live, dative)
         with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
             rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
         old_rows = {r["ID"]: r for r in after}
         self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347"})
         self.assertEqual(old_rows.keys() - rows.keys(), set())
-        self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, {"2327"})
+        self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, {"2183", "2327"})
+        self.assertEqual({k for k, v in old_rows["2183"].items() if v != rows["2183"][k]},
+                         {"NOTE", "HISTORY", "PROTOFORM", "DERIVATION_CLASS"})
         self.assertEqual({k for k, v in old_rows["2327"].items() if v != rows["2327"][k]},
                          {"NOTE", "PROTO"})
         self.assertEqual(rows["2327"]["PROTO"], "*wúndôną")

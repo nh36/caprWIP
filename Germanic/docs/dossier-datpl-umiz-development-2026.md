@@ -1,5 +1,10 @@
 # Dossier — The diachrony of the PGmc a-stem masc./neut. dat.pl. *-umiz → OE -um
 
+**Historical proposal.** The title preserves the old label. The
+[SC005 adjudication](sound_changes/audits/sc005-adjudication.md)
+identifies *-umiz* as the raised instrumental, distinct from dative
+*-umaz*, and documents their different predictions after SC006.
+
 **Compiled:** 2026 (literature review for foma cascade redesign).
 **Scope:** Etymological, phonological, and chronological grounding for admitting `*-umiz` as the protoform of the a-stem masc./neut. DatPl in the PGmc → OE cascade, replacing the post-apocope shorthand `*-um`. Reference-only: cites local material in `/docs/references/`.
 

@@ -1,5 +1,10 @@
 # Research memo — 2183 shoulder / sċuldrum
 
+**Historical record.** The selected-cell recommendation below predates SC006
+and SC005. The [SC005 adjudication](../../sound_changes/audits/sc005-adjudication.md)
+distinguishes selected dative `*skúldramaz → sċuldrum` from the retained
+instrumental diagnostic `*skúldramiz → sċyldreme`.
+
 ## Starting point
 
 - **ID:** 2183

@@ -10,6 +10,8 @@ The active selection is *nátjai → nette*, independent dative singular in Pari
 | Fulk | comparative grammar | gemination before `j` after short vowel | WGmc consonant development | geminate `tt` expected | Explains why the OE outcome is geminated. | yes — `Fulk2018` | `docs/references/fulk_comparative_grammar_early_germanic.vision.txt`; memo | high |
 | Clark Hall; Bosworth-Toller | OE lexicographic evidence | `nett`; compounds in `-nett` | noun headword and compounds | `nett` | Establish the OE lexical target as geminate. | yes — `ClarkHall1960`; `BosworthToller1898` | local Hall and BT files; memo | high |
 | Campbell | OE orthography | final geminates often simplified in writing | orthographic note | `net` vs `nett` | Supports treating `net` as graphic simplification rather than stronger lexical evidence. | yes — `Campbell1959` | `docs/references/campbell_old_english_grammar.txt`; memo | high |
+| Ælfric, *Colloquy* | 21.21–22.11, 25.11 | *mid nettum* | plural in instrumental function | *nettum* | The ending belongs to the merged case; it is not a surviving distinct instrumental ending. | no | [SC047 primary witness survey](../../sound_changes/literature_dossiers/sc047_paired_chronologies/comparative_followup/morphology/english-cells.md) | positive for the merged plural |
+| Ringe; Ringe and Taylor | 2017, p. 300; 2014, pp. 17, 55–58 | `*-amaz`, `*-amiz` | inherited dative and instrumental plural | — | The independent endings give full comparative inputs `*nátjamaz` and `*nátjamiz`; neither is the selected singular. | yes — `Ringe2017`, `RingeTaylor2014` | [SC005 adjudication](../../sound_changes/audits/sc005-adjudication.md) | regular comparative projections |
 
 ## Citation-locator conditional-source pass
 

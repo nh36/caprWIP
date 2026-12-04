@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (322) ===
+=== DERIVATION_CLASS: regular (323) ===
 
 
 
@@ -5813,6 +5813,27 @@ English Proto Input: *skḯnaną
 
 Old English Orthography: sċ*ḯnan
 Outcome: sċīnan
+# shoulder
+PROTO: *skúldramaz
+EXPECTED: sċuldrum
+OUTPUTS: sċuldrum
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *skúldramaz
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumaz<br>EAF Final Z Deletion: *skúldruma<br>PWGmc Final Bare A Loss: *skúldrum<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrum |
+
+
+
+### Orthography & surface
+
+Old English Orthography: sċ*úldrum
+Outcome: sċuldrum
 # shovel
 PROTO: *skúflō
 EXPECTED: sċofl
@@ -9286,7 +9307,7 @@ English Proto Input: *júgunθ
 Old English Orthography: ġ*úguþ
 OE Ws Palatal Glide: ġ*éoguþ
 Outcome: ġeoguþ
-=== DERIVATION_CLASS: late_analogy (28) ===
+=== DERIVATION_CLASS: late_analogy (27) ===
 
 
 
@@ -10031,27 +10052,6 @@ English Proto Input: *rástǭ
 ### Orthography & surface
 
 Outcome: ræste
-# shoulder
-PROTO: *skúldramiz
-EXPECTED: sċuldrum
-OUTPUTS: sċyldreme
-
-
-
-### Proto-Germanic consonant inheritance
-
-English Proto Input: *skúldramiz
-
-| Earlier Germanic developments | Old English developments |
-|:---|:---|
-| **Northwest and West Germanic**<br>PNWGmc A To U Before M: *skúldrumiz<br>EAF Final Z Deletion: *skúldrumi<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Sk Palatalization: *ʃúldrumi<br>OE I Umlaut: *ʃyldrymi<br>OE High Link Syncope: *ʃyldrimi<br>OE Med Unstressed I Lowering1: *ʃyldreme |
-
-
-
-### Orthography & surface
-
-Old English Orthography: sċ*yldreme
-Outcome: sċyldreme
 # shove
 PROTO: *skáub
 EXPECTED: sċēaf

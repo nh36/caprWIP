@@ -7143,8 +7143,8 @@ Coverage: 5 checks; 0 unchecked; 0 verification gaps.
 
 ## 2183: shoulder / sċuldrum
 
-Current citation: *skuldrō (pgmc); selected input: *skúldramiz (pgmc; variety: none; explicit_sidecar).
-Runnable: 1; derivation class: late_analogy.
+Current citation: *skuldrō (pgmc); selected input: *skúldramaz (pgmc; variety: none; explicit_sidecar).
+Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
 | --- | --- | --- | --- | --- | --- |
