@@ -36,6 +36,28 @@ def west_saxon_sources():
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
     compact = lambda body: "".join(body.split())
+    pre_nuclei = parse_defines(subprocess.check_output(
+        ["git", "show", "c6575fdfa281030a5631e4d7f4be6dd2553e36e0:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    added = {"FinalIju", "MNuc"}
+    assert current.keys() == pre_nuclei.keys() | added
+    expected = {name: compact(rule.body) for name, rule in pre_nuclei.items()}
+    expected["FinalIju"] = "Ctx([{*j}->0||[{*i}|{*í}]_{*u}.#.])"
+    expected["MNuc"] = "Ctx([[{*iu}|{*íu}]->{*ēo}]).o.OEDiphthongLeveling"
+    expected["EnglishProtoToOE"] = expected["EnglishProtoToOE"].replace(
+        ".o.PNWGmcFinalLongORaising", ".o.PNWGmcFinalLongORaising.o.FinalIju")
+    expected["EnglishPreModernChanges"] = expected["EnglishPreModernChanges"].replace(
+        ".o.OEDiphthongLeveling", ".o.MNuc")
+    expected["LabJoin"] = expected["LabJoin"].replace(
+        "{*é}{*u}->{*éu}||_.#.", "{*é}{*u}->{*éu}||_.#.,"
+        "{*i}{*u}->{*iu}||_.#.,{*í}{*u}->{*íu}||_.#.")
+    expected["OEDiphthongLeveling"] = expected["OEDiphthongLeveling"].replace(
+        "{*iu}->{*ēo},{*íu}->{*ēo}", "{*iu}->{*īo},{*íu}->{*īo}")
+    expected["OEUnstressedLongVowelShortening3"] = expected[
+        "OEUnstressedLongVowelShortening3"].replace("?-e", "?-[e|o]")
+    for name in current:
+        assert compact(current[name].body) == expected[name], name
+    current = pre_nuclei
     pre_show = parse_defines(subprocess.check_output(
         ["git", "show", "0aac4f1fb00d1057170c93f0425e6e0b41e53587:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))

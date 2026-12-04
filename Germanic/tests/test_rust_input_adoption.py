@@ -158,7 +158,8 @@ class RustInputAdoptionTests(unittest.TestCase):
         # Flask's selected plural adds one final-z deletion.
         # Naked adds another final-z deletion.
         # Tree adds one final-ō raising; servant adds one final-z deletion.
-        for identifier, count in (("SC017", "40"), ("SC019", "30"), ("SC020", "117")):
+        # Neuter three adds one final-ō raising.
+        for identifier, count in (("SC017", "40"), ("SC019", "31"), ("SC020", "117")):
             row = next(row for row in census if row["sc_id"] == identifier)
             self.assertEqual(row["corpus_firing_count"], count)
         ledger = known.load_ledger(ROOT / "Germanic/data/oe_known_problems.tsv")
