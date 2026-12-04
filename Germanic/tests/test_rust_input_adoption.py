@@ -175,11 +175,11 @@ class RustInputAdoptionTests(unittest.TestCase):
             (nightmare["proto"], nightmare["counterpart"], nightmare["outputs"], nightmare["match"]),
             ("*márōn", "mære", "mære", "1"))
         report = known.render_report(known.baseline_mismatches(live["records"]), ledger)
-        self.assertIn("Total mismatches:         9", report)
+        self.assertIn("Total mismatches:         8", report)
         self.assertNotIn("*fláskōniz", report)
         current = (ROOT / "Germanic/docs/debug_snapshots/oe_known_problems_report.txt").read_text()
         model_a, model_b2 = current.split("MODEL B2\n\n", 1)
-        for label, count, actual in (("MODEL A", 10, model_a), ("", 9, model_b2)):
+        for label, count, actual in (("MODEL A", 9, model_a), ("", 8, model_b2)):
             self.assertTrue(actual.startswith(label))
             self.assertIn(f"Total mismatches:         {count}", actual)
             self.assertIn("*rústaz", actual)

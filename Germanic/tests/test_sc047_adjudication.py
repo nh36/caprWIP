@@ -36,6 +36,21 @@ def west_saxon_sources():
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
     compact = lambda body: "".join(body.split())
+    pre_dative = parse_defines(subprocess.check_output(
+        ["git", "show", "244c1c5f93af09899afbe830e8dc71c0a4b3bcad:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    assert current.keys() == pre_dative.keys()
+    rule, parser = "PNWGmcAToUBeforeM", "SC047ExtraCell"
+    assert {name for name, old in pre_dative.items()
+            if compact(old.body) != compact(current[name].body)} == {rule, parser}
+    assert compact(current[rule].body) == compact(pre_dative[rule].body).replace(
+        "({*i})?({*z})?", "[0|{*i}|{*z}|[{*i}|{*a}]{*z}]",
+    )
+    assert compact(current[parser].body) == compact(pre_dative[parser].body).replace(
+        "i:{*i}d:{*d}ē:{*ē}]",
+        "i:{*i}d:{*d}ē:{*ē}|[a:{*a}|u:{*u}]m:{*m}[a:{*a}|i:{*i}]z:{*z}]",
+    )
+    current = pre_dative
     pre_apocope = parse_defines(subprocess.check_output(
         ["git", "show", "3b7aee11c8d571264564fc161f137e2f86971064:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
