@@ -1150,7 +1150,7 @@ class OccurrenceModelHardeningTests(unittest.TestCase):
         self.assertEqual(total_occurrences, len(bo), "book_occurrences == sum(source_occurrence_count)")
 
         # OE dialectal varieties (LWS/Angl./Merc./North./Kent.) and the cross-stage
-        # transponent variety are separate axes. The 31 OE-dialect labels are governed
+        # transponent variety are separate axes. The OE-dialect labels are governed
         # by the OE source-attestation audit; the 5 transp. labels are cross-stage
         # modeling annotations governed by the sidecar + variety registry.
         oe_variety_unique = sum(
@@ -1163,14 +1163,16 @@ class OccurrenceModelHardeningTests(unittest.TestCase):
         )
         # The editorial increment adds three distinct dialect entries; SC006
         # adds two for shoulder (the two Northumbrian sites share one entry).
-        self.assertEqual(oe_variety_unique, 31, "OE-dialect variety-labelled unique book entries")
+        # The labial adjudication adds clea, feam, treo, trewum and ðeo.
+        self.assertEqual(oe_variety_unique, 36, "OE-dialect variety-labelled unique book entries")
         self.assertEqual(transp_variety_unique, 5, "transponent variety-labelled unique book entries")
         self.assertEqual(
             [(r["language"], r["display"]) for r in bu
              if r["printed_variety"] == "transp." and r["display"] == "*féx"],
             [("preoe", "*féx")])
         variety_labelled_unique = sum(1 for r in bu if (r.get("printed_variety") or "").strip())
-        self.assertEqual(variety_labelled_unique, 36, "variety-labelled unique book entries")
+        self.assertEqual(variety_labelled_unique, oe_variety_unique + transp_variety_unique,
+                         "variety-labelled unique book entries")
 
         printable_explicit = sum(1 for r in pm if (r.get("source_scope") or "") == "explicit_tag")
         # +1 vs the z-split snapshot: the *flauha- span is an explicit .iv tag.
