@@ -40,12 +40,15 @@ def before_compatibility_retirement(current):
         ["git", "show", "0aac4f1fb00d1057170c93f0425e6e0b41e53587:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
     assert pre_show.keys() - current.keys() == {"SC047NarrowAw"}
-    assert current.keys() <= pre_show.keys()
-    assert {name for name in current
+    assert current.keys() - pre_show.keys() == {"MEndAw"}
+    assert {name for name in current.keys() & pre_show.keys()
             if compact(current[name].body) != compact(pre_show[name].body)} == {
-                "EnglishProtoToOE", "FW", "PWGmcEndinglessAw"}
+                "EnglishProtoToOE", "EarlyEnglishLineChanges", "FW", "PWGmcEndinglessAw"}
     assert compact(current["EnglishProtoToOE"].body) == compact(
         pre_show["EnglishProtoToOE"].body).replace(".o.SC047NarrowAw", "")
+    assert compact(current["MEndAw"].body) == compact(pre_show["PWGmcEndinglessAw"].body)
+    assert compact(current["EarlyEnglishLineChanges"].body) == compact(
+        pre_show["EarlyEnglishLineChanges"].body).replace(".o.PWGmcEndinglessAw", ".o.MEndAw")
     current = pre_show
     pre_labial = parse_defines(subprocess.check_output(
         ["git", "show", "bc1f81b83513805dc021af43e988f44048488f58:Germanic/fsts/germanic.txt"],

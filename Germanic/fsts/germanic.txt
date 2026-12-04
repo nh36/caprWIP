@@ -1876,6 +1876,12 @@ define PWGmcEndinglessAw [
     {*w} {*ą} -> {*w} || [{*a}|{*á}] _ .#.
 ];
 
+# Legacy Modern English path retains the original fused operation.
+define MEndAw [
+    {*a} {*w} {*ą} -> {*au} || _ .#. ,
+    {*á} {*w} {*ą} -> {*áu} || _ .#.
+];
+
 # NOTE: PWGmcPreFinalRShortening was here but has been consolidated into
 # PWGmcFinalOrLowering (line ~1175) to avoid duplication. Both rules did
 # the same thing: {*ō} -> {*a} || _ {*r} .#. (R/T §3.1.4). See the earlier
@@ -2046,7 +2052,7 @@ define EarlyEnglishLineChanges [ # capr:bundle
     .o. PNWGmcPreconsonantalXLoss
     .o. EAFLThVoicing
     .o. PWGmcDentalHardening
-    .o. PWGmcEndinglessAw
+    .o. MEndAw
     # NOTE: PWGmcPreFinalRShortening removed - was duplicate of PWGmcFinalOrLowering
 ];
 
