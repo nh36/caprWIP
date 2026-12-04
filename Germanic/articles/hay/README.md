@@ -23,6 +23,11 @@ grounds for protected vocalism under early apocope.
 4. [`SOURCE_PREPARATION_HANDOFF.md`](SOURCE_PREPARATION_HANDOFF.md) and
    [`RESEARCH_MEMO_CYCLE7.md`](RESEARCH_MEMO_CYCLE7.md) document the
    completed source-preparation phase.
+5. The [Canterbury dossier](research/CANTERBURY_DOSSIER.md),
+   [same-scribe concordance](SAME_SCRIBE_CONCORDANCE.tsv) and
+   [revision review](research/CANTERBURY_REVISION_REVIEW.md) document
+   the charted source holding, the historical recheck and outstanding
+   discriminating evidence.
 
 ## Approved editorial architecture and staged implementation
 
@@ -44,7 +49,9 @@ apparatus; any model, block, paragraph or apparatus ID works.
 
 ## Current assessments versus historical conclusions
 
-Use the Cycle 13 memo and the **Current status after Cycle 13** section at
+Use the [Canterbury revision review](research/CANTERBURY_REVISION_REVIEW.md)
+for the latest article-critical assessments, and the Cycle 13 memo and the
+**Current status after Cycle 13** section at
 the top of [`UNRESOLVED.md`](UNRESOLVED.md) for present assessments.
 Earlier cycle memos (including `RESEARCH_MEMO_CYCLE8.md`, now flagged as
 superseded) preserve the research history; they are not current verdicts.

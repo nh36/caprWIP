@@ -86,6 +86,21 @@ E33–E34 distinguish two existing conditional premises of H2.
 | E32 | Ringe & Taylor (2014: 53, 173, 246) do not discuss Kentish *heiweg* in those treatments of ‘hay’. **Verified scoped omission.** Consulted printed pages on PDF sheets 68, 188, 261; case-insensitive searches of the registered electronic text and fresh PDF extraction found no *heiweg* (including spacing, hyphenation and wynn), S 1196 or *Scufelingforde*. | Search coverage is extraction-dependent; nothing follows about their knowledge of the charter. A contrary passage would change the attribution and rhetorical motivation, not the attestation or historical alternatives. |
 | E33 | To obtain *hē* by H2, short stressed /e/ and unstressed final /i/ left by *w*-loss must contract in the relevant variety before /i/ can become a glide. **Necessary, unestablished application.** | E03 and E14 motivate the nucleus and the mechanism, but *gecēd/ēde/strēde* are nonfinal and the final controls have different inputs. If this environment does not contract, H2 fails; H1 remains separately testable. |
 | E34 | To obtain /eːj/ by H2, a historically accessible palatal source must be independently defensible and actually supply a secondary /j/ after contraction without replacing the vowel. **Necessary, unestablished operation.** | E18–19 motivate looking for a protected alternant or a comparable re-formation; neither identifies the English donor nor proves transfer. If no such source and supply are defensible, H2 cannot explain palatal ⟨heg⟩. |
+| E35 | Scribe 7 writes *dei*, *sunnandege* and *mege* (Brooks–Kelly no. 79, p. 715); probably the same hand wrote *hegforde* (no. 83, pp. 735–737). **Same-hand orthographic evidence**, not the earlier general Kentish parallel E08. | Inherited palatal and known lexical identities in the controls, different vowel quantities and graphic positions. The uncertain compound is not an independent use of the inherited direct stem. No matched hiatus or *hēah-w-* spelling is established in the scoped corpus. |
+| E36 | Brooks–Kelly no. 85 pp. 747–752, no. 54/54A p. 571, and original recto: *heiƿeg* is in the principal text; a Roman public-road reading is contextually viable; the darker road-access provision is secondary. **Image observation, editorial attribution and separate topographical inference.** | The most likely road need not delimit the same estate as S 187. Editorial preference for ‘hay-way’ is not an independent lexical identification. Neither the earlier diplomatic model nor 859 dates the composition of the bounds. |
+| E37 | ‘River’ oblique *ie/e* beside direct *ea* and renewed *eas*; new same-hand control *ee* (no. 86, pp. 753, 757). **Adverse comparison to uniform H1.** | *eahi > ehi* with short vowels feeds Anglian *e.i* under inherited oblique ancestry; Kentish *ee* does not establish that input. Independently ordered dorsal and labial losses constrain formation, not resolution. |
+| E38 | Ringe–Taylor pp. 259, 318 give medial *e.i* in ‘flock’ with a separate final *ī* after *d*. **Quantity correction**, not a new token. | Nonfinal short hiatus remains a comparison for H2; the final long vowel does not diagnose a chronology relative to short-high-vowel apocope. No positive exact final example results. |
+| E39 | Hatton/Cotton *glige/gligge* vs. Exeter *gliwes* and *Tīges* vs. *Tīwesdæg* independently attest consonantal variation. **Distribution, not transfer.** | Glee has competing inherited and analogical histories. Neither establishes the donor, the direction, the chronology, or the absence of vowel substitution in ‘hay’. |
+| E40 | Accepted traces at `59baee49` keep A at *he.i* and B2 at conventional *hīeġ*, with shared protected derivations; B2 ‘kin’ ends *cyn* after shortening. **Controlled model results.** | The selected catalogue has one target for ‘hay’. The spoken value of the rendering *hei* and the exact protected donors are not established by the model. Old contraction and restoration probes remain conditional. |
+
+The [Canterbury dossier](research/CANTERBURY_DOSSIER.md) and
+[revision review](research/CANTERBURY_REVISION_REVIEW.md) give
+the source locators, scoped negatives and historical implications.
+E35–E40 are additions, not replacements of the old observations
+or their verification statistics. H1 and H2 do not corroborate
+one another: the negative on uniform H1 leaves H2 independently
+conditional. The positive part of C10 depends on keeping at
+least one defensible route; absence of proof for H3 is weaker.
 
 **Cycle 19 source qualification (supersedes the affected wording of
 E11 and E14, not their IDs or dependencies).** Erfurt 899 *streidæ*
@@ -121,16 +136,16 @@ For reverse exposition links run the validator with `--trace ID`.
 | E25 | E03, E11, E12, E13 | — | E14 |
 | E33 | E03, E14 | — | — |
 | E34 | — | — | E18, E19 |
-| C01 | E01, E02, E03 | — | E30 |
-| C02 | E01, E02, E04 | — | E20, E30 |
+| C01 | E01, E02, E03 | — | E30, E40 |
+| C02 | E01, E02, E04 | — | E20, E30, E40 |
 | C03 | E02, E04, E05 | — | E18 |
-| C04 | E06, E07 | — | E26, E27, E28 |
-| C05 | C01, C04 | — | E08, E09, E10, C02 |
-| C06 | C01, E11, E12, E13, E14 | — | E25 |
+| C04 | E06, E07 | — | E26, E27, E28, E35, E36 |
+| C05 | C01, C04 | — | E08, E09, E10, E35, E36, C02 |
+| C06 | C01, E11, E12, E13, E14 | — | E25, E37, E38 |
 | C07 | E13, E15, E16 | — | E08, E24, E29 |
 | C08 | C02, E17, E18 | — | E19, E21, E22, E23 |
-| H1 | C01, E13, E25 | — | C05, C07 |
-| H2 | C01, E33, E34 | — | C07, C08 |
+| H1 | C01, E13, E25 | — | C05, C07, E37 |
+| H2 | C01, E33, E34 | — | C07, C08, E38, E39 |
 | H3 | C03 | — | C07, C08 |
 | H4 | C02 | — | E20, C07 |
 | H5 | E16 | H1, H2, H3 | C07, C08 |

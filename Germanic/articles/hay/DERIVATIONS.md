@@ -1,5 +1,45 @@
 # Competing derivations of OE 'hay' (artifact E)
 
+## Accepted production comparison for the Canterbury revision
+
+The source is `Germanic/docs/models/sc047/current-paradigm-comparison.tsv`
+at `59baee495c5ca07a0b538b49cec0b8623b310dda`. The catalogue has
+one Old English ‘hay’ target (row 2061, conventionally *hīeġ*), not
+five selected targets. Nom. and acc. singular are separate diagnostic
+comparisons with the same reconstructed input and trace. The catalogue
+match in B2 does not adjudicate regional vocalism.
+
+| Cell | Input | A | B2 | Status |
+|---|---|---|---|---|
+| Nom./acc. sg. | *xáwją* | *xáwj → xáwi → xæwi → çæwi → çewi → çe.i*; printed `hei` | *xáwwją → xáwwj → xáuj → xáeuj → xēaj → çēaj → çīej*; printed *hīeġ* | Conventional selected target; Hecht 36.2, 13 *heig* in the object cell, with manuscript variation. |
+| Gen. sg. | *xáwjas* | *hīeġes* | Same | No verified genitive donor token. |
+| Dat. sg. | *xáwjai* | *hīeġe* | Same | *-ai → -ē* before gemination; later shortening. Paris *hege* is an overt dative, not verification of the exact predicted shape. *Mid hig* is an endingless dative use. |
+| Nom./acc. pl. | *xáwjō* | *hīeġ* | Same | Raising to *-u* protects *j* through gemination; later high-vowel loss. No independently parsed matching plural. |
+
+In the protected singular cells medial *j* remains through mutation and
+the trace records postdiphthongal strengthening before the ending.
+In ‘show’ the inherited *ww* can yield an offglide plus retained *w*;
+neither this resolution nor the withdrawal of SC034 identifies the
+geminate's date or origin. The newly created *wwj* of ‘hay’ gives
+an offglide plus retained *j*. SC127's final *iju* pathway and its
+subsequent incorporation are not precedents for resolving *e.i*.
+SC032 and SC118 distinguish early vowel realization and later regional
+merger; they are not competing resolutions of this sequence.
+
+| Direct diagnostic | A | B2 | Protected comparison |
+|---|---|---|---|
+| ‘bed’ | *bede* | *bedd* | Both *beddes, bedde, beddum*, independently attested in appropriate cells. |
+| ‘net’ | *nete* | *nett* | Both *nette*; Paris Ps 89:10. |
+| ‘kin’ | *cyne* | *cyn* | Both *cynnes, cynne*. B2 first geminates then shortens the final consonant. |
+| ‘hue’ | *hī* | *hīew* | Both *hīewes, hīewe*; Cotton *hiewes* vs. Hatton *hiwes* and Boethius *hīwe* qualify the comparison. |
+
+The material below retains the original frozen experiments and their
+dated historical assessments. Experimental *hē*, *hēġ* and *hej*
+are not production outputs. Neither model's full-corpus score is
+chronological evidence.
+
+## Original experiments and dated assessments
+
 > **Current trace and interpretation:** `RESEARCH_MEMO_CYCLE12.md`
 > verifies both direct and protected histories from the adoption capture.
 > `ARGUMENT_CYCLE12.md` distinguishes the stage *he.i* from its two

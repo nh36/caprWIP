@@ -10,14 +10,18 @@ abstract: |
   substituting the protected stem before i-umlaut, accounting for
   both Anglian and West Saxon. Without substitution, regular
   development reaches \emph{*he.i} at hiatus. The ninth-century
-  Kentish compound *heiweg*, absent from their principal discussions
-  of ‘hay’, is preferably read as ‘hay-road’. Its first member matches
-  that prediction in writing, not necessarily in pronunciation or
-  ancestry. Phonological parallels motivate desyllabification, which
+  Kentish compound *heiweg* is preferably read as ‘hay-road’, although
+  the boundary may follow a Roman public road. The same hand writes
+  *dei* ‘day’, and probably wrote *hegforde* in a nearby meadow grant.
+  These comparisons make a palatal reading of ⟨hei⟩ intelligible
+  without establishing quantity, syllabification or stem ancestry.
+  Phonological parallels motivate desyllabification, which
   would preserve both inherited components, or contraction with
   secondary palatal supply, which would preserve only the source of
-  the vowel. Neither continuation is established for ‘hay’. West
-  Saxon high vocalism favours a protected source under early loss,
+  the vowel. The inherited oblique of ‘river’ weighs against uniform
+  final gliding, and the contraction account still needs an identifiable
+  source for the palatal. Neither continuation is established for
+  ‘hay’. West Saxon high vocalism favours a protected source under early loss,
   but the earliest Anglian evidence does not require one. The
   possibility of entirely regular survival remains open, and the
   apparent additional objection to early apocope is diminished.
@@ -87,8 +91,8 @@ can be removed or reduced.
 <!-- P-motivation -->
 
 Those treatments do not discuss the ninth-century Kentish
-*heiweg* [@RingeTaylor2014, pp. 53, 173, 246; @Sweet1885, p. 450,
-Ct. 43]. On the preferred interpretation ‘hay-road’, the
+*heiweg* [@RingeTaylor2014, pp. 53, 173, 246; @BrooksKellyCanterbury2013,
+pp. 747–752]. On the preferred interpretation ‘hay-road’, the
 first element has exactly the letters ⟨hei⟩, corresponding
 to the sequence predicted if the direct stem is allowed to
 develop without substitution under their ordering. The
@@ -129,7 +133,7 @@ labial supplies the second member of a diphthong and
 both the material available for the nucleus and the segment
 that conditions umlaut.
 
-| Change and environment | Early apocope | Late apocope |
+| Change and environment | Early apocope (A) | Late apocope (B2) |
 |:-------------------------|:----------------------|:-----------------------|
 | Inherited direct singular | \emph{*hawją} | \emph{*hawją} |
 | Gemination before prevocalic \emph{*j}, if the ending remains | Not yet applied | \emph{*hawją} > \emph{*hawwją} |
@@ -142,7 +146,7 @@ that conditions umlaut.
 | Initial fricative fronting | [x] > [ç] | [x] > [ç] |
 | i-Umlaut by \emph{*i} or \emph{*j} | \emph{*hæwi} > \emph{*hewi} | \emph{*ēaj} > \emph{*īej} |
 | Loss of \emph{*w} before unstressed \emph{*i} | \emph{*hewi} > \emph{*he.i} | No \emph{*wi} sequence |
-| Regular prediction | \emph{*hei}, /he.i/ at hiatus | \emph{*hīeġ}, conventional West Saxon |
+| Regular prediction | \emph{*he.i}, unresolved short hiatus | \emph{*hīeġ}, conventional West Saxon |
 
 : Parallel derivations of the inherited nominative–accusative singular under the two orders. The output on the left retains syllabic *i*; the final *ġ* on the right is consonantal.
 
@@ -150,10 +154,12 @@ that conditions umlaut.
 
 In the early order, fronting and i-umlaut give \emph{*hewi};
 subsequent loss of \emph{*w} before unstressed \emph{*i}
-leaves \emph{*hei}, with short stressed /e/ followed by
-syllabic /i/. This is a regular stage feeding any later
-resolution of hiatus, not a claim that two syllables
-persisted into written Old English. In the late order the
+leaves \emph{*he.i}, with short stressed /e/ followed by
+syllabic /i/. The transcription *hei* used in the model's output
+does not express a phonetic resolution. The separate trials yielding
+\emph{*hē} by contraction and \emph{*hēġ} by additionally supplying
+a palatal test those assumptions, not the regular derivation.
+In the late order the
 diphthong develops to \emph{*ēa} before being mutated by
 consonantal \emph{*j}. In the conventional West Saxon
 representation \emph{*hīeġ}, the macron marks a long
@@ -170,6 +176,11 @@ diphthongal representation and gives a separate account of final
 *ġ* (Section 6) [@Campbell1959, pp. 45–46 §120.2;
 @HoggGrammar1992, §3.18; @RingeTaylor2014, pp. 53, 173;
 @Dahl1938, pp. 81–86 and Excursus].
+The inherited labial geminate in ‘show’ is a separate comparison:
+it reduces to a nuclear offglide while retaining consonantal *w*.
+In ‘hay’ the geminate instead arises before *j* and resolves to
+\emph{*auj} with the palatal still present. Neither outcome
+establishes the date or origin of the ancestral geminate in ‘show’.
 
 ## 1.3 Ringe and Taylor’s protected-stem analysis
 
@@ -201,6 +212,17 @@ replacement in Anglian. To determine what the direct stem
 could have supplied, the recorded forms must be examined
 for what they establish about the vowel and the palatal.
 
+The protected comparison is the same under both orders.
+The genitive \emph{*hawjas} retains its vowel through
+gemination; the dative \emph{*hawjai} first monophthongizes the
+ending to \emph{*-ē}; and the direct plural \emph{*hawjō}
+raises its final vowel to \emph{*-u}, which remains through
+gemination and is lost later. The resulting West Saxon model
+forms are \emph{*hīeġes}, \emph{*hīeġe}, and \emph{*hīeġ},
+respectively. None is a verified donor token. The underlying
+catalogue comparison is the direct singular; the other cells
+are separate paradigm tests, not additional selected matches.
+
 [^trace-notation]: Initial *h* is conventional throughout. Both derivations front the initial fricative from [x] to [ç] before umlaut. The notation \emph{*aeu} is schematic for a fronted diphthong stage, not three syllabic vowels.
 
 # 2. The Old English attestations
@@ -211,13 +233,15 @@ for what they establish about the vowel and the palatal.
 
 The sequence ⟨hei⟩ occurs in *heiweg* in the bounds of the
 Kentish charter S 1196. Ringe and Taylor do not discuss the
-compound in their principal treatments of ‘hay’ (Section 1.1).
-On the surviving mid-ninth-century
-sheet (BL Cotton Augustus II 16), Sweet reads *cyniges hei
-weg*, followed by *stret to scufelingforde*; the bounds mention
-the burg-dwellers’ meadows and later *an cyninges strete*
-[@Sweet1885, p. 450, Ct. 43].[^s1196] The reading and word
-division are Sweet’s, not the result of a fresh collation.
+compound in their principal treatments of ‘hay’ (Section 1.1). Brooks and Kelly print *cyniges
+heiƿeg* from the mid-ninth-century original, BL Cotton Augustus
+II 16; Sweet divides *hei weg*. The digital recto confirms
+the letters of *heiƿeg* in the eastern bound, with no evident
+correction there. The small space at the internal juncture does
+not securely decide word division. The editors prefer ‘hay-way’
+but also allow ‘highway’ in the bounds commentary
+[@BrooksKellyCanterbury2013, pp. 747, 749, 751; @Sweet1885,
+p. 450, Ct. 43].[^s1196]
 If the first element is ‘hay’, the compound gives an early
 written counterpart to the \emph{*hei} reached by the direct
 stem under early apocope.
@@ -233,19 +257,34 @@ a much later map calls a route there Mower’s Lane
 fifteenth-century copy, and neither its bounds nor the map
 identifies the function of the S 1196 road.
 
-The spelling also fits ‘hay’. Sweet lists the first element
-under that word; Bryan gives the historical comparison with
-Germanic \emph{*hauja-} and adduces Kentish *dei* ‘day’
-[@Bryan1915, pp. 8, 23, 25].[^bryan] *Dei* establishes
-⟨ei⟩ as a spelling for a vowel followed by a palatal glide,
-not for disyllabic /e.i/; the two letters do not mark the
-quantity distinction Bryan reconstructs. Dahl adopts ‘hay-road’
-and includes it alongside *Hegforde*, without adding an
-independent argument from the bounds [@Dahl1938, ‘hay’
-discussion].[^dahl] Other potentially relevant *hig* or *heg*
-road names are later, survive in later copies, or are disputed.
-Setting and spelling thus support ‘hay-road’ together, but
-a road by meadows could also be the king’s highway.
+The spelling comparison can now be made within one hand.
+Brooks and Kelly assign the principal text to their Scribe 7.
+In S 1195 that hand writes *his dei* ‘in his lifetime’ and
+*eghwylce sunnandege* ‘every Sunday’. Final ⟨ei⟩ in the
+uninflected temporal accusative continues the palatal of
+‘day’; the inflected compound retains ⟨g⟩ before *-e*.
+The same document's *minem mege* ‘my kinsman’ also has
+intervocalic ⟨g⟩, beside the independently reconstructed long
+vowel of *mǣġ*. The spelling is not confined to short vowels.
+Neither ‘day’ spelling establishes ⟨ei⟩ for syllabic /e.i/ or calibrates
+quantity before compound-initial *w*. The same scribe
+probably added the meadow note containing *hegforde* to
+S 328, dated 858. The editors translate the first element
+as ‘hay’ in a passage concerning detached water-meadows.
+Here ⟨heg⟩ precedes *f*, not *w*; the differing contexts
+and uncertain etymology preclude treating the two names as
+a minimal pair [@BrooksKellyCanterbury2013, pp. 118, 715–716,
+735–737, 742, 748–749]. Sweet, Bryan and Dahl likewise
+take *hei-* as ‘hay’; the modern editorial preference is
+not independent of that earlier scholarship
+[@Bryan1915, pp. 8, 23, 25; @Dahl1938, p. 96].[^bryan][^dahl]
+
+The hand's wider usage supports the Kentish comparison without
+making it Anglian. Spellings such as *elce* ‘each’ and *stret*
+‘street’ show ⟨e⟩ for earlier *æ*, while *healde* and *healf*
+retain the result of breaking. In *bromteag* and *meahselog* the
+editors note the absence of the expected Anglian smoothing
+[@BrooksKellyCanterbury2013, pp. 716, 724, 749].
 
 <!-- P-char-rival -->
 
@@ -255,10 +294,18 @@ lists it under *hēah-weg*, with *hēah-strǣt* as a semantic
 parallel; Clark Hall prints ‘highway?’, and Cooper adopts
 that interpretation [@BosworthToller1898, s.v. *hēah-weg*;
 @ClarkHall1960, p. 152; @Cooper2003, p. 61 nn. 151, 155].
-If *cyniges hei weg* and *cyninges strete* refer to the same
-route, the latter expression supports the identification
-of a significant road. It does not show that the first
-expression named it for its status rather than its use.
+The eastern bound probably follows the Roman route from
+Canterbury toward Sturry, Fordwich, Reculver and Thanet.
+The editors compare S 187 (823), where *publica strato*
+bounds land north of Canterbury on the east, the Stour on
+the west, and royal land on the north. S 1196 also has the
+Stour and royal land, but specifies Scufeling ford, meadow
+appurtenances and a dung-site on the king’s street. The
+parallel makes identification of the route plausible, not
+identity of the estate or of every boundary. Nor is the
+public-road description a gloss on *heiweg*: a major road
+could also take its name from an agricultural use
+[@BrooksKellyCanterbury2013, pp. 571, 751–752].
 
 <!-- P-char-phon -->
 
@@ -282,34 +329,36 @@ the vowel’s quality or quantity.[^char-minor]
 
 <!-- P-char-document -->
 
-Cooper excludes S 1196 from his survey of highway terminology
-[@Cooper2003, p. 61 nn. 151, 155]. The uncertain date of
-the transaction, the abrupt transition from Latin to English,
-and the position of the *communis via* clause are problems
-of date and transmission, whichever etymology is adopted.
-The Latin phrase is not a gloss on *heiweg*; nor does it
-settle how the two mentions of a king’s road are related.
-A different problem arises only if *heiweg* means ‘highway’:
-it would be an isolated ninth-century instance of that term
-in the material under comparison. On the ‘hay-road’ reading
-there is no such early attestation to explain. That removes
-the chronological difficulty for ‘highway’ terminology, not
-the irregularities of the document, and is not an independent
-reason to prefer ‘hay-road’.
+The written year and indiction agree in dating the charter
+to 859, but Æthelwulf died in 858, and Æthelbald appears
+as the king’s son rather than in his later standing. The
+witness list suits a diploma of 853–855. Brooks and Kelly
+suggest that the private sale, possibly in 859, adapted
+an earlier royal diploma. The surviving parchment is
+mid-ninth-century; neither the model's date nor the date
+of the boundary wording can be recovered from that proposal.
+The witness list is in a smaller script with a finer pen,
+but assigned to the principal scribe. Another hand added a
+clause in darker ink after the anathema and supplied
+*et*, probably for English *æt*, before the seller's name.
+The added common-road
+provision regulates access, probably by a gate on the
+track between the road and the ford. It is not a gloss on
+*heiweg* and does not alter its reading. These layers
+matter to the reconstruction of the transaction, not to
+the choice of first element [@BrooksKellyCanterbury2013, pp. 747–752;
+@Cooper2003, p. 61 nn. 151, 155].
 
 <!-- P-char-verdict -->
 
-‘Hay-road’ is preferable because it accounts both for the
-setting and for the written form. The meadows and the S 445
-comparison give a reason for naming the road after hay; the
-Kentish spelling convention and the predicted sequence
-\emph{*he.i} make ⟨hei⟩ intelligible for that word.
-‘Highway’ can account for the road’s significance, but still
-lacks a local parallel for the required reflex of *hēah-*.
-The edition therefore gives good reason to recognize ⟨hei⟩ in
-a ninth-century form of ‘hay’. Establishing the more likely
-lexeme, however, does not identify which historical stem
-supplied the first element.
+The topography supports both readings and cannot decide
+between them. The meadow context, *hegforde*, and other
+agricultural road names support ‘hay’. The same hand’s *dei*
+makes ⟨ei⟩ intelligible for a palatal in that word; there
+is no corresponding local comparison for the required
+reflex of *hēah-*. ‘Hay-road’ is preferable, not certain.
+Establishing the more likely lexeme would still not identify
+which historical stem supplied the first element.
 
 <!-- P-char-compound -->
 
@@ -646,11 +695,61 @@ contraction of final \emph{*e.i} in ‘hay’
 |---------------------------|--------------|---------------------|--------------------------|
 | *glī* ‘merrymaking’ | \emph{*i.i} | Final | Ringe & Taylor 2014: 259, 318 |
 | *nī-* ‘new’ | \emph{*i.i} | Compound boundary | Ringe & Taylor 2014: 259 |
-| *ēde* ‘flock’, *strēdun* ‘they strewed’ | \emph{*e.i} | Before a dental | Ringe & Taylor 2014: 259–260, 318; Campbell 1959: §237.1b |
+| *ēde* ‘flock’ | \emph{*e.i.dī}; the hiatus vowel is short, the later final \emph{*ī} long | Before a dental | Ringe & Taylor 2014: 259, 318 |
+| *strēdun* ‘they strewed’ | \emph{*e.i} | Before a dental | Ringe & Taylor 2014: 259–260, 318; Campbell 1959: §237.1b |
 | Vespasian *gecēd* ‘called’ (past participle) | \emph{*e.i} | Before a dental | Campbell 1959: §237.1b; Ringe & Taylor 2014: 260; Sweet 1885: 416 |
 | *sǣ* ‘sea’, *ǣ* ‘law’ | \emph{*ǣ.i} | Final | Ringe & Taylor 2014: 318 |
 
 : Contraction controls grouped by sequence and position.
+
+‘Flock’ does not date contraction relative to the loss of
+short final high vowels: the \emph{*ī} after the dental in
+\emph{*e.i.dī} was long. A different comparison comes from
+‘river’. Alongside direct *ea*, the Old English *Orosius*
+has mutated obliques written *ie* in I.1 [@SweetOrosius1883,
+pp. 8–10]; the *Chronicle* A annal 894 has genitive *e* in
+the Buttington passage [@PlummerChronicle1892, p. 87.22].
+A short root is supported comparatively.
+If the mutated singular continues root-noun inflection,
+short unstressed \emph{*-i} gave rise to southern
+\emph{*iehi} or Anglian \emph{*ehi}; intervocalic dorsal
+loss in the latter gives precisely final short \emph{*e.i},
+but the genitive shows no palatal. Inheritance of the oblique
+is preferable to new mutation of contracted *ēa*: the early
+alternation tracks grammatical cells, and the later genitive
+*eas* provides independent evidence of renewal in the opposite
+direction, out of the root paradigm. Neither inference measures
+quantity from the written *ie* or requires this singular to
+share the inherited feminine plural ending
+[@Campbell1959, pp. 254–255; @HoggFulk2011, §§2.111, 3.127;
+@RingeTaylor2014, pp. 315–318].
+
+There is a Kentish comparison within Scribe 7's own work:
+in S 332 (863), the diploma places meadows *be eastan ee*.
+The two letters are visible at the beginning of a line in
+the [Ordnance Survey facsimile](https://archive.org/details/facsimilesofangl01grea/page/n52/mode/1up).
+The editors take *ee* as genitive singular of ‘river’. The
+double vowel in this palatal-less spelling does not by itself
+establish hiatus, an inherited short first vowel, or identity
+with the Anglian outcome [@BrooksKellyCanterbury2013,
+pp. 753, 756–757].
+
+The absence of a written palatal in ‘river’ weighs against
+uniform final gliding if the inherited oblique is right.
+The two hiatuses need not have arisen together. In ‘prepare’,
+loss of \emph{*w} before unstressed \emph{*i} bleeds general
+syncope; the dorsal in ‘cover’ is retained where prior
+syncope made it preconsonantal. This independently places
+ordinary intervocalic dorsal loss later than the creation
+of hiatus by \emph{*w}-loss, but does not place gliding in
+the interval between them [@RingeTaylor2014, pp. 258–261,
+313–318]. Consonantalization of a syllabic front vowel
+before another vowel, as in Campbell’s account of *frīgne*,
+and incorporation of the second vowel into a nucleus, as in
+‘claw’, ‘trees’ or neuter ‘three’, establish different
+processes, not a second example of final short
+\emph{*e.i} becoming /ej/ [@Campbell1959, §410;
+@HoggGrammar1992, §3.19; @RingeTaylor2014, pp. 174–175].
 
 If final contraction took place before \emph{*i} could
 become a glide, \emph{*he.i} > \emph{*hē} would preserve
@@ -1126,6 +1225,16 @@ sequence [@SieversBrunner1965, §130 n. 3, §173 n. 2,
 
 [^glee-variants]: Brunner compares palatal forms of ‘new’ in compounds such as *nīġcumene* ‘newly come’, beside *nīcumen* and simplex *nīwe*. For ‘glee’ he contrasts *glīg* and forms such as *glīgmann* ‘minstrel’ with *glīw*, *glēo* and compounds such as *glēodrēam*. He also records *glīwes* beside the less frequent *glīowes* [@SieversBrunner1965, §130 n. 3, §247 n. 1].
 
+The written alternations are independently real: the
+*Pastoral Care* has *glige* in Hatton and *gligge* in
+Cotton in the same dative context (Sweet, p. 183.25);
+Exeter Book *gliwes* is a genitive with *w*. Likewise
+*Tīges* in the Sixtus entry of the *Martyrology* puts the
+palatal spelling in a genitive, beside the *w*-stem genitive
+in *Tīwesdæg* [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
+These distributions establish alternants, not the order
+in which they arose.
+
 Campbell’s account gives a reason to consider limited
 re-formation, not proof of the two steps that ‘hay’ would
 require. Final /e.i/ must first contract in the relevant
@@ -1289,12 +1398,21 @@ of the two orders here remains conditional on consonantal
 
 The original chronological question concerns whether the
 direct singular still had prevocalic \emph{*j} when gemination
-applied. In *bedd* ‘bed’, *nett* ‘net’ and *cynn* ‘kin’,
-the attested geminate is the very feature the early order
-cannot supply in that cell. Ringe and Taylor’s extension
-from protected forms explains it; on the late order it is
-the regular direct outcome [@RingeTaylor2014, pp. 44–47;
-@HoggFulk2011, §2.23]. The converse test needs ungeminated
+applied. For ‘bed’ and ‘net’ the two orders give
+\emph{*bede} against \emph{*bedd} and \emph{*nete}
+against \emph{*nett}, while protected cells such as
+*bedde* and *nette* supply doubled comparanda under either
+order. In ‘kin’, early \emph{*cyne} contrasts with late
+\emph{*cyn}: the late model creates a geminate but shortens
+it in final position. The attested *cynn/cyn* variation
+cannot be replaced by a single predicted nominative spelling.
+‘Hue’ gives early \emph{*hī} against late \emph{*hīew},
+with protected \emph{*hīewes} in both; the variation
+*hiewes/hiwes* and recorded *hīwe* caution against identifying
+every protected form with the model's reconstruction. These are
+cell comparisons, not a tally of regional outcomes
+[@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23].
+The converse test needs ungeminated
 forms whose ancestry can be established independently.
 Stiles treats Old English *mene* and Old Saxon *(hals-)meni*
 ‘necklace’, beside Old High German *menni*, as inherited
@@ -1341,8 +1459,12 @@ forms independently admit an inherited source for their
 vowel. Desyllabification could preserve the whole stem;
 contraction followed by secondary palatal supply could
 preserve the source of the vowel alone. Both continuations
-have independent motivation, but neither is established.
-The West Saxon high vowel gives particular grounds for
+have independent motivation in other environments, but
+neither has a matched historical demonstration.
+The palatal-less mutated oblique of ‘river’ weighs against
+a uniform final gliding rule. The independently defensible
+ordering of the two consonant losses does not date either
+resolution. The West Saxon high vowel gives particular grounds for
 protected vocalism under early apocope without making
 whole-stem replacement the only defensible Anglian history.
 
@@ -1419,8 +1541,8 @@ because the lexical identity and construction are not secure
 and *hege* ‘hedge’. The charter and hay-house compounds are
 discussed separately, not counted as grammatical cells.
 
-[^s1196]: S 1196 is conventionally dated 859. Lowe gives “? 859” because Æthelwulf occurs in the witness list although he died in 858. Campbell suggests a copy with a date slip, Keynes notes that the witnesses’ smaller script could be a separate addition, and Lapidge considers the possibility of poorly understood copying [@Lowe2001, pp. 76–78, 85–86]. The sheet is mid-ninth-century; that date does not determine the date of the transaction or of each textual layer.
+[^s1196]: See the [British Library recto](https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100165156023.0x000001), third line. The image verifies the letter sequence, not a fully diplomatic reading of the bounds. For earlier discussions of the date and witness list see Lowe [-@Lowe2001, pp. 76–78, 85–86].
 
 [^bryan]: Bryan’s list (p. 8) calls this charter XXVI; the discussion (p. 25) correctly identifies it as XXIV. The comparison with *hauja-* is attributed to earlier work by Miller and Chadwick, not shown to be a separate lexical identification.
 
-[^dahl]: Dahl prints 839 alongside *heiweg* but gives 859 when citing *Scufelingforde* from the same charter [@Dahl1938, ‘hay’ discussion]. The discrepancy is a misprint, not a distinct transaction date.
+[^dahl]: Dahl (p. 96) gives 859 in the ‘hay’ discussion; the proposed earlier diplomatic model comes from the modern editors’ analysis, not a variant date in Dahl.
