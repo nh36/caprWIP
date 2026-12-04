@@ -72,7 +72,7 @@ NEGATIVE_CONTROLS = {
     "*knéwai": "selected knee dative: short *é plus *w but no following *j (contrast with hue)",
     "*lḗwijaną": "*wij, not *wj: after a heavy syllable Sievers' law gives *-ij-",
     "*smérwijaną": "*wij, not *wj, for the same reason",
-    "*skáwōjaną": "*w stands before *ō, not before *j",
+    "*skáwwōjaną": "*ww is inherited, and the class-II *ō separates it from *j",
     "*wéljaną": "word-initial *w; it is the *l that geminates before *j",
     "*wéljô": "word-initial *w; it is the *l that geminates before *j",
     "*kéwwaną": "geminate already in Proto-Germanic by Verschärfung, and no *j",
@@ -399,8 +399,8 @@ class WGeminationRepairTests(unittest.TestCase):
                 block = self.derivation(form)
                 fired = re.search(r"PWGmcJGemination: (\S+)", block)
                 if fired is not None:
-                    self.assertNotIn(
-                        "*w*w", fired.group(1),
+                    self.assertLessEqual(
+                        fired.group(1).count("*w"), form.count("w"),
                         f"{form} must not undergo *w-gemination: {reason}")
 
     def test_every_selected_w_form_outside_the_domain_is_left_alone(self):

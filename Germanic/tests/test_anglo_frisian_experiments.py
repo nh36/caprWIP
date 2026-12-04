@@ -23,6 +23,15 @@ from capr_runtime import layout, run_in_runner
 RECIPES = layout().docs_dir / "sound_changes/literature_dossiers/anglo_frisian/oe_experiment_recipes.json"
 
 
+def archived_recipe_source(directory, revision, data):
+    fst = subprocess.check_output(
+        ["git", "show", f"{revision}:Germanic/fsts/germanic.txt"], cwd=chronology.ROOT)
+    assert hashlib.sha256(fst).hexdigest() == data["baseline_fst_sha256"]
+    path = Path(directory) / "germanic.txt"
+    path.write_bytes(fst)
+    return path
+
+
 class ExperimentTests(unittest.TestCase):
     def setUp(self):
         self.data = experiments.load_recipes(RECIPES)
@@ -503,11 +512,14 @@ class ExperimentTests(unittest.TestCase):
                 before, after = probes[f"before_sc{number}"], probes[f"after_sc{number}"]
                 self.assertEqual(before["stage"], after["stage"])
                 self.assertEqual((before["side"], after["side"]), ("before", "after"))
-        for recipe in self.data["recipes"]:
-            appendix, bins = experiments.probe_appendix(recipe, self.data["probes"])
-            self.assertEqual(set(bins), set(probes))
-            self.assertEqual(len(bins), len(set(bins.values())))
-            self.assertIn("SC047ProtoInput", appendix)
+        with tempfile.TemporaryDirectory() as directory:
+            source = archived_recipe_source(
+                directory, "67a18cfbce597fe7358e275e3566c94e2a33ff9e", self.data)
+            for recipe in self.data["recipes"]:
+                appendix, bins = experiments.probe_appendix(recipe, self.data["probes"], source)
+                self.assertEqual(set(bins), set(probes))
+                self.assertEqual(len(bins), len(set(bins.values())))
+                self.assertIn(" EnglishProtoInput\n", appendix)
 
     def test_complete_parent_wrappers_are_reused(self):
         original = experiments.parse_english_proto_to_oe_order(layout().germanic_fst)
@@ -595,9 +607,12 @@ class ExperimentTests(unittest.TestCase):
 
     def test_input_adapter_is_mirrored_into_final_and_all_prefix_probes(self):
         data, recipe = self.coupled_recipe()
-        original = experiments.complete_variant_order(recipe)
+        with tempfile.TemporaryDirectory() as directory:
+            source = archived_recipe_source(
+                directory, "afdf85b2bbc2f25e5413c0f24ccffb5f53192ba0", data)
+            original = experiments.complete_variant_order(recipe, source)
+            probes, _ = experiments.probe_appendix(recipe, data["probes"], source)
         order, definitions = experiments.context_lifted_order(recipe, original)
-        probes, _ = experiments.probe_appendix(recipe, data["probes"])
         self.assertEqual(order[0], "AFInput")
         self.assertEqual(order[-1], "OldEnglishSurface")
         self.assertIn(".o. PWGmcCoronalWAssimilation", definitions)

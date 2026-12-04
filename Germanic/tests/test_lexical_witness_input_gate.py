@@ -183,6 +183,7 @@ def test_production_gate_is_generic_and_preserves_every_old_output():
         "xáwją": ["hei"],
         "nátją": ["nete"], "xíwją": ["hī"], "déuzą": ["dēo"], "xágjaz": ["heġe"],
         "skúldramiz": ["sċyldreme"],
+        "skáwōjaną": ["sċawian"], "skáwô": ["sċawa"], "skáwōθi": ["sċawaþ"],
     }
     assert {row["fst_input"] for row in records
             if current[row["fst_input"]] != row["outputs"].split("|")} == set(counterfactuals)

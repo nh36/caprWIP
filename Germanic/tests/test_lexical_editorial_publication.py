@@ -190,6 +190,21 @@ def assert_weak_preterite_index_delta(rows):
 def without_early_labial_and_shortening_index_deltas(rows):
     plural_fields = ("action", "language", "variety", "form", "form_role",
                      "source_scope", "source_ref")
+    index_path = "Germanic/docs/book/index_semantic_fingerprint_allowlist.tsv"
+    before, after = (
+        list(csv.DictReader(subprocess.check_output(
+            ["git", "show", f"{revision}:{index_path}"], cwd=ROOT, text=True).splitlines(),
+            delimiter="\t"))
+        for revision in ("0aac4f1fb00d1057170c93f0425e6e0b41e53587",
+                         "ae61f9fc0c1b3843c92206d602fa63be9f027238")
+    )
+    show = [r for r in after if r not in before]
+    show_keys = sorted(tuple(r[field] for field in plural_fields) for r in show)
+    assert len(show_keys) == 48 and all(r in rows for r in show)
+    assert hashlib.sha256(json.dumps(show_keys, ensure_ascii=False).encode()).hexdigest() == (
+        "53195b736f6767aabc56bbb7931b6c8c52d1fe6027167ed61d121687cd0756d4"
+    )
+    rows = [r for r in rows if r not in show]
     labial = [r for r in rows if r["note"].startswith("Early labial stems:")]
     labial_keys = sorted(tuple(r[field] for field in plural_fields) for r in labial)
     assert len(labial_keys) == 51
