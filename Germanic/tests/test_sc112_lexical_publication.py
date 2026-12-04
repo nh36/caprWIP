@@ -84,14 +84,14 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
         current = table(path.read_text())
         now = {row["row_id"]: row for row in current}
         self.assertEqual(len(current), len(now))
-        self.assertEqual((len(old), len(now)), (165, 193))
+        self.assertEqual((len(old), len(now)), (165, 195))
         self.assertEqual(set(now) - set(old), {
             "2148", "2333", "2334", "2335", "2336", "2201", "2282", "2006",
             "2337", "2208", "2338", "2339", "2061", "2340", "2341",
             "1956", "2055", "2099", "2117", "2343", "2344",
-            "2120", "2327", "2328", "2329", "2345", "2346", "2347"})
+            "2120", "2327", "2328", "2329", "2345", "2346", "2347", "2348", "2349"})
         self.assertEqual(set(old) - set(now), set())
-        self.assertEqual(sum(r["derivation_class"] == "regular" for r in current), 115)
+        self.assertEqual(sum(r["derivation_class"] == "regular" for r in current), 117)
         # Positions are editorial (see test_lexical_editorial_order); every
         # scientific column of every pre-existing entry must be unchanged.
         presentation = {"global_order", "class_order"}
@@ -128,7 +128,7 @@ class Sc112LexicalPublicationTests(unittest.TestCase):
             if row_id == "2152":
                 before = dict(before, protoform="*rástǭ")
             if row_id == "2183":
-                before = dict(before, protoform="*skúldramaz",
+                before = dict(before, proto="*skuldraz", protoform="*skúldramaz",
                               derivation_class="regular", class_bucket="regular",
                               section_title="Regular derivations",
                               trace_match_basis="lexical item + PROTOFORM + EXPECTED + OUTPUTS")

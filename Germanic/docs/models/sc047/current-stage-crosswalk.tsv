@@ -1,5 +1,5 @@
 aligned_stage	sc_ids	canonical_change_ids	reader_file	A_index	A_stage	B2_index	B2_stage	A_selected_firings	B2_selected_firings	interpretation	reason	alternative_treatment
-SC047ProtoInput	SC001	SC001		1	SC047ProtoInput	1	SC047ProtoInput	401	401	technical	Alternate models additionally admit otherwise rejected final ōi/ōmiz cells.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+SC047ProtoInput	SC001	SC001		1	SC047ProtoInput	1	SC047ProtoInput	403	403	technical	Alternate models additionally admit otherwise rejected final ōi/ōmiz cells.	../../assembly/sc047_preview/appendix.md#active-model-outputs
 PGmcGmSimplification	SC002	SC002	002-gm-simplification.md	2	PGmcGmSimplification	2	PGmcGmSimplification	2	2	shared sequence		
 PGmcNasalLossBeforeX	SC103	SC103	103-pgmc-nasal-loss-before-x.md	3	PGmcNasalLossBeforeX	3	PGmcNasalLossBeforeX	2	2	shared sequence		
 RootNounNomZLoss	SC096	SC096	096-root-noun-nominative-z-loss.md	4	RootNounNomZLoss	4	RootNounNomZLoss	4	4	shared sequence		
@@ -16,9 +16,9 @@ OEWWSimplification	SC031	SC031	031-ww-simplification.md	14	OEWWSimplification	14
 PWGmcIjContraction	SC009	SC009	009-ij-contraction-in-friend.md	15	PWGmcIjContraction	15	PWGmcIjContraction	1	1	shared sequence		
 PNWGmcULowering	SC017	SC017	017-nwgmc-u-lowering.md	16	PNWGmcULowering	16	PNWGmcULowering	40	40	chronology consequence	Moved forward to retain full conditioning vowels when the two losses advance.	../../assembly/sc047_preview/appendix.md#active-model-outputs
 PNWGmcMonosyllabicFinalRLengthening	SC112	SC112	112-monosyllabic-final-r-lengthening.md	17	PNWGmcMonosyllabicFinalRLengthening	17	PNWGmcMonosyllabicFinalRLengthening	2	2	chronology consequence	Moved with the early sequence to retain the there/where contrast with door.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-PNWGmcFinalLongORaising	SC019	SC019	019-nwgmc-final-long-o-raising.md	18	PNWGmcFinalLongORaising	18	PNWGmcFinalLongORaising	29	29	chronology consequence	In the early sequence, restored before final z-loss; not a new raising law.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-EAFFinalZDeletion	SC020	SC020	020-wgmc-final-z-deletion.md	19	EAFFinalZDeletion	19	EAFFinalZDeletion	116	116	chronology consequence	Moved with the early sequence; retains the same definition.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-PWGmcFinalBareALoss	SC041	SC041	041-final-bare-a-loss.md	20	PWGmcFinalBareALoss	20	PWGmcFinalBareALoss	71	71	shared historical chronology	A/B2 put oral short-a loss before j-gemination.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+PNWGmcFinalLongORaising	SC019	SC019	019-nwgmc-final-long-o-raising.md	18	PNWGmcFinalLongORaising	18	PNWGmcFinalLongORaising	30	30	chronology consequence	In the early sequence, restored before final z-loss; not a new raising law.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+EAFFinalZDeletion	SC020	SC020	020-wgmc-final-z-deletion.md	19	EAFFinalZDeletion	19	EAFFinalZDeletion	117	117	chronology consequence	Moved with the early sequence; retains the same definition.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+PWGmcFinalBareALoss	SC041	SC041	041-final-bare-a-loss.md	20	PWGmcFinalBareALoss	20	PWGmcFinalBareALoss	72	72	shared historical chronology	A/B2 put oral short-a loss before j-gemination.	../../assembly/sc047_preview/appendix.md#active-model-outputs
 FON	SC120	SC041		21	FON	21	FON	0	0	shared chronology consequence	Glide vocalization after oral loss, using the relation formerly called FNU.	../../assembly/sc047_preview/appendix.md#active-model-outputs
 OEHeavySyllableNasalApocope	SC047	SC047	047-heavy-syllable-nasal-apocope.md	22	OEHeavySyllableNasalApocope	23	OEHeavySyllableNasalApocope	158	158	competing historical chronology	A puts nasal loss before j-gemination, B2 after.	../../assembly/sc047_preview/appendix.md#active-model-outputs
 FNG	SC121	SC047		23	FNG	24	FNG	1	0	chronology consequence	Both active alternatives vocalize a stranded glide after nasal loss, including after singleton Vw, but retain j after ww; A applies this step before gemination, B2 after.	../../assembly/sc047_preview/appendix.md#active-model-outputs
@@ -28,94 +28,96 @@ PWGmcSyllabicJ	SC011	SC011	011-syllabic-j-after-final-vowel-loss.md	26	PWGmcSyll
 PNWGmcPreconsonantalXLoss	SC028	SC028	028-preconsonantal-x-loss.md	27	PNWGmcPreconsonantalXLoss	27	PNWGmcPreconsonantalXLoss	1	1	shared sequence		
 EAFLThVoicing	SC012	SC012	012-lth-voicing.md	28	EAFLThVoicing	28	EAFLThVoicing	4	4	shared sequence		
 PWGmcDentalHardening	SC013	SC013	013-dental-hardening.md	29	PWGmcDentalHardening	29	PWGmcDentalHardening	5	5	shared sequence		
-FW	SC111	SC111	111-endingless-aw-fragment.md	30	FW	30	FW	1	1	chronology consequence	FW also converts endingless aw exposed by early oral loss.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-PNWGmcILowering	SC015	SC015	015-stressed-i-lowering.md	31	PNWGmcILowering	31	PNWGmcILowering	7	7	shared sequence		
-PNWGmcStressedMonosyllableORaising	SC018	SC018	018-stressed-monosyllable-o-raising.md	32	PNWGmcStressedMonosyllableORaising	32	PNWGmcStressedMonosyllableORaising	1	1	shared sequence		
-PWGmcUnstressedWordFinalIApocope	SC098	SC098	098-early-apocope-in-unstressed-words.md	33	PWGmcUnstressedWordFinalIApocope	33	PWGmcUnstressedWordFinalIApocope	1	1	shared sequence		
-MonosyllabicFinalZLoss	SC097	SC097	097-monosyllabic-final-z-loss.md	34	MonosyllabicFinalZLoss	34	MonosyllabicFinalZLoss	1	1	shared sequence		
-EAFRhotacism	SC003	SC003	003-west-germanic-rhotacism.md	35	EAFRhotacism	35	EAFRhotacism	7	7	shared sequence		
-PNWGmcMnDissimilation	SC022	SC022	022-mn-dissimilation.md	36	PNWGmcMnDissimilation	36	PNWGmcMnDissimilation	1	1	shared sequence		
-EAFNasalSpirantLengthening	SC026	SC026	026-nasal-spirant-lengthening.md	37	EAFNasalSpirantLengthening	37	EAFNasalSpirantLengthening	2	2	shared sequence		
-EAFNasalSpirantLoss	SC027	SC026	027-nasal-spirant-loss.md	38	EAFNasalSpirantLoss	38	EAFNasalSpirantLoss	2	2	shared sequence		
-EAFHiatusWInsertion	SC102	SC102	102-hiatus-w-insertion.md	39	EAFHiatusWInsertion	39	EAFHiatusWInsertion	1	1	shared sequence		
-EAFLongANasalRounding	SC025	SC025	025-long-a-nasal-rounding.md	40	EAFLongANasalRounding	40	EAFLongANasalRounding	2	2	shared sequence		
-EAFNasalizedLowRounding	SC104	SC104	104-nasalized-low-vowel-rounding.md	41	EAFNasalizedLowRounding	41	EAFNasalizedLowRounding	4	4	shared sequence		
-EAFLongAFronting	SC101	SC101	101-long-a-fronting.md	42	EAFLongAFronting	42	EAFLongAFronting	16	16	shared sequence		
-OEStressFootContext	SC113	SC113		43	OEStressFootContext	43	OEStressFootContext	2	2	shared sequence		
-EAFAiMonophthongization	SC004	SC004	004-pwgmc-ai-monophthongization.md	44	EAFAiMonophthongization	44	EAFAiMonophthongization	23	23	shared sequence		
-OEAwwjResolution	SC029	SC029	029-awj-resolution.md	45	OEAwwjResolution	45	OEAwwjResolution	1	2	shared sequence		
-OEAuBrightening	SC030	SC030	030-au-brightening.md	46	OEAuBrightening	46	OEAuBrightening	21	22	shared sequence		
-OEEwLongDiphthong	SC033	SC033	033-long-eow-diphthong.md	47	OEEwLongDiphthong	47	OEEwLongDiphthong	1	1	shared sequence		
-OEJWWSimplification	SC106	SC106	106-j-created-glide-compatibility.md	48	OEJWWSimplification	48	OEJWWSimplification	0	0	shared sequence		
-OEJGlideIO	SC110	SC110	110-palatalized-glide-io-support.md	49	OEJGlideIO	49	OEJGlideIO	1	1	shared sequence		
-OEDiphthongLeveling	SC032	SC032	032-diphthong-leveling.md	50	OEDiphthongLeveling	50	OEDiphthongLeveling	33	34	shared sequence		
-SC047NarrowAw	SC034	SC034	034-long-eaw-diphthong.md	51	SC047NarrowAw	51	SC047NarrowAw	3	3	shared proxy	SC047NarrowAw retains its trace label but aliases OEAwLongDiphthong, the bounded SC034 proxy.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-OECompoundLinkingSyncope	SC037	SC114	037-compound-linking-syncope.md	52	OECompoundLinkingSyncope	52	OECompoundLinkingSyncope	0	0	shared sequence		
-OEStripSecondaryStress	SC038	SC038		53	OEStripSecondaryStress	53	OEStripSecondaryStress	1	1	shared sequence		
-OEInterStressRaising	SC036	SC036	036-inter-stress-raising.md	54	OEInterStressRaising	54	OEInterStressRaising	1	1	shared sequence		
-OEWICombinativeUUmlaut	SC039	SC039	039-combinative-u-umlaut.md	55	OEWICombinativeUUmlaut	55	OEWICombinativeUUmlaut	1	1	shared sequence		
-NWGmcInStemNLoss	SC064	SC064	064-stem-final-n-loss.md	56	NWGmcInStemNLoss	56	NWGmcInStemNLoss	1	1	shared sequence		
-PWGmcSurvivingBimoricOUnrounding	SC042	SC042	042-surviving-bimoric-o-unrounding.md	57	PWGmcSurvivingBimoricOUnrounding	57	PWGmcSurvivingBimoricOUnrounding	21	21	shared sequence		
-EAFBrighteningUnstressed	SC107	SC107	107-unstressed-fronting-support.md	58	EAFBrighteningUnstressed	58	EAFBrighteningUnstressed	18	18	shared sequence		
-EAFBrightening	SC043	SC043	043-anglo-frisian-brightening.md	59	EAFBrightening	59	EAFBrightening	84	83	shared sequence		
-EAFBrighteningLongFinal	SC108	SC108	108-final-vowel-fronting-support.md	60	EAFBrighteningLongFinal	60	EAFBrighteningLongFinal	21	21	shared sequence		
-OEBreaking	SC044	SC044	044-breaking.md	61	OEBreaking	61	OEBreaking	53	53	shared sequence		
-OEVelarFricativePalatalization	SC045	SC045	045-velar-fricative-palatalization.md	62	OEVelarFricativePalatalization	62	OEVelarFricativePalatalization	25	25	shared sequence		
-OEARestoration	SC046	SC046	046-a-restoration.md	63	OEARestoration	63	OEARestoration	20	20	shared sequence		
-OESecondaryNasalization	SC048	SC048	048-secondary-nasalization.md	64	OESecondaryNasalization	64	OESecondaryNasalization	90	90	shared sequence		
-SieversLawSyncope	SC050	SC050	050-pwgmc-sievers-law-syncope.md	65	SieversLawSyncope	65	SieversLawSyncope	19	19	shared sequence		
-OESkPalatalization	SC051	SC051	051-sk-palatalization.md	66	OESkPalatalization	66	OESkPalatalization	19	19	shared sequence		
-OEVelarPalatalization	SC052	SC052	052-velar-palatalization.md	67	OEVelarPalatalization	67	OEVelarPalatalization	33	33	shared sequence		
-OEPrefixAReduction	SC035	SC035	035-pretonic-front-vowel-raising.md	68	OEPrefixAReduction	68	OEPrefixAReduction	1	1	shared sequence		
-OEPostVelarWLoss	SC053	SC053	053-post-velar-w-loss.md	69	OEPostVelarWLoss	69	OEPostVelarWLoss	2	2	shared sequence		
-OEWsPalatalDiphthongization	SC056	SC056	056-west-saxon-palatal-diphthongization.md	70	OEWsPalatalDiphthongization	70	OEWsPalatalDiphthongization	7	7	shared sequence		
-OEIUmlaut	SC055	SC055	055-i-umlaut.md	71	OEIUmlaut	71	OEIUmlaut	76	76	shared sequence		
-OEWLossBeforeI	SC054	SC054	054-w-loss-before-final-i.md	72	OEWLossBeforeI	72	OEWLossBeforeI	3	2	shared sequence		
-SC047FinalIi	SC122	SC122		73	SC047FinalIi	73	SC047FinalIi	0	0	shared historical treatment	A/B2 fuse the specifically marked final stressed i.i sequence after w-loss; not general front-hiatus contraction.	../../assembly/sc047_preview/appendix.md#active-model-outputs
-OELatePalatalDiphthong	SC105	SC105	105-late-palatal-diphthongization-support.md	74	OELatePalatalDiphthong	74	OELatePalatalDiphthong	1	1	shared sequence		
-OEJClusterCoalescence	SC057	SC057	057-j-cluster-coalescence.md	75	OEJClusterCoalescence	75	OEJClusterCoalescence	0	0	shared sequence		
-OEBackMutation	SC059	SC059	059-oe-back-mutation.md	76	OEBackMutation	76	OEBackMutation	5	5	shared sequence		
-OEWsPalatalUmlaut	SC060	SC060	060-ws-palatal-umlaut-note.md	77	OEWsPalatalUmlaut	77	OEWsPalatalUmlaut	5	5	shared sequence		
-OEWeakTailNasalLoss	SC061	SC061	061-weak-tail-nasal-loss-note.md	78	OEWeakTailNasalLoss	78	OEWeakTailNasalLoss	0	0	shared sequence		
-OEWeightMarkers	SC062	SC062		79	OEWeightMarkers	79	OEWeightMarkers	0	0	shared sequence		
-OENonHighSyn	SC114	SC114	114-early-nonhigh-syncope.md	80	OENonHighSyn	80	OENonHighSyn	5	5	shared sequence		
-PGmcBAllophony	SC049	SC049	049-pgmc-b-allophony.md	81	PGmcBAllophony	81	PGmcBAllophony	28	28	shared sequence		
-OEMedLongShort	SC117	SC072	117-medial-long-vowel-shortening.md	82	OEMedLongShort	82	OEMedLongShort	10	10	shared sequence		
-OEHighVowelApocope	SC063	SC063	063-high-vowel-apocope.md	83	OEHighVowelApocope	83	OEHighVowelApocope	65	65	shared sequence		
-OEMedialSyncope	SC065	SC063	065-medial-syncope.md	84	OEMedialSyncope	84	OEMedialSyncope	0	0	shared sequence		
-OEHighLinkSyncope	SC115	SC074	115-post-umlaut-high-syncope.md	85	OEHighLinkSyncope	85	OEHighLinkSyncope	0	0	shared sequence		
-OELAdjacentSyncope	SC066	SC066	066-l-adjacent-syncope.md	86	OELAdjacentSyncope	86	OELAdjacentSyncope	1	1	shared sequence		
-OEHighStressDecode	SC116	SC116	116-secondary-high-marker-decoding.md	87	OEHighStressDecode	87	OEHighStressDecode	1	1	shared sequence		
-OEDentalAssimilation	SC067	SC067	067-dental-assimilation.md	88	OEDentalAssimilation	88	OEDentalAssimilation	0	0	shared sequence		
-OEPreconsonantalDegemination	SC068	SC068	068-preconsonantal-degemination.md	89	OEPreconsonantalDegemination	89	OEPreconsonantalDegemination	2	2	shared sequence		
-OEEarlyOShortening	SC069	SC069	069-early-o-shortening-context-note.md	90	OEEarlyOShortening	90	OEEarlyOShortening	0	0	shared sequence		
-OEUnstressedFrontingEarly	SC070	SC070	070-early-unstressed-fronting.md	91	OEUnstressedFrontingEarly	91	OEUnstressedFrontingEarly	0	0	shared sequence		
-OELateOShortening	SC071	SC071	071-late-o-shortening.md	92	OELateOShortening	92	OELateOShortening	7	7	shared sequence		
-OEMedUnstressedORaising	SC099	SC099	099-medial-unstressed-o-raising.md	93	OEMedUnstressedORaising	93	OEMedUnstressedORaising	1	1	shared sequence		
-OEFinalUnstressedOLowering	SC100	SC100	100-final-unstressed-o-lowering.md	94	OEFinalUnstressedOLowering	94	OEFinalUnstressedOLowering	7	7	shared sequence		
-OEUnstressedLongVowelShortening	SC072	SC072	072-unstressed-long-vowel-shortening.md	95	OEUnstressedLongVowelShortening	95	OEUnstressedLongVowelShortening	59	59	shared sequence		
-OEUnstressedAEMerger	SC073	SC073	073-unstressed-ae-merger.md	96	OEUnstressedAEMerger	96	OEUnstressedAEMerger	35	35	shared sequence		
-OEMedUnstressedILowering1	SC074	SC074	074-medial-unstressed-i-lowering.md	97	OEMedUnstressedILowering1	97	OEMedUnstressedILowering1	10	10	shared sequence		
-OEMedUnstressedILowering	SC075	SC075	075-i-preservation-before-ng.md	98	OEMedUnstressedILowering	98	OEMedUnstressedILowering	1	1	shared sequence		
-OEMedUnstressedULowering	SC040	SC040	040-medial-unstressed-u-lowering.md	99	OEMedUnstressedULowering	99	OEMedUnstressedULowering	10	10	shared sequence		
-OEPrefixIReduction	SC076	SC076	076-prefix-i-reduction.md	100	OEPrefixIReduction	100	OEPrefixIReduction	2	2	shared sequence		
-OEWeakTailReduction	SC078	SC078	078-weak-tail-reduction.md	101	OEWeakTailReduction	101	OEWeakTailReduction	90	90	shared sequence		
-OEJLossAfterHeavy	SC079	SC079	079-j-loss-after-heavy-syllables.md	102	OEJLossAfterHeavy	102	OEJLossAfterHeavy	31	31	shared sequence		
-OEFinalGeminateSimplification	SC080	SC080	080-final-geminate-simplification.md	103	OEFinalGeminateSimplification	103	OEFinalGeminateSimplification	1	1	shared sequence		
-OEJStrengtheningAfterFrontDiphthong	SC081	SC081	081-j-strengthening.md	104	OEJStrengtheningAfterFrontDiphthong	104	OEJStrengtheningAfterFrontDiphthong	1	1	shared sequence		
-OEIntervocalicJVocalization	SC082	SC082	082-intervocalic-j-vocalization.md	105	OEIntervocalicJVocalization	105	OEIntervocalicJVocalization	9	9	shared sequence		
-OEUnstressedEIContraction	SC083	SC083	083-unstressed-ei-contraction.md	106	OEUnstressedEIContraction	106	OEUnstressedEIContraction	8	8	shared sequence		
-OEWeightCleanup	SC084	SC084		107	OEWeightCleanup	107	OEWeightCleanup	0	0	shared sequence		
-OEHLoss	SC085	SC085	085-h-loss.md	108	OEHLoss	108	OEHLoss	7	7	shared sequence		
-OEContraction	SC086	SC086	086-contraction.md	109	OEContraction	109	OEContraction	6	6	shared sequence		
-OERMetathesis	SC087	SC087	087-r-metathesis.md	110	OERMetathesis	110	OERMetathesis	2	2	shared sequence		
-OEEpentheticVowel	SC088	SC088	088-epenthetic-vowel.md	111	OEEpentheticVowel	111	OEEpentheticVowel	13	13	shared sequence		
-OELateUnstressedAgSuffix	SC089	SC089	089-late-unstressed-ag-suffix.md	112	OELateUnstressedAgSuffix	112	OELateUnstressedAgSuffix	2	2	shared sequence		
-OEPalatalFricativeMerger	SC109	SC109	109-palatal-fricative-merger-support.md	113	OEPalatalFricativeMerger	113	OEPalatalFricativeMerger	23	23	shared sequence		
-OECjCleanup	SC090	SC090		114	OECjCleanup	114	OECjCleanup	0	0	shared sequence		
-OEXsMerge	SC091	SC091		115	OEXsMerge	115	OEXsMerge	6	6	shared sequence		
-OEWsIoMerger	SC118	SC118	118-ws-io-eo-merger.md	116	OEWsIoMerger	116	OEWsIoMerger	1	1	shared sequence		
-OldEnglishOrthography	SC092	SC092		117	OldEnglishOrthography	117	OldEnglishOrthography	137	137	shared sequence		
-OEWsPalatalGlide	SC016	SC016	016-west-saxon-palatal-glide.md	118	OEWsPalatalGlide	118	OEWsPalatalGlide	2	2	shared sequence		
-OldEnglishRemoveStars	SC094	SC094		119	OldEnglishRemoveStars	119	OldEnglishRemoveStars	401	401	shared sequence		
-OldEnglishSurface	SC095	SC095		120	OldEnglishSurface	120	OldEnglishSurface	0	0	shared sequence		
+FW	SC111	SC111	111-endingless-aw-fragment.md	30	FW	30	FW	2	2	chronology consequence	FW also converts endingless aw exposed by early oral loss.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+LabOpenLoss	SC125	SC125	125-open-labial-loss.md	31	LabOpenLoss	31	LabOpenLoss	1	1	shared sequence		
+LabJoin	SC126	SC126	126-short-labial-nuclei.md	32	LabJoin	32	LabJoin	2	2	shared sequence		
+PNWGmcILowering	SC015	SC015	015-stressed-i-lowering.md	33	PNWGmcILowering	33	PNWGmcILowering	7	7	shared sequence		
+PNWGmcStressedMonosyllableORaising	SC018	SC018	018-stressed-monosyllable-o-raising.md	34	PNWGmcStressedMonosyllableORaising	34	PNWGmcStressedMonosyllableORaising	1	1	shared sequence		
+PWGmcUnstressedWordFinalIApocope	SC098	SC098	098-early-apocope-in-unstressed-words.md	35	PWGmcUnstressedWordFinalIApocope	35	PWGmcUnstressedWordFinalIApocope	1	1	shared sequence		
+MonosyllabicFinalZLoss	SC097	SC097	097-monosyllabic-final-z-loss.md	36	MonosyllabicFinalZLoss	36	MonosyllabicFinalZLoss	1	1	shared sequence		
+EAFRhotacism	SC003	SC003	003-west-germanic-rhotacism.md	37	EAFRhotacism	37	EAFRhotacism	7	7	shared sequence		
+PNWGmcMnDissimilation	SC022	SC022	022-mn-dissimilation.md	38	PNWGmcMnDissimilation	38	PNWGmcMnDissimilation	1	1	shared sequence		
+EAFNasalSpirantLengthening	SC026	SC026	026-nasal-spirant-lengthening.md	39	EAFNasalSpirantLengthening	39	EAFNasalSpirantLengthening	2	2	shared sequence		
+EAFNasalSpirantLoss	SC027	SC026	027-nasal-spirant-loss.md	40	EAFNasalSpirantLoss	40	EAFNasalSpirantLoss	2	2	shared sequence		
+EAFHiatusWInsertion	SC102	SC102	102-hiatus-w-insertion.md	41	EAFHiatusWInsertion	41	EAFHiatusWInsertion	1	1	shared sequence		
+EAFLongANasalRounding	SC025	SC025	025-long-a-nasal-rounding.md	42	EAFLongANasalRounding	42	EAFLongANasalRounding	2	2	shared sequence		
+EAFNasalizedLowRounding	SC104	SC104	104-nasalized-low-vowel-rounding.md	43	EAFNasalizedLowRounding	43	EAFNasalizedLowRounding	4	4	shared sequence		
+EAFLongAFronting	SC101	SC101	101-long-a-fronting.md	44	EAFLongAFronting	44	EAFLongAFronting	16	16	shared sequence		
+OEStressFootContext	SC113	SC113		45	OEStressFootContext	45	OEStressFootContext	2	2	shared sequence		
+EAFAiMonophthongization	SC004	SC004	004-pwgmc-ai-monophthongization.md	46	EAFAiMonophthongization	46	EAFAiMonophthongization	23	23	shared sequence		
+OEAwwjResolution	SC029	SC029	029-awj-resolution.md	47	OEAwwjResolution	47	OEAwwjResolution	1	2	shared sequence		
+OEAuBrightening	SC030	SC030	030-au-brightening.md	48	OEAuBrightening	48	OEAuBrightening	21	22	shared sequence		
+OEEwLongDiphthong	SC033	SC033	033-long-eow-diphthong.md	49	OEEwLongDiphthong	49	OEEwLongDiphthong	1	1	shared sequence		
+OEJWWSimplification	SC106	SC106	106-j-created-glide-compatibility.md	50	OEJWWSimplification	50	OEJWWSimplification	0	0	shared sequence		
+OEJGlideIO	SC110	SC110	110-palatalized-glide-io-support.md	51	OEJGlideIO	51	OEJGlideIO	1	1	shared sequence		
+OEDiphthongLeveling	SC032	SC032	032-diphthong-leveling.md	52	OEDiphthongLeveling	52	OEDiphthongLeveling	35	36	shared sequence		
+SC047NarrowAw	SC034	SC034	034-long-eaw-diphthong.md	53	SC047NarrowAw	53	SC047NarrowAw	3	3	shared proxy	SC047NarrowAw retains its trace label but aliases OEAwLongDiphthong, the bounded SC034 proxy.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+OECompoundLinkingSyncope	SC037	SC114	037-compound-linking-syncope.md	54	OECompoundLinkingSyncope	54	OECompoundLinkingSyncope	0	0	shared sequence		
+OEStripSecondaryStress	SC038	SC038		55	OEStripSecondaryStress	55	OEStripSecondaryStress	1	1	shared sequence		
+OEInterStressRaising	SC036	SC036	036-inter-stress-raising.md	56	OEInterStressRaising	56	OEInterStressRaising	1	1	shared sequence		
+OEWICombinativeUUmlaut	SC039	SC039	039-combinative-u-umlaut.md	57	OEWICombinativeUUmlaut	57	OEWICombinativeUUmlaut	1	1	shared sequence		
+NWGmcInStemNLoss	SC064	SC064	064-stem-final-n-loss.md	58	NWGmcInStemNLoss	58	NWGmcInStemNLoss	1	1	shared sequence		
+PWGmcSurvivingBimoricOUnrounding	SC042	SC042	042-surviving-bimoric-o-unrounding.md	59	PWGmcSurvivingBimoricOUnrounding	59	PWGmcSurvivingBimoricOUnrounding	21	21	shared sequence		
+EAFBrighteningUnstressed	SC107	SC107	107-unstressed-fronting-support.md	60	EAFBrighteningUnstressed	60	EAFBrighteningUnstressed	18	18	shared sequence		
+EAFBrightening	SC043	SC043	043-anglo-frisian-brightening.md	61	EAFBrightening	61	EAFBrightening	84	83	shared sequence		
+EAFBrighteningLongFinal	SC108	SC108	108-final-vowel-fronting-support.md	62	EAFBrighteningLongFinal	62	EAFBrighteningLongFinal	21	21	shared sequence		
+OEBreaking	SC044	SC044	044-breaking.md	63	OEBreaking	63	OEBreaking	53	53	shared sequence		
+OEVelarFricativePalatalization	SC045	SC045	045-velar-fricative-palatalization.md	64	OEVelarFricativePalatalization	64	OEVelarFricativePalatalization	25	25	shared sequence		
+OEARestoration	SC046	SC046	046-a-restoration.md	65	OEARestoration	65	OEARestoration	20	20	shared sequence		
+OESecondaryNasalization	SC048	SC048	048-secondary-nasalization.md	66	OESecondaryNasalization	66	OESecondaryNasalization	90	90	shared sequence		
+SieversLawSyncope	SC050	SC050	050-pwgmc-sievers-law-syncope.md	67	SieversLawSyncope	67	SieversLawSyncope	19	19	shared sequence		
+OESkPalatalization	SC051	SC051	051-sk-palatalization.md	68	OESkPalatalization	68	OESkPalatalization	19	19	shared sequence		
+OEVelarPalatalization	SC052	SC052	052-velar-palatalization.md	69	OEVelarPalatalization	69	OEVelarPalatalization	33	33	shared sequence		
+OEPrefixAReduction	SC035	SC035	035-pretonic-front-vowel-raising.md	70	OEPrefixAReduction	70	OEPrefixAReduction	1	1	shared sequence		
+OEPostVelarWLoss	SC053	SC053	053-post-velar-w-loss.md	71	OEPostVelarWLoss	71	OEPostVelarWLoss	2	2	shared sequence		
+OEWsPalatalDiphthongization	SC056	SC056	056-west-saxon-palatal-diphthongization.md	72	OEWsPalatalDiphthongization	72	OEWsPalatalDiphthongization	7	7	shared sequence		
+OEIUmlaut	SC055	SC055	055-i-umlaut.md	73	OEIUmlaut	73	OEIUmlaut	76	76	shared sequence		
+OEWLossBeforeI	SC054	SC054	054-w-loss-before-final-i.md	74	OEWLossBeforeI	74	OEWLossBeforeI	3	2	shared sequence		
+SC047FinalIi	SC122	SC122		75	SC047FinalIi	75	SC047FinalIi	0	0	shared historical treatment	A/B2 fuse the specifically marked final stressed i.i sequence after w-loss; not general front-hiatus contraction.	../../assembly/sc047_preview/appendix.md#active-model-outputs
+OELatePalatalDiphthong	SC105	SC105	105-late-palatal-diphthongization-support.md	76	OELatePalatalDiphthong	76	OELatePalatalDiphthong	1	1	shared sequence		
+OEJClusterCoalescence	SC057	SC057	057-j-cluster-coalescence.md	77	OEJClusterCoalescence	77	OEJClusterCoalescence	0	0	shared sequence		
+OEBackMutation	SC059	SC059	059-oe-back-mutation.md	78	OEBackMutation	78	OEBackMutation	5	5	shared sequence		
+OEWsPalatalUmlaut	SC060	SC060	060-ws-palatal-umlaut-note.md	79	OEWsPalatalUmlaut	79	OEWsPalatalUmlaut	5	5	shared sequence		
+OEWeakTailNasalLoss	SC061	SC061	061-weak-tail-nasal-loss-note.md	80	OEWeakTailNasalLoss	80	OEWeakTailNasalLoss	0	0	shared sequence		
+OEWeightMarkers	SC062	SC062		81	OEWeightMarkers	81	OEWeightMarkers	0	0	shared sequence		
+OENonHighSyn	SC114	SC114	114-early-nonhigh-syncope.md	82	OENonHighSyn	82	OENonHighSyn	5	5	shared sequence		
+PGmcBAllophony	SC049	SC049	049-pgmc-b-allophony.md	83	PGmcBAllophony	83	PGmcBAllophony	28	28	shared sequence		
+OEMedLongShort	SC117	SC072	117-medial-long-vowel-shortening.md	84	OEMedLongShort	84	OEMedLongShort	10	10	shared sequence		
+OEHighVowelApocope	SC063	SC063	063-high-vowel-apocope.md	85	OEHighVowelApocope	85	OEHighVowelApocope	65	65	shared sequence		
+OEMedialSyncope	SC065	SC063	065-medial-syncope.md	86	OEMedialSyncope	86	OEMedialSyncope	0	0	shared sequence		
+OEHighLinkSyncope	SC115	SC074	115-post-umlaut-high-syncope.md	87	OEHighLinkSyncope	87	OEHighLinkSyncope	0	0	shared sequence		
+OELAdjacentSyncope	SC066	SC066	066-l-adjacent-syncope.md	88	OELAdjacentSyncope	88	OELAdjacentSyncope	1	1	shared sequence		
+OEHighStressDecode	SC116	SC116	116-secondary-high-marker-decoding.md	89	OEHighStressDecode	89	OEHighStressDecode	1	1	shared sequence		
+OEDentalAssimilation	SC067	SC067	067-dental-assimilation.md	90	OEDentalAssimilation	90	OEDentalAssimilation	0	0	shared sequence		
+OEPreconsonantalDegemination	SC068	SC068	068-preconsonantal-degemination.md	91	OEPreconsonantalDegemination	91	OEPreconsonantalDegemination	2	2	shared sequence		
+OEEarlyOShortening	SC069	SC069	069-early-o-shortening-context-note.md	92	OEEarlyOShortening	92	OEEarlyOShortening	0	0	shared sequence		
+OEUnstressedFrontingEarly	SC070	SC070	070-early-unstressed-fronting.md	93	OEUnstressedFrontingEarly	93	OEUnstressedFrontingEarly	0	0	shared sequence		
+OELateOShortening	SC071	SC071	071-late-o-shortening.md	94	OELateOShortening	94	OELateOShortening	7	7	shared sequence		
+OEMedUnstressedORaising	SC099	SC099	099-medial-unstressed-o-raising.md	95	OEMedUnstressedORaising	95	OEMedUnstressedORaising	1	1	shared sequence		
+OEFinalUnstressedOLowering	SC100	SC100	100-final-unstressed-o-lowering.md	96	OEFinalUnstressedOLowering	96	OEFinalUnstressedOLowering	7	7	shared sequence		
+OEUnstressedLongVowelShortening	SC072	SC072	072-unstressed-long-vowel-shortening.md	97	OEUnstressedLongVowelShortening	97	OEUnstressedLongVowelShortening	59	59	shared sequence		
+OEUnstressedAEMerger	SC073	SC073	073-unstressed-ae-merger.md	98	OEUnstressedAEMerger	98	OEUnstressedAEMerger	35	35	shared sequence		
+OEMedUnstressedILowering1	SC074	SC074	074-medial-unstressed-i-lowering.md	99	OEMedUnstressedILowering1	99	OEMedUnstressedILowering1	10	10	shared sequence		
+OEMedUnstressedILowering	SC075	SC075	075-i-preservation-before-ng.md	100	OEMedUnstressedILowering	100	OEMedUnstressedILowering	1	1	shared sequence		
+OEMedUnstressedULowering	SC040	SC040	040-medial-unstressed-u-lowering.md	101	OEMedUnstressedULowering	101	OEMedUnstressedULowering	10	10	shared sequence		
+OEPrefixIReduction	SC076	SC076	076-prefix-i-reduction.md	102	OEPrefixIReduction	102	OEPrefixIReduction	2	2	shared sequence		
+OEWeakTailReduction	SC078	SC078	078-weak-tail-reduction.md	103	OEWeakTailReduction	103	OEWeakTailReduction	90	90	shared sequence		
+OEJLossAfterHeavy	SC079	SC079	079-j-loss-after-heavy-syllables.md	104	OEJLossAfterHeavy	104	OEJLossAfterHeavy	31	31	shared sequence		
+OEFinalGeminateSimplification	SC080	SC080	080-final-geminate-simplification.md	105	OEFinalGeminateSimplification	105	OEFinalGeminateSimplification	1	1	shared sequence		
+OEJStrengtheningAfterFrontDiphthong	SC081	SC081	081-j-strengthening.md	106	OEJStrengtheningAfterFrontDiphthong	106	OEJStrengtheningAfterFrontDiphthong	1	1	shared sequence		
+OEIntervocalicJVocalization	SC082	SC082	082-intervocalic-j-vocalization.md	107	OEIntervocalicJVocalization	107	OEIntervocalicJVocalization	9	9	shared sequence		
+OEUnstressedEIContraction	SC083	SC083	083-unstressed-ei-contraction.md	108	OEUnstressedEIContraction	108	OEUnstressedEIContraction	8	8	shared sequence		
+OEWeightCleanup	SC084	SC084		109	OEWeightCleanup	109	OEWeightCleanup	0	0	shared sequence		
+OEHLoss	SC085	SC085	085-h-loss.md	110	OEHLoss	110	OEHLoss	7	7	shared sequence		
+OEContraction	SC086	SC086	086-contraction.md	111	OEContraction	111	OEContraction	6	6	shared sequence		
+OERMetathesis	SC087	SC087	087-r-metathesis.md	112	OERMetathesis	112	OERMetathesis	2	2	shared sequence		
+OEEpentheticVowel	SC088	SC088	088-epenthetic-vowel.md	113	OEEpentheticVowel	113	OEEpentheticVowel	13	13	shared sequence		
+OELateUnstressedAgSuffix	SC089	SC089	089-late-unstressed-ag-suffix.md	114	OELateUnstressedAgSuffix	114	OELateUnstressedAgSuffix	2	2	shared sequence		
+OEPalatalFricativeMerger	SC109	SC109	109-palatal-fricative-merger-support.md	115	OEPalatalFricativeMerger	115	OEPalatalFricativeMerger	23	23	shared sequence		
+OECjCleanup	SC090	SC090		116	OECjCleanup	116	OECjCleanup	0	0	shared sequence		
+OEXsMerge	SC091	SC091		117	OEXsMerge	117	OEXsMerge	6	6	shared sequence		
+OEWsIoMerger	SC118	SC118	118-ws-io-eo-merger.md	118	OEWsIoMerger	118	OEWsIoMerger	1	1	shared sequence		
+OldEnglishOrthography	SC092	SC092		119	OldEnglishOrthography	119	OldEnglishOrthography	138	138	shared sequence		
+OEWsPalatalGlide	SC016	SC016	016-west-saxon-palatal-glide.md	120	OEWsPalatalGlide	120	OEWsPalatalGlide	2	2	shared sequence		
+OldEnglishRemoveStars	SC094	SC094		121	OldEnglishRemoveStars	121	OldEnglishRemoveStars	403	403	shared sequence		
+OldEnglishSurface	SC095	SC095		122	OldEnglishSurface	122	OldEnglishSurface	0	0	shared sequence		

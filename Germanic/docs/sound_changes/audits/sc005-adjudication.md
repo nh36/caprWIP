@@ -68,7 +68,7 @@ vowel loss. Campbell (1959:156, §373) documents later preservation of
 precursor in Gothic *ainummehun*, or separate Gothic raising; Gothic
 *ainamma, dagam, baíram* do not show generalization.
 
-Kroonen (2013:478) identifies a masculine West Germanic a-stem
+Kroonen (2013:450) identifies a masculine West Germanic a-stem
 *skuldra-* independently of CAPR. Applying inherited a-stem inflection
 projects the full *skúldramaz* into the model's pre-raising input
 layer; it is not a quoted Proto-Germanic lexical form. Orel's

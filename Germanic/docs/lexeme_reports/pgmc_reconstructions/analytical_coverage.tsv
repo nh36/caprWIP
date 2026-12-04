@@ -407,3 +407,5 @@ row_id	status	comparison_ids	alignment_status	alignment_case_ids
 2345	reviewed	core-2345	bounded_limit	core-2345
 2346	reviewed	core-2346	bounded_limit	core-2346
 2347	reviewed	core-2347	bounded_limit	core-2347
+2348	reviewed	core-2348	bounded_limit	core-2348
+2349	reviewed	core-2349	bounded_limit	core-2349

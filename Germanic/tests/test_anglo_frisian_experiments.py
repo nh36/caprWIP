@@ -379,8 +379,8 @@ class ExperimentTests(unittest.TestCase):
     def test_live_selection_has_all_stable_ids(self):
         rows = experiments.corpus_rows(layout().corpus_tsv)
         # Current admissions extend the active intake, not these historical fixtures.
-        self.assertEqual(len(rows), 401)
-        self.assertEqual(len({row["id"] for row in rows}), 401)
+        self.assertEqual(len(rows), 403)
+        self.assertEqual(len({row["id"] for row in rows}), 403)
         self.assertEqual(next(row["proto"] for row in rows if row["id"] == "2061"), "*xáwją")
 
     def test_fixtures_match_live_inputs_and_recipe_provenance(self):

@@ -4,8 +4,8 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 408 OE rows; 401 runnable.
-Required source/row targets: 1419; retained actual consultations: 42; unchecked targets: 0; declared verification gaps: 0.
+Population: 410 OE rows; 403 runnable.
+Required source/row targets: 1423; retained actual consultations: 44; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -7143,7 +7143,7 @@ Coverage: 5 checks; 0 unchecked; 0 verification gaps.
 
 ## 2183: shoulder / sċuldrum
 
-Current citation: *skuldrō (pgmc); selected input: *skúldramaz (pgmc; variety: none; explicit_sidecar).
+Current citation: *skuldraz (pgmc); selected input: *skúldramaz (pgmc; variety: none; explicit_sidecar).
 Runnable: 1; derivation class: regular.
 
 | Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
@@ -11659,3 +11659,33 @@ Runnable: 1; derivation class: regular.
 | fetter-orel-2347 | Orel2003 pp.35 | *banđiz | wgmc / word / West Germanic comparison for English bend | *bandiz Normalize the dental glyph to d only. The English, Frisian and Saxon forms are compared under short-final West Germanic *-iz, separately from the Gothic jō-stem. | text_checked |
 
 Coverage: 5 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2348"></a>
+
+## 2348: tree / trēo
+
+Current citation: *tréwą (pgmc); selected input: *tréwō (pgmc; variety: none; explicit_sidecar).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| tree-rt-plural-2348 | RingeTaylor2014 pp.174 | *trewō | pgmc / word / Neuter nominative-accusative plural | *tréwō CAPR adds primary accent. The full plural supplies syllabic u after raising; the singular loses a low vowel instead. | text_checked |
+| tree-kroonen-stem-2348 | Kroonen2013 pp.522 | *trewa- | pgmc_dictionary_context / stem / Neuter nominal stem | *trewa- Preserve stem notation. Comparative neuter stem independently established. | text_checked |
+| tree-orel-citation-2348 | Orel2003 pp.409-410 | *trewan | pgmc_dictionary_context / word / Neuter singular citation | *trewan Keep final nasal notation. Thematic noun compared with Gothic triu, Old Norse tré and Old English treów. | text_checked |
+
+Coverage: 3 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2349"></a>
+
+## 2349: servant / þēo
+
+Current citation: *θéwaz (pgmc); selected input: *θéwaz (pgmc; variety: none; equality_convention).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| servant-rt-nom-2349 | RingeTaylor2014 pp.174 | *þewaz | pgmc / word / Masculine nominative singular | *θéwaz CAPR encodes þ as θ and adds primary accent. The lost ending exposes w to vocalization; the oblique preserves it. | text_checked |
+| servant-kroonen-stem-2349 | Kroonen2013 pp.541 | *þewa- | pgmc_dictionary_context / stem / Masculine nominal stem | *þewa- Preserve stem notation. The masculine etymon is distinct from the feminine and secondary weak forms. | text_checked |
+| servant-orel-z-2349 | Orel2003 pp.419 | *þezwaz | pgmc_dictionary_context / word / Masculine nominative singular | *þezwaz Keep medial z. The root is connected with a different PIE family; the additional medial consonant is substantive. | text_checked |
+
+Coverage: 3 checks; 0 unchecked; 0 verification gaps.

@@ -1,0 +1,41 @@
+{
+  "adjudication": "SC125",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc125-adjudication.md",
+  "transition_id": "labial_witnesses",
+  "previous_summary": {
+    "outputs_sha256": "1e7bfe46a2780f66269dd17c9fff4b912b87b6f4d6117f323b4c704f3024e968",
+    "lexical_outputs_sha256": "066f95fe474334d8aa4b98af713f12c270c664cccde1a424140eee8b7182af34",
+    "legacy_subset_sha256": "943161d1f30a75707a6893cd7d31f5e08a507bf9f2284ba663d012a0386807d4"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "additions": [
+    {
+      "row_id": "2348",
+      "concept": "tree",
+      "proto": "*tréwō",
+      "proto_norm": "tréwō",
+      "fst_input": "tréwō",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "trēo",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "trēo"
+    },
+    {
+      "row_id": "2349",
+      "concept": "servant",
+      "proto": "*θéwaz",
+      "proto_norm": "θéwaz",
+      "fst_input": "θéwaz",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "þēo",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "þēo"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Endingless \emph{aw}: the regular straw branch
+# Vocalization of stranded final \emph{w}
 
 ## Historical discussion
 
@@ -21,13 +21,15 @@ The fragment below combines final-vowel loss and ensuing vocalization.
 Its narrow matcher does not make general final-vowel loss
 \emph{w}-conditioned.
 
-## SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW}
+## SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW}
 
 ```foma
 define FW PWGmcEndinglessAw .o. [
     {*a} {*w} -> {*au} || _ .#.,
     {*á} {*w} -> {*áu} || _ .#.
-];
+] .o. Ctx([
+    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+]);
 ```
 
 ## SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
@@ -39,21 +41,47 @@ define PWGmcEndinglessAw [
 ];
 ```
 
-The ordinary \emph{au} product feeds
-[SC030 OEAuBrightening](#rule-OEAuBrightening) and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not the retained
-show proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
-The early holding site is compatible with the source's West Germanic
-history, not evidence for strict relative order against unrelated
-dental hardening [@RingeTaylor2014, pp. 172--173].
+### The exposed consonant and the available donor stems
 
-Both active models compose this fragment in `FW`, followed by
-final \emph{aw > au} for forms whose ending has already been lost.
-That sequence preserves reconstructed \emph{*strēa}, with no change to
-the selected target *strēaw* 'straw'. Matched suffixed, long-vowel and
-consonant-plus-w controls do not undergo that added operation.
-The old matcher is therefore an executable dependency, not an
-independent argument that historical apocope must follow this
-fragment. The regular-versus-analogical distinction remains the
-source's distinction
-[@RingeTaylor2014, pp. 172--173, 387].
+The masculine nominative \emph{*þéwaz} becomes endingless and
+vocalizes to \emph{*þé.u}. This accounts for
+[þēo]{.iv lang=oe sort=theo role=comparison_form} 'servant',
+including the Vespasian singular gloss of *servus*. The
+corresponding inherited dative with an overt ending retains
+the consonant, furnishing a donor for
+[þēow]{.iv lang=oe sort=theow role=comparison_form} 'servant'.
+The separate weak masculine *þēowa* 'servant' and feminine *þēowu*
+'maidservant' need not continue this same nominative. Gothic strong plurals
+retain the \emph{w}-bearing stem and help establish a strong
+comparative formation independently of English levelling
+[@Sweet1885, pp. 350, 620; @Kroonen2013, p. 541;
+@RingeTaylor2014, p. 174].
+
+The endingless neuter singulars ‘knee’ and ‘tree’ have the same
+history, but the inherited direct plurals have a syllabic
+\emph{*u}: [SC125 LabOpenLoss](#rule-LabOpenLoss) creates
+the same split vowels without vocalizing a coda. The dative
+\emph{*knéwai} ‘knee’ does not lose its ending here and
+preserves the glide in
+[cneowe]{.iv lang=oe sort=cneowe role=comparison_form} 'knee'.
+Northumbrian *cnewa* ‘knees’ shows how a consonantal stem could
+spread into a direct cell. It does not show that the long
+vowel of other renewed forms was already present in the
+protected donor [@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 174, 387].
+
+The new \emph{*e.u} product feeds
+[SC126 LabJoin](#rule-LabJoin) explicitly.
+The older treatment of the low-vowel branch represents both
+vocalization and incorporation together: \emph{*au} feeds
+[SC030 OEAuBrightening](#rule-OEAuBrightening) and
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
+not the retained ‘show’ proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
+This narrower representation preserves the established
+‘straw’ result in both models. It is not evidence that
+apocope was conditioned by \emph{w}, or for strict order
+against unrelated dental hardening. The comparative
+development is compatible with early West Germanic
+vocalization, without establishing an identical date for every
+daughter [@Campbell1959, pp. 46--47;
+@SieversBrunner1965, pp. 109--111; @RingeTaylor2014, pp. 172--174].

@@ -6,8 +6,8 @@ This is a non-normative surface-wording inventory, not a scientific evidence gat
 
 ## Summary
 
-- Sections checked: 115.
-- Sections with absent cues or notation observations: 81.
+- Sections checked: 117.
+- Sections with absent cues or notation observations: 83.
 
 | File | Rule section | Move wording | Expected form | Wrong output/result | SC-plus-rule ref | Verbal boundary wording | Limitation wording | Symbolic `<` notation | Textual observations (not evidence verdicts) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,8 +36,10 @@ This is a non-normative surface-wording inventory, not a scientific evidence gat
 | 028-preconsonantal-x-loss.md | SC028. Simplification of \emph{*xs} before a consonant (`PNWGmcPreconsonantalXLoss`) {#rule-PNWGmcPreconsonantalXLoss} | no | no | no | no | no | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording; missing explicit verbal boundary conclusion |
 | 012-lth-voicing.md | SC012. Northern West Germanic \emph{lþ}-voicing (`EAFLThVoicing`) {#rule-EAFLThVoicing} | yes | no | no | no | yes | yes | no | — |
 | 013-dental-hardening.md | SC013. Dental hardening (`PWGmcDentalHardening`) {#rule-PWGmcDentalHardening} | yes | no | yes | yes | no | no | no | missing expected-form wording; missing explicit verbal boundary conclusion |
-| 111-endingless-aw-fragment.md | SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW} | no | no | no | no | no | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording; missing explicit verbal boundary conclusion |
-| 111-endingless-aw-fragment.md | SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw} | no | no | no | yes | yes | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording |
+| 111-endingless-aw-fragment.md | SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW} | no | no | no | no | no | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording; missing explicit verbal boundary conclusion |
+| 111-endingless-aw-fragment.md | SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw} | no | no | no | yes | no | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording; missing explicit verbal boundary conclusion |
+| 125-open-labial-loss.md | SC125. Open labial loss (`LabOpenLoss`) {#rule-LabOpenLoss} | no | no | yes | yes | yes | yes | no | missing move-condition wording |
+| 126-short-labial-nuclei.md | SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin} | no | no | no | yes | no | no | no | missing move-condition wording; missing explicit wrong-output/result wording; missing expected-form wording; missing explicit verbal boundary conclusion |
 | 015-stressed-i-lowering.md | SC015. Consonant-conditioned lowering of stressed short \emph{*i} (`PNWGmcILowering`) {#rule-PNWGmcILowering} | yes | yes | yes | yes | yes | yes | no | — |
 | 018-stressed-monosyllable-o-raising.md | SC018. Raising of final stressed monosyllabic \emph{*ō} (`PNWGmcStressedMonosyllableORaising`) {#rule-PNWGmcStressedMonosyllableORaising} | no | no | no | yes | no | yes | no | missing move-condition wording |
 | 098-early-apocope-in-unstressed-words.md | SC098. Early apocope in unstressed words (`PWGmcUnstressedWordFinalIApocope`) {#rule-PWGmcUnstressedWordFinalIApocope} | no | no | yes | yes | yes | no | no | missing move-condition wording; missing expected-form wording |

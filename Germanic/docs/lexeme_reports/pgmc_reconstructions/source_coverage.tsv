@@ -1460,3 +1460,9 @@ row_id	source_key	status	evidence_ids	search_basis	assessment	review_required	ta
 2347	Orel2003	evidence_found	fetter-orel-2347	Targeted review p.35 s.v. *banđjō.	Separately compares a short West Germanic *-iz form with the Gothic feminine.	1	complete core population
 2347	Ringe2017	evidence_found	fetter-ringe-nom-2347	Targeted review pp.97,312 for inherited nominative.	Explicit long vowel and feminine nominative cell.	0	retained actual consultation
 2347	RingeTaylor2014	evidence_found	fetter-rt-shortening-2347	Targeted review pp.14–15,286 for nominated shortening witness.	Prefers inherited development and acknowledges independent analogical alternatives.	0	retained actual consultation
+2348	Kroonen2013	evidence_found	tree-kroonen-stem-2348	Bounded reading p.522, s.v. *trewa-.	Comparative stem, not complete selected input.	1	complete core population
+2348	Orel2003	evidence_found	tree-orel-citation-2348	Bounded reading pp.409–410, s.v. *trewan.	Separate singular citation.	1	complete core population
+2348	RingeTaylor2014	evidence_found	tree-rt-plural-2348	Bounded reading pp.61–62,174.	Explicit separation of the two inherited direct cells.	0	retained actual consultation
+2349	Kroonen2013	evidence_found	servant-kroonen-stem-2349	Bounded reading p.541, s.v. *þewa-.	Strong stem distinguished from feminine and weak alternatives.	1	complete core population
+2349	Orel2003	evidence_found	servant-orel-z-2349	Bounded reading p.419, s.v. *þezwaz.	Alternative root with medial z.	1	complete core population
+2349	RingeTaylor2014	evidence_found	servant-rt-nom-2349	Bounded reading p.174.	Complete reconstructed strong nominative.	0	retained actual consultation

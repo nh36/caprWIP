@@ -68,8 +68,11 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC102 | EAF Generalization of Hiatus-Breaking W | active | SPLIT | `Germanic/docs/sound_changes/audits/sc024-sc025-sc101-e1-complex-adjudication.md` |
 | SC103 | Proto-Germanic nasal loss before *x | active | SPLIT/REORDER | `Germanic/docs/sound_changes/audits/sc025-sc104-nasalized-low-vowel-adjudication.md` |
 | SC104 | Anglo-Frisian rounding of the long nasalized low vowel | active | SPLIT | `Germanic/docs/sound_changes/audits/sc025-sc104-nasalized-low-vowel-adjudication.md` |
+| SC111 | Early vocalization of stranded final w | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc125-adjudication.md` |
 | SC112 | Stressed monosyllabic lengthening before inherited r | active | RETAIN | `Germanic/docs/sound_changes/audits/sc112-monosyllabic-final-r-lengthening.md` |
 | SC114 | Ordinary nonhigh medial syncope | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc065-adjudication.md` |
 | SC118 | West Saxon io and eo merger | active | RETAIN | `Germanic/docs/sound_changes/audits/sc118-adjudication.md` |
 | SC123 | Early labial loss in kwu | active | SPLIT | `Germanic/docs/sound_changes/audits/sc123-adjudication.md` |
 | SC124 | Early final high-vowel shortening | active | SPLIT | `Germanic/docs/sound_changes/audits/sc124-adjudication.md` |
+| SC125 | Early intervocalic w-loss before short u | active | SPLIT | `Germanic/docs/sound_changes/audits/sc125-adjudication.md` |
+| SC126 | Early incorporation of short a.u and e.u nuclei | active | SPLIT | `Germanic/docs/sound_changes/audits/sc125-adjudication.md` |

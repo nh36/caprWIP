@@ -39,7 +39,7 @@ Four objects must be distinguished in every derivation: the citation reconstruct
 
 The lexical catalogue is ordered by seven derivation classes and, within each class, alphabetically by headword. Counts in this alpha are:
 
-- Regular derivations: 115
+- Regular derivations: 117
 - Attested variants: 6
 - Early analogy: 35
 - Late analogy: 27
@@ -6631,6 +6631,114 @@ that had already been smoothed before dorsal loss met the weak
 vowel as a monophthong, and its contraction could therefore yield a
 different nucleus [@RingeTaylor2014, pp. 315--317].
 
+### servant — OE _þēo_
+
+Derivation: _\*θéwaz_ > _þēo_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*θéwaz_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{EAF Final Z Deletion} & \emph{*θéwa} \\
+\mbox{PWGmc Final Bare A Loss} & \emph{*θéw} \\
+\mbox{Endingless Aw Vocalization} & \emph{*θéu} \\
+\mbox{Lab Join} & \emph{*θéu} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*θēo} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _þēo_
+
+#### A masculine nominative
+
+Vespasian Psalm 108 contrasts the speaker's detractors with the
+Lord's servant. The noun in the phrase glossing *servus autem
+tuus laetabitur* is the singular subject, not a glossary form
+with unspecified case. Sweet records
+[ðeo]{.iv lang=oe variety=merc sort=theo role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:14" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:14:1"}
+'servant'; the selected
+[þēo]{.iv lang=oe sort=theo role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:16" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:16:1"} 'servant'
+normalizes the dental and adds the expected macron, which the
+manuscript spelling does not supply
+[@Sweet1885, p. 350, Ps. 108:28, and p. 620].
+
+#### The strong stem and the separate derivatives
+
+Gothic [þius]{.iv lang=goth sort=thius role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:23" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:23:1"}
+'servant' and its strong plural
+[þiwos]{.iv lang=goth sort=thiwos role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:25:1"} 'servants'
+independently support the masculine stem and an inherited
+consonant in inflected forms. Kroonen compares the Old Saxon
+compound *theo-lico* ‘humbly’ and the Middle High German noun
+*deo* ‘servant’. The masculine nominative is CAPR's
+accented rendering of Ringe and Taylor's explicit
+[þewaz]{.iv .recon lang=pgmc sort=thewaz role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:31:1"}
+'servant'. The dictionary also lists weak
+[þēowa]{.iv lang=oe sort=theowa role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:33:1"} 'servant'
+and a separate feminine formation with Gothic *þiwi*.
+Neither ending can be substituted for the inherited strong
+nominative merely because its English stem resembles the
+renewed forms. Orel derives
+[þezwaz]{.iv .recon lang=pgmc sort=thezwaz role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:38" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:38:1"}
+'servant' from a different Indo-European base. The selected strong
+history adopts the simpler inherited *w*-stem shared by
+Kroonen and Ringe and Taylor; the English output cannot
+settle the ultimate etymology
+[@Kroonen2013, p. 541; @RingeTaylor2014, p. 174; @Orel2003, p. 419].
+
+#### A new offglide after ending loss
+
+After loss of final \emph{*-az}, \emph{*þéw} supplies
+\emph{*þé.u} by
+[SC111 Stranded final *w* vocalization](#rule-FW).
+[SC126 Short labial nuclei](#rule-LabJoin) incorporates the
+second vowel; the regular English development of that nucleus
+gives *þēo*. There was no intervening syllabic \emph{*u}
+before vocalization, unlike the inherited direct plural of
+'tree'. The protected dative \emph{*þéwai} supplies a
+consonantal donor; its regular simulation gives
+[*þeowe*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:56" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:56:1"}. The corresponding
+[þēow]{.iv lang=oe sort=theow role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:57" occ_id="Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md:57:1"} 'servant'
+can combine the long direct nucleus with the consonant of the
+inflected stem. Vespasian displays readings with and without
+the glide; that co-occurrence and the overt endings support
+the available donor analysis, not a rule that automatically
+reintroduces a final consonant after every diphthong
+[@Sweet1885, p. 620; @Campbell1959, pp. 46--47;
+@RingeTaylor2014, pp. 174, 387].
+
 ### sheep — OE _sċēap_
 
 Derivation: _\*skḗpą_ > _sċēap_ (regular).
@@ -6765,7 +6873,7 @@ Kroonen's _\*skellinga-_ ~ _\*skillinga-_ and his internal analysis _\*skeld-lin
 
 ### shoulder — OE _sċuldrum_
 
-Derivation: citation reconstruction _\*skuldrō_; form followed here _\*skúldramaz_ > _sċuldrum_ (regular).
+Derivation: citation reconstruction _\*skuldraz_; form followed here _\*skúldramaz_ > _sċuldrum_ (regular).
 
 #### Derivation trace
 
@@ -6814,9 +6922,9 @@ Old English form: _sċuldrum_
 
 #### Reconstruction and comparative evidence
 
-The handbooks do not agree on the reconstruction of the Germanic word. Orel gives _\*skuldr(j)ō_ as a feminine ō-/jō-stem and explicitly notes that Old English [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:1"} 'shoulder' is masculine beside OFrisian [_skulder_]{.iv lang=ofris sort=skulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:2"} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:3"} 'shoulder', and Old High German [_scultra_]{.iv lang=ohg sort=scultra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:4"} 'shoulder', [_scultirra_]{.iv lang=ohg sort=scultirra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:5"} 'shoulder' [@Orel2003, 345]. Kroonen reconstructs [_\*skuldra-_]{.iv lang=pgmc sort=skuldra role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:6"}, a masculine a-stem, and derives the Old High German feminine forms from [_\*skuldrjōn-_]{.iv lang=pgmc sort=skuldrjon role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:7"} [@Kroonen2013, 478]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:8"} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
+The handbooks do not agree on the reconstruction of the Germanic word. Orel gives [skuldr(j)ō]{.iv .recon lang=pgmc sort=skuldro role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:1"} as a feminine ō-/jō-stem and explicitly notes that Old English [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:2"} 'shoulder' is masculine. His comparator set includes OFrisian [_skulder_]{.iv lang=ofris sort=skulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:3"} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:4"} 'shoulder', and the Old High German feminine forms [_scultra_]{.iv lang=ohg sort=scultra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:5"} 'shoulder' and [_scultirra_]{.iv lang=ohg sort=scultirra role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:6"} 'shoulder' [@Orel2003, p. 345]. Kroonen gives [skuldra-]{.iv .recon lang=pwgmc sort=skuldra role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:7"}, a masculine a-stem, and derives the Old High German feminine forms from the separate [skuldrjōn-]{.iv .recon lang=pwgmc sort=skuldrjon role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:8"} formation. He explicitly calls the word West Germanic and regards Swedish *skuldra* as a Middle Low German loan; it cannot date either formation to Proto-Germanic on his analysis [@Kroonen2013, p. 450]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:21:9"} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
 
-These forms imply different stem classes and different expectations for the Old English inflection. The question is which inflectional cell best aligns with the Old English evidence.
+The citation \emph{*skuldraz} and selected dative use the same masculine stem. The citation adds the Proto-Germanic masculine a-stem nominative ending \emph{*-az}; it is a projection into the earlier inflectional system, not a quoted nominative or an independently dated Proto-Germanic lexeme. The choice reflects the masculine evidence in Old English and Old Frisian, without deriving the continental feminine reflexes directly from the masculine nominative or settling which formation is older [@Kroonen2013, p. 450; @Ringe2017, pp. 299--300].
 
 The selected dative plural [skúldramaz]{.iv .recon lang=pgmc sort=skuldramaz role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:25:1"} ‘shoulders’ combines Kroonen's masculine stem with the independently reconstructed Proto-Germanic a-stem dative \emph{*-amaz}. It is a full projection at the pre-raising stage, not a quoted Proto-Germanic word or evidence that the masculine formation already had wider circulation. Neither Orel's alternative feminine stem nor the West Germanic singular \emph{*skuldru} establishes a masculine u-stem dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 127].
 
@@ -6842,7 +6950,7 @@ A paradigm comparison identifies the Proto-Germanic inflectional cell that corre
 
 | PGmc cell / interpretation | Candidate input | OE output or comparison | OE comparison form | Result |
 | :--- | :--- | :--- | :--- | :--- |
-| singular-oriented citation input | [_\*skúldrō_]{.iv lang=pgmc sort=skuldro role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:1"} | probe output: [_sċoldor_]{.iv lang=oe sort=scoldor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:3"} 'shoulder' | fails: the singular output has root _o_, not the attested _u_ |
+| alternative feminine citation input | [_\*skúldrō_]{.iv lang=pgmc sort=skuldro role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:1"} | probe output: [_sċoldor_]{.iv lang=oe sort=scoldor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:49:3"} 'shoulder' | fails: the singular output has root _o_, not the attested _u_ |
 | West Germanic singular | [_\*skúldru_]{.iv lang=pwgmc sort=skuldru role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:1"} | probe output: [_sċuldor_]{.iv lang=oe sort=sculdor role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:2"} | [_sculdor_]{.iv lang=oe sort=sculdor role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:50:3"} 'shoulder' | agrees with the unmutated singular, not evidence for the instrumental |
 | inherited instrumental plural | \emph{*skúldramiz} | [*sċyldreme*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:51:1"} | no distinct inherited instrumental attestation | regular prediction has a mutated root and unresolved ending |
 | inherited dative plural | \emph{*skúldramaz} | *sċuldrum* | [_sculdrum_]{.iv lang=oe sort=sculdrum role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md:52:1"} 'shoulders' | predicts the attested unmutated stem and merged dative ending |
@@ -8494,6 +8602,116 @@ The inherited long _ū_ is preserved, and loss of the final nasal vowel yields _
 #### Source note
 
 The comparative headwords vary, but the Old English target here is the direct citation form _tūn_ 'town', not an oblique [tūnăn]{.recon} 'town'.
+
+### tree — OE _trēo_
+
+Derivation: citation reconstruction _\*tréwą_; form followed here _\*tréwō_ > _trēo_ (regular).
+
+#### Derivation trace
+
+Proto input: _\*tréwō_
+
+\begingroup
+\setlength{\fboxsep}{6pt}
+\noindent\fbox{%
+\begin{minipage}{0.97\linewidth}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.611\linewidth}@{\hspace{0.030\linewidth}}>{\raggedright\arraybackslash}p{0.359\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Earlier Germanic changes}\par
+\vspace{0.35em}
+\raggedright
+\centering\textbf{Northwest and West Germanic}\par
+\raggedright
+\vspace{0.2em}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{PNWGmc Final Long O Raising} & \emph{*tréwu} \\
+\mbox{Lab Open Loss} & \emph{*tréu} \\
+\mbox{Lab Join} & \emph{*tréu} \\
+\end{tabularx}
+\vspace{0.6em}
+\centering\textbf{Early Anglo-Frisian}\par
+\raggedright
+\vspace{0.2em}
+\raggedright [no change]\par
+\end{minipage}
+&
+\begin{minipage}[t]{\linewidth}
+\centering\textbf{Old English changes}\par
+\vspace{0.35em}
+\raggedright
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{0.55em}}>{\raggedright\arraybackslash}p{0.14\linewidth}@{\hspace{0.25em}}}
+\mbox{OE Diphthong Leveling} & \emph{*trēo} \\
+\end{tabularx}
+\end{minipage}
+\\
+\end{tabular}
+\end{minipage}%
+}
+\endgroup
+
+Old English form: _trēo_
+
+#### The Vespasian direct plural
+
+In the psalm's summons to praise, Vespasian has
+[treo]{.iv lang=oe variety=merc sort=treo role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:11" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:11:1"}
+'trees' with *westemberu* ‘fruit-bearing’, translating *ligna
+fructifera*. The enumeration of plural subjects secures the
+neuter direct plural independently of the spelling shared with
+the singular. The normalized target is
+[trēo]{.iv lang=oe sort=treo role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:16" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:16:1"} 'trees';
+the macron is editorial, not an accent in the witness
+[@Sweet1885, p. 399, Ps. 148:9].
+
+#### An inherited stem with two direct histories
+
+Kroonen's neuter
+[trewa-]{.iv .recon lang=pgmc sort=trewa role=source_protoform source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:23" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:23:1"}
+unites Gothic [triu]{.iv lang=goth sort=triu role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:24" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:24:1"}
+'stick, vine', Old Norse [tré]{.iv lang=on sort=tre role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:25" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:25:1"}
+'tree, wood', Old Frisian [trē]{.iv lang=ofris sort=tre role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:26" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:26:1"}
+'tree', and Old Saxon [trio]{.iv lang=os sort=trio role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:27" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:27:1"}
+'tree'. Orel's citation \emph{*trewan} is likewise a singular,
+not evidence of a competing plural ending [@Orel2003, pp. 409--410].
+Ringe and Taylor distinguish the citation
+\emph{*tréwą} from the complete neuter direct plural
+[tréwō]{.iv .recon lang=pgmc sort=trewo role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:32" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:32:1"}
+'trees'. Gothic [triwam]{.iv lang=goth sort=triwam role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:33" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:33:1"}
+'with clubs' establishes retention before an overt ending,
+not the shape of the Old English plural ending
+[@Kroonen2013, p. 522; @RingeTaylor2014, p. 174].
+
+In the plural, final \emph{*-ō} becomes syllabic \emph{*u}.
+[SC125 Open labial loss](#rule-LabOpenLoss) gives
+\emph{*tré.u}, and [SC126 Short labial nuclei](#rule-LabJoin)
+gives \emph{*tréu}. In the singular the edge consonant
+vocalizes after ending loss instead, through
+[SC111 Stranded final *w* vocalization](#rule-FW).
+Both regular routes converge before the English development
+of \emph{*eu} to \emph{ēo}; neither route is evidence that
+the other inherited ending was absent
+[@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 172--174].
+
+#### Retention and renewal
+
+Northumbrian [trewum]{.iv lang=oe variety=north sort=trewum role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:52" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:52:1"}
+'trees (dat. pl.)' supplies direct evidence for the consonant
+in a protected cell. The full inherited comparison
+\emph{*tréwamaz} retains the glide and predicts
+[*treowum*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56" occ_id="Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md:56:1"} in the model's principal English output,
+not the dialectal vowel spelling of that witness.
+Vespasian also has a *w*-bearing direct plural, *trew wuda*
+‘trees of the woods’, beside *treo*. The coexistence of
+these forms and the availability of a protected consonantal
+stem support renewal into a direct cell; they do not
+demonstrate when long diphthongal vocalism was generalized
+in the opposite direction. Compare the independent remodelled
+and consonantal cases of 'knee'. The present comparison is
+for ‘tree, wood’, not the distinct lexical history of ‘trough’
+[@Sweet1885, pp. 399, 620--621, Ps. 95:12;
+@RingeTaylor2014, pp. 174, 187, 387].
 
 ### wade — OE _wadan_
 
@@ -16617,7 +16835,7 @@ The comparison remains attested [_strēaw_]{.iv lang=oe sort=streaw role=target_
 
 #### Development to Old English
 
-The regular endingless branch loses the final vowel and vocalizes final [w]{.recon}: [stráwą]{.recon} 'straw' > [stráu]{.recon} 'straw'. The narrow fragment [SC111 PWGmcEndinglessAw](#rule-PWGmcEndinglessAw) combines those operations; its computational holding site does not establish their order against unrelated changes. Its product feeds [SC030 OEAuBrightening](#rule-OEAuBrightening), giving [stráeu]{.recon} 'straw', and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), giving regular [strēa]{.iv .recon lang=oe sort=strea role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:28" occ_id="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:28:1"} 'straw' [@Campbell1959, pp. 46--47; @RingeTaylor2014, pp. 172--173].
+The regular endingless branch loses the final vowel and vocalizes final [w]{.recon}: [stráwą]{.recon} 'straw' > [stráu]{.recon} 'straw'. The inherited [SC111 endingless *aw* fragment](#rule-PWGmcEndinglessAw) combines those operations in the model. The exposed consonant is an example of [SC111 stranded final *w* vocalization](#rule-FW), not loss before syllabic *u*. Its product feeds [SC030 OEAuBrightening](#rule-OEAuBrightening), giving [stráeu]{.recon} 'straw', and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), giving regular [strēa]{.iv .recon lang=oe sort=strea role=regular_output source_ref="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:28" occ_id="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:28:1"} 'straw' [@Campbell1959, pp. 46--47; @RingeTaylor2014, pp. 172--173].
 
 Attested [_strēaw_]{.iv lang=oe sort=streaw role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:30" occ_id="Germanic/docs/lexeme_reports/model_entries/2224-straw-strēaw.model.md:30:1"} 'straw' combines that long diphthong with a glide restored from inflected forms. Reciprocally, the long diphthong spreads into the formerly short oblique stem. This mutual levelling explains the long-plus-glide form without inventing a sound law that preserves final singleton [w]{.recon} in the regular endingless branch [@Campbell1959, pp. 232--233; @SieversBrunner1965, pp. 204--205; @RingeTaylor2014, p. 387]. The cascade stops before that levelling: its reconstructed output remains an explicit mismatch, while the attested comparison and derivational input are unchanged.
 

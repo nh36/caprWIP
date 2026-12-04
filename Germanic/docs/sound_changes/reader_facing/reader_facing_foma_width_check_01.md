@@ -4,7 +4,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 
 ## Summary
 
-- Foma blocks checked: 126.
+- Foma blocks checked: 128.
 - Blocks over the conservative 90-character threshold: 17.
 - Width-safe rendering protocol: `ReaderFacingFoma` uses `fvextra`/`Verbatim` with `breaklines=true`, `breakanywhere=true`, and `fontsize=\small` in the Docker XeLaTeX build.
 
@@ -125,8 +125,8 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 108-final-vowel-fronting-support.md | SC108. Retained final-vowel representation (`EAFBrighteningLongFinal`) {#rule-EAFBrighteningLongFinal} | 5 | 94 | yes |
 | 109-palatal-fricative-merger-support.md | SC109. Postmutation merger serialization (`OEPalatalFricativeMerger`) {#rule-OEPalatalFricativeMerger} | 5 | 33 | no |
 | 110-palatalized-glide-io-support.md | SC110. Palatalized-glide long-io realization (`OEJGlideIO`) {#rule-OEJGlideIO} | 5 | 41 | no |
-| 111-endingless-aw-fragment.md | SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW} | 26 | 33 | no |
-| 111-endingless-aw-fragment.md | SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw} | 35 | 38 | no |
+| 111-endingless-aw-fragment.md | SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW} | 26 | 37 | no |
+| 111-endingless-aw-fragment.md | SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw} | 37 | 38 | no |
 | 112-monosyllabic-final-r-lengthening.md | SC112. Stressed monosyllabic lengthening before inherited final \emph{r} (`PNWGmcMonosyllabicFinalRLengthening`) {#rule-PNWGmcMonosyllabicFinalRLengthening} | 11 | 47 | no |
 | 114-early-nonhigh-syncope.md | SC114. Ordinary nonhigh syncope (`OENonHighSyn`) {#rule-OENonHighSyn} | 196 | 61 | no |
 | 114-early-nonhigh-syncope.md | SC114. Ordinary nonhigh syncope (`OENonHighSyn`) {#rule-OENonHighSyn} | 212 | 78 | no |
@@ -136,6 +136,8 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 118-ws-io-eo-merger.md | SC118. West Saxon merger of \emph{io} with \emph{eo} (`OEWsIoMerger`) {#rule-OEWsIoMerger} | 5 | 21 | no |
 | 123-early-labial-loss-before-u.md | SC123. Early labial loss in \emph{*kwu} (`EarlyDorsalWLossU`) {#rule-EarlyDorsalWLossU} | 5 | 47 | no |
 | 124-final-high-vowel-shortening.md | SC124. Early final high-vowel shortening (`PNWGmcFinalHighShort`) {#rule-PNWGmcFinalHighShort} | 5 | 67 | no |
+| 125-open-labial-loss.md | SC125. Open labial loss (`LabOpenLoss`) {#rule-LabOpenLoss} | 5 | 49 | no |
+| 126-short-labial-nuclei.md | SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin} | 5 | 32 | no |
 
 ## Lines that would have overflowed under the old rendering
 

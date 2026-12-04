@@ -198,7 +198,7 @@ class CorpusTotalsTests(unittest.TestCase):
             ("*márōn", "mære", "mære", "1"))
         self.assertEqual(
             (summary["total_lexemes"], summary["accepted"], summary["matched"], summary["mismatched"]),
-            (401, 401, 393, 8))
+            (403, 403, 395, 8))
         self.assertEqual(summary["legacy_subset_count"], 380)
         self.assertGreaterEqual(summary["total_lexemes"], 380)
         self.assertEqual(summary["accepted"], summary["total_lexemes"])

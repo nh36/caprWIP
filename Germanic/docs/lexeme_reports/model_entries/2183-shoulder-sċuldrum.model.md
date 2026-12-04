@@ -1,6 +1,6 @@
 # shoulder — OE sċuldrum
 
-PROTO: *skuldrō
+PROTO: *skuldraz
 PROTOFORM: *skúldramaz
 COUNTERPART: sċuldrum
 DERIVATION_CLASS: regular
@@ -10,7 +10,7 @@ DERIVATION_CLASS: regular
 | Item | Value |
 | :--- | :--- |
 | lexical item | shoulder |
-| citation reconstruction / lexeme label | *skuldrō |
+| citation reconstruction / lexeme label | *skuldraz, the masculine stem projected with the Proto-Germanic nominative ending |
 | input form | *skúldramaz |
 | Old English target | sċuldrum |
 | classification | regular |
@@ -18,9 +18,9 @@ DERIVATION_CLASS: regular
 
 ### Reconstruction and comparative evidence
 
-The handbooks do not agree on the reconstruction of the Germanic word. Orel gives `*skuldr(j)ō` as a feminine ō-/jō-stem and explicitly notes that Old English [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' is masculine beside OFrisian [`skulder`]{.iv lang=ofris sort=skulder role=comparison_form} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form} 'shoulder', and Old High German [`scultra`]{.iv lang=ohg sort=scultra role=comparison_form} 'shoulder', [`scultirra`]{.iv lang=ohg sort=scultirra role=comparison_form} 'shoulder' [@Orel2003, 345]. Kroonen reconstructs [`*skuldra-`]{.iv lang=pgmc sort=skuldra role=source_protoform}, a masculine a-stem, and derives the Old High German feminine forms from [`*skuldrjōn-`]{.iv lang=pgmc sort=skuldrjon role=source_protoform} [@Kroonen2013, 478]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
+The handbooks do not agree on the reconstruction of the Germanic word. Orel gives [skuldr(j)ō]{.iv .recon lang=pgmc sort=skuldro role=source_protoform} as a feminine ō-/jō-stem and explicitly notes that Old English [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' is masculine. His comparator set includes OFrisian [`skulder`]{.iv lang=ofris sort=skulder role=comparison_form} 'shoulder', Middle Low German [schulder]{.iv lang=mlg sort=schulder role=comparison_form} 'shoulder', and the Old High German feminine forms [`scultra`]{.iv lang=ohg sort=scultra role=comparison_form} 'shoulder' and [`scultirra`]{.iv lang=ohg sort=scultirra role=comparison_form} 'shoulder' [@Orel2003, p. 345]. Kroonen gives [skuldra-]{.iv .recon lang=pwgmc sort=skuldra role=source_protoform}, a masculine a-stem, and derives the Old High German feminine forms from the separate [skuldrjōn-]{.iv .recon lang=pwgmc sort=skuldrjon role=source_protoform} formation. He explicitly calls the word West Germanic and regards Swedish *skuldra* as a Middle Low German loan; it cannot date either formation to Proto-Germanic on his analysis [@Kroonen2013, p. 450]. Ringe and Taylor cite PWGmc [skuldru]{.iv .recon lang=pwgmc sort=skuldru role=comparison_form} 'shoulder' for the Old English branch [@RingeTaylor2014, p. 127].
 
-These forms imply different stem classes and different expectations for the Old English inflection. The question is which inflectional cell best aligns with the Old English evidence.
+The citation \emph{*skuldraz} and selected dative use the same masculine stem. The citation adds the Proto-Germanic masculine a-stem nominative ending \emph{*-az}; it is a projection into the earlier inflectional system, not a quoted nominative or an independently dated Proto-Germanic lexeme. The choice reflects the masculine evidence in Old English and Old Frisian, without deriving the continental feminine reflexes directly from the masculine nominative or settling which formation is older [@Kroonen2013, p. 450; @Ringe2017, pp. 299--300].
 
 The selected dative plural [skúldramaz]{.iv .recon lang=pgmc sort=skuldramaz role=selected_input} ‘shoulders’ combines Kroonen's masculine stem with the independently reconstructed Proto-Germanic a-stem dative \emph{*-amaz}. It is a full projection at the pre-raising stage, not a quoted Proto-Germanic word or evidence that the masculine formation already had wider circulation. Neither Orel's alternative feminine stem nor the West Germanic singular \emph{*skuldru} establishes a masculine u-stem dative [@Ringe2017, p. 300; @RingeTaylor2014, pp. 17, 127].
 
@@ -46,7 +46,7 @@ A paradigm comparison identifies the Proto-Germanic inflectional cell that corre
 
 | PGmc cell / interpretation | Candidate input | OE output or comparison | OE comparison form | Result |
 | :--- | :--- | :--- | :--- | :--- |
-| singular-oriented citation input | [`*skúldrō`]{.iv lang=pgmc sort=skuldro role=comparison_form} | probe output: [`sċoldor`]{.iv lang=oe sort=scoldor role=regular_output} | [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' | fails: the singular output has root `o`, not the attested `u` |
+| alternative feminine citation input | [`*skúldrō`]{.iv lang=pgmc sort=skuldro role=comparison_form} | probe output: [`sċoldor`]{.iv lang=oe sort=scoldor role=regular_output} | [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' | fails: the singular output has root `o`, not the attested `u` |
 | West Germanic singular | [`*skúldru`]{.iv lang=pwgmc sort=skuldru role=comparison_form} | probe output: [`sċuldor`]{.iv lang=oe sort=sculdor role=regular_output} | [`sculdor`]{.iv lang=oe sort=sculdor role=comparison_form} 'shoulder' | agrees with the unmutated singular, not evidence for the instrumental |
 | inherited instrumental plural | \emph{*skúldramiz} | [*sċyldreme*]{.pred} | no distinct inherited instrumental attestation | regular prediction has a mutated root and unresolved ending |
 | inherited dative plural | \emph{*skúldramaz} | *sċuldrum* | [`sculdrum`]{.iv lang=oe sort=sculdrum role=comparison_form} 'shoulders' | predicts the attested unmutated stem and merged dative ending |

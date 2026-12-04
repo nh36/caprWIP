@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (323) ===
+=== DERIVATION_CLASS: regular (325) ===
 
 
 
@@ -4910,6 +4910,32 @@ Outcome: sendan
 
 
 
+# servant
+PROTO: *θéwaz
+EXPECTED: þēo
+OUTPUTS: þēo
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *θéwaz
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>EAF Final Z Deletion: *θéwa<br>PWGmc Final Bare A Loss: *θéw<br>Endingless Aw Vocalization: *θéu<br>Lab Join: *θéu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *θēo |
+
+
+
+### Orthography & surface
+
+Old English Orthography: þ*ēo
+Outcome: þēo
+
+NOTE: Strong masculine nominative singular, Vespasian Psalter 108:28 (Sweet 1885 p.350), glossing servus as subject of the ensuing verb.
+
+
+
 # set
 PROTO: *sátjaną
 EXPECTED: settan
@@ -6799,6 +6825,31 @@ English Proto Input: *trédaną
 ### Orthography & surface
 
 Outcome: tredan
+
+
+
+# tree
+PROTO: *tréwō
+EXPECTED: trēo
+OUTPUTS: trēo
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *tréwō
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc Final Long O Raising: *tréwu<br>Lab Open Loss: *tréu<br>Lab Join: *tréu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *trēo |
+
+
+
+### Orthography & surface
+
+Outcome: trēo
+
+NOTE: Neuter direct plural treo westemberu ‘fruitful trees’, glossing ligna fructifera, Vespasian Psalter 148:9 (Sweet 1885 p.399).
 
 
 

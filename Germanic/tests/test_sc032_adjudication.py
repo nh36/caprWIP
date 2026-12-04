@@ -73,7 +73,7 @@ class SC032AdjudicationTests(unittest.TestCase):
 
     def test_trace_is_fresh_and_complete(self):
         self.assertEqual(trace_provenance_problems(TRACE.read_text(encoding="utf-8")), [])
-        self.assertEqual(len(self.records), 401)
+        self.assertEqual(len(self.records), 403)
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
         for identifier in ("2333", "2334"):
             forms = self.records[identifier][2]
@@ -126,7 +126,10 @@ class SC032AdjudicationTests(unittest.TestCase):
                 predicted = symbols[:position] + [right] + symbols[position + len(left):]
                 self.assertEqual("*" + "*".join(predicted), after, identifier)
                 populations["+".join(left)].add(identifier)
-        self.assertEqual(dict(populations), {**EXPECTED, "áeu": EXPECTED["áeu"] - {"2061"}})
+        self.assertEqual(dict(populations), {
+            **EXPECTED, "áeu": EXPECTED["áeu"] - {"2061"},
+            "éu": EXPECTED["éu"] | {"2348", "2349"},
+        })
 
     def test_original380_membership_is_not_the_immutable_old_input(self):
         with (SC / "cascade_baseline/cascade_baseline_outputs_legacy380.tsv").open(

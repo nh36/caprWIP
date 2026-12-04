@@ -36,6 +36,24 @@ def west_saxon_sources():
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
     compact = lambda body: "".join(body.split())
+    pre_labial = parse_defines(subprocess.check_output(
+        ["git", "show", "bc1f81b83513805dc021af43e988f44048488f58:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    assay = ROOT / "Germanic/docs/sound_changes/literature_dossiers/early-labial-stems"
+    labial = parse_defines((assay / "integration.foma").read_text())
+    added = {"LabOpenLoss", "LabJoin"}
+    assert current.keys() - pre_labial.keys() == added
+    assert pre_labial.keys() <= current.keys()
+    for name in added:
+        assert compact(current[name].body) == compact(labial[name].body), name
+    for name in pre_labial:
+        expected = compact(pre_labial[name].body)
+        if name == "FW":
+            expected += ".o." + compact(labial["LabFinalW"].body)
+        elif name == "EnglishProtoToOE":
+            expected = expected.replace(".o.FW", ".o.FW.o.LabOpenLoss.o.LabJoin")
+        assert compact(current[name].body) == expected, name
+    current = pre_labial
     pre_dative = parse_defines(subprocess.check_output(
         ["git", "show", "244c1c5f93af09899afbe830e8dc71c0a4b3bcad:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))

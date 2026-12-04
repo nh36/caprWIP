@@ -1,9 +1,9 @@
 # Index verborum print audit
 
-- Internal production occurrences: 2760
-- Internal production unique forms: 1389
-- Printed main occurrences: 2669
-- Printed main unique forms: 1379
+- Internal production occurrences: 2807
+- Internal production unique forms: 1422
+- Printed main occurrences: 2716
+- Printed main unique forms: 1412
 - Printed excluded occurrences: 91
 - Printed excluded unique forms: 68
 
@@ -15,17 +15,17 @@
 
 | Language | Occurrences | Unique forms |
 | --- | ---: | ---: |
-| Old English | 1368 | 607 |
-| Proto-Germanic | 1080 | 607 |
+| Old English | 1395 | 623 |
+| Proto-Germanic | 1090 | 614 |
 | Proto-Northwest Germanic | 3 | 2 |
-| Proto-West Germanic | 22 | 12 |
+| Proto-West Germanic | 24 | 14 |
 | Northern West Germanic | 8 | 4 |
 | Pre-Old English / prehistoric English | 32 | 21 |
-| Old Norse | 33 | 24 |
+| Old Norse | 35 | 26 |
 | Old High German | 39 | 34 |
-| Old Frisian | 15 | 14 |
-| Gothic | 23 | 21 |
-| Old Saxon | 27 | 20 |
+| Old Frisian | 16 | 15 |
+| Gothic | 27 | 25 |
+| Old Saxon | 28 | 21 |
 | Dutch | 3 | 2 |
 | German | 7 | 5 |
 | Latin | 1 | 1 |
@@ -38,11 +38,11 @@
 
 | Role | Occurrences |
 | --- | ---: |
-| target_form | 433 |
-| source_protoform | 426 |
-| selected_input | 569 |
-| comparison_form | 944 |
-| evidence_form | 297 |
+| target_form | 437 |
+| source_protoform | 433 |
+| selected_input | 572 |
+| comparison_form | 968 |
+| evidence_form | 306 |
 
 ## Internal-only rows by reason
 
@@ -55,19 +55,19 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 307
-- `example_input`: 56
+- `diagnostic_comparator`: 310
+- `example_input`: 58
 - `expected_output`: 54
-- `model_stage`: 147
-- `notation_or_segment`: 1188
+- `model_stage`: 149
+- `notation_or_segment`: 1204
 - `yielded_output`: 49
 
-- Reader-facing include_in_example_index=yes: 613
-- Reader-facing include_in_example_index=no: 1188
+- Reader-facing include_in_example_index=yes: 620
+- Reader-facing include_in_example_index=no: 1204
 
 ## Print-unique entry audit
 
-- Unique printed entries: 1399
+- Unique printed entries: 1432
 - Print anomaly rows: 53
 - Hard print anomalies: 0
 
@@ -133,6 +133,8 @@
 | pwgmc | `*rástē` | raste | 1 | comparison_form |
 | pwgmc | `*sihhwā` | sihhwa | 1 | comparison_form |
 | pwgmc | `*sḯx` | six | 2 | selected_input; source_protoform |
+| pwgmc | `*skuldra-` | skuldra | 1 | source_protoform |
+| pwgmc | `*skuldrjōn-` | skuldrjon | 1 | source_protoform |
 | pwgmc | `*skuldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*skúldru` | skuldru | 1 | comparison_form |
 | pwgmc | `*timbr` | timbr | 2 | comparison_form |
@@ -158,6 +160,10 @@
 | goth | `saiƕan` | saihwan | 1 | evidence_form |
 | goth | `þagkjan` | thagkjan | 1 | comparison_form |
 | goth | `þāhta` | thahta | 1 | comparison_form |
+| goth | `þius` | thius | 1 | comparison_form |
+| goth | `þiwos` | thiwos | 1 | comparison_form |
+| goth | `triu` | triu | 1 | comparison_form |
+| goth | `triwam` | triwam | 1 | comparison_form |
 | dutch | `beide` | beide | 2 | comparison_form |
 | dutch | `vel` | vel | 1 | comparison_form |
 | german | `beide` | beide | 2 | comparison_form |
@@ -171,15 +177,15 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 307
-- `example_input`: 56
+- `diagnostic_comparator`: 310
+- `example_input`: 58
 - `expected_output`: 54
-- `model_stage`: 147
+- `model_stage`: 149
 - `yielded_output`: 49
 
 ### Included rows by inferred language
 
-- `unknown`: 199
+- `unknown`: 206
 - `german`: 1
 - `goth`: 17
 - `lat`: 1
@@ -197,10 +203,10 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 453
+- `no`: 460
 - `yes`: 160
 
-- Included whole-form rows with asterisks: 438
+- Included whole-form rows with asterisks: 445
 - Included whole-form rows without asterisks: 175
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 30

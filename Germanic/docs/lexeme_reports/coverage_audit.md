@@ -1,18 +1,18 @@
 # Old English lexeme-report coverage audit
 
-- Total OE rows with real counterpart: 401
+- Total OE rows with real counterpart: 403
 - Manifest entries loaded: 12
-- Rows requiring lexeme report: 180
-- Required rows with published SOURCE: 43
+- Rows requiring lexeme report: 182
+- Required rows with published SOURCE: 45
 - Required rows with no published SOURCE: 137
-- Rows selected independently for philological discussion: 33
+- Rows selected independently for philological discussion: 35
 - Required rows with manifest-backed production reports: 11
-- Required rows with source material available but no manifest-backed production report: 168
+- Required rows with source material available but no manifest-backed production report: 170
 - Required rows with no source material found: 1
 - Regular rows with empty NOTE and no report required: 2
 - Regular rows with empty NOTE but supporting material present: 223
 - Rows with STATUS=format_test manifest entries: 1
-- Regular rows with NOTE (report required): 98
+- Regular rows with NOTE (report required): 100
 - Non-regular rows with empty NOTE (report required because of DERIVATION_CLASS): 11
 
 ## Counts by DERIVATION_CLASS
@@ -24,7 +24,7 @@
 | known_unmodelled | 2 | 2 | 2 | 0 | 0 |
 | late_analogy | 27 | 27 | 4 | 23 | 0 |
 | reconstructed_oe | 3 | 3 | 1 | 2 | 0 |
-| regular | 323 | 102 | 0 | 101 | 1 |
+| regular | 325 | 104 | 0 | 103 | 1 |
 | unexplained_unmodelled | 5 | 5 | 1 | 4 | 0 |
 
 ## Required rows with certified editorial SOURCE
@@ -64,6 +64,8 @@
 | 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 | 2346 | naked | nacod | regular | yes | certified_editorial_source | - | model_entries/2346-naked-nacod.model.md | NOTE, philological=naked-u-and-a-formation |
 | 2347 | fetter | bend | regular | yes | certified_editorial_source | - | model_entries/2347-fetter-bend.model.md | NOTE, philological=fetter-inherited-final-i |
+| 2348 | tree | trēo | regular | yes | certified_editorial_source | - | model_entries/2348-tree-trēo.model.md | NOTE, philological=tree-inherited-direct-plural |
+| 2349 | servant | þēo | regular | yes | certified_editorial_source | - | model_entries/2349-servant-þēo.model.md | NOTE, philological=servant-exposed-labial |
 
 ## Required rows with manifest-backed production reports
 
@@ -253,6 +255,8 @@
 | 2345 | prepare | ġierede | regular | yes | certified_editorial_source | - | model_entries/2345-prepare-ġierede.model.md | NOTE, philological=prepare-labial-loss-and-syncope |
 | 2346 | naked | nacod | regular | yes | certified_editorial_source | - | model_entries/2346-naked-nacod.model.md | NOTE, philological=naked-u-and-a-formation |
 | 2347 | fetter | bend | regular | yes | certified_editorial_source | - | model_entries/2347-fetter-bend.model.md | NOTE, philological=fetter-inherited-final-i |
+| 2348 | tree | trēo | regular | yes | certified_editorial_source | - | model_entries/2348-tree-trēo.model.md | NOTE, philological=tree-inherited-direct-plural |
+| 2349 | servant | þēo | regular | yes | certified_editorial_source | - | model_entries/2349-servant-þēo.model.md | NOTE, philological=servant-exposed-labial |
 
 ## Required rows with no source material found
 
@@ -510,6 +514,7 @@
 - model_entries/2117-make-macian.source_ledger.md -> ambiguous among 2117:macian, 2282:west
 - model_entries/2327-wound-wundude.source_ledger.md -> ambiguous among 2089:land, 2111:loc, 2282:west, 2327:wundude
 - model_entries/2329-betray-lǣwan.source_ledger.md -> ambiguous among 2282:west, 2329:lǣwan
+- model_entries/2348-tree-trēo.source_ledger.md -> ambiguous among 2282:west, 2348:trēo
 - pgmc_integration/README.md -> ambiguous among 2054:hand, 2194:six, 2282:west
 - pgmc_integration/examples/2330-thought.md -> ambiguous among 1992:dor, 2301:word
 - pgmc_integration/provisional/strainer-seohhe.md -> ambiguous among 1992:dor, 2282:west

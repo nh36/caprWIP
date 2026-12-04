@@ -31,8 +31,12 @@ word or generalizing the earlier formation of its geminate.
 A West Saxon rule for stressed medial *e.i* contraction remains deferred.
 The ordinary programme still resumes
 at SC050. The [bounded pre-*u* adjudication](sound_changes/audits/sc123-adjudication.md)
-addresses medial *kw* only; broader labial loss and early nucleus formation
-remain separate.
+addresses medial *kw* only. The separate [early labial-stem adjudication](sound_changes/audits/sc125-adjudication.md)
+adopts the independently supported short open loss, stranded-final
+vocalization and short nucleus incorporation. The Vespasian ‘tree’ plural
+and ‘servant’ singular distinguish the sources. The long and closed
+comparisons, the broader early-nucleus investigation and the return to
+the hay article remain separate.
 The [early shortening adjudication](sound_changes/audits/sc124-adjudication.md)
 adds inherited final high-vowel shortening independently of the
 [stop-gemination chronology](sound_changes/audits/gemination-before-w-stop-chronology.md).

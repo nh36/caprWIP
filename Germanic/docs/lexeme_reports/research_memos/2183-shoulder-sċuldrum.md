@@ -1,9 +1,14 @@
 # Research memo — 2183 shoulder / sċuldrum
 
-**Historical record.** The selected-cell recommendation below predates SC006
-and SC005. The [SC005 adjudication](../../sound_changes/audits/sc005-adjudication.md)
+**Historical record.** All statements below about what was current refer to
+the original packet, before SC006 and SC005. The
+[SC005 adjudication](../../sound_changes/audits/sc005-adjudication.md)
 distinguishes selected dative `*skúldramaz → sċuldrum` from the retained
-instrumental diagnostic `*skúldramiz → sċyldreme`.
+instrumental diagnostic `*skúldramiz → sċyldreme`. The canonical citation
+is now the projected masculine `*skuldraz`; the former feminine citation
+remains comparative evidence. The
+[lexical chapter](../model_entries/2183-shoulder-sċuldrum.model.md)
+distinguishes the projection from Kroonen's West Germanic reconstruction.
 
 ## Starting point
 

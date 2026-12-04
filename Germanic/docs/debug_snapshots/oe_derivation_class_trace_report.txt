@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (323) ===
+=== DERIVATION_CLASS: regular (325) ===
 
 --- adder ---
 PROTO: *nḗdrōn
@@ -41,6 +41,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*ā*d*r*ǭ
 EAFLThVoicing [no-change]: *n*ā*d*r*ǭ
 PWGmcDentalHardening [no-change]: *n*ā*d*r*ǭ
 FW [no-change]: *n*ā*d*r*ǭ
+LabOpenLoss [no-change]: *n*ā*d*r*ǭ
+LabJoin [no-change]: *n*ā*d*r*ǭ
 PNWGmcILowering [no-change]: *n*ā*d*r*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *n*ā*d*r*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*ā*d*r*ǭ
@@ -183,6 +185,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*k*a*n
 EAFLThVoicing [no-change]: *b*á*k*a*n
 PWGmcDentalHardening [no-change]: *b*á*k*a*n
 FW [no-change]: *b*á*k*a*n
+LabOpenLoss [no-change]: *b*á*k*a*n
+LabJoin [no-change]: *b*á*k*a*n
 PNWGmcILowering [no-change]: *b*á*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*k*a*n
@@ -324,6 +328,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*é*r*g
 EAFLThVoicing [no-change]: *b*é*r*g
 PWGmcDentalHardening [no-change]: *b*é*r*g
 FW [no-change]: *b*é*r*g
+LabOpenLoss [no-change]: *b*é*r*g
+LabJoin [no-change]: *b*é*r*g
 PNWGmcILowering [no-change]: *b*é*r*g
 PNWGmcStressedMonosyllableORaising [no-change]: *b*é*r*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*é*r*g
@@ -465,6 +471,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*s*t
 EAFLThVoicing [no-change]: *b*á*s*t
 PWGmcDentalHardening [no-change]: *b*á*s*t
 FW [no-change]: *b*á*s*t
+LabOpenLoss [no-change]: *b*á*s*t
+LabJoin [no-change]: *b*á*s*t
 PNWGmcILowering [no-change]: *b*á*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*s*t
@@ -606,6 +614,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*θ
 EAFLThVoicing [no-change]: *b*á*θ
 PWGmcDentalHardening [no-change]: *b*á*θ
 FW [no-change]: *b*á*θ
+LabOpenLoss [no-change]: *b*á*θ
+LabJoin [no-change]: *b*á*θ
 PNWGmcILowering [no-change]: *b*á*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*θ
@@ -747,6 +757,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*r*d
 EAFLThVoicing [no-change]: *b*á*r*d
 PWGmcDentalHardening [no-change]: *b*á*r*d
 FW [no-change]: *b*á*r*d
+LabOpenLoss [no-change]: *b*á*r*d
+LabJoin [no-change]: *b*á*r*d
 PNWGmcILowering [no-change]: *b*á*r*d
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*r*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*r*d
@@ -888,6 +900,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*é*b*r*u
 EAFLThVoicing [no-change]: *b*é*b*r*u
 PWGmcDentalHardening [no-change]: *b*é*b*r*u
 FW [no-change]: *b*é*b*r*u
+LabOpenLoss [no-change]: *b*é*b*r*u
+LabJoin [no-change]: *b*é*b*r*u
 PNWGmcILowering [no-change]: *b*é*b*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *b*é*b*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*é*b*r*u
@@ -1030,6 +1044,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*d*d*j*ē
 EAFLThVoicing [no-change]: *b*á*d*d*j*ē
 PWGmcDentalHardening [no-change]: *b*á*d*d*j*ē
 FW [no-change]: *b*á*d*d*j*ē
+LabOpenLoss [no-change]: *b*á*d*d*j*ē
+LabJoin [no-change]: *b*á*d*d*j*ē
 PNWGmcILowering [no-change]: *b*á*d*d*j*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*d*d*j*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*d*d*j*ē
@@ -1172,6 +1188,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ō*k*u
 EAFLThVoicing [no-change]: *b*ō*k*u
 PWGmcDentalHardening [no-change]: *b*ō*k*u
 FW [no-change]: *b*ō*k*u
+LabOpenLoss [no-change]: *b*ō*k*u
+LabJoin [no-change]: *b*ō*k*u
 PNWGmcILowering [no-change]: *b*ō*k*u
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ō*k*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ō*k*u
@@ -1314,6 +1332,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*i*g*í*n*n*a*n
 EAFLThVoicing [no-change]: *b*i*g*í*n*n*a*n
 PWGmcDentalHardening [no-change]: *b*i*g*í*n*n*a*n
 FW [no-change]: *b*i*g*í*n*n*a*n
+LabOpenLoss [no-change]: *b*i*g*í*n*n*a*n
+LabJoin [no-change]: *b*i*g*í*n*n*a*n
 PNWGmcILowering [no-change]: *b*i*g*í*n*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*i*g*í*n*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*i*g*í*n*n*a*n
@@ -1455,6 +1475,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*a*l*áu*b*i*j*a*n
 EAFLThVoicing [no-change]: *g*a*l*áu*b*i*j*a*n
 PWGmcDentalHardening [no-change]: *g*a*l*áu*b*i*j*a*n
 FW [no-change]: *g*a*l*áu*b*i*j*a*n
+LabOpenLoss [no-change]: *g*a*l*áu*b*i*j*a*n
+LabJoin [no-change]: *g*a*l*áu*b*i*j*a*n
 PNWGmcILowering [no-change]: *g*a*l*áu*b*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *g*a*l*áu*b*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*a*l*áu*b*i*j*a*n
@@ -1596,6 +1618,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*l*g*i
 EAFLThVoicing [no-change]: *b*á*l*g*i
 PWGmcDentalHardening [no-change]: *b*á*l*g*i
 FW [no-change]: *b*á*l*g*i
+LabOpenLoss [no-change]: *b*á*l*g*i
+LabJoin [no-change]: *b*á*l*g*i
 PNWGmcILowering [no-change]: *b*á*l*g*i
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*l*g*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*l*g*i
@@ -1738,6 +1762,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ā*w*i*j*a*n
 EAFLThVoicing [no-change]: *l*ā*w*i*j*a*n
 PWGmcDentalHardening [no-change]: *l*ā*w*i*j*a*n
 FW [no-change]: *l*ā*w*i*j*a*n
+LabOpenLoss [no-change]: *l*ā*w*i*j*a*n
+LabJoin [no-change]: *l*ā*w*i*j*a*n
 PNWGmcILowering [no-change]: *l*ā*w*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ā*w*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ā*w*i*j*a*n
@@ -1880,6 +1906,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ā*r*u
 EAFLThVoicing [no-change]: *b*ā*r*u
 PWGmcDentalHardening [no-change]: *b*ā*r*u
 FW [no-change]: *b*ā*r*u
+LabOpenLoss [no-change]: *b*ā*r*u
+LabJoin [no-change]: *b*ā*r*u
 PNWGmcILowering [no-change]: *b*ā*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ā*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ā*r*u
@@ -2021,6 +2049,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*í*n*d*a*n
 EAFLThVoicing [no-change]: *b*í*n*d*a*n
 PWGmcDentalHardening [no-change]: *b*í*n*d*a*n
 FW [no-change]: *b*í*n*d*a*n
+LabOpenLoss [no-change]: *b*í*n*d*a*n
+LabJoin [no-change]: *b*í*n*d*a*n
 PNWGmcILowering [no-change]: *b*í*n*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*í*n*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*í*n*d*a*n
@@ -2163,6 +2193,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ú*r*d*i
 EAFLThVoicing [no-change]: *b*ú*r*d*i
 PWGmcDentalHardening [no-change]: *b*ú*r*d*i
 FW [no-change]: *b*ú*r*d*i
+LabOpenLoss [no-change]: *b*ú*r*d*i
+LabJoin [no-change]: *b*ú*r*d*i
 PNWGmcILowering [no-change]: *b*ú*r*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ú*r*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ú*r*d*i
@@ -2304,6 +2336,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*l*ō*d
 EAFLThVoicing [no-change]: *b*l*ō*d
 PWGmcDentalHardening [no-change]: *b*l*ō*d
 FW [no-change]: *b*l*ō*d
+LabOpenLoss [no-change]: *b*l*ō*d
+LabJoin [no-change]: *b*l*ō*d
 PNWGmcILowering [no-change]: *b*l*ō*d
 PNWGmcStressedMonosyllableORaising [no-change]: *b*l*ō*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*l*ō*d
@@ -2445,6 +2479,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*d
 EAFLThVoicing [no-change]: *b*ó*r*d
 PWGmcDentalHardening [no-change]: *b*ó*r*d
 FW [no-change]: *b*ó*r*d
+LabOpenLoss [no-change]: *b*ó*r*d
+LabJoin [no-change]: *b*ó*r*d
 PNWGmcILowering [no-change]: *b*ó*r*d
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*r*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*r*d
@@ -2587,6 +2623,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ái*n
 EAFLThVoicing [no-change]: *b*ái*n
 PWGmcDentalHardening [no-change]: *b*ái*n
 FW [no-change]: *b*ái*n
+LabOpenLoss [no-change]: *b*ái*n
+LabJoin [no-change]: *b*ái*n
 PNWGmcILowering [no-change]: *b*ái*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ái*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ái*n
@@ -2728,6 +2766,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ō*k
 EAFLThVoicing [no-change]: *b*ō*k
 PWGmcDentalHardening [no-change]: *b*ō*k
 FW [no-change]: *b*ō*k
+LabOpenLoss [no-change]: *b*ō*k
+LabJoin [no-change]: *b*ō*k
 PNWGmcILowering [no-change]: *b*ō*k
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ō*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ō*k
@@ -2869,6 +2909,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ō*j*a*n
 EAFLThVoicing [no-change]: *b*ó*r*ō*j*a*n
 PWGmcDentalHardening [no-change]: *b*ó*r*ō*j*a*n
 FW [no-change]: *b*ó*r*ō*j*a*n
+LabOpenLoss [no-change]: *b*ó*r*ō*j*a*n
+LabJoin [no-change]: *b*ó*r*ō*j*a*n
 PNWGmcILowering [no-change]: *b*ó*r*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*r*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*r*ō*j*a*n
@@ -3010,6 +3052,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ō*s*m
 EAFLThVoicing [no-change]: *b*ō*s*m
 PWGmcDentalHardening [no-change]: *b*ō*s*m
 FW [no-change]: *b*ō*s*m
+LabOpenLoss [no-change]: *b*ō*s*m
+LabJoin [no-change]: *b*ō*s*m
 PNWGmcILowering [no-change]: *b*ō*s*m
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ō*s*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ō*s*m
@@ -3152,6 +3196,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ō
 EAFLThVoicing [no-change]: *b*ō
 PWGmcDentalHardening [no-change]: *b*ō
 FW [no-change]: *b*ō
+LabOpenLoss [no-change]: *b*ō
+LabJoin [no-change]: *b*ō
 PNWGmcILowering [no-change]: *b*ō
 PNWGmcStressedMonosyllableORaising: *b*ū
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ū
@@ -3293,6 +3339,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ō*g*u
 EAFLThVoicing [no-change]: *b*ō*g*u
 PWGmcDentalHardening [no-change]: *b*ō*g*u
 FW [no-change]: *b*ō*g*u
+LabOpenLoss [no-change]: *b*ō*g*u
+LabJoin [no-change]: *b*ō*g*u
 PNWGmcILowering [no-change]: *b*ō*g*u
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ō*g*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ō*g*u
@@ -3435,6 +3483,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*áu*g*i*j*a*n
 EAFLThVoicing [no-change]: *b*áu*g*i*j*a*n
 PWGmcDentalHardening [no-change]: *b*áu*g*i*j*a*n
 FW [no-change]: *b*áu*g*i*j*a*n
+LabOpenLoss [no-change]: *b*áu*g*i*j*a*n
+LabJoin [no-change]: *b*áu*g*i*j*a*n
 PNWGmcILowering [no-change]: *b*áu*g*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*áu*g*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*áu*g*i*j*a*n
@@ -3576,6 +3626,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*g*ô
 EAFLThVoicing [no-change]: *b*ó*g*ô
 PWGmcDentalHardening [no-change]: *b*ó*g*ô
 FW [no-change]: *b*ó*g*ô
+LabOpenLoss [no-change]: *b*ó*g*ô
+LabJoin [no-change]: *b*ó*g*ô
 PNWGmcILowering [no-change]: *b*ó*g*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*g*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*g*ô
@@ -3717,6 +3769,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ū*r
 EAFLThVoicing [no-change]: *b*ū*r
 PWGmcDentalHardening [no-change]: *b*ū*r
 FW [no-change]: *b*ū*r
+LabOpenLoss [no-change]: *b*ū*r
+LabJoin [no-change]: *b*ū*r
 PNWGmcILowering [no-change]: *b*ū*r
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ū*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ū*r
@@ -3858,6 +3912,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*áu*d
 EAFLThVoicing [no-change]: *b*r*áu*d
 PWGmcDentalHardening [no-change]: *b*r*áu*d
 FW [no-change]: *b*r*áu*d
+LabOpenLoss [no-change]: *b*r*áu*d
+LabJoin [no-change]: *b*r*áu*d
 PNWGmcILowering [no-change]: *b*r*áu*d
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*áu*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*áu*d
@@ -3999,6 +4055,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*é*k*a*n
 EAFLThVoicing [no-change]: *b*r*é*k*a*n
 PWGmcDentalHardening [no-change]: *b*r*é*k*a*n
 FW [no-change]: *b*r*é*k*a*n
+LabOpenLoss [no-change]: *b*r*é*k*a*n
+LabJoin [no-change]: *b*r*é*k*a*n
 PNWGmcILowering [no-change]: *b*r*é*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*é*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*é*k*a*n
@@ -4141,6 +4199,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*ō*k*i
 EAFLThVoicing [no-change]: *b*r*ō*k*i
 PWGmcDentalHardening [no-change]: *b*r*ō*k*i
 FW [no-change]: *b*r*ō*k*i
+LabOpenLoss [no-change]: *b*r*ō*k*i
+LabJoin [no-change]: *b*r*ō*k*i
 PNWGmcILowering [no-change]: *b*r*ō*k*i
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*ō*k*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*ō*k*i
@@ -4282,6 +4342,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*ū*d*i
 EAFLThVoicing [no-change]: *b*r*ū*d*i
 PWGmcDentalHardening [no-change]: *b*r*ū*d*i
 FW [no-change]: *b*r*ū*d*i
+LabOpenLoss [no-change]: *b*r*ū*d*i
+LabJoin [no-change]: *b*r*ū*d*i
 PNWGmcILowering [no-change]: *b*r*ū*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*ū*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*ū*d*i
@@ -4423,6 +4485,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*í*n*g*a*n
 EAFLThVoicing [no-change]: *b*r*í*n*g*a*n
 PWGmcDentalHardening [no-change]: *b*r*í*n*g*a*n
 FW [no-change]: *b*r*í*n*g*a*n
+LabOpenLoss [no-change]: *b*r*í*n*g*a*n
+LabJoin [no-change]: *b*r*í*n*g*a*n
 PNWGmcILowering [no-change]: *b*r*í*n*g*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*í*n*g*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*í*n*g*a*n
@@ -4564,6 +4628,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*ū*k*a*n
 EAFLThVoicing [no-change]: *b*r*ū*k*a*n
 PWGmcDentalHardening [no-change]: *b*r*ū*k*a*n
 FW [no-change]: *b*r*ū*k*a*n
+LabOpenLoss [no-change]: *b*r*ū*k*a*n
+LabJoin [no-change]: *b*r*ū*k*a*n
 PNWGmcILowering [no-change]: *b*r*ū*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*ū*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*ū*k*a*n
@@ -4705,6 +4771,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*é*s*t*a*n
 EAFLThVoicing [no-change]: *b*r*é*s*t*a*n
 PWGmcDentalHardening [no-change]: *b*r*é*s*t*a*n
 FW [no-change]: *b*r*é*s*t*a*n
+LabOpenLoss [no-change]: *b*r*é*s*t*a*n
+LabJoin [no-change]: *b*r*é*s*t*a*n
 PNWGmcILowering [no-change]: *b*r*é*s*t*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*é*s*t*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*é*s*t*a*n
@@ -4847,6 +4915,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*á*l*b
 EAFLThVoicing [no-change]: *k*á*l*b
 PWGmcDentalHardening [no-change]: *k*á*l*b
 FW [no-change]: *k*á*l*b
+LabOpenLoss [no-change]: *k*á*l*b
+LabJoin [no-change]: *k*á*l*b
 PNWGmcILowering [no-change]: *k*á*l*b
 PNWGmcStressedMonosyllableORaising [no-change]: *k*á*l*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*á*l*b
@@ -4988,6 +5058,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*éu*w*a*n
 EAFLThVoicing [no-change]: *k*éu*w*a*n
 PWGmcDentalHardening [no-change]: *k*éu*w*a*n
 FW [no-change]: *k*éu*w*a*n
+LabOpenLoss [no-change]: *k*éu*w*a*n
+LabJoin [no-change]: *k*éu*w*a*n
 PNWGmcILowering [no-change]: *k*éu*w*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *k*éu*w*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*éu*w*a*n
@@ -5129,6 +5201,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*l*í*m*b*a*n
 EAFLThVoicing [no-change]: *k*l*í*m*b*a*n
 PWGmcDentalHardening [no-change]: *k*l*í*m*b*a*n
 FW [no-change]: *k*l*í*m*b*a*n
+LabOpenLoss [no-change]: *k*l*í*m*b*a*n
+LabJoin [no-change]: *k*l*í*m*b*a*n
 PNWGmcILowering [no-change]: *k*l*í*m*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *k*l*í*m*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*l*í*m*b*a*n
@@ -5271,6 +5345,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ó*k*k
 EAFLThVoicing [no-change]: *r*ó*k*k
 PWGmcDentalHardening [no-change]: *r*ó*k*k
 FW [no-change]: *r*ó*k*k
+LabOpenLoss [no-change]: *r*ó*k*k
+LabJoin [no-change]: *r*ó*k*k
 PNWGmcILowering [no-change]: *r*ó*k*k
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ó*k*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ó*k*k
@@ -5412,6 +5488,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*á*m*b
 EAFLThVoicing [no-change]: *k*á*m*b
 PWGmcDentalHardening [no-change]: *k*á*m*b
 FW [no-change]: *k*á*m*b
+LabOpenLoss [no-change]: *k*á*m*b
+LabJoin [no-change]: *k*á*m*b
 PNWGmcILowering [no-change]: *k*á*m*b
 PNWGmcStressedMonosyllableORaising [no-change]: *k*á*m*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*á*m*b
@@ -5554,6 +5632,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*ó*r*n
 EAFLThVoicing [no-change]: *k*ó*r*n
 PWGmcDentalHardening [no-change]: *k*ó*r*n
 FW [no-change]: *k*ó*r*n
+LabOpenLoss [no-change]: *k*ó*r*n
+LabJoin [no-change]: *k*ó*r*n
 PNWGmcILowering [no-change]: *k*ó*r*n
 PNWGmcStressedMonosyllableORaising [no-change]: *k*ó*r*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*ó*r*n
@@ -5695,6 +5775,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*r*ó*p*p
 EAFLThVoicing [no-change]: *k*r*ó*p*p
 PWGmcDentalHardening [no-change]: *k*r*ó*p*p
 FW [no-change]: *k*r*ó*p*p
+LabOpenLoss [no-change]: *k*r*ó*p*p
+LabJoin [no-change]: *k*r*ó*p*p
 PNWGmcILowering [no-change]: *k*r*ó*p*p
 PNWGmcStressedMonosyllableORaising [no-change]: *k*r*ó*p*p
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*r*ó*p*p
@@ -5836,6 +5918,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*á*l
 EAFLThVoicing [no-change]: *d*á*l
 PWGmcDentalHardening [no-change]: *d*á*l
 FW [no-change]: *d*á*l
+LabOpenLoss [no-change]: *d*á*l
+LabJoin [no-change]: *d*á*l
 PNWGmcILowering [no-change]: *d*á*l
 PNWGmcStressedMonosyllableORaising [no-change]: *d*á*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*á*l
@@ -5978,6 +6062,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*t*i*l
 EAFLThVoicing [no-change]: *s*k*ú*t*i*l
 PWGmcDentalHardening [no-change]: *s*k*ú*t*i*l
 FW [no-change]: *s*k*ú*t*i*l
+LabOpenLoss [no-change]: *s*k*ú*t*i*l
+LabJoin [no-change]: *s*k*ú*t*i*l
 PNWGmcILowering [no-change]: *s*k*ú*t*i*l
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ú*t*i*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ú*t*i*l
@@ -6119,6 +6205,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*á*g
 EAFLThVoicing [no-change]: *d*á*g
 PWGmcDentalHardening [no-change]: *d*á*g
 FW [no-change]: *d*á*g
+LabOpenLoss [no-change]: *d*á*g
+LabJoin [no-change]: *d*á*g
 PNWGmcILowering [no-change]: *d*á*g
 PNWGmcStressedMonosyllableORaising [no-change]: *d*á*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*á*g
@@ -6260,6 +6348,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*ái*l*i
 EAFLThVoicing [no-change]: *d*ái*l*i
 PWGmcDentalHardening [no-change]: *d*ái*l*i
 FW [no-change]: *d*ái*l*i
+LabOpenLoss [no-change]: *d*ái*l*i
+LabJoin [no-change]: *d*ái*l*i
 PNWGmcILowering [no-change]: *d*ái*l*i
 PNWGmcStressedMonosyllableORaising [no-change]: *d*ái*l*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*ái*l*i
@@ -6402,6 +6492,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*ā*d*i
 EAFLThVoicing [no-change]: *d*ā*d*i
 PWGmcDentalHardening [no-change]: *d*ā*d*i
 FW [no-change]: *d*ā*d*i
+LabOpenLoss [no-change]: *d*ā*d*i
+LabJoin [no-change]: *d*ā*d*i
 PNWGmcILowering [no-change]: *d*ā*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *d*ā*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*ā*d*i
@@ -6543,6 +6635,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*éu*z*ô
 EAFLThVoicing [no-change]: *d*éu*z*ô
 PWGmcDentalHardening [no-change]: *d*éu*z*ô
 FW [no-change]: *d*éu*z*ô
+LabOpenLoss [no-change]: *d*éu*z*ô
+LabJoin [no-change]: *d*éu*z*ô
 PNWGmcILowering [no-change]: *d*éu*z*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *d*éu*z*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*éu*z*ô
@@ -6684,6 +6778,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*áu*w*u
 EAFLThVoicing [no-change]: *d*áu*w*u
 PWGmcDentalHardening [no-change]: *d*áu*w*u
 FW [no-change]: *d*áu*w*u
+LabOpenLoss [no-change]: *d*áu*w*u
+LabJoin [no-change]: *d*áu*w*u
 PNWGmcILowering [no-change]: *d*áu*w*u
 PNWGmcStressedMonosyllableORaising [no-change]: *d*áu*w*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*áu*w*u
@@ -6825,6 +6921,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*ō*n
 EAFLThVoicing [no-change]: *d*ō*n
 PWGmcDentalHardening [no-change]: *d*ō*n
 FW [no-change]: *d*ō*n
+LabOpenLoss [no-change]: *d*ō*n
+LabJoin [no-change]: *d*ō*n
 PNWGmcILowering [no-change]: *d*ō*n
 PNWGmcStressedMonosyllableORaising [no-change]: *d*ō*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*ō*n
@@ -6967,6 +7065,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*ó*r
 EAFLThVoicing [no-change]: *d*ó*r
 PWGmcDentalHardening [no-change]: *d*ó*r
 FW [no-change]: *d*ó*r
+LabOpenLoss [no-change]: *d*ó*r
+LabJoin [no-change]: *d*ó*r
 PNWGmcILowering [no-change]: *d*ó*r
 PNWGmcStressedMonosyllableORaising [no-change]: *d*ó*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*ó*r
@@ -7108,6 +7208,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*ái*g
 EAFLThVoicing [no-change]: *d*ái*g
 PWGmcDentalHardening [no-change]: *d*ái*g
 FW [no-change]: *d*ái*g
+LabOpenLoss [no-change]: *d*ái*g
+LabJoin [no-change]: *d*ái*g
 PNWGmcILowering [no-change]: *d*ái*g
 PNWGmcStressedMonosyllableORaising [no-change]: *d*ái*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*ái*g
@@ -7249,6 +7351,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*r*áu*m
 EAFLThVoicing [no-change]: *d*r*áu*m
 PWGmcDentalHardening [no-change]: *d*r*áu*m
 FW [no-change]: *d*r*áu*m
+LabOpenLoss [no-change]: *d*r*áu*m
+LabJoin [no-change]: *d*r*áu*m
 PNWGmcILowering [no-change]: *d*r*áu*m
 PNWGmcStressedMonosyllableORaising [no-change]: *d*r*áu*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*r*áu*m
@@ -7390,6 +7494,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*r*á*n*k*i
 EAFLThVoicing [no-change]: *d*r*á*n*k*i
 PWGmcDentalHardening [no-change]: *d*r*á*n*k*i
 FW [no-change]: *d*r*á*n*k*i
+LabOpenLoss [no-change]: *d*r*á*n*k*i
+LabJoin [no-change]: *d*r*á*n*k*i
 PNWGmcILowering [no-change]: *d*r*á*n*k*i
 PNWGmcStressedMonosyllableORaising [no-change]: *d*r*á*n*k*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*r*á*n*k*i
@@ -7531,6 +7637,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*r*í*n*k*a*n
 EAFLThVoicing [no-change]: *d*r*í*n*k*a*n
 PWGmcDentalHardening [no-change]: *d*r*í*n*k*a*n
 FW [no-change]: *d*r*í*n*k*a*n
+LabOpenLoss [no-change]: *d*r*í*n*k*a*n
+LabJoin [no-change]: *d*r*í*n*k*a*n
 PNWGmcILowering [no-change]: *d*r*í*n*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *d*r*í*n*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*r*í*n*k*a*n
@@ -7672,6 +7780,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*r*ḯ*b*a*n
 EAFLThVoicing [no-change]: *d*r*ḯ*b*a*n
 PWGmcDentalHardening [no-change]: *d*r*ḯ*b*a*n
 FW [no-change]: *d*r*ḯ*b*a*n
+LabOpenLoss [no-change]: *d*r*ḯ*b*a*n
+LabJoin [no-change]: *d*r*ḯ*b*a*n
 PNWGmcILowering [no-change]: *d*r*ḯ*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *d*r*ḯ*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*r*ḯ*b*a*n
@@ -7813,6 +7923,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *é*r*θ*ǭ
 EAFLThVoicing [no-change]: *é*r*θ*ǭ
 PWGmcDentalHardening [no-change]: *é*r*θ*ǭ
 FW [no-change]: *é*r*θ*ǭ
+LabOpenLoss [no-change]: *é*r*θ*ǭ
+LabJoin [no-change]: *é*r*θ*ǭ
 PNWGmcILowering [no-change]: *é*r*θ*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *é*r*θ*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *é*r*θ*ǭ
@@ -7954,6 +8066,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *é*t*a*n
 EAFLThVoicing [no-change]: *é*t*a*n
 PWGmcDentalHardening [no-change]: *é*t*a*n
 FW [no-change]: *é*t*a*n
+LabOpenLoss [no-change]: *é*t*a*n
+LabJoin [no-change]: *é*t*a*n
 PNWGmcILowering [no-change]: *é*t*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *é*t*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *é*t*a*n
@@ -8095,6 +8209,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *ā*l
 EAFLThVoicing [no-change]: *ā*l
 PWGmcDentalHardening [no-change]: *ā*l
 FW [no-change]: *ā*l
+LabOpenLoss [no-change]: *ā*l
+LabJoin [no-change]: *ā*l
 PNWGmcILowering [no-change]: *ā*l
 PNWGmcStressedMonosyllableORaising [no-change]: *ā*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *ā*l
@@ -8236,6 +8352,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*l*l*a*n
 EAFLThVoicing [no-change]: *f*á*l*l*a*n
 PWGmcDentalHardening [no-change]: *f*á*l*l*a*n
 FW [no-change]: *f*á*l*l*a*n
+LabOpenLoss [no-change]: *f*á*l*l*a*n
+LabJoin [no-change]: *f*á*l*l*a*n
 PNWGmcILowering [no-change]: *f*á*l*l*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*l*l*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*l*l*a*n
@@ -8378,6 +8496,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*r*a*n
 EAFLThVoicing [no-change]: *f*á*r*a*n
 PWGmcDentalHardening [no-change]: *f*á*r*a*n
 FW [no-change]: *f*á*r*a*n
+LabOpenLoss [no-change]: *f*á*r*a*n
+LabJoin [no-change]: *f*á*r*a*n
 PNWGmcILowering [no-change]: *f*á*r*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*r*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*r*a*n
@@ -8519,6 +8639,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*d*ē*r
 EAFLThVoicing [no-change]: *f*á*d*ē*r
 PWGmcDentalHardening [no-change]: *f*á*d*ē*r
 FW [no-change]: *f*á*d*ē*r
+LabOpenLoss [no-change]: *f*á*d*ē*r
+LabJoin [no-change]: *f*á*d*ē*r
 PNWGmcILowering [no-change]: *f*á*d*ē*r
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*d*ē*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*d*ē*r
@@ -8661,6 +8783,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*é*l*l
 EAFLThVoicing [no-change]: *f*é*l*l
 PWGmcDentalHardening [no-change]: *f*é*l*l
 FW [no-change]: *f*é*l*l
+LabOpenLoss [no-change]: *f*é*l*l
+LabJoin [no-change]: *f*é*l*l
 PNWGmcILowering [no-change]: *f*é*l*l
 PNWGmcStressedMonosyllableORaising [no-change]: *f*é*l*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*é*l*l
@@ -8803,6 +8927,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*r*n
 EAFLThVoicing [no-change]: *f*á*r*n
 PWGmcDentalHardening [no-change]: *f*á*r*n
 FW [no-change]: *f*á*r*n
+LabOpenLoss [no-change]: *f*á*r*n
+LabJoin [no-change]: *f*á*r*n
 PNWGmcILowering [no-change]: *f*á*r*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*r*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*r*n
@@ -8945,6 +9071,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*n*d*i
 EAFLThVoicing [no-change]: *b*á*n*d*i
 PWGmcDentalHardening [no-change]: *b*á*n*d*i
 FW [no-change]: *b*á*n*d*i
+LabOpenLoss [no-change]: *b*á*n*d*i
+LabJoin [no-change]: *b*á*n*d*i
 PNWGmcILowering [no-change]: *b*á*n*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*n*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*n*d*i
@@ -9087,6 +9215,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*é*l*θ*u
 EAFLThVoicing: *f*é*l*d*u
 PWGmcDentalHardening [no-change]: *f*é*l*d*u
 FW [no-change]: *f*é*l*d*u
+LabOpenLoss [no-change]: *f*é*l*d*u
+LabJoin [no-change]: *f*é*l*d*u
 PNWGmcILowering [no-change]: *f*é*l*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *f*é*l*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*é*l*d*u
@@ -9228,6 +9358,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*é*x*t*a*n
 EAFLThVoicing [no-change]: *f*é*x*t*a*n
 PWGmcDentalHardening [no-change]: *f*é*x*t*a*n
 FW [no-change]: *f*é*x*t*a*n
+LabOpenLoss [no-change]: *f*é*x*t*a*n
+LabJoin [no-change]: *f*é*x*t*a*n
 PNWGmcILowering [no-change]: *f*é*x*t*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*é*x*t*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*é*x*t*a*n
@@ -9370,6 +9502,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ḯ*x
 EAFLThVoicing [no-change]: *s*ḯ*x
 PWGmcDentalHardening [no-change]: *s*ḯ*x
 FW [no-change]: *s*ḯ*x
+LabOpenLoss [no-change]: *s*ḯ*x
+LabJoin [no-change]: *s*ḯ*x
 PNWGmcILowering [no-change]: *s*ḯ*x
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ḯ*x
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ḯ*x
@@ -9512,6 +9646,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ū*l*i*θ*ǭ
 EAFLThVoicing [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcDentalHardening [no-change]: *f*ū*l*i*θ*ǭ
 FW [no-change]: *f*ū*l*i*θ*ǭ
+LabOpenLoss [no-change]: *f*ū*l*i*θ*ǭ
+LabJoin [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcILowering [no-change]: *f*ū*l*i*θ*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ū*l*i*θ*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ū*l*i*θ*ǭ
@@ -9653,6 +9789,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*í*n*g*r
 EAFLThVoicing [no-change]: *f*í*n*g*r
 PWGmcDentalHardening [no-change]: *f*í*n*g*r
 FW [no-change]: *f*í*n*g*r
+LabOpenLoss [no-change]: *f*í*n*g*r
+LabJoin [no-change]: *f*í*n*g*r
 PNWGmcILowering [no-change]: *f*í*n*g*r
 PNWGmcStressedMonosyllableORaising [no-change]: *f*í*n*g*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*í*n*g*r
@@ -9794,6 +9932,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*í*s*k
 EAFLThVoicing [no-change]: *f*í*s*k
 PWGmcDentalHardening [no-change]: *f*í*s*k
 FW [no-change]: *f*í*s*k
+LabOpenLoss [no-change]: *f*í*s*k
+LabJoin [no-change]: *f*í*s*k
 PNWGmcILowering [no-change]: *f*í*s*k
 PNWGmcStressedMonosyllableORaising [no-change]: *f*í*s*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*í*s*k
@@ -9935,6 +10075,8 @@ PNWGmcPreconsonantalXLoss: *f*ū*s*t*i
 EAFLThVoicing [no-change]: *f*ū*s*t*i
 PWGmcDentalHardening [no-change]: *f*ū*s*t*i
 FW [no-change]: *f*ū*s*t*i
+LabOpenLoss [no-change]: *f*ū*s*t*i
+LabJoin [no-change]: *f*ū*s*t*i
 PNWGmcILowering [no-change]: *f*ū*s*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ū*s*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ū*s*t*i
@@ -10077,6 +10219,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*á*s*k*ō*n
 EAFLThVoicing [no-change]: *f*l*á*s*k*ō*n
 PWGmcDentalHardening [no-change]: *f*l*á*s*k*ō*n
 FW [no-change]: *f*l*á*s*k*ō*n
+LabOpenLoss [no-change]: *f*l*á*s*k*ō*n
+LabJoin [no-change]: *f*l*á*s*k*ō*n
 PNWGmcILowering [no-change]: *f*l*á*s*k*ō*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*á*s*k*ō*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*á*s*k*ō*n
@@ -10218,6 +10362,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*á*x*s
 EAFLThVoicing [no-change]: *f*l*á*x*s
 PWGmcDentalHardening [no-change]: *f*l*á*x*s
 FW [no-change]: *f*l*á*x*s
+LabOpenLoss [no-change]: *f*l*á*x*s
+LabJoin [no-change]: *f*l*á*x*s
 PNWGmcILowering [no-change]: *f*l*á*x*s
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*á*x*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*á*x*s
@@ -10359,6 +10505,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*áu*x
 EAFLThVoicing [no-change]: *f*l*áu*x
 PWGmcDentalHardening [no-change]: *f*l*áu*x
 FW [no-change]: *f*l*áu*x
+LabOpenLoss [no-change]: *f*l*áu*x
+LabJoin [no-change]: *f*l*áu*x
 PNWGmcILowering [no-change]: *f*l*áu*x
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*áu*x
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*áu*x
@@ -10500,6 +10648,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*éu*x*a*n
 EAFLThVoicing [no-change]: *f*l*éu*x*a*n
 PWGmcDentalHardening [no-change]: *f*l*éu*x*a*n
 FW [no-change]: *f*l*éu*x*a*n
+LabOpenLoss [no-change]: *f*l*éu*x*a*n
+LabJoin [no-change]: *f*l*éu*x*a*n
 PNWGmcILowering [no-change]: *f*l*éu*x*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*éu*x*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*éu*x*a*n
@@ -10641,6 +10791,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*ái*s*k*i
 EAFLThVoicing [no-change]: *f*l*ái*s*k*i
 PWGmcDentalHardening [no-change]: *f*l*ái*s*k*i
 FW [no-change]: *f*l*ái*s*k*i
+LabOpenLoss [no-change]: *f*l*ái*s*k*i
+LabJoin [no-change]: *f*l*ái*s*k*i
 PNWGmcILowering [no-change]: *f*l*ái*s*k*i
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*ái*s*k*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*ái*s*k*i
@@ -10782,6 +10934,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*ō*d*u
 EAFLThVoicing [no-change]: *f*l*ō*d*u
 PWGmcDentalHardening [no-change]: *f*l*ō*d*u
 FW [no-change]: *f*l*ō*d*u
+LabOpenLoss [no-change]: *f*l*ō*d*u
+LabJoin [no-change]: *f*l*ō*d*u
 PNWGmcILowering [no-change]: *f*l*ō*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*ō*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*ō*d*u
@@ -10924,6 +11078,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*l*éu*g*a*n
 EAFLThVoicing [no-change]: *f*l*éu*g*a*n
 PWGmcDentalHardening [no-change]: *f*l*éu*g*a*n
 FW [no-change]: *f*l*éu*g*a*n
+LabOpenLoss [no-change]: *f*l*éu*g*a*n
+LabJoin [no-change]: *f*l*éu*g*a*n
 PNWGmcILowering [no-change]: *f*l*éu*g*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*l*éu*g*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*l*éu*g*a*n
@@ -11065,6 +11221,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ó*l*ô
 EAFLThVoicing [no-change]: *f*ó*l*ô
 PWGmcDentalHardening [no-change]: *f*ó*l*ô
 FW [no-change]: *f*ó*l*ô
+LabOpenLoss [no-change]: *f*ó*l*ô
+LabJoin [no-change]: *f*ó*l*ô
 PNWGmcILowering [no-change]: *f*ó*l*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ó*l*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ó*l*ô
@@ -11206,6 +11364,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ō*d*r
 EAFLThVoicing [no-change]: *f*ō*d*r
 PWGmcDentalHardening [no-change]: *f*ō*d*r
 FW [no-change]: *f*ō*d*r
+LabOpenLoss [no-change]: *f*ō*d*r
+LabJoin [no-change]: *f*ō*d*r
 PNWGmcILowering [no-change]: *f*ō*d*r
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ō*d*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ō*d*r
@@ -11347,6 +11507,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*l*θ*a*n
 EAFLThVoicing: *f*á*l*d*a*n
 PWGmcDentalHardening [no-change]: *f*á*l*d*a*n
 FW [no-change]: *f*á*l*d*a*n
+LabOpenLoss [no-change]: *f*á*l*d*a*n
+LabJoin [no-change]: *f*á*l*d*a*n
 PNWGmcILowering [no-change]: *f*á*l*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*l*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*l*d*a*n
@@ -11488,6 +11650,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ó*l*k
 EAFLThVoicing [no-change]: *f*ó*l*k
 PWGmcDentalHardening [no-change]: *f*ó*l*k
 FW [no-change]: *f*ó*l*k
+LabOpenLoss [no-change]: *f*ó*l*k
+LabJoin [no-change]: *f*ó*l*k
 PNWGmcILowering [no-change]: *f*ó*l*k
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ó*l*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ó*l*k
@@ -11630,6 +11794,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*éu*s*a*n
 EAFLThVoicing [no-change]: *l*éu*s*a*n
 PWGmcDentalHardening [no-change]: *l*éu*s*a*n
 FW [no-change]: *l*éu*s*a*n
+LabOpenLoss [no-change]: *l*éu*s*a*n
+LabJoin [no-change]: *l*éu*s*a*n
 PNWGmcILowering [no-change]: *l*éu*s*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*éu*s*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*éu*s*a*n
@@ -11771,6 +11937,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*éu*w*a*r
 EAFLThVoicing [no-change]: *f*éu*w*a*r
 PWGmcDentalHardening [no-change]: *f*éu*w*a*r
 FW [no-change]: *f*éu*w*a*r
+LabOpenLoss [no-change]: *f*éu*w*a*r
+LabJoin [no-change]: *f*éu*w*a*r
 PNWGmcILowering [no-change]: *f*éu*w*a*r
 PNWGmcStressedMonosyllableORaising [no-change]: *f*éu*w*a*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*éu*w*a*r
@@ -11912,6 +12080,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ó*x*s
 EAFLThVoicing [no-change]: *f*ó*x*s
 PWGmcDentalHardening [no-change]: *f*ó*x*s
 FW [no-change]: *f*ó*x*s
+LabOpenLoss [no-change]: *f*ó*x*s
+LabJoin [no-change]: *f*ó*x*s
 PNWGmcILowering [no-change]: *f*ó*x*s
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ó*x*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ó*x*s
@@ -12053,6 +12223,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*r*éu*s*a*n
 EAFLThVoicing [no-change]: *f*r*éu*s*a*n
 PWGmcDentalHardening [no-change]: *f*r*éu*s*a*n
 FW [no-change]: *f*r*éu*s*a*n
+LabOpenLoss [no-change]: *f*r*éu*s*a*n
+LabJoin [no-change]: *f*r*éu*s*a*n
 PNWGmcILowering [no-change]: *f*r*éu*s*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*r*éu*s*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*r*éu*s*a*n
@@ -12194,6 +12366,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*r*íu*n*d
 EAFLThVoicing [no-change]: *f*r*íu*n*d
 PWGmcDentalHardening [no-change]: *f*r*íu*n*d
 FW [no-change]: *f*r*íu*n*d
+LabOpenLoss [no-change]: *f*r*íu*n*d
+LabJoin [no-change]: *f*r*íu*n*d
 PNWGmcILowering [no-change]: *f*r*íu*n*d
 PNWGmcStressedMonosyllableORaising [no-change]: *f*r*íu*n*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*r*íu*n*d
@@ -12335,6 +12509,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*r*ó*s*t
 EAFLThVoicing [no-change]: *f*r*ó*s*t
 PWGmcDentalHardening [no-change]: *f*r*ó*s*t
 FW [no-change]: *f*r*ó*s*t
+LabOpenLoss [no-change]: *f*r*ó*s*t
+LabJoin [no-change]: *f*r*ó*s*t
 PNWGmcILowering [no-change]: *f*r*ó*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *f*r*ó*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*r*ó*s*t
@@ -12476,6 +12652,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ú*r*x
 EAFLThVoicing [no-change]: *f*ú*r*x
 PWGmcDentalHardening [no-change]: *f*ú*r*x
 FW [no-change]: *f*ú*r*x
+LabOpenLoss [no-change]: *f*ú*r*x
+LabJoin [no-change]: *f*ú*r*x
 PNWGmcILowering [no-change]: *f*ú*r*x
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ú*r*x
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ú*r*x
@@ -12618,6 +12796,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*n*g
 EAFLThVoicing [no-change]: *g*á*n*g
 PWGmcDentalHardening [no-change]: *g*á*n*g
 FW [no-change]: *g*á*n*g
+LabOpenLoss [no-change]: *g*á*n*g
+LabJoin [no-change]: *g*á*n*g
 PNWGmcILowering [no-change]: *g*á*n*g
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*n*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*n*g
@@ -12759,6 +12939,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*ái*s*t
 EAFLThVoicing [no-change]: *g*ái*s*t
 PWGmcDentalHardening [no-change]: *g*ái*s*t
 FW [no-change]: *g*ái*s*t
+LabOpenLoss [no-change]: *g*ái*s*t
+LabJoin [no-change]: *g*ái*s*t
 PNWGmcILowering [no-change]: *g*ái*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *g*ái*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*ái*s*t
@@ -12901,6 +13083,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*í*f*t*i
 EAFLThVoicing [no-change]: *g*í*f*t*i
 PWGmcDentalHardening [no-change]: *g*í*f*t*i
 FW [no-change]: *g*í*f*t*i
+LabOpenLoss [no-change]: *g*í*f*t*i
+LabJoin [no-change]: *g*í*f*t*i
 PNWGmcILowering [no-change]: *g*í*f*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *g*í*f*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*í*f*t*i
@@ -13043,6 +13227,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*é*b*a*n
 EAFLThVoicing [no-change]: *g*é*b*a*n
 PWGmcDentalHardening [no-change]: *g*é*b*a*n
 FW [no-change]: *g*é*b*a*n
+LabOpenLoss [no-change]: *g*é*b*a*n
+LabJoin [no-change]: *g*é*b*a*n
 PNWGmcILowering [no-change]: *g*é*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *g*é*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*é*b*a*n
@@ -13184,6 +13370,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*ó*d
 EAFLThVoicing [no-change]: *g*ó*d
 PWGmcDentalHardening [no-change]: *g*ó*d
 FW [no-change]: *g*ó*d
+LabOpenLoss [no-change]: *g*ó*d
+LabJoin [no-change]: *g*ó*d
 PNWGmcILowering [no-change]: *g*ó*d
 PNWGmcStressedMonosyllableORaising [no-change]: *g*ó*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*ó*d
@@ -13326,6 +13514,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*ó*l*θ
 EAFLThVoicing: *g*ó*l*d
 PWGmcDentalHardening [no-change]: *g*ó*l*d
 FW [no-change]: *g*ó*l*d
+LabOpenLoss [no-change]: *g*ó*l*d
+LabJoin [no-change]: *g*ó*l*d
 PNWGmcILowering [no-change]: *g*ó*l*d
 PNWGmcStressedMonosyllableORaising [no-change]: *g*ó*l*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*ó*l*d
@@ -13467,6 +13657,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*n*s
 EAFLThVoicing [no-change]: *g*á*n*s
 PWGmcDentalHardening [no-change]: *g*á*n*s
 FW [no-change]: *g*á*n*s
+LabOpenLoss [no-change]: *g*á*n*s
+LabJoin [no-change]: *g*á*n*s
 PNWGmcILowering [no-change]: *g*á*n*s
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*n*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*n*s
@@ -13608,6 +13800,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*r*á*s
 EAFLThVoicing [no-change]: *g*r*á*s
 PWGmcDentalHardening [no-change]: *g*r*á*s
 FW [no-change]: *g*r*á*s
+LabOpenLoss [no-change]: *g*r*á*s
+LabJoin [no-change]: *g*r*á*s
 PNWGmcILowering [no-change]: *g*r*á*s
 PNWGmcStressedMonosyllableORaising [no-change]: *g*r*á*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*r*á*s
@@ -13750,6 +13944,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*r*á*b*a*n
 EAFLThVoicing [no-change]: *g*r*á*b*a*n
 PWGmcDentalHardening [no-change]: *g*r*á*b*a*n
 FW [no-change]: *g*r*á*b*a*n
+LabOpenLoss [no-change]: *g*r*á*b*a*n
+LabJoin [no-change]: *g*r*á*b*a*n
 PNWGmcILowering [no-change]: *g*r*á*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *g*r*á*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*r*á*b*a*n
@@ -13891,6 +14087,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*r*ḯ*p*a*n
 EAFLThVoicing [no-change]: *g*r*ḯ*p*a*n
 PWGmcDentalHardening [no-change]: *g*r*ḯ*p*a*n
 FW [no-change]: *g*r*ḯ*p*a*n
+LabOpenLoss [no-change]: *g*r*ḯ*p*a*n
+LabJoin [no-change]: *g*r*ḯ*p*a*n
 PNWGmcILowering [no-change]: *g*r*ḯ*p*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *g*r*ḯ*p*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*r*ḯ*p*a*n
@@ -14032,6 +14230,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*r*ú*n*d*u
 EAFLThVoicing [no-change]: *g*r*ú*n*d*u
 PWGmcDentalHardening [no-change]: *g*r*ú*n*d*u
 FW [no-change]: *g*r*ú*n*d*u
+LabOpenLoss [no-change]: *g*r*ú*n*d*u
+LabJoin [no-change]: *g*r*ú*n*d*u
 PNWGmcILowering [no-change]: *g*r*ú*n*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *g*r*ú*n*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*r*ú*n*d*u
@@ -14174,6 +14374,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*s*t*i
 EAFLThVoicing [no-change]: *g*á*s*t*i
 PWGmcDentalHardening [no-change]: *g*á*s*t*i
 FW [no-change]: *g*á*s*t*i
+LabOpenLoss [no-change]: *g*á*s*t*i
+LabJoin [no-change]: *g*á*s*t*i
 PNWGmcILowering [no-change]: *g*á*s*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*s*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*s*t*i
@@ -14315,6 +14517,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*l
 EAFLThVoicing [no-change]: *x*á*g*l
 PWGmcDentalHardening [no-change]: *x*á*g*l
 FW [no-change]: *x*á*g*l
+LabOpenLoss [no-change]: *x*á*g*l
+LabJoin [no-change]: *x*á*g*l
 PNWGmcILowering [no-change]: *x*á*g*l
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*g*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*g*l
@@ -14457,6 +14661,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ā*r
 EAFLThVoicing [no-change]: *x*ā*r
 PWGmcDentalHardening [no-change]: *x*ā*r
 FW [no-change]: *x*ā*r
+LabOpenLoss [no-change]: *x*ā*r
+LabJoin [no-change]: *x*ā*r
 PNWGmcILowering [no-change]: *x*ā*r
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ā*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ā*r
@@ -14598,6 +14804,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*l*l*u
 EAFLThVoicing [no-change]: *x*á*l*l*u
 PWGmcDentalHardening [no-change]: *x*á*l*l*u
 FW [no-change]: *x*á*l*l*u
+LabOpenLoss [no-change]: *x*á*l*l*u
+LabJoin [no-change]: *x*á*l*l*u
 PNWGmcILowering [no-change]: *x*á*l*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*l*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*l*l*u
@@ -14739,6 +14947,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*n*d*u
 EAFLThVoicing [no-change]: *x*á*n*d*u
 PWGmcDentalHardening [no-change]: *x*á*n*d*u
 FW [no-change]: *x*á*n*d*u
+LabOpenLoss [no-change]: *x*á*n*d*u
+LabJoin [no-change]: *x*á*n*d*u
 PNWGmcILowering [no-change]: *x*á*n*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*n*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*n*d*u
@@ -14881,6 +15091,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*n*d*l*ō*j*a*n
 EAFLThVoicing [no-change]: *x*á*n*d*l*ō*j*a*n
 PWGmcDentalHardening [no-change]: *x*á*n*d*l*ō*j*a*n
 FW [no-change]: *x*á*n*d*l*ō*j*a*n
+LabOpenLoss [no-change]: *x*á*n*d*l*ō*j*a*n
+LabJoin [no-change]: *x*á*n*d*l*ō*j*a*n
 PNWGmcILowering [no-change]: *x*á*n*d*l*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*n*d*l*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*n*d*l*ō*j*a*n
@@ -15022,6 +15234,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*r*m
 EAFLThVoicing [no-change]: *x*á*r*m
 PWGmcDentalHardening [no-change]: *x*á*r*m
 FW [no-change]: *x*á*r*m
+LabOpenLoss [no-change]: *x*á*r*m
+LabJoin [no-change]: *x*á*r*m
 PNWGmcILowering [no-change]: *x*á*r*m
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*r*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*r*m
@@ -15164,6 +15378,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*r*b*i*s*t*u
 EAFLThVoicing [no-change]: *x*á*r*b*i*s*t*u
 PWGmcDentalHardening [no-change]: *x*á*r*b*i*s*t*u
 FW [no-change]: *x*á*r*b*i*s*t*u
+LabOpenLoss [no-change]: *x*á*r*b*i*s*t*u
+LabJoin [no-change]: *x*á*r*b*i*s*t*u
 PNWGmcILowering [no-change]: *x*á*r*b*i*s*t*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*r*b*i*s*t*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*r*b*i*s*t*u
@@ -15305,6 +15521,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*ô
 EAFLThVoicing [no-change]: *x*á*g*ô
 PWGmcDentalHardening [no-change]: *x*á*g*ô
 FW [no-change]: *x*á*g*ô
+LabOpenLoss [no-change]: *x*á*g*ô
+LabJoin [no-change]: *x*á*g*ô
 PNWGmcILowering [no-change]: *x*á*g*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*g*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*g*ô
@@ -15446,6 +15664,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*b*u*k
 EAFLThVoicing [no-change]: *x*á*b*u*k
 PWGmcDentalHardening [no-change]: *x*á*b*u*k
 FW [no-change]: *x*á*b*u*k
+LabOpenLoss [no-change]: *x*á*b*u*k
+LabJoin [no-change]: *x*á*b*u*k
 PNWGmcILowering [no-change]: *x*á*b*u*k
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*b*u*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*b*u*k
@@ -15587,6 +15807,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*w*i
 EAFLThVoicing [no-change]: *x*á*w*i
 PWGmcDentalHardening [no-change]: *x*á*w*i
 FW [no-change]: *x*á*w*i
+LabOpenLoss [no-change]: *x*á*w*i
+LabJoin [no-change]: *x*á*w*i
 PNWGmcILowering [no-change]: *x*á*w*i
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*w*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*w*i
@@ -15728,6 +15950,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*s*l
 EAFLThVoicing [no-change]: *x*á*s*l
 PWGmcDentalHardening [no-change]: *x*á*s*l
 FW [no-change]: *x*á*s*l
+LabOpenLoss [no-change]: *x*á*s*l
+LabJoin [no-change]: *x*á*s*l
 PNWGmcILowering [no-change]: *x*á*s*l
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*s*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*s*l
@@ -15869,6 +16093,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*áu*b*u*d
 EAFLThVoicing [no-change]: *x*áu*b*u*d
 PWGmcDentalHardening [no-change]: *x*áu*b*u*d
 FW [no-change]: *x*áu*b*u*d
+LabOpenLoss [no-change]: *x*áu*b*u*d
+LabJoin [no-change]: *x*áu*b*u*d
 PNWGmcILowering [no-change]: *x*áu*b*u*d
 PNWGmcStressedMonosyllableORaising [no-change]: *x*áu*b*u*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*áu*b*u*d
@@ -16010,6 +16236,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ái*l*i*j*a*n
 EAFLThVoicing [no-change]: *x*ái*l*i*j*a*n
 PWGmcDentalHardening [no-change]: *x*ái*l*i*j*a*n
 FW [no-change]: *x*ái*l*i*j*a*n
+LabOpenLoss [no-change]: *x*ái*l*i*j*a*n
+LabJoin [no-change]: *x*ái*l*i*j*a*n
 PNWGmcILowering [no-change]: *x*ái*l*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ái*l*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ái*l*i*j*a*n
@@ -16151,6 +16379,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*t*ǭ
 EAFLThVoicing [no-change]: *x*é*r*t*ǭ
 PWGmcDentalHardening [no-change]: *x*é*r*t*ǭ
 FW [no-change]: *x*é*r*t*ǭ
+LabOpenLoss [no-change]: *x*é*r*t*ǭ
+LabJoin [no-change]: *x*é*r*t*ǭ
 PNWGmcILowering [no-change]: *x*é*r*t*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*r*t*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*r*t*ǭ
@@ -16292,6 +16522,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*θ
 EAFLThVoicing [no-change]: *x*é*r*θ
 PWGmcDentalHardening [no-change]: *x*é*r*θ
 FW [no-change]: *x*é*r*θ
+LabOpenLoss [no-change]: *x*é*r*θ
+LabJoin [no-change]: *x*é*r*θ
 PNWGmcILowering [no-change]: *x*é*r*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*r*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*r*θ
@@ -16433,6 +16665,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ái*θ*i
 EAFLThVoicing [no-change]: *x*ái*θ*i
 PWGmcDentalHardening [no-change]: *x*ái*θ*i
 FW [no-change]: *x*ái*θ*i
+LabOpenLoss [no-change]: *x*ái*θ*i
+LabJoin [no-change]: *x*ái*θ*i
 PNWGmcILowering [no-change]: *x*ái*θ*i
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ái*θ*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ái*θ*i
@@ -16575,6 +16809,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*g*g*j*u
 EAFLThVoicing [no-change]: *x*á*g*g*j*u
 PWGmcDentalHardening [no-change]: *x*á*g*g*j*u
 FW [no-change]: *x*á*g*g*j*u
+LabOpenLoss [no-change]: *x*á*g*g*j*u
+LabJoin [no-change]: *x*á*g*g*j*u
 PNWGmcILowering [no-change]: *x*á*g*g*j*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*g*g*j*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*g*g*j*u
@@ -16717,6 +16953,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*m
 EAFLThVoicing [no-change]: *x*é*l*m
 PWGmcDentalHardening [no-change]: *x*é*l*m
 FW [no-change]: *x*é*l*m
+LabOpenLoss [no-change]: *x*é*l*m
+LabJoin [no-change]: *x*é*l*m
 PNWGmcILowering [no-change]: *x*é*l*m
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*l*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*l*m
@@ -16859,6 +17097,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*p*a*n
 EAFLThVoicing [no-change]: *x*é*l*p*a*n
 PWGmcDentalHardening [no-change]: *x*é*l*p*a*n
 FW [no-change]: *x*é*l*p*a*n
+LabOpenLoss [no-change]: *x*é*l*p*a*n
+LabJoin [no-change]: *x*é*l*p*a*n
 PNWGmcILowering [no-change]: *x*é*l*p*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*l*p*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*l*p*a*n
@@ -17000,6 +17240,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*l*p*u
 EAFLThVoicing [no-change]: *x*é*l*p*u
 PWGmcDentalHardening [no-change]: *x*é*l*p*u
 FW [no-change]: *x*é*l*p*u
+LabOpenLoss [no-change]: *x*é*l*p*u
+LabJoin [no-change]: *x*é*l*p*u
 PNWGmcILowering [no-change]: *x*é*l*p*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*l*p*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*l*p*u
@@ -17141,6 +17383,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*r*d*u
 EAFLThVoicing [no-change]: *x*é*r*d*u
 PWGmcDentalHardening [no-change]: *x*é*r*d*u
 FW [no-change]: *x*é*r*d*u
+LabOpenLoss [no-change]: *x*é*r*d*u
+LabJoin [no-change]: *x*é*r*d*u
 PNWGmcILowering [no-change]: *x*é*r*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*r*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*r*d*u
@@ -17282,6 +17526,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*áu*w*a*n
 EAFLThVoicing [no-change]: *x*áu*w*a*n
 PWGmcDentalHardening [no-change]: *x*áu*w*a*n
 FW [no-change]: *x*áu*w*a*n
+LabOpenLoss [no-change]: *x*áu*w*a*n
+LabJoin [no-change]: *x*áu*w*a*n
 PNWGmcILowering [no-change]: *x*áu*w*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*áu*w*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*áu*w*a*n
@@ -17424,6 +17670,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*n*d*j*u
 EAFLThVoicing [no-change]: *x*é*n*d*j*u
 PWGmcDentalHardening [no-change]: *x*é*n*d*j*u
 FW [no-change]: *x*é*n*d*j*u
+LabOpenLoss [no-change]: *x*é*n*d*j*u
+LabJoin [no-change]: *x*é*n*d*j*u
 PNWGmcILowering [no-change]: *x*é*n*d*j*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*n*d*j*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*n*d*j*u
@@ -17565,6 +17813,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ó*z*d
 EAFLThVoicing [no-change]: *x*ó*z*d
 PWGmcDentalHardening [no-change]: *x*ó*z*d
 FW [no-change]: *x*ó*z*d
+LabOpenLoss [no-change]: *x*ó*z*d
+LabJoin [no-change]: *x*ó*z*d
 PNWGmcILowering [no-change]: *x*ó*z*d
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ó*z*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ó*z*d
@@ -17707,6 +17957,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*l*d*a*n
 EAFLThVoicing [no-change]: *x*á*l*d*a*n
 PWGmcDentalHardening [no-change]: *x*á*l*d*a*n
 FW [no-change]: *x*á*l*d*a*n
+LabOpenLoss [no-change]: *x*á*l*d*a*n
+LabJoin [no-change]: *x*á*l*d*a*n
 PNWGmcILowering [no-change]: *x*á*l*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*l*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*l*d*a*n
@@ -17848,6 +18100,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ái*m
 EAFLThVoicing [no-change]: *x*ái*m
 PWGmcDentalHardening [no-change]: *x*ái*m
 FW [no-change]: *x*ái*m
+LabOpenLoss [no-change]: *x*ái*m
+LabJoin [no-change]: *x*ái*m
 PNWGmcILowering [no-change]: *x*ái*m
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ái*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ái*m
@@ -17989,6 +18243,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ú*n*a*g
 EAFLThVoicing [no-change]: *x*ú*n*a*g
 PWGmcDentalHardening [no-change]: *x*ú*n*a*g
 FW [no-change]: *x*ú*n*a*g
+LabOpenLoss [no-change]: *x*ú*n*a*g
+LabJoin [no-change]: *x*ú*n*a*g
 PNWGmcILowering [no-change]: *x*ú*n*a*g
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ú*n*a*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ú*n*a*g
@@ -18130,6 +18386,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ō*d
 EAFLThVoicing [no-change]: *x*ō*d
 PWGmcDentalHardening [no-change]: *x*ō*d
 FW [no-change]: *x*ō*d
+LabOpenLoss [no-change]: *x*ō*d
+LabJoin [no-change]: *x*ō*d
 PNWGmcILowering [no-change]: *x*ō*d
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ō*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ō*d
@@ -18271,6 +18529,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ō*f
 EAFLThVoicing [no-change]: *x*ō*f
 PWGmcDentalHardening [no-change]: *x*ō*f
 FW [no-change]: *x*ō*f
+LabOpenLoss [no-change]: *x*ō*f
+LabJoin [no-change]: *x*ō*f
 PNWGmcILowering [no-change]: *x*ō*f
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ō*f
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ō*f
@@ -18413,6 +18673,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ó*r*n
 EAFLThVoicing [no-change]: *x*ó*r*n
 PWGmcDentalHardening [no-change]: *x*ó*r*n
 FW [no-change]: *x*ó*r*n
+LabOpenLoss [no-change]: *x*ó*r*n
+LabJoin [no-change]: *x*ó*r*n
 PNWGmcILowering [no-change]: *x*ó*r*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ó*r*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ó*r*n
@@ -18554,6 +18816,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ú*n*d
 EAFLThVoicing [no-change]: *x*ú*n*d
 PWGmcDentalHardening [no-change]: *x*ú*n*d
 FW [no-change]: *x*ú*n*d
+LabOpenLoss [no-change]: *x*ú*n*d
+LabJoin [no-change]: *x*ú*n*d
 PNWGmcILowering [no-change]: *x*ú*n*d
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ú*n*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ú*n*d
@@ -18696,6 +18960,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*í*w*w*j*a*s
 EAFLThVoicing [no-change]: *x*í*w*w*j*a*s
 PWGmcDentalHardening [no-change]: *x*í*w*w*j*a*s
 FW [no-change]: *x*í*w*w*j*a*s
+LabOpenLoss [no-change]: *x*í*w*w*j*a*s
+LabJoin [no-change]: *x*í*w*w*j*a*s
 PNWGmcILowering [no-change]: *x*í*w*w*j*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *x*í*w*w*j*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*í*w*w*j*a*s
@@ -18838,6 +19104,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*ú*n*n*j*a*s
 EAFLThVoicing [no-change]: *k*ú*n*n*j*a*s
 PWGmcDentalHardening [no-change]: *k*ú*n*n*j*a*s
 FW [no-change]: *k*ú*n*n*j*a*s
+LabOpenLoss [no-change]: *k*ú*n*n*j*a*s
+LabJoin [no-change]: *k*ú*n*n*j*a*s
 PNWGmcILowering [no-change]: *k*ú*n*n*j*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *k*ú*n*n*j*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*ú*n*n*j*a*s
@@ -18979,6 +19247,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*d*a*n
 EAFLThVoicing [no-change]: *k*n*é*d*a*n
 PWGmcDentalHardening [no-change]: *k*n*é*d*a*n
 FW [no-change]: *k*n*é*d*a*n
+LabOpenLoss [no-change]: *k*n*é*d*a*n
+LabJoin [no-change]: *k*n*é*d*a*n
 PNWGmcILowering [no-change]: *k*n*é*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *k*n*é*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*n*é*d*a*n
@@ -19120,6 +19390,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*á*n*d
 EAFLThVoicing [no-change]: *l*á*n*d
 PWGmcDentalHardening [no-change]: *l*á*n*d
 FW [no-change]: *l*á*n*d
+LabOpenLoss [no-change]: *l*á*n*d
+LabJoin [no-change]: *l*á*n*d
 PNWGmcILowering [no-change]: *l*á*n*d
 PNWGmcStressedMonosyllableORaising [no-change]: *l*á*n*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*á*n*d
@@ -19261,6 +19533,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ái*s*t*i*j*a*n
 EAFLThVoicing [no-change]: *l*ái*s*t*i*j*a*n
 PWGmcDentalHardening [no-change]: *l*ái*s*t*i*j*a*n
 FW [no-change]: *l*ái*s*t*i*j*a*n
+LabOpenLoss [no-change]: *l*ái*s*t*i*j*a*n
+LabJoin [no-change]: *l*ái*s*t*i*j*a*n
 PNWGmcILowering [no-change]: *l*ái*s*t*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ái*s*t*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ái*s*t*i*j*a*n
@@ -19403,6 +19677,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ái*d*i*j*a*n
 EAFLThVoicing [no-change]: *l*ái*d*i*j*a*n
 PWGmcDentalHardening [no-change]: *l*ái*d*i*j*a*n
 FW [no-change]: *l*ái*d*i*j*a*n
+LabOpenLoss [no-change]: *l*ái*d*i*j*a*n
+LabJoin [no-change]: *l*ái*d*i*j*a*n
 PNWGmcILowering [no-change]: *l*ái*d*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ái*d*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ái*d*i*j*a*n
@@ -19544,6 +19820,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*áu*b
 EAFLThVoicing [no-change]: *l*áu*b
 PWGmcDentalHardening [no-change]: *l*áu*b
 FW [no-change]: *l*áu*b
+LabOpenLoss [no-change]: *l*áu*b
+LabJoin [no-change]: *l*áu*b
 PNWGmcILowering [no-change]: *l*áu*b
 PNWGmcStressedMonosyllableORaising [no-change]: *l*áu*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*áu*b
@@ -19686,6 +19964,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ō*j*a*n
 EAFLThVoicing [no-change]: *l*í*z*n*ō*j*a*n
 PWGmcDentalHardening [no-change]: *l*í*z*n*ō*j*a*n
 FW [no-change]: *l*í*z*n*ō*j*a*n
+LabOpenLoss [no-change]: *l*í*z*n*ō*j*a*n
+LabJoin [no-change]: *l*í*z*n*ō*j*a*n
 PNWGmcILowering: *l*é*z*n*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*é*z*n*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*é*z*n*ō*j*a*n
@@ -19827,6 +20107,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*é*θ*r
 EAFLThVoicing [no-change]: *l*é*θ*r
 PWGmcDentalHardening [no-change]: *l*é*θ*r
 FW [no-change]: *l*é*θ*r
+LabOpenLoss [no-change]: *l*é*θ*r
+LabJoin [no-change]: *l*é*θ*r
 PNWGmcILowering [no-change]: *l*é*θ*r
 PNWGmcStressedMonosyllableORaising [no-change]: *l*é*θ*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*é*θ*r
@@ -19968,6 +20250,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*áu*k
 EAFLThVoicing [no-change]: *l*áu*k
 PWGmcDentalHardening [no-change]: *l*áu*k
 FW [no-change]: *l*áu*k
+LabOpenLoss [no-change]: *l*áu*k
+LabJoin [no-change]: *l*áu*k
 PNWGmcILowering [no-change]: *l*áu*k
 PNWGmcStressedMonosyllableORaising [no-change]: *l*áu*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*áu*k
@@ -20109,6 +20393,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ā*t*a*n
 EAFLThVoicing [no-change]: *l*ā*t*a*n
 PWGmcDentalHardening [no-change]: *l*ā*t*a*n
 FW [no-change]: *l*ā*t*a*n
+LabOpenLoss [no-change]: *l*ā*t*a*n
+LabJoin [no-change]: *l*ā*t*a*n
 PNWGmcILowering [no-change]: *l*ā*t*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ā*t*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ā*t*a*n
@@ -20250,6 +20536,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ō*j*a*n
 EAFLThVoicing [no-change]: *l*í*k*k*ō*j*a*n
 PWGmcDentalHardening [no-change]: *l*í*k*k*ō*j*a*n
 FW [no-change]: *l*í*k*k*ō*j*a*n
+LabOpenLoss [no-change]: *l*í*k*k*ō*j*a*n
+LabJoin [no-change]: *l*í*k*k*ō*j*a*n
 PNWGmcILowering [no-change]: *l*í*k*k*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*k*k*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*k*k*ō*j*a*n
@@ -20392,6 +20680,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*l*í*d
 EAFLThVoicing [no-change]: *x*l*í*d
 PWGmcDentalHardening [no-change]: *x*l*í*d
 FW [no-change]: *x*l*í*d
+LabOpenLoss [no-change]: *x*l*í*d
+LabJoin [no-change]: *x*l*í*d
 PNWGmcILowering [no-change]: *x*l*í*d
 PNWGmcStressedMonosyllableORaising [no-change]: *x*l*í*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*l*í*d
@@ -20533,6 +20823,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*b
 EAFLThVoicing [no-change]: *l*ḯ*b
 PWGmcDentalHardening [no-change]: *l*ḯ*b
 FW [no-change]: *l*ḯ*b
+LabOpenLoss [no-change]: *l*ḯ*b
+LabJoin [no-change]: *l*ḯ*b
 PNWGmcILowering [no-change]: *l*ḯ*b
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ḯ*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ḯ*b
@@ -20675,6 +20967,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*éu*x*t*i*j*a*n
 EAFLThVoicing [no-change]: *l*éu*x*t*i*j*a*n
 PWGmcDentalHardening [no-change]: *l*éu*x*t*i*j*a*n
 FW [no-change]: *l*éu*x*t*i*j*a*n
+LabOpenLoss [no-change]: *l*éu*x*t*i*j*a*n
+LabJoin [no-change]: *l*éu*x*t*i*j*a*n
 PNWGmcILowering [no-change]: *l*éu*x*t*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *l*éu*x*t*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*éu*x*t*i*j*a*n
@@ -20816,6 +21110,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*m
 EAFLThVoicing [no-change]: *l*ḯ*m
 PWGmcDentalHardening [no-change]: *l*ḯ*m
 FW [no-change]: *l*ḯ*m
+LabOpenLoss [no-change]: *l*ḯ*m
+LabJoin [no-change]: *l*ḯ*m
 PNWGmcILowering [no-change]: *l*ḯ*m
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ḯ*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ḯ*m
@@ -20958,6 +21254,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*n*d*u
 EAFLThVoicing [no-change]: *l*í*n*d*u
 PWGmcDentalHardening [no-change]: *l*í*n*d*u
 FW [no-change]: *l*í*n*d*u
+LabOpenLoss [no-change]: *l*í*n*d*u
+LabJoin [no-change]: *l*í*n*d*u
 PNWGmcILowering [no-change]: *l*í*n*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*n*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*n*d*u
@@ -21099,6 +21397,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*n*ǭ
 EAFLThVoicing [no-change]: *l*ḯ*n*ǭ
 PWGmcDentalHardening [no-change]: *l*ḯ*n*ǭ
 FW [no-change]: *l*ḯ*n*ǭ
+LabOpenLoss [no-change]: *l*ḯ*n*ǭ
+LabJoin [no-change]: *l*ḯ*n*ǭ
 PNWGmcILowering [no-change]: *l*ḯ*n*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ḯ*n*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ḯ*n*ǭ
@@ -21240,6 +21540,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ḯ*s*t*ǭ
 EAFLThVoicing [no-change]: *l*ḯ*s*t*ǭ
 PWGmcDentalHardening [no-change]: *l*ḯ*s*t*ǭ
 FW [no-change]: *l*ḯ*s*t*ǭ
+LabOpenLoss [no-change]: *l*ḯ*s*t*ǭ
+LabJoin [no-change]: *l*ḯ*s*t*ǭ
 PNWGmcILowering [no-change]: *l*ḯ*s*t*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ḯ*s*t*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ḯ*s*t*ǭ
@@ -21382,6 +21684,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ū*t*i*l*u
 EAFLThVoicing [no-change]: *l*ū*t*i*l*u
 PWGmcDentalHardening [no-change]: *l*ū*t*i*l*u
 FW [no-change]: *l*ū*t*i*l*u
+LabOpenLoss [no-change]: *l*ū*t*i*l*u
+LabJoin [no-change]: *l*ū*t*i*l*u
 PNWGmcILowering [no-change]: *l*ū*t*i*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ū*t*i*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ū*t*i*l*u
@@ -21523,6 +21827,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*b*r*u
 EAFLThVoicing [no-change]: *l*í*b*r*u
 PWGmcDentalHardening [no-change]: *l*í*b*r*u
 FW [no-change]: *l*í*b*r*u
+LabOpenLoss [no-change]: *l*í*b*r*u
+LabJoin [no-change]: *l*í*b*r*u
 PNWGmcILowering [no-change]: *l*í*b*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*b*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*b*r*u
@@ -21665,6 +21971,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*áu*t*ī*n*u
 EAFLThVoicing [no-change]: *n*áu*t*ī*n*u
 PWGmcDentalHardening [no-change]: *n*áu*t*ī*n*u
 FW [no-change]: *n*áu*t*ī*n*u
+LabOpenLoss [no-change]: *n*áu*t*ī*n*u
+LabJoin [no-change]: *n*áu*t*ī*n*u
 PNWGmcILowering [no-change]: *n*áu*t*ī*n*u
 PNWGmcStressedMonosyllableORaising [no-change]: *n*áu*t*ī*n*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*áu*t*ī*n*u
@@ -21806,6 +22114,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ái*θ
 EAFLThVoicing [no-change]: *l*ái*θ
 PWGmcDentalHardening [no-change]: *l*ái*θ
 FW [no-change]: *l*ái*θ
+LabOpenLoss [no-change]: *l*ái*θ
+LabJoin [no-change]: *l*ái*θ
 PNWGmcILowering [no-change]: *l*ái*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ái*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ái*θ
@@ -21947,6 +22257,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ó*k
 EAFLThVoicing [no-change]: *l*ó*k
 PWGmcDentalHardening [no-change]: *l*ó*k
 FW [no-change]: *l*ó*k
+LabOpenLoss [no-change]: *l*ó*k
+LabJoin [no-change]: *l*ó*k
 PNWGmcILowering [no-change]: *l*ó*k
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ó*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ó*k
@@ -22088,6 +22400,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ó*k*k
 EAFLThVoicing [no-change]: *l*ó*k*k
 PWGmcDentalHardening [no-change]: *l*ó*k*k
 FW [no-change]: *l*ó*k*k
+LabOpenLoss [no-change]: *l*ó*k*k
+LabJoin [no-change]: *l*ó*k*k
 PNWGmcILowering [no-change]: *l*ó*k*k
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ó*k*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ó*k*k
@@ -22229,6 +22543,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ū*s
 EAFLThVoicing [no-change]: *l*ū*s
 PWGmcDentalHardening [no-change]: *l*ū*s
 FW [no-change]: *l*ū*s
+LabOpenLoss [no-change]: *l*ū*s
+LabJoin [no-change]: *l*ū*s
 PNWGmcILowering [no-change]: *l*ū*s
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ū*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ū*s
@@ -22370,6 +22686,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ú*s*t*u
 EAFLThVoicing [no-change]: *l*ú*s*t*u
 PWGmcDentalHardening [no-change]: *l*ú*s*t*u
 FW [no-change]: *l*ú*s*t*u
+LabOpenLoss [no-change]: *l*ú*s*t*u
+LabJoin [no-change]: *l*ú*s*t*u
 PNWGmcILowering [no-change]: *l*ú*s*t*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ú*s*t*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ú*s*t*u
@@ -22511,6 +22829,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*áu*g*u
 EAFLThVoicing [no-change]: *l*áu*g*u
 PWGmcDentalHardening [no-change]: *l*áu*g*u
 FW [no-change]: *l*áu*g*u
+LabOpenLoss [no-change]: *l*áu*g*u
+LabJoin [no-change]: *l*áu*g*u
 PNWGmcILowering [no-change]: *l*áu*g*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*áu*g*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*áu*g*u
@@ -22652,6 +22972,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ō*j*a*n
 EAFLThVoicing [no-change]: *m*á*k*ō*j*a*n
 PWGmcDentalHardening [no-change]: *m*á*k*ō*j*a*n
 FW [no-change]: *m*á*k*ō*j*a*n
+LabOpenLoss [no-change]: *m*á*k*ō*j*a*n
+LabJoin [no-change]: *m*á*k*ō*j*a*n
 PNWGmcILowering [no-change]: *m*á*k*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*k*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*k*ō*j*a*n
@@ -22793,6 +23115,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*l*t
 EAFLThVoicing [no-change]: *m*á*l*t
 PWGmcDentalHardening [no-change]: *m*á*l*t
 FW [no-change]: *m*á*l*t
+LabOpenLoss [no-change]: *m*á*l*t
+LabJoin [no-change]: *m*á*l*t
 PNWGmcILowering [no-change]: *m*á*l*t
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*l*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*l*t
@@ -22935,6 +23259,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*r*k*u
 EAFLThVoicing [no-change]: *m*á*r*k*u
 PWGmcDentalHardening [no-change]: *m*á*r*k*u
 FW [no-change]: *m*á*r*k*u
+LabOpenLoss [no-change]: *m*á*r*k*u
+LabJoin [no-change]: *m*á*r*k*u
 PNWGmcILowering [no-change]: *m*á*r*k*u
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*r*k*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*r*k*u
@@ -23076,6 +23402,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*s*t
 EAFLThVoicing [no-change]: *m*á*s*t
 PWGmcDentalHardening [no-change]: *m*á*s*t
 FW [no-change]: *m*á*s*t
+LabOpenLoss [no-change]: *m*á*s*t
+LabJoin [no-change]: *m*á*s*t
 PNWGmcILowering [no-change]: *m*á*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*s*t
@@ -23217,6 +23545,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*ā*l
 EAFLThVoicing [no-change]: *m*ā*l
 PWGmcDentalHardening [no-change]: *m*ā*l
 FW [no-change]: *m*ā*l
+LabOpenLoss [no-change]: *m*ā*l
+LabJoin [no-change]: *m*ā*l
 PNWGmcILowering [no-change]: *m*ā*l
 PNWGmcStressedMonosyllableORaising [no-change]: *m*ā*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*ā*l
@@ -23358,6 +23688,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*ái*n*i*j*a*n
 EAFLThVoicing [no-change]: *m*ái*n*i*j*a*n
 PWGmcDentalHardening [no-change]: *m*ái*n*i*j*a*n
 FW [no-change]: *m*ái*n*i*j*a*n
+LabOpenLoss [no-change]: *m*ái*n*i*j*a*n
+LabJoin [no-change]: *m*ái*n*i*j*a*n
 PNWGmcILowering [no-change]: *m*ái*n*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *m*ái*n*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*ái*n*i*j*a*n
@@ -23499,6 +23831,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*x*t*i
 EAFLThVoicing [no-change]: *m*á*x*t*i
 PWGmcDentalHardening [no-change]: *m*á*x*t*i
 FW [no-change]: *m*á*x*t*i
+LabOpenLoss [no-change]: *m*á*x*t*i
+LabJoin [no-change]: *m*á*x*t*i
 PNWGmcILowering [no-change]: *m*á*x*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*x*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*x*t*i
@@ -23641,6 +23975,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*é*l*u*k
 EAFLThVoicing [no-change]: *m*é*l*u*k
 PWGmcDentalHardening [no-change]: *m*é*l*u*k
 FW [no-change]: *m*é*l*u*k
+LabOpenLoss [no-change]: *m*é*l*u*k
+LabJoin [no-change]: *m*é*l*u*k
 PNWGmcILowering [no-change]: *m*é*l*u*k
 PNWGmcStressedMonosyllableORaising [no-change]: *m*é*l*u*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*é*l*u*k
@@ -23782,6 +24118,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*ā*n*ō*θ
 EAFLThVoicing [no-change]: *m*ā*n*ō*θ
 PWGmcDentalHardening [no-change]: *m*ā*n*ō*θ
 FW [no-change]: *m*ā*n*ō*θ
+LabOpenLoss [no-change]: *m*ā*n*ō*θ
+LabJoin [no-change]: *m*ā*n*ō*θ
 PNWGmcILowering [no-change]: *m*ā*n*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *m*ā*n*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*ā*n*ō*θ
@@ -23923,6 +24261,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*ō*d
 EAFLThVoicing [no-change]: *m*ō*d
 PWGmcDentalHardening [no-change]: *m*ō*d
 FW [no-change]: *m*ō*d
+LabOpenLoss [no-change]: *m*ō*d
+LabJoin [no-change]: *m*ō*d
 PNWGmcILowering [no-change]: *m*ō*d
 PNWGmcStressedMonosyllableORaising [no-change]: *m*ō*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*ō*d
@@ -24065,6 +24405,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*ō*d*ē*r
 EAFLThVoicing [no-change]: *m*ō*d*ē*r
 PWGmcDentalHardening [no-change]: *m*ō*d*ē*r
 FW [no-change]: *m*ō*d*ē*r
+LabOpenLoss [no-change]: *m*ō*d*ē*r
+LabJoin [no-change]: *m*ō*d*ē*r
 PNWGmcILowering [no-change]: *m*ō*d*ē*r
 PNWGmcStressedMonosyllableORaising [no-change]: *m*ō*d*ē*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*ō*d*ē*r
@@ -24206,6 +24548,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*g*l
 EAFLThVoicing [no-change]: *n*á*g*l
 PWGmcDentalHardening [no-change]: *n*á*g*l
 FW [no-change]: *n*á*g*l
+LabOpenLoss [no-change]: *n*á*g*l
+LabJoin [no-change]: *n*á*g*l
 PNWGmcILowering [no-change]: *n*á*g*l
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*g*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*g*l
@@ -24348,6 +24692,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*k*u*d
 EAFLThVoicing [no-change]: *n*á*k*u*d
 PWGmcDentalHardening [no-change]: *n*á*k*u*d
 FW [no-change]: *n*á*k*u*d
+LabOpenLoss [no-change]: *n*á*k*u*d
+LabJoin [no-change]: *n*á*k*u*d
 PNWGmcILowering [no-change]: *n*á*k*u*d
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*k*u*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*k*u*d
@@ -24489,6 +24835,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*m*ô
 EAFLThVoicing [no-change]: *n*á*m*ô
 PWGmcDentalHardening [no-change]: *n*á*m*ô
 FW [no-change]: *n*á*m*ô
+LabOpenLoss [no-change]: *n*á*m*ô
+LabJoin [no-change]: *n*á*m*ô
 PNWGmcILowering [no-change]: *n*á*m*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*m*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*m*ô
@@ -24630,6 +24978,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*b*u
 EAFLThVoicing [no-change]: *n*á*b*u
 PWGmcDentalHardening [no-change]: *n*á*b*u
 FW [no-change]: *n*á*b*u
+LabOpenLoss [no-change]: *n*á*b*u
+LabJoin [no-change]: *n*á*b*u
 PNWGmcILowering [no-change]: *n*á*b*u
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*b*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*b*u
@@ -24771,6 +25121,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*áu*d*i
 EAFLThVoicing [no-change]: *n*áu*d*i
 PWGmcDentalHardening [no-change]: *n*áu*d*i
 FW [no-change]: *n*áu*d*i
+LabOpenLoss [no-change]: *n*áu*d*i
+LabJoin [no-change]: *n*áu*d*i
 PNWGmcILowering [no-change]: *n*áu*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *n*áu*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*áu*d*i
@@ -24912,6 +25264,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*í*s*t
 EAFLThVoicing [no-change]: *n*í*s*t
 PWGmcDentalHardening [no-change]: *n*í*s*t
 FW [no-change]: *n*í*s*t
+LabOpenLoss [no-change]: *n*í*s*t
+LabJoin [no-change]: *n*í*s*t
 PNWGmcILowering: *n*é*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *n*é*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*é*s*t
@@ -25054,6 +25408,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*t*t*j*ē
 EAFLThVoicing [no-change]: *n*á*t*t*j*ē
 PWGmcDentalHardening [no-change]: *n*á*t*t*j*ē
 FW [no-change]: *n*á*t*t*j*ē
+LabOpenLoss [no-change]: *n*á*t*t*j*ē
+LabJoin [no-change]: *n*á*t*t*j*ē
 PNWGmcILowering [no-change]: *n*á*t*t*j*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*t*t*j*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*t*t*j*ē
@@ -25195,6 +25551,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*t*i*l*ǭ
 EAFLThVoicing [no-change]: *n*á*t*i*l*ǭ
 PWGmcDentalHardening [no-change]: *n*á*t*i*l*ǭ
 FW [no-change]: *n*á*t*i*l*ǭ
+LabOpenLoss [no-change]: *n*á*t*i*l*ǭ
+LabJoin [no-change]: *n*á*t*i*l*ǭ
 PNWGmcILowering [no-change]: *n*á*t*i*l*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*t*i*l*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*t*i*l*ǭ
@@ -25337,6 +25695,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*r*ǭ
 EAFLThVoicing [no-change]: *m*á*r*ǭ
 PWGmcDentalHardening [no-change]: *m*á*r*ǭ
 FW [no-change]: *m*á*r*ǭ
+LabOpenLoss [no-change]: *m*á*r*ǭ
+LabJoin [no-change]: *m*á*r*ǭ
 PNWGmcILowering [no-change]: *m*á*r*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*r*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*r*ǭ
@@ -25478,6 +25838,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*í*g*u*n
 EAFLThVoicing [no-change]: *n*í*g*u*n
 PWGmcDentalHardening [no-change]: *n*í*g*u*n
 FW [no-change]: *n*í*g*u*n
+LabOpenLoss [no-change]: *n*í*g*u*n
+LabJoin [no-change]: *n*í*g*u*n
 PNWGmcILowering [no-change]: *n*í*g*u*n
 PNWGmcStressedMonosyllableORaising [no-change]: *n*í*g*u*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*í*g*u*n
@@ -25619,6 +25981,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *ái*n
 EAFLThVoicing [no-change]: *ái*n
 PWGmcDentalHardening [no-change]: *ái*n
 FW [no-change]: *ái*n
+LabOpenLoss [no-change]: *ái*n
+LabJoin [no-change]: *ái*n
 PNWGmcILowering [no-change]: *ái*n
 PNWGmcStressedMonosyllableORaising [no-change]: *ái*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *ái*n
@@ -25760,6 +26124,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *ó*f*n
 EAFLThVoicing [no-change]: *ó*f*n
 PWGmcDentalHardening [no-change]: *ó*f*n
 FW [no-change]: *ó*f*n
+LabOpenLoss [no-change]: *ó*f*n
+LabJoin [no-change]: *ó*f*n
 PNWGmcILowering [no-change]: *ó*f*n
 PNWGmcStressedMonosyllableORaising [no-change]: *ó*f*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *ó*f*n
@@ -25901,6 +26267,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *ó*x*s*ô
 EAFLThVoicing [no-change]: *ó*x*s*ô
 PWGmcDentalHardening [no-change]: *ó*x*s*ô
 FW [no-change]: *ó*x*s*ô
+LabOpenLoss [no-change]: *ó*x*s*ô
+LabJoin [no-change]: *ó*x*s*ô
 PNWGmcILowering [no-change]: *ó*x*s*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *ó*x*s*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *ó*x*s*ô
@@ -26043,6 +26411,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*r*w*i*d*ē
 EAFLThVoicing [no-change]: *g*á*r*w*i*d*ē
 PWGmcDentalHardening [no-change]: *g*á*r*w*i*d*ē
 FW [no-change]: *g*á*r*w*i*d*ē
+LabOpenLoss [no-change]: *g*á*r*w*i*d*ē
+LabJoin [no-change]: *g*á*r*w*i*d*ē
 PNWGmcILowering [no-change]: *g*á*r*w*i*d*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*r*w*i*d*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*r*w*i*d*ē
@@ -26184,6 +26554,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*é*g*n
 EAFLThVoicing [no-change]: *r*é*g*n
 PWGmcDentalHardening [no-change]: *r*é*g*n
 FW [no-change]: *r*é*g*n
+LabOpenLoss [no-change]: *r*é*g*n
+LabJoin [no-change]: *r*é*g*n
 PNWGmcILowering [no-change]: *r*é*g*n
 PNWGmcStressedMonosyllableORaising [no-change]: *r*é*g*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*é*g*n
@@ -26325,6 +26697,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*é*g*n*a*b*ò*g*ô
 EAFLThVoicing [no-change]: *r*é*g*n*a*b*ò*g*ô
 PWGmcDentalHardening [no-change]: *r*é*g*n*a*b*ò*g*ô
 FW [no-change]: *r*é*g*n*a*b*ò*g*ô
+LabOpenLoss [no-change]: *r*é*g*n*a*b*ò*g*ô
+LabJoin [no-change]: *r*é*g*n*a*b*ò*g*ô
 PNWGmcILowering [no-change]: *r*é*g*n*a*b*ò*g*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *r*é*g*n*a*b*ò*g*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*é*g*n*a*b*ò*g*ô
@@ -26466,6 +26840,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*r*á*b*n
 EAFLThVoicing [no-change]: *x*r*á*b*n
 PWGmcDentalHardening [no-change]: *x*r*á*b*n
 FW [no-change]: *x*r*á*b*n
+LabOpenLoss [no-change]: *x*r*á*b*n
+LabJoin [no-change]: *x*r*á*b*n
 PNWGmcILowering [no-change]: *x*r*á*b*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*r*á*b*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*r*á*b*n
@@ -26607,6 +26983,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ā*d*a*n
 EAFLThVoicing [no-change]: *r*ā*d*a*n
 PWGmcDentalHardening [no-change]: *r*ā*d*a*n
 FW [no-change]: *r*ā*d*a*n
+LabOpenLoss [no-change]: *r*ā*d*a*n
+LabJoin [no-change]: *r*ā*d*a*n
 PNWGmcILowering [no-change]: *r*ā*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ā*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ā*d*a*n
@@ -26748,6 +27126,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ḯ*d*a*n
 EAFLThVoicing [no-change]: *r*ḯ*d*a*n
 PWGmcDentalHardening [no-change]: *r*ḯ*d*a*n
 FW [no-change]: *r*ḯ*d*a*n
+LabOpenLoss [no-change]: *r*ḯ*d*a*n
+LabJoin [no-change]: *r*ḯ*d*a*n
 PNWGmcILowering [no-change]: *r*ḯ*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ḯ*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ḯ*d*a*n
@@ -26889,6 +27269,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*í*n*d*u
 EAFLThVoicing [no-change]: *r*í*n*d*u
 PWGmcDentalHardening [no-change]: *r*í*n*d*u
 FW [no-change]: *r*í*n*d*u
+LabOpenLoss [no-change]: *r*í*n*d*u
+LabJoin [no-change]: *r*í*n*d*u
 PNWGmcILowering [no-change]: *r*í*n*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *r*í*n*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*í*n*d*u
@@ -27030,6 +27412,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ō*d*u
 EAFLThVoicing [no-change]: *r*ō*d*u
 PWGmcDentalHardening [no-change]: *r*ō*d*u
 FW [no-change]: *r*ō*d*u
+LabOpenLoss [no-change]: *r*ō*d*u
+LabJoin [no-change]: *r*ō*d*u
 PNWGmcILowering [no-change]: *r*ō*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ō*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ō*d*u
@@ -27171,6 +27555,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ū*m
 EAFLThVoicing [no-change]: *r*ū*m
 PWGmcDentalHardening [no-change]: *r*ū*m
 FW [no-change]: *r*ū*m
+LabOpenLoss [no-change]: *r*ū*m
+LabJoin [no-change]: *r*ū*m
 PNWGmcILowering [no-change]: *r*ū*m
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ū*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ū*m
@@ -27312,6 +27698,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ái*p
 EAFLThVoicing [no-change]: *r*ái*p
 PWGmcDentalHardening [no-change]: *r*ái*p
 FW [no-change]: *r*ái*p
+LabOpenLoss [no-change]: *r*ái*p
+LabJoin [no-change]: *r*ái*p
 PNWGmcILowering [no-change]: *r*ái*p
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ái*p
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ái*p
@@ -27453,6 +27841,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ō*θ*r
 EAFLThVoicing [no-change]: *r*ō*θ*r
 PWGmcDentalHardening [no-change]: *r*ō*θ*r
 FW [no-change]: *r*ō*θ*r
+LabOpenLoss [no-change]: *r*ō*θ*r
+LabJoin [no-change]: *r*ō*θ*r
 PNWGmcILowering [no-change]: *r*ō*θ*r
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ō*θ*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ō*θ*r
@@ -27594,6 +27984,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*í*n*n*a*n
 EAFLThVoicing [no-change]: *r*í*n*n*a*n
 PWGmcDentalHardening [no-change]: *r*í*n*n*a*n
 FW [no-change]: *r*í*n*n*a*n
+LabOpenLoss [no-change]: *r*í*n*n*a*n
+LabJoin [no-change]: *r*í*n*n*a*n
 PNWGmcILowering [no-change]: *r*í*n*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *r*í*n*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*í*n*n*a*n
@@ -27735,6 +28127,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ú*g*i
 EAFLThVoicing [no-change]: *r*ú*g*i
 PWGmcDentalHardening [no-change]: *r*ú*g*i
 FW [no-change]: *r*ú*g*i
+LabOpenLoss [no-change]: *r*ú*g*i
+LabJoin [no-change]: *r*ú*g*i
 PNWGmcILowering [no-change]: *r*ú*g*i
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ú*g*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ú*g*i
@@ -27876,6 +28270,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*é*g*l
 EAFLThVoicing [no-change]: *s*é*g*l
 PWGmcDentalHardening [no-change]: *s*é*g*l
 FW [no-change]: *s*é*g*l
+LabOpenLoss [no-change]: *s*é*g*l
+LabJoin [no-change]: *s*é*g*l
 PNWGmcILowering [no-change]: *s*é*g*l
 PNWGmcStressedMonosyllableORaising [no-change]: *s*é*g*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*g*l
@@ -28017,6 +28413,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*k*u
 EAFLThVoicing [no-change]: *s*á*k*u
 PWGmcDentalHardening [no-change]: *s*á*k*u
 FW [no-change]: *s*á*k*u
+LabOpenLoss [no-change]: *s*á*k*u
+LabJoin [no-change]: *s*á*k*u
 PNWGmcILowering [no-change]: *s*á*k*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*k*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*k*u
@@ -28158,6 +28556,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*l*t
 EAFLThVoicing [no-change]: *s*á*l*t
 PWGmcDentalHardening [no-change]: *s*á*l*t
 FW [no-change]: *s*á*l*t
+LabOpenLoss [no-change]: *s*á*l*t
+LabJoin [no-change]: *s*á*l*t
 PNWGmcILowering [no-change]: *s*á*l*t
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*l*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*l*t
@@ -28299,6 +28699,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*l*b*u
 EAFLThVoicing [no-change]: *s*á*l*b*u
 PWGmcDentalHardening [no-change]: *s*á*l*b*u
 FW [no-change]: *s*á*l*b*u
+LabOpenLoss [no-change]: *s*á*l*b*u
+LabJoin [no-change]: *s*á*l*b*u
 PNWGmcILowering [no-change]: *s*á*l*b*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*l*b*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*l*b*u
@@ -28440,6 +28842,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*áu*m
 EAFLThVoicing [no-change]: *s*áu*m
 PWGmcDentalHardening [no-change]: *s*áu*m
 FW [no-change]: *s*áu*m
+LabOpenLoss [no-change]: *s*áu*m
+LabJoin [no-change]: *s*áu*m
 PNWGmcILowering [no-change]: *s*áu*m
 PNWGmcStressedMonosyllableORaising [no-change]: *s*áu*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*áu*m
@@ -28582,6 +28986,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*w*a*n
 EAFLThVoicing [no-change]: *s*é*x*w*a*n
 PWGmcDentalHardening [no-change]: *s*é*x*w*a*n
 FW [no-change]: *s*é*x*w*a*n
+LabOpenLoss [no-change]: *s*é*x*w*a*n
+LabJoin [no-change]: *s*é*x*w*a*n
 PNWGmcILowering [no-change]: *s*é*x*w*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*é*x*w*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*x*w*a*n
@@ -28723,6 +29129,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ō*k*i*j*a*n
 EAFLThVoicing [no-change]: *s*ō*k*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*ō*k*i*j*a*n
 FW [no-change]: *s*ō*k*i*j*a*n
+LabOpenLoss [no-change]: *s*ō*k*i*j*a*n
+LabJoin [no-change]: *s*ō*k*i*j*a*n
 PNWGmcILowering [no-change]: *s*ō*k*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ō*k*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ō*k*i*j*a*n
@@ -28864,6 +29272,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*n*d*i*j*a*n
 EAFLThVoicing [no-change]: *s*á*n*d*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*á*n*d*i*j*a*n
 FW [no-change]: *s*á*n*d*i*j*a*n
+LabOpenLoss [no-change]: *s*á*n*d*i*j*a*n
+LabJoin [no-change]: *s*á*n*d*i*j*a*n
 PNWGmcILowering [no-change]: *s*á*n*d*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*n*d*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*n*d*i*j*a*n
@@ -28964,6 +29374,150 @@ OEWsPalatalGlide [no-change]: *s*e*n*d*a*n
 OldEnglishRemoveStars: sendan
 OldEnglishSurface [no-change]: sendan
 
+--- servant ---
+PROTO: *θéwaz
+EXPECTED: þēo
+OUTPUTS: þēo
+NOTE: Strong masculine nominative singular, Vespasian Psalter 108:28 (Sweet 1885 p.350), glossing servus as subject of the ensuing verb.
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *θ*é*w*a*z
+PGmcGmSimplification [no-change]: *θ*é*w*a*z
+PGmcNasalLossBeforeX [no-change]: *θ*é*w*a*z
+RootNounNomZLoss [no-change]: *θ*é*w*a*z
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *θ*é*w*a*z
+SC047FinalOi [no-change]: *θ*é*w*a*z
+PNWGmcAToUBeforeM [no-change]: *θ*é*w*a*z
+PNWGmcLongELowering [no-change]: *θ*é*w*a*z
+PNWGmcNStemNLoss [no-change]: *θ*é*w*a*z
+PNWGmcFinalHighShort [no-change]: *θ*é*w*a*z
+PWGmcEarlyIApocope [no-change]: *θ*é*w*a*z
+PWGmcFinalOrLowering [no-change]: *θ*é*w*a*z
+PWGmcCoronalWAssimilation [no-change]: *θ*é*w*a*z
+OEWWSimplification [no-change]: *θ*é*w*a*z
+PWGmcIjContraction [no-change]: *θ*é*w*a*z
+PNWGmcULowering [no-change]: *θ*é*w*a*z
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *θ*é*w*a*z
+PNWGmcFinalLongORaising [no-change]: *θ*é*w*a*z
+EAFFinalZDeletion: *θ*é*w*a
+PWGmcFinalBareALoss: *θ*é*w
+FON [no-change]: *θ*é*w
+OEHeavySyllableNasalApocope [no-change]: *θ*é*w
+FNG [no-change]: *θ*é*w
+PWGmcJGemination [no-change]: *θ*é*w
+EarlyDorsalWLossU [no-change]: *θ*é*w
+PWGmcSyllabicJ [no-change]: *θ*é*w
+PNWGmcPreconsonantalXLoss [no-change]: *θ*é*w
+EAFLThVoicing [no-change]: *θ*é*w
+PWGmcDentalHardening [no-change]: *θ*é*w
+FW: *θ*é*u
+LabOpenLoss [no-change]: *θ*é*u
+LabJoin: *θ*éu
+PNWGmcILowering [no-change]: *θ*éu
+PNWGmcStressedMonosyllableORaising [no-change]: *θ*éu
+PWGmcUnstressedWordFinalIApocope [no-change]: *θ*éu
+MonosyllabicFinalZLoss [no-change]: *θ*éu
+EAFRhotacism [no-change]: *θ*éu
+PNWGmcMnDissimilation [no-change]: *θ*éu
+EAFNasalSpirantLengthening [no-change]: *θ*éu
+EAFNasalSpirantLoss [no-change]: *θ*éu
+EAFHiatusWInsertion [no-change]: *θ*éu
+EAFLongANasalRounding [no-change]: *θ*éu
+EAFNasalizedLowRounding [no-change]: *θ*éu
+EAFLongAFronting [no-change]: *θ*éu
+OEStressFootContext [no-change]: *θ*éu
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *θ*éu
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *θ*éu
+OEAuBrightening [no-change]: *θ*éu
+OEEwLongDiphthong [no-change]: *θ*éu
+OEJWWSimplification [no-change]: *θ*éu
+OEJGlideIO [no-change]: *θ*éu
+OEDiphthongLeveling: *θ*ēo
+SC047NarrowAw [no-change]: *θ*ēo
+OECompoundLinkingSyncope [no-change]: *θ*ēo
+OEStripSecondaryStress [no-change]: *θ*ēo
+OEInterStressRaising [no-change]: *θ*ēo
+OEWICombinativeUUmlaut [no-change]: *θ*ēo
+NWGmcInStemNLoss [no-change]: *θ*ēo
+PWGmcSurvivingBimoricOUnrounding [no-change]: *θ*ēo
+EAFBrighteningUnstressed [no-change]: *θ*ēo
+EAFBrightening [no-change]: *θ*ēo
+EAFBrighteningLongFinal [no-change]: *θ*ēo
+OEBreaking [no-change]: *θ*ēo
+OEVelarFricativePalatalization [no-change]: *θ*ēo
+OEARestoration [no-change]: *θ*ēo
+OESecondaryNasalization [no-change]: *θ*ēo
+SieversLawSyncope [no-change]: *θ*ēo
+OESkPalatalization [no-change]: *θ*ēo
+OEVelarPalatalization [no-change]: *θ*ēo
+OEPrefixAReduction [no-change]: *θ*ēo
+OEPostVelarWLoss [no-change]: *θ*ēo
+OEWsPalatalDiphthongization [no-change]: *θ*ēo
+OEIUmlaut [no-change]: *θ*ēo
+OEWLossBeforeI [no-change]: *θ*ēo
+SC047FinalIi [no-change]: *θ*ēo
+OELatePalatalDiphthong [no-change]: *θ*ēo
+OEJClusterCoalescence [no-change]: *θ*ēo
+OEBackMutation [no-change]: *θ*ēo
+OEWsPalatalUmlaut [no-change]: *θ*ēo
+OEWeakTailNasalLoss [no-change]: *θ*ēo
+OEWeightMarkers [no-change]: *θ*ēo
+OENonHighSyn [no-change]: *θ*ēo
+PGmcBAllophony [no-change]: *θ*ēo
+OEMedLongShort [no-change]: *θ*ēo
+OEHighVowelApocope [no-change]: *θ*ēo
+OEMedialSyncope [no-change]: *θ*ēo
+OEHighLinkSyncope [no-change]: *θ*ēo
+OELAdjacentSyncope [no-change]: *θ*ēo
+OEHighStressDecode [no-change]: *θ*ēo
+OEDentalAssimilation [no-change]: *θ*ēo
+OEPreconsonantalDegemination [no-change]: *θ*ēo
+OEEarlyOShortening [no-change]: *θ*ēo
+OEUnstressedFrontingEarly [no-change]: *θ*ēo
+OELateOShortening [no-change]: *θ*ēo
+OEMedUnstressedORaising [no-change]: *θ*ēo
+OEFinalUnstressedOLowering [no-change]: *θ*ēo
+OEUnstressedLongVowelShortening [no-change]: *θ*ēo
+OEUnstressedAEMerger [no-change]: *θ*ēo
+OEMedUnstressedILowering1 [no-change]: *θ*ēo
+OEMedUnstressedILowering [no-change]: *θ*ēo
+OEMedUnstressedULowering [no-change]: *θ*ēo
+OEPrefixIReduction [no-change]: *θ*ēo
+OEWeakTailReduction [no-change]: *θ*ēo
+OEJLossAfterHeavy [no-change]: *θ*ēo
+OEFinalGeminateSimplification [no-change]: *θ*ēo
+OEJStrengtheningAfterFrontDiphthong [no-change]: *θ*ēo
+OEIntervocalicJVocalization [no-change]: *θ*ēo
+OEUnstressedEIContraction [no-change]: *θ*ēo
+OEWeightCleanup [no-change]: *θ*ēo
+OEHLoss [no-change]: *θ*ēo
+OEContraction [no-change]: *θ*ēo
+OERMetathesis [no-change]: *θ*ēo
+OEEpentheticVowel [no-change]: *θ*ēo
+OELateUnstressedAgSuffix [no-change]: *θ*ēo
+OEPalatalFricativeMerger [no-change]: *θ*ēo
+OECjCleanup [no-change]: *θ*ēo
+OEXsMerge [no-change]: *θ*ēo
+OEWsIoMerger [no-change]: *θ*ēo
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography: þ*ēo
+OEWsPalatalGlide [no-change]: þ*ēo
+OldEnglishRemoveStars: þēo
+OldEnglishSurface [no-change]: þēo
+
 --- set ---
 PROTO: *sátjaną
 EXPECTED: settan
@@ -29005,6 +29559,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*t*t*j*a*n
 EAFLThVoicing [no-change]: *s*á*t*t*j*a*n
 PWGmcDentalHardening [no-change]: *s*á*t*t*j*a*n
 FW [no-change]: *s*á*t*t*j*a*n
+LabOpenLoss [no-change]: *s*á*t*t*j*a*n
+LabJoin [no-change]: *s*á*t*t*j*a*n
 PNWGmcILowering [no-change]: *s*á*t*t*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*t*t*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*t*t*j*a*n
@@ -29146,6 +29702,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*é*b*u*n
 EAFLThVoicing [no-change]: *s*é*b*u*n
 PWGmcDentalHardening [no-change]: *s*é*b*u*n
 FW [no-change]: *s*é*b*u*n
+LabOpenLoss [no-change]: *s*é*b*u*n
+LabJoin [no-change]: *s*é*b*u*n
 PNWGmcILowering [no-change]: *s*é*b*u*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*é*b*u*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*b*u*n
@@ -29287,6 +29845,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*f*t
 EAFLThVoicing [no-change]: *s*k*á*f*t
 PWGmcDentalHardening [no-change]: *s*k*á*f*t
 FW [no-change]: *s*k*á*f*t
+LabOpenLoss [no-change]: *s*k*á*f*t
+LabJoin [no-change]: *s*k*á*f*t
 PNWGmcILowering [no-change]: *s*k*á*f*t
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*á*f*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*á*f*t
@@ -29428,6 +29988,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*m*u
 EAFLThVoicing [no-change]: *s*k*á*m*u
 PWGmcDentalHardening [no-change]: *s*k*á*m*u
 FW [no-change]: *s*k*á*m*u
+LabOpenLoss [no-change]: *s*k*á*m*u
+LabJoin [no-change]: *s*k*á*m*u
 PNWGmcILowering [no-change]: *s*k*á*m*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*á*m*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*á*m*u
@@ -29569,6 +30131,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*é*r*a*n
 EAFLThVoicing [no-change]: *s*k*é*r*a*n
 PWGmcDentalHardening [no-change]: *s*k*é*r*a*n
 FW [no-change]: *s*k*é*r*a*n
+LabOpenLoss [no-change]: *s*k*é*r*a*n
+LabJoin [no-change]: *s*k*é*r*a*n
 PNWGmcILowering [no-change]: *s*k*é*r*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*é*r*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*é*r*a*n
@@ -29710,6 +30274,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ái*θ*i
 EAFLThVoicing [no-change]: *s*k*ái*θ*i
 PWGmcDentalHardening [no-change]: *s*k*ái*θ*i
 FW [no-change]: *s*k*ái*θ*i
+LabOpenLoss [no-change]: *s*k*ái*θ*i
+LabJoin [no-change]: *s*k*ái*θ*i
 PNWGmcILowering [no-change]: *s*k*ái*θ*i
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ái*θ*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ái*θ*i
@@ -29852,6 +30418,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ā*p
 EAFLThVoicing [no-change]: *s*k*ā*p
 PWGmcDentalHardening [no-change]: *s*k*ā*p
 FW [no-change]: *s*k*ā*p
+LabOpenLoss [no-change]: *s*k*ā*p
+LabJoin [no-change]: *s*k*ā*p
 PNWGmcILowering [no-change]: *s*k*ā*p
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ā*p
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ā*p
@@ -29993,6 +30561,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*é*l*d*u
 EAFLThVoicing [no-change]: *s*k*é*l*d*u
 PWGmcDentalHardening [no-change]: *s*k*é*l*d*u
 FW [no-change]: *s*k*é*l*d*u
+LabOpenLoss [no-change]: *s*k*é*l*d*u
+LabJoin [no-change]: *s*k*é*l*d*u
 PNWGmcILowering [no-change]: *s*k*é*l*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*é*l*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*é*l*d*u
@@ -30135,6 +30705,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*í*l*l*i*n*g
 EAFLThVoicing [no-change]: *s*k*í*l*l*i*n*g
 PWGmcDentalHardening [no-change]: *s*k*í*l*l*i*n*g
 FW [no-change]: *s*k*í*l*l*i*n*g
+LabOpenLoss [no-change]: *s*k*í*l*l*i*n*g
+LabJoin [no-change]: *s*k*í*l*l*i*n*g
 PNWGmcILowering [no-change]: *s*k*í*l*l*i*n*g
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*í*l*l*i*n*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*í*l*l*i*n*g
@@ -30276,6 +30848,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ḯ*n*a*n
 EAFLThVoicing [no-change]: *s*k*ḯ*n*a*n
 PWGmcDentalHardening [no-change]: *s*k*ḯ*n*a*n
 FW [no-change]: *s*k*ḯ*n*a*n
+LabOpenLoss [no-change]: *s*k*ḯ*n*a*n
+LabJoin [no-change]: *s*k*ḯ*n*a*n
 PNWGmcILowering [no-change]: *s*k*ḯ*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ḯ*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ḯ*n*a*n
@@ -30418,6 +30992,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ú*l*d*r*u*m
 EAFLThVoicing [no-change]: *s*k*ú*l*d*r*u*m
 PWGmcDentalHardening [no-change]: *s*k*ú*l*d*r*u*m
 FW [no-change]: *s*k*ú*l*d*r*u*m
+LabOpenLoss [no-change]: *s*k*ú*l*d*r*u*m
+LabJoin [no-change]: *s*k*ú*l*d*r*u*m
 PNWGmcILowering [no-change]: *s*k*ú*l*d*r*u*m
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ú*l*d*r*u*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ú*l*d*r*u*m
@@ -30559,6 +31135,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ó*f*l*u
 EAFLThVoicing [no-change]: *s*k*ó*f*l*u
 PWGmcDentalHardening [no-change]: *s*k*ó*f*l*u
 FW [no-change]: *s*k*ó*f*l*u
+LabOpenLoss [no-change]: *s*k*ó*f*l*u
+LabJoin [no-change]: *s*k*ó*f*l*u
 PNWGmcILowering [no-change]: *s*k*ó*f*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ó*f*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ó*f*l*u
@@ -30701,6 +31279,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ō*j*a*n
 EAFLThVoicing [no-change]: *s*k*á*w*ō*j*a*n
 PWGmcDentalHardening [no-change]: *s*k*á*w*ō*j*a*n
 FW [no-change]: *s*k*á*w*ō*j*a*n
+LabOpenLoss [no-change]: *s*k*á*w*ō*j*a*n
+LabJoin [no-change]: *s*k*á*w*ō*j*a*n
 PNWGmcILowering [no-change]: *s*k*á*w*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*á*w*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*á*w*ō*j*a*n
@@ -30842,6 +31422,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*ū*r*u
 EAFLThVoicing [no-change]: *s*k*ū*r*u
 PWGmcDentalHardening [no-change]: *s*k*ū*r*u
 FW [no-change]: *s*k*ū*r*u
+LabOpenLoss [no-change]: *s*k*ū*r*u
+LabJoin [no-change]: *s*k*ū*r*u
 PNWGmcILowering [no-change]: *s*k*ū*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*ū*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*ū*r*u
@@ -30983,6 +31565,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ḯ*d*ǭ
 EAFLThVoicing [no-change]: *s*ḯ*d*ǭ
 PWGmcDentalHardening [no-change]: *s*ḯ*d*ǭ
 FW [no-change]: *s*ḯ*d*ǭ
+LabOpenLoss [no-change]: *s*ḯ*d*ǭ
+LabJoin [no-change]: *s*ḯ*d*ǭ
 PNWGmcILowering [no-change]: *s*ḯ*d*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ḯ*d*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ḯ*d*ǭ
@@ -31124,6 +31708,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*í*n*g*w*a*n
 EAFLThVoicing [no-change]: *s*í*n*g*w*a*n
 PWGmcDentalHardening [no-change]: *s*í*n*g*w*a*n
 FW [no-change]: *s*í*n*g*w*a*n
+LabOpenLoss [no-change]: *s*í*n*g*w*a*n
+LabJoin [no-change]: *s*í*n*g*w*a*n
 PNWGmcILowering [no-change]: *s*í*n*g*w*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*í*n*g*w*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*í*n*g*w*a*n
@@ -31265,6 +31851,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*n*g*i*j*a*n
 EAFLThVoicing [no-change]: *s*á*n*g*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*á*n*g*i*j*a*n
 FW [no-change]: *s*á*n*g*i*j*a*n
+LabOpenLoss [no-change]: *s*á*n*g*i*j*a*n
+LabJoin [no-change]: *s*á*n*g*i*j*a*n
 PNWGmcILowering [no-change]: *s*á*n*g*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*n*g*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*n*g*i*j*a*n
@@ -31406,6 +31994,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*s*t*ē*r
 EAFLThVoicing [no-change]: *s*w*é*s*t*ē*r
 PWGmcDentalHardening [no-change]: *s*w*é*s*t*ē*r
 FW [no-change]: *s*w*é*s*t*ē*r
+LabOpenLoss [no-change]: *s*w*é*s*t*ē*r
+LabJoin [no-change]: *s*w*é*s*t*ē*r
 PNWGmcILowering [no-change]: *s*w*é*s*t*ē*r
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*é*s*t*ē*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*é*s*t*ē*r
@@ -31547,6 +32137,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*é*t*t*j*a*n
 EAFLThVoicing [no-change]: *s*é*t*t*j*a*n
 PWGmcDentalHardening [no-change]: *s*é*t*t*j*a*n
 FW [no-change]: *s*é*t*t*j*a*n
+LabOpenLoss [no-change]: *s*é*t*t*j*a*n
+LabJoin [no-change]: *s*é*t*t*j*a*n
 PNWGmcILowering [no-change]: *s*é*t*t*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*é*t*t*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*t*t*j*a*n
@@ -31688,6 +32280,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*é*x*s
 EAFLThVoicing [no-change]: *s*é*x*s
 PWGmcDentalHardening [no-change]: *s*é*x*s
 FW [no-change]: *s*é*x*s
+LabOpenLoss [no-change]: *s*é*x*s
+LabJoin [no-change]: *s*é*x*s
 PNWGmcILowering [no-change]: *s*é*x*s
 PNWGmcStressedMonosyllableORaising [no-change]: *s*é*x*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*é*x*s
@@ -31829,6 +32423,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*l*á*x*a*n
 EAFLThVoicing [no-change]: *s*l*á*x*a*n
 PWGmcDentalHardening [no-change]: *s*l*á*x*a*n
 FW [no-change]: *s*l*á*x*a*n
+LabOpenLoss [no-change]: *s*l*á*x*a*n
+LabJoin [no-change]: *s*l*á*x*a*n
 PNWGmcILowering [no-change]: *s*l*á*x*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*l*á*x*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*l*á*x*a*n
@@ -31971,6 +32567,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*l*ā*p*a*n
 EAFLThVoicing [no-change]: *s*l*ā*p*a*n
 PWGmcDentalHardening [no-change]: *s*l*ā*p*a*n
 FW [no-change]: *s*l*ā*p*a*n
+LabOpenLoss [no-change]: *s*l*ā*p*a*n
+LabJoin [no-change]: *s*l*ā*p*a*n
 PNWGmcILowering [no-change]: *s*l*ā*p*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*l*ā*p*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*l*ā*p*a*n
@@ -32112,6 +32710,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*l*ḯ*m
 EAFLThVoicing [no-change]: *s*l*ḯ*m
 PWGmcDentalHardening [no-change]: *s*l*ḯ*m
 FW [no-change]: *s*l*ḯ*m
+LabOpenLoss [no-change]: *s*l*ḯ*m
+LabJoin [no-change]: *s*l*ḯ*m
 PNWGmcILowering [no-change]: *s*l*ḯ*m
 PNWGmcStressedMonosyllableORaising [no-change]: *s*l*ḯ*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*l*ḯ*m
@@ -32254,6 +32854,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*m*é*r*w*i*j*a*n
 EAFLThVoicing [no-change]: *s*m*é*r*w*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*m*é*r*w*i*j*a*n
 FW [no-change]: *s*m*é*r*w*i*j*a*n
+LabOpenLoss [no-change]: *s*m*é*r*w*i*j*a*n
+LabJoin [no-change]: *s*m*é*r*w*i*j*a*n
 PNWGmcILowering [no-change]: *s*m*é*r*w*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*m*é*r*w*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*m*é*r*w*i*j*a*n
@@ -32395,6 +32997,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*n*ái*w
 EAFLThVoicing [no-change]: *s*n*ái*w
 PWGmcDentalHardening [no-change]: *s*n*ái*w
 FW [no-change]: *s*n*ái*w
+LabOpenLoss [no-change]: *s*n*ái*w
+LabJoin [no-change]: *s*n*ái*w
 PNWGmcILowering [no-change]: *s*n*ái*w
 PNWGmcStressedMonosyllableORaising [no-change]: *s*n*ái*w
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*n*ái*w
@@ -32536,6 +33140,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ó*r*g*u
 EAFLThVoicing [no-change]: *s*ó*r*g*u
 PWGmcDentalHardening [no-change]: *s*ó*r*g*u
 FW [no-change]: *s*ó*r*g*u
+LabOpenLoss [no-change]: *s*ó*r*g*u
+LabJoin [no-change]: *s*ó*r*g*u
 PNWGmcILowering [no-change]: *s*ó*r*g*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ó*r*g*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ó*r*g*u
@@ -32678,6 +33284,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ái*w*a*l*ǭ
 EAFLThVoicing [no-change]: *s*ái*w*a*l*ǭ
 PWGmcDentalHardening [no-change]: *s*ái*w*a*l*ǭ
 FW [no-change]: *s*ái*w*a*l*ǭ
+LabOpenLoss [no-change]: *s*ái*w*a*l*ǭ
+LabJoin [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcILowering [no-change]: *s*ái*w*a*l*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ái*w*a*l*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ái*w*a*l*ǭ
@@ -32820,6 +33428,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ā*a*n
 EAFLThVoicing [no-change]: *s*ā*a*n
 PWGmcDentalHardening [no-change]: *s*ā*a*n
 FW [no-change]: *s*ā*a*n
+LabOpenLoss [no-change]: *s*ā*a*n
+LabJoin [no-change]: *s*ā*a*n
 PNWGmcILowering [no-change]: *s*ā*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ā*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ā*a*n
@@ -32962,6 +33572,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*n*n*a*n
 EAFLThVoicing [no-change]: *s*p*á*n*n*a*n
 PWGmcDentalHardening [no-change]: *s*p*á*n*n*a*n
 FW [no-change]: *s*p*á*n*n*a*n
+LabOpenLoss [no-change]: *s*p*á*n*n*a*n
+LabJoin [no-change]: *s*p*á*n*n*a*n
 PNWGmcILowering [no-change]: *s*p*á*n*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*á*n*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*á*n*n*a*n
@@ -33104,6 +33716,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*r*r*ô
 EAFLThVoicing [no-change]: *s*p*á*r*r*ô
 PWGmcDentalHardening [no-change]: *s*p*á*r*r*ô
 FW [no-change]: *s*p*á*r*r*ô
+LabOpenLoss [no-change]: *s*p*á*r*r*ô
+LabJoin [no-change]: *s*p*á*r*r*ô
 PNWGmcILowering [no-change]: *s*p*á*r*r*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*á*r*r*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*á*r*r*ô
@@ -33245,6 +33859,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*é*r*u
 EAFLThVoicing [no-change]: *s*p*é*r*u
 PWGmcDentalHardening [no-change]: *s*p*é*r*u
 FW [no-change]: *s*p*é*r*u
+LabOpenLoss [no-change]: *s*p*é*r*u
+LabJoin [no-change]: *s*p*é*r*u
 PNWGmcILowering [no-change]: *s*p*é*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*é*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*é*r*u
@@ -33386,6 +34002,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*í*n*n*a*n
 EAFLThVoicing [no-change]: *s*p*í*n*n*a*n
 PWGmcDentalHardening [no-change]: *s*p*í*n*n*a*n
 FW [no-change]: *s*p*í*n*n*a*n
+LabOpenLoss [no-change]: *s*p*í*n*n*a*n
+LabJoin [no-change]: *s*p*í*n*n*a*n
 PNWGmcILowering [no-change]: *s*p*í*n*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*í*n*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*í*n*n*a*n
@@ -33528,6 +34146,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*é*n*n*i*l*ǭ
 EAFLThVoicing [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcDentalHardening [no-change]: *s*p*é*n*n*i*l*ǭ
 FW [no-change]: *s*p*é*n*n*i*l*ǭ
+LabOpenLoss [no-change]: *s*p*é*n*n*i*l*ǭ
+LabJoin [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcILowering [no-change]: *s*p*é*n*n*i*l*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*é*n*n*i*l*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*é*n*n*i*l*ǭ
@@ -33669,6 +34289,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*ā*n*u
 EAFLThVoicing [no-change]: *s*p*ā*n*u
 PWGmcDentalHardening [no-change]: *s*p*ā*n*u
 FW [no-change]: *s*p*ā*n*u
+LabOpenLoss [no-change]: *s*p*ā*n*u
+LabJoin [no-change]: *s*p*ā*n*u
 PNWGmcILowering [no-change]: *s*p*ā*n*u
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*ā*n*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*ā*n*u
@@ -33810,6 +34432,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*r*ái*d*i*j*a*n
 EAFLThVoicing [no-change]: *s*p*r*ái*d*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*p*r*ái*d*i*j*a*n
 FW [no-change]: *s*p*r*ái*d*i*j*a*n
+LabOpenLoss [no-change]: *s*p*r*ái*d*i*j*a*n
+LabJoin [no-change]: *s*p*r*ái*d*i*j*a*n
 PNWGmcILowering [no-change]: *s*p*r*ái*d*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*r*ái*d*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*r*ái*d*i*j*a*n
@@ -33951,6 +34575,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*ó*r*ô
 EAFLThVoicing [no-change]: *s*p*ó*r*ô
 PWGmcDentalHardening [no-change]: *s*p*ó*r*ô
 FW [no-change]: *s*p*ó*r*ô
+LabOpenLoss [no-change]: *s*p*ó*r*ô
+LabJoin [no-change]: *s*p*ó*r*ô
 PNWGmcILowering [no-change]: *s*p*ó*r*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*ó*r*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*ó*r*ô
@@ -34092,6 +34718,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ú*r*t*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*ú*r*t*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*t*ú*r*t*i*j*a*n
 FW [no-change]: *s*t*ú*r*t*i*j*a*n
+LabOpenLoss [no-change]: *s*t*ú*r*t*i*j*a*n
+LabJoin [no-change]: *s*t*ú*r*t*i*j*a*n
 PNWGmcILowering [no-change]: *s*t*ú*r*t*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ú*r*t*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ú*r*t*i*j*a*n
@@ -34233,6 +34861,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*r*b*a*n
 EAFLThVoicing [no-change]: *s*t*é*r*b*a*n
 PWGmcDentalHardening [no-change]: *s*t*é*r*b*a*n
 FW [no-change]: *s*t*é*r*b*a*n
+LabOpenLoss [no-change]: *s*t*é*r*b*a*n
+LabJoin [no-change]: *s*t*é*r*b*a*n
 PNWGmcILowering [no-change]: *s*t*é*r*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*é*r*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*é*r*b*a*n
@@ -34374,6 +35004,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*l*a*n
 EAFLThVoicing [no-change]: *s*t*é*l*a*n
 PWGmcDentalHardening [no-change]: *s*t*é*l*a*n
 FW [no-change]: *s*t*é*l*a*n
+LabOpenLoss [no-change]: *s*t*é*l*a*n
+LabJoin [no-change]: *s*t*é*l*a*n
 PNWGmcILowering [no-change]: *s*t*é*l*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*é*l*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*é*l*a*n
@@ -34516,6 +35148,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*é*l*l*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*é*l*l*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*t*é*l*l*i*j*a*n
 FW [no-change]: *s*t*é*l*l*i*j*a*n
+LabOpenLoss [no-change]: *s*t*é*l*l*i*j*a*n
+LabJoin [no-change]: *s*t*é*l*l*i*j*a*n
 PNWGmcILowering [no-change]: *s*t*é*l*l*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*é*l*l*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*é*l*l*i*j*a*n
@@ -34657,6 +35291,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*k*k
 EAFLThVoicing [no-change]: *s*t*ó*k*k
 PWGmcDentalHardening [no-change]: *s*t*ó*k*k
 FW [no-change]: *s*t*ó*k*k
+LabOpenLoss [no-change]: *s*t*ó*k*k
+LabJoin [no-change]: *s*t*ó*k*k
 PNWGmcILowering [no-change]: *s*t*ó*k*k
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ó*k*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ó*k*k
@@ -34798,6 +35434,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ái*n
 EAFLThVoicing [no-change]: *s*t*ái*n
 PWGmcDentalHardening [no-change]: *s*t*ái*n
 FW [no-change]: *s*t*ái*n
+LabOpenLoss [no-change]: *s*t*ái*n
+LabJoin [no-change]: *s*t*ái*n
 PNWGmcILowering [no-change]: *s*t*ái*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ái*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ái*n
@@ -34939,6 +35577,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ō*l
 EAFLThVoicing [no-change]: *s*t*ō*l
 PWGmcDentalHardening [no-change]: *s*t*ō*l
 FW [no-change]: *s*t*ō*l
+LabOpenLoss [no-change]: *s*t*ō*l
+LabJoin [no-change]: *s*t*ō*l
 PNWGmcILowering [no-change]: *s*t*ō*l
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ō*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ō*l
@@ -35080,6 +35720,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*r*k
 EAFLThVoicing [no-change]: *s*t*ó*r*k
 PWGmcDentalHardening [no-change]: *s*t*ó*r*k
 FW [no-change]: *s*t*ó*r*k
+LabOpenLoss [no-change]: *s*t*ó*r*k
+LabJoin [no-change]: *s*t*ó*r*k
 PNWGmcILowering [no-change]: *s*t*ó*r*k
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ó*r*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ó*r*k
@@ -35221,6 +35863,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ó*r*m
 EAFLThVoicing [no-change]: *s*t*ó*r*m
 PWGmcDentalHardening [no-change]: *s*t*ó*r*m
 FW [no-change]: *s*t*ó*r*m
+LabOpenLoss [no-change]: *s*t*ó*r*m
+LabJoin [no-change]: *s*t*ó*r*m
 PNWGmcILowering [no-change]: *s*t*ó*r*m
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ó*r*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ó*r*m
@@ -35362,6 +36006,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*áu*m
 EAFLThVoicing [no-change]: *s*t*r*áu*m
 PWGmcDentalHardening [no-change]: *s*t*r*áu*m
 FW [no-change]: *s*t*r*áu*m
+LabOpenLoss [no-change]: *s*t*r*áu*m
+LabJoin [no-change]: *s*t*r*áu*m
 PNWGmcILowering [no-change]: *s*t*r*áu*m
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*r*áu*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*r*áu*m
@@ -35503,6 +36149,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*k*k*i*j*a*n
 EAFLThVoicing [no-change]: *s*t*r*á*k*k*i*j*a*n
 PWGmcDentalHardening [no-change]: *s*t*r*á*k*k*i*j*a*n
 FW [no-change]: *s*t*r*á*k*k*i*j*a*n
+LabOpenLoss [no-change]: *s*t*r*á*k*k*i*j*a*n
+LabJoin [no-change]: *s*t*r*á*k*k*i*j*a*n
 PNWGmcILowering [no-change]: *s*t*r*á*k*k*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*r*á*k*k*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*r*á*k*k*i*j*a*n
@@ -35644,6 +36292,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*n*g*i
 EAFLThVoicing [no-change]: *s*t*r*á*n*g*i
 PWGmcDentalHardening [no-change]: *s*t*r*á*n*g*i
 FW [no-change]: *s*t*r*á*n*g*i
+LabOpenLoss [no-change]: *s*t*r*á*n*g*i
+LabJoin [no-change]: *s*t*r*á*n*g*i
 PNWGmcILowering [no-change]: *s*t*r*á*n*g*i
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*r*á*n*g*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*r*á*n*g*i
@@ -35785,6 +36435,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*ō*d
 EAFLThVoicing [no-change]: *s*t*ō*d
 PWGmcDentalHardening [no-change]: *s*t*ō*d
 FW [no-change]: *s*t*ō*d
+LabOpenLoss [no-change]: *s*t*ō*d
+LabJoin [no-change]: *s*t*ō*d
 PNWGmcILowering [no-change]: *s*t*ō*d
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*ō*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*ō*d
@@ -35927,6 +36579,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ú*m*a*r
 EAFLThVoicing [no-change]: *s*ú*m*a*r
 PWGmcDentalHardening [no-change]: *s*ú*m*a*r
 FW [no-change]: *s*ú*m*a*r
+LabOpenLoss [no-change]: *s*ú*m*a*r
+LabJoin [no-change]: *s*ú*m*a*r
 PNWGmcILowering [no-change]: *s*ú*m*a*r
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ú*m*a*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ú*m*a*r
@@ -36068,6 +36722,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ú*n*n*ǭ
 EAFLThVoicing [no-change]: *s*ú*n*n*ǭ
 PWGmcDentalHardening [no-change]: *s*ú*n*n*ǭ
 FW [no-change]: *s*ú*n*n*ǭ
+LabOpenLoss [no-change]: *s*ú*n*n*ǭ
+LabJoin [no-change]: *s*ú*n*n*ǭ
 PNWGmcILowering [no-change]: *s*ú*n*n*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ú*n*n*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ú*n*n*ǭ
@@ -36210,6 +36866,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ú*n*d*r*ō*j*a*n
 EAFLThVoicing [no-change]: *s*ú*n*d*r*ō*j*a*n
 PWGmcDentalHardening [no-change]: *s*ú*n*d*r*ō*j*a*n
 FW [no-change]: *s*ú*n*d*r*ō*j*a*n
+LabOpenLoss [no-change]: *s*ú*n*d*r*ō*j*a*n
+LabJoin [no-change]: *s*ú*n*d*r*ō*j*a*n
 PNWGmcILowering [no-change]: *s*ú*n*d*r*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ú*n*d*r*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ú*n*d*r*ō*j*a*n
@@ -36351,6 +37009,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ū*p*a*n
 EAFLThVoicing [no-change]: *s*ū*p*a*n
 PWGmcDentalHardening [no-change]: *s*ū*p*a*n
 FW [no-change]: *s*ū*p*a*n
+LabOpenLoss [no-change]: *s*ū*p*a*n
+LabJoin [no-change]: *s*ū*p*a*n
 PNWGmcILowering [no-change]: *s*ū*p*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ū*p*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ū*p*a*n
@@ -36493,6 +37153,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*á*l*w*ǭ
 EAFLThVoicing [no-change]: *s*w*á*l*w*ǭ
 PWGmcDentalHardening [no-change]: *s*w*á*l*w*ǭ
 FW [no-change]: *s*w*á*l*w*ǭ
+LabOpenLoss [no-change]: *s*w*á*l*w*ǭ
+LabJoin [no-change]: *s*w*á*l*w*ǭ
 PNWGmcILowering [no-change]: *s*w*á*l*w*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*á*l*w*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*á*l*w*ǭ
@@ -36634,6 +37296,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*l*l*a*n
 EAFLThVoicing [no-change]: *s*w*é*l*l*a*n
 PWGmcDentalHardening [no-change]: *s*w*é*l*l*a*n
 FW [no-change]: *s*w*é*l*l*a*n
+LabOpenLoss [no-change]: *s*w*é*l*l*a*n
+LabJoin [no-change]: *s*w*é*l*l*a*n
 PNWGmcILowering [no-change]: *s*w*é*l*l*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*é*l*l*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*é*l*l*a*n
@@ -36775,6 +37439,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*í*m*m*a*n
 EAFLThVoicing [no-change]: *s*w*í*m*m*a*n
 PWGmcDentalHardening [no-change]: *s*w*í*m*m*a*n
 FW [no-change]: *s*w*í*m*m*a*n
+LabOpenLoss [no-change]: *s*w*í*m*m*a*n
+LabJoin [no-change]: *s*w*í*m*m*a*n
 PNWGmcILowering [no-change]: *s*w*í*m*m*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*í*m*m*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*í*m*m*a*n
@@ -36917,6 +37583,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*ḯ*n
 EAFLThVoicing [no-change]: *s*w*ḯ*n
 PWGmcDentalHardening [no-change]: *s*w*ḯ*n
 FW [no-change]: *s*w*ḯ*n
+LabOpenLoss [no-change]: *s*w*ḯ*n
+LabJoin [no-change]: *s*w*ḯ*n
 PNWGmcILowering [no-change]: *s*w*ḯ*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*ḯ*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*ḯ*n
@@ -37058,6 +37726,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*é*r*d
 EAFLThVoicing [no-change]: *s*w*é*r*d
 PWGmcDentalHardening [no-change]: *s*w*é*r*d
 FW [no-change]: *s*w*é*r*d
+LabOpenLoss [no-change]: *s*w*é*r*d
+LabJoin [no-change]: *s*w*é*r*d
 PNWGmcILowering [no-change]: *s*w*é*r*d
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*é*r*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*é*r*d
@@ -37199,6 +37869,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*áu*m
 EAFLThVoicing [no-change]: *t*áu*m
 PWGmcDentalHardening [no-change]: *t*áu*m
 FW [no-change]: *t*áu*m
+LabOpenLoss [no-change]: *t*áu*m
+LabJoin [no-change]: *t*áu*m
 PNWGmcILowering [no-change]: *t*áu*m
 PNWGmcStressedMonosyllableORaising [no-change]: *t*áu*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*áu*m
@@ -37340,6 +38012,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*é*g*n
 EAFLThVoicing [no-change]: *θ*é*g*n
 PWGmcDentalHardening [no-change]: *θ*é*g*n
 FW [no-change]: *θ*é*g*n
+LabOpenLoss [no-change]: *θ*é*g*n
+LabJoin [no-change]: *θ*é*g*n
 PNWGmcILowering [no-change]: *θ*é*g*n
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*é*g*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*é*g*n
@@ -37481,6 +38155,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*á*n*k
 EAFLThVoicing [no-change]: *θ*á*n*k
 PWGmcDentalHardening [no-change]: *θ*á*n*k
 FW [no-change]: *θ*á*n*k
+LabOpenLoss [no-change]: *θ*á*n*k
+LabJoin [no-change]: *θ*á*n*k
 PNWGmcILowering [no-change]: *θ*á*n*k
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*á*n*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*á*n*k
@@ -37622,6 +38298,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*á*k
 EAFLThVoicing [no-change]: *θ*á*k
 PWGmcDentalHardening [no-change]: *θ*á*k
 FW [no-change]: *θ*á*k
+LabOpenLoss [no-change]: *θ*á*k
+LabJoin [no-change]: *θ*á*k
 PNWGmcILowering [no-change]: *θ*á*k
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*á*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*á*k
@@ -37764,6 +38442,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ā*r
 EAFLThVoicing [no-change]: *θ*ā*r
 PWGmcDentalHardening [no-change]: *θ*ā*r
 FW [no-change]: *θ*ā*r
+LabOpenLoss [no-change]: *θ*ā*r
+LabJoin [no-change]: *θ*ā*r
 PNWGmcILowering [no-change]: *θ*ā*r
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ā*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ā*r
@@ -37905,6 +38585,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*éu*b
 EAFLThVoicing [no-change]: *θ*éu*b
 PWGmcDentalHardening [no-change]: *θ*éu*b
 FW [no-change]: *θ*éu*b
+LabOpenLoss [no-change]: *θ*éu*b
+LabJoin [no-change]: *θ*éu*b
 PNWGmcILowering [no-change]: *θ*éu*b
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*éu*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*éu*b
@@ -38046,6 +38728,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*í*n*g
 EAFLThVoicing [no-change]: *θ*í*n*g
 PWGmcDentalHardening [no-change]: *θ*í*n*g
 FW [no-change]: *θ*í*n*g
+LabOpenLoss [no-change]: *θ*í*n*g
+LabJoin [no-change]: *θ*í*n*g
 PNWGmcILowering [no-change]: *θ*í*n*g
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*í*n*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*í*n*g
@@ -38188,6 +38872,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*á*n*k*i*j*a*n
 EAFLThVoicing [no-change]: *θ*á*n*k*i*j*a*n
 PWGmcDentalHardening [no-change]: *θ*á*n*k*i*j*a*n
 FW [no-change]: *θ*á*n*k*i*j*a*n
+LabOpenLoss [no-change]: *θ*á*n*k*i*j*a*n
+LabJoin [no-change]: *θ*á*n*k*i*j*a*n
 PNWGmcILowering [no-change]: *θ*á*n*k*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*á*n*k*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*á*n*k*i*j*a*n
@@ -38329,6 +39015,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ú*r*s*t*u
 EAFLThVoicing [no-change]: *θ*ú*r*s*t*u
 PWGmcDentalHardening [no-change]: *θ*ú*r*s*t*u
 FW [no-change]: *θ*ú*r*s*t*u
+LabOpenLoss [no-change]: *θ*ú*r*s*t*u
+LabJoin [no-change]: *θ*ú*r*s*t*u
 PNWGmcILowering [no-change]: *θ*ú*r*s*t*u
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ú*r*s*t*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ú*r*s*t*u
@@ -38471,6 +39159,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ó*r*n
 EAFLThVoicing [no-change]: *θ*ó*r*n
 PWGmcDentalHardening [no-change]: *θ*ó*r*n
 FW [no-change]: *θ*ó*r*n
+LabOpenLoss [no-change]: *θ*ó*r*n
+LabJoin [no-change]: *θ*ó*r*n
 PNWGmcILowering [no-change]: *θ*ó*r*n
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ó*r*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ó*r*n
@@ -38613,6 +39303,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ã*x*t*ē
 EAFLThVoicing [no-change]: *θ*ã*x*t*ē
 PWGmcDentalHardening [no-change]: *θ*ã*x*t*ē
 FW [no-change]: *θ*ã*x*t*ē
+LabOpenLoss [no-change]: *θ*ã*x*t*ē
+LabJoin [no-change]: *θ*ã*x*t*ē
 PNWGmcILowering [no-change]: *θ*ã*x*t*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ã*x*t*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ã*x*t*ē
@@ -38754,6 +39446,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*r*é*s*k*a*n
 EAFLThVoicing [no-change]: *θ*r*é*s*k*a*n
 PWGmcDentalHardening [no-change]: *θ*r*é*s*k*a*n
 FW [no-change]: *θ*r*é*s*k*a*n
+LabOpenLoss [no-change]: *θ*r*é*s*k*a*n
+LabJoin [no-change]: *θ*r*é*s*k*a*n
 PNWGmcILowering [no-change]: *θ*r*é*s*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*r*é*s*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*r*é*s*k*a*n
@@ -38895,6 +39589,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ú*n*r
 EAFLThVoicing [no-change]: *θ*ú*n*r
 PWGmcDentalHardening [no-change]: *θ*ú*n*r
 FW [no-change]: *θ*ú*n*r
+LabOpenLoss [no-change]: *θ*ú*n*r
+LabJoin [no-change]: *θ*ú*n*r
 PNWGmcILowering [no-change]: *θ*ú*n*r
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ú*n*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ú*n*r
@@ -39036,6 +39732,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*í*k*k*ô
 EAFLThVoicing [no-change]: *t*í*k*k*ô
 PWGmcDentalHardening [no-change]: *t*í*k*k*ô
 FW [no-change]: *t*í*k*k*ô
+LabOpenLoss [no-change]: *t*í*k*k*ô
+LabJoin [no-change]: *t*í*k*k*ô
 PNWGmcILowering [no-change]: *t*í*k*k*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *t*í*k*k*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*í*k*k*ô
@@ -39178,6 +39876,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*ḯ*d*i
 EAFLThVoicing [no-change]: *t*ḯ*d*i
 PWGmcDentalHardening [no-change]: *t*ḯ*d*i
 FW [no-change]: *t*ḯ*d*i
+LabOpenLoss [no-change]: *t*ḯ*d*i
+LabJoin [no-change]: *t*ḯ*d*i
 PNWGmcILowering [no-change]: *t*ḯ*d*i
 PNWGmcStressedMonosyllableORaising [no-change]: *t*ḯ*d*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*ḯ*d*i
@@ -39319,6 +40019,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*ái*x*ǭ
 EAFLThVoicing [no-change]: *t*ái*x*ǭ
 PWGmcDentalHardening [no-change]: *t*ái*x*ǭ
 FW [no-change]: *t*ái*x*ǭ
+LabOpenLoss [no-change]: *t*ái*x*ǭ
+LabJoin [no-change]: *t*ái*x*ǭ
 PNWGmcILowering [no-change]: *t*ái*x*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *t*ái*x*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*ái*x*ǭ
@@ -39461,6 +40163,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*ái*k*n
 EAFLThVoicing [no-change]: *t*ái*k*n
 PWGmcDentalHardening [no-change]: *t*ái*k*n
 FW [no-change]: *t*ái*k*n
+LabOpenLoss [no-change]: *t*ái*k*n
+LabJoin [no-change]: *t*ái*k*n
 PNWGmcILowering [no-change]: *t*ái*k*n
 PNWGmcStressedMonosyllableORaising [no-change]: *t*ái*k*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*ái*k*n
@@ -39602,6 +40306,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*á*n*g*u
 EAFLThVoicing [no-change]: *t*á*n*g*u
 PWGmcDentalHardening [no-change]: *t*á*n*g*u
 FW [no-change]: *t*á*n*g*u
+LabOpenLoss [no-change]: *t*á*n*g*u
+LabJoin [no-change]: *t*á*n*g*u
 PNWGmcILowering [no-change]: *t*á*n*g*u
 PNWGmcStressedMonosyllableORaising [no-change]: *t*á*n*g*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*á*n*g*u
@@ -39743,6 +40449,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*ú*n*g*ǭ
 EAFLThVoicing [no-change]: *t*ú*n*g*ǭ
 PWGmcDentalHardening [no-change]: *t*ú*n*g*ǭ
 FW [no-change]: *t*ú*n*g*ǭ
+LabOpenLoss [no-change]: *t*ú*n*g*ǭ
+LabJoin [no-change]: *t*ú*n*g*ǭ
 PNWGmcILowering [no-change]: *t*ú*n*g*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *t*ú*n*g*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*ú*n*g*ǭ
@@ -39885,6 +40593,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*ū*n
 EAFLThVoicing [no-change]: *t*ū*n
 PWGmcDentalHardening [no-change]: *t*ū*n
 FW [no-change]: *t*ū*n
+LabOpenLoss [no-change]: *t*ū*n
+LabJoin [no-change]: *t*ū*n
 PNWGmcILowering [no-change]: *t*ū*n
 PNWGmcStressedMonosyllableORaising [no-change]: *t*ū*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*ū*n
@@ -40026,6 +40736,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*r*é*d*a*n
 EAFLThVoicing [no-change]: *t*r*é*d*a*n
 PWGmcDentalHardening [no-change]: *t*r*é*d*a*n
 FW [no-change]: *t*r*é*d*a*n
+LabOpenLoss [no-change]: *t*r*é*d*a*n
+LabJoin [no-change]: *t*r*é*d*a*n
 PNWGmcILowering [no-change]: *t*r*é*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *t*r*é*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*r*é*d*a*n
@@ -40126,6 +40838,150 @@ OEWsPalatalGlide [no-change]: *t*r*é*d*a*n
 OldEnglishRemoveStars: tredan
 OldEnglishSurface [no-change]: tredan
 
+--- tree ---
+PROTO: *tréwō
+EXPECTED: trēo
+OUTPUTS: trēo
+NOTE: Neuter direct plural treo westemberu ‘fruitful trees’, glossing ligna fructifera, Vespasian Psalter 148:9 (Sweet 1885 p.399).
+
+
+## Section 1: Proto-Germanic consonant inheritance
+
+SC047ProtoInput: *t*r*é*w*ō
+PGmcGmSimplification [no-change]: *t*r*é*w*ō
+PGmcNasalLossBeforeX [no-change]: *t*r*é*w*ō
+RootNounNomZLoss [no-change]: *t*r*é*w*ō
+
+## Section 2: Northwest and West Germanic developments
+
+PNWGmcUnstressedAiMonophthongization [no-change]: *t*r*é*w*ō
+SC047FinalOi [no-change]: *t*r*é*w*ō
+PNWGmcAToUBeforeM [no-change]: *t*r*é*w*ō
+PNWGmcLongELowering [no-change]: *t*r*é*w*ō
+PNWGmcNStemNLoss [no-change]: *t*r*é*w*ō
+PNWGmcFinalHighShort [no-change]: *t*r*é*w*ō
+PWGmcEarlyIApocope [no-change]: *t*r*é*w*ō
+PWGmcFinalOrLowering [no-change]: *t*r*é*w*ō
+PWGmcCoronalWAssimilation [no-change]: *t*r*é*w*ō
+OEWWSimplification [no-change]: *t*r*é*w*ō
+PWGmcIjContraction [no-change]: *t*r*é*w*ō
+PNWGmcULowering [no-change]: *t*r*é*w*ō
+PNWGmcMonosyllabicFinalRLengthening [no-change]: *t*r*é*w*ō
+PNWGmcFinalLongORaising: *t*r*é*w*u
+EAFFinalZDeletion [no-change]: *t*r*é*w*u
+PWGmcFinalBareALoss [no-change]: *t*r*é*w*u
+FON [no-change]: *t*r*é*w*u
+OEHeavySyllableNasalApocope [no-change]: *t*r*é*w*u
+FNG [no-change]: *t*r*é*w*u
+PWGmcJGemination [no-change]: *t*r*é*w*u
+EarlyDorsalWLossU [no-change]: *t*r*é*w*u
+PWGmcSyllabicJ [no-change]: *t*r*é*w*u
+PNWGmcPreconsonantalXLoss [no-change]: *t*r*é*w*u
+EAFLThVoicing [no-change]: *t*r*é*w*u
+PWGmcDentalHardening [no-change]: *t*r*é*w*u
+FW [no-change]: *t*r*é*w*u
+LabOpenLoss: *t*r*é*u
+LabJoin: *t*r*éu
+PNWGmcILowering [no-change]: *t*r*éu
+PNWGmcStressedMonosyllableORaising [no-change]: *t*r*éu
+PWGmcUnstressedWordFinalIApocope [no-change]: *t*r*éu
+MonosyllabicFinalZLoss [no-change]: *t*r*éu
+EAFRhotacism [no-change]: *t*r*éu
+PNWGmcMnDissimilation [no-change]: *t*r*éu
+EAFNasalSpirantLengthening [no-change]: *t*r*éu
+EAFNasalSpirantLoss [no-change]: *t*r*éu
+EAFHiatusWInsertion [no-change]: *t*r*éu
+EAFLongANasalRounding [no-change]: *t*r*éu
+EAFNasalizedLowRounding [no-change]: *t*r*éu
+EAFLongAFronting [no-change]: *t*r*éu
+OEStressFootContext [no-change]: *t*r*éu
+
+## Section 3: Early Anglo-Frisian (North Sea Germanic)
+
+EAFAiMonophthongization [no-change]: *t*r*éu
+
+## Section 4: Old English
+
+OEAwwjResolution [no-change]: *t*r*éu
+OEAuBrightening [no-change]: *t*r*éu
+OEEwLongDiphthong [no-change]: *t*r*éu
+OEJWWSimplification [no-change]: *t*r*éu
+OEJGlideIO [no-change]: *t*r*éu
+OEDiphthongLeveling: *t*r*ēo
+SC047NarrowAw [no-change]: *t*r*ēo
+OECompoundLinkingSyncope [no-change]: *t*r*ēo
+OEStripSecondaryStress [no-change]: *t*r*ēo
+OEInterStressRaising [no-change]: *t*r*ēo
+OEWICombinativeUUmlaut [no-change]: *t*r*ēo
+NWGmcInStemNLoss [no-change]: *t*r*ēo
+PWGmcSurvivingBimoricOUnrounding [no-change]: *t*r*ēo
+EAFBrighteningUnstressed [no-change]: *t*r*ēo
+EAFBrightening [no-change]: *t*r*ēo
+EAFBrighteningLongFinal [no-change]: *t*r*ēo
+OEBreaking [no-change]: *t*r*ēo
+OEVelarFricativePalatalization [no-change]: *t*r*ēo
+OEARestoration [no-change]: *t*r*ēo
+OESecondaryNasalization [no-change]: *t*r*ēo
+SieversLawSyncope [no-change]: *t*r*ēo
+OESkPalatalization [no-change]: *t*r*ēo
+OEVelarPalatalization [no-change]: *t*r*ēo
+OEPrefixAReduction [no-change]: *t*r*ēo
+OEPostVelarWLoss [no-change]: *t*r*ēo
+OEWsPalatalDiphthongization [no-change]: *t*r*ēo
+OEIUmlaut [no-change]: *t*r*ēo
+OEWLossBeforeI [no-change]: *t*r*ēo
+SC047FinalIi [no-change]: *t*r*ēo
+OELatePalatalDiphthong [no-change]: *t*r*ēo
+OEJClusterCoalescence [no-change]: *t*r*ēo
+OEBackMutation [no-change]: *t*r*ēo
+OEWsPalatalUmlaut [no-change]: *t*r*ēo
+OEWeakTailNasalLoss [no-change]: *t*r*ēo
+OEWeightMarkers [no-change]: *t*r*ēo
+OENonHighSyn [no-change]: *t*r*ēo
+PGmcBAllophony [no-change]: *t*r*ēo
+OEMedLongShort [no-change]: *t*r*ēo
+OEHighVowelApocope [no-change]: *t*r*ēo
+OEMedialSyncope [no-change]: *t*r*ēo
+OEHighLinkSyncope [no-change]: *t*r*ēo
+OELAdjacentSyncope [no-change]: *t*r*ēo
+OEHighStressDecode [no-change]: *t*r*ēo
+OEDentalAssimilation [no-change]: *t*r*ēo
+OEPreconsonantalDegemination [no-change]: *t*r*ēo
+OEEarlyOShortening [no-change]: *t*r*ēo
+OEUnstressedFrontingEarly [no-change]: *t*r*ēo
+OELateOShortening [no-change]: *t*r*ēo
+OEMedUnstressedORaising [no-change]: *t*r*ēo
+OEFinalUnstressedOLowering [no-change]: *t*r*ēo
+OEUnstressedLongVowelShortening [no-change]: *t*r*ēo
+OEUnstressedAEMerger [no-change]: *t*r*ēo
+OEMedUnstressedILowering1 [no-change]: *t*r*ēo
+OEMedUnstressedILowering [no-change]: *t*r*ēo
+OEMedUnstressedULowering [no-change]: *t*r*ēo
+OEPrefixIReduction [no-change]: *t*r*ēo
+OEWeakTailReduction [no-change]: *t*r*ēo
+OEJLossAfterHeavy [no-change]: *t*r*ēo
+OEFinalGeminateSimplification [no-change]: *t*r*ēo
+OEJStrengtheningAfterFrontDiphthong [no-change]: *t*r*ēo
+OEIntervocalicJVocalization [no-change]: *t*r*ēo
+OEUnstressedEIContraction [no-change]: *t*r*ēo
+OEWeightCleanup [no-change]: *t*r*ēo
+OEHLoss [no-change]: *t*r*ēo
+OEContraction [no-change]: *t*r*ēo
+OERMetathesis [no-change]: *t*r*ēo
+OEEpentheticVowel [no-change]: *t*r*ēo
+OELateUnstressedAgSuffix [no-change]: *t*r*ēo
+OEPalatalFricativeMerger [no-change]: *t*r*ēo
+OECjCleanup [no-change]: *t*r*ēo
+OEXsMerge [no-change]: *t*r*ēo
+OEWsIoMerger [no-change]: *t*r*ēo
+
+## Section 5: Orthography & surface
+
+OldEnglishOrthography [no-change]: *t*r*ēo
+OEWsPalatalGlide [no-change]: *t*r*ēo
+OldEnglishRemoveStars: trēo
+OldEnglishSurface [no-change]: trēo
+
 --- trough ---
 PROTO: *trúgą
 EXPECTED: trog
@@ -40167,6 +41023,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*r*ó*g
 EAFLThVoicing [no-change]: *t*r*ó*g
 PWGmcDentalHardening [no-change]: *t*r*ó*g
 FW [no-change]: *t*r*ó*g
+LabOpenLoss [no-change]: *t*r*ó*g
+LabJoin [no-change]: *t*r*ó*g
 PNWGmcILowering [no-change]: *t*r*ó*g
 PNWGmcStressedMonosyllableORaising [no-change]: *t*r*ó*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*r*ó*g
@@ -40309,6 +41167,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*d*a*n
 EAFLThVoicing [no-change]: *w*á*d*a*n
 PWGmcDentalHardening [no-change]: *w*á*d*a*n
 FW [no-change]: *w*á*d*a*n
+LabOpenLoss [no-change]: *w*á*d*a*n
+LabJoin [no-change]: *w*á*d*a*n
 PNWGmcILowering [no-change]: *w*á*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*d*a*n
@@ -40450,6 +41310,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*g*n
 EAFLThVoicing [no-change]: *w*á*g*n
 PWGmcDentalHardening [no-change]: *w*á*g*n
 FW [no-change]: *w*á*g*n
+LabOpenLoss [no-change]: *w*á*g*n
+LabJoin [no-change]: *w*á*g*n
 PNWGmcILowering [no-change]: *w*á*g*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*g*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*g*n
@@ -40591,6 +41453,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*r*p
 EAFLThVoicing [no-change]: *w*á*r*p
 PWGmcDentalHardening [no-change]: *w*á*r*p
 FW [no-change]: *w*á*r*p
+LabOpenLoss [no-change]: *w*á*r*p
+LabJoin [no-change]: *w*á*r*p
 PNWGmcILowering [no-change]: *w*á*r*p
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*r*p
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*r*p
@@ -40733,6 +41597,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*r*p*a*n
 EAFLThVoicing [no-change]: *w*é*r*p*a*n
 PWGmcDentalHardening [no-change]: *w*é*r*p*a*n
 FW [no-change]: *w*é*r*p*a*n
+LabOpenLoss [no-change]: *w*é*r*p*a*n
+LabJoin [no-change]: *w*é*r*p*a*n
 PNWGmcILowering [no-change]: *w*é*r*p*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*r*p*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*r*p*a*n
@@ -40874,6 +41740,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*r*t*ǭ
 EAFLThVoicing [no-change]: *w*á*r*t*ǭ
 PWGmcDentalHardening [no-change]: *w*á*r*t*ǭ
 FW [no-change]: *w*á*r*t*ǭ
+LabOpenLoss [no-change]: *w*á*r*t*ǭ
+LabJoin [no-change]: *w*á*r*t*ǭ
 PNWGmcILowering [no-change]: *w*á*r*t*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*r*t*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*r*t*ǭ
@@ -41016,6 +41884,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*s*k*a*n
 EAFLThVoicing [no-change]: *w*á*s*k*a*n
 PWGmcDentalHardening [no-change]: *w*á*s*k*a*n
 FW [no-change]: *w*á*s*k*a*n
+LabOpenLoss [no-change]: *w*á*s*k*a*n
+LabJoin [no-change]: *w*á*s*k*a*n
 PNWGmcILowering [no-change]: *w*á*s*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*s*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*s*k*a*n
@@ -41157,6 +42027,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*x*s
 EAFLThVoicing [no-change]: *w*á*x*s
 PWGmcDentalHardening [no-change]: *w*á*x*s
 FW [no-change]: *w*á*x*s
+LabOpenLoss [no-change]: *w*á*x*s
+LabJoin [no-change]: *w*á*x*s
 PNWGmcILowering [no-change]: *w*á*x*s
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*x*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*x*s
@@ -41299,6 +42171,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*x*s*a*n
 EAFLThVoicing [no-change]: *w*á*x*s*a*n
 PWGmcDentalHardening [no-change]: *w*á*x*s*a*n
 FW [no-change]: *w*á*x*s*a*n
+LabOpenLoss [no-change]: *w*á*x*s*a*n
+LabJoin [no-change]: *w*á*x*s*a*n
 PNWGmcILowering [no-change]: *w*á*x*s*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*x*s*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*x*s*a*n
@@ -41441,6 +42315,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*g
 EAFLThVoicing [no-change]: *w*é*g
 PWGmcDentalHardening [no-change]: *w*é*g
 FW [no-change]: *w*é*g
+LabOpenLoss [no-change]: *w*é*g
+LabJoin [no-change]: *w*é*g
 PNWGmcILowering [no-change]: *w*é*g
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*g
@@ -41583,6 +42459,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ā*p*n
 EAFLThVoicing [no-change]: *w*ā*p*n
 PWGmcDentalHardening [no-change]: *w*ā*p*n
 FW [no-change]: *w*ā*p*n
+LabOpenLoss [no-change]: *w*ā*p*n
+LabJoin [no-change]: *w*ā*p*n
 PNWGmcILowering [no-change]: *w*ā*p*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ā*p*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ā*p*n
@@ -41724,6 +42602,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*s*l*ǭ
 EAFLThVoicing [no-change]: *w*é*s*l*ǭ
 PWGmcDentalHardening [no-change]: *w*é*s*l*ǭ
 FW [no-change]: *w*é*s*l*ǭ
+LabOpenLoss [no-change]: *w*é*s*l*ǭ
+LabJoin [no-change]: *w*é*s*l*ǭ
 PNWGmcILowering [no-change]: *w*é*s*l*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*s*l*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*s*l*ǭ
@@ -41865,6 +42745,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*d*r
 EAFLThVoicing [no-change]: *w*é*d*r
 PWGmcDentalHardening [no-change]: *w*é*d*r
 FW [no-change]: *w*é*d*r
+LabOpenLoss [no-change]: *w*é*d*r
+LabJoin [no-change]: *w*é*d*r
 PNWGmcILowering [no-change]: *w*é*d*r
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*d*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*d*r
@@ -42006,6 +42888,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*b*a*n
 EAFLThVoicing [no-change]: *w*é*b*a*n
 PWGmcDentalHardening [no-change]: *w*é*b*a*n
 FW [no-change]: *w*é*b*a*n
+LabOpenLoss [no-change]: *w*é*b*a*n
+LabJoin [no-change]: *w*é*b*a*n
 PNWGmcILowering [no-change]: *w*é*b*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*b*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*b*a*n
@@ -42148,6 +43032,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*s*t
 EAFLThVoicing [no-change]: *w*é*s*t
 PWGmcDentalHardening [no-change]: *w*é*s*t
 FW [no-change]: *w*é*s*t
+LabOpenLoss [no-change]: *w*é*s*t
+LabJoin [no-change]: *w*é*s*t
 PNWGmcILowering [no-change]: *w*é*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*s*t
@@ -42289,6 +43175,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*θ*r*u
 EAFLThVoicing [no-change]: *w*é*θ*r*u
 PWGmcDentalHardening [no-change]: *w*é*θ*r*u
 FW [no-change]: *w*é*θ*r*u
+LabOpenLoss [no-change]: *w*é*θ*r*u
+LabJoin [no-change]: *w*é*θ*r*u
 PNWGmcILowering [no-change]: *w*é*θ*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*θ*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*θ*r*u
@@ -42431,6 +43319,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*w*ā*r
 EAFLThVoicing [no-change]: *x*w*ā*r
 PWGmcDentalHardening [no-change]: *x*w*ā*r
 FW [no-change]: *x*w*ā*r
+LabOpenLoss [no-change]: *x*w*ā*r
+LabJoin [no-change]: *x*w*ā*r
 PNWGmcILowering [no-change]: *x*w*ā*r
 PNWGmcStressedMonosyllableORaising [no-change]: *x*w*ā*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*w*ā*r
@@ -42572,6 +43462,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*w*ḯ*l*u
 EAFLThVoicing [no-change]: *x*w*ḯ*l*u
 PWGmcDentalHardening [no-change]: *x*w*ḯ*l*u
 FW [no-change]: *x*w*ḯ*l*u
+LabOpenLoss [no-change]: *x*w*ḯ*l*u
+LabJoin [no-change]: *x*w*ḯ*l*u
 PNWGmcILowering [no-change]: *x*w*ḯ*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *x*w*ḯ*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*w*ḯ*l*u
@@ -42714,6 +43606,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*w*á*z
 EAFLThVoicing [no-change]: *x*w*á*z
 PWGmcDentalHardening [no-change]: *x*w*á*z
 FW [no-change]: *x*w*á*z
+LabOpenLoss [no-change]: *x*w*á*z
+LabJoin [no-change]: *x*w*á*z
 PNWGmcILowering [no-change]: *x*w*á*z
 PNWGmcStressedMonosyllableORaising [no-change]: *x*w*á*z
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*w*á*z
@@ -42855,6 +43749,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*ō*r*ǭ
 EAFLThVoicing [no-change]: *x*ō*r*ǭ
 PWGmcDentalHardening [no-change]: *x*ō*r*ǭ
 FW [no-change]: *x*ō*r*ǭ
+LabOpenLoss [no-change]: *x*ō*r*ǭ
+LabJoin [no-change]: *x*ō*r*ǭ
 PNWGmcILowering [no-change]: *x*ō*r*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *x*ō*r*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*ō*r*ǭ
@@ -42996,6 +43892,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*í*d*u*w*ǭ
 EAFLThVoicing [no-change]: *w*í*d*u*w*ǭ
 PWGmcDentalHardening [no-change]: *w*í*d*u*w*ǭ
 FW [no-change]: *w*í*d*u*w*ǭ
+LabOpenLoss [no-change]: *w*í*d*u*w*ǭ
+LabJoin [no-change]: *w*í*d*u*w*ǭ
 PNWGmcILowering [no-change]: *w*í*d*u*w*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *w*í*d*u*w*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*í*d*u*w*ǭ
@@ -43137,6 +44035,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*l*d*a*n
 EAFLThVoicing [no-change]: *w*á*l*d*a*n
 PWGmcDentalHardening [no-change]: *w*á*l*d*a*n
 FW [no-change]: *w*á*l*d*a*n
+LabOpenLoss [no-change]: *w*á*l*d*a*n
+LabJoin [no-change]: *w*á*l*d*a*n
 PNWGmcILowering [no-change]: *w*á*l*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*l*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*l*d*a*n
@@ -43278,6 +44178,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ḯ*b
 EAFLThVoicing [no-change]: *w*ḯ*b
 PWGmcDentalHardening [no-change]: *w*ḯ*b
 FW [no-change]: *w*ḯ*b
+LabOpenLoss [no-change]: *w*ḯ*b
+LabJoin [no-change]: *w*ḯ*b
 PNWGmcILowering [no-change]: *w*ḯ*b
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ḯ*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ḯ*b
@@ -43419,6 +44321,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*x*t*i
 EAFLThVoicing [no-change]: *w*é*x*t*i
 PWGmcDentalHardening [no-change]: *w*é*x*t*i
 FW [no-change]: *w*é*x*t*i
+LabOpenLoss [no-change]: *w*é*x*t*i
+LabJoin [no-change]: *w*é*x*t*i
 PNWGmcILowering [no-change]: *w*é*x*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*x*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*x*t*i
@@ -43560,6 +44464,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*l*l*j*a*n
 EAFLThVoicing [no-change]: *w*é*l*l*j*a*n
 PWGmcDentalHardening [no-change]: *w*é*l*l*j*a*n
 FW [no-change]: *w*é*l*l*j*a*n
+LabOpenLoss [no-change]: *w*é*l*l*j*a*n
+LabJoin [no-change]: *w*é*l*l*j*a*n
 PNWGmcILowering [no-change]: *w*é*l*l*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*l*l*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*l*l*j*a*n
@@ -43702,6 +44608,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*é*l*l*j*ô
 EAFLThVoicing [no-change]: *w*é*l*l*j*ô
 PWGmcDentalHardening [no-change]: *w*é*l*l*j*ô
 FW [no-change]: *w*é*l*l*j*ô
+LabOpenLoss [no-change]: *w*é*l*l*j*ô
+LabJoin [no-change]: *w*é*l*l*j*ô
 PNWGmcILowering [no-change]: *w*é*l*l*j*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*l*l*j*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*l*l*j*ô
@@ -43844,6 +44752,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*í*n*d*a*n
 EAFLThVoicing [no-change]: *w*í*n*d*a*n
 PWGmcDentalHardening [no-change]: *w*í*n*d*a*n
 FW [no-change]: *w*í*n*d*a*n
+LabOpenLoss [no-change]: *w*í*n*d*a*n
+LabJoin [no-change]: *w*í*n*d*a*n
 PNWGmcILowering [no-change]: *w*í*n*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*í*n*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*í*n*d*a*n
@@ -43985,6 +44895,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*í*n*t*r*u
 EAFLThVoicing [no-change]: *w*í*n*t*r*u
 PWGmcDentalHardening [no-change]: *w*í*n*t*r*u
 FW [no-change]: *w*í*n*t*r*u
+LabOpenLoss [no-change]: *w*í*n*t*r*u
+LabJoin [no-change]: *w*í*n*t*r*u
 PNWGmcILowering [no-change]: *w*í*n*t*r*u
 PNWGmcStressedMonosyllableORaising [no-change]: *w*í*n*t*r*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*í*n*t*r*u
@@ -44127,6 +45039,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*l*θ*u
 EAFLThVoicing: *w*á*l*d*u
 PWGmcDentalHardening [no-change]: *w*á*l*d*u
 FW [no-change]: *w*á*l*d*u
+LabOpenLoss [no-change]: *w*á*l*d*u
+LabJoin [no-change]: *w*á*l*d*u
 PNWGmcILowering [no-change]: *w*á*l*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*l*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*l*d*u
@@ -44268,6 +45182,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ú*n*d*r
 EAFLThVoicing [no-change]: *w*ú*n*d*r
 PWGmcDentalHardening [no-change]: *w*ú*n*d*r
 FW [no-change]: *w*ú*n*d*r
+LabOpenLoss [no-change]: *w*ú*n*d*r
+LabJoin [no-change]: *w*ú*n*d*r
 PNWGmcILowering [no-change]: *w*ú*n*d*r
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ú*n*d*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ú*n*d*r
@@ -44409,6 +45325,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ó*r*d
 EAFLThVoicing [no-change]: *w*ó*r*d
 PWGmcDentalHardening [no-change]: *w*ó*r*d
 FW [no-change]: *w*ó*r*d
+LabOpenLoss [no-change]: *w*ó*r*d
+LabJoin [no-change]: *w*ó*r*d
 PNWGmcILowering [no-change]: *w*ó*r*d
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ó*r*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ó*r*d
@@ -44551,6 +45469,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*í*r*à*l*d
 EAFLThVoicing [no-change]: *w*í*r*à*l*d
 PWGmcDentalHardening [no-change]: *w*í*r*à*l*d
 FW [no-change]: *w*í*r*à*l*d
+LabOpenLoss [no-change]: *w*í*r*à*l*d
+LabJoin [no-change]: *w*í*r*à*l*d
 PNWGmcILowering: *w*é*r*à*l*d
 PNWGmcStressedMonosyllableORaising [no-change]: *w*é*r*à*l*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*é*r*à*l*d
@@ -44692,6 +45612,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ú*r*m*i
 EAFLThVoicing [no-change]: *w*ú*r*m*i
 PWGmcDentalHardening [no-change]: *w*ú*r*m*i
 FW [no-change]: *w*ú*r*m*i
+LabOpenLoss [no-change]: *w*ú*r*m*i
+LabJoin [no-change]: *w*ú*r*m*i
 PNWGmcILowering [no-change]: *w*ú*r*m*i
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ú*r*m*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ú*r*m*i
@@ -44834,6 +45756,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ú*n*d*ō*d*ē
 EAFLThVoicing [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcDentalHardening [no-change]: *w*ú*n*d*ō*d*ē
 FW [no-change]: *w*ú*n*d*ō*d*ē
+LabOpenLoss [no-change]: *w*ú*n*d*ō*d*ē
+LabJoin [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcILowering [no-change]: *w*ú*n*d*ō*d*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ú*n*d*ō*d*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ú*n*d*ō*d*ē
@@ -44975,6 +45899,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*r*í*n*g*a*n
 EAFLThVoicing [no-change]: *w*r*í*n*g*a*n
 PWGmcDentalHardening [no-change]: *w*r*í*n*g*a*n
 FW [no-change]: *w*r*í*n*g*a*n
+LabOpenLoss [no-change]: *w*r*í*n*g*a*n
+LabJoin [no-change]: *w*r*í*n*g*a*n
 PNWGmcILowering [no-change]: *w*r*í*n*g*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*r*í*n*g*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*r*í*n*g*a*n
@@ -45117,6 +46043,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*r*n
 EAFLThVoicing [no-change]: *g*á*r*n
 PWGmcDentalHardening [no-change]: *g*á*r*n
 FW [no-change]: *g*á*r*n
+LabOpenLoss [no-change]: *g*á*r*n
+LabJoin [no-change]: *g*á*r*n
 PNWGmcILowering [no-change]: *g*á*r*n
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*r*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*r*n
@@ -45258,6 +46186,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *j*ā*r
 EAFLThVoicing [no-change]: *j*ā*r
 PWGmcDentalHardening [no-change]: *j*ā*r
 FW [no-change]: *j*ā*r
+LabOpenLoss [no-change]: *j*ā*r
+LabJoin [no-change]: *j*ā*r
 PNWGmcILowering [no-change]: *j*ā*r
 PNWGmcStressedMonosyllableORaising [no-change]: *j*ā*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *j*ā*r
@@ -45399,6 +46329,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *j*ó*k
 EAFLThVoicing [no-change]: *j*ó*k
 PWGmcDentalHardening [no-change]: *j*ó*k
 FW [no-change]: *j*ó*k
+LabOpenLoss [no-change]: *j*ó*k
+LabJoin [no-change]: *j*ó*k
 PNWGmcILowering [no-change]: *j*ó*k
 PNWGmcStressedMonosyllableORaising [no-change]: *j*ó*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *j*ó*k
@@ -45541,6 +46473,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *íu*w*i
 EAFLThVoicing [no-change]: *íu*w*i
 PWGmcDentalHardening [no-change]: *íu*w*i
 FW [no-change]: *íu*w*i
+LabOpenLoss [no-change]: *íu*w*i
+LabJoin [no-change]: *íu*w*i
 PNWGmcILowering [no-change]: *íu*w*i
 PNWGmcStressedMonosyllableORaising [no-change]: *íu*w*i
 PWGmcUnstressedWordFinalIApocope: *íu*w
@@ -45685,6 +46619,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*t*t*m
 EAFLThVoicing [no-change]: *b*ó*t*t*m
 PWGmcDentalHardening [no-change]: *b*ó*t*t*m
 FW [no-change]: *b*ó*t*t*m
+LabOpenLoss [no-change]: *b*ó*t*t*m
+LabJoin [no-change]: *b*ó*t*t*m
 PNWGmcILowering [no-change]: *b*ó*t*t*m
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*t*t*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*t*t*m
@@ -45826,6 +46762,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*á*n*d*a*s
 EAFLThVoicing [no-change]: *b*r*á*n*d*a*s
 PWGmcDentalHardening [no-change]: *b*r*á*n*d*a*s
 FW [no-change]: *b*r*á*n*d*a*s
+LabOpenLoss [no-change]: *b*r*á*n*d*a*s
+LabJoin [no-change]: *b*r*á*n*d*a*s
 PNWGmcILowering [no-change]: *b*r*á*n*d*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*á*n*d*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*á*n*d*a*s
@@ -45967,6 +46905,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*r*éu*s*t
 EAFLThVoicing [no-change]: *b*r*éu*s*t
 PWGmcDentalHardening [no-change]: *b*r*éu*s*t
 FW [no-change]: *b*r*éu*s*t
+LabOpenLoss [no-change]: *b*r*éu*s*t
+LabJoin [no-change]: *b*r*éu*s*t
 PNWGmcILowering [no-change]: *b*r*éu*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *b*r*éu*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*r*éu*s*t
@@ -46109,6 +47049,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*r*á*f*t
 EAFLThVoicing [no-change]: *k*r*á*f*t
 PWGmcDentalHardening [no-change]: *k*r*á*f*t
 FW [no-change]: *k*r*á*f*t
+LabOpenLoss [no-change]: *k*r*á*f*t
+LabJoin [no-change]: *k*r*á*f*t
 PNWGmcILowering [no-change]: *k*r*á*f*t
 PNWGmcStressedMonosyllableORaising [no-change]: *k*r*á*f*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*r*á*f*t
@@ -46251,6 +47193,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *d*é*l*i
 EAFLThVoicing [no-change]: *d*é*l*i
 PWGmcDentalHardening [no-change]: *d*é*l*i
 FW [no-change]: *d*é*l*i
+LabOpenLoss [no-change]: *d*é*l*i
+LabJoin [no-change]: *d*é*l*i
 PNWGmcILowering [no-change]: *d*é*l*i
 PNWGmcStressedMonosyllableORaising [no-change]: *d*é*l*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *d*é*l*i
@@ -46393,6 +47337,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*á*s*t*i*j*a*n
 EAFLThVoicing [no-change]: *f*á*s*t*i*j*a*n
 PWGmcDentalHardening [no-change]: *f*á*s*t*i*j*a*n
 FW [no-change]: *f*á*s*t*i*j*a*n
+LabOpenLoss [no-change]: *f*á*s*t*i*j*a*n
+LabJoin [no-change]: *f*á*s*t*i*j*a*n
 PNWGmcILowering [no-change]: *f*á*s*t*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*á*s*t*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*á*s*t*i*j*a*n
@@ -46534,6 +47480,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*é*x
 EAFLThVoicing [no-change]: *f*é*x
 PWGmcDentalHardening [no-change]: *f*é*x
 FW [no-change]: *f*é*x
+LabOpenLoss [no-change]: *f*é*x
+LabJoin [no-change]: *f*é*x
 PNWGmcILowering [no-change]: *f*é*x
 PNWGmcStressedMonosyllableORaising [no-change]: *f*é*x
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*é*x
@@ -46676,6 +47624,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ú*l*g*i*j*a*n
 EAFLThVoicing [no-change]: *f*ú*l*g*i*j*a*n
 PWGmcDentalHardening [no-change]: *f*ú*l*g*i*j*a*n
 FW [no-change]: *f*ú*l*g*i*j*a*n
+LabOpenLoss [no-change]: *f*ú*l*g*i*j*a*n
+LabJoin [no-change]: *f*ú*l*g*i*j*a*n
 PNWGmcILowering [no-change]: *f*ú*l*g*i*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ú*l*g*i*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ú*l*g*i*j*a*n
@@ -46817,6 +47767,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *g*á*l*l*ô
 EAFLThVoicing [no-change]: *g*á*l*l*ô
 PWGmcDentalHardening [no-change]: *g*á*l*l*ô
 FW [no-change]: *g*á*l*l*ô
+LabOpenLoss [no-change]: *g*á*l*l*ô
+LabJoin [no-change]: *g*á*l*l*ô
 PNWGmcILowering [no-change]: *g*á*l*l*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *g*á*l*l*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *g*á*l*l*ô
@@ -46959,6 +47911,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*é*b*u*n
 EAFLThVoicing [no-change]: *x*é*b*u*n
 PWGmcDentalHardening [no-change]: *x*é*b*u*n
 FW [no-change]: *x*é*b*u*n
+LabOpenLoss [no-change]: *x*é*b*u*n
+LabJoin [no-change]: *x*é*b*u*n
 PNWGmcILowering [no-change]: *x*é*b*u*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*é*b*u*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*é*b*u*n
@@ -47101,6 +48055,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*x*t
 EAFLThVoicing [no-change]: *k*n*é*x*t
 PWGmcDentalHardening [no-change]: *k*n*é*x*t
 FW [no-change]: *k*n*é*x*t
+LabOpenLoss [no-change]: *k*n*é*x*t
+LabJoin [no-change]: *k*n*é*x*t
 PNWGmcILowering [no-change]: *k*n*é*x*t
 PNWGmcStressedMonosyllableORaising [no-change]: *k*n*é*x*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*n*é*x*t
@@ -47243,6 +48199,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*l*á*ð*a*n
 EAFLThVoicing [no-change]: *x*l*á*ð*a*n
 PWGmcDentalHardening: *x*l*á*d*a*n
 FW [no-change]: *x*l*á*d*a*n
+LabOpenLoss [no-change]: *x*l*á*d*a*n
+LabJoin [no-change]: *x*l*á*d*a*n
 PNWGmcILowering [no-change]: *x*l*á*d*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*l*á*d*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*l*á*d*a*n
@@ -47384,6 +48342,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*á*p*p*ô
 EAFLThVoicing [no-change]: *l*á*p*p*ô
 PWGmcDentalHardening [no-change]: *l*á*p*p*ô
 FW [no-change]: *l*á*p*p*ô
+LabOpenLoss [no-change]: *l*á*p*p*ô
+LabJoin [no-change]: *l*á*p*p*ô
 PNWGmcILowering [no-change]: *l*á*p*p*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *l*á*p*p*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*á*p*p*ô
@@ -47526,6 +48486,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*l*á*x*x*j*a*n
 EAFLThVoicing [no-change]: *x*l*á*x*x*j*a*n
 PWGmcDentalHardening [no-change]: *x*l*á*x*x*j*a*n
 FW [no-change]: *x*l*á*x*x*j*a*n
+LabOpenLoss [no-change]: *x*l*á*x*x*j*a*n
+LabJoin [no-change]: *x*l*á*x*x*j*a*n
 PNWGmcILowering [no-change]: *x*l*á*x*x*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*l*á*x*x*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*l*á*x*x*j*a*n
@@ -47667,6 +48629,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ái*m
 EAFLThVoicing [no-change]: *l*ái*m
 PWGmcDentalHardening [no-change]: *l*ái*m
 FW [no-change]: *l*ái*m
+LabOpenLoss [no-change]: *l*ái*m
+LabJoin [no-change]: *l*ái*m
 PNWGmcILowering [no-change]: *l*ái*m
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ái*m
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ái*m
@@ -47809,6 +48773,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*ú*n*g*a*n*n*j*u
 EAFLThVoicing [no-change]: *l*ú*n*g*a*n*n*j*u
 PWGmcDentalHardening [no-change]: *l*ú*n*g*a*n*n*j*u
 FW [no-change]: *l*ú*n*g*a*n*n*j*u
+LabOpenLoss [no-change]: *l*ú*n*g*a*n*n*j*u
+LabJoin [no-change]: *l*ú*n*g*a*n*n*j*u
 PNWGmcILowering [no-change]: *l*ú*n*g*a*n*n*j*u
 PNWGmcStressedMonosyllableORaising [no-change]: *l*ú*n*g*a*n*n*j*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*ú*n*g*a*n*n*j*u
@@ -47951,6 +48917,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*b*u*l*ô
 EAFLThVoicing [no-change]: *n*á*b*u*l*ô
 PWGmcDentalHardening [no-change]: *n*á*b*u*l*ô
 FW [no-change]: *n*á*b*u*l*ô
+LabOpenLoss [no-change]: *n*á*b*u*l*ô
+LabJoin [no-change]: *n*á*b*u*l*ô
 PNWGmcILowering [no-change]: *n*á*b*u*l*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*b*u*l*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*b*u*l*ô
@@ -48092,6 +49060,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*n*é*k*k*ô
 EAFLThVoicing [no-change]: *x*n*é*k*k*ô
 PWGmcDentalHardening [no-change]: *x*n*é*k*k*ô
 FW [no-change]: *x*n*é*k*k*ô
+LabOpenLoss [no-change]: *x*n*é*k*k*ô
+LabJoin [no-change]: *x*n*é*k*k*ô
 PNWGmcILowering [no-change]: *x*n*é*k*k*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *x*n*é*k*k*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*n*é*k*k*ô
@@ -48234,6 +49204,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*ā*ð*l*u
 EAFLThVoicing [no-change]: *n*ā*ð*l*u
 PWGmcDentalHardening: *n*ā*d*l*u
 FW [no-change]: *n*ā*d*l*u
+LabOpenLoss [no-change]: *n*ā*d*l*u
+LabJoin [no-change]: *n*ā*d*l*u
 PNWGmcILowering [no-change]: *n*ā*d*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *n*ā*d*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*ā*d*l*u
@@ -48375,6 +49347,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*ó*s*u
 EAFLThVoicing [no-change]: *n*ó*s*u
 PWGmcDentalHardening [no-change]: *n*ó*s*u
 FW [no-change]: *n*ó*s*u
+LabOpenLoss [no-change]: *n*ó*s*u
+LabJoin [no-change]: *n*ó*s*u
 PNWGmcILowering [no-change]: *n*ó*s*u
 PNWGmcStressedMonosyllableORaising [no-change]: *n*ó*s*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*ó*s*u
@@ -48517,6 +49491,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*á*p
 EAFLThVoicing [no-change]: *s*á*p
 PWGmcDentalHardening [no-change]: *s*á*p
 FW [no-change]: *s*á*p
+LabOpenLoss [no-change]: *s*á*p
+LabJoin [no-change]: *s*á*p
 PNWGmcILowering [no-change]: *s*á*p
 PNWGmcStressedMonosyllableORaising [no-change]: *s*á*p
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*á*p
@@ -48659,6 +49635,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*ái*w*i
 EAFLThVoicing [no-change]: *s*ái*w*i
 PWGmcDentalHardening [no-change]: *s*ái*w*i
 FW [no-change]: *s*ái*w*i
+LabOpenLoss [no-change]: *s*ái*w*i
+LabJoin [no-change]: *s*ái*w*i
 PNWGmcILowering [no-change]: *s*ái*w*i
 PNWGmcStressedMonosyllableORaising [no-change]: *s*ái*w*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*ái*w*i
@@ -48800,6 +49778,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*í*b*i
 EAFLThVoicing [no-change]: *s*í*b*i
 PWGmcDentalHardening [no-change]: *s*í*b*i
 FW [no-change]: *s*í*b*i
+LabOpenLoss [no-change]: *s*í*b*i
+LabJoin [no-change]: *s*í*b*i
 PNWGmcILowering [no-change]: *s*í*b*i
 PNWGmcStressedMonosyllableORaising [no-change]: *s*í*b*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*í*b*i
@@ -48942,6 +49922,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*r*ō*j*a*n
 EAFLThVoicing [no-change]: *s*p*á*r*ō*j*a*n
 PWGmcDentalHardening [no-change]: *s*p*á*r*ō*j*a*n
 FW [no-change]: *s*p*á*r*ō*j*a*n
+LabOpenLoss [no-change]: *s*p*á*r*ō*j*a*n
+LabJoin [no-change]: *s*p*á*r*ō*j*a*n
 PNWGmcILowering [no-change]: *s*p*á*r*ō*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*á*r*ō*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*á*r*ō*j*a*n
@@ -49084,6 +50066,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*á*b
 EAFLThVoicing [no-change]: *s*t*á*b
 PWGmcDentalHardening [no-change]: *s*t*á*b
 FW [no-change]: *s*t*á*b
+LabOpenLoss [no-change]: *s*t*á*b
+LabJoin [no-change]: *s*t*á*b
 PNWGmcILowering [no-change]: *s*t*á*b
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*á*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*á*b
@@ -49226,6 +50210,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*á*m*n*i
 EAFLThVoicing [no-change]: *s*t*á*m*n*i
 PWGmcDentalHardening [no-change]: *s*t*á*m*n*i
 FW [no-change]: *s*t*á*m*n*i
+LabOpenLoss [no-change]: *s*t*á*m*n*i
+LabJoin [no-change]: *s*t*á*m*n*i
 PNWGmcILowering [no-change]: *s*t*á*m*n*i
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*á*m*n*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*á*m*n*i
@@ -49367,6 +50353,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*w*á*n*a*s
 EAFLThVoicing [no-change]: *s*w*á*n*a*s
 PWGmcDentalHardening [no-change]: *s*w*á*n*a*s
 FW [no-change]: *s*w*á*n*a*s
+LabOpenLoss [no-change]: *s*w*á*n*a*s
+LabJoin [no-change]: *s*w*á*n*a*s
 PNWGmcILowering [no-change]: *s*w*á*n*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *s*w*á*n*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*w*á*n*a*s
@@ -49509,6 +50497,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*ū*s*è*n*d
 EAFLThVoicing [no-change]: *θ*ū*s*è*n*d
 PWGmcDentalHardening [no-change]: *θ*ū*s*è*n*d
 FW [no-change]: *θ*ū*s*è*n*d
+LabOpenLoss [no-change]: *θ*ū*s*è*n*d
+LabJoin [no-change]: *θ*ū*s*è*n*d
 PNWGmcILowering [no-change]: *θ*ū*s*è*n*d
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*ū*s*è*n*d
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*ū*s*è*n*d
@@ -49651,6 +50641,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*í*m*b*r
 EAFLThVoicing [no-change]: *t*í*m*b*r
 PWGmcDentalHardening [no-change]: *t*í*m*b*r
 FW [no-change]: *t*í*m*b*r
+LabOpenLoss [no-change]: *t*í*m*b*r
+LabJoin [no-change]: *t*í*m*b*r
 PNWGmcILowering [no-change]: *t*í*m*b*r
 PNWGmcStressedMonosyllableORaising [no-change]: *t*í*m*b*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*í*m*b*r
@@ -49793,6 +50785,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*k*a*n
 EAFLThVoicing [no-change]: *w*á*k*a*n
 PWGmcDentalHardening [no-change]: *w*á*k*a*n
 FW [no-change]: *w*á*k*a*n
+LabOpenLoss [no-change]: *w*á*k*a*n
+LabJoin [no-change]: *w*á*k*a*n
 PNWGmcILowering [no-change]: *w*á*k*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*k*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*k*a*n
@@ -49935,6 +50929,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*t*a*r
 EAFLThVoicing [no-change]: *w*á*t*a*r
 PWGmcDentalHardening [no-change]: *w*á*t*a*r
 FW [no-change]: *w*á*t*a*r
+LabOpenLoss [no-change]: *w*á*t*a*r
+LabJoin [no-change]: *w*á*t*a*r
 PNWGmcILowering [no-change]: *w*á*t*a*r
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*t*a*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*t*a*r
@@ -50077,6 +51073,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*w*á*l
 EAFLThVoicing [no-change]: *x*w*á*l
 PWGmcDentalHardening [no-change]: *x*w*á*l
 FW [no-change]: *x*w*á*l
+LabOpenLoss [no-change]: *x*w*á*l
+LabJoin [no-change]: *x*w*á*l
 PNWGmcILowering [no-change]: *x*w*á*l
 PNWGmcStressedMonosyllableORaising [no-change]: *x*w*á*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*w*á*l
@@ -50218,6 +51216,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*w*ḯ*n*a*n
 EAFLThVoicing [no-change]: *x*w*ḯ*n*a*n
 PWGmcDentalHardening [no-change]: *x*w*ḯ*n*a*n
 FW [no-change]: *x*w*ḯ*n*a*n
+LabOpenLoss [no-change]: *x*w*ḯ*n*a*n
+LabJoin [no-change]: *x*w*ḯ*n*a*n
 PNWGmcILowering [no-change]: *x*w*ḯ*n*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *x*w*ḯ*n*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*w*ḯ*n*a*n
@@ -50360,6 +51360,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ḯ*θ*a*g
 EAFLThVoicing [no-change]: *w*ḯ*θ*a*g
 PWGmcDentalHardening [no-change]: *w*ḯ*θ*a*g
 FW [no-change]: *w*ḯ*θ*a*g
+LabOpenLoss [no-change]: *w*ḯ*θ*a*g
+LabJoin [no-change]: *w*ḯ*θ*a*g
 PNWGmcILowering [no-change]: *w*ḯ*θ*a*g
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ḯ*θ*a*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ḯ*θ*a*g
@@ -50502,6 +51504,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *j*ú*g*u*n*θ
 EAFLThVoicing [no-change]: *j*ú*g*u*n*θ
 PWGmcDentalHardening [no-change]: *j*ú*g*u*n*θ
 FW [no-change]: *j*ú*g*u*n*θ
+LabOpenLoss [no-change]: *j*ú*g*u*n*θ
+LabJoin [no-change]: *j*ú*g*u*n*θ
 PNWGmcILowering [no-change]: *j*ú*g*u*n*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *j*ú*g*u*n*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *j*ú*g*u*n*θ
@@ -50646,6 +51650,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*n*n*a*s
 EAFLThVoicing [no-change]: *b*á*n*n*a*s
 PWGmcDentalHardening [no-change]: *b*á*n*n*a*s
 FW [no-change]: *b*á*n*n*a*s
+LabOpenLoss [no-change]: *b*á*n*n*a*s
+LabJoin [no-change]: *b*á*n*n*a*s
 PNWGmcILowering [no-change]: *b*á*n*n*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*n*n*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*n*n*a*s
@@ -50788,6 +51794,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*á*z*j*a*s
 EAFLThVoicing [no-change]: *b*á*z*j*a*s
 PWGmcDentalHardening [no-change]: *b*á*z*j*a*s
 FW [no-change]: *b*á*z*j*a*s
+LabOpenLoss [no-change]: *b*á*z*j*a*s
+LabJoin [no-change]: *b*á*z*j*a*s
 PNWGmcILowering [no-change]: *b*á*z*j*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *b*á*z*j*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*á*z*j*a*s
@@ -50930,6 +51938,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ō*θ
 EAFLThVoicing [no-change]: *b*ó*r*ō*θ
 PWGmcDentalHardening [no-change]: *b*ó*r*ō*θ
 FW [no-change]: *b*ó*r*ō*θ
+LabOpenLoss [no-change]: *b*ó*r*ō*θ
+LabJoin [no-change]: *b*ó*r*ō*θ
 PNWGmcILowering [no-change]: *b*ó*r*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*r*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*r*ō*θ
@@ -51072,6 +52082,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*r*ô
 EAFLThVoicing [no-change]: *b*ó*r*ô
 PWGmcDentalHardening [no-change]: *b*ó*r*ô
 FW [no-change]: *b*ó*r*ô
+LabOpenLoss [no-change]: *b*ó*r*ô
+LabJoin [no-change]: *b*ó*r*ô
 PNWGmcILowering [no-change]: *b*ó*r*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*r*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*r*ô
@@ -51214,6 +52226,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*áu*g
 EAFLThVoicing [no-change]: *b*áu*g
 PWGmcDentalHardening [no-change]: *b*áu*g
 FW [no-change]: *b*áu*g
+LabOpenLoss [no-change]: *b*áu*g
+LabJoin [no-change]: *b*áu*g
 PNWGmcILowering [no-change]: *b*áu*g
 PNWGmcStressedMonosyllableORaising [no-change]: *b*áu*g
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*áu*g
@@ -51356,6 +52370,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*ū*i
 EAFLThVoicing [no-change]: *k*ū*i
 PWGmcDentalHardening [no-change]: *k*ū*i
 FW [no-change]: *k*ū*i
+LabOpenLoss [no-change]: *k*ū*i
+LabJoin [no-change]: *k*ū*i
 PNWGmcILowering [no-change]: *k*ū*i
 PNWGmcStressedMonosyllableORaising [no-change]: *k*ū*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*ū*i
@@ -51498,6 +52514,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ú*n*ð*a*n*ē
 EAFLThVoicing [no-change]: *f*ú*n*ð*a*n*ē
 PWGmcDentalHardening: *f*ú*n*d*a*n*ē
 FW [no-change]: *f*ú*n*d*a*n*ē
+LabOpenLoss [no-change]: *f*ú*n*d*a*n*ē
+LabJoin [no-change]: *f*ú*n*d*a*n*ē
 PNWGmcILowering [no-change]: *f*ú*n*d*a*n*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ú*n*d*a*n*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ú*n*d*a*n*ē
@@ -51640,6 +52658,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ú*r*x*t*ī*n
 EAFLThVoicing [no-change]: *f*ú*r*x*t*ī*n
 PWGmcDentalHardening [no-change]: *f*ú*r*x*t*ī*n
 FW [no-change]: *f*ú*r*x*t*ī*n
+LabOpenLoss [no-change]: *f*ú*r*x*t*ī*n
+LabJoin [no-change]: *f*ú*r*x*t*ī*n
 PNWGmcILowering [no-change]: *f*ú*r*x*t*ī*n
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ú*r*x*t*ī*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ú*r*x*t*ī*n
@@ -51782,6 +52802,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*b*ē*θ
 EAFLThVoicing [no-change]: *x*á*b*ē*θ
 PWGmcDentalHardening [no-change]: *x*á*b*ē*θ
 FW [no-change]: *x*á*b*ē*θ
+LabOpenLoss [no-change]: *x*á*b*ē*θ
+LabJoin [no-change]: *x*á*b*ē*θ
 PNWGmcILowering [no-change]: *x*á*b*ē*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*b*ē*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*b*ē*θ
@@ -51924,6 +52946,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*n*é*w*ē
 EAFLThVoicing [no-change]: *k*n*é*w*ē
 PWGmcDentalHardening [no-change]: *k*n*é*w*ē
 FW [no-change]: *k*n*é*w*ē
+LabOpenLoss [no-change]: *k*n*é*w*ē
+LabJoin [no-change]: *k*n*é*w*ē
 PNWGmcILowering [no-change]: *k*n*é*w*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *k*n*é*w*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*n*é*w*ē
@@ -52066,6 +53090,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ō*θ
 EAFLThVoicing [no-change]: *l*í*z*n*ō*θ
 PWGmcDentalHardening [no-change]: *l*í*z*n*ō*θ
 FW [no-change]: *l*í*z*n*ō*θ
+LabOpenLoss [no-change]: *l*í*z*n*ō*θ
+LabJoin [no-change]: *l*í*z*n*ō*θ
 PNWGmcILowering: *l*é*z*n*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*é*z*n*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*é*z*n*ō*θ
@@ -52208,6 +53234,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*z*n*ô
 EAFLThVoicing [no-change]: *l*í*z*n*ô
 PWGmcDentalHardening [no-change]: *l*í*z*n*ô
 FW [no-change]: *l*í*z*n*ô
+LabOpenLoss [no-change]: *l*í*z*n*ô
+LabJoin [no-change]: *l*í*z*n*ô
 PNWGmcILowering: *l*é*z*n*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *l*é*z*n*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*é*z*n*ô
@@ -52350,6 +53378,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ō*θ
 EAFLThVoicing [no-change]: *l*í*k*k*ō*θ
 PWGmcDentalHardening [no-change]: *l*í*k*k*ō*θ
 FW [no-change]: *l*í*k*k*ō*θ
+LabOpenLoss [no-change]: *l*í*k*k*ō*θ
+LabJoin [no-change]: *l*í*k*k*ō*θ
 PNWGmcILowering [no-change]: *l*í*k*k*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*k*k*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*k*k*ō*θ
@@ -52492,6 +53522,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*k*k*ô
 EAFLThVoicing [no-change]: *l*í*k*k*ô
 PWGmcDentalHardening [no-change]: *l*í*k*k*ô
 FW [no-change]: *l*í*k*k*ô
+LabOpenLoss [no-change]: *l*í*k*k*ô
+LabJoin [no-change]: *l*í*k*k*ô
 PNWGmcILowering [no-change]: *l*í*k*k*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*k*k*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*k*k*ô
@@ -52634,6 +53666,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *l*í*b*ē*θ
 EAFLThVoicing [no-change]: *l*í*b*ē*θ
 PWGmcDentalHardening [no-change]: *l*í*b*ē*θ
 FW [no-change]: *l*í*b*ē*θ
+LabOpenLoss [no-change]: *l*í*b*ē*θ
+LabJoin [no-change]: *l*í*b*ē*θ
 PNWGmcILowering [no-change]: *l*í*b*ē*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *l*í*b*ē*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *l*í*b*ē*θ
@@ -52776,6 +53810,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ō*θ
 EAFLThVoicing [no-change]: *m*á*k*ō*θ
 PWGmcDentalHardening [no-change]: *m*á*k*ō*θ
 FW [no-change]: *m*á*k*ō*θ
+LabOpenLoss [no-change]: *m*á*k*ō*θ
+LabJoin [no-change]: *m*á*k*ō*θ
 PNWGmcILowering [no-change]: *m*á*k*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*k*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*k*ō*θ
@@ -52918,6 +53954,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*k*ô
 EAFLThVoicing [no-change]: *m*á*k*ô
 PWGmcDentalHardening [no-change]: *m*á*k*ô
 FW [no-change]: *m*á*k*ô
+LabOpenLoss [no-change]: *m*á*k*ô
+LabJoin [no-change]: *m*á*k*ô
 PNWGmcILowering [no-change]: *m*á*k*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*k*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*k*ô
@@ -53060,6 +54098,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*á*n*n*a*s
 EAFLThVoicing [no-change]: *m*á*n*n*a*s
 PWGmcDentalHardening [no-change]: *m*á*n*n*a*s
 FW [no-change]: *m*á*n*n*a*s
+LabOpenLoss [no-change]: *m*á*n*n*a*s
+LabJoin [no-change]: *m*á*n*n*a*s
 PNWGmcILowering [no-change]: *m*á*n*n*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *m*á*n*n*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*á*n*n*a*s
@@ -53202,6 +54242,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *m*í*z*d*ē
 EAFLThVoicing [no-change]: *m*í*z*d*ē
 PWGmcDentalHardening [no-change]: *m*í*z*d*ē
 FW [no-change]: *m*í*z*d*ē
+LabOpenLoss [no-change]: *m*í*z*d*ē
+LabJoin [no-change]: *m*í*z*d*ē
 PNWGmcILowering: *m*é*z*d*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *m*é*z*d*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *m*é*z*d*ē
@@ -53344,6 +54386,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *n*á*x*t*i
 EAFLThVoicing [no-change]: *n*á*x*t*i
 PWGmcDentalHardening [no-change]: *n*á*x*t*i
 FW [no-change]: *n*á*x*t*i
+LabOpenLoss [no-change]: *n*á*x*t*i
+LabJoin [no-change]: *n*á*x*t*i
 PNWGmcILowering [no-change]: *n*á*x*t*i
 PNWGmcStressedMonosyllableORaising [no-change]: *n*á*x*t*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *n*á*x*t*i
@@ -53486,6 +54530,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*á*s*t*ǭ
 EAFLThVoicing [no-change]: *r*á*s*t*ǭ
 PWGmcDentalHardening [no-change]: *r*á*s*t*ǭ
 FW [no-change]: *r*á*s*t*ǭ
+LabOpenLoss [no-change]: *r*á*s*t*ǭ
+LabJoin [no-change]: *r*á*s*t*ǭ
 PNWGmcILowering [no-change]: *r*á*s*t*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *r*á*s*t*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*á*s*t*ǭ
@@ -53628,6 +54674,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*áu*b
 EAFLThVoicing [no-change]: *s*k*áu*b
 PWGmcDentalHardening [no-change]: *s*k*áu*b
 FW [no-change]: *s*k*áu*b
+LabOpenLoss [no-change]: *s*k*áu*b
+LabJoin [no-change]: *s*k*áu*b
 PNWGmcILowering [no-change]: *s*k*áu*b
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*áu*b
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*áu*b
@@ -53770,6 +54818,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ō*θ
 EAFLThVoicing [no-change]: *s*k*á*w*ō*θ
 PWGmcDentalHardening [no-change]: *s*k*á*w*ō*θ
 FW [no-change]: *s*k*á*w*ō*θ
+LabOpenLoss [no-change]: *s*k*á*w*ō*θ
+LabJoin [no-change]: *s*k*á*w*ō*θ
 PNWGmcILowering [no-change]: *s*k*á*w*ō*θ
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*á*w*ō*θ
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*á*w*ō*θ
@@ -53912,6 +54962,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*k*á*w*ô
 EAFLThVoicing [no-change]: *s*k*á*w*ô
 PWGmcDentalHardening [no-change]: *s*k*á*w*ô
 FW [no-change]: *s*k*á*w*ô
+LabOpenLoss [no-change]: *s*k*á*w*ô
+LabJoin [no-change]: *s*k*á*w*ô
 PNWGmcILowering [no-change]: *s*k*á*w*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *s*k*á*w*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*k*á*w*ô
@@ -54054,6 +55106,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*p*á*n*n*ē
 EAFLThVoicing [no-change]: *s*p*á*n*n*ē
 PWGmcDentalHardening [no-change]: *s*p*á*n*n*ē
 FW [no-change]: *s*p*á*n*n*ē
+LabOpenLoss [no-change]: *s*p*á*n*n*ē
+LabJoin [no-change]: *s*p*á*n*n*ē
 PNWGmcILowering [no-change]: *s*p*á*n*n*ē
 PNWGmcStressedMonosyllableORaising [no-change]: *s*p*á*n*n*ē
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*p*á*n*n*ē
@@ -54196,6 +55250,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*w
 EAFLThVoicing [no-change]: *s*t*r*á*w
 PWGmcDentalHardening [no-change]: *s*t*r*á*w
 FW: *s*t*r*áu
+LabOpenLoss [no-change]: *s*t*r*áu
+LabJoin [no-change]: *s*t*r*áu
 PNWGmcILowering [no-change]: *s*t*r*áu
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*r*áu
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*r*áu
@@ -54338,6 +55394,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*í*s*t*i*l*a*s
 EAFLThVoicing [no-change]: *θ*í*s*t*i*l*a*s
 PWGmcDentalHardening [no-change]: *θ*í*s*t*i*l*a*s
 FW [no-change]: *θ*í*s*t*i*l*a*s
+LabOpenLoss [no-change]: *θ*í*s*t*i*l*a*s
+LabJoin [no-change]: *θ*í*s*t*i*l*a*s
 PNWGmcILowering: *θ*é*s*t*i*l*a*s
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*é*s*t*i*l*a*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*é*s*t*i*l*a*s
@@ -54482,6 +55540,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*w*é*ð*u
 EAFLThVoicing [no-change]: *k*w*é*ð*u
 PWGmcDentalHardening: *k*w*é*d*u
 FW [no-change]: *k*w*é*d*u
+LabOpenLoss [no-change]: *k*w*é*d*u
+LabJoin [no-change]: *k*w*é*d*u
 PNWGmcILowering [no-change]: *k*w*é*d*u
 PNWGmcStressedMonosyllableORaising [no-change]: *k*w*é*d*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*w*é*d*u
@@ -54624,6 +55684,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 EAFLThVoicing [no-change]: *é*r*θ*a*k*ù*n*ð*ǭ
 PWGmcDentalHardening: *é*r*θ*a*k*ù*n*d*ǭ
 FW [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
+LabOpenLoss [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
+LabJoin [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
 PNWGmcILowering [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
 PNWGmcStressedMonosyllableORaising [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
 PWGmcUnstressedWordFinalIApocope [no-change]: *é*r*θ*a*k*ù*n*d*ǭ
@@ -54766,6 +55828,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *x*á*m*a*r
 EAFLThVoicing [no-change]: *x*á*m*a*r
 PWGmcDentalHardening [no-change]: *x*á*m*a*r
 FW [no-change]: *x*á*m*a*r
+LabOpenLoss [no-change]: *x*á*m*a*r
+LabJoin [no-change]: *x*á*m*a*r
 PNWGmcILowering [no-change]: *x*á*m*a*r
 PNWGmcStressedMonosyllableORaising [no-change]: *x*á*m*a*r
 PWGmcUnstressedWordFinalIApocope [no-change]: *x*á*m*a*r
@@ -54908,6 +55972,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*é*x*u*n
 EAFLThVoicing [no-change]: *t*é*x*u*n
 PWGmcDentalHardening [no-change]: *t*é*x*u*n
 FW [no-change]: *t*é*x*u*n
+LabOpenLoss [no-change]: *t*é*x*u*n
+LabJoin [no-change]: *t*é*x*u*n
 PNWGmcILowering [no-change]: *t*é*x*u*n
 PNWGmcStressedMonosyllableORaising [no-change]: *t*é*x*u*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*é*x*u*n
@@ -55050,6 +56116,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *θ*r*é*j*e
 EAFLThVoicing [no-change]: *θ*r*é*j*e
 PWGmcDentalHardening [no-change]: *θ*r*é*j*e
 FW [no-change]: *θ*r*é*j*e
+LabOpenLoss [no-change]: *θ*r*é*j*e
+LabJoin [no-change]: *θ*r*é*j*e
 PNWGmcILowering [no-change]: *θ*r*é*j*e
 PNWGmcStressedMonosyllableORaising [no-change]: *θ*r*é*j*e
 PWGmcUnstressedWordFinalIApocope [no-change]: *θ*r*é*j*e
@@ -55192,6 +56260,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*á*b*s
 EAFLThVoicing [no-change]: *w*á*b*s
 PWGmcDentalHardening [no-change]: *w*á*b*s
 FW [no-change]: *w*á*b*s
+LabOpenLoss [no-change]: *w*á*b*s
+LabJoin [no-change]: *w*á*b*s
 PNWGmcILowering [no-change]: *w*á*b*s
 PNWGmcStressedMonosyllableORaising [no-change]: *w*á*b*s
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*á*b*s
@@ -55336,6 +56406,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *k*n*ó*b*b*ô
 EAFLThVoicing [no-change]: *k*n*ó*b*b*ô
 PWGmcDentalHardening [no-change]: *k*n*ó*b*b*ô
 FW [no-change]: *k*n*ó*b*b*ô
+LabOpenLoss [no-change]: *k*n*ó*b*b*ô
+LabJoin [no-change]: *k*n*ó*b*b*ô
 PNWGmcILowering [no-change]: *k*n*ó*b*b*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *k*n*ó*b*b*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *k*n*ó*b*b*ô
@@ -55478,6 +56550,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*áu*k
 EAFLThVoicing [no-change]: *r*áu*k
 PWGmcDentalHardening [no-change]: *r*áu*k
 FW [no-change]: *r*áu*k
+LabOpenLoss [no-change]: *r*áu*k
+LabJoin [no-change]: *r*áu*k
 PNWGmcILowering [no-change]: *r*áu*k
 PNWGmcStressedMonosyllableORaising [no-change]: *r*áu*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*áu*k
@@ -55620,6 +56694,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *s*t*r*á*w*w*j*a*n
 EAFLThVoicing [no-change]: *s*t*r*á*w*w*j*a*n
 PWGmcDentalHardening [no-change]: *s*t*r*á*w*w*j*a*n
 FW [no-change]: *s*t*r*á*w*w*j*a*n
+LabOpenLoss [no-change]: *s*t*r*á*w*w*j*a*n
+LabJoin [no-change]: *s*t*r*á*w*w*j*a*n
 PNWGmcILowering [no-change]: *s*t*r*á*w*w*j*a*n
 PNWGmcStressedMonosyllableORaising [no-change]: *s*t*r*á*w*w*j*a*n
 PWGmcUnstressedWordFinalIApocope [no-change]: *s*t*r*á*w*w*j*a*n
@@ -55764,6 +56840,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ū*r*i
 EAFLThVoicing [no-change]: *f*ū*r*i
 PWGmcDentalHardening [no-change]: *f*ū*r*i
 FW [no-change]: *f*ū*r*i
+LabOpenLoss [no-change]: *f*ū*r*i
+LabJoin [no-change]: *f*ū*r*i
 PNWGmcILowering [no-change]: *f*ū*r*i
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ū*r*i
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ū*r*i
@@ -55906,6 +56984,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *t*á*p*p*ô
 EAFLThVoicing [no-change]: *t*á*p*p*ô
 PWGmcDentalHardening [no-change]: *t*á*p*p*ô
 FW [no-change]: *t*á*p*p*ô
+LabOpenLoss [no-change]: *t*á*p*p*ô
+LabJoin [no-change]: *t*á*p*p*ô
 PNWGmcILowering [no-change]: *t*á*p*p*ô
 PNWGmcStressedMonosyllableORaising [no-change]: *t*á*p*p*ô
 PWGmcUnstressedWordFinalIApocope [no-change]: *t*á*p*p*ô
@@ -56050,6 +57130,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *b*ó*k*k
 EAFLThVoicing [no-change]: *b*ó*k*k
 PWGmcDentalHardening [no-change]: *b*ó*k*k
 FW [no-change]: *b*ó*k*k
+LabOpenLoss [no-change]: *b*ó*k*k
+LabJoin [no-change]: *b*ó*k*k
 PNWGmcILowering [no-change]: *b*ó*k*k
 PNWGmcStressedMonosyllableORaising [no-change]: *b*ó*k*k
 PWGmcUnstressedWordFinalIApocope [no-change]: *b*ó*k*k
@@ -56192,6 +57274,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *f*ó*g*l
 EAFLThVoicing [no-change]: *f*ó*g*l
 PWGmcDentalHardening [no-change]: *f*ó*g*l
 FW [no-change]: *f*ó*g*l
+LabOpenLoss [no-change]: *f*ó*g*l
+LabJoin [no-change]: *f*ó*g*l
 PNWGmcILowering [no-change]: *f*ó*g*l
 PNWGmcStressedMonosyllableORaising [no-change]: *f*ó*g*l
 PWGmcUnstressedWordFinalIApocope [no-change]: *f*ó*g*l
@@ -56334,6 +57418,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *r*ó*s*t
 EAFLThVoicing [no-change]: *r*ó*s*t
 PWGmcDentalHardening [no-change]: *r*ó*s*t
 FW [no-change]: *r*ó*s*t
+LabOpenLoss [no-change]: *r*ó*s*t
+LabJoin [no-change]: *r*ó*s*t
 PNWGmcILowering [no-change]: *r*ó*s*t
 PNWGmcStressedMonosyllableORaising [no-change]: *r*ó*s*t
 PWGmcUnstressedWordFinalIApocope [no-change]: *r*ó*s*t
@@ -56476,6 +57562,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ó*l*f
 EAFLThVoicing [no-change]: *w*ó*l*f
 PWGmcDentalHardening [no-change]: *w*ó*l*f
 FW [no-change]: *w*ó*l*f
+LabOpenLoss [no-change]: *w*ó*l*f
+LabJoin [no-change]: *w*ó*l*f
 PNWGmcILowering [no-change]: *w*ó*l*f
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ó*l*f
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ó*l*f
@@ -56618,6 +57706,8 @@ PNWGmcPreconsonantalXLoss [no-change]: *w*ó*l*l*u
 EAFLThVoicing [no-change]: *w*ó*l*l*u
 PWGmcDentalHardening [no-change]: *w*ó*l*l*u
 FW [no-change]: *w*ó*l*l*u
+LabOpenLoss [no-change]: *w*ó*l*l*u
+LabJoin [no-change]: *w*ó*l*l*u
 PNWGmcILowering [no-change]: *w*ó*l*l*u
 PNWGmcStressedMonosyllableORaising [no-change]: *w*ó*l*l*u
 PWGmcUnstressedWordFinalIApocope [no-change]: *w*ó*l*l*u

@@ -275,10 +275,10 @@ def test_active_corpus_uses_source_supported_common_cells():
 
     rows = load_rows(models.ROOT / "data/germanic-aligned-final.tsv")
     by_id = {row["row_id"]: row for row in rows}
-    assert len(rows) == len(by_id) == 401
+    assert len(rows) == len(by_id) == 403
     assert {row_id: (by_id[row_id]["fst_input"], by_id[row_id]["counterpart"])
             for row_id in ("1988", "2061", "2069", "2138", "2152", "2332", "2340", "2341",
-                           "2343", "2344", "2345", "2346", "2347")} == {
+                           "2343", "2344", "2345", "2346", "2347", "2348", "2349")} == {
         "1988": ("déuzô", "dēora"), "2061": ("xáwją", "hīeġ"),
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
@@ -288,6 +288,8 @@ def test_active_corpus_uses_source_supported_common_cells():
         "2345": ("gárwidē", "ġierede"),
         "2346": ("nákwudaz", "nacod"),
         "2347": ("bándī", "bend"),
+        "2348": ("tréwō", "trēo"),
+        "2349": ("θéwaz", "þēo"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
     assert "2342" not in by_id
@@ -371,6 +373,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "2d573d81a0275c82c137654357b9ebe4c3d6ea2e:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    pre_labial = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "bc1f81b83513805dc021af43e988f44048488f58:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
@@ -381,9 +387,12 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         }
         assert {key: row for key, row in shortened_rows.items()
                 if key not in {"2346", "2347"}} == previous_rows
-        assert {key: row for key, row in live_rows.items() if key != "2183"} == {
+        accepted_rows = {row["row_id"]: row for row in corpus(pre_labial, arm)}
+        assert {key: row for key, row in accepted_rows.items() if key != "2183"} == {
             key: row for key, row in shortened_rows.items() if key != "2183"
         }
+        assert live_rows.keys() - accepted_rows.keys() == {"2348", "2349"}
+        assert {key: live_rows[key] for key in accepted_rows} == accepted_rows
         historical_shoulder = next(row for row in corpus(post_apocope, arm) if row["row_id"] == "2183")
         assert historical_shoulder["counterpart"] == shortened_rows["2183"]["counterpart"] == "sċuldrum"
         assert historical_shoulder["fst_input"] == shortened_rows["2183"]["fst_input"] == "skúldramiz"
@@ -412,6 +421,23 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         trace = dict(naked["trace"])
         assert trace["PWGmcFinalBareALoss"] == ["*n*á*k*w*u*d"]
         assert trace["EarlyDorsalWLossU"] == ["*n*á*k*u*d"]
+        keys = {"FW", "LabOpenLoss", "LabJoin"}
+        witnesses = {
+            "2348": ("trēo", "LabOpenLoss", "*t*r*é*u", "*t*r*éu"),
+            "2349": ("þēo", "FW", "*θ*é*u", "*θ*éu"),
+        }
+        for row_id, (target, creation, split, nucleus) in witnesses.items():
+            occurrence = live_rows[row_id]
+            assert occurrence["outputs"] == [target]
+            assert [(name, values) for name, values in occurrence["trace"] if name in keys] == [
+                (creation, [split]), ("LabJoin", [nucleus]),
+            ]
+            trace = dict(occurrence["trace"])
+            assert trace["OEDiphthongLeveling"] == [nucleus.removesuffix("éu") + "ēo"]
+        assert dict(live_rows["2348"]["trace"])["PNWGmcFinalLongORaising"] == ["*t*r*é*w*u"]
+        for lexeme, cell in (("few", "closed.sensitivity"), ("tree", "dat.pl"),
+                             ("knee", "dat.sg"), ("claw", "nom.sg.long")):
+            assert not keys & dict(cells[lexeme, cell]["trace"]).keys()
         probes = result["models"][arm]["queries"]
         shortened_probes = post_shortening["models"][arm]["queries"]
         assert shortened_probes[:-1] == before_u["models"][arm]["queries"]
@@ -471,7 +497,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
-        assert set(by_id) == set(source) - {"2346", "2347"}
+        assert set(by_id) == set(source) - {"2346", "2347", "2348", "2349"}
         assert {key for key, trace in by_id.items() if stage in trace} == firing_ids
         assert {row["concept"] for row in rows if "OEContraction" in by_id[row["row_id"]]} == {
             "flee", "slay", "ten", "three", "toe", "see",

@@ -3882,7 +3882,18 @@ define SC047ProtoInput [EnglishProtoInput |
 define FW PWGmcEndinglessAw .o. [
     {*a} {*w} -> {*au} || _ .#.,
     {*á} {*w} -> {*áu} || _ .#.
-];
+] .o. Ctx([
+    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+]);
+define LabOpenLoss Ctx([
+    {*w} -> 0 || [{*a}|{*á}|{*e}|{*é}] _ {*u} .#.
+]);
+define LabJoin Ctx([
+    {*a} {*u} -> {*au} || _ .#.,
+    {*á} {*u} -> {*áu} || _ .#.,
+    {*e} {*u} -> {*eu} || _ .#.,
+    {*é} {*u} -> {*éu} || _ .#.
+]);
 define FON Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
     .o. Ctx([{*j} -> {*i} || OEAnyConsonant _ .#.])
     .o. Ctx([{*w} -> {*u} || OEAnyConsonant _ .#.]);
@@ -3922,6 +3933,8 @@ define EnglishProtoToOE [ # capr:bundle
     .o. EAFLThVoicing
     .o. PWGmcDentalHardening
     .o. FW
+    .o. LabOpenLoss
+    .o. LabJoin
     .o. PNWGmcILowering
     .o. PNWGmcStressedMonosyllableORaising
     .o. PWGmcUnstressedWordFinalIApocope

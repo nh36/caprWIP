@@ -1460,3 +1460,9 @@ row_id	source_key	status	evidence_ids	search_basis	assessment
 2346	Kroonen2013	evidence_found	naked-kroonen-2346	Bounded review of *nakwe/ada-, p.382.	Alternative grades and uncertain suffix origin; not an English u-suffix citation.
 2346	Orel2003	evidence_found	naked-orel-2346	Bounded review of *nakwađaz *nakweđaz, p.280.	Comparative alternatives retain a glide; not a separate English u-formation.
 2346	RingeTaylor2014	evidence_found	naked-rt-a-2346	Bounded review of p.49, dorsal plus w.	The Gothic-type a-formation is a historical comparison, not the selected English input.
+2348	RingeTaylor2014	evidence_found	tree-rt-plural-2348	Bounded reading pp.61–62,174.	Explicit separation of the two inherited direct cells.
+2348	Kroonen2013	evidence_found	tree-kroonen-stem-2348	Bounded reading p.522, s.v. *trewa-.	Comparative stem, not complete selected input.
+2349	RingeTaylor2014	evidence_found	servant-rt-nom-2349	Bounded reading p.174.	Complete reconstructed strong nominative.
+2349	Kroonen2013	evidence_found	servant-kroonen-stem-2349	Bounded reading p.541, s.v. *þewa-.	Strong stem distinguished from feminine and weak alternatives.
+2348	Orel2003	evidence_found	tree-orel-citation-2348	Bounded reading pp.409–410, s.v. *trewan.	Separate singular citation.
+2349	Orel2003	evidence_found	servant-orel-z-2349	Bounded reading p.419, s.v. *þezwaz.	Alternative root with medial z.

@@ -643,3 +643,54 @@ remove	pgmc	*skúldramiz	selected_input	trace_proto_input	shoulder — OE sċuld
 remove	pgmc	*skúldramiz	source_protoform	lexical_protoform	shoulder — OE sċuldrum	SC005 inherited plurals: instrumental no longer selected.	
 remove	pgmc	skúldramiz	evidence_form	explicit_tag	Germanic/docs/assembly/capr_book_intro_alpha_01.md	SC005 inherited plurals: replace with selected dative.	
 remove	pgmc	skúldramiz	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	SC005 inherited plurals: instrumental indexed as a comparison.	
+add	goth	triu	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: tree comparandum.	
+add	goth	triwam	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: protected tree plural.	
+add	goth	þius	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: strong singular comparison.	
+add	goth	þiwos	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: strong plural comparison.	
+add	oe	clawe	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: quantity evidence.	
+add	oe	clawu	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: renewed nominative.	
+add	oe	cneowe	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: protected dative.	
+add	oe	cnēo	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: endingless comparison.	
+add	oe	feawum	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: consonantal dative.	
+add	oe	fēa	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: open comparison.	
+add	oe	thrauu	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: early nominative evidence.	
+add	oe	thrauuo	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: early nominative evidence.	
+add	oe	trēo	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: shared regular reflex.	
+add	oe	trēo	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: selected plural.	
+add	oe	trēo	target_form	lexical_heading	tree — OE trēo	Early labial stems: lexical heading.	
+add	oe	þrēa	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: open comparison.	
+add	oe	þēo	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: regular edge reflex.	
+add	oe	þēo	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: selected strong nominative.	
+add	oe	þēo	target_form	lexical_heading	servant — OE þēo	Early labial stems: lexical heading.	
+add	oe	þēow	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: renewed consonant.	
+add	oe	þēow	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: renewed consonant.	
+add	oe	þēowa	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: distinct weak noun.	
+add	oe	clea	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: attested accusative plural.	merc
+add	oe	feam	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: attested closed comparison.	merc
+add	oe	treo	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: diplomatic plural.	merc
+add	oe	treo	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: diplomatic plural.	merc
+add	oe	ðeo	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: diplomatic singular.	merc
+add	oe	trewum	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: attested protected dative.	north
+add	oe	trewum	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: attested protected dative.	north
+add	ofris	trē	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: tree comparandum.	
+add	on	kló	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	Early labial stems: separate rounded grade.	
+add	on	tré	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: tree comparandum.	
+add	os	trio	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: tree comparandum.	
+add	pgmc	*skuldraz	source_protoform	lexical_proto	shoulder — OE sċuldrum	Early labial stems: projected masculine citation.	
+add	pgmc	*tréwą	source_protoform	lexical_proto	tree — OE trēo	Early labial stems: singular citation.	
+add	pgmc	*tréwō	selected_input	trace_proto_input	tree — OE trēo	Early labial stems: full selected plural input.	
+add	pgmc	*tréwō	source_protoform	lexical_protoform	tree — OE trēo	Early labial stems: selected plural metadata.	
+add	pgmc	*θéwaz	selected_input	trace_proto_input	servant — OE þēo	Early labial stems: full selected nominative.	
+add	pgmc	*θéwaz	source_protoform	lexical_protoform	servant — OE þēo	Early labial stems: selected nominative metadata.	
+add	pgmc	skuldr(j)ō	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	Early labial stems: preserved feminine alternative.	
+add	pgmc	trewa-	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: neuter comparative stem.	
+add	pgmc	tréwō	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: full selected plural input.	
+add	pgmc	þewaz	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: reconstructed strong nominative.	
+add	pgmc	þezwaz	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: Orel's alternative.	
+add	pwgmc	skuldra-	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	Early labial stems: West Germanic stem.	
+add	pwgmc	skuldrjōn-	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	Early labial stems: separate West Germanic feminine.	
+remove	pgmc	*skuldra-	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	Early labial stems: corrected source stage.	
+remove	pgmc	*skuldrjōn-	source_protoform	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2183-shoulder-sċuldrum.model.md	Early labial stems: corrected source stage.	
+remove	pgmc	*skuldrō	source_protoform	lexical_proto	shoulder — OE sċuldrum	Early labial stems: superseded citation metadata.	
+add	pgmc	*trewan	source_protoform	broad_prose_decision	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: Orel's singular citation.	
+add	pgmc	*þéwai	comparison_form	broad_prose_decision	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: protected dative comparison.	

@@ -12,7 +12,7 @@ chronology constraints.
 ## Totals
 
 - total node count: `73`
-- total edge count: `151`
+- total edge count: `155`
 
 ### Node counts by card_type
 
@@ -39,7 +39,7 @@ chronology constraints.
 | --- | ---: |
 | `broad_far_chronology` | 10 |
 | `no_break_search_boundary` | 20 |
-| `one_sided_chronology` | 38 |
+| `one_sided_chronology` | 42 |
 | `reciprocal_chronology` | 20 |
 | `runner_limited_boundary` | 16 |
 | `superseded_experiment` | 17 |
@@ -115,6 +115,10 @@ chronology constraints.
 1. `SC056 -> SC055` (one_sided_chronology; independently_demonstrated; witness role: feeding) — lexemes: `guest`; forms: ae > ea by ordinary PD; ea > ie by mutation
 1. `SC063 -> SC068` (one_sided_chronology; independently_demonstrated; witness role: feeding) — lexemes: `spindle`; forms: Selected *spénnilǭ: *spinnilǭ > *spinnlǭ at quantitative HVD, then *spinlǭ at unchanged degemination; loss after degemination gives spinnle.
 1. `SC055 -> SC054` (one_sided_chronology; stage_entailed; witness role: source_witness) — lexemes: `(none claimed)`; forms: Ringe-Taylor258-260: eowu transfer follows raising by i-umlaut and precedes w-loss; this places loss after mutation.
+1. `SC019 -> SC125` (one_sided_chronology; stage_entailed; witness role: feeding) — lexemes: `tree`; forms: *tréwō > *tréwu > *tré.u
+1. `SC111 -> SC126` (one_sided_chronology; stage_entailed; witness role: feeding) — lexemes: `servant`; forms: *þéw > *þé.u > *þéu
+1. `SC125 -> SC126` (one_sided_chronology; stage_entailed; witness role: feeding) — lexemes: `tree`; forms: *tréwu > *tré.u > *tréu
+1. `SC126 -> SC032` (one_sided_chronology; stage_entailed; witness role: feeding) — lexemes: `tree; servant`; forms: *tréu > trēo; *þéu > þēo
 
 ## Boundary and technical observations
 

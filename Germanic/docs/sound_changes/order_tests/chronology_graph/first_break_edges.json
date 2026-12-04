@@ -2851,6 +2851,62 @@
       "interpretation_category": "one_sided_chronology",
       "reciprocal_group_id": "",
       "notes": "Direct source argument, not a newly admitted control or selected sea commutation experiment. The pre-umlaut placement was inconsistent with the cited passage; see sc054-adjudication.md."
+    },
+    {
+      "source_change_id": "SC019",
+      "target_change_id": "SC125",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "tree",
+      "representative_forms": "*tréwō > *tréwu > *tré.u",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "The inherited plural has *ō; raising supplies the short syllabic *u required by open loss. Ringe-Taylor 2014 pp.172–174. This dependency does not date loss in relation to other labial changes."
+    },
+    {
+      "source_change_id": "SC111",
+      "target_change_id": "SC126",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "servant",
+      "representative_forms": "*þéw > *þé.u > *þéu",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "Edge vocalization supplies split *e.u for incorporation. Hogg 2011 p.58 §3.19; Ringe-Taylor 2014 pp.172–174. The dependency does not fix a historical interval."
+    },
+    {
+      "source_change_id": "SC125",
+      "target_change_id": "SC126",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "tree",
+      "representative_forms": "*tréwu > *tré.u > *tréu",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "Intervocalic loss in the full plural supplies split *e.u for incorporation. Hogg 2011 p.58 §3.19; Ringe-Taylor 2014 pp.172–174. No mutual order of open loss and edge vocalization is asserted."
+    },
+    {
+      "source_change_id": "SC126",
+      "target_change_id": "SC032",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "tree; servant",
+      "representative_forms": "*tréu > trēo; *þéu > þēo",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "Later English realization presupposes the incorporated nucleus. Ringe-Taylor 2014 pp.172–174. This is not a new verdict on the remaining environments of English diphthong realization."
     }
   ]
 }

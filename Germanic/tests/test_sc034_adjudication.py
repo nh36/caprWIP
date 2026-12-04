@@ -39,7 +39,7 @@ class SC034AdjudicationTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertEqual(trace_provenance_problems(trace), [])
-        self.assertEqual(len(self.records), 401)
+        self.assertEqual(len(self.records), 403)
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
         for identifier in ("2333", "2334"):
             forms = self.records[identifier][2]
@@ -135,11 +135,12 @@ class SC034AdjudicationTests(unittest.TestCase):
 
     def test_registry_and_technical_boundary_do_not_invent_historical_order(self):
         rows = {row["sc_id"]: row for row in read_tsv(SC / "registry/sc_registry.tsv")}
-        for identifier in ("SC034", "SC111"):
-            self.assertEqual(rows[identifier]["entry_type"], "support_stage")
-            for field in ("hist_stage", "hist_scope", "confidence"):
-                self.assertEqual(rows[identifier][field], "")
+        self.assertEqual(rows["SC034"]["entry_type"], "support_stage")
+        for field in ("hist_stage", "hist_scope", "confidence"):
+            self.assertEqual(rows["SC034"][field], "")
         self.assertEqual(rows["SC034"]["verdict"], "REFORMULATE/DEFER")
+        self.assertEqual(rows["SC111"]["entry_type"], "historical_sound_change")
+        self.assertEqual(rows["SC111"]["hist_scope"], "english_specific")
         self.assertEqual((rows["SC111"]["include_in_volume"], rows["SC111"]["is_reader_facing"]),
                          ("yes", "yes"))
         self.assertEqual(rows["SC111"]["source_reader_facing_file"],

@@ -518,15 +518,24 @@ class LegacySubsetTests(unittest.TestCase):
             BASELINE_DIR / "cascade_baseline_summary_pre_sc005_shoulder_dative.json")
         mod.validate_cell_transition(pre_apocope, pre_dative, apocope)
         dative = json.loads((BASELINE_DIR / "approved_sc005_shoulder_dative_migration.json").read_text())
-        mod.validate_cell_transition(pre_dative, live, dative)
+        pre_labial = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc125_labial_witnesses.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc125_labial_witnesses.json")
+        mod.validate_cell_transition(pre_dative, pre_labial, dative)
+        labial = json.loads((BASELINE_DIR / "approved_sc125_labial_witnesses_expansion.json").read_text())
+        mod.validate_expansion_transition(pre_labial, live, labial)
         with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
             rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
         old_rows = {r["ID"]: r for r in after}
-        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347"})
+        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347", "2348", "2349"})
         self.assertEqual(old_rows.keys() - rows.keys(), set())
-        self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, {"2183", "2327"})
+        shoulder = {"589", "590", "591", "2183"}
+        self.assertEqual({key for key, row in old_rows.items() if row != rows[key]}, shoulder | {"2327"})
+        for key in shoulder - {"2183"}:
+            self.assertEqual({k for k, v in old_rows[key].items() if v != rows[key][k]}, {"PROTO"})
+        self.assertEqual({rows[key]["PROTO"] for key in shoulder}, {"*skuldraz"})
         self.assertEqual({k for k, v in old_rows["2183"].items() if v != rows["2183"][k]},
-                         {"NOTE", "HISTORY", "PROTOFORM", "DERIVATION_CLASS"})
+                         {"NOTE", "HISTORY", "PROTO", "PROTOFORM", "DERIVATION_CLASS"})
         self.assertEqual({k for k, v in old_rows["2327"].items() if v != rows["2327"][k]},
                          {"NOTE", "PROTO"})
         self.assertEqual(rows["2327"]["PROTO"], "*wúndôną")

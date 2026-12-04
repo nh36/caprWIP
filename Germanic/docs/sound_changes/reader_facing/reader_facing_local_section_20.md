@@ -472,7 +472,7 @@ define PNWGmcAToUBeforeM Ctx([
 ]);
 ```
 
-The selected dative [skúldramaz]{.recon .iv lang=pgmc sort=skuldramaz role=evidence_form} 'shoulders' raises to \emph{*skúldrumaz}. It yields attested [*sċuldrum*]{.iv lang=oe sort=sculdrum role=evidence_form} 'shoulders' after loss of the final \emph{*z} and \emph{*a}. Starting with the already raised \emph{*skúldrumaz} would miss the operation. In the parallel instrumental [skúldramiz]{.recon .iv lang=pgmc sort=skuldramiz role=comparison_form} 'shoulders', the raised vowel protects final *i* from [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope); the model predicts [*sċyldreme*]{.pred}, not a separate attestation. The dative preserves the unmutated root; the northern spelling *scyldrum* 'shoulders' is also susceptible to independent postpalatal fronting [@Sweet1871, p. 52, l. 1; @Kroonen2013, p. 478; @SieversBrunner1965, p. 66].
+The selected dative [skúldramaz]{.recon .iv lang=pgmc sort=skuldramaz role=evidence_form} 'shoulders' raises to \emph{*skúldrumaz}. It yields attested [*sċuldrum*]{.iv lang=oe sort=sculdrum role=evidence_form} 'shoulders' after loss of the final \emph{*z} and \emph{*a}. Starting with the already raised \emph{*skúldrumaz} would miss the operation. In the parallel instrumental [skúldramiz]{.recon .iv lang=pgmc sort=skuldramiz role=comparison_form} 'shoulders', the raised vowel protects final *i* from [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope); the model predicts [*sċyldreme*]{.pred}, not a separate attestation. The dative preserves the unmutated root; the northern spelling *scyldrum* 'shoulders' is also susceptible to independent postpalatal fronting [@Sweet1871, p. 52, l. 1; @Kroonen2013, p. 450; @SieversBrunner1965, p. 66].
 
 The independent nominal example is ON [*dǫgum*]{.iv lang=on sort=dogum role=evidence_form} 'days', OE [*dagum*]{.iv lang=oe sort=dagum role=evidence_form} 'days', OS [*dagun*]{.iv lang=os sort=dagun role=evidence_form} 'days', OHG [*tagum*]{.iv lang=ohg sort=tagum role=evidence_form} 'days', beside Gothic [*dagam*]{.iv lang=goth sort=dagam role=evidence_form} 'days'. Hatton *æfter his dagum* ‘after his days’ supplies a syntactic dative, not just another spelling of the lemma [@Sweet1871, p. 39, l. 5].
 
@@ -2302,7 +2302,7 @@ Dental hardening has systemic scope: voiced fricative \emph{*ð} became stop \em
 
 Comparative evidence establishes the sound law; the present lexicon leaves its exact position approximate.
 
-## Endingless \emph{aw}: the regular straw branch
+## Vocalization of stranded final \emph{w}
 
 ### Historical discussion
 
@@ -2325,13 +2325,15 @@ The fragment below combines final-vowel loss and ensuing vocalization.
 Its narrow matcher does not make general final-vowel loss
 \emph{w}-conditioned.
 
-### SC111. Endingless \emph{aw} stage (`FW`) {#rule-FW}
+### SC111. Early vocalization of final \emph{w} (`FW`) {#rule-FW}
 
 ```foma
 define FW PWGmcEndinglessAw .o. [
     {*a} {*w} -> {*au} || _ .#.,
     {*á} {*w} -> {*áu} || _ .#.
-];
+] .o. Ctx([
+    {*w} -> {*u} || [{*e}|{*é}] _ .#.
+]);
 ```
 
 ### SC111. Inherited endingless \emph{aw} fragment (`PWGmcEndinglessAw`) {#rule-PWGmcEndinglessAw}
@@ -2343,24 +2345,206 @@ define PWGmcEndinglessAw [
 ];
 ```
 
-The ordinary \emph{au} product feeds
-[SC030 OEAuBrightening](#rule-OEAuBrightening) and
-[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not the retained
-show proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
-The early holding site is compatible with the source's West Germanic
-history, not evidence for strict relative order against unrelated
-dental hardening [@RingeTaylor2014, pp. 172--173].
+#### The exposed consonant and the available donor stems
 
-Both active models compose this fragment in `FW`, followed by
-final \emph{aw > au} for forms whose ending has already been lost.
-That sequence preserves reconstructed \emph{*strēa}, with no change to
-the selected target *strēaw* 'straw'. Matched suffixed, long-vowel and
-consonant-plus-w controls do not undergo that added operation.
-The old matcher is therefore an executable dependency, not an
-independent argument that historical apocope must follow this
-fragment. The regular-versus-analogical distinction remains the
-source's distinction
-[@RingeTaylor2014, pp. 172--173, 387].
+The masculine nominative \emph{*þéwaz} becomes endingless and
+vocalizes to \emph{*þé.u}. This accounts for
+[þēo]{.iv lang=oe sort=theo role=comparison_form} 'servant',
+including the Vespasian singular gloss of *servus*. The
+corresponding inherited dative with an overt ending retains
+the consonant, furnishing a donor for
+[þēow]{.iv lang=oe sort=theow role=comparison_form} 'servant'.
+The separate weak masculine *þēowa* 'servant' and feminine *þēowu*
+'maidservant' need not continue this same nominative. Gothic strong plurals
+retain the \emph{w}-bearing stem and help establish a strong
+comparative formation independently of English levelling
+[@Sweet1885, pp. 350, 620; @Kroonen2013, p. 541;
+@RingeTaylor2014, p. 174].
+
+The endingless neuter singulars ‘knee’ and ‘tree’ have the same
+history, but the inherited direct plurals have a syllabic
+\emph{*u}: [SC125 LabOpenLoss](#rule-LabOpenLoss) creates
+the same split vowels without vocalizing a coda. The dative
+\emph{*knéwai} ‘knee’ does not lose its ending here and
+preserves the glide in
+[cneowe]{.iv lang=oe sort=cneowe role=comparison_form} 'knee'.
+Northumbrian *cnewa* ‘knees’ shows how a consonantal stem could
+spread into a direct cell. It does not show that the long
+vowel of other renewed forms was already present in the
+protected donor [@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 174, 387].
+
+The new \emph{*e.u} product feeds
+[SC126 LabJoin](#rule-LabJoin) explicitly.
+The older treatment of the low-vowel branch represents both
+vocalization and incorporation together: \emph{*au} feeds
+[SC030 OEAuBrightening](#rule-OEAuBrightening) and
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
+not the retained ‘show’ proxy [SC034 OEAwLongDiphthong](#rule-OEAwLongDiphthong).
+This narrower representation preserves the established
+‘straw’ result in both models. It is not evidence that
+apocope was conditioned by \emph{w}, or for strict order
+against unrelated dental hardening. The comparative
+development is compatible with early West Germanic
+vocalization, without establishing an identical date for every
+daughter [@Campbell1959, pp. 46--47;
+@SieversBrunner1965, pp. 109--111; @RingeTaylor2014, pp. 172--174].
+
+## Early intervocalic \emph{w}-loss before short \emph{u}
+
+### SC125. Open labial loss (`LabOpenLoss`) {#rule-LabOpenLoss}
+
+```foma
+define LabOpenLoss Ctx([
+    {*w} -> 0 || [{*a}|{*á}|{*e}|{*é}] _ {*u} .#.
+]);
+```
+
+In the inherited neuter direct plural ‘trees’, the short syllabic
+\emph{*u} of \emph{*tréwu} comes from final \emph{*-ō} by
+[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising).
+The glide is lost between the stressed root vowel and the
+unstressed final vowel, leaving \emph{*tré.u}. The resulting
+vowels form a single nucleus and eventually give
+[trēo]{.iv lang=oe sort=treo role=comparison_form} 'trees';
+the Vespasian Psalter attests written
+[treo]{.iv lang=oe variety=merc sort=treo role=evidence_form}
+'trees' against Latin *ligna fructifera*. The direct singular
+of the same noun loses its ending first and has a different
+source for the offglide. The plural, not the mere existence of
+the English diphthong, is the evidence for intervocalic loss
+[@Sweet1885, p. 399, Ps. 148:9; @RingeTaylor2014, pp. 61--62, 174].
+
+The same history gives [cnēo]{.iv lang=oe sort=cneo role=comparison_form}
+'knees' from direct plural \emph{*knéwō} and
+[fēa]{.iv lang=oe sort=fea role=comparison_form} 'few'
+from the inherited neuter direct plural \emph{*fáwō}. Their
+Continental cognates do not show the same pattern with compelling
+clarity: for example, an alternative interpretation of the Saxon
+and High German forms of 'knee' retains a consonantal stem and
+generalizes a plural ending from another class. A common West
+Germanic date is plausible because the development precedes the
+separate English treatment of the resulting nuclei. The securely
+illustrated domain here is the pre-English short-root open
+environment, not every West Germanic environment before \emph{*u}
+[@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 61--62; @Fulk2018, pp. 214--215].
+
+#### Direct and protected stems
+
+The reconstructed direct singular \emph{*klawu} yields
+\emph{*clēa} 'claw'; this is not the grammatical cell attested
+by the Vespasian accusative plural
+[clea]{.iv lang=oe variety=merc sort=clea role=evidence_form}
+'claws'. The attested inflected [clawe]{.iv lang=oe sort=clawe role=comparison_form}
+'claw' has a metrically short first syllable, and renewed
+[clawu]{.iv lang=oe sort=clawu role=comparison_form} 'claw'
+has a consonant available from such protected cells.
+The early gloss of *arpago* is ‘hook’ and is not unambiguous
+evidence for the anatomical nominative.
+The English direct endpoint cannot choose between the
+short root or Ringe and Taylor's long \emph{*klāwu}.
+Kroonen's short grade and the English metre independently
+support the former; the continental length and Frisian
+fronting support retaining the long comparison. Kroonen assigns
+Old Norse [kló]{.iv lang=on sort=klo role=comparison_form} 'claw'
+to a distinct rounded grade. Neither the long analysis nor an
+early merger of its nucleus with short \emph{*au} is adopted
+here [@Luick1914, pp. 118, 234, §§100, 257;
+@SieversBrunner1965, pp. 109--110; @Kroonen2013, p. 292;
+@RingeTaylor2014, pp. 150, 173; @Sweet1885, pp. 23, 282, 463].
+
+In ‘threat’, short \emph{*þrawu} gives
+[þrēa]{.iv lang=oe sort=threa role=comparison_form} 'affliction'.
+The early [thrauu]{.iv lang=oe sort=thrauu role=evidence_form}
+'affliction' and [thrauuo]{.iv lang=oe sort=thrauuo role=evidence_form}
+'affliction' point instead to renewal with the glide from
+protected forms. Continental evidence supports a consonantal
+accusative comparison; the early English glosses do not
+themselves attest that accusative. The open-loss development
+and the reintroduction of the consonantal stem have opposite
+effects and do not belong in the same sound law
+[@Campbell1959, pp. 232--233; @RingeTaylor2014, pp. 61, 173].
+
+Vespasian [feam]{.iv lang=oe variety=merc sort=feam role=evidence_form}
+'few (dat. pl.)' supplies a genuine closed-context difficulty.
+The reconstruction through \emph{*faum} competes with a
+paradigm history in which the diphthong spreads from open
+forms; remodeled [feawum]{.iv lang=oe sort=feawum role=comparison_form}
+'few (dat. pl.)' shows the consonantal stem was also available.
+Northumbrian [trewum]{.iv lang=oe variety=north sort=trewum role=evidence_form}
+'trees (dat. pl.)' retains the glide in an apparently similar
+closed environment. In the isolated *clām* 'claws (dat. pl.)',
+both the reading and the interpretation are uncertain. Original adjective
+dative endings must not be
+assumed identical to the later replacement in \emph{*-um}.
+The closed evidence does not establish a productive extension.
+Likewise the possible loss before \emph{*ō} in the direct
+plural of ‘claw’ does not license a general change before
+nonhigh vowels [@Sweet1885, p. 610, Ps. 16:14;
+@SieversBrunner1965, p. 110; @Campbell1959, pp. 270--271;
+@RingeTaylor2014, pp. 173--174, 388; @Fulk2018, pp. 214--215].
+
+[SC123 EarlyDorsalWLossU](#rule-EarlyDorsalWLossU)
+removes a postconsonantal glide; the cluster evidence is not
+the basis for this rule. Nor is the rule an instance of
+[SC111 FW](#rule-FW), which
+creates \emph{*u} rather than uncovering an existing vowel.
+
+## Early incorporation of short labial nuclei
+
+### SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin}
+
+```foma
+define LabJoin Ctx([
+    {*a} {*u} -> {*au} || _ .#.,
+    {*á} {*u} -> {*áu} || _ .#.,
+    {*e} {*u} -> {*eu} || _ .#.,
+    {*é} {*u} -> {*éu} || _ .#.
+]);
+```
+
+When loss or vocalization has left two contiguous vowels,
+the second can become the offglide of an existing
+diphthongal type. This is a change in syllable structure,
+not the later movement of the two targets in vowel space.
+Hogg distinguishes \emph{*kla.u} from \emph{*klau} and
+separates its creation by glide loss from the final-coda
+vocalization underlying singular ‘tree’. In both,
+incorporation removes the boundary between the two vowels.
+Ringe and Taylor distinguish those diachronic sources and
+argue that reintroduction of an intervocalic glide was
+no longer regular once the syllable boundary had disappeared
+[@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 150--151, 172--174].
+
+The positive comparisons include plural \emph{*tréwu}
+‘trees’, after [SC125 LabOpenLoss](#rule-LabOpenLoss),
+and masculine singular \emph{*þéw}, after
+[SC111 FW](#rule-FW). Compare
+[trēo]{.iv lang=oe sort=treo role=comparison_form} 'trees'
+and [þēo]{.iv lang=oe sort=theo role=comparison_form} 'servant',
+as against protected consonantal stems. The reanalysis applies
+to the short split vowels, not to an intervocalic \emph{w}
+that survives before an overt ending. The spelling of a
+later \emph{w}-bearing form alone does not measure vowel
+quantity or identify the original donor of the stem
+[@Sweet1885, pp. 350, 399; @RingeTaylor2014, pp. 174, 387].
+
+[SC030 OEAuBrightening](#rule-OEAuBrightening)
+and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
+operate on the resulting nuclei. They account for the English
+outcomes \emph{ēa} and \emph{ēo}; neither a later written
+diphthong nor the executable use of an indivisible symbol is
+itself evidence for the date of the West Germanic event.
+Continental formations and inherited Germanic diphthongs help
+identify the nucleus types, but do not determine the absolute
+date of desyllabification or exclude a period of hiatus. The
+rule models only the short-root final sequences independently
+illustrated here; it does not shorten \emph{*ā}, turn
+\emph{*ā.u} and \emph{*a.u} into a single historical quantity,
+or address general contraction of unlike vowels
+[@HoggGrammar2011, p. 58; @RingeTaylor2014, pp. 170--175].
 
 ## Consonant-conditioned lowering of stressed short i
 
