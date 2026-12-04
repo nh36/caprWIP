@@ -194,7 +194,7 @@
       "card_path": "Germanic/docs/sound_changes/order_tests/chronology_cards/SC032-oe-diphthong-leveling.md",
       "card_type": "source_partial_chain",
       "has_reciprocal_boundary": "yes",
-      "short_summary": "SC030 feeds only the fronted-au component; SC031 feeds nonhomorganic glide products. Head/SC040 is token-recognition serialization, not independent historical chronology; archived +? failures do not date the event."
+      "short_summary": "SC030 supplies the fronted-au component. Early long iu and eu realize distinctly before the SC118 West Saxon merger; head/SC040 remains a model-local vowel recognition dependency."
     },
     {
       "change_id": "SC033",
@@ -2907,6 +2907,48 @@
       "interpretation_category": "stage_entailed",
       "reciprocal_group_id": "",
       "notes": "Later English realization presupposes the incorporated nucleus. Ringe-Taylor 2014 pp.172–174. This is not a new verdict on the remaining environments of English diphthong realization."
+    },
+    {
+      "source_change_id": "SC019",
+      "target_change_id": "SC127",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "three (neut.)",
+      "representative_forms": "*θríjō > *θríju > *θrí.u",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "Ringe-Taylor 2014 pp.121,174–175 and Hogg 2011 p.58 support the raised ending and the sequence. This is a dependency of the reconstruction, not evidence for a separate historical interval."
+    },
+    {
+      "source_change_id": "SC127",
+      "target_change_id": "SC126",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "three (neut.)",
+      "representative_forms": "*θríju > *θrí.u > *θríu",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "The split vowels are the input to incorporation. This does not date the optional palatal juncture independently. Hogg 2011 p.58 §3.19."
+    },
+    {
+      "source_change_id": "SC032",
+      "target_change_id": "SC118",
+      "relation_type": "one_sided_chronology",
+      "direction_basis": "later_boundary",
+      "evidence_basis": "stage_entailed",
+      "witness_role": "feeding",
+      "representative_lexemes": "friend; you; three (neut.)",
+      "representative_forms": "*iu > *īo > *ēo in the long tier",
+      "strength": "stage_entailed",
+      "interpretation_category": "stage_entailed",
+      "reciprocal_group_id": "",
+      "notes": "The merger of first elements presupposes the early English distinction. This does not order the short members' formation; compare Ringe-Taylor 2014 pp.174–175,338–339."
     }
   ]
 }

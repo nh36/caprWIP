@@ -112,7 +112,7 @@ def test_scientific_sources_and_archives_are_preserved():
     equivalent = json.loads((ROOT /
         "Germanic/docs/sound_changes/cascade_baseline/oe_equivalence_report.json").read_text())
     assert equivalent["status"] == "equivalent"
-    assert equivalent["rows_compared"] == 403
+    assert equivalent["rows_compared"] == 404
 
 
 def test_only_authorized_world_fields_changed():
@@ -438,7 +438,7 @@ def test_current_migration_repeats_adopted_semantics_and_protected_outputs(
         "MWeakA": {"from": "{*a}", "to": "[{*a}|{*à}]"}}
     assert current["component_results"]["OEInterStressRaising"] == expected
     assert current["component_results"]["MCombined"] == expected
-    assert current["selected_rows"] == 403
+    assert current["selected_rows"] == 404
     assert current["legacy380_identities"] == 380
     for name, model in current["models"].items():
         # WBackU retains the historical, unrestricted SC059 counterfactual.

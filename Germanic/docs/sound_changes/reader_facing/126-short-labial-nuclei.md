@@ -1,13 +1,15 @@
-# Early incorporation of short labial nuclei
+# Early incorporation of short vowel sequences
 
-## SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin}
+## SC126. Incorporation of short vowel plus \emph{u} (`LabJoin`) {#rule-LabJoin}
 
 ```foma
 define LabJoin Ctx([
     {*a} {*u} -> {*au} || _ .#.,
     {*á} {*u} -> {*áu} || _ .#.,
     {*e} {*u} -> {*eu} || _ .#.,
-    {*é} {*u} -> {*éu} || _ .#.
+    {*é} {*u} -> {*éu} || _ .#.,
+    {*i} {*u} -> {*iu} || _ .#.,
+    {*í} {*u} -> {*íu} || _ .#.
 ]);
 ```
 
@@ -38,10 +40,24 @@ later \emph{w}-bearing form alone does not measure vowel
 quantity or identify the original donor of the stem
 [@Sweet1885, pp. 350, 399; @RingeTaylor2014, pp. 174, 387].
 
+The neuter direct plural of ‘three’ supplies a third source of
+hiatus: after final-vowel raising and
+[SC127 FinalIju](#rule-FinalIju),
+\emph{*þri.u} can join as \emph{*þriu}. The comparison with
+[þrēo]{.iv lang=oe sort=threo role=comparison_form} 'three'
+in the West Saxon Gospel is secured by the neuter plural noun,
+not inferred from the later shared feminine and neuter spelling.
+The same phonetic description of incorporation applies despite
+the different source of the two vowels. The stem-final vowel plus
+a renewed ending in ‘she’ is morphologically separate; the
+consonantal \emph{w} of ‘your’ is not a vowel waiting to incorporate
+[@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 121, 174--175; @Skeat1874, pp. 138--139].
+
 [SC030 OEAuBrightening](#rule-OEAuBrightening)
 and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
 operate on the resulting nuclei. They account for the English
-outcomes \emph{ēa} and \emph{ēo}; neither a later written
+outcomes \emph{ēa}, \emph{ēo}, and \emph{īo}; neither a later written
 diphthong nor the executable use of an indivisible symbol is
 itself evidence for the date of the West Germanic event.
 Continental formations and inherited Germanic diphthongs help

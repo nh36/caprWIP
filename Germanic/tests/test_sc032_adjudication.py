@@ -33,7 +33,7 @@ EXPECTED = {
 CLAUSES = (
     (("aeu",), "ēa"), (("áeu",), "ēa"),
     (("eu",), "ēo"), (("éu",), "ēo"),
-    (("iu",), "ēo"), (("íu",), "ēo"),
+    (("iu",), "īo"), (("íu",), "īo"),
     (("e", "u"), "eo"), (("é", "u"), "éo"), (("i", "u"), "eo"),
 )
 
@@ -73,7 +73,7 @@ class SC032AdjudicationTests(unittest.TestCase):
 
     def test_trace_is_fresh_and_complete(self):
         self.assertEqual(trace_provenance_problems(TRACE.read_text(encoding="utf-8")), [])
-        self.assertEqual(len(self.records), 403)
+        self.assertEqual(len(self.records), 404)
         self.assertEqual({"2333", "2334"} <= set(self.records), True)
         for identifier in ("2333", "2334"):
             forms = self.records[identifier][2]
@@ -105,7 +105,8 @@ class SC032AdjudicationTests(unittest.TestCase):
             "definitions", "insert_after", "insert_rule", "replace",
         )))
         self.assertEqual(len(recipe["component_checks"]), 16)
-        for check, (left, right) in zip(recipe["component_checks"], CLAUSES):
+        archived_clauses = CLAUSES[:4] + ((("iu",), "ēo"), (("íu",), "ēo")) + CLAUSES[6:]
+        for check, (left, right) in zip(recipe["component_checks"], archived_clauses):
             self.assertEqual((tokens(check["input"]), tokens(check["expected"])),
                              (list(left), [right]))
 
@@ -129,6 +130,7 @@ class SC032AdjudicationTests(unittest.TestCase):
         self.assertEqual(dict(populations), {
             **EXPECTED, "áeu": EXPECTED["áeu"] - {"2061"},
             "éu": EXPECTED["éu"] | {"2348", "2349"},
+            "íu": EXPECTED["íu"] | {"2350"},
         })
 
     def test_original380_membership_is_not_the_immutable_old_input(self):
@@ -169,10 +171,13 @@ class SC032AdjudicationTests(unittest.TestCase):
     def test_contraction_and_prosodic_controls_remain_distinct(self):
         friend = self.records["2033"][2]
         self.assertEqual(friend["PWGmcIjContraction"], "*f*r*íu*n*d*z")
+        self.assertEqual(friend["OEDiphthongLeveling"], "*f*r*īo*n*d")
+        self.assertEqual(friend["OEWsIoMerger"], "*f*r*ēo*n*d")
         you = self.records["2326"][2]
         self.assertEqual(you["PWGmcUnstressedWordFinalIApocope"], "*íu*w")
-        self.assertEqual(you["OEDiphthongLeveling"], "*ēo*w")
-        self.assertEqual(you["OEIUmlaut"], "*ēo*w")
+        self.assertEqual(you["OEDiphthongLeveling"], "*īo*w")
+        self.assertEqual(you["OEIUmlaut"], "*īo*w")
+        self.assertEqual(you["OEWsIoMerger"], "*ēo*w")
 
     def test_hue_and_knee_are_negative_controls_for_straw_realization(self):
         hue = self.records["2332"][2]

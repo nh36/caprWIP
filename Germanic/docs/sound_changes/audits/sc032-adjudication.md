@@ -1,5 +1,11 @@
 # SC032: quantity-distinct English diphthong realization
 
+The record below preserves the earlier quantity adjudication. The subsequent
+[early-nucleus adjudication](sc127-adjudication.md) replaces the direct
+long *iu* → *ēo* approximation with *iu* → *īo*, leaving the West Saxon
+merger to SC118. The archived nine-clause controls retain their original
+inputs and outputs.
+
 ## Identity
 
 - **SC id:** SC032.

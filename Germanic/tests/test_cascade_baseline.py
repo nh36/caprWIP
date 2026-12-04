@@ -528,11 +528,16 @@ class LegacySubsetTests(unittest.TestCase):
             BASELINE_DIR / "cascade_baseline_summary_pre_sc034_show_geminate.json")
         mod.validate_expansion_transition(pre_labial, pre_show, labial)
         show = json.loads((BASELINE_DIR / "approved_sc034_show_geminate_migration.json").read_text())
-        mod.validate_cell_transition(pre_show, live, show)
+        pre_nuclei = mod.read_baseline(
+            BASELINE_DIR / "cascade_baseline_outputs_pre_sc127_neuter_three.tsv",
+            BASELINE_DIR / "cascade_baseline_summary_pre_sc127_neuter_three.json")
+        mod.validate_cell_transition(pre_show, pre_nuclei, show)
+        expansion = json.loads((BASELINE_DIR / "approved_sc127_neuter_three_expansion.json").read_text())
+        mod.validate_expansion_transition(pre_nuclei, live, expansion)
         with (REPO_ROOT / corpus).open(encoding="utf-8", newline="") as stream:
             rows = {r["ID"]: r for r in csv.DictReader(stream, delimiter="\t")}
         old_rows = {r["ID"]: r for r in after}
-        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347", "2348", "2349"})
+        self.assertEqual(rows.keys() - old_rows.keys(), {"2345", "2346", "2347", "2348", "2349", "2350"})
         self.assertEqual(old_rows.keys() - rows.keys(), set())
         shoulder = {"589", "590", "591", "2183"}
         self.assertEqual({key for key, row in old_rows.items() if row != rows[key]},

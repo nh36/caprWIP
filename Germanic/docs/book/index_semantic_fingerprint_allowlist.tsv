@@ -742,3 +742,22 @@ remove	pgmc	*skuldrjōn-	source_protoform	explicit_tag	Germanic/docs/lexeme_repo
 remove	pgmc	*skuldrō	source_protoform	lexical_proto	shoulder — OE sċuldrum	Early labial stems: superseded citation metadata.	
 add	pgmc	*trewan	source_protoform	broad_prose_decision	Germanic/docs/lexeme_reports/model_entries/2348-tree-trēo.model.md	Early labial stems: Orel's singular citation.	
 add	pgmc	*þéwai	comparison_form	broad_prose_decision	Germanic/docs/lexeme_reports/model_entries/2349-servant-þēo.model.md	Early labial stems: protected dative comparison.	
+add	goth	þrija	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	goth	þrija	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	friond	evidence_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	þreo	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	þrēo	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	þrēo	target_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	þrēo	target_form	lexical_heading	three (neut.) — OE þrēo	SC127 complex nuclei: reviewed publication change.	
+add	oe	þrīe	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	oe	ðrio	evidence_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	north
+add	ohg	driu	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	ohg	driu	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	on	þrjú	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	on	þrjú	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	os	friund	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	os	thriu	comparison_form	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	
+add	os	thriu	comparison_form	explicit_tag	Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md	SC127 complex nuclei: reviewed publication change.	
+add	pgmc	*θríjō	selected_input	trace_proto_input	three (neut.) — OE þrēo	SC127 complex nuclei: reviewed publication change.	
+add	pgmc	*θríjō	source_protoform	lexical_protoform	three (neut.) — OE þrēo	SC127 complex nuclei: reviewed publication change.	
+add	pgmc	θríjō	selected_input	explicit_tag	Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md	SC127 complex nuclei: reviewed publication change.	

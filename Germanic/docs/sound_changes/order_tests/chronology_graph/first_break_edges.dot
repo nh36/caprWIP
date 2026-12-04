@@ -235,4 +235,7 @@ digraph first_break_chronology {
   "SC111" -> "SC126" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
   "SC125" -> "SC126" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
   "SC126" -> "SC032" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
+  "SC019" -> "SC127" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
+  "SC127" -> "SC126" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
+  "SC032" -> "SC118" [label="one_sided_chronology", color="#2b6cb0", fontcolor="#2b6cb0"];
 }

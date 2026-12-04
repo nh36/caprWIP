@@ -1466,3 +1466,6 @@ row_id	source_key	status	evidence_ids	search_basis	assessment	review_required	ta
 2349	Kroonen2013	evidence_found	servant-kroonen-stem-2349	Bounded reading p.541, s.v. *þewa-.	Strong stem distinguished from feminine and weak alternatives.	1	complete core population
 2349	Orel2003	evidence_found	servant-orel-z-2349	Bounded reading p.419, s.v. *þezwaz.	Alternative root with medial z.	1	complete core population
 2349	RingeTaylor2014	evidence_found	servant-rt-nom-2349	Bounded reading p.174.	Complete reconstructed strong nominative.	0	retained actual consultation
+2350	Kroonen2013	evidence_found	three-neuter-kroonen-2350	Numeral paradigm pp.546–547; reuse of the bounded whole-entry reading for 2254.	Complete neuter cell compared separately from the stem and masculine.	1	complete core population
+2350	Orel2003	evidence_found	three-neuter-orel-comparison-2350	Cardinal entry p.425; reuse of the bounded whole-entry reading for 2254.	Related citation, not the selected neuter direct cell.	1	complete core population
+2350	RingeTaylor2014	evidence_found	three-neuter-rt-2350	Original printed pp.121,175 checked against the inherited and West Germanic numeral paradigms.	The direct neuter and its Northwest Germanic reflex are explicit; the West Germanic glide is optional.	0	retained actual consultation

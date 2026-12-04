@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (327) ===
+=== DERIVATION_CLASS: regular (328) ===
 
 
 
@@ -2069,7 +2069,7 @@ English Proto Input: *fríjōndz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Ij Contraction: *fríundz<br>EAF Final Z Deletion: *fríund<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frēond |
+| **Northwest and West Germanic**<br>PWGmc Ij Contraction: *fríundz<br>EAF Final Z Deletion: *fríund<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frīond<br>OE Ws Io Merger: *frēond |
 
 
 
@@ -6666,6 +6666,32 @@ Outcome: þresċan
 
 
 
+# three (neut.)
+PROTO: *θríjō
+EXPECTED: þrēo
+OUTPUTS: þrēo
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *θríjō
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc Final Long O Raising: *θríju<br>Final Iju: *θríu<br>Lab Join: *θríu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *θrīo<br>OE Ws Io Merger: *θrēo |
+
+
+
+### Orthography & surface
+
+Old English Orthography: þ*rēo
+Outcome: þrēo
+
+NOTE: Neuter direct plural in nu synt þreo ger (Skeat 1874 pp.138–139, Luke 13:7); distinct from selected masculine þrīe.
+
+
+
 # thunder
 PROTO: *θúnraz
 EXPECTED: þunor
@@ -7834,7 +7860,7 @@ English Proto Input: *ízwiz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Coronal W Assimilation: *íwwiz<br>OE WW Simplification: *íuwiz<br>EAF Final Z Deletion: *íuwi<br>PWGmc Unstressed Word Final I Apocope: *íuw<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *ēow |
+| **Northwest and West Germanic**<br>PWGmc Coronal W Assimilation: *íwwiz<br>OE WW Simplification: *íuwiz<br>EAF Final Z Deletion: *íuwi<br>PWGmc Unstressed Word Final I Apocope: *íuw<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *īow<br>OE Ws Io Merger: *ēow |
 
 
 

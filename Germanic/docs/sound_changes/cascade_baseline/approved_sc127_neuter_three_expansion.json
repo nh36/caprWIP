@@ -1,0 +1,27 @@
+{
+  "adjudication": "SC127",
+  "adjudication_memo": "Germanic/docs/sound_changes/audits/sc127-adjudication.md",
+  "transition_id": "neuter_three",
+  "previous_summary": {
+    "outputs_sha256": "744a26fea4e251e5a25a0d3a68c6435b55788df076abc27b1116426bbb0bf61e",
+    "lexical_outputs_sha256": "bf2f5cb1a7c394aa7f1245b2f239cc73a4fce2c2ca6e7c3053c53deae476250f",
+    "legacy_subset_sha256": "9fe482c605175b72de6424a5bfb829b85f57f9ac14bac8c253d0485c6f6478b3"
+  },
+  "legacy_archive_sha256": "fae656520e9ebf446854643907a1ba48a511877fc25b1fae39649d5b97e9a6cf",
+  "additions": [
+    {
+      "row_id": "2350",
+      "concept": "three (neut.)",
+      "proto": "*θríjō",
+      "proto_norm": "θríjō",
+      "fst_input": "θríjō",
+      "word_stress": "stressed",
+      "phonological_finality": "final",
+      "counterpart": "þrēo",
+      "accepted": "1",
+      "output_count": "1",
+      "match": "1",
+      "outputs": "þrēo"
+    }
+  ]
+}

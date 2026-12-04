@@ -4,7 +4,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 
 ## Summary
 
-- Foma blocks checked: 126.
+- Foma blocks checked: 127.
 - Blocks over the conservative 90-character threshold: 17.
 - Width-safe rendering protocol: `ReaderFacingFoma` uses `fvextra`/`Verbatim` with `breaklines=true`, `breakanywhere=true`, and `fontsize=\small` in the Docker XeLaTeX build.
 
@@ -39,7 +39,7 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 029-awj-resolution.md | SC029. Resolution of \emph{*awj} to \emph{*auj} (`OEAwwjResolution`) {#rule-OEAwwjResolution} | 58 | 38 | no |
 | 030-au-brightening.md | SC030. Brightening of \emph{*au} to \emph{*æu} (`OEAuBrightening`) {#rule-OEAuBrightening} | 38 | 28 | no |
 | 031-ww-simplification.md | SC031. Inherited short-Vww reanalysis (`OEWWSimplification`) {#rule-OEWWSimplification} | 54 | 33 | no |
-| 032-diphthong-leveling.md | SC032. Quantity-distinct diphthong realization (`OEDiphthongLeveling`) {#rule-OEDiphthongLeveling} | 41 | 72 | no |
+| 032-diphthong-leveling.md | SC032. Quantity-distinct diphthong realization (`OEDiphthongLeveling`) {#rule-OEDiphthongLeveling} | 51 | 72 | no |
 | 033-long-eow-diphthong.md | SC033. J-created palatalized-glide reanalysis (`OEEwLongDiphthong`) {#rule-OEEwLongDiphthong} | 50 | 43 | no |
 | 035-pretonic-front-vowel-raising.md | SC035. Raising of pretonic \emph{*æ} after a palatal fricative (`OEPrefixAReduction`) {#rule-OEPrefixAReduction} | 214 | 51 | no |
 | 036-inter-stress-raising.md | SC036. Weak medial vocalism (`OEInterStressRaising`) {#rule-OEInterStressRaising} | 177 | 44 | no |
@@ -135,7 +135,8 @@ _Generated from the current fenced `foma` blocks in the reader-facing chapter fi
 | 123-early-labial-loss-before-u.md | SC123. Early labial loss in \emph{*kwu} (`EarlyDorsalWLossU`) {#rule-EarlyDorsalWLossU} | 5 | 47 | no |
 | 124-final-high-vowel-shortening.md | SC124. Early final high-vowel shortening (`PNWGmcFinalHighShort`) {#rule-PNWGmcFinalHighShort} | 5 | 67 | no |
 | 125-open-labial-loss.md | SC125. Open labial loss (`LabOpenLoss`) {#rule-LabOpenLoss} | 5 | 49 | no |
-| 126-short-labial-nuclei.md | SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin} | 5 | 32 | no |
+| 126-short-labial-nuclei.md | SC126. Incorporation of short vowel plus \emph{u} (`LabJoin`) {#rule-LabJoin} | 5 | 32 | no |
+| 127-final-palatal-hiatus.md | SC127. Final \emph{*iju} hiatus formation (`FinalIju`) {#rule-FinalIju} | 5 | 39 | no |
 
 ## Lines that would have overflowed under the old rendering
 

@@ -75,4 +75,5 @@ Generator: `Germanic/tools/generate_registry_views.py`.
 | SC123 | Early labial loss in kwu | active | SPLIT | `Germanic/docs/sound_changes/audits/sc123-adjudication.md` |
 | SC124 | Early final high-vowel shortening | active | SPLIT | `Germanic/docs/sound_changes/audits/sc124-adjudication.md` |
 | SC125 | Early intervocalic w-loss before short u | active | SPLIT | `Germanic/docs/sound_changes/audits/sc125-adjudication.md` |
-| SC126 | Early incorporation of short a.u and e.u nuclei | active | SPLIT | `Germanic/docs/sound_changes/audits/sc125-adjudication.md` |
+| SC126 | Early incorporation of short vowel plus u | active | REFORMULATE | `Germanic/docs/sound_changes/audits/sc127-adjudication.md` |
+| SC127 | Final iju hiatus formation | active | SPLIT | `Germanic/docs/sound_changes/audits/sc127-adjudication.md` |

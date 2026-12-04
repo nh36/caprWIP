@@ -50,8 +50,11 @@ In the singular imperative [sēoh]{.iv lang=oe sort=seoh role=evidence_form} ‘
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus
 \emph{*īe} is outside the operation. The executable rule acts late
 and does not touch either separate vowels in hiatus or an earlier
-\emph{*iu} nucleus. Where an earlier stage already spells a historical
-\emph{*iu} outcome as \emph{*ēo}, the late rule does not reconstruct the
-unrepresented distinction. This leaves the formation of those
-earlier nuclei as a separate question [@Campbell1959, pp. 53--54,
+\emph{*iu} nucleus. After
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
+the long merger is visible in 'friend', 'you', and neuter 'three'.
+Their early sources differ. The endpoint does not imply a common
+formation, and the merger is not the earlier lowering of the
+offglide that yields the second element of \emph{*īo}
+[@Campbell1959, pp. 53--54,
 101--102; @HoggGrammar1992, pp. 185--187, §§5.155--156].

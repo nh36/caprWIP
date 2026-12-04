@@ -205,6 +205,13 @@ def without_early_labial_and_shortening_index_deltas(rows):
         "53195b736f6767aabc56bbb7931b6c8c52d1fe6027167ed61d121687cd0756d4"
     )
     rows = [r for r in rows if r not in show]
+    nuclei = [r for r in rows if r["note"].startswith("SC127 complex nuclei:")]
+    nuclei_keys = sorted(tuple(r[field] for field in plural_fields) for r in nuclei)
+    assert len(nuclei_keys) == 19
+    assert hashlib.sha256(json.dumps(nuclei_keys, ensure_ascii=False).encode()).hexdigest() == (
+        "8694a134103280110a9683fb0018817500362f861d0ff59caea0634d22d056f3"
+    )
+    rows = [r for r in rows if r not in nuclei]
     labial = [r for r in rows if r["note"].startswith("Early labial stems:")]
     labial_keys = sorted(tuple(r[field] for field in plural_fields) for r in labial)
     assert len(labial_keys) == 51
@@ -309,7 +316,7 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn("2224", self.old_required)
         self.assertIn("2208", self.old_required)
         self.assertIn("2006", self.old_required)
-        self.assertEqual(len(self.old_required - {"2224", "2006"}), 176)
+        self.assertEqual(len(self.old_required - {"2224", "2006"}), 177)
         straw = self.by_id["2224"]
         self.assertEqual(straw.derivation_class, "late_analogy")
         self.assertEqual(straw.editorial_case_ids, ["straw-endingless-and-levelling"])
@@ -321,7 +328,7 @@ class EditorialPublicationTests(unittest.TestCase):
                                       "2053", "2201", "2282", "2006", "2338", "2339",
                                       "2055", "2343", "2344", "2120",
                                       "2327", "2328", "2329", "2345", "2346", "2347",
-                                      "2348", "2349"})
+                                      "2348", "2349", "2350"})
         beaver = self.by_id["1941"]
         self.assertEqual(beaver.derivation_class, "regular")
         self.assertFalse(beaver.note)
@@ -383,7 +390,7 @@ class EditorialPublicationTests(unittest.TestCase):
             after = parse_entries(assembly.assemble_report(
                 self.compact, self.index, self.report_map, mode=mode), self.index)
             self.assertEqual(set(after), set(before))
-            self.assertEqual(len(after), 403)
+            self.assertEqual(len(after), 404)
             for row_id, lines in before.items():
                 original = assembly.trim_blank_edges(
                     [line for line in lines if not line.startswith("NOTE:")])
@@ -617,7 +624,7 @@ class EditorialPublicationTests(unittest.TestCase):
             old = "" if row.row_id in {
                 "1941", "2148", "2224", "2283", "2335", "2336", "2337", "2208",
                 "2201", "2282", "2006", "2338", "2339", "2055", "2342", "2343", "2344",
-                "2120", "2327", "2328", "2329", "2345", "2346", "2347", "2348", "2349",
+                "2120", "2327", "2328", "2329", "2345", "2346", "2347", "2348", "2349", "2350",
             } else committed(path)
             pattern = r"\[[^\]\n]*@[^\]\n]*(?:\n[^\]]*)?\]"
             added = Counter(re.findall(pattern, path.read_text())) - Counter(re.findall(pattern, old))

@@ -772,7 +772,7 @@ segment proxy ([@RingeTaylor2014, pp. 41--42, 55, 57--58]).
 
 ### Historical discussion
 
-Ringe and Taylor describe a change of \emph{*ijo} to \emph{*iu} in the ancestor of \emph{friend}, with the pathway PGmc \emph{*frijōnd-} (Gothic \emph{frijonds}) → PWGmc \emph{*friund} → OE \emph{frēond}, Old Frisian \emph{frīund}, Old Saxon \emph{friund}, Old High German \emph{friunt} [@RingeTaylor2014, p. 62]. The same source immediately warns that the \emph{*ijo} sequence is unique enough that wider generalization is inadvisable [@RingeTaylor2014, p. 62]. Luick (printed p. 118) notes that \emph{iu} generalised within several \emph{j}-stem paradigms through a related but differently conditioned loss of \emph{j}, but does not supply a second example of the exact stressed \emph{*ijo} sequence [@Luick1914, p. 118].
+Ringe and Taylor describe a change of \emph{*ijō} to \emph{*iu} in the ancestor of \emph{friend}. The Proto-Germanic \emph{*frijōnd-} has a Gothic comparison in *frijonds* 'friend'; the contracted West Germanic \emph{*friund-} accounts for early Old English *friond* 'friend', Old Frisian *friūnd* 'friend', Old Saxon *friund* 'friend', and Old High German *friunt* 'friend'. The same source warns that the preconsonantal sequence is unusual enough that wider generalization is inadvisable [@RingeTaylor2014, pp. 62, 174--175]. Luick notes that \emph{iu} was generalized within several \emph{j}-stem paradigms, but does not supply a second example of this preconsonantal sequence [@Luick1914, p. 118].
 
 The change concerns a rare sequence attested only in the \emph{*frijōnd-} etymon and cannot safely be generalized into a broadly productive rule.
 
@@ -790,7 +790,14 @@ define PWGmcIjContraction Ctx([
 
 Only the \emph{*frijōnd-} etymon tests this contraction. If the rare \emph{*ijō} sequence survives until after [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), PGmc [fríjōndz]{.recon} ‘friend’ yields [*friund*]{.pred} rather than expected OE *frēond* 'friend'; moving contraction earlier within the tested range changes no output.
 
-That single contrast places [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction) before diphthong leveling but gives no lower boundary. It cannot establish a productive sound law beyond the \emph{*frijōnd-} etymon, precisely the reservation made by Ringe and Taylor.
+The displacement shows that the English realization needs an input already
+containing \emph{*iu}; it does not date the contraction. The continental
+comparisons independently support a West Germanic precursor. English
+realization gives \emph{*frīond}, and
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger)
+gives *frēond* 'friend'. Neither this contraction nor its chronology
+extends to the final ending of neuter ‘three’
+[@RingeTaylor2014, pp. 62, 174--175, 338--339].
 
 ## Northwest Germanic u-lowering
 
@@ -1146,6 +1153,54 @@ where Fulk argues for trimoric \emph{*-ôz} [@RingeTaylor2014,
 pp. 59, 299; @Fulk2018, p. 155]. The trimoric genitive's complete
 pathway remains unmodeled; it is not silently replaced by a bimoric
 genitive or covered by the present nasal-vowel repair.
+
+## Resolution of a palatal juncture before final \emph{*u}
+
+### SC127. Final \emph{*iju} hiatus formation (`FinalIju`) {#rule-FinalIju}
+
+```foma
+define FinalIju Ctx([
+    {*j} -> 0 || [{*i}|{*í}] _ {*u} .#.
+]);
+```
+
+In the inherited neuter direct plural ‘three’, the final oral
+bimoric ending \emph{*-ō} becomes short \emph{*u}. Gothic
+[þrija]{.iv lang=goth sort=thrija role=comparison_form} 'three'
+supports a palatal juncture in the older form. Old Norse
+[þrjú]{.iv lang=on sort=thrju role=comparison_form} 'three',
+Old Saxon [thriu]{.iv lang=os sort=thriu role=comparison_form}
+'three', and Old High German [driu]{.iv lang=ohg sort=driu role=comparison_form}
+'three' constrain the later nucleus. Ringe and Taylor reconstruct
+Proto-Germanic \emph{*þrijō} and a Northwest Germanic outcome
+\emph{*þriu}, while leaving the glide optional in their West Germanic
+paradigm. Hogg starts from a sequence of vowels in hiatus following
+shortening and raising; his account does not require a separate
+phonemic stage with an independently datable palatal consonant
+[@RingeTaylor2014, pp. 30--31, 121, 174--175;
+@HoggGrammar2011, p. 58, §3.19].
+
+The rule resolves the palatal juncture after
+[SC019 PNWGmcFinalLongORaising](#rule-PNWGmcFinalLongORaising)
+and supplies a split sequence for
+[SC126 LabJoin](#rule-LabJoin).
+That order distinguishes the model's formation and incorporation
+outputs. It does not show that the articulatory loss of the glide
+occurred in a separate historical period from the development of the
+ending. A medial \emph{*iju} followed by a consonant and a final
+\emph{*ija} do not meet the condition. In particular
+[SC009 PWGmcIjContraction](#rule-PWGmcIjContraction)
+has a different ending and a preconsonantal sequence.
+
+The West Saxon Gospel reads *nu synt þreo ger* 'it is now three
+years'. The corresponding Lindisfarne form has a high first
+element. The governing noun secures the neuter cell independently
+of these spellings. Neither that direct plural nor the comparative
+ending licenses a general law for the distinct masculine, the
+later renewed feminine or the genitive
+[@Skeat1874, pp. 138--139, Luke 13:7;
+@Campbell1959, pp. 46--47, 283;
+@RingeTaylor2014, pp. 24, 121].
 
 \newpage
 
@@ -2507,16 +2562,18 @@ the basis for this rule. Nor is the rule an instance of
 [SC111 FW](#rule-FW), which
 creates \emph{*u} rather than uncovering an existing vowel.
 
-## Early incorporation of short labial nuclei
+## Early incorporation of short vowel sequences
 
-### SC126. Short \emph{a.u} and \emph{e.u} incorporation (`LabJoin`) {#rule-LabJoin}
+### SC126. Incorporation of short vowel plus \emph{u} (`LabJoin`) {#rule-LabJoin}
 
 ```foma
 define LabJoin Ctx([
     {*a} {*u} -> {*au} || _ .#.,
     {*á} {*u} -> {*áu} || _ .#.,
     {*e} {*u} -> {*eu} || _ .#.,
-    {*é} {*u} -> {*éu} || _ .#.
+    {*é} {*u} -> {*éu} || _ .#.,
+    {*i} {*u} -> {*iu} || _ .#.,
+    {*í} {*u} -> {*íu} || _ .#.
 ]);
 ```
 
@@ -2547,10 +2604,24 @@ later \emph{w}-bearing form alone does not measure vowel
 quantity or identify the original donor of the stem
 [@Sweet1885, pp. 350, 399; @RingeTaylor2014, pp. 174, 387].
 
+The neuter direct plural of ‘three’ supplies a third source of
+hiatus: after final-vowel raising and
+[SC127 FinalIju](#rule-FinalIju),
+\emph{*þri.u} can join as \emph{*þriu}. The comparison with
+[þrēo]{.iv lang=oe sort=threo role=comparison_form} 'three'
+in the West Saxon Gospel is secured by the neuter plural noun,
+not inferred from the later shared feminine and neuter spelling.
+The same phonetic description of incorporation applies despite
+the different source of the two vowels. The stem-final vowel plus
+a renewed ending in ‘she’ is morphologically separate; the
+consonantal \emph{w} of ‘your’ is not a vowel waiting to incorporate
+[@HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 121, 174--175; @Skeat1874, pp. 138--139].
+
 [SC030 OEAuBrightening](#rule-OEAuBrightening)
 and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
 operate on the resulting nuclei. They account for the English
-outcomes \emph{ēa} and \emph{ēo}; neither a later written
+outcomes \emph{ēa}, \emph{ēo}, and \emph{īo}; neither a later written
 diphthong nor the executable use of an indivisible symbol is
 itself evidence for the date of the West Germanic event.
 Continental formations and inherited Germanic diphthongs help
@@ -4552,9 +4623,19 @@ io/eo convergence has dialect-specific histories: Northumbrian retains
 io, whereas West Saxon and parts of Mercian show convergence.
 The long *ēo* of *frēond* 'friend' and *ēow* 'you' is the selected
 endpoint here, not evidence that the merger preceded every intervening
-English change. Friend's contraction-created input and you's earlier
-glide reanalysis are also distinct origins
-[@RingeTaylor2014, pp. 41--42, 174--175; @Campbell1959, pp. 124--126].
+English change. The preconsonantal contraction in 'friend', the
+earlier glide reanalysis in 'you', and incorporation after ending
+development in neuter 'three' all feed the same early English
+realization. Early [friond]{.iv lang=oe sort=friond role=evidence_form}
+'friend' and Old Saxon [friund]{.iv lang=os sort=friund role=comparison_form}
+'friend' support the high first element after
+[SC009 PWGmcIjContraction](#rule-PWGmcIjContraction).
+The loan ancestor \emph{*diubul} of 'devil' reaches that
+realization without a native contraction. Neither inherited \emph{*eu}
+in 'deep' and 'thief' nor secondary \emph{*eu} in 'tree' and 'servant'
+goes through \emph{*īo}
+[@RingeTaylor2014, pp. 41--42, 62, 135, 173--175;
+@Campbell1959, pp. 124--126].
 
 ### \CAPRRuleHeading{SC032. Quantity-distinct diphthong realization}{OEDiphthongLeveling} {#rule-OEDiphthongLeveling}
 
@@ -4564,8 +4645,8 @@ define OEDiphthongLeveling Ctx([
     {*áeu} -> {*ēa},
     {*eu} -> {*ēo},
     {*éu} -> {*ēo},
-    {*iu} -> {*ēo},
-    {*íu} -> {*ēo},
+    {*iu} -> {*īo},
+    {*íu} -> {*īo},
     # Split symbols from palatal glide (stress preserved where present):
     {*e} {*u} -> {*eo},
     {*é} {*u} -> {*éo},
@@ -4577,15 +4658,18 @@ The retained definition is a compound realization proxy. Its atomic
 \emph{*aeu}, \emph{*eu} and \emph{*iu} symbols belong to the heavy,
 long-output tier; an acute mark does not itself indicate length.
 Atomic \emph{*aeu} records a fronted-au intermediate, not a claim
-that a three-vowel phonetic sequence is demonstrated. The direct
-\emph{*iu} to *ēo* mapping packages the selected later endpoint.
+that a three-vowel phonetic sequence is demonstrated. The early
+\emph{*īo} result of \emph{*iu} remains separate from \emph{*ēo} until
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger).
+I-mutation can neutralize the distinction earlier by producing
+long \emph{*īe}; that is a different conditioned development.
 The split-symbol e+u, é+u and i+u clauses instead produce short
 *eo*, retaining stress only in the é+u clause. Campbell distinguishes
 short breaking and back-umlaut diphthongs from their long equivalents,
 but his account does not specify these computational token boundaries
 [@Campbell1959, pp. 116--118].
 
-All 38 current applications use atomic long-tier inputs. The unaccented
+All 39 current applications use atomic long-tier inputs. The unaccented
 atomic alternatives and all three split-symbol clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,
@@ -4599,6 +4683,18 @@ ordinary iu matcher. It then receives long *īe* through mutation,
 not ordinary *ēo* here. These contrasts preserve quantity and
 conditioning within the adopted selected cells
 [@Campbell1959, pp. 232--233; @RingeTaylor2014, pp. 187--188, 250, 387].
+
+There is a distinction between the long nucleus and its source: a
+short nucleus produced by breaking or back mutation is not lengthened
+by the \emph{*iu} clause. A short sequence of two still syllabic vowels
+is also distinct from the incorporated input. Ringe and Taylor's
+pre-breaking tensing argument draws on the agreement in quantity
+between long breaking nuclei and the tensed inherited diphthongs;
+Hogg discusses later, possibly gradual assimilation of their second
+elements. The representation here does not date all changes in
+quantity and second-element quality together
+[@RingeTaylor2014, pp. 170--175; @HoggGrammar2011, pp. 99--104,
+§§5.41--46].
 
 Fronting must supply its product before its offglide continuation:
 [SC030 OEAuBrightening](#rule-OEAuBrightening) feeds this component,
@@ -7842,6 +7938,15 @@ The rule below shortens the remaining unstressed long vowels before weak final
 syllables reach their later forms. A small group of lexical witnesses fixes its
 chronology.
 
+The long high-front monophthong clause does not shorten the first
+element of \emph{*īe} or \emph{*īo} in isolation. Its offglide check
+enforces that distinction in the transcription; an offglide is not
+a following syllable. Early \emph{*īo} from
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
+therefore remains available to the later merger. This does not
+establish a separate historical rule for unstressed diphthongs
+[@RingeTaylor2014, pp. 170--175, 338--339].
+
 If the rule is moved before [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhten*]{.pred} rather than expected OE *fyrhte* ‘fright’. If the rule is delayed until after [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred} rather than expected OE *nǣdre* ‘adder’, and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred} rather than expected *fæder* ‘father’. These outputs require [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) to follow [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss) and precede [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 The late component therefore follows the earlier weak-tail preparation and
@@ -8877,10 +8982,13 @@ In the singular imperative [sēoh]{.iv lang=oe sort=seoh role=evidence_form} ‘
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus
 \emph{*īe} is outside the operation. The executable rule acts late
 and does not touch either separate vowels in hiatus or an earlier
-\emph{*iu} nucleus. Where an earlier stage already spells a historical
-\emph{*iu} outcome as \emph{*ēo}, the late rule does not reconstruct the
-unrepresented distinction. This leaves the formation of those
-earlier nuclei as a separate question [@Campbell1959, pp. 53--54,
+\emph{*iu} nucleus. After
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling),
+the long merger is visible in 'friend', 'you', and neuter 'three'.
+Their early sources differ. The endpoint does not imply a common
+formation, and the merger is not the earlier lowering of the
+offglide that yields the second element of \emph{*īo}
+[@Campbell1959, pp. 53--54,
 101--102; @HoggGrammar1992, pp. 185--187, §§5.155--156].
 
 \newpage

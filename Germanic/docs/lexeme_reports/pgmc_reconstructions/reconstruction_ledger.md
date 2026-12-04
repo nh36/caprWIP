@@ -4,8 +4,8 @@ GENERATED from research SOURCE tables and the live corpus. Never hand-edit.
 
 Row-target status: **INCOMPLETE**. Row coverage is not passage or analytical completion.
 The separately generated [reading progress](reading_progress.md) tracks the three-source passages and applicability screens.
-Population: 410 OE rows; 403 runnable.
-Required source/row targets: 1423; retained actual consultations: 44; unchecked targets: 0; declared verification gaps: 0.
+Population: 411 OE rows; 404 runnable.
+Required source/row targets: 1425; retained actual consultations: 45; unchecked targets: 0; declared verification gaps: 0.
 
 Current CAPR fields below are observations, not new endorsements or approvals.
 A PGmc equality stage is the encoding convention, not independent author evidence.
@@ -11687,5 +11687,20 @@ Runnable: 1; derivation class: regular.
 | servant-rt-nom-2349 | RingeTaylor2014 pp.174 | *þewaz | pgmc / word / Masculine nominative singular | *θéwaz CAPR encodes þ as θ and adds primary accent. The lost ending exposes w to vocalization; the oblique preserves it. | text_checked |
 | servant-kroonen-stem-2349 | Kroonen2013 pp.541 | *þewa- | pgmc_dictionary_context / stem / Masculine nominal stem | *þewa- Preserve stem notation. The masculine etymon is distinct from the feminine and secondary weak forms. | text_checked |
 | servant-orel-z-2349 | Orel2003 pp.419 | *þezwaz | pgmc_dictionary_context / word / Masculine nominative singular | *þezwaz Keep medial z. The root is connected with a different PIE family; the additional medial consonant is substantive. | text_checked |
+
+Coverage: 3 checks; 0 unchecked; 0 verification gaps.
+
+<a id="row-2350"></a>
+
+## 2350: three (neut.) / þrēo
+
+Current citation: *θríjō (pgmc); selected input: *θríjō (pgmc; variety: none; equality_convention).
+Runnable: 1; derivation class: regular.
+
+| Evidence | Source / printed pages | Diplomatic form | Asserted stage / kind / cell | Comparison and argument | Verification |
+| --- | --- | --- | --- | --- | --- |
+| three-neuter-rt-2350 | RingeTaylor2014 pp.175 | *þrijō | pgmc / word / Neuter nominative-accusative plural | *θríjō CAPR uses θ for þ and marks primary accent. The inherited neuter direct form supplies the final iju sequence after raising. | text_checked |
+| three-neuter-kroonen-2350 | Kroonen2013 pp.547 | *þrīō | germanic_paradigm_date_unspecified / word / Neuter nominative-accusative plural | *þrīō Retain the certified long i and absence of written j. Comparable direct cell, with different internal notation from Ringe and Taylor. | text_checked |
+| three-neuter-orel-comparison-2350 | Orel2003 pp.425 | *þrejez | pgmc_dictionary_context / word / Cardinal citation, not the neuter direct plural | *þrejez Preserve the cited e and ending. The entry establishes a related citation, not an alternative to the full neuter direct cell. | text_checked |
 
 Coverage: 3 checks; 0 unchecked; 0 verification gaps.

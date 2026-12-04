@@ -39,7 +39,7 @@ class SC034AdjudicationTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertEqual(trace_provenance_problems(trace), [])
-        self.assertEqual(len(self.records), 403)
+        self.assertEqual(len(self.records), 404)
         self.assertTrue(all("SC047NarrowAw" not in forms
                             for _, _, forms in self.records.values()))
         for identifier, expected in EXPECTED.items():

@@ -275,10 +275,10 @@ def test_active_corpus_uses_source_supported_common_cells():
 
     rows = load_rows(models.ROOT / "data/germanic-aligned-final.tsv")
     by_id = {row["row_id"]: row for row in rows}
-    assert len(rows) == len(by_id) == 403
+    assert len(rows) == len(by_id) == 404
     assert {row_id: (by_id[row_id]["fst_input"], by_id[row_id]["counterpart"])
             for row_id in ("1988", "2061", "2069", "2138", "2152", "2332", "2340", "2341",
-                           "2343", "2344", "2345", "2346", "2347", "2348", "2349")} == {
+                           "2343", "2344", "2345", "2346", "2347", "2348", "2349", "2350")} == {
         "1988": ("déuzô", "dēora"), "2061": ("xáwją", "hīeġ"),
         "2069": ("xágjō", "heġġ"), "2138": ("nátjai", "nette"),
         "2152": ("rástǭ", "ræste"), "2332": ("xíwjas", "hīewes"),
@@ -290,6 +290,7 @@ def test_active_corpus_uses_source_supported_common_cells():
         "2347": ("bándī", "bend"),
         "2348": ("tréwō", "trēo"),
         "2349": ("θéwaz", "þēo"),
+        "2350": ("θríjō", "þrēo"),
     }
     assert {"pledge", "fen", "wicg"}.isdisjoint(row["concept"] for row in rows)
     assert "2342" not in by_id
@@ -381,6 +382,10 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         ["git", "show", "0aac4f1fb00d1057170c93f0425e6e0b41e53587:"
          "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
         cwd=models.ROOT.parent)))
+    pre_nuclei = json.loads(gzip.decompress(subprocess.check_output(
+        ["git", "show", "c6575fdfa281030a5631e4d7f4be6dd2553e36e0:"
+         "Germanic/docs/models/sc047/captures/sc047-current.json.gz"],
+        cwd=models.ROOT.parent)))
     for arm in ("A", "B2"):
         assert before_u["models"][arm] == before_geminate["models"][arm]
         previous_rows = {row["row_id"]: row for row in corpus(before_u, arm)}
@@ -398,11 +403,23 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         labial_rows = {row["row_id"]: row for row in corpus(pre_show, arm)}
         assert labial_rows.keys() - accepted_rows.keys() == {"2348", "2349"}
         assert {key: labial_rows[key] for key in accepted_rows} == accepted_rows
-        assert live_rows.keys() == labial_rows.keys()
+        show_rows = {row["row_id"]: row for row in corpus(pre_nuclei, arm)}
+        assert show_rows.keys() == labial_rows.keys()
         changed = {"2186", "2224", "2317", "2318"}
-        assert {key for key, row in labial_rows.items() if live_rows[key] != row} == changed
+        assert {key for key, row in labial_rows.items() if show_rows[key] != row} == changed
         for key in changed:
-            assert live_rows[key]["outputs"] == labial_rows[key]["outputs"]
+            assert show_rows[key]["outputs"] == labial_rows[key]["outputs"]
+        assert live_rows.keys() - show_rows.keys() == {"2350"}
+        assert {key for key, row in show_rows.items() if live_rows[key] != row} == {"2033", "2326"}
+        assert all(live_rows[key]["outputs"] == row["outputs"] for key, row in show_rows.items())
+        neuter = live_rows["2350"]
+        trace = dict(neuter["trace"])
+        assert neuter["outputs"] == ["þrēo"]
+        assert trace["PNWGmcFinalLongORaising"] == ["*θ*r*í*j*u"]
+        assert trace["FinalIju"] == ["*θ*r*í*u"]
+        assert trace["LabJoin"] == ["*θ*r*íu"]
+        assert trace["OEDiphthongLeveling"] == ["*θ*r*īo"]
+        assert trace["OEWsIoMerger"] == ["*θ*r*ēo"]
         straw_trace = dict(live_rows["2224"]["trace"])
         assert straw_trace["FW"] == ["*s*t*r*á*u"]
         assert straw_trace["LabJoin"] == ["*s*t*r*áu"]
@@ -510,7 +527,7 @@ def test_adoption_capture_is_bound_to_active_source_and_preserves_historical_con
         assert live["2343"]["outputs"] == ["sēon"]
         assert live["2344"]["outputs"] == ["sēoh"]
         by_id = {row["row_id"]: dict(row["trace"]) for row in rows}
-        assert set(by_id) == set(source) - {"2346", "2347", "2348", "2349"}
+        assert set(by_id) == set(source) - {"2346", "2347", "2348", "2349", "2350"}
         assert {key for key, trace in by_id.items() if stage in trace} == firing_ids
         assert {row["concept"] for row in rows if "OEContraction" in by_id[row["row_id"]]} == {
             "flee", "slay", "ten", "three", "toe", "see",

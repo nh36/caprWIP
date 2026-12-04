@@ -1,4 +1,4 @@
-=== DERIVATION_CLASS: regular (327) ===
+=== DERIVATION_CLASS: regular (328) ===
 
 
 
@@ -2210,7 +2210,7 @@ English Proto Input: *fríjōndz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Ij Contraction: *fríundz<br>EAF Final Z Deletion: *fríund<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frēond |
+| **Northwest and West Germanic**<br>PWGmc Ij Contraction: *fríundz<br>EAF Final Z Deletion: *fríund<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *frīond<br>OE Ws Io Merger: *frēond |
 
 
 
@@ -7406,6 +7406,92 @@ English Proto Input: *θréskaną
 
 Old English Orthography: þ*résċan
 Outcome: þresċan
+# three (neut.)
+PROTO: *θríjō
+EXPECTED: þrēo
+OUTPUTS: þrēo
+
+
+
+### Proto-Germanic consonant inheritance
+
+English Proto Input: *θríjō
+
+| Earlier Germanic developments | Old English developments |
+|:---|:---|
+| **Northwest and West Germanic**<br>PNWGmc Final Long O Raising: *θríju<br>Final Iju: *θríu<br>Lab Join: *θríu<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *θrīo<br>OE Ws Io Merger: *θrēo |
+
+
+
+### Orthography & surface
+
+Old English Orthography: þ*rēo
+Outcome: þrēo
+
+
+
+### Lexeme report
+
+#### A neuter plural in the West Saxon Gospel
+
+In the parable of the fig tree the owner says *nu synt þreo ger*,
+'it is now three years'. In the Corpus manuscript's West Saxon
+text, [þreo]{.iv lang=oe sort=threo role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:12" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:12:1"} 'three'
+modifies neuter *ger* 'years'; the other West Saxon column has
+*þreo gear*. The target is normalized
+[þrēo]{.iv lang=oe sort=threo role=target_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:15" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:15:1"} 'three'; its macron
+is editorial. Lindisfarne gives *gero*
+[ðrio]{.iv lang=oe variety=north sort=thrio role=evidence_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:17" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:17:1"}
+'three' against Latin *anni tres*, and the facing apparatus records
+Rushworth *ger ðrio*. These related glosses are not two independent
+witnesses and do not supply a West Saxon reading
+[@Skeat1874, pp. 138--139, Luke 13:7].
+
+#### The inherited neuter ending
+
+The complete Proto-Germanic direct plural
+[θríjō]{.iv .recon lang=pgmc sort=thrijo role=selected_input source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:26" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:26:1"}
+'three' is supported by Gothic
+[þrija]{.iv lang=goth sort=thrija role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:28" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:28:1"} 'three',
+Old Norse [þrjú]{.iv lang=on sort=thrju role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:29" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:29:1"} 'three',
+Old Saxon [thriu]{.iv lang=os sort=thriu role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:30" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:30:1"} 'three',
+and Old High German [driu]{.iv lang=ohg sort=driu role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:31" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:31:1"}
+'three'. Ringe and Taylor reconstruct a Northwest Germanic
+\emph{*þriu} and write the West Germanic direct neuter with an
+optional palatal glide. This is inherited neuter morphology, not
+reconstruction of an older feminine solely from the Old English
+agreement pattern [@RingeTaylor2014, pp. 24, 121, 174--175].
+Kroonen gives the same cell as \emph{*þrīō}, without a separate
+written glide. Orel's e-bearing cardinal citation
+\emph{*þrejez} is not a competing reconstruction of this neuter
+ending. Neither notation determines how long the two vowels
+remained separate in the English history
+[@Kroonen2013, pp. 546--547; @Orel2003, p. 425].
+
+Final \emph{*-ō} reaches short syllabic \emph{*u}; resolution of
+the palatal juncture makes the vowels contiguous. The represented
+hiatus \emph{*þri.u} is not already the diphthong \emph{*þriu}.
+Incorporation makes the second vowel nonsyllabic, and English
+realization gives \emph{*þrīo}. The West Saxon lowering of its
+first element then gives \emph{þrēo}. The sources distinguish the
+formation and English realization, but do not determine the
+duration of a split sequence or the precise timing of palatal
+glide loss within the ending development
+[@Campbell1959, pp. 46--47, §120.3(c); @HoggGrammar2011, p. 58, §3.19;
+@RingeTaylor2014, pp. 170--175, 338--339].
+
+#### Limits of the comparison
+
+The independently selected masculine
+[þrīe]{.iv lang=oe sort=thrie role=comparison_form source_ref="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:59" occ_id="Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-þrēo.model.md:59:1"} 'three'
+preserves a different inherited stem and ending history.
+Its late variants do not establish neuter quantity. The
+parallel Old English feminine form does not show that the
+Proto-Germanic feminine had the neuter ending: the comparison
+with Old High German *drio* points to addition of a productive
+feminine ending there. The renewed genitive *þrēora* similarly
+does not determine the inherited neuter development
+[@Campbell1959, p. 283, §683; @RingeTaylor2014, pp. 24, 121, 388--389].
 # thunder
 PROTO: *θúnraz
 EXPECTED: þunor
@@ -8623,7 +8709,7 @@ English Proto Input: *ízwiz
 
 | Earlier Germanic developments | Old English developments |
 |:---|:---|
-| **Northwest and West Germanic**<br>PWGmc Coronal W Assimilation: *íwwiz<br>OE WW Simplification: *íuwiz<br>EAF Final Z Deletion: *íuwi<br>PWGmc Unstressed Word Final I Apocope: *íuw<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *ēow |
+| **Northwest and West Germanic**<br>PWGmc Coronal W Assimilation: *íwwiz<br>OE WW Simplification: *íuwiz<br>EAF Final Z Deletion: *íuwi<br>PWGmc Unstressed Word Final I Apocope: *íuw<br><br>**Early Anglo-Frisian**<br>[no change] | **Old English**<br>OE Diphthong Leveling: *īow<br>OE Ws Io Merger: *ēow |
 
 
 
@@ -8674,14 +8760,18 @@ gives an \emph{*iu} nucleus with retained consonantal \emph{*w}, rather
 than an already completed English long diphthong. Final-z loss exposes
 the last high vowel, and weak-final apocope selects the apocopated member
 of Ringe and Taylor's PWGmc \emph{*iuwi} / \emph{*iuw} doublet.
-The later English realization gives *ēow* without an i-mutation trigger
-[@RingeTaylor2014, pp. 41--42, 44--45, 57--58, 171--175].
+Without the i-mutation trigger, early realization gives \emph{*īow}.
+The later West Saxon merger of \emph{*īo} with \emph{*ēo} gives
+*ēow*, still with consonantal \emph{w}. The possessive *ēower* 'your'
+has a separate ending history and retains its own consonantal
+\emph{w}; it is not evidence that the dative first lost a labial
+[@RingeTaylor2014, pp. 41--42, 44--45, 57--58, 171--175, 338--339].
 
 The selected sentence context is weak and phonologically final at early
 apocope. It is recorded independently of the unchanged PGmc reconstruction
 and independently of the root accent: the acute is not a sentence-stress
 mark. Under a retained-i context the present model produces predicted
-[*īei*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2326-you-ēow.model.md:65" occ_id="Germanic/docs/lexeme_reports/model_entries/2326-you-ēow.model.md:65:1"}, because w-loss before i intervenes before mutation.
+[*īei*]{.pred source_ref="Germanic/docs/lexeme_reports/model_entries/2326-you-ēow.model.md:69" occ_id="Germanic/docs/lexeme_reports/model_entries/2326-you-ēow.model.md:69:1"}, because w-loss before i intervenes before mutation.
 That is a computational negative control, not an attested strong Old
 English spelling. Proclitic *ymbe* 'around', weak-final *and* 'and', and
 stressed *ġiest* 'guest' / *fȳr* 'fire' test the boundary and stress

@@ -37,6 +37,15 @@ The rule below shortens the remaining unstressed long vowels before weak final
 syllables reach their later forms. A small group of lexical witnesses fixes its
 chronology.
 
+The long high-front monophthong clause does not shorten the first
+element of \emph{*īe} or \emph{*īo} in isolation. Its offglide check
+enforces that distinction in the transcription; an offglide is not
+a following syllable. Early \emph{*īo} from
+[SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
+therefore remains available to the later merger. This does not
+establish a separate historical rule for unstressed diphthongs
+[@RingeTaylor2014, pp. 170--175, 338--339].
+
 If the rule is moved before [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss), PGmc [fúrxtīnaz]{.recon} ‘fright’ yields [*fyrhten*]{.pred} rather than expected OE *fyrhte* ‘fright’. If the rule is delayed until after [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), PGmc [nḗdrōn]{.recon} ‘adder’ yields [*nǣdræ*]{.pred} rather than expected OE *nǣdre* ‘adder’, and PGmc [fádēr]{.recon} ‘father’ yields [*fædær*]{.pred} rather than expected *fæder* ‘father’. These outputs require [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening) to follow [SC064 NWGmcInStemNLoss](#rule-NWGmcInStemNLoss) and precede [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 The late component therefore follows the earlier weak-tail preparation and

@@ -2209,13 +2209,15 @@ define OEDiphthongLeveling Ctx([
     {*áeu} -> {*ēa},
     {*eu} -> {*ēo},
     {*éu} -> {*ēo},
-    {*iu} -> {*ēo},
-    {*íu} -> {*ēo},
+    {*iu} -> {*īo},
+    {*íu} -> {*īo},
     # Split symbols from palatal glide (stress preserved where present):
     {*e} {*u} -> {*eo},
     {*é} {*u} -> {*éo},
     {*i} {*u} -> {*eo}
 ]);
+
+define MNuc Ctx([[{*iu}|{*íu}] -> {*ēo}]) .o. OEDiphthongLeveling;
 
 # SC106: retained j-created representation residual, not a new sound law.
 define OEJWWSimplification Ctx([
@@ -2501,6 +2503,10 @@ define PNWGmcFinalLongORaising Ctx([
 ]
 ]);
 
+define FinalIju Ctx([
+    {*j} -> 0 || [{*i}|{*í}] _ {*u} .#.
+]);
+
 # SC021 PNWGmcUnstressedORaising RETIRED (sc021-adjudication.md, 2026).
 # The former NWGmc *o → *u raising before *ų (Fulk §7.31/§5.5 "commonly said")
 # is not a securely established sound law: R/T 2014 pp.62-65 reject any general
@@ -2661,8 +2667,8 @@ define OEUnstressedLongVowelShortening2 [
     {*ē} -> {*e} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [[? - [a | o]] | .#.]
 ];
 define OEUnstressedLongVowelShortening3 [
-    # Exclude *ī when followed by e (part of diphthong *īe)
-    {*ī} -> {*i} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [[? - e] | .#.]
+    # Do not match the first element of *īe or *īo as a monophthong.
+    {*ī} -> {*i} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [[? - [e | o]] | .#.]
 ];
 # TWO-STAGE *ō SHORTENING (§15.8)
 # Campbell §355: "*ō if shortened early gives OE æ(e), but if shortened late it gives a"
@@ -3711,7 +3717,7 @@ define EnglishPreModernChanges (
     .o. OEEwLongDiphthong
     .o. OEJWWSimplification
     .o. OEJGlideIO
-    .o. OEDiphthongLeveling
+    .o. MNuc
     .o. OEAwLongDiphthong
     .o. OECompoundLinkingSyncope
     .o. OEStripSecondaryStress
@@ -3889,7 +3895,9 @@ define LabJoin Ctx([
     {*a} {*u} -> {*au} || _ .#.,
     {*á} {*u} -> {*áu} || _ .#.,
     {*e} {*u} -> {*eu} || _ .#.,
-    {*é} {*u} -> {*éu} || _ .#.
+    {*é} {*u} -> {*éu} || _ .#.,
+    {*i} {*u} -> {*iu} || _ .#.,
+    {*í} {*u} -> {*íu} || _ .#.
 ]);
 define FON Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
     .o. Ctx([{*j} -> {*i} || OEAnyConsonant _ .#.])
@@ -3918,6 +3926,7 @@ define EnglishProtoToOE [ # capr:bundle
     .o. PNWGmcULowering
     .o. PNWGmcMonosyllabicFinalRLengthening
     .o. PNWGmcFinalLongORaising
+    .o. FinalIju
     .o. EAFFinalZDeletion
     .o. PWGmcFinalBareALoss
     .o. FON

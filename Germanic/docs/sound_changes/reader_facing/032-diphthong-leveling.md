@@ -32,9 +32,19 @@ io/eo convergence has dialect-specific histories: Northumbrian retains
 io, whereas West Saxon and parts of Mercian show convergence.
 The long *ēo* of *frēond* 'friend' and *ēow* 'you' is the selected
 endpoint here, not evidence that the merger preceded every intervening
-English change. Friend's contraction-created input and you's earlier
-glide reanalysis are also distinct origins
-[@RingeTaylor2014, pp. 41--42, 174--175; @Campbell1959, pp. 124--126].
+English change. The preconsonantal contraction in 'friend', the
+earlier glide reanalysis in 'you', and incorporation after ending
+development in neuter 'three' all feed the same early English
+realization. Early [friond]{.iv lang=oe sort=friond role=evidence_form}
+'friend' and Old Saxon [friund]{.iv lang=os sort=friund role=comparison_form}
+'friend' support the high first element after
+[SC009 PWGmcIjContraction](#rule-PWGmcIjContraction).
+The loan ancestor \emph{*diubul} of 'devil' reaches that
+realization without a native contraction. Neither inherited \emph{*eu}
+in 'deep' and 'thief' nor secondary \emph{*eu} in 'tree' and 'servant'
+goes through \emph{*īo}
+[@RingeTaylor2014, pp. 41--42, 62, 135, 173--175;
+@Campbell1959, pp. 124--126].
 
 ## SC032. Quantity-distinct diphthong realization (`OEDiphthongLeveling`) {#rule-OEDiphthongLeveling}
 
@@ -44,8 +54,8 @@ define OEDiphthongLeveling Ctx([
     {*áeu} -> {*ēa},
     {*eu} -> {*ēo},
     {*éu} -> {*ēo},
-    {*iu} -> {*ēo},
-    {*íu} -> {*ēo},
+    {*iu} -> {*īo},
+    {*íu} -> {*īo},
     # Split symbols from palatal glide (stress preserved where present):
     {*e} {*u} -> {*eo},
     {*é} {*u} -> {*éo},
@@ -57,15 +67,18 @@ The retained definition is a compound realization proxy. Its atomic
 \emph{*aeu}, \emph{*eu} and \emph{*iu} symbols belong to the heavy,
 long-output tier; an acute mark does not itself indicate length.
 Atomic \emph{*aeu} records a fronted-au intermediate, not a claim
-that a three-vowel phonetic sequence is demonstrated. The direct
-\emph{*iu} to *ēo* mapping packages the selected later endpoint.
+that a three-vowel phonetic sequence is demonstrated. The early
+\emph{*īo} result of \emph{*iu} remains separate from \emph{*ēo} until
+[SC118 OEWsIoMerger](#rule-OEWsIoMerger).
+I-mutation can neutralize the distinction earlier by producing
+long \emph{*īe}; that is a different conditioned development.
 The split-symbol e+u, é+u and i+u clauses instead produce short
 *eo*, retaining stress only in the é+u clause. Campbell distinguishes
 short breaking and back-umlaut diphthongs from their long equivalents,
 but his account does not specify these computational token boundaries
 [@Campbell1959, pp. 116--118].
 
-All 38 current applications use atomic long-tier inputs. The unaccented
+All 39 current applications use atomic long-tier inputs. The unaccented
 atomic alternatives and all three split-symbol clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,
@@ -79,6 +92,18 @@ ordinary iu matcher. It then receives long *īe* through mutation,
 not ordinary *ēo* here. These contrasts preserve quantity and
 conditioning within the adopted selected cells
 [@Campbell1959, pp. 232--233; @RingeTaylor2014, pp. 187--188, 250, 387].
+
+There is a distinction between the long nucleus and its source: a
+short nucleus produced by breaking or back mutation is not lengthened
+by the \emph{*iu} clause. A short sequence of two still syllabic vowels
+is also distinct from the incorporated input. Ringe and Taylor's
+pre-breaking tensing argument draws on the agreement in quantity
+between long breaking nuclei and the tensed inherited diphthongs;
+Hogg discusses later, possibly gradual assimilation of their second
+elements. The representation here does not date all changes in
+quantity and second-element quality together
+[@RingeTaylor2014, pp. 170--175; @HoggGrammar2011, pp. 99--104,
+§§5.41--46].
 
 Fronting must supply its product before its offglide continuation:
 [SC030 OEAuBrightening](#rule-OEAuBrightening) feeds this component,

@@ -55,8 +55,12 @@ gives an \emph{*iu} nucleus with retained consonantal \emph{*w}, rather
 than an already completed English long diphthong. Final-z loss exposes
 the last high vowel, and weak-final apocope selects the apocopated member
 of Ringe and Taylor's PWGmc \emph{*iuwi} / \emph{*iuw} doublet.
-The later English realization gives *ēow* without an i-mutation trigger
-[@RingeTaylor2014, pp. 41--42, 44--45, 57--58, 171--175].
+Without the i-mutation trigger, early realization gives \emph{*īow}.
+The later West Saxon merger of \emph{*īo} with \emph{*ēo} gives
+*ēow*, still with consonantal \emph{w}. The possessive *ēower* 'your'
+has a separate ending history and retains its own consonantal
+\emph{w}; it is not evidence that the dative first lost a labial
+[@RingeTaylor2014, pp. 41--42, 44--45, 57--58, 171--175, 338--339].
 
 The selected sentence context is weak and phonologically final at early
 apocope. It is recorded independently of the unchanged PGmc reconstruction

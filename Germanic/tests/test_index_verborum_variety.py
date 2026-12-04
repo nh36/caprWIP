@@ -1164,7 +1164,8 @@ class OccurrenceModelHardeningTests(unittest.TestCase):
         # The editorial increment adds three distinct dialect entries; SC006
         # adds two for shoulder (the two Northumbrian sites share one entry).
         # Labial adjudication adds clea, feam, treo, trewum, ðeo and trew.
-        self.assertEqual(oe_variety_unique, 37, "OE-dialect variety-labelled unique book entries")
+        # Neuter three adds the distinct Northumbrian ðrio.
+        self.assertEqual(oe_variety_unique, 38, "OE-dialect variety-labelled unique book entries")
         self.assertEqual(transp_variety_unique, 5, "transponent variety-labelled unique book entries")
         self.assertEqual(
             [(r["language"], r["display"]) for r in bu

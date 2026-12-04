@@ -38,8 +38,11 @@ and ‘servant’ singular distinguish the sources. The
 [SC034 reconsideration](sound_changes/audits/sc034-adjudication.md)
 retires the singleton-*aw* proxy: the inherited geminate derives all
 three ‘show’ cells, while the protected short stems no longer acquire
-spurious length. The long and closed comparisons, the broader
-early-nucleus investigation and the return to the hay article remain separate.
+spurious length. The [early-nucleus adjudication](sound_changes/audits/sc127-adjudication.md)
+separates formation and incorporation in the newly selected neuter ‘three’
+from early *īo* realization and its later West Saxon merger with *ēo*.
+The long and closed labial comparisons and the return to the hay article
+remain separate.
 The [early shortening adjudication](sound_changes/audits/sc124-adjudication.md)
 adds inherited final high-vowel shortening independently of the
 [stop-gemination chronology](sound_changes/audits/gemination-before-w-stop-chronology.md).

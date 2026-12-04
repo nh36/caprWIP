@@ -386,6 +386,7 @@ row_id	concept	proto	proto_norm	fst_input	word_stress	phonological_finality	coun
 2146	ox	*úxsô	úxsô	úxsô	stressed	final	oxa	1	1	1	oxa
 2254	three	*θréjez	θréjez	θréjez	stressed	final	þrīe	1	1	1	þrīe
 2253	thrash	*θréskaną	θréskaną	θréskaną	stressed	final	þresċan	1	1	1	þresċan
+2350	three (neut.)	*θríjō	θríjō	θríjō	stressed	final	þrēo	1	1	1	þrēo
 2245	thatch	*θáką	θáką	θáką	stressed	final	þæc	1	1	1	þæc
 2244	thanks	*θánkaz	θánkaz	θánkaz	stressed	final	þanc	1	1	1	þanc
 2248	think	*θánkijaną	θánkijaną	θánkijaną	stressed	final	þenċan	1	1	1	þenċan
