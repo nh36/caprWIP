@@ -215,64 +215,36 @@ stem under early apocope.
 
 <!-- P-char-positive -->
 
-The meadows give a reason independent of the derivation to take
-the first element as ‘hay’: a road serving meadow land could
-be named for the crop. Langlands’s comparison with S 445 makes
-that function concrete: *higweges* occurs beside a meadow, and
-a much later map calls a route there Mower’s Lane
-[@Langlands2019, pp. 45–46, 109, 126]. S 445 survives in a
-fifteenth-century copy, and neither its bounds nor the map
-identifies the function of the S 1196 road.
+A road serving meadow land could be named for the crop:
+Langlands compares *higweges* beside a meadow in S 445.
+The same Kentish hand probably also wrote *hegforde* in
+a note about water-meadows in S 328, which the editors
+interpret as containing ‘hay’. These parallels do not
+establish the function of the S 1196 road.[^char-meadow]
 
-The spelling comparison can now be made within one hand.
-Brooks and Kelly assign the principal text to their Scribe 7.
-In S 1195 that hand writes *his dei* ‘in his lifetime’ and
-*eghwylce sunnandege* ‘every Sunday’. Final ⟨ei⟩ in the
-uninflected temporal accusative continues the palatal of
-‘day’; the inflected compound retains ⟨g⟩ before *-e*.
-The same document's *minem mege* ‘my kinsman’ also has
-intervocalic ⟨g⟩, beside the independently reconstructed long
-vowel of *mǣġ*. The spelling is not confined to short vowels.
-Neither ‘day’ spelling establishes ⟨ei⟩ for syllabic /e.i/ or calibrates
-quantity before compound-initial *w*. The same scribe
-probably added the meadow note containing *hegforde* to
-S 328, dated 858. The editors translate the first element
-as ‘hay’ in a passage concerning detached water-meadows.
-Here ⟨heg⟩ precedes *f*, not *w*; the differing contexts
-and uncertain etymology preclude treating the two names as
-a minimal pair [@BrooksKellyCanterbury2013, pp. 118, 715–716,
-735–737, 742, 748–749]. Sweet, Bryan and Dahl likewise
-take *hei-* as ‘hay’; the modern editorial preference is
-not independent of that earlier scholarship
-[@Bryan1915, pp. 8, 23, 25; @Dahl1938, p. 96].[^bryan][^dahl]
+That hand writes *dei* ‘day’ beside inflected *sunnandege*
+in S 1195. The alternation shows that final ⟨ei⟩ could
+represent a vowel and palatal, but it does not establish
+⟨ei⟩ for syllabic /e.i/ or calibrate quantity before
+compound-initial *w*.[^char-hand] Sweet, Bryan and Dahl
+likewise take *hei-* as ‘hay’; the modern editorial preference
+is not independent of theirs [@Bryan1915, pp. 8, 23, 25;
+@Dahl1938, p. 96].[^bryan][^dahl]
 
-The hand's wider usage supports the Kentish comparison without
-making it Anglian. Spellings such as *elce* ‘each’ and *stret*
-‘street’ show ⟨e⟩ for earlier *æ*, while *healde* and *healf*
-retain the result of breaking. In *bromteag* and *meahselog* the
-editors note the absence of the expected Anglian smoothing
-[@BrooksKellyCanterbury2013, pp. 716, 724, 749].
+[^char-meadow]: S 445 survives in a fifteenth-century copy; a much later map names a route there Mower's Lane [@Langlands2019, pp. 45–46, 109, 126]. S 328 is dated 858; the note concerns detached water-meadows. The first element's uncertain etymology and the following *f* rather than *w* rule out treating *hegforde* and *heiweg* as a minimal pair [@BrooksKellyCanterbury2013, pp. 118, 735–737, 742, 748–749].
+
+[^char-hand]: Brooks and Kelly assign the principal hand to Scribe 7. S 1195 has *his dei* ‘in his lifetime’, *eghwylce sunnandege* ‘every Sunday’ and *minem mege* ‘my kinsman’, the latter with ⟨g⟩ beside the independently reconstructed long vowel of *mǣġ*. The hand writes *elce* and *stret* with ⟨e⟩ for earlier *æ* and retains breaking in *healde* and *healf*. The editors note the absence of expected Anglian smoothing in *bromteag* and *meahselog* [@BrooksKellyCanterbury2013, pp. 715–716, 724, 749].
 
 <!-- P-char-rival -->
 
-If the first element is the adjective ‘high’, the compound
-has no bearing on the development of ‘hay’. Bosworth–Toller
-lists it under *hēah-weg*, with *hēah-strǣt* as a semantic
-parallel; Clark Hall prints ‘highway?’, and Cooper adopts
-that interpretation [@BosworthToller1898, s.v. *hēah-weg*;
-@ClarkHall1960, p. 152; @Cooper2003, p. 61 nn. 151, 155].
-The eastern bound probably follows the Roman route from
-Canterbury toward Sturry, Fordwich, Reculver and Thanet.
-The editors compare S 187 (823), where *publica strato*
-bounds land north of Canterbury on the east, the Stour on
-the west, and royal land on the north. S 1196 also has the
-Stour and royal land, but specifies Scufeling ford, meadow
-appurtenances and a dung-site on the king’s street. The
-parallel makes identification of the route plausible, not
-identity of the estate or of every boundary. Nor is the
-public-road description a gloss on *heiweg*: a major road
-could also take its name from an agricultural use
-[@BrooksKellyCanterbury2013, pp. 571, 751–752].
+The strongest reason to read ‘highway’ is that the eastern
+bound probably follows a Roman road out of Canterbury.
+S 187 calls a road in the same area *publica strato* ‘public
+road’. The parallel may identify the route, but does not
+identify the two estates or gloss *heiweg*: a public road
+could also take its name from an agricultural use.[^char-route]
+
+[^char-route]: Bosworth–Toller lists the token under *hēah-weg*, comparing *hēah-strǣt*; Clark Hall prints ‘highway?’ and Cooper adopts that reading [@BosworthToller1898, s.v. *hēah-weg*; @ClarkHall1960, p. 152; @Cooper2003, p. 61 nn. 151, 155]. The probable route passes toward Sturry, Fordwich, Reculver and Thanet. S 187 (823) shares eastern road, western Stour and northern royal land comparanda; S 1196 specifies Scufeling ford, meadow appurtenances and a dung-site on the king's street [@BrooksKellyCanterbury2013, pp. 571, 751–752].
 
 <!-- P-char-phon -->
 
