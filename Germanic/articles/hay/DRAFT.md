@@ -264,11 +264,10 @@ The dictionary entry for *hēah-weg* cites this very token;
 *hēan* from \emph{*hēahan} illustrates loss between vowels.
 The poetic phrase *ofer hēah wæter* retains the dorsal
 before /w/, but across a free word boundary [@BosworthToller1898,
-s.v. *hēah*, citing *Genesis* 1451]. The same-hand passages
-contain no securely identified matched
-opportunity, so their silence does not count against the
-development. The positive orthographic comparison is with
-*dei*, not with a known local reflex of *hēah-w-*.[^char-minor]
+s.v. *hēah*, citing *Genesis* 1451]. No comparable *hēah-w-*
+occurs in the same-hand passages examined, so their silence
+does not count against the development. The local orthographic
+parallel remains *dei*.[^char-minor]
 
 [^char-minor]: An enclosure term is semantically possible but likewise has no demonstrated local ⟨hei-⟩ reflex [@Wager2017, pp. 169–174].
 
@@ -337,12 +336,12 @@ witness.
 
 The thirteenth-century Worcester glossary's *hei* ‘hay’ beside
 *wei* ‘way’ further shows why the letters need not continue
-Kentish hiatus.[^early-hei] The case-assigned simplex offers
-an independent test.
+Kentish hiatus.[^early-hei] The simplex evidence includes
+secure nominatives and accusatives.
 
 [^road-witnesses]: S 80, a spurious confirmation dated 709 (Birch 125, I:183–185; Kemble III:376–377), S 203, assigned to 840–852 rather than Birch's 854 (Birch 482, II:83; Kemble III:394), and undated S 1599 (Kemble 1368) share the Sandbrook–road–Northam sequence in later transmission. The shared material does not show direct copying between every pair. The ⟨heig-⟩ spelling is not exact ⟨hei⟩. Charlton ⟨Heiweie⟩, c.1220, is verified in the county survey, not collated to the register [@MawerStentonHoughton1927, p. 191].
 
-[^early-hei]: No second exact Old English ⟨hei⟩ was identified in the principal glossary and road-name material [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61]. This is a bounded negative, not a complete corpus claim. Worcester F.174, *Fenum, hei, uel græs*, has *hig* in the older Julius parallel (cols. 325.21, 547); compare the later variants in the *Middle English Dictionary* [@MiddleEnglishDictionaryHei, s.v. *hei*].
+[^early-hei]: The principal glossary and road-name sources examined supplied no second exact Old English ⟨hei⟩; this does not exhaust the corpus [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61]. Worcester F.174, *Fenum, hei, uel græs*, has *hig* in the older Julius parallel (cols. 325.21, 547); compare the later variants in the *Middle English Dictionary* [@MiddleEnglishDictionaryHei, s.v. *hei*].
 
 ## 2.2 Simplex forms
 
