@@ -1116,16 +1116,12 @@ weighing these histories against the spelling and phonology.
 
 <!-- P-compare-forms -->
 
-The case-assigned Anglian simplex forms attest the direct
-singular with a mid vowel and, on the ordinary reading of
-⟨heg⟩ and ⟨heig⟩, a palatal glide. The simplex evidence
-stands even if *heiweg* is not ‘hay-road’. Under early
-apocope the gliding and contraction proposals differ in
-quantity and in the ancestry of the palatal (Section 3.2).
-Neither the letters nor the dative alternation distinguish
-those proposals from Ringe and Taylor's pre-umlaut
-substitution. Late apocope supplies a protected-type stem
-without requiring that transfer (Section 1.2).
+The Anglian simplex poses a test independent of *heiweg*:
+did the mid vowel and palatal share a history? Gliding
+preserves both, contraction followed by secondary supply
+preserves only the source of the vowel, and either protected
+history gives both a protected origin. Neither the spellings
+nor the datives decide among those ancestries.
 
 <!-- P-compare-failure -->
 
@@ -1144,23 +1140,15 @@ gliding or secondary supply in the free word.
 
 <!-- P-compare-regions -->
 
-Farman's spelling favours length in his gloss (Section 3.3).
-This weighs against unchanged H1a locally, not against
-H1b or the other long-vowel histories.
-
-West Saxon ⟨hig⟩ and ⟨hyg⟩, by contrast, point to a high vowel.
-Neither direct continuation through \emph{*he.i} supplies that
-quality as proposed. Under early apocope, the protected stem
-has an advantage: umlaut of its diphthong provides an
-independently motivated source of high vocalism (Section 3.3).
-That does not require the same transfer in Anglian. Regional
-reflexes of the same protected material can account for the
-contrast; so can different degrees of remodelling, with
-inherited direct vocalism retained or differently developed
-in some Anglian forms. The record establishes neither the
-boundary nor the date of any such transfer. It gives no
-reason to posit different regional orders of the original
-West Germanic changes.
+The regional tests discriminate along different lines
+(Section 3.3). Farman's evidence weighs against short gliding
+locally, without selecting among the long-vowel histories.
+West Saxon high vocalism favours protected ancestry, without
+choosing between early substitution and late regular inheritance.
+The contrast could reflect dialectal outcomes of one protected
+stem or differences in stem history. Neither requires different
+regional orders of the West Germanic changes, and the evidence
+does not locate or date a boundary of transfer.
 
 # 6. Implications for West Germanic chronology
 
