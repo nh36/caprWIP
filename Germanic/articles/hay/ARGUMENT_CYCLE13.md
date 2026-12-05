@@ -247,6 +247,48 @@ continuations are sustained.
 
 ## Dependency index
 
+### Second-round adjudication
+
+The [second-round decisions](research/ROUND_TWO_ADJUDICATION.md) refine
+standing and interpretation without changing the required edges below.
+C12 remains an affirmative proposal: ‘hay-road’ is lexically preferred,
+but direct ancestry is not preferred over protected ancestry on present
+Kentish evidence. Its own post-hiatus development must be accounted for.
+C05 is not a phonetic match. Early fossilization need not imply a living
+direct stem at the date of writing; later composition with that stem
+would require its longer availability.
+
+C01/C02 compare orders within a consonantal reconstruction, not a
+preferred reconstruction established against Fulk. C02 assumes continued
+consonantal *j* after labial resolution: the table does not independently
+date the cessation of vocalization or prove the structural exemption.
+An inherited diphthong requires rederiving the input and cannot inherit
+C01's prediction unchanged.
+
+C06/H1 concern continuity within the direct form, not a sound change
+conditioned by etymological origin. A palatal renewed from the protected
+stem could ultimately descend from the same *j*. Contraction has the
+stronger comparative prediction without ‘hay’ as the target, although
+its final-short conditioning and timing remain uncertain. E43 records
+weight reassociation as one possible representation of long gliding, not
+its sole permitted mechanism.
+
+C07/E50 mildly favour local length conditional on interpreting Farman's
+acute quantitatively; lexical and digraph conventions remain unresolved.
+C09 distinguishes paradigmatic, lexical and geographical scope.
+Ringe–Taylor's account explains regional simplex reflexes, not an explicit
+claim about every compound. A differentiated history entails persistence
+or differential selection of stems by the relevant mutation stage.
+
+E20 additionally incorporates Fulk 2018:153 §7.11 n. 5's objection to
+equating early *-a(z)* loss and later umlaut-triggering *-i* loss in
+Boutkan's account; it does not directly date nasal apocope. E49 includes
+Van Bree 1987:141's Gothic alternations and lexical/semantic outcomes of
+doublets; *Gooi* is a protected-type onomastic outcome, not proof of outward
+levelling. E09 adds Van Bree 1987:142 §28.6's explicitly semantically
+isolated *nachtschade* beside *schaduw* as a fossilization comparison,
+not English ancestry.
+
 **Required** entries are conjunctive; **Either** lists alternative branches
 when combined with the required column. **Other** entries are weighted
 evidence, qualifications, or rivals, not necessities. The historical prose

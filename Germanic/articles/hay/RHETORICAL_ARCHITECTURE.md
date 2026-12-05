@@ -10,6 +10,19 @@ R2 makes the disputed reconstruction explicit; R3 separates lexical
 preference from proposed ancestry; R8 weighs rather than merely lists
 the competing histories.
 
+The [second-round adjudication](research/ROUND_TWO_ADJUDICATION.md)
+retains R0–R9 but requires a more economical execution. R0/R1 distinguish
+the conditional result from the positive proposal; R2 names the unresolved
+late-palatal assumption; R3 explicitly withholds an ancestry preference
+and faces its post-hiatus problem immediately. R5 separates phonological
+adjacency from continuity within the direct stem. R6 gives the decisive
+counts and alternatives, with full tabulation in the public supplement.
+R7 gives Dutch/Gothic comparisons greater weight, distinguishes lexical
+selection from levelling, and cites the full concordance outside prose.
+R8 states the extra regional historical commitment and separates
+paradigmatic, lexical and geographical consequences. The synthesis stays;
+its redundant regional subsection heading may be removed.
+
 | Block | Entry knowledge, question and stakes | Evidence and argument | Objection to address | Exit knowledge and next need | Comparative technique |
 |---|---|---|---|---|---|
 | R0 Abstract | Only the title. What does ‘hay’ add to the chronology dispute? | State the predictions and distinguish inheritance of a vowel from inheritance of the whole stem. | Do not imply that ⟨hei⟩ settles either chronology or ancestry. | Reader can distinguish the result from the stronger hypothesis; the opening explains their historical stakes. | Synthesis: separate the two claims in the first encounter. |

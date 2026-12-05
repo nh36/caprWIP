@@ -62,6 +62,18 @@ that repository, copy writings, or transform any published passage.
 
 ## Decision record
 
+**Second-round scholarly revision:** Against `004b433f`, the owner
+authorizes the [round-two adjudication](research/ROUND_TWO_ADJUDICATION.md)
+and full implementation. Retain the affirmative proposal but state
+comparative standing, conditional reconstruction and the distinct scopes
+of levelling consistently. Consolidate prose in the existing units;
+move T-farman/T-census to a public supplement with the full data guide.
+Only the A/B2 header labels may be removed from the frozen derivation
+table; no data cell or scientific input changes. Explicit old-header
+compatibility in validation must continue to reject any changed value.
+Each prose increment covers at most two substantive units. Preserve
+first-round replies, pending source levels and production.
+
 **Reviewer-response preparation:** Against `48685f1c`, the owner permits
 further justified revisions while preparing the replies. The supplement
 to THREE_REVIEW_ADJUDICATION accepts two units: P-char-compound adds the

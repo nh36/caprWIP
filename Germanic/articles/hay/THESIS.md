@@ -28,6 +28,11 @@ written correspondence, not the ancestry claim. The absence of an
 exclusive discriminator does not reduce the proposal to an empty
 possibility.
 
+The lexical reading is preferred; direct over protected ancestry is not.
+We advance retention as a historically motivated proposal, not as the
+best-supported reconstruction of the compound. A fossilized compound
+would not refute complete levelling of the simplex.
+
 Composition and simplex have separate attestation warrants, not separate
 sound laws. A shared derivational failure affects both; a simplex-specific
 objection need not. A distinct prehistoric compound domain is not established.
@@ -58,6 +63,11 @@ The positive contribution is a proposed differentiated history of
 composition and the regional simplex, not underdetermination alone.
 Separate histories of the vowel and palatal identify how that proposal
 could succeed or fail.
+“Ancestry” here means continuity through a particular stem, not ultimate
+etymological identity: renewed protected material can descend from the
+same inherited segment. The already achieved result is locating the
+argument for substitution after the conditional derivation to hiatus,
+not establishing survival or reducing the analogical burden in fact.
 Neither consequence decides the chronology, and the separate
 comparative evidence of ‘bed’ depends on singleton ancestry.
 
@@ -66,3 +76,13 @@ comparative evidence of ‘bed’ depends on singleton ancestry.
 | Philology | The recorded letters and regional distribution are established at their stated verification levels; the argued preference in S 1196 is provisional. The contribution is the evaluation and connection to the prediction, not discovery of the charter or its reading. |
 | Reconstruction | Conditional comparison of the early and late paths is established for the chosen inputs. The analogical and regular continuations are independently motivated alternatives, not newly established sound laws. |
 | Critique and comparison | Separating the sources of the two components identifies what would be needed to show that wholesale substitution is not necessary. The positive comparison remains conditional on evidence for at least one continuation. |
+
+The [second-round adjudication](research/ROUND_TWO_ADJUDICATION.md)
+governs comparative standing and publication allocation. Contraction
+has stronger independent comparative support than final gliding;
+the gliding hypothesis remains serious because the new adjacency permits
+it, not because a segment remembers its former consonantal state.
+The protected account remains the stronger comprehensive competitor.
+Different regional stem histories would require persistence or selection
+of alternants by the relevant mutation stage, without assuming modern
+dialect boundaries already existed.

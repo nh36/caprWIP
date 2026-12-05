@@ -15,10 +15,10 @@ the appendix. The source-bearing IDs resolve through the
 | N-trace-notation | P-trace-end | E03, E04 | `trace-notation`: initial *h*, actual fricative fronting and schematic *aeu*. `trace-labials`: subsidiary labial comparisons. Fulk's substantive objection remains in the principal derivational argument. |
 | T-witnesses | P-simplex-anchor, P-simplex-distribution | E13, E16, E17, E29 | Keep Table 2: witnesses, loci, dates, readings and verification. Cite editions and manuscripts; do not make a normalized dictionary form a row of observed evidence. |
 | T-hiatus | P-hiatus-contract | E14, E19, C06 | Keep Table 3: sequence, position, outcome and loci; accompanying prose distinguishes matched features from unmatched conditions. |
-| T-farman | P-quantity-farman | E15, E24, C07 | Keep Table 4: extent, control groups, token and surface-type denominators, roles of related lexical types, uncertainty and Tamoto citation. No extrapolation from two target tokens. |
-| T-cells | P-morph-reconstruct | E02, E04, E18, C02 | Keep Table 5: selected reconstructed cells; distinguish retained vowel from choice of direct chronology. Label predictions and dialect conventions. |
-| T-census | P-morph-census | E17, E29, C08 | Keep Table 6 and the overt/endingless distinction in prose. `morph-counts` gives selection, verification, exclusions and grouping. |
-| T-psalters | P-app-guide | E16, E29 | Keep Table 7 in Appendix A: parallel loci, dates and editions; document corpus-only readings and edition numbering differences. |
+| T-farman | P-quantity-farman | E15, E24, C07 | Relocate unchanged counts to SUPPLEMENTARY_EVIDENCE.md, Table S1, with data links, denominators and comparison limits; retain 2/2 versus 1/26 and the missing long control in prose. |
+| T-cells | P-morph-reconstruct | E02, E04, E18, C02 | Main Table 4 (formerly 5): preserve reconstructed cells, retained vowels, predictions and dialect conventions. |
+| T-census | P-morph-census | E17, E29, C08 | Relocate unchanged counts to SUPPLEMENTARY_EVIDENCE.md, Table S2, with the full occurrence concordance, field definitions, statuses and exclusions. Keep the diagnostic datives in prose. |
+| T-psalters | P-app-guide | E16, E29 | Main Table 5 (formerly 7) in Appendix A: preserve parallel loci, dates and editions and corpus-only status. |
 | A-parallels | P-app-guide, P-app-checks | E16, E17, E29 | Preserve Appendix A, edition pages, images and damaged/supplied readings, parsing of secure accusatives, homograph and duplicate exclusions. Do not send readers to internal concordances. |
 | N-char-date | P-char-reading, P-char-document | E06, E28 | `s1196` retains Lowe's qualifiers; `char-date` gives the date slip, witness-list, copying and hands. The prose distinguishes sheet, transaction and access clause. |
 | N-bryan | P-char-positive | E07, E08 | Retain `bryan`: XXVI versus XXIV, and attribution to Miller and Chadwick; *dei* and its significance stay in prose. |
@@ -39,10 +39,10 @@ the appendix. The source-bearing IDs resolve through the
 | N-farman-quality | P-quantity-quality | E50 | `farman-quality`: same-hand comparators, multiple sources of ⟨oe⟩ and limits on rounding. |
 | N-metre | P-quantity-close | E15, C07 | `quantity-metre`: preserve the alternative Paris type-B scansions, syllabification assumptions and Fulk's transmission warning. Keep the failure to discriminate quantity and the later merger in prose. |
 
-No separate supplement is presently necessary: Appendix A and Tables 2–7
-carry the public evidence at the needed resolution. Private holdings,
-operational manifests, research cycles, raw concordances and frozen
-implementation labels are **internal**. If an external supplementary
-dataset is later warranted, give it a title, introductory scope, field
-definitions and independently intelligible source citations; do not
-export private PDFs or unlicensed copies.
+The second-round revision publishes [supplementary evidence](SUPPLEMENTARY_EVIDENCE.md)
+with the two relocated tables and intelligible guides to the unchanged
+occurrence and accent data. Appendix A is explicitly not the full census.
+Private holdings and operational manifests remain internal; no private
+PDF or licensed source text is exported. Table numbering changes, not
+table identity. T-derivations loses only the A/B2 header labels; its
+scientific cells remain frozen.
