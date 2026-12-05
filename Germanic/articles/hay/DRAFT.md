@@ -994,25 +994,20 @@ datives do not select one.
 
 <!-- P-compare-forms -->
 
-The attraction of direct inheritance is historical continuity.
-Under early apocope, the mid vowel develops independently,
-and loss of \emph{*w} places inherited palatal material beside
-it. Final gliding would preserve both components in a form
-consistent with ordinary Anglian spelling. Its weakness is
-equally specific: no matched final control establishes that
-operation, and ‘river’ requires a chronological explanation.
-Contraction followed by palatal supply preserves less of this
-continuity and requires an independently available source for
-the new consonant.
-
-The uniform protected account is economical in a different
-respect: one stem yields the regional vowels and palatal by
-established developments. Under early apocope it requires
-substitution, for which West Saxon gives positive phonological
-grounds that Anglian does not. That contrast motivates testing
-direct retention in Anglian, rather than treating either the
-number of operations or the breadth of the protected account
-as decisive.
+Direct gliding offers continuity of both vowel and palatal
+within the inherited direct stem. It is the leading direct
+explanation where short quantity permits, not the best-supported
+explanation overall: contraction has closer phonological
+comparisons, and the protected stem supplies the regional
+outcomes without an otherwise undated final-gliding process.
+Yet contraction needs subsequent palatal renewal, while
+protected substitution is positively motivated by West Saxon
+high vocalism, not required by the Anglian mid vowel alone.
+The protected account remains the stronger comprehensive
+competitor. Direct survival merits consideration because it
+offers a coherent alternative with a specific unresolved
+phonological requirement, not because fewer analogical
+operations automatically make it more likely.
 
 <!-- P-compare-failure -->
 
@@ -1033,15 +1028,20 @@ the phonological case for testing Anglian direct inheritance.
 
 <!-- P-compare-regions -->
 
-The regional tests discriminate along different lines
-(Section 3.3). Farman's evidence weighs against short gliding
-locally, without selecting among the long-vowel histories.
-West Saxon high vocalism favours protected ancestry, without
-choosing between early substitution and late regular inheritance.
-The contrast could reflect dialectal outcomes of one protected
-stem or differences in stem history. Neither requires different
-regional orders of the West Germanic changes, and the evidence
-does not locate or date a boundary of transfer.
+Geographical differentiation requires more than a decision not
+to reconstruct substitution in Anglian. If West Saxon descends
+from a protected stem substituted before i-umlaut while some
+Anglian forms continue the direct stem, either substitution
+differed across communities or both alternants survived the
+relevant mutation stage and underwent later regional selection.
+This need not project the attested dialect boundaries into
+prehistory, but it is an additional historical commitment.
+The evidence dates neither scenario. Uniform protected ancestry
+instead derives the regional vowels from one stem. Farman's
+*hóeg*, if its acute marks length, further restricts short
+gliding locally without selecting a particular long-vowel
+history. None of these alternatives requires regional differences
+in the order of West Germanic apocope and gemination.
 
 # 6. Implications for West Germanic chronology
 
