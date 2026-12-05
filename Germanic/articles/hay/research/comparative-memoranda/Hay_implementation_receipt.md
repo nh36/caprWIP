@@ -133,3 +133,125 @@ continuations, notation, appendix, page breaks and bibliography.
 Rendered text confirmed the Rauer, Shaw, Mawer–Stenton–Houghton and
 Wadstein citations and the publication commit leaves the build inputs
 unchanged. No production-runtime certification was performed.
+
+## Three-review adjudication and publication
+
+Reviewed baseline: `b734127af2d3019285c148e0ffa5309d6425c6bc`.
+The [adjudication](../THREE_REVIEW_ADJUDICATION.md) records each review's
+consequential recommendations, checked sources and decisions. Its explicit
+reconsideration supersedes the initial retreat to an “unselected” C12:
+absence of an exclusive discriminator limits demonstration, not the
+right to advance a positively warranted proposal.
+
+**Final scholarly position.** Propose differentiated survival:
+direct-stem retention in Kentish composition, possible Anglian continuation
+by final gliding, and protected West Saxon material. Palatal continuity
+through an intervening syllabic stage is the positive phonological idea.
+Keep the protected competitor, Fulk's input/resolution objection, the
+adverse ‘river’ comparison, local quantity and conditional chronological
+consequences. Neither levelling nor its historical limit is demonstrated.
+
+### Before and after
+
+| Area | Substantive change and retained evidence |
+|---|---|
+| Reconstruction | A largely implicit choice of labial analysis now faces Fulk 2018:71–72, 128 before Table 1. Section 6 distinguishes his objection from Dahl and from his independent singleton argument at p. 153. The frozen derivations are unchanged. |
+| Positive thesis | The opening and conclusion now state differentiated survival and inherited palatal resyllabification directly. The synthesis compares historical continuity with the uniform protected account's economical regional fit instead of merely listing possibilities. |
+| Kentish composition | The independent derivation, lexical identification and viable first member jointly warrant C12; the protected spelling rival remains explicit. Subsidiary connectors and prosodic-domain discussion move to the existing note. Worcestershire attribution, shared boundaries, dating and transmission distinctions survive. |
+| Comparative morphology | Checked Van Bree's *gouw/Gooi* alongside *houwe/hooi* and MNW's outward extension. The non-mass comparison prevents a semantic levelling law. Condensed ‘meal/fat’ without losing the alternative analysis, ‘tar’ or frequency limits. |
+| Quantity and apparatus | The metrical result remains in prose; both Paris scansions, syllabification assumptions and transmission warning remain in a new note. Farman's counts and every table body are unchanged. |
+| Publication | Removed public H-labels, repaired three malformed citation groups, and made the standalone wrapper actually pass the manuscript's no-split footnote penalty. Shared macros remain included. No production build was changed. |
+
+The reduction is selective, not a percentage target: new reconstructive
+argument partly offsets the condensation. All underlying records remain
+available; no pending source or collation is described as completed.
+
+### Reviewable checkpoints
+
+| Commit | Parent/scope and publication status |
+|---|---|
+| `166f7bc0` | `b734127a`; initial adjudication, no manuscript change. |
+| `631aea12` | `166f7bc0`; upstream model, thesis and allocation plans only. |
+| `5c8fce31` | `631aea12`; P-abstract, P-thesis; source-only. |
+| `06103f41` | `5c8fce31`; P-trace-diverge, P-trace-end; source-only. |
+| `64b2414c` | `06103f41`; P-char-compound, P-char-close; source-only. |
+| `6c366034` | `64b2414c`; P-hiatus-glide, P-hiatus-result; source-only. |
+| `c210dc8d` | `6c366034`; P-quantity-close, P-morph-meal; source-only. |
+| `e99e5048` | `c210dc8d`; explicit upstream correction of the proposal threshold; no manuscript change. |
+| `fb594738` | `e99e5048`; affirmative P-abstract, P-thesis; source-only. |
+| `5b305d2c` | `fb594738`; P-char-close, P-compare-forms; source-only. |
+| `9afe8d12` | `5b305d2c`; P-compare-continental, P-compare-bed; source-only. |
+| `28015af5` | `9afe8d12`; P-compare-failure, P-conclusion; source-only. |
+| `fe204fe9` | `28015af5`; citation-only P-tradeoff, P-morph-glee and standalone header repair; source-only. |
+| `92899517` | `fe204fe9`; citation-only P-morph-census, governing-document synchronization; final publication source. |
+
+Each checkpoint was scope-checked and pushed before the next increment.
+No increment changed more than two substantive units. The PDF remained
+the reviewed baseline until the publication commit containing this receipt.
+
+### Historical adversarial checks
+
+The dependency-index tests propagate failure through required edges and
+through an either-group only when every alternative fails. Supporting
+“Other” edges do not become prerequisites.
+
+| Perturbation | Result |
+|---|---|
+| Reject E07, the Kentish lexical identification | C04/C05/C12 lose their lexical basis; H1/H2/C10 remain independently testable. |
+| Reject H1 and H2, both direct-simplex routes | C10/C11 fail; C12 and the conditional derivation C01 survive. |
+| Reject short gliding H1a only | H1b and H2 remain; no inference that long quantity proves either. |
+| Reject secondary supply E34 | H2 fails; H1 and C12 remain. |
+| Reject consonantal input E01 | C01/C02 and their dependent ancestry claims cannot be obtained from this model; written observations E06/E13/E16 and independent loss evidence E31 remain. No diphthongal alternative is fabricated. |
+
+Human checks additionally confirm that: ‘river’ stays in the main
+argument; ordering the losses does not date gliding; palatal continuity
+does not license origin-sensitive phonology; Dutch does not establish
+English transfer; Farman does not establish protected rounding; and
+compositional survival does not refute simplex replacement. These checks
+test logical consequences and historical warrants, not sound-change
+execution.
+
+### Publication receipt
+
+- **Build source:** `928995172abe0d7a7e0cc32ffbef75bf5fe335fa`.
+  The publication commit changes no manuscript or build input.
+- **Canonical command:** `bash Germanic/articles/hay/build_article_docker.sh`.
+  The wrapper completed with zero unresolved references and no missing
+  glyph warnings. Pandoc emitted its intermittent interrupted ticker
+  diagnostic but completed both outputs.
+- **SHA-256, manuscript:**
+  `cbc80564b392da7d0a3fd7ac404de6a27f5295520105ed0a54a39fcc88c5c64d`.
+- **SHA-256, article bibliography:**
+  `4032b3378f69a916397275470552e9534f1ee3564c87c4ae5ed91e642d411cd4`.
+- **SHA-256, standalone wrapper:**
+  `ac1d3c44da00562e13269c4d8b4ad5c79bf0dd87af46c60c28bf4359e0a89514`.
+- **SHA-256, PDF:**
+  `862f669f24d50ad010b9f6ad6125f40ab8725a16afd80fd665600815b6edb9cf`.
+- **Structural checks:** 70 historical IDs, R0–R9 complete, 46 paragraph
+  anchors and 28 apparatus items. Immediate-parent checks and cumulative
+  scope against `b734127a` pass. All seven table bodies are byte-identical;
+  footnote references/definitions agree; no H-labels remain in public prose.
+- **Cumulative manuscript scope:** P-abstract, P-thesis, P-trace-diverge,
+  P-trace-end, P-char-compound, P-char-close, P-hiatus-glide,
+  P-hiatus-result, P-quantity-close, P-morph-meal, P-compare-forms,
+  P-compare-failure, P-compare-continental, P-compare-bed, P-conclusion;
+  citation-only P-tradeoff, P-morph-glee and P-morph-census.
+- **Rendered inspection:** all 21 pages reviewed, including all tables,
+  footnotes, notation, page transitions, appendix and bibliography.
+  After the header/citation repair, changed pages 1, 8, 9 and 14 were
+  reinspected; the other page images were byte-identical to those already
+  inspected. The final citation repair changed only page 13, also
+  reinspected. The river note is now intact; Fulk's references and the
+  Dutch forms render correctly.
+- **Validation cost and scope:** no new compilation, fixture, sweep,
+  runtime-concurrency change or scientific regression. The standalone
+  build and its syntax/reference checks are the applicable publication
+  lane; this article is not an input to the production artifact graph.
+  No production-runtime certification is claimed.
+
+The [outstanding register](../../UNRESOLVED.md) preserves reconstruction,
+stem ancestry, final-gliding timing, Anglian quantity, secondary palatal
+supply and continental singleton questions, together with the uncompleted
+acquisitions and manuscript collations. No Nathanification or SC050 work
+was undertaken. Production CAPR and all frozen scientific inputs are
+unchanged from the reviewed baseline.
