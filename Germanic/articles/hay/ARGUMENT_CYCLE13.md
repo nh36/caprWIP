@@ -7,8 +7,9 @@ assessment. The [comparative source audit](RESEARCH_MEMO_CYCLE13.md)
 records the original page references.
 
 The [three-review adjudication](research/THREE_REVIEW_ADJUDICATION.md)
-now governs claim strength. It restricts the earlier preference for C12
-and explicitly qualifies E01/E04; it does not retire their identifiers,
+now governs claim strength, including its reconsideration of the threshold
+for a positive proposal. It retains affirmative C12 and explicitly
+qualifies E01/E04; it does not retire their identifiers,
 change the frozen derivations, or make composition a premise of C10.
 
 ## New evidence and inferential checks
@@ -168,8 +169,8 @@ supply into a direct singular.
 | E51 | ‘Prepare’ and ‘cover’ order *w*-loss before syncope and intervocalic dorsal loss after it; the hiatus in ‘hay’ has an earlier opportunity for resolution than that in ‘river’. | Gliding may have operated before the later hiatus arose, but no independent evidence dates such a window. No demonstrated prosodic distinction follows from the different origins of the vowels. |
 
 - **C12, survival in composition.** Under the early order we propose
-  direct-stem survival as a motivated alternative for Kentish *heiweg*,
-  not the preferred ancestry established by the evidence. C01
+  that Kentish *heiweg* preserves the inherited direct stem. This is
+  an affirmative historical proposal, not an established ancestry. C01
   supplies a regular stem independently; the positive ‘hay-road’
   identification makes the exact written match relevant, and direct-shaped
   first members are morphologically viable. The Worcestershire material
@@ -178,7 +179,9 @@ supply into a direct singular.
   represent the usual palatal.   The direct analysis explains the specific
   match without requiring protected material, but the protected rival
   fits it too. Compositional viability and lexical identification do not
-  independently favour one ancestry over the other. Early fossilization
+  independently discriminate the two ancestries. The positive warrant
+  justifies proposing survival without claiming to exclude the rival.
+  Early fossilization
   and later composition with a still-current direct stem remain distinct.
   C05 is a correspondence, not this ancestry claim.
 
@@ -223,17 +226,18 @@ His compound examples (141 §28.2) illustrate differentiated survival,
 not the age or ancestry of *heiweg*. No new English witness follows.
 
 **C09–C12 and the relative standing of H1–H5:** retain their necessary
-edges. The protected stem has the strongest positive support for the
-combined English regional vocalism and palatal within this reconstruction,
-particularly in West Saxon; that is not proof of H3 in all Anglian
-witnesses or of H3 over H4. Short gliding leads only within the
-direct-inheritance alternatives where quantity permits. C10 is a
-conditional account of an inherited nucleus, not demonstrated survival;
-C11 still needs a discriminator. C12 is viable, not selected.
-The present result is a conditional derivation and identification of
-the unresolved discriminators, not an established limit on replacement
-or a demonstrated reduction of the analogical burden. The stronger
-C09 consequences remain conditional on supporting a continuation.
+edges. The protected stem explains the combined regional outcomes
+economically and has stronger positive support in West Saxon; neither
+fact establishes uniform H3 or chooses H3 over H4. Short gliding is the
+leading proposed direct continuation where quantity permits. C10
+distinguishes an inherited nucleus from the stronger C11 claim about both
+components. C12 is positively proposed on its independent derivational,
+lexical and morphological warrants, not merely left unfalsified.
+Lack of a discriminator limits demonstration, not the formulation of
+that proposal. The present thesis proposes differentiated survival;
+it does not establish a limit on replacement or a reduction of the
+analogical burden. Those C09 consequences follow if the relevant
+continuations are sustained.
 
 ## Dependency index
 

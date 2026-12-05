@@ -3,12 +3,14 @@
 ## Three-review adjudication: current open questions
 
 The [adjudication](research/THREE_REVIEW_ADJUDICATION.md) restricts the
-earlier preference for compositional survival. Fulk's objection to the
+demonstrative force, not the affirmative proposal, of compositional
+survival (see its reconsideration of the inference threshold).
+Fulk's objection to the
 consonantal input and labial resolution remains unresolved; neither
 a diphthongal alternative nor the frozen table settles the chronology.
 
 - **Composition.** Kentish *heiweg* is the proposed direct-stem
-  survival alternative, not a selected ancestry. A secure
+  survival proposal, not a demonstrated ancestry. A secure
   comparable simplex or a compound with a discriminating stem shape
   would sharpen the contrast with the protected explanation. The
   Worcestershire sequence supports the lexical comparison; direct

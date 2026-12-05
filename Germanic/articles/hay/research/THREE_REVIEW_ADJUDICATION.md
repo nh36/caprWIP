@@ -144,6 +144,55 @@ Registry-verdict: not applicable (no SC adjudication or registry mutation).
 
 ## Propagation (only after verdict)
 
+### Reconsideration of the threshold for a positive proposal
+
+After checkpoint `c210dc8d`, the owner cautioned against retreat from an
+interesting hypothesis merely because reviewers might be sceptical,
+without directing the historical answer. That prompts a correction to
+the **standard of inference** in the initial verdict above, not a new
+source finding. Lack of a diagnostic contrast prevents demonstration or
+exclusion of the rival; it does not by itself prevent an author from
+advancing a positively motivated historical proposal.
+
+The initial decision to make C12 an “unselected alternative” went too far.
+Its warrants are not just absence of refutation: early apocope independently
+supplies the stem, the lexical interpretation has positive support,
+direct-shaped composition is viable, and comparative morphology provides
+actual precedents for retention and outward extension. These warrants do
+not multiply into independent proof of ancestry, but together justify
+giving the direct history a positive, testable formulation. No new
+analogy is required in that proposed first member. The protected route
+is equally capable of the spelling, and the age and prosodic integration
+of the compound remain unresolved.
+
+The same distinction matters for the simplex. Resyllabification of
+inherited palatal material is a specific historical proposal, not simply
+one more way to obtain a palatal. Its post-loss adjacency supplies a
+phonological motivation; the earlier creation of hiatus supplies a
+possible, not established, chronological explanation of ‘river’. That is
+a substantive conjunction worth arguing, despite the missing matched
+final control. Formal possibility or avoidance of analogy alone would
+not justify it.
+
+**Revised verdict:** RETAIN C12 as an affirmative historical proposal;
+RETAIN final gliding as the leading proposed direct continuation where
+quantity permits; RETAIN the stronger positive case for protected
+material in West Saxon. RESTRICT claims of demonstration, not the right
+to propose these histories. A protected stem accounts economically for
+the combined regional outcomes, but that explanatory breadth does not
+independently establish uniform transfer or outweigh every local
+retention hypothesis. Do not assign a global preference by counting
+unobserved operations. Fulk's objection, the river counterexample,
+quantity qualifications and conditional chronological consequences are
+unchanged.
+
+This supersedes the initial “unselected C12” verdict and the proposed
+global ranking of complete histories. The article's positive contribution
+is a proposed differentiated history of composition and the regional
+simplex, with distinct sources for vowel and palatal where necessary.
+Its empirical claim remains testable and fallible. Neither a proved
+historical limit on replacement nor a settled apocope chronology follows.
+
 Update current argument overrides for E01/E04 and C09–C12; retain
 identifier meanings and required dependency edges. Update THESIS only
 after those decisions; then synchronize architecture, paragraph purposes

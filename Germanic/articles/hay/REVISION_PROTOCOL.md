@@ -65,11 +65,18 @@ that repository, copy writings, or transform any published passage.
 **Three-review adjudication:** Against `b734127a`, the owner authorizes
 independent historical reassessment and implementation. The
 [adjudication](research/THREE_REVIEW_ADJUDICATION.md) restricts C12's
-preference, adds Fulk's reconstruction objection to E01/E04, and retains
+demonstrative force, adds Fulk's reconstruction objection to E01/E04, and retains
 the conditional derivations and independent simplex hypotheses. Propagate
 the verdict upstream before prose; preserve all table bodies, identifiers,
 source records and production inputs. Source-only checkpoints do not
 represent a synchronized PDF.
+
+**Inference-threshold correction after `c210dc8d`:** The adjudication's
+reconsideration supersedes its initial “unselected C12” decision.
+Positive historical warrants justify proposing differentiated survival
+without a decisive discriminator. Restore the affirmative proposal
+upstream and in scoped opening/charter units; retain all contrary
+evidence and distinguish proposal from demonstration.
 
 **Final scholarly consolidation:** Work from the accepted publication
 `0d3f16ff385a599bd2bb9a5b18ab6c4bda11eb77`. Retain the argument,

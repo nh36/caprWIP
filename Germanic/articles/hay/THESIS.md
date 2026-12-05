@@ -17,14 +17,16 @@ i-umlaut. If ‘hay’ needs a further substitution under early loss,
 that weighs against the order. Can the Anglian direct form survive
 regularly, or can at least its vowel be inherited?
 
-**Compositional test (C12).** Under early nasal apocope and the
+**Positive compositional proposal (C12).** Under early nasal apocope and the
 consonantal reconstruction, the direct singular regularly reaches
 *hei* (*he.i* at hiatus), independently of the protected stem. We
-retain survival in Kentish *heiweg* as a motivated alternative on the
-preferred ‘hay-road’ interpretation, not as the preferred ancestry.
-The independent derivation and viable compound history make it possible;
-the written match does not discriminate it from the regional protected
-reflex. C05 establishes correspondence, not ancestry or pronunciation.
+propose that this stem survives in Kentish *heiweg*, on the preferred
+‘hay-road’ interpretation. The independent derivation, positive lexical
+identification and viable compound history justify the proposal without
+establishing it or excluding the regional protected reflex. C05 is the
+written correspondence, not the ancestry claim. The absence of an
+exclusive discriminator does not reduce the proposal to an empty
+possibility.
 
 **Reconstructive qualification (E01/E04).** Fulk's objection to the
 consonantal input and labial resolution limits the chronological test.
@@ -37,8 +39,8 @@ same stem through final desyllabification. Short /hej/ leads among
 direct-inheritance hypotheses where quantity permits. ‘River’ is
 adverse to uniform gliding; its later hiatus could have missed an early
 window, but the window itself is not independently established.
-Protected material has the strongest positive support for the combined
-regional evidence, especially West Saxon high vocalism, without choosing
+Protected material accounts economically for the combined regional
+evidence and is favoured by West Saxon high vocalism, without choosing
 between late inheritance and early substitution. Farman favours local
 length, not a particular ancestry.
 
@@ -48,8 +50,10 @@ Compositional survival, if confirmed, limits its scope but does not
 refute replacement in the simplex. A supported Anglian inheritance
 history would also reduce the simplex's analogical burden under early
 apocope; the current evidence has not yet established that reduction.
-The contribution is to identify the distinct claims about the vowel,
-palatal and compound, and what would discriminate their histories.
+The positive contribution is a proposed differentiated history of
+composition and the regional simplex, not underdetermination alone.
+Separate histories of the vowel and palatal identify how that proposal
+could succeed or fail.
 Neither consequence decides the chronology, and the separate
 comparative evidence of ‘bed’ depends on singleton ancestry.
 
