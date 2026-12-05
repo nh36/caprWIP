@@ -290,13 +290,14 @@ The meadow context, probable *hegforde*, and *dei* favour
 
 Glossarial *highus* and *heghus* ‘hay store’ show that a stem
 shaped like the direct singular could enter composition without
-a visible connector. They do not show that it escaped levelling:
-*bedtīd* likewise matches simplex *bedd*, including its geminate.
-An old compound could conserve a stem lost in the simplex, or a
-later formation could use the stem then current. An inherited
-connecting vowel would instead have preserved the gemination
-environment. Neither its presence nor the prehistoric prosodic
-boundary is recoverable from *heiweg* alone.[^compound-forms]
+a visible connector, not that it escaped levelling: *bedtīd*
+likewise matches simplex *bedd*, including its geminate.
+An early lexicalized compound could preserve a stem after
+its loss from the free noun; later composition would require
+that stem to remain available longer. An inherited connector
+would instead have preserved the gemination environment.
+Neither it nor the prehistoric prosodic boundary is
+recoverable from *heiweg*.[^compound-forms]
 
 The protected explanation is phonologically viable. Kentish
 *ċēgan* ‘call’ independently illustrates the mid-vowel reflex
@@ -304,11 +305,11 @@ of mutated \emph{*ēa}; *dei* illustrates a possible spelling
 for a vowel and palatal [@RingeTaylor2014, p. 246;
 @Bryan1915, pp. 23, 25]. There is no independently long local
 ⟨ei⟩ control, but neither is the spelling restricted to short
-vowels. A diagnostic contrast with the contemporary simplex,
-not merely agreement with a predicted sequence, would favour
-direct ancestry.
+vowels. Nor is there a matched local demonstration of ⟨ei⟩
+for syllabic /e.i/. A diagnostic contrast with the contemporary
+simplex would distinguish ancestry better than this spelling.
 
-[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. Compare direct-shaped *hrycgmearh* and *cynlīc*, and connectors in *rīcedōm*, *endeleas* and *lǣcecræft* [@Campbell1959, §§348–349 n. 3, 359]. Dutch *ree(weg)* ‘corpse-road’ beside *reeuw(roof)* preserves divergent stem outcomes in compounds within Van Bree's account of uninflected and inflected forms [@VanBree1987, p. 141 §28.2]; it supplies a comparative possibility, not the ancestry or date of *heiweg*. No connector is visible in *heiweg* or the hay-house forms; an argument from one would require its reconstruction and subsequent loss. Absence of a connector does not establish a prosodic-word edge: in Opalińska's *furlang* analysis, integration changes the domain of dorsal loss without changing the retained coda's weight [@Opalinska2004, pp. 247–248 nn. 15–16]. Neither the spacing of *heiweg* nor *hegforde* dates comparable integration.
+[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. Compare direct-shaped *hrycgmearh* and *cynlīc*, and connectors in *rīcedōm*, *endeleas* and *lǣcecræft* [@Campbell1959, §§348–349 n. 3, 359]. Dutch *ree(weg)* ‘corpse-road’ beside *reeuw(roof)* illustrates divergent stem outcomes; Van Bree more specifically attributes *nachtschade* beside *schaduw* to semantic isolation in composition [@VanBree1987, pp. 140–141 §§28.2, 28.4]. Neither dates or identifies the stem in *heiweg*. No connector is visible in *heiweg* or the hay-house forms; an argument from one would require its reconstruction and subsequent loss. Absence of a connector does not establish a prosodic-word edge: in Opalińska's *furlang* analysis, integration changes the domain of dorsal loss without changing the retained coda's weight [@Opalinska2004, pp. 247–248 nn. 15–16]. Neither the spacing of *heiweg* nor *hegforde* dates comparable integration.
 
 <!-- P-char-close -->
 
@@ -320,18 +321,19 @@ identification of the second element as ‘way’. The shared
 material does not give three independent early attestations
 of the vowel in ‘hay’.[^road-witnesses]
 
-We propose that *heiweg* preserves the inherited direct stem.
-Early apocope independently supplies \emph{*hei}; the positive
-identification of ‘hay’ makes the written correspondence
-significant, and the hay-house compounds establish the viability
-of a direct-shaped first member. This gives a historical warrant
-for retention, not just a resemblance between letters. The
-proposal requires no replacement of that stem by protected
-material. Nevertheless, the protected stem can also account
-for the spelling: the lexical preference is firmer than the
-ancestry proposal. Retention need not mean that the compound
-predates the sound changes, since a surviving direct stem
-could enter a later formation.
+We propose that *heiweg* preserves the inherited direct stem:
+early apocope supplies its short mid vowel and syllabic palatal,
+and composition offers a domain in which the stem could survive
+simplex levelling. Unlike the lexical judgement ‘hay-road’,
+however, this ancestry is not preferable on the available
+evidence to protected ancestry. If ⟨hei-⟩ represents /hej/,
+direct inheritance still requires post-hiatus gliding; the
+letters do not independently attest the intermediate /e.i/.
+Composition alone removes neither this requirement nor the
+adverse comparison with ‘river’ (Section 3.2). An early fossil
+and later formation from a surviving stem remain distinct
+versions of the proposal, neither dated by the ninth-century
+witness.
 
 The thirteenth-century Worcester glossary's *hei* ‘hay’ beside
 *wei* ‘way’ further shows why the letters need not continue
