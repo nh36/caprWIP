@@ -19,9 +19,14 @@ readers need to know to see why each reason matters.
 | R8 Synthesis and consequence (peroratio) | Reader knows the spelling, phonological and morphological discriminators. Which inferences survive if gliding fails, and how does ‘hay’ affect the chronological comparison? | Compare H1–H5 against the same constraints; set the weakened objection from ‘hay’ against independent comparative grounds for early apocope. | Neither analogy-free survival nor the general chronology follows; if both inherited-nucleus paths fail, narrow the contribution. | Reader sees why wholesale substitution is not required and why actual descent remains open. | Laker: negate necessity without claiming to prove a rival; Ball and Stiles: return to the original chronology. |
 | R9 Appendix | Reader has seen abbreviated witness references. Can the distribution and exclusions be audited? | Provide parallel loci, editorial and manuscript status, damage and exclusions. | Parallel glosses do not supply independent innovations; editorial supply is not a token. | Reader can reproduce the evidential distinctions without internal records. | Ritt: retain provenance and separate observation from inference. |
 
-The largest proposed moves are to put the chronology before the first
-attestation, bring composition into the charter argument, put the
-quantity test before its controls, and put the direction-of-levelling
-question and published parallels before the case census. The
-[paragraph plan](PARAGRAPH_PLAN.md) specifies how to make these moves
-without changing the historical thesis or losing apparatus.
+The accepted update keeps these blocks in order. R0–R2 lead with the
+chronological problem and regular derivation. R3 argues for
+compositional survival independently of the R4 simplex; the rival road
+etymology and protected ancestry remain in the narrative. R5 puts short
+gliding first and the adverse ‘river’ comparison directly after it,
+before contraction and secondary supply. R6 separates local quantity
+from protected quality; R7 weighs directional morphology, including
+Dutch, before the case census. R8 compares histories by component
+ancestry and separates the two consequences for levelling. R9 and the
+[paragraph plan](PARAGRAPH_PLAN.md) retain verifiable detail without
+repeating the documentary investigation in the running argument.

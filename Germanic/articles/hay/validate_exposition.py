@@ -113,9 +113,12 @@ def load():
     evidence = rows(base, r"(E\d+)", 3)
     added = rows(historical.split("## Evidence split for editorial traceability")[0],
                  r"(E\d+)", 3)
-    added_split = rows(historical.split("## Evidence split for editorial traceability")[1],
-                       r"(E\d+)", 2)
-    for group in (added, added_split):
+    split, accepted_marker, accepted = historical.split(
+        "## Evidence split for editorial traceability", 1
+    )[1].partition("\n## Accepted upstream reassessment\n")
+    added_split = rows(split, r"(E\d+)", 2)
+    accepted_evidence = rows(accepted, r"(E\d+)", 2) if accepted_marker else {}
+    for group in (added, added_split, accepted_evidence):
         check_unique = evidence.keys() & group.keys()
         if check_unique:
             raise ValueError(f"duplicate evidence: {', '.join(sorted(check_unique))}")

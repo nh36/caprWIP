@@ -667,6 +667,7 @@ of both a retained vowel-derived final glide and an independently
 lengthened preceding vowel. The short or long gliding outcomes
 are distinct hypotheses, not two attestations of one law.
 
+<!-- P-hiatus-river -->
 <!-- P-hiatus-contract -->
 
 Contraction is a genuine competitor to glide formation.
