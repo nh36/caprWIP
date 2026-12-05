@@ -500,27 +500,20 @@ the subsequent treatment of hiatus remains to be determined.
 
 <!-- P-hiatus-test -->
 
-Can ordinary developments of final \emph{*e.i} account for
-Anglian ⟨heg⟩ and ⟨heig⟩? If the hiatus survived, the
-written forms would have to represent two syllables.
-If final \emph{*i} lost syllabicity, both inherited
-components could survive in one syllable. If the vowels
-contracted, the result could retain the inherited source
-of the nucleus, but any final glide would have to come
-from elsewhere. Ringe and Taylor’s substitution has a
-different starting point: it supplies both components from
-the protected stem without passing through inherited
-\emph{*he.i}.
+Retained hiatus would require disyllabic readings of Anglian
+⟨heg⟩ and ⟨heig⟩. Desyllabification could preserve both
+inherited components in one syllable; contraction would
+preserve the vocalic source but require subsequent palatal
+renewal. Protected-stem substitution instead supplies
+both components without passing through direct \emph{*he.i}.
 
-The spelling gives a reason to take the glide seriously.
 Old English commonly writes /j/ with ⟨g⟩
 [@HoggGrammar1992, §2.76]. In *deg/dei* ‘day’ and Farman’s
 *weig* ‘way’, the final glide has an independently
 reconstructible consonantal source [@Bryan1915, pp. 23, 25;
 @Tamoto2013, Mk 1:3]. This makes a vowel followed by /j/
-an ordinary reading of the Anglian spellings of ‘hay’;
-it does not tell us whether that glide came from a
-syllabic vowel.
+an ordinary reading of Anglian ‘hay’, without identifying
+the glide's origin.
 
 <!-- P-hiatus-retain -->
 
@@ -747,10 +740,9 @@ inflected Paris Psalter *hege* also permits both short- and
 long-vowel scansions.[^quantity-metre] Middle English agreement
 between ‘hay’ and ‘way’ is likewise nondiagnostic after the
 merger of short and long vowels before /j/
-[@Minkova2014, p. 178]. Farman therefore provides a local
-preference for length, not a general Anglian quantity or a
-choice among the long-vowel histories. Morphology supplies
-the remaining test of transfer.
+[@Minkova2014, p. 178]. Quantity thus remains unresolved
+for early Anglian; Farman's tentative local length does
+not choose among the long-vowel histories.
 
 [^quantity-metre]: Paris Ps 101:4 *ic eom hege gelic* ‘I am like hay’ and 101:9 *and ic hege gelic* ‘and I [am] like hay’ [@Krapp1932PPs, pp. 72–73] admit type B if the initial words are unstressed and *-lic* takes the second lift. With /he.je/, the open short first syllable and *-ge* resolve into the first lift; *ge-* of *gelic* fills the dip. With /heː.je/, *hē-* fills that lift and *-ge ge-* a two-syllable dip. The short analysis requires onset /j/, not a closed first syllable. Heavy monosyllabic scansion does not independently establish earlier coda moraicity. Separately, Fulk's account of an Anglian text revised toward West Saxon, with irregular unstressed syllables and alliteration, limits fine inference from the transmitted forms [@Fulk1992Meter, pp. 410–414; @Toswell1990, ch. 6].
 
