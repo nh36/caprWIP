@@ -1183,15 +1183,18 @@ The written alternations are independently real: the
 Cotton in the same dative context (Sweet, p. 183.25);
 Exeter Book *gliwes* is a genitive with *w*. In the
 *Martyrology* entry for Sixtus, the Cotton witness has
-⟨Tiges⟩ before ‘idol’; the Cambridge witness rephrases
-without the name [@Herzfeld1900Martyrology, p. 140 l. 3
-and apparatus]. Compare the genitival *Tīwes-* in the
+genitive ⟨Tiges⟩ before ‘idol’; the Cambridge witness rephrases
+without the name [@Rauer2013, pp. 154–155, entry 147, variant h–h;
+p. 279 nn. 239–240]. The divine reference is probably original,
+but that does not date Cotton's spelling.[^tiges-text] Compare the genitival *Tīwes-* in the
 weekday name [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
 On Campbell's analysis *Tīges* illustrates outward spread of a
 direct-shaped stem [@Campbell1959, §§411, 585; @HoggGrammar1992,
 §4.9(2)]. The texts themselves compare different genitival
 settings; they neither date that extension nor demonstrate a
 transfer of /j/ alone with independently unchanged quantity.
+
+[^tiges-text]: Cotton has no preposition here. Rauer follows Herzfeld in supplying *to* as a syntactic repair; the genitive ⟨Tiges⟩ is in the witness, not supplied [@Herzfeld1900Martyrology, p. 140 l. 3 and apparatus; @Rauer2013, p. 279 nn. 239–240]. Shaw argues that omission of the source-appropriate divine names in the revised branch is more economical than independent restoration of both; the argument concerns the references, not the age or sound value of Cotton's letters [@Shaw2002, pp. 141–142; @Rauer2013, p. 279 n. 239 and p. 290 n. 299].
 
 Campbell’s account gives a reason to consider limited
 re-formation, not proof of the two steps that ‘hay’ would
@@ -1288,7 +1291,7 @@ The doublets establish that two shapes coexisted, not whether
 the ungeminated member was inherited without gemination or
 was secondary. Nor do they establish which way English
 levelled. The Old Saxon gloss ⟨hógias⟩ renders genitive
-Latin *fēnī* (Wadstein, p. 96 l. 15); it is not a direct
+Latin *fēnī* [@Wadstein1899, p. 96 l. 15]; it is not a direct
 *hōi* token. Gothic *hawi* supports the comparative input and
 attests an ungeminated form outside West Germanic; it cannot
 show that a West Germanic direct form escaped gemination.
