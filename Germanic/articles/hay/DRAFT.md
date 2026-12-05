@@ -1247,8 +1247,9 @@ Until then, the two evidential burdens remain distinct.
 Under early nasal apocope, the inherited direct singular of
 ‘hay’ regularly reaches \emph{*hei} independently of the
 protected stem. We propose that it survives in Kentish *heiweg*.
-That limits the case for uniform replacement across formations;
-it does not establish that the simplex escaped replacement.
+If that ancestry is right, replacement did not extend to every
+formation. The proposal does not establish that historical limit,
+or that the simplex escaped replacement.
 Some Anglian *heg* forms could continue the direct stem by
 final gliding. The comparison with ‘river’ makes the timing of
 that gliding consequential, while West Saxon high vocalism

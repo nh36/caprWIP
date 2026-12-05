@@ -62,6 +62,14 @@ that repository, copy writings, or transform any published passage.
 
 ## Decision record
 
+**Final scholarly consolidation:** Work from the accepted publication
+`0d3f16ff385a599bd2bb9a5b18ab6c4bda11eb77`. Retain the argument,
+thesis, rhetorical sequence and paragraph identities. Tighten each
+unit around its assigned function; move subsidiary evidence to the
+existing apparatus or record its new allocation there. Cite modern
+editions without promoting a witness or historical inference, and make
+the compositional conclusion explicitly conditional.
+
 **Accepted upstream reassessment:** The owner accepted `d1191050`.
 The separate argument and thesis checkpoint is `a7cedf8f`. Implement
 E47–E51, C12 and dependent C/H claims through the existing R0–R9
