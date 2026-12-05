@@ -6,9 +6,9 @@ Only the dependency and strength changes below supersede the earlier
 assessment. The [comparative source audit](RESEARCH_MEMO_CYCLE13.md)
 records the original page references.
 
-The [three-review adjudication](research/THREE_REVIEW_ADJUDICATION.md)
-now governs claim strength, including its reconsideration of the threshold
-for a positive proposal. It retains affirmative C12 and explicitly
+The [second-round adjudication](research/ROUND_TWO_ADJUDICATION.md)
+now governs claim strength, retaining the [first adjudication's](research/THREE_REVIEW_ADJUDICATION.md)
+distinction between a positive proposal and demonstration. It retains affirmative C12 and explicitly
 qualifies E01/E04; it does not retire their identifiers,
 change the frozen derivations, or make composition a premise of C10.
 

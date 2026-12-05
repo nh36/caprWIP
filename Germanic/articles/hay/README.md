@@ -1,12 +1,13 @@
 # Old English ‘hay’ article
 
-**Status:** The three-review revision positively proposes direct-stem
+**Status:** The second-round revision positively proposes direct-stem
 survival in Kentish *heiweg* and possible Anglian continuation through
 final gliding, restoring consonantal realization to inherited palatal
-material. West Saxon favours protected vocalism. The
-[adjudication](research/THREE_REVIEW_ADJUDICATION.md) records the
-independent source checks, reviewer decisions and correction of an
-overly demanding threshold for proposing a history. Fulk's objection
+material. West Saxon favours protected vocalism; the protected account
+remains the stronger comprehensive competitor, and Kentish spelling
+does not favour direct over protected ancestry. The
+[adjudication](research/ROUND_TWO_ADJUDICATION.md) records the
+bounded source checks and independent reviewer decisions. Fulk's objection
 qualifies the consonantal reconstruction; ‘river’ and quantity remain
 material tests, not reasons to suppress the proposal.
 
@@ -18,7 +19,9 @@ material tests, not reasons to suppress the proposal.
    original evidence, prior memos and frozen traces.
 2. [`DRAFT.md`](DRAFT.md) is the current, self-contained article.
    The built PDF is committed at [`hay-article.pdf`](hay-article.pdf).
-3. [`MORPHOLOGICAL_CONCORDANCE.tsv`](MORPHOLOGICAL_CONCORDANCE.tsv) records
+3. The [public supplement](SUPPLEMENTARY_EVIDENCE.md) links the complete
+   occurrence-level and accent data, with unchanged counts and source
+   definitions. [`MORPHOLOGICAL_CONCORDANCE.tsv`](MORPHOLOGICAL_CONCORDANCE.tsv) records
    individual readings and case decisions; [`DERIVATIONS.md`](DERIVATIONS.md)
    and [`experiments/`](experiments/) document the conditional derivations
    (research-only, not production).
@@ -33,6 +36,9 @@ material tests, not reasons to suppress the proposal.
 6. The [moraic hiatus dossier](research/MORAIC_HIATUS.md) records the
    two supplied studies, the candidate comparison, present source
    gaps and the accepted-production crosswalk.
+7. [Second-round replies](REVIEWER_RESPONSES_ROUND_TWO.md) address each
+   reviewer separately; [first-round replies](REVIEWER_RESPONSES.md)
+   remain a historical record.
 
 ## Approved editorial architecture and staged implementation
 
@@ -54,7 +60,7 @@ apparatus; any model, block, paragraph or apparatus ID works.
 
 ## Current assessments versus historical conclusions
 
-Use the [three-review adjudication](research/THREE_REVIEW_ADJUDICATION.md),
+Use the [second-round adjudication](research/ROUND_TWO_ADJUDICATION.md),
 [maintained model](ARGUMENT_CYCLE13.md),
 [moraic hiatus dossier](research/MORAIC_HIATUS.md) and
 [`UNRESOLVED.md`](UNRESOLVED.md) for present assessments. The
@@ -70,7 +76,8 @@ In particular:
   of 'hay', and the mene/hay minimal-pair symmetry are all withdrawn.
 - Quantity: long under H1b, H2 or protected-stem derivations;
   earliest Anglian spellings do not independently establish this
-  quantity. Farman provides moderate evidence for his own usage only.
+  quantity. Farman mildly favours local length conditional on the
+  acute's interpretation; digraph and lexical convention remain possible.
 - The Eadwine ⟨hieg⟩ readings remain directly verified but dialectally
   unassigned; normalized *hīeġ* is not a manuscript reading.
 - ‘Hay-road’ has a provisional evidential advantage for S 1196

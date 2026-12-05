@@ -1,10 +1,10 @@
 # Hay research unresolved evidence
 
-## Three-review adjudication: current open questions
+## Second-round adjudication: current open questions
 
-The [adjudication](research/THREE_REVIEW_ADJUDICATION.md) restricts the
-demonstrative force, not the affirmative proposal, of compositional
-survival (see its reconsideration of the inference threshold).
+The [adjudication](research/ROUND_TWO_ADJUDICATION.md) retains the
+affirmative proposal of compositional survival without claiming that
+direct ancestry is preferable on the Kentish evidence.
 Fulk's objection to the
 consonantal input and labial resolution remains unresolved; neither
 a diphthongal alternative nor the frozen table settles the chronology.
@@ -20,12 +20,16 @@ a diphthongal alternative nor the frozen table settles the chronology.
   where quantity permits. It is not independently dated to the interval
   between the two hiatuses. The inherited ‘river’ oblique is a material
   adverse control. Compensatory gliding needs an independently
-  motivated weight operation; contraction needs actual secondary
+  motivated lengthening history; contraction needs actual secondary
   palatal supply to yield /eːj/. None follows from the observed letters.
-- **Regional evidence.** Farman favours length locally, with the
+- **Regional evidence.** Farman mildly favours length if the acute
+  marks quantity rather than lexical or digraph convention, with the
   manuscript accents still uncollated; rounding and ancestry are
   unresolved. West Saxon favours protected material but does not
   distinguish early substitution from late regular inheritance.
+  Differentiated ancestry requires differential substitution or
+  continued alternants through mutation and later regional selection;
+  neither its chronology nor a geographical boundary is established.
 - **Chronology and levelling.** Dutch gives positive comparative
   support for both directions of spread, not a direction for Old
   English ‘hay’. The independent early-apocope argument still depends

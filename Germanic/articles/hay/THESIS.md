@@ -50,8 +50,9 @@ adverse to uniform gliding; its later hiatus could have missed an early
 window, but the window itself is not independently established.
 Protected material accounts economically for the combined regional
 evidence and is favoured by West Saxon high vocalism, without choosing
-between late inheritance and early substitution. Farman favours local
-length, not a particular ancestry.
+between late inheritance and early substitution. Farman mildly favours
+local length if his acute is quantitative; lexical and digraph
+conventions remain possible, not a particular stem ancestry.
 
 **Consequence (C09).** The evidence does not demonstrate a historical
 limit on uniform replacement.
@@ -83,6 +84,7 @@ has stronger independent comparative support than final gliding;
 the gliding hypothesis remains serious because the new adjacency permits
 it, not because a segment remembers its former consonantal state.
 The protected account remains the stronger comprehensive competitor.
-Different regional stem histories would require persistence or selection
-of alternants by the relevant mutation stage, without assuming modern
-dialect boundaries already existed.
+Different regional stem histories would require either differential
+substitution by the relevant mutation stage or continued alternants
+then selected regionally, without projecting attested dialect boundaries
+into that period.
