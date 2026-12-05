@@ -696,51 +696,36 @@ Farman's marks must be assessed in his own gloss.
 
 <!-- P-quantity-farman -->
 
-At Mt 6:30 and 14:19, all three editions print Farman’s
-*hóeg* with an acute [@KembleHardwick1858, pp. 55, 117;
-@Skeat1887, pp. 59, 123; @Tamoto2013, pp. 19, 47]. This is
-agreement among editions: neither folio was available in the
-digitized selection consulted. If Farman seldom used the acute
-on short vowels in comparable forms, its recurrence in ‘hay’
-would favour length.
+Farman's two *hóeg* tokens bear acutes in all three editions
+[@KembleHardwick1858, pp. 55, 117; @Skeat1887, pp. 59, 123;
+@Tamoto2013, pp. 19, 47]; neither manuscript folio was available
+in the digitized selection consulted. Only one of 26 closed
+monosyllables of historically short *weg* and *dæg* is accented
+(*wég*); unaccented *weig* (Mk 1:3) is especially close in
+spelling. There is, however, no independently long monosyllable
+with final /j/ in the comparison, and only one of fourteen
+less closely comparable *stīg/stīgan* forms is accented.
+The full counts and readings are in the supplementary
+evidence.[^quantity-accent]
 
-The closest short-vowel controls are closed monosyllables of
-*weg* and *dæg*, historically a short vowel plus palatal.
-Only one of 26 bears an acute (*wég*); unaccented *weig*
-‘way’ (Mk 1:3) is especially close in spelling. Table 4
-sets these alongside less directly comparable controls.
-
-| Comparison | Accented / total tokens | Accented / total surface types |
-|-------------------------------------------|----------------------:|--------------------------:|
-| *hóeg* | 2/2 | 1/1 |
-| Short *weg*, *dæg*: all selected forms | 1/53 | 1/9 |
-| Short *weg*, *dæg*: closed monosyllables | 1/26 | — |
-| Short *weg*, *dæg*: following vowel letter | 0/27 | — |
-| Long-*ī* *stīg*, *stīgan*: related forms | 1/14 | 1/10 |
-| Potential homorganic lengthening: five lexical families | 5/133 | 5/23 |
-
-: Accent distribution in selected descriptive groups in Farman’s gloss (Tamoto 2013). A dash indicates a subset not separately counted by surface type.
-
-There is no independently long monosyllable with a final
-palatal glide in the panel. Both target tokens repeat one
-lexical item, and the controls likewise repeat a few items:
-the counts describe the panel, not the probability of length
-or accentuation.[^quantity-accent] The accent thus favours
-length locally without proving it or excluding short /hej/
-in other Anglian witnesses. The digraph and acute are aspects
-of the same spellings, not independent trials.[^quantity-digraph]
+If the acute marks quantity, the contrast mildly favours
+length in Farman. A convention attached to ⟨oe⟩ or to the
+word *hóeg* remains possible: both occurrences repeat one
+lexical spelling, and neither short comparator has the
+digraph. Acute and digraph cannot therefore be counted
+as independent support for length.[^quantity-digraph]
 
 [^quantity-digraph]: Neither short control has ⟨oe⟩, though *oele* ‘oil’ illustrates its use for a short rounded vowel. Farman also writes it in *gehóerde*, with a long vowel from umlaut of earlier *ēa* from Germanic *au* [@Kuhn1945, pp. 646, 660–661; @Tamoto2013, Mt 9:12]. The association does not fix the rounding or historical source of the vowel in *hóeg*.
 
-[^quantity-accent]: The panel covers Farman's stint, Mt 1:1–Mk 2:15. A surface type groups identical spellings apart from the acute and counts as accented if any occurrence bears it. Forms with a following vowel letter and forms with homorganic clusters are less directly comparable. The long-*ī* noun *stīg* and verb *stīgan* share a root. The only accented form is plural *stígas* (Mt 3:3); *astig* (Mt 27:40) has a graphically closed stressed root syllable but is a prefixed disyllabic word-form. The supplementary homorganic groups are *gangan*, *lond*, *word*, *hond* and *cild*; their historical quantity may itself reflect lengthening. Eight ambiguous *gang*-family tokens and one *dægne* were excluded. The excerpt contains 301 accented English tokens in 197 surface types, including both target tokens, but the aggregate lacks a denominator of all eligible stressed vowels [@Tamoto2013, pp. 8, 96, 104].
+[^quantity-accent]: The [supplementary evidence, S1](https://github.com/nh36/caprWIP/blob/60311c6d/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s1-farmans-accentuation), publishes the comparison data, exclusions and type definitions for Farman's stint, Mt 1:1–Mk 2:15. The broader inventory has 301 accented tokens in 197 surface types but no denominator of all eligible stressed vowels; the selected families are not an independent or representative sample [@Tamoto2013, pp. 8, 96, 104].
 
 <!-- P-quantity-quality -->
 
-Farman's ⟨hóeg⟩ aligns more readily with his spellings for mutated
-long nuclei than with his spellings of short *weg* and *dæg*.
-That strengthens a local preference for length, not an inference
-of protected rounding. The same hand can write the relevant
-long vowel with or without ⟨o⟩, and ⟨oe⟩ has other origins too.[^farman-quality]
+The digraph does not separately establish rounded vocalism
+or protected ancestry. Farman writes mutated long nuclei
+with either ⟨oe⟩ or ⟨e⟩; ⟨oe⟩ also has short-vowel sources.
+A conservative digraph need not record contemporary
+rounding.[^farman-quality]
 
 [^farman-quality]: Compare *gehóerde* at Mt 9:12 and *geherde* at Mt 15:12, and the mutated long-nucleus controls *ceigde* at Mt 20:25 and *geceigde* at Mk 1:20 [@Kuhn1945, pp. 659–661 §§12–13; @Tamoto2013, at the passages]. Farman's hand ends at Mk 2:15, so Mk 6:13 is not a same-hand comparison.
 
@@ -753,22 +738,16 @@ Unlike the conventional macron in *hēġ*, the contrast between
 the written vowels is positive evidence that these histories
 do not account for the West Saxon forms as they stand.
 
-The sources of West Saxon ⟨ie⟩ are not equally relevant here.
-Palatal diphthongization of earlier /eː/ requires a preceding
-palatal consonant; a following /j/ does not meet that condition.
-The resolution of /i.e/ likewise gives no precedent for raising
-in the reverse sequence /e.i/. Umlaut of an earlier diphthong,
-by contrast, has an independently motivated input in the
-protected stem, though not in either direct mid-vowel history
+Palatal diphthongization of /eː/ requires a preceding palatal,
+not the following /j/ in ‘hay’; resolution of /i.e/ likewise
+does not explain raising in /e.i/. Umlaut of the protected
+diphthong supplies the independently motivated high vowel
 [@Hogg2006, p. 400; @HoggGrammar1992, §5.163 and §§5.49, 5.53, 5.82–84, 5.146–147].
-Under early apocope, protected vocalism therefore has a better
-historical basis for West Saxon than a raising process for
-which there is no comparable evidence. The two Eadwine spellings
-do not localize an early ⟨ie⟩ stage (Section 2.2), and *hig* and
-*hyg* do not establish length, prove a particular intermediate
-diphthong or distinguish regular inheritance under late loss
-from substitution under early loss. The case for protected vocalism in West
-Saxon does not show that the Anglian vowel was borrowed too.
+Under early apocope this favours protected material in West
+Saxon, not necessarily in Anglian. As Section 2.2 established,
+the spellings neither localize an early ⟨ie⟩ stage nor prove
+length. They also leave regular inheritance under late loss
+and substitution under early loss indistinguishable.
 
 <!-- P-quantity-close -->
 
