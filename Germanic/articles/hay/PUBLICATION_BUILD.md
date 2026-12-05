@@ -13,7 +13,9 @@ bibliographies declared in the draft's YAML header. Pandoc citeproc generates
 in-text citations and the reference list from those BibTeX entries, including
 the draft's page and section locators. An article-local Lua filter renders
 manuscript angle brackets with TeX delimiters, avoiding an extra font-package
-dependency. The Markdown `footnotes` extension supports ordinary scholarly
+dependency. It keeps each bracketed spelling in an unbreakable box, including
+a trailing compound hyphen, so a closing bracket cannot be stranded.
+The Markdown `footnotes` extension supports ordinary scholarly
 footnotes. The generated TeX, PDF and build log are written under the ignored
 `.capr-work/hay-article-publication/` directory.
 The article is a standalone input; it is not registered in the book's

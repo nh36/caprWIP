@@ -231,7 +231,7 @@ represent a vowel and palatal, but it does not establish
 compound-initial *w*.[^char-hand] Sweet, Bryan and Dahl
 likewise take *hei-* as ‘hay’; the modern editorial preference
 is not independent of theirs [@Bryan1915, pp. 8, 23, 25;
-@Dahl1938, p. 96].[^bryan][^dahl]
+@Dahl1938, p. 96].[^bryan]\textsuperscript{,}[^dahl]
 
 [^char-meadow]: S 445 survives in a fifteenth-century copy; a much later map names a route there Mower's Lane [@Langlands2019, pp. 45–46, 109, 126]. S 328 is dated 858; the note concerns detached water-meadows. The first element's uncertain etymology and the following *f* rather than *w* rule out treating *hegforde* and *heiweg* as a minimal pair [@BrooksKellyCanterbury2013, pp. 118, 735–737, 742, 748–749].
 

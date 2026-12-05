@@ -1,5 +1,6 @@
 from pathlib import Path
 import runpy
+import subprocess
 
 import pytest
 
@@ -41,3 +42,19 @@ def test_header_migration_does_not_allow_scientific_or_other_header_changes(
             source.replace(PUBLIC, LEGACY),
             ["P-trace-diverge"],
         )
+
+
+def test_manuscript_spelling_stays_boxed_across_hyphens_and_emphasis():
+    result = subprocess.run(
+        [
+            "pandoc", "--from=markdown+raw_tex", "--to=latex", "--wrap=none",
+            "--lua-filter", str(ARTICLE / "manuscript_angle_filter.lua"),
+        ],
+        input="Before ⟨hei-⟩ and ⟨*hóeg*⟩, then ⟨a&b⟩.",
+        text=True, capture_output=True, check=True,
+    )
+    assert result.stdout.strip() == (
+        r"Before \mbox{\ensuremath{\langle}hei-\ensuremath{\rangle}} "
+        r"and \mbox{\ensuremath{\langle}\emph{hóeg}\ensuremath{\rangle}}, "
+        r"then \mbox{\ensuremath{\langle}a\&b\ensuremath{\rangle}}."
+    )

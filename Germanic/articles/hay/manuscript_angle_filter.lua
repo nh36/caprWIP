@@ -3,8 +3,8 @@ local function replace_angles(element)
   local output = {}
   local open_angle = "⟨"
   local close_angle = "⟩"
-  local open_latex = "\\ensuremath{\\langle}"
-  local close_latex = "\\ensuremath{\\rangle}"
+  local open_latex = "\\mbox{\\ensuremath{\\langle}"
+  local close_latex = "\\ensuremath{\\rangle}}"
 
   while true do
     local open_at = text:find(open_angle, 1, true)
