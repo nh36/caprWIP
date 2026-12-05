@@ -6,17 +6,18 @@ abstract: |
   in Old English ‘hay’. On the consonantal reconstruction, early loss
   gives the inherited direct singular \emph{*hei}, initially with
   hiatus; late loss instead gives a protected-type stem regularly.
-  Kentish *heiweg*, preferably ‘hay-road’, permits but does not
-  distinguish direct-stem survival from protected ancestry. Anglian
-  *heg* could retain the direct stem through final gliding, restoring
-  consonantal realization to inherited palatal material; the
-  palatal-less oblique of ‘river’ is the principal objection.
-  Protected ancestry best explains the combined regional evidence,
-  especially West Saxon high vocalism. Separating the histories of
-  vowel and palatal clarifies what would establish a limit on
-  replacement, rather than establishing that limit. The chronological
-  test also depends on a disputed reconstruction of the labial
-  sequence.
+  We propose that the direct stem survives in Kentish *heiweg*
+  ‘hay-road’, and that some Anglian *heg* forms continue it through
+  final gliding. This would restore consonantal realization to
+  inherited palatal material, rather than introduce a new consonant.
+  West Saxon high vocalism instead favours the protected stem.
+  The proposal gives composition and the regional simplex distinct
+  histories, challenging the assumption of uniform replacement.
+  Its principal phonological test is the palatal-less oblique of
+  ‘river’; the two words reached hiatus at different times, though
+  that does not date gliding. We assess the protected-stem rival
+  and the disputed labial reconstruction without claiming that
+  ‘hay’ settles the apocope chronology.
 bibliography: ["../../../docs/refs.bib", "article_refs.bib"]
 reference-section-title: "References"
 header-includes:
@@ -95,17 +96,17 @@ with the outcome of the unremodelled stem
 
 <!-- P-thesis -->
 
-The evidence supports a distinction between the history of the
-vowel and that of the palatal, but not a demonstrated survival
-of the direct stem. The Kentish compound could preserve it;
-some Anglian simplex forms could do so if final \emph{*i}
-became /j/. Contraction followed by secondary palatal supply
-would instead preserve only the source of the vowel. Against
-these possibilities, the protected stem has the strongest
-positive support for the combined regional evidence, especially
-West Saxon high vocalism. The question is which observations
-can distinguish these histories, and how far ‘hay’ can therefore
-test the order of apocope and gemination.
+We propose a differentiated history: retention of the direct
+stem in Kentish composition, possible continuation of that
+stem by final gliding in Anglian, and protected material in
+West Saxon. The gliding proposal restores consonantal
+realization to inherited palatal material after an intervening
+syllabic stage. It thus offers more than a way to supply the
+letters of *heg*. Even if the palatal was supplied later,
+the vowel could still continue the direct stem. A uniform
+protected history remains a strong competitor; the following
+argument asks where direct inheritance has a positive warrant
+and where the phonological evidence instead favours replacement.
 
 ## 1.2 The two regular derivations
 
