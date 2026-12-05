@@ -1,6 +1,35 @@
 # Hay research unresolved evidence
 
-## Current publication revision
+## Accepted upstream revision: open questions
+
+- **Composition.** Kentish *heiweg* is the proposed direct-stem
+  survival, not an exclusive ancestry demonstration. A secure
+  comparable simplex or a compound with a discriminating stem shape
+  would sharpen the contrast with the protected explanation. The
+  Worcestershire sequence supports the lexical comparison; direct
+  relations among all the copies are unestablished. The Evesham
+  folio comparisons remain pending; Charlton is survey-verified only.
+- **Simplex and timing.** Short gliding leads among direct continuations
+  where quantity permits. It is not independently dated to the interval
+  between the two hiatuses. The inherited ‘river’ oblique is a material
+  adverse control. Compensatory gliding needs an independently
+  motivated weight operation; contraction needs actual secondary
+  palatal supply to yield /eːj/. None follows from the observed letters.
+- **Regional evidence.** Farman favours length locally, with the
+  manuscript accents still uncollated; rounding and ancestry are
+  unresolved. West Saxon favours protected material but does not
+  distinguish early substitution from late regular inheritance.
+- **Chronology and levelling.** Dutch gives positive comparative
+  support for both directions of spread, not a direction for Old
+  English ‘hay’. The independent early-apocope argument still depends
+  on whether the continental singleton forms are inherited or secondary.
+- **Pending material.** Preserve the detailed acquisition and collation
+  lists below and in the
+  [accepted reassessment](research/comparative-memoranda/Hay_upstream_linguistic_reassessment.md).
+  Do not reopen general searches or duplicate Goering, Rauer or Shaw
+  intake. Remaining holdings are not publication prerequisites.
+
+## Canterbury publication baseline (historical)
 
 The [moraic hiatus dossier](research/MORAIC_HIATUS.md) supersedes the
 earlier strength assessment below. Final *e.i* is the supported

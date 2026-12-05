@@ -239,7 +239,7 @@ For reverse exposition links run the validator with `--trace ID`.
 | H5 | E16 | H1, H2, H3 | C07, C08 |
 | C10 | C01, C07 | H1, H2 | C05, C06, C12, H3, H4, H5 |
 | C11 | H1 | — | C05, C07, H2, H3, H4 |
-| C09 | C10, E20 | — | C05, C08, C11, C12 |
+| C09 | C10 | — | E20, C05, C08, C11, C12 |
 | C12 | C01, C05 | — | C02, E09, E47, E48, E49 |
 
 **Additional premises.** Both H1 variants require gliding before contraction
@@ -251,4 +251,7 @@ protected-to-direct replacement at the stated stage, not just its published
 proposal; H4 requires late loss and the relevant dialect reflex; H5 requires
 early loss and a protected West Saxon nucleus plus palatal in addition to
 one Anglian route. C11 needs discriminating evidence not yet available.
-C09 follows only while a positive alternative under C10 lasts.
+C09's graph row tracks the positive simplex consequence only. The
+regular divergence (C01/C02) and compositional consequence (C12) do
+not require C10 or E20. E20 controls the independent continental
+comparative support for the early order.
