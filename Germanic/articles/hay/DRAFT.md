@@ -293,48 +293,27 @@ The meadow context, probable *hegforde*, and *dei* favour
 
 <!-- P-char-compound -->
 
-The hay-house compounds show that a stem shaped like the
-direct singular could be used in composition. Glossarial
-*highus* and *heghus* render ‘hay store’; their first elements
-match simplex *hig* and *heg*, with no visible connector.
-Other ja-stems show the same pattern, but *bedtīd*, for
-example, already has the geminate of simplex *bedd*.[^compound-forms]
-Agreement between the compound and the direct form thus tells
-us which stem shape was available for composition, not whether
-that shape antedates levelling. An old compound could preserve
-an earlier direct-shaped stem after the simplex was remodelled;
-a later formation could use the stem then current.
+Glossarial *highus* and *heghus* ‘hay store’ show that a stem
+shaped like the direct singular could enter composition without
+a visible connector. They do not show that it escaped levelling:
+*bedtīd* likewise matches simplex *bedd*, including its geminate.
+An old compound could conserve a stem lost in the simplex, or a
+later formation could use the stem then current. An inherited
+connecting vowel would instead have preserved the gemination
+environment. Neither its presence nor the prehistoric prosodic
+boundary is recoverable from *heiweg* alone.[^compound-forms]
 
-Nor need an inherited compound have had a direct-shaped first
-member. Campbell’s examples of connecting vowels, including
-*rīcedōm*, show why the word-final development cannot simply be
-assumed in composition [@Campbell1959, §359]. If a vowel
-followed \emph{*j}, it could preserve the environment for
-gemination. That history would require evidence of the connector,
-the age of the compound and the subsequent loss of the vowel.
-Neither *heiweg* nor the hay-house forms preserves such a connector.
+The protected explanation is phonologically viable. Kentish
+*ċēgan* ‘call’ independently illustrates the mid-vowel reflex
+of mutated \emph{*ēa}; *dei* illustrates a possible spelling
+for a vowel and palatal [@RingeTaylor2014, p. 246;
+@Bryan1915, pp. 23, 25]. There is no independently long local
+⟨ei⟩ control, but neither is the spelling restricted to short
+vowels. A diagnostic contrast with the contemporary simplex,
+not merely agreement with a predicted sequence, would favour
+direct ancestry.
 
-Even without a connector, the end of a first member need not
-be the end of a prosodic word. In Opalińska's analysis of
-*furlang*, integration changes the context for dorsal loss
-but not the weight of the retained coda [@Opalinska2004, pp. 247–248
-nn. 15–16]. A first-member glide could likewise be nonfinal in
-an integrated word; this depends on the date and degree of
-integration. Neither the spacing of *heiweg* nor comparison
-with *hegforde* identifies that prehistoric domain.
-
-A protected stem could also give ⟨hei⟩. Kentish *ċēgan* ‘call’
-independently illustrates a mid-vowel outcome of
-i-umlaut of \emph{*ēa}. For a stem of that type with a final palatal,
-*dei* supplies a plausible spelling convention
-[@RingeTaylor2014, p. 246; @Bryan1915, pp. 23, 25]. No
-independently long local control establishes ⟨ei⟩ for /eːj/,
-but neither is the spelling known to be restricted to a
-short vowel. A secure contrast between a Kentish compound
-and its contemporary simplex, or evidence for a connector,
-could distinguish histories that the letters alone leave open.
-
-[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. For direct-shaped *hrycgmearh* and *cynlīc*, see Campbell [-@Campbell1959, §§348–349 n. 3]; for further connecting vowels (*endeleas*, *lǣcecræft*) and their absence or later loss in other compounds, see §359.
+[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. Compare direct-shaped *hrycgmearh* and *cynlīc*, and connectors in *rīcedōm*, *endeleas* and *lǣcecræft* [@Campbell1959, §§348–349 n. 3, 359]. No connector is visible in *heiweg* or the hay-house forms; an argument from one would require its reconstruction and subsequent loss. Absence of a connector does not establish a prosodic-word edge: in Opalińska's *furlang* analysis, integration changes the domain of dorsal loss without changing the retained coda's weight [@Opalinska2004, pp. 247–248 nn. 15–16]. Neither the spacing of *heiweg* nor *hegforde* dates comparable integration.
 
 <!-- P-char-close -->
 
@@ -346,27 +325,23 @@ identification of the second element as ‘way’. The shared
 material does not give three independent early attestations
 of the vowel in ‘hay’.[^road-witnesses]
 
-We propose that Kentish *heiweg* preserves the direct stem.
-Early apocope supplies \emph{*hei} independently of the charter;
-the hay-house compounds show that the direct-shaped stem could
-enter composition, and the Kentish and Worcestershire evidence
-favours identifying the element as ‘hay’. The proposal accounts
-for the written match without requiring either a protected stem
-or a connector. It does not exclude a protected stem: Kentish
-mutation could give the right vowel quality on that account too,
-and ⟨hei⟩ does not distinguish the two histories. Nor need the
-compound have been formed as early as the sound changes: a surviving
-direct stem could have entered a later formation.
+Direct-stem survival is consequently a motivated alternative,
+not the ancestry selected by the compound. Early apocope supplies
+\emph{*hei} independently; the lexical and compositional evidence
+makes its use here credible. But those same observations fit a
+compound formed from the protected stem. They support ‘hay-road’
+more strongly than they support conservation of an unlevelled
+stem. Even on the survival account, a still-current direct stem
+could have entered a later compound.
 
-The Worcester glossary writes both *hei* ‘hay’ and *wei* ‘way’
-in the thirteenth century; that correspondence need not continue
-Kentish hiatus. No other exact Old English ⟨hei⟩ has been identified
-in the sources examined.[^early-hei] Composition and the
-case-assigned simplex thus provide separate tests.
+The thirteenth-century Worcester glossary's *hei* ‘hay’ beside
+*wei* ‘way’ further shows why the letters need not continue
+Kentish hiatus.[^early-hei] The case-assigned simplex offers
+an independent test.
 
 [^road-witnesses]: S 80, a spurious confirmation dated 709 (Birch 125, I:183–185; Kemble III:376–377), S 203, assigned to 840–852 rather than Birch's 854 (Birch 482, II:83; Kemble III:394), and undated S 1599 (Kemble 1368) share the Sandbrook–road–Northam sequence in later transmission. The shared material does not show direct copying between every pair. The ⟨heig-⟩ spelling is not exact ⟨hei⟩. Charlton ⟨Heiweie⟩, c.1220, is verified in the county survey, not collated to the register [@MawerStentonHoughton1927, p. 191].
 
-[^early-hei]: The comparison covered the *híg/hég* and road-name entries, the principal glossary loci, and the Kentish road comparanda [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61]. Worcester F.174, *Fenum, hei, uel græs*, has *hig* in the older Julius parallel (cols. 325.21, 547); see also the later variants in the *Middle English Dictionary* [@MiddleEnglishDictionaryHei, s.v. *hei*].
+[^early-hei]: No second exact Old English ⟨hei⟩ was identified in the principal glossary and road-name material [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61]. This is a bounded negative, not a complete corpus claim. Worcester F.174, *Fenum, hei, uel græs*, has *hig* in the older Julius parallel (cols. 325.21, 547); compare the later variants in the *Middle English Dictionary* [@MiddleEnglishDictionaryHei, s.v. *hei*].
 
 ## 2.2 Simplex forms
 
