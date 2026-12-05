@@ -122,8 +122,14 @@ connects this problem with ‘hay’ [@Fulk2018, pp. 71–72
 §4.10 n. 1, p. 128 §6.15 n. 2]. Ringe and Taylor's
 alternative is specifically reversible, palatalized gemination,
 not simple splitting of a labial geminate [@RingeTaylor2014,
-p. 53]. The English outcome does not independently decide
-between these reconstructions.
+p. 53]. ‘Island’ and ‘strew’, alongside ‘hay’, motivate
+their analysis, but do not settle the disagreement. Gothic
+*hawi : haujis* already displays contrasting syllabification
+outside West Germanic; it does not date West Germanic
+apocope or by itself decide how to reconstruct the ancestral
+labial [@VanBree1987, p. 141 §28.4]. The present comparison
+investigates the consonantal reconstruction, not its superiority
+over an inherited diphthong.
 
 Table 1 therefore compares orders within the consonantal
 analysis of \emph{*hawją}. Early loss strands singleton
@@ -135,7 +141,7 @@ consonantal. Apocope ordering determines the difference
 only given these assumptions about syllabification and
 labial resolution.
 
-| Change and environment | Early apocope (A) | Late apocope (B2) |
+| Change and environment | Early apocope | Late apocope |
 |:-------------------------|:----------------------|:-----------------------|
 | Inherited direct singular | \emph{*hawją} | \emph{*hawją} |
 | Gemination before prevocalic \emph{*j}, if the ending remains | Not yet applied | \emph{*hawją} > \emph{*hawwją} |
@@ -154,14 +160,17 @@ labial resolution.
 
 <!-- P-trace-end -->
 
-The early prediction ends at hiatus: short stressed /e/
-followed by syllabic /i/, not an attested pronunciation
-of ⟨hei⟩. The late prediction gives the long mutated
-nucleus and /j/ conventionally represented by West Saxon
-\emph{*hīeġ}, not a uniform dialectal outcome.[^trace-notation]
+The early prediction ends at short stressed /e/ followed by
+syllabic /i/, not a pronunciation established for written ⟨hei⟩.
+The late prediction assumes that \emph{*j} remains consonantal
+after labial resolution. Blocking vocalization while the
+geminate remains does not itself establish that later retention:
+vocalization must by then have ceased or the resulting structure
+must fall outside its conditions. The table does not decide
+between those explanations. Its \emph{*hīeġ} is a conventional
+West Saxon prediction, not a uniform English outcome.[^trace-notation]
 These are conditional comparisons, not complete derivations
-quoted from either grammar. Section 6 returns to the
-reconstructive disagreement.[^trace-labials]
+quoted from either grammar.[^trace-labials]
 
 [^trace-labials]: Campbell and Hogg retain the labial glide longer in their treatments of the geminated sequence. Ringe and Taylor derive \emph{*auj} from reversible gemination rather than starting with a diphthong [@Campbell1959, pp. 45–46 §120.2; @HoggGrammar1992, §3.18; @RingeTaylor2014, pp. 53, 173; @Dahl1938, pp. 81–86 and Excursus]. The inherited labial geminate in ‘show’ contributes a nuclear offglide while retaining consonantal *w*; in ‘hay’ the geminate arose before *j*, which survives in \emph{*auj}. Neither outcome establishes the date or origin of the ancestral geminate in ‘show’.
 

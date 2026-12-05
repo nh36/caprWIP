@@ -256,7 +256,11 @@ def check_article(text, paragraphs, baseline=None, scope=(), complete=()):
         table = r"^\| Change and environment \|[^\n]+\n(?:^\|[^\n]+\n)+"
         old = re.search(table, baseline, re.MULTILINE)
         new = re.search(table, text, re.MULTILINE)
-        if not old or not new or old[0] != new[0]:
+        legacy_header = "| Change and environment | Early apocope (A) | Late apocope (B2) |"
+        public_header = "| Change and environment | Early apocope | Late apocope |"
+        if (not old or not new
+                or old[0].replace(legacy_header, public_header, 1)
+                != new[0].replace(legacy_header, public_header, 1)):
             raise ValueError(f"{DRAFT}: frozen derivation table changed")
     return 1 + len(expected) - len(pending), pending
 
