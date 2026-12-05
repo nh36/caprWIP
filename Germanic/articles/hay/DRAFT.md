@@ -569,29 +569,27 @@ account for the letters in the Anglian simplex.
 
 <!-- P-hiatus-glide -->
 
-Where the recorded vowel can have been short, the leading direct
-continuation is \emph{*he.i} > \emph{*hej}. Earlier
-\emph{*j} had become syllabic \emph{*i}, and independent
-\emph{*w}-loss brought it next to the stressed vowel. Gliding
-would restore consonantal realization to the same inherited
-palatal material, in keeping with ordinary Anglian spellings,
-not create a new palatal or supply one from another stem.
-That continuity motivates the proposal but does not establish
-a productive law. Hogg's \emph{*kla.wu} >
+Where short quantity permits, we propose \emph{*he.i} >
+\emph{*hej} as the leading direct continuation. Loss of
+\emph{*w} brought a high vowel next to the stressed vowel;
+desyllabification would resolve that hiatus without stem
+substitution. The resulting \emph{*j > i > j} history would
+preserve continuity within the direct stem across an intervening
+syllabic stage. Adjacency, not etymological origin, motivates
+the proposed change. Hogg's \emph{*kla.wu} >
 \emph{*kla.u} > \emph{*klau} ‘claw’, and *cnēo* and *trēo*,
 show that adjacent vowels can combine through desyllabification;
 they do not show formation of a final front consonant. *Weġ*
 shows that /ej/ was a possible structure, but supplies it by
-a different history [@HoggGrammar1992, §3.19]. Taken together,
-these comparisons motivate direct gliding. They do not establish
-its final front-vowel environment, and therefore do not make it
-preferable to the protected history merely because it avoids
-analogy.
+a different history [@HoggGrammar1992, §3.19]. These comparisons
+make the proposal intelligible, not an established productive law
+or a preferable history merely because it avoids analogy.
 
-If the nucleus was long, gliding could still retain the inherited
-palatal, but only with a further operation transferring weight
-from the second vowel to the first. This is a quantitative variant,
-not an implication of retaining the segment.[^hiatus-controls]
+Long /eːj/ would additionally require lengthening, not just
+retention of the palatal. Reassociation of the second vowel's
+weight is one representation; tautosyllabification followed
+by quantity redistribution is another. Neither is independently
+demonstrated here.[^hiatus-controls]
 
 [^hiatus-controls]: A two-mora input and a nonmoraic final /j/ would make short gliding lose a mora; the assumed treatment of final consonants is not independently established for the dialect. In *nerian*, internal /i/ becomes an onset glide and /r/ a moraic coda [@MosionekZembrzuski2019, pp. 8–12]. In *feoh/fēos*, the suffix vowel donates weight but loses its melody [@Opalinska2004, pp. 239–242]. Neither supplies a matched historical case of independent lengthening and final glide retention. Campbell's loanwords illustrate prevocalic gliding; metrical synizesis need not represent ordinary syllabification [@Campbell1959, §§512, 553–557].
 
@@ -629,6 +627,9 @@ phonological contrast when they met the stressed vowel
 <!-- P-hiatus-contract -->
 
 Contraction is a genuine competitor to glide formation.
+Without the spelling of ‘hay’ as a target, contraction has
+the stronger comparative basis, though not an established
+date in this precise environment.
 The comparisons in Table 3 match different parts of the
 environment in ‘hay’. *Glī*, from another light neuter
 ja-stem, matches final position but has two identical
@@ -661,24 +662,15 @@ contraction of final \emph{*e.i} in ‘hay’
 short final high vowels: the \emph{*ī} after the dental in
 \emph{*e.i.dī} was long.
 
-If final contraction took place before \emph{*i} could
-become a glide, \emph{*he.i} > \emph{*hē} would preserve
-the inherited source of the nucleus but eliminate the
-inherited source of the palatal. To explain /heːj/ on
-this account requires both contraction in the relevant
-environment and a historically available source that
-actually supplied /j/ without replacing the vowel. A
-protected alternant could supply it; no such transfer is
-directly established. Campbell’s re-formation of *glīg*
-invokes a wider pattern of alternations, not a transfer
-from a particular inflected cell of ‘glee’. Brunner’s
-alternative retains an inherited palatal. The comparison
-motivates investigating how the two components could
-have acquired different histories, not assuming that
-they did [@Campbell1959, §§120.2, 411;
-@SieversBrunner1965, §130 n. 3]. Sections 4.2–4.3 take
-up the scope and direction of levelling and the ‘glee’
-comparison in more detail.
+Contraction \emph{*he.i} > \emph{*hē} would remove the
+direct stem's final palatal material. To reach /heːj/,
+a later source would have to supply /j/ without replacing
+the vowel. Section 4.3 tests this against Campbell's
+analogical account of *glīg* and Brunner's inherited-palatal
+alternative [@Campbell1959, §§120.2, 411;
+@SieversBrunner1965, §130 n. 3]. “Secondary” here concerns
+renewal within the direct form, not necessarily a different
+ultimate etymology for the supplied consonant.
 
 <!-- P-hiatus-result -->
 
