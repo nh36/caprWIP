@@ -699,7 +699,7 @@ as independent support for length.[^quantity-digraph]
 
 [^quantity-digraph]: Neither short control has ⟨oe⟩, though *oele* ‘oil’ illustrates its use for a short rounded vowel. Farman also writes it in *gehóerde*, with a long vowel from umlaut of earlier *ēa* from Germanic *au* [@Kuhn1945, pp. 646, 660–661; @Tamoto2013, Mt 9:12]. The association does not fix the rounding or historical source of the vowel in *hóeg*.
 
-[^quantity-accent]: The [supplementary evidence, S1](https://github.com/nh36/caprWIP/blob/60311c6d/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s1-farmans-accentuation), publishes the comparison data, exclusions and type definitions for Farman's stint, Mt 1:1–Mk 2:15. The broader inventory has 301 accented tokens in 197 surface types but no denominator of all eligible stressed vowels; the selected families are not an independent or representative sample [@Tamoto2013, pp. 8, 96, 104].
+[^quantity-accent]: The [supplementary evidence, S1](https://github.com/nh36/caprWIP/blob/60311c6dd5f5b1b639f6f35b72bc97a4e8aec885/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s1-farmans-accentuation) publishes the comparison data, exclusions and type definitions for Farman's stint, Mt 1:1–Mk 2:15. The broader inventory has 301 accented tokens in 197 surface types but no denominator of all eligible stressed vowels; the selected families are not an independent or representative sample [@Tamoto2013, pp. 8, 96, 104].
 
 <!-- P-quantity-quality -->
 
@@ -841,7 +841,7 @@ inflected variants that the English datives of ‘hay’ lack.
 <!-- P-morph-reconstruct -->
 
 Only the direct singular is sensitive to nasal apocope
-(Table 5). In the genitive singular,
+(Table 4). In the genitive singular,
 dative singular and nominative–accusative plural, a vowel
 followed \emph{*j} in either order. The inherited dative
 \emph{*-ai > -ē} and neuter plural \emph{*-ō > -u} had
@@ -876,7 +876,7 @@ prehistoric frequency in these restricted, often textually
 related contexts.[^morph-counts] For stem history the important
 contrast is between overt and endingless datives.
 
-[^morph-counts]: The [supplementary evidence, S2](https://github.com/nh36/caprWIP/blob/60311c6dd5f5b1b639f6f35b72bc97a4e8aec885/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s2-morphological-occurrences-and-textual-authority), provides the full concordance, counts, exclusions and source-status definitions. Of 123 counted occurrences, 66 were separately checked, including 60 in ninth- to eleventh-century witnesses and 11 against manuscript images; the other 57 follow corpus contexts. Appendix A is a parallel Psalter comparison, not the census's complete inventory.
+[^morph-counts]: The [supplementary evidence, S2](https://github.com/nh36/caprWIP/blob/60311c6dd5f5b1b639f6f35b72bc97a4e8aec885/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s2-morphological-occurrences-and-textual-authority) provides the full concordance, counts, exclusions and source-status definitions. Of 123 counted occurrences, 66 were separately checked, including 60 in ninth- to eleventh-century witnesses and 11 against manuscript images; the other 57 follow corpus contexts. Appendix A is a parallel Psalter comparison, not the census's complete inventory.
 
 The three Paris Psalter forms *hege* are important because
 they attest a dative with an ending. At Pss 101:4 and 101:9
@@ -971,8 +971,6 @@ datives do not select one.
 
 # 5. The interpretation of the Old English forms
 
-## 5.1 Earliest Anglian and Kentish evidence
-
 <!-- P-compare-forms -->
 
 Direct gliding offers continuity of both vowel and palatal
@@ -1002,8 +1000,6 @@ but share the consonantal derivation and its phonological
 constraints; no distinct prehistoric prosodic domain exempts
 *heiweg*. Rejection of ‘hay-road’ would remove the Kentish
 argument without refuting direct ancestry in Anglian.
-
-## 5.2 Farman and West Saxon
 
 <!-- P-compare-regions -->
 
@@ -1162,7 +1158,7 @@ remain decisive questions. The continental singletons of
 
 <!-- P-app-guide -->
 
-Table 7 lists supplementary Psalter and canticle glosses at
+Table 5 lists supplementary Psalter and canticle glosses at
 loci parallel to the principal witnesses in Table 2. The array
 includes dependent glosses to show how readings are distributed
 in transmission, not to count them as independent phonological
@@ -1170,8 +1166,8 @@ innovations. The dates are of the English writing, not earlier
 Latin manuscripts or the English material their glosses may
 transmit. Verse numbers follow the respective editions;
 Salisbury’s 104:34 corresponds to 104:35 in the other glosses.
-Table 6 gives the grammatical census across witness types;
-Table 7 is not an occurrence-by-occurrence inventory of that census.
+Supplementary Table S2 gives the grammatical census across
+witness types and links its occurrence-by-occurrence concordance.
 
 | Psalter and edition | Date | Spellings and Psalms |
 |---------------------------------|-------------|------------------------------------------|
