@@ -1232,14 +1232,16 @@ without requiring that transfer (Section 1.2).
 
 <!-- P-compare-failure -->
 
-Failure of either gliding analysis says nothing by itself
-about the other, or about contraction. For contraction,
-neither a bare \emph{*hē} ‘hay’ nor a contemporary alternation
-demonstrating palatal transfer has been found. If no
-inherited-vowel continuation gains independent support in
-the relevant environment, the positive case against
-obligatory replacement remains conditional. That is not
-positive evidence for actual replacement.
+Rejecting short gliding does not reject the lengthening
+variant or contraction. For contraction, neither a bare
+\emph{*hē} ‘hay’ nor a contemporary alternation demonstrating
+palatal transfer has been found. If neither inherited-vowel
+history can account for the simplex, the positive case for
+direct inheritance there falls away; that still does not
+show which protected history obtained. The compositional
+proposal would remain: it depends on the independent
+derivation and evidence for the Kentish first member, not on
+gliding or secondary supply in the free word.
 
 ## 5.2 Farman and West Saxon
 
@@ -1355,23 +1357,23 @@ Until then, the two evidential burdens remain distinct.
 
 <!-- P-conclusion -->
 
-The Canterbury evidence supplies two different comparisons:
-*dei* supports a palatal reading of *heiweg*, preferably
-‘hay-road’, while the same hand's *ee* ‘river’ records a
-palatal-less outcome. Neither comparison measures the inherited
-quantity in ‘hay’. West Saxon high vocalism favours a protected
-source if apocope was early; the Anglian mid vowel could instead
-continue the direct vowel reached regularly at \emph{*he.i}.
+Under early nasal apocope, the inherited direct singular of
+‘hay’ regularly reaches \emph{*hei} independently of the
+protected stem. We propose that it survives in Kentish *heiweg*.
+That limits the case for uniform replacement across formations;
+it does not establish that the simplex escaped replacement.
+Some Anglian *heg* forms could continue the direct stem by
+final gliding. The comparison with ‘river’ makes the timing of
+that gliding consequential, while West Saxon high vocalism
+favours a different, protected history.
 
-The early chronology therefore presents an unresolved
-development after hiatus, not a demonstrated need to replace
-the direct vowel. Equally, no independent witness establishes
-short gliding, weight-preserving gliding or contraction with
-secondary palatal supply in the required setting. A securely
-dated direct form with independent quantity and a distinguishable
-protected alternant, or an independent example of final hiatus
-resolution, would narrow the choice. The continental ‘bed’
-evidence must still be judged on the ancestry of its singletons.
+The early chronology thus need not bear the same analogical
+cost in every region. A supported direct continuation in the
+Anglian simplex would weaken the additional objection from
+‘hay’; secure evidence of its vowel quantity or an independent
+parallel for final gliding would narrow the choice. The case
+for early apocope from ‘bed’ remains a separate question:
+whether the continental singletons are inherited or secondary.
 
 # Appendix A. Parallel Psalter readings
 
