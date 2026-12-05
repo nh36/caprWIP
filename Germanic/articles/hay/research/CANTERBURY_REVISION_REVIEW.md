@@ -169,15 +169,16 @@ sound-change adoption.
 Beyond charters, the exact passages to consult are Opalińska's
 2002 dissertation pp. 170–187 and 207, her 2004 article
 pp. 235–252 and 2006 chapter pp. 111–132 for the claimed dorsal-loss
-and hiatus precedents; Rauer's *Martyrology*, Sixtus on 6 August,
-and its witness apparatus for the *Tīges* form (checked here in
-the dictionary, not newly collated from a manuscript); and Cullen
+and hiatus precedents, and Cullen
 1997 p. 572 (*The place-names of the Lathes of St Augustine and
 Shipway, Kent*, University of Sussex), cited here through the
 charter editors for the rival interpretation. A new directly
 datable Anglian *hay* quantity control paired with an independently
 different protected alternant would matter more than variants of
 any of the printed Kentish readings.
+
+The *Tiges* acquisition gap has since been closed by the
+[Rauer supplement](comparative-memoranda/Rauer_2013_argument_delta.md).
 
 **Deferred general CAPR:** test Hogg's blocking of first fronting
 against Luick's subsequent retraction in protected short *aw*,

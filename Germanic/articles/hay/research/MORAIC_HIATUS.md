@@ -237,8 +237,9 @@ does not supply the same syllabification. No ranking is altered.
   compound is neither between different case cells nor controlled
   for context, date or independent vowel quantity. The Rauer
   [text listing](https://www.cambridge.org/core/books/old-english-martyrology/text-and-translation/1A23C3324713F5F3DFA0754C9FCF2A0E)
-  does not expose her apparatus; the attribution above is
-  Herzfeld's, not a new manuscript collation. Onset insertion in
+  did not expose her apparatus at the time of the revision; the
+  attribution above is Herzfeld's, not a new manuscript collation.
+  Onset insertion in
   *lōcian* is no precedent for final repair; protected predictions
   are not donor attestations. Paris overt datives and endingless
   *mid hig* remain evidence about case and endings only.
@@ -248,9 +249,7 @@ and 207 (underlying inputs, candidate sets and the comparison of
 strategies); her 2006 chapter in *Studies in Constraint-based
 Phonology*, pp. 111–132 (library/publisher listings did not give
 the text; test for a matched case and relative dating, not merely
-the ranking). Rauer (2013), entry 147 (6 August), Sixtus text,
-variants and commentary (confirm B/C and the edited reading against
-Herzfeld); Cullen (1997),
+the ranking). Cullen (1997),
 p. 572 ([EThOS record](https://ethos.bl.uk/concern/thesis_or_dissertations/263152?locale=en)
 points to Sussex, no institutional copy linked); Brooks–Kelly
 no. 54 before p. 571 and complete no. 158 (S 963, later Devon),
@@ -258,6 +257,10 @@ including the bounds and notes, not just index or earlier edition.
 The [Canterbury review](CANTERBURY_REVISION_REVIEW.md) preserves
 the manuscript and omitted index loci; a stronger image of
 *sunnandege* remains useful but not essential.
+
+Rauer's complete edition and Shaw's discussion have since been checked.
+See the [supplementary intake and proposed argument delta](comparative-memoranda/Rauer_2013_argument_delta.md);
+the accepted article and its evidence ledger are unchanged.
 
 ## Accepted-production crosswalk and deferred assignment
 
