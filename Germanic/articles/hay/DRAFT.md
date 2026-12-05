@@ -111,19 +111,28 @@ test the order of apocope and gemination.
 
 <!-- P-trace-diverge -->
 
-Table 1 starts both derivations from the consonantal
-\emph{*wj} of \emph{*hawją}. The first difference is whether
-\emph{*j} is still followed by a vowel when the labial could
-geminate. Early loss of \emph{*-ą} strands singleton \emph{*j}
-after the labial of a light stem. It vocalizes to \emph{*i},
-leaving a single intervocalic \emph{*w}. If \emph{*-ą}
-instead remains through gemination, prevocalic \emph{*j}
-triggers gemination before the ending is lost. Vocalization
-of a stranded singleton cannot then apply: the geminated
-labial supplies the second member of a diphthong and
-\emph{*j} remains consonantal. The ordering thus determines
-both the material available for the nucleus and the segment
-that conditions umlaut.
+The reconstruction is itself disputed. Fulk questions whether
+\emph{*w} remained consonantal in the relevant sequences and
+whether gemination followed by diphthong formation gives the
+right result. In ‘strew’, he argues, \emph{*strauwjan} should
+retain \emph{*w}, not yield West Saxon \emph{*strīegan};
+he prefers an inherited diphthong. His discussion explicitly
+connects this problem with ‘hay’ [@Fulk2018, pp. 71–72
+§4.10 n. 1, p. 128 §6.15 n. 2]. Ringe and Taylor's
+alternative is specifically reversible, palatalized gemination,
+not simple splitting of a labial geminate [@RingeTaylor2014,
+p. 53]. The English outcome does not independently decide
+between these reconstructions.
+
+Table 1 therefore compares orders within the consonantal
+analysis of \emph{*hawją}. Early loss strands singleton
+\emph{*j}, which vocalizes, leaving \emph{*hawi}. Late
+loss preserves prevocalic \emph{*j} through gemination;
+on the assumed resolution of that sequence, the labial
+contributes to the diphthong while \emph{*j} remains
+consonantal. Apocope ordering determines the difference
+only given these assumptions about syllabification and
+labial resolution.
 
 | Change and environment | Early apocope (A) | Late apocope (B2) |
 |:-------------------------|:----------------------|:-----------------------|
@@ -144,20 +153,14 @@ that conditions umlaut.
 
 <!-- P-trace-end -->
 
-In the early order, fronting and i-umlaut give \emph{*hewi};
-subsequent loss of \emph{*w} before unstressed \emph{*i}
-leaves \emph{*he.i}, with short stressed /e/ followed by
-syllabic /i/. The sequence \emph{*hei} does not specify a
-later pronunciation. In the late order the diphthong
-develops to \emph{*ēa} before being mutated by
-consonantal \emph{*j}. In the conventional West Saxon
-representation \emph{*hīeġ}, the macron marks a long
-nucleus and the dot marks /j/. It is not a transcription
-of the regular outcome in every dialect.[^trace-notation]
-
-These predictions assume consonantal \emph{*wj}; they are not
-complete derivations taken from either grammar. Section 6
-considers Dahl's alternative diphthongal input.[^trace-labials]
+The early prediction ends at hiatus: short stressed /e/
+followed by syllabic /i/, not an attested pronunciation
+of ⟨hei⟩. The late prediction gives the long mutated
+nucleus and /j/ conventionally represented by West Saxon
+\emph{*hīeġ}, not a uniform dialectal outcome.[^trace-notation]
+These are conditional comparisons, not complete derivations
+quoted from either grammar. Section 6 returns to the
+reconstructive disagreement.[^trace-labials]
 
 [^trace-labials]: Campbell and Hogg retain the labial glide longer in their treatments of the geminated sequence. Ringe and Taylor derive \emph{*auj} from reversible gemination rather than starting with a diphthong [@Campbell1959, pp. 45–46 §120.2; @HoggGrammar1992, §3.18; @RingeTaylor2014, pp. 53, 173; @Dahl1938, pp. 81–86 and Excursus]. The inherited labial geminate in ‘show’ contributes a nuclear offglide while retaining consonantal *w*; in ‘hay’ the geminate arose before *j*, which survives in \emph{*auj}. Neither outcome establishes the date or origin of the ancestral geminate in ‘show’.
 
