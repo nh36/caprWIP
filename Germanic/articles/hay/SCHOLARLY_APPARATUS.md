@@ -22,7 +22,7 @@ the appendix. The source-bearing IDs resolve through the
 | A-parallels | P-app-guide, P-app-checks | E16, E17, E29 | Preserve Appendix A, edition pages, images and damaged/supplied readings, parsing of secure accusatives, homograph and duplicate exclusions. Do not send readers to internal concordances. |
 | N-char-date | P-char-reading, P-char-document | E06, E28 | `s1196` retains Lowe's qualifiers; `char-date` gives the date slip, witness-list, copying and hands. The prose distinguishes sheet, transaction and access clause. |
 | N-bryan | P-char-positive | E07, E08 | Retain `bryan`: XXVI versus XXIV, and attribution to Miller and Chadwick; *dei* and its significance stay in prose. |
-| N-dahl | P-char-positive | E07 | Retain `dahl`: 839 misprint versus 859; keep Dahl's adoption and limited independent force in prose. |
+| N-dahl | P-char-positive | E07 | Retain `dahl`: his 859 date versus the modern editors' earlier diplomatic model; keep his adoption and limited independent force in prose. |
 | N-char-context | P-char-positive, P-char-rival | E07, E08, E26, E27, E28 | `char-meadow`, `char-hand` and `char-route` preserve comparative dating, spellings, route details and attribution. Keep same-hand *dei*, the meadow case and the serious public-road rival in prose. |
 | N-char-minor | P-char-phon, P-char-close | E10, E27 | `char-minor` puts the subsidiary enclosure interpretation in a note; `early-hei` gives the bounded negative and its source loci. The Worcester counterexample stays in prose. |
 | N-compounds | P-char-compound | E09 | `compound-forms` records glossary citations, connector examples and the prosodic-domain comparison with *furlang*. Neither direct shape nor absence of a visible connector dates the compound; those limits stay in prose. |

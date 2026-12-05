@@ -9,8 +9,8 @@ Fulk's objection to the
 consonantal input and labial resolution remains unresolved; neither
 a diphthongal alternative nor the frozen table settles the chronology.
 
-- **Composition.** Kentish *heiweg* is the proposed direct-stem
-  survival proposal, not a demonstrated ancestry. A secure
+- **Composition.** Direct-stem survival in Kentish *heiweg* is
+  positively proposed, not demonstrated. A secure
   comparable simplex or a compound with a discriminating stem shape
   would sharpen the contrast with the protected explanation. The
   Worcestershire sequence supports the lexical comparison; direct

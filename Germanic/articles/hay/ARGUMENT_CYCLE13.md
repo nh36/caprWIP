@@ -176,7 +176,7 @@ supply into a direct singular.
   first members are morphologically viable. The Worcestershire material
   supports the compound type. The protected rival is viable too: Kentish
   mutated *ēa* can yield a mid vowel and contemporary spelling can
-  represent the usual palatal.   The direct analysis explains the specific
+  represent the usual palatal. The direct analysis explains the specific
   match without requiring protected material, but the protected rival
   fits it too. Compositional viability and lexical identification do not
   independently discriminate the two ancestries. The positive warrant

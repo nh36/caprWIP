@@ -1,12 +1,14 @@
 # Old English ‘hay’ article
 
-**Status:** Under early apocope, the inherited direct singular regularly
-reaches \*he.i. Kentish *heiweg*, preferably ‘hay-road’, supplies an
-exact early written counterpart, not a demonstration of hiatus or
-inherited direct case. Short gliding, compensatory gliding and
-contraction with secondary palatal supply are distinct, unestablished
-continuations. West Saxon high vowels favour protected vocalism under
-early apocope.
+**Status:** The three-review revision positively proposes direct-stem
+survival in Kentish *heiweg* and possible Anglian continuation through
+final gliding, restoring consonantal realization to inherited palatal
+material. West Saxon favours protected vocalism. The
+[adjudication](research/THREE_REVIEW_ADJUDICATION.md) records the
+independent source checks, reviewer decisions and correction of an
+overly demanding threshold for proposing a history. Fulk's objection
+qualifies the consonantal reconstruction; ‘river’ and quantity remain
+material tests, not reasons to suppress the proposal.
 
 ## Entry points
 
@@ -52,7 +54,9 @@ apparatus; any model, block, paragraph or apparatus ID works.
 
 ## Current assessments versus historical conclusions
 
-Use the [moraic hiatus dossier](research/MORAIC_HIATUS.md) and
+Use the [three-review adjudication](research/THREE_REVIEW_ADJUDICATION.md),
+[maintained model](ARGUMENT_CYCLE13.md),
+[moraic hiatus dossier](research/MORAIC_HIATUS.md) and
 [`UNRESOLVED.md`](UNRESOLVED.md) for present assessments. The
 [Canterbury revision review](research/CANTERBURY_REVISION_REVIEW.md)
 preserves the preceding, source-specific assessment.

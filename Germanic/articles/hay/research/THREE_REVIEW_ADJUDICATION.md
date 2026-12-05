@@ -1,5 +1,12 @@
 # Adjudication of the three scholarly reviews
 
+**Current decision:** affirmatively propose differentiated survival in
+composition and the regional simplex, while addressing Fulk's
+reconstructive objection and preserving the adverse evidence. The
+[reconsideration below](#reconsideration-of-the-threshold-for-a-positive-proposal)
+supersedes the initial retreat to an “unselected” C12. Both stages are
+retained so that the change in judgement is explicit.
+
 ## Identity
 
 Article-level historical adjudication; no SC identifier or executable
