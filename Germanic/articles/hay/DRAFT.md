@@ -707,32 +707,15 @@ source of either component.
 
 <!-- P-quantity-test -->
 
-Independent short quantity would count against H1b and
-the other long-vowel histories as formulated. The macron
-in conventional *hēġ* is not evidence for the derivation
-on which that normalization rests.
+Secure short quantity would count against the long-vowel
+histories as formulated. Ordinary ⟨heg⟩ and ⟨heig⟩ do not
+distinguish /e/ from /eː/; neither the extra ⟨i⟩ nor an
+editorial macron measures weight.[^quantity-spelling] As
+Ritt's study of Aldred shows, even a scribe who marks length
+need not mark every long vowel [@Ritt2000, pp. 505–510].
+Farman's marks must be assessed in his own gloss.
 
-Vespasian ⟨heg⟩ and Northumbrian ⟨heg⟩ and ⟨heig⟩ accommodate
-a mid vowel plus /j/ without distinguishing /e/ from /eː/.
-The added ⟨i⟩ in *heig* does not independently indicate an
-extra mora or syllable. Jones uses both short and long
-transcriptions in discussing ‘hay’; these are interpretations,
-not manuscript quantity marks. His short-vowel entry ⟨heg⟩
-glossed ‘meadow’ is not securely identifiable as ‘hay’
-[@Jones1989, pp. 21, 55, 149–152]. Kentish *dei* ‘day’ shows
-that ⟨ei⟩ is compatible with a short vowel and a glide. The
-lack of a matched long-vowel spelling does not establish that
-*hei-* was short (Section 2.1). Thus the ordinary spellings
-do not establish either quantity.
-
-Even a scribe who used the acute for length need not have
-marked every long vowel. Ritt proposes that in Aldred’s
-Lindisfarne gloss the acute preferentially marked length
-where it was not otherwise predictable from the spelling.
-On that account an unmarked vowel can still be long
-[@Ritt2000, pp. 505–510]. This explains why the absence of
-a mark cannot be interpreted apart from the scribe’s practice.
-Farman’s marks must be assessed in his own gloss.
+[^quantity-spelling]: Jones's short and long transcriptions are interpretations, not manuscript marks; the short entry ⟨heg⟩ ‘meadow’ is not securely ‘hay’ [@Jones1989, pp. 21, 55, 149–152]. Kentish *dei* shows that ⟨ei⟩ can represent a short vowel plus glide, not that it cannot represent a long vowel (Section 2.1).
 
 <!-- P-quantity-farman -->
 
@@ -744,20 +727,11 @@ digitized selection consulted. If Farman seldom used the acute
 on short vowels in comparable forms, its recurrence in ‘hay’
 would favour length.
 
-Table 4 compares selected forms in Farman’s stint from Mt 1:1
-to Mk 2:15 whose historical quantity or potential lengthening
-can be assessed independently of ‘hay’. A token is an occurrence;
-a surface type groups identical spellings apart from the acute;
-a lexical type groups forms of the same item. A surface type
-counts as accented if at least one occurrence bears the mark.
 The closest short-vowel controls are closed monosyllables of
-*weg* and *dæg*: like proposed short /hej/, they have a short
-nucleus followed by a palatal glide in their historical analysis.
-Only one of these 26 historically short forms bears an acute,
-*wég*. The mark is unusual in this group, though not absent.
-The unaccented *weig* ‘way’ (Mk 1:3) is a particularly close
-spelling comparison. Forms with a following vowel letter
-and forms with homorganic clusters are less directly comparable.
+*weg* and *dæg*, historically a short vowel plus palatal.
+Only one of 26 bears an acute (*wég*); unaccented *weig*
+‘way’ (Mk 1:3) is especially close in spelling. Table 4
+sets these alongside less directly comparable controls.
 
 | Comparison | Accented / total tokens | Accented / total surface types |
 |-------------------------------------------|----------------------:|--------------------------:|
@@ -770,33 +744,18 @@ and forms with homorganic clusters are less directly comparable.
 
 : Accent distribution in selected descriptive groups in Farman’s gloss (Tamoto 2013). A dash indicates a subset not separately counted by surface type.
 
-There is no independently long monosyllabic word-form with a
-final palatal glide in the panel.[^quantity-accent] The two
-target tokens repeat one spelling of one lexical item, and the
-controls likewise repeat a few lexical items. The counts describe
-these forms; they do not measure the probability of accentuation
-or of vowel length in a representative sample.
+There is no independently long monosyllable with a final
+palatal glide in the panel. Both target tokens repeat one
+lexical item, and the controls likewise repeat a few items:
+the counts describe the panel, not the probability of length
+or accentuation.[^quantity-accent] The accent thus favours
+length locally without proving it or excluding short /hej/
+in other Anglian witnesses. The digraph and acute are aspects
+of the same spellings, not independent trials.[^quantity-digraph]
 
-Neither short-vowel control has ⟨oe⟩. Kuhn’s *oele* ‘oil’,
-however, shows that the digraph could represent a short rounded
-vowel. Farman also writes it in forms of *hēran* ‘hear’, such
-as *gehóerde*, where the long vowel belongs to the class
-derived by umlaut of earlier *ēa* from Germanic *au*
-[@Kuhn1945, pp. 646, 660–661; @Tamoto2013, Mt 9:12].
-This association makes *hóeg* comparable in spelling to forms
-with long vowels, without fixing its rounding, proving length
-or identifying the source of the vowel. Digraph and accent
-belong to the same spellings and are not independent trials.
+[^quantity-digraph]: Neither short control has ⟨oe⟩, though *oele* ‘oil’ illustrates its use for a short rounded vowel. Farman also writes it in *gehóerde*, with a long vowel from umlaut of earlier *ēa* from Germanic *au* [@Kuhn1945, pp. 646, 660–661; @Tamoto2013, Mt 9:12]. The association does not fix the rounding or historical source of the vowel in *hóeg*.
 
-Taken together, Farman’s spellings favour length in his own
-gloss. This is positive local evidence against unlengthened
-/hej/, not proof of length even there, and it cannot be projected
-back onto Vespasian or across Anglian. Nor does it tell us
-whether Farman’s nucleus was inherited through contraction
-or supplied by a protected stem. It therefore does not decide
-the order of apocope and gemination.
-
-[^quantity-accent]: The long-*ī* noun *stīg* and verb *stīgan* share a root. The only accented form is plural *stígas* (Mt 3:3); *astig* (Mt 27:40) has a graphically closed stressed root syllable but is a prefixed disyllabic word-form. The supplementary homorganic groups are *gangan*, *lond*, *word*, *hond* and *cild*; their historical quantity may itself reflect lengthening. Eight ambiguous *gang*-family tokens and one *dægne* were excluded. The excerpt contains 301 accented English tokens in 197 surface types, including both target tokens, but the aggregate lacks a denominator of all eligible stressed vowels [@Tamoto2013, pp. 8, 96, 104].
+[^quantity-accent]: The panel covers Farman's stint, Mt 1:1–Mk 2:15. A surface type groups identical spellings apart from the acute and counts as accented if any occurrence bears it. Forms with a following vowel letter and forms with homorganic clusters are less directly comparable. The long-*ī* noun *stīg* and verb *stīgan* share a root. The only accented form is plural *stígas* (Mt 3:3); *astig* (Mt 27:40) has a graphically closed stressed root syllable but is a prefixed disyllabic word-form. The supplementary homorganic groups are *gangan*, *lond*, *word*, *hond* and *cild*; their historical quantity may itself reflect lengthening. Eight ambiguous *gang*-family tokens and one *dægne* were excluded. The excerpt contains 301 accented English tokens in 197 surface types, including both target tokens, but the aggregate lacks a denominator of all eligible stressed vowels [@Tamoto2013, pp. 8, 96, 104].
 
 <!-- P-quantity-quality -->
 
