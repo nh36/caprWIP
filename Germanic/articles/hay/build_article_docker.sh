@@ -26,6 +26,7 @@ docker run --rm --platform "${platform}" --entrypoint /bin/sh \
       --lua-filter=Germanic/tools/lex_form_filter.lua \
       --lua-filter=Germanic/articles/hay/manuscript_angle_filter.lua \
       --include-in-header=Germanic/docs/assembly/semantic_form_macros.tex \
+      --variable='header-includes=\\interfootnotelinepenalty=10000' \
       --metadata-file=Germanic/docs/assembly/full_volume_metadata.yaml \
       --citeproc \
       -o .capr-work/hay-article-publication/hay-article.tex
@@ -38,6 +39,7 @@ docker run --rm --platform "${platform}" --entrypoint /bin/sh \
       --lua-filter=Germanic/tools/lex_form_filter.lua \
       --lua-filter=Germanic/articles/hay/manuscript_angle_filter.lua \
       --include-in-header=Germanic/docs/assembly/semantic_form_macros.tex \
+      --variable='header-includes=\\interfootnotelinepenalty=10000' \
       --metadata-file=Germanic/docs/assembly/full_volume_metadata.yaml \
       --citeproc \
       --pdf-engine=xelatex \

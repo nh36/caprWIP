@@ -24,7 +24,8 @@ internal references. Section callouts in the current draft are plain prose,
 not automatic cross-reference fields.
 
 The three documentary notes in the charter discussion are anchored in
-prose, not table cells. The article prevents individual notes from
-splitting across pages. Check marker placement and complete note text in
+prose, not table cells. The wrapper passes the no-split footnote penalty explicitly: Pandoc's
+command-line header inclusion otherwise overrides the manuscript's
+`header-includes` metadata. Check marker placement and complete note text in
 the rendered PDF as well as in the generated TeX before replacing the
 tracked `hay-article.pdf`.

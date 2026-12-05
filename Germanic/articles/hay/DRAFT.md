@@ -59,7 +59,7 @@ account makes the latter secondary rather than inherited
 without gemination (Section 6)
 [@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23;
 @Boutkan1995, pp. 211–213, 435–436; @Stiles2013, pp. 15–16;
-@Thorpe1835Paris, p. 99, Ps 40:3; *Beowulf*, lines 1240, 1791].
+@Thorpe1835Paris, p. 99, Ps 40:3]; compare *Beowulf*, lines 1240, 1791.
 
 <!-- P-hay-predictions -->
 
@@ -1027,7 +1027,7 @@ Cotton in the same dative context (Sweet, p. 183.25);
 Exeter Book *gliwes* is a genitive with *w*. In the
 *Martyrology* entry for Sixtus, the Cotton witness has
 genitive ⟨Tiges⟩ before ‘idol’; the Cambridge witness rephrases
-without the name [@Rauer2013, pp. 154–155, entry 147, variant h–h;
+without the name [@Rauer2013, pp. 154–155, entry 147, variant h–h,
 p. 279 nn. 239–240]. The divine reference is probably original,
 but that does not date Cotton's spelling.[^tiges-text] Compare the genitival *Tīwes-* in the
 weekday name [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
