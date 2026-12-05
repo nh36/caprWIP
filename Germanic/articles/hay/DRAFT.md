@@ -1011,18 +1011,16 @@ operations automatically make it more likely.
 
 <!-- P-compare-failure -->
 
-The proposal has separable points of failure. A long vowel
-would exclude short gliding locally, not every inherited-vowel
-history; contraction still needs secondary palatal supply,
-for which neither bare \emph{*hē} nor a diagnostic contemporary
-alternation is attested. Simplex-specific objections need
-not defeat the compositional proposal, but a failure of their
-common derivation would affect both. Nor does composition
-exempt the stem from a phonological objection if the relevant
-environment was the same; a distinct prehistoric prosodic
-domain for *heiweg* has not been established. Conversely, rejection of
-‘hay-road’ would remove the Kentish argument without removing
-the phonological case for testing Anglian direct inheritance.
+Independent short quantity would distinguish the proposed
+/hej/ more sharply than length distinguishes its rivals:
+/heːj/ admits lengthening gliding, contraction with renewal,
+and protected ancestry. No bare \emph{*hē} or diagnostic
+contemporary alternation establishes the renewal account.
+The compound and simplex have separate attestational grounds,
+but share the consonantal derivation and its phonological
+constraints; no distinct prehistoric prosodic domain exempts
+*heiweg*. Rejection of ‘hay-road’ would remove the Kentish
+argument without refuting direct ancestry in Anglian.
 
 ## 5.2 Farman and West Saxon
 
@@ -1150,24 +1148,33 @@ Until then, the two evidential burdens remain distinct.
 
 <!-- P-conclusion -->
 
-We propose that the inherited direct stem of ‘hay’ survived
-in Kentish *heiweg* and may also underlie Anglian *heg* through
-final gliding. On the consonantal reconstruction and early
-apocope, \emph{*hei} arises independently of the protected
-stem. Its final vowel continues inherited palatal material:
-gliding would restore that material to consonantal realization,
-not introduce a new consonant. West Saxon high vocalism,
-by contrast, favours protected material. This differentiated
-history gives a substantive alternative to uniform replacement.
+Within the consonantal reconstruction, early apocope derives
+the direct singular independently to \emph{*he.i}. That
+conditional result locates the question of necessary
+substitution in the subsequent history of hiatus. It remains
+an analytical contribution even if final gliding is rejected;
+it neither proves direct survival nor makes substitution
+unnecessary.
 
-If sustained, compositional survival would limit replacement
-across formations; an inherited Anglian simplex would also
-reduce the analogical burden attributed to early apocope.
-Neither consequence is yet demonstrated. The strongest tests
-are the compound's protected rival, the timing demanded by
-the adverse ‘river’ comparison, and independent vowel quantity.
-The disputed labial reconstruction further limits what ‘hay’
-can decide chronologically. The continental singletons of
+We propose direct-stem survival in Kentish *heiweg* and
+possible Anglian continuation through final gliding, alongside
+protected material in West Saxon. Gliding would preserve
+palatal continuity within the direct stem across a syllabic
+stage. The protected history remains the stronger comprehensive
+competitor, and the Kentish spelling gives no preference
+between the two ancestries. The differentiated proposal
+nonetheless deserves consideration as a specific history of
+inherited material, not merely an unspecified exception to
+levelling.
+
+If confirmed, survival in an early compound would limit
+replacement across formations without refuting replacement
+throughout the free noun. Anglian simplex survival would
+more directly reduce the analogical burden attributed to
+early apocope. Neither historical consequence is established.
+The undated gliding interval before the hiatus in ‘river’,
+independent early quantity and the disputed labial input
+remain decisive questions. The continental singletons of
 ‘bed’ must still be judged on their own ancestry.
 
 # Appendix A. Parallel Psalter readings
