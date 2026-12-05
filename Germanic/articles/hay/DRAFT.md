@@ -380,11 +380,13 @@ could distinguish histories that the letters alone leave open.
 
 <!-- P-char-close -->
 
-The Worcestershire bounds support the lexical interpretation:
-variants of a road-name occupy the same place between Sandbrook
-and Northam, and S 203 independently writes the head ‘way’ with
-⟨weiges⟩ nearby. The shared bounds support a compound ‘hay-road’,
-not three independent early attestations of its vowel.[^road-witnesses]
+Mawer, Stenton and Houghton identify the Worcestershire name
+as ‘hay-road’ [@MawerStentonHoughton1927, p. 191]. Separately,
+the shared bounds locate its variants between Sandbrook and
+Northam, and S 203 writes free ⟨weiges⟩ nearby, supporting the
+identification of the second element as ‘way’. The shared
+material does not give three independent early attestations
+of the vowel in ‘hay’.[^road-witnesses]
 
 We propose that Kentish *heiweg* preserves the direct stem.
 Early apocope supplies \emph{*hei} independently of the charter;
@@ -634,11 +636,14 @@ account for the letters in the Anglian simplex.
 <!-- P-hiatus-glide -->
 
 Where the recorded vowel can have been short, the leading direct
-continuation is \emph{*he.i} > \emph{*hej} (H1a). The palatal
-material is inherited as syllabic \emph{*i}; independent
-\emph{*w}-loss brought it next to the stressed vowel. Loss of
-syllabicity would retain that material as /j/, in keeping with
-ordinary Anglian palatal spellings. Hogg's \emph{*kla.wu} >
+continuation is \emph{*he.i} > \emph{*hej} (H1a). Earlier
+\emph{*j} had become syllabic \emph{*i}, and independent
+\emph{*w}-loss brought it next to the stressed vowel. Gliding
+would restore consonantal realization to the same inherited
+palatal material, in keeping with ordinary Anglian spellings,
+not create a new palatal or supply one from another stem.
+That continuity motivates the proposal but does not establish
+a productive law. Hogg's \emph{*kla.wu} >
 \emph{*kla.u} > \emph{*klau} ‘claw’, and *cnēo* and *trēo*,
 show that adjacent vowels can combine through desyllabification;
 they do not show formation of a final front consonant. *Weġ*

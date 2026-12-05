@@ -34,7 +34,7 @@ the appendix. The source-bearing IDs resolve through the
 | N-doublets | P-compare-continental | E20, E30, E49 | Retain the edition locator for Wadstein's Old Saxon genitive and the distinction between conditional stem identifications and attested forms. |
 | N-hiatus-spelling | P-hiatus-test, P-hiatus-retain | E13 | `hiatus-spelling`: doubtful Lindisfarne and glossary forms and Campbell’s vocalization comparisons. *Deg/dei* and *weig* establish ordinary glide spelling in prose; R6 retains the independent quantity question. |
 | N-hiatus-controls | P-hiatus-glide, P-hiatus-contract | E12, E14, E42, E43 | `hiatus-controls`: structural comparators and weight assumptions. Moraic candidate representations and ranking audit are in `research/MORAIC_HIATUS.md`; the historical distinctions remain in prose. |
-| N-road-witnesses | P-char-close | E47, E48, C12 | `road-witnesses`: correspondence of the Evesham bounds, edition and manuscript locators, S 203 dating, Charlton verification level. |
+| N-road-witnesses | P-char-close | E47, E48, C12 | `road-witnesses`: correspondence of the Evesham bounds, edition locators, S 203 dating, Charlton verification level. Attribute the lexical identification to the county survey in prose, separately from the evidence of shared bounds. |
 | N-farman-quality | P-quantity-quality | E50 | `farman-quality`: same-hand comparators, multiple sources of ⟨oe⟩ and limits on rounding. |
 
 No separate supplement is presently necessary: Appendix A and Tables 2–7
