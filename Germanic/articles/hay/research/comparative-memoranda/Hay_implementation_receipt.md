@@ -94,3 +94,42 @@ Commit messages identify the immediate parents and authorized units.
 The current [open-question register](../../UNRESOLVED.md) preserves
 the outstanding source work and distinguishes it from the adopted
 historical argument.
+
+## Final scholarly consolidation
+
+The owner accepted `0d3f16ff385a599bd2bb9a5b18ab6c4bda11eb77`
+as the working baseline. No historical proposition, dependency, thesis,
+paragraph identity, rhetorical sequence or production input changed.
+The source-only checkpoints record their immediate parents and scopes.
+
+| Units and checkpoint | Before → after; indispensable function |
+|---|---|
+| P-morph-glee, P-compare-continental (`902fbd8b`) | Herzfeld alone → Rauer's text and apparatus; Herzfeld's repair and Shaw's textual inference in a note. Keep the limits of Tīw as evidence for secondary supply. Bare Wadstein locator → full edition citation; keep the genitive distinct from a direct token. |
+| P-char-close, P-hiatus-glide (`02a13571`) | Shared bounds presented as lexical corroboration → distinguish the survey's etymology from witness relationships. Gliding as retention → restore consonantal realization of inherited material after syllabic *i*; keep structural controls without implying a law. |
+| P-trace-end, P-substitution (`145f1fe0`) | Computational trial and catalogue terminology → conditional phonological predictions and the point of substitution. Move subsidiary labial comparisons to a note; refer to the already tabulated donor cells. |
+| P-char-positive, P-char-rival (`c6029532`) | Extended source review → same-hand spelling, meadow comparisons and the serious Roman-road rival in prose. Preserve subsidiary forms, textual dates and topography in notes. |
+| P-quantity-test, P-quantity-farman (`f22ec279`) | Extended survey and repeated interpretation → the length discriminator, closest same-hand controls and limits in prose. Keep Table 4 and move spelling, sampling and digraph detail into notes. |
+| P-morph-reconstruct, P-morph-census (`abb5713b`) | Repeated derivation and census narration → possible donor cells versus attested dative types. Keep Tables 5–6 and the frequency caveat; move verification and grouping details into a note. |
+| P-compare-forms, P-compare-regions (`7bc85dbc`) | Repeated warrant → compare the ancestry of the vowel and palatal directly, then distinguish Farman's local quantity from the West Saxon quality evidence. |
+| P-conclusion (`b40cafd8`) | Implicit qualification → state that the limit on uniform replacement follows if the proposed ancestry is right, not that the evidence establishes that limit. |
+
+The [open-question register](../../UNRESOLVED.md) remains current.
+In particular, the protected rival to Kentish direct ancestry remains
+live, ‘river’ still weighs against uniform gliding, the gliding interval
+is not independently established, Farman's evidence is local and not a
+stem diagnosis, and the continental singleton histories remain open.
+
+**Consolidation publication receipt.** The canonical article wrapper
+built the PDF from source commit `b40cafd847a8a35151372fa8081e41eb011984cf`.
+SHA-256: manuscript `df2c75b46082a1a2e880ccb20a524fad273fd3c83682fca58eb400c04480c999`;
+article bibliography `4032b3378f69a916397275470552e9534f1ee3564c87c4ae5ed91e642d411cd4`;
+PDF `70a86c2ebec3277ee3780769137f2ed09e502bfc360fac77526ee4d449aaa42b`.
+Immediate-parent and cumulative scopes passed, with R0–R9 complete
+(70 historical IDs, 46 anchors, 27 apparatus items); all seven table
+bodies were unchanged. The build found zero unresolved references.
+Pandoc reported interrupted ticker diagnostics but completed. Visual
+inspection covered all 21 pages, including tables, notes and their
+continuations, notation, appendix, page breaks and bibliography.
+Rendered text confirmed the Rauer, Shaw, Mawer–Stenton–Houghton and
+Wadstein citations and the publication commit leaves the build inputs
+unchanged. No production-runtime certification was performed.
