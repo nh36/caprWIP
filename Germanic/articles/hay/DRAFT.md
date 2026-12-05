@@ -143,32 +143,19 @@ that conditions umlaut.
 In the early order, fronting and i-umlaut give \emph{*hewi};
 subsequent loss of \emph{*w} before unstressed \emph{*i}
 leaves \emph{*he.i}, with short stressed /e/ followed by
-syllabic /i/. The transcription *hei* used in the model's output
-does not express a phonetic resolution. The separate trials yielding
-\emph{*hē} by contraction and \emph{*hēġ} by additionally supplying
-a palatal test those assumptions, not the regular derivation.
-In the late order the
-diphthong develops to \emph{*ēa} before being mutated by
+syllabic /i/. The sequence \emph{*hei} does not specify a
+later pronunciation. In the late order the diphthong
+develops to \emph{*ēa} before being mutated by
 consonantal \emph{*j}. In the conventional West Saxon
 representation \emph{*hīeġ}, the macron marks a long
 nucleus and the dot marks /j/. It is not a transcription
 of the regular outcome in every dialect.[^trace-notation]
 
-These are regular predictions of the two orderings with the
-stated treatment of the labials, not complete analyses attributed
-to either grammar. Campbell and Hogg retain the labial glide
-longer in their treatments of the geminated sequence. Ringe and
-Taylor derive \emph{*auj} from a reversible gemination rather than
-beginning with a diphthong. Dahl’s analysis starts with a
-diphthongal representation and gives a separate account of final
-*ġ* (Section 6) [@Campbell1959, pp. 45–46 §120.2;
-@HoggGrammar1992, §3.18; @RingeTaylor2014, pp. 53, 173;
-@Dahl1938, pp. 81–86 and Excursus].
-The inherited labial geminate in ‘show’ is a separate comparison:
-it reduces to a nuclear offglide while retaining consonantal *w*.
-In ‘hay’ the geminate instead arises before *j* and resolves to
-\emph{*auj} with the palatal still present. Neither outcome
-establishes the date or origin of the ancestral geminate in ‘show’.
+These predictions assume consonantal \emph{*wj}; they are not
+complete derivations taken from either grammar. Section 6
+considers Dahl's alternative diphthongal input.[^trace-labials]
+
+[^trace-labials]: Campbell and Hogg retain the labial glide longer in their treatments of the geminated sequence. Ringe and Taylor derive \emph{*auj} from reversible gemination rather than starting with a diphthong [@Campbell1959, pp. 45–46 §120.2; @HoggGrammar1992, §3.18; @RingeTaylor2014, pp. 53, 173; @Dahl1938, pp. 81–86 and Excursus]. The inherited labial geminate in ‘show’ contributes a nuclear offglide while retaining consonantal *w*; in ‘hay’ the geminate arose before *j*, which survives in \emph{*auj}. Neither outcome establishes the date or origin of the ancestral geminate in ‘show’.
 
 ## 1.3 Ringe and Taylor’s protected-stem analysis
 
@@ -177,9 +164,7 @@ establishes the date or origin of the ancestral geminate in ‘show’.
 Even under early loss, the protected cells have a following
 vowel at gemination. In Ringe and Taylor’s analysis, their
 stem develops along the line \emph{*[hawʲwʲ-]} >
-\emph{*hauj-} > \emph{*hēaj-}. In Old High German they
-identify *hewi* as the inherited direct singular and
-*houwi* as an extension of the geminated stem. For English
+\emph{*hauj-} > \emph{*hēaj-}. For English
 they set out the substitution in their treatment of
 umlaut [@RingeTaylor2014, pp. 53, 173, 246]:
 
@@ -200,16 +185,10 @@ replacement in Anglian. To determine what the direct stem
 could have supplied, the recorded forms must be examined
 for what they establish about the vowel and the palatal.
 
-The protected comparison is the same under both orders.
-The genitive \emph{*hawjas} retains its vowel through
-gemination; the dative \emph{*hawjai} first monophthongizes the
-ending to \emph{*-ē}; and the direct plural \emph{*hawjō}
-raises its final vowel to \emph{*-u}, which remains through
-gemination and is lost later. The resulting West Saxon model
-forms are \emph{*hīeġes}, \emph{*hīeġe}, and \emph{*hīeġ},
-respectively. None is a verified donor token. The underlying
-catalogue comparison is the direct singular; the other cells
-are separate paradigm tests, not additional selected matches.
+The protected cells follow the same course under both orders
+(Section 4.2, Table 5). They supply possible donor stems, not
+attested donors. The Old High German comparison is taken up
+separately in Section 6.
 
 [^trace-notation]: Initial *h* is conventional throughout. Both derivations front the initial fricative from [x] to [ç] before umlaut. The notation \emph{*aeu} is schematic for a fronted diphthong stage, not three syllabic vowels.
 
