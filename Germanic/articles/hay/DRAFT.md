@@ -1087,16 +1087,15 @@ as decisive.
 
 <!-- P-compare-failure -->
 
-Rejecting short gliding does not reject the lengthening
-variant or contraction. For contraction, neither a bare
-\emph{*hē} ‘hay’ nor a contemporary alternation demonstrating
-palatal transfer has been found. If neither inherited-vowel
-history can account for the simplex, the positive case for
-direct inheritance there falls away; that still does not
-show which protected history obtained. The compositional
-proposal would remain: it depends on the independent
-derivation and evidence for the Kentish first member, not on
-gliding or secondary supply in the free word.
+The proposal has separable points of failure. A long vowel
+would exclude short gliding locally, not every inherited-vowel
+history; contraction still needs secondary palatal supply,
+for which neither bare \emph{*hē} nor a diagnostic contemporary
+alternation is attested. Failure of all direct simplex
+continuations would leave the independently motivated
+compositional proposal intact. Conversely, rejection of
+‘hay-road’ would remove the Kentish argument without removing
+the phonological case for testing Anglian direct inheritance.
 
 ## 5.2 Farman and West Saxon
 
@@ -1216,24 +1215,25 @@ Until then, the two evidential burdens remain distinct.
 
 <!-- P-conclusion -->
 
-Under early nasal apocope, the inherited direct singular of
-‘hay’ regularly reaches \emph{*hei} independently of the
-protected stem. We propose that it survives in Kentish *heiweg*.
-If that ancestry is right, replacement did not extend to every
-formation. The proposal does not establish that historical limit,
-or that the simplex escaped replacement.
-Some Anglian *heg* forms could continue the direct stem by
-final gliding. The comparison with ‘river’ makes the timing of
-that gliding consequential, while West Saxon high vocalism
-favours a different, protected history.
+We propose that the inherited direct stem of ‘hay’ survived
+in Kentish *heiweg* and may also underlie Anglian *heg* through
+final gliding. On the consonantal reconstruction and early
+apocope, \emph{*hei} arises independently of the protected
+stem. Its final vowel continues inherited palatal material:
+gliding would restore that material to consonantal realization,
+not introduce a new consonant. West Saxon high vocalism,
+by contrast, favours protected material. This differentiated
+history gives a substantive alternative to uniform replacement.
 
-The early chronology thus need not bear the same analogical
-cost in every region. A supported direct continuation in the
-Anglian simplex would weaken the additional objection from
-‘hay’; secure evidence of its vowel quantity or an independent
-parallel for final gliding would narrow the choice. The case
-for early apocope from ‘bed’ remains a separate question:
-whether the continental singletons are inherited or secondary.
+If sustained, compositional survival would limit replacement
+across formations; an inherited Anglian simplex would also
+reduce the analogical burden attributed to early apocope.
+Neither consequence is yet demonstrated. The strongest tests
+are the compound's protected rival, the timing demanded by
+the adverse ‘river’ comparison, and independent vowel quantity.
+The disputed labial reconstruction further limits what ‘hay’
+can decide chronologically. The continental singletons of
+‘bed’ must still be judged on their own ancestry.
 
 # Appendix A. Parallel Psalter readings
 
