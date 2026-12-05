@@ -12,7 +12,7 @@ the appendix. The source-bearing IDs resolve through the
 |---|---|---|---|
 | T-derivations | P-trace-diverge, P-trace-end | E01, E02, E03, E04, C01, C02 | Keep Table 1, equal stages and source/notation notes; put the separately labelled substitution display in P-substitution, not in the regular sequence. |
 | N-char-omission | P-motivation | E32 | Cite the three passages in prose. The bounded electronic search goes in the research record; no printed note is needed to draw a conclusion about these passages alone. |
-| N-trace-notation | P-trace-end | E03, E04 | `trace-notation`: initial *h*, actual fricative fronting and schematic *aeu*. `trace-labials`: differences among published labial analyses and limits of the ‘show’ comparison. |
+| N-trace-notation | P-trace-end | E03, E04 | `trace-notation`: initial *h*, actual fricative fronting and schematic *aeu*. `trace-labials`: subsidiary labial comparisons. Fulk's substantive objection remains in the principal derivational argument. |
 | T-witnesses | P-simplex-anchor, P-simplex-distribution | E13, E16, E17, E29 | Keep Table 2: witnesses, loci, dates, readings and verification. Cite editions and manuscripts; do not make a normalized dictionary form a row of observed evidence. |
 | T-hiatus | P-hiatus-contract | E14, E19, C06 | Keep Table 3: sequence, position, outcome and loci; accompanying prose distinguishes matched features from unmatched conditions. |
 | T-farman | P-quantity-farman | E15, E24, C07 | Keep Table 4: extent, control groups, token and surface-type denominators, roles of related lexical types, uncertainty and Tamoto citation. No extrapolation from two target tokens. |
@@ -25,7 +25,7 @@ the appendix. The source-bearing IDs resolve through the
 | N-dahl | P-char-positive | E07 | Retain `dahl`: 839 misprint versus 859; keep Dahl's adoption and limited independent force in prose. |
 | N-char-context | P-char-positive, P-char-rival | E07, E08, E26, E27, E28 | `char-meadow`, `char-hand` and `char-route` preserve comparative dating, spellings, route details and attribution. Keep same-hand *dei*, the meadow case and the serious public-road rival in prose. |
 | N-char-minor | P-char-phon, P-char-close | E10, E27 | `char-minor` puts the subsidiary enclosure interpretation in a note; `early-hei` lists bounded search loci. The scope of the negative and the Worcester counterexample stay in prose. |
-| N-compounds | P-char-compound | E09 | `compound-forms` records the full glossary citations, connector examples and other late forms beyond *bedtīd*. Neither hay-house form has a visible connector; that fact stays in prose. |
+| N-compounds | P-char-compound | E09 | `compound-forms` records glossary citations, connector examples and the prosodic-domain comparison with *furlang*. Neither direct shape nor absence of a visible connector dates the compound; those limits stay in prose. |
 | N-editions | P-simplex-distribution | E13, E29 | `simplex-editions`: Lambeth *hyg*, *Dialogues* variants, distinct Cleopatra and Julius entries, and Lindisfarne correction/apparatus and image limits. Main prose/table state verification class and readings bearing on claims. |
 | N-eadwine | P-simplex-eadwine | E16, E29 | `simplex-eadwine`: both linked manuscript folios, Latin loci, visible features, hand attribution and exemplar caveats. Harsley's edition, directly verified spellings and absence of secure dialect attribution remain in prose. |
 | N-loss | P-loss | E31 | `loss-controls`: additional nominal and verbal controls and remodelling qualifications. The decisive conditioning, chronology and apparent counterexamples remain in prose. |
@@ -37,6 +37,7 @@ the appendix. The source-bearing IDs resolve through the
 | N-hiatus-controls | P-hiatus-glide, P-hiatus-contract | E12, E14, E42, E43 | `hiatus-controls`: structural comparators and weight assumptions. Moraic candidate representations and ranking audit are in `research/MORAIC_HIATUS.md`; the historical distinctions remain in prose. |
 | N-road-witnesses | P-char-close | E47, E48, C12 | `road-witnesses`: correspondence of the Evesham bounds, edition locators, S 203 dating, Charlton verification level. Attribute the lexical identification to the county survey in prose, separately from the evidence of shared bounds. |
 | N-farman-quality | P-quantity-quality | E50 | `farman-quality`: same-hand comparators, multiple sources of ⟨oe⟩ and limits on rounding. |
+| N-metre | P-quantity-close | E15, C07 | `quantity-metre`: preserve the alternative Paris type-B scansions, syllabification assumptions and Fulk's transmission warning. Keep the failure to discriminate quantity and the later merger in prose. |
 
 No separate supplement is presently necessary: Appendix A and Tables 2–7
 carry the public evidence at the needed resolution. Private holdings,

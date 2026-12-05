@@ -6,6 +6,11 @@ Only the dependency and strength changes below supersede the earlier
 assessment. The [comparative source audit](RESEARCH_MEMO_CYCLE13.md)
 records the original page references.
 
+The [three-review adjudication](research/THREE_REVIEW_ADJUDICATION.md)
+now governs claim strength. It restricts the earlier preference for C12
+and explicitly qualifies E01/E04; it does not retire their identifiers,
+change the frozen derivations, or make composition a premise of C10.
+
 ## New evidence and inferential checks
 
 | ID | Proposition and status | Depends on / limit | Effect |
@@ -163,15 +168,17 @@ supply into a direct singular.
 | E51 | ‘Prepare’ and ‘cover’ order *w*-loss before syncope and intervocalic dorsal loss after it; the hiatus in ‘hay’ has an earlier opportunity for resolution than that in ‘river’. | Gliding may have operated before the later hiatus arose, but no independent evidence dates such a window. No demonstrated prosodic distinction follows from the different origins of the vowels. |
 
 - **C12, survival in composition.** Under the early order we propose
-  that Kentish *heiweg* preserves the inherited direct stem. C01
+  direct-stem survival as a motivated alternative for Kentish *heiweg*,
+  not the preferred ancestry established by the evidence. C01
   supplies a regular stem independently; the positive ‘hay-road’
   identification makes the exact written match relevant, and direct-shaped
   first members are morphologically viable. The Worcestershire material
   supports the compound type. The protected rival is viable too: Kentish
   mutated *ēa* can yield a mid vowel and contemporary spelling can
-  represent the usual palatal. The direct analysis explains the specific
-  match without requiring protected material, but neither the spelling
-  nor the lexical interpretation entails ancestry. Early fossilization
+  represent the usual palatal.   The direct analysis explains the specific
+  match without requiring protected material, but the protected rival
+  fits it too. Compositional viability and lexical identification do not
+  independently favour one ancestry over the other. Early fossilization
   and later composition with a still-current direct stem remain distinct.
   C05 is a correspondence, not this ancestry claim.
 
@@ -194,6 +201,39 @@ survival; C12 as a proposed limit on uniform replacement across
 formations; and a positive weakening of the simplex objection only
 if an inherited-vowel simplex route gains independent support. The
 separate comparative case from the singletons remains conditional.
+
+## Three-review restrictions
+
+**E01 and E04:** the consonantal input and labial resolution are contested
+historical assumptions, not merely conventions for displaying the same
+reconstruction. Fulk (2018: 71–72 §4.10 n. 1, 128 §6.15 n. 2)
+questions consonantal *w* and the expected loss of the labial in ‘strew’,
+and explicitly connects the problem with ‘hay’. Ringe–Taylor's reversible
+palatalized gemination (2014: 53) is a distinct proposed solution, not
+identical to simple splitting of *ww*. C01–C03 remain conditional on the
+chosen consonantal history; changing E01 requires a new comparison, not
+editing a frozen output. The objection does not invalidate E03's
+development **given** *hawi*. E30 retains Dahl's distinct account, not a
+new attribution of Fulk's full position to Dahl.
+
+**E49 and C08:** Van Bree (1987: 141 §28.4) also compares *gawi/gauj-*
+with Dutch *gouw/Gooi*. That non-mass comparison confirms the relevance
+of contrasting stem histories without making mass semantics the cause.
+His compound examples (141 §28.2) illustrate differentiated survival,
+not the age or ancestry of *heiweg*. No new English witness follows.
+
+**C09–C12 and the relative standing of H1–H5:** retain their necessary
+edges. The protected stem has the strongest positive support for the
+combined English regional vocalism and palatal within this reconstruction,
+particularly in West Saxon; that is not proof of H3 in all Anglian
+witnesses or of H3 over H4. Short gliding leads only within the
+direct-inheritance alternatives where quantity permits. C10 is a
+conditional account of an inherited nucleus, not demonstrated survival;
+C11 still needs a discriminator. C12 is viable, not selected.
+The present result is a conditional derivation and identification of
+the unresolved discriminators, not an established limit on replacement
+or a demonstrated reduction of the analogical burden. The stronger
+C09 consequences remain conditional on supporting a continuation.
 
 ## Dependency index
 

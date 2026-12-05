@@ -17,29 +17,40 @@ i-umlaut. If ‘hay’ needs a further substitution under early loss,
 that weighs against the order. Can the Anglian direct form survive
 regularly, or can at least its vowel be inherited?
 
-**Principal proposal (C12).** Under early nasal apocope and the
+**Compositional test (C12).** Under early nasal apocope and the
 consonantal reconstruction, the direct singular regularly reaches
 *hei* (*he.i* at hiatus), independently of the protected stem. We
-propose that it survives in composition, notably in Kentish *heiweg*
-on the preferred ‘hay-road’ interpretation. The independent derivation,
-viable compound history and written match support the proposal; a
-regional protected reflex remains possible. C05 is a correspondence,
-not a demonstration of ancestry or of the pronunciation of *heiweg*.
+retain survival in Kentish *heiweg* as a motivated alternative on the
+preferred ‘hay-road’ interpretation, not as the preferred ancestry.
+The independent derivation and viable compound history make it possible;
+the written match does not discriminate it from the regional protected
+reflex. C05 establishes correspondence, not ancestry or pronunciation.
+
+**Reconstructive qualification (E01/E04).** Fulk's objection to the
+consonantal input and labial resolution limits the chronological test.
+The table compares orders within a chosen reconstruction, not all
+viable reconstructions. Neither Fulk's alternative nor Dahl's automatically
+supplies a complete analogy-free history of English ‘hay’.
 
 **Regional simplex (C10–C11).** Some Anglian *heg* may continue the
 same stem through final desyllabification. Short /hej/ leads among
 direct-inheritance hypotheses where quantity permits. ‘River’ is
 adverse to uniform gliding; its later hiatus could have missed an early
 window, but the window itself is not independently established.
-West Saxon high vocalism favours protected material, without choosing
+Protected material has the strongest positive support for the combined
+regional evidence, especially West Saxon high vocalism, without choosing
 between late inheritance and early substitution. Farman favours local
 length, not a particular ancestry.
 
-**Consequence (C09).** The evidence need not reflect uniform replacement.
+**Consequence (C09).** The evidence does not demonstrate a historical
+limit on uniform replacement.
 Compositional survival, if confirmed, limits its scope but does not
 refute replacement in the simplex. A supported Anglian inheritance
 history would also reduce the simplex's analogical burden under early
-apocope. Neither consequence decides the chronology, and the separate
+apocope; the current evidence has not yet established that reduction.
+The contribution is to identify the distinct claims about the vowel,
+palatal and compound, and what would discriminate their histories.
+Neither consequence decides the chronology, and the separate
 comparative evidence of ‘bed’ depends on singleton ancestry.
 
 | Contribution | Standing |
