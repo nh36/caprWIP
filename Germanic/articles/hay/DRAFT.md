@@ -633,40 +633,26 @@ account for the letters in the Anglian simplex.
 
 <!-- P-hiatus-glide -->
 
-Loss of syllabicity need not entail loss of the second vowel's
-melody. Hogg's \emph{*kla.wu} > \emph{*kla.u} > \emph{*klau}
-‘claw’ illustrates incorporation into the nucleus, as do
-*cnēo* and *trēo* in his account [@HoggGrammar1992, §3.19].
-Neither incorporation nor the accepted back-vowel diphthongs
-demonstrate formation of a final consonant. Conversely, *weġ*
-illustrates the consonantal structure /ej/ with a different
-historical source.[^hiatus-controls]
+Where the recorded vowel can have been short, the leading direct
+continuation is \emph{*he.i} > \emph{*hej} (H1a). The palatal
+material is inherited as syllabic \emph{*i}; independent
+\emph{*w}-loss brought it next to the stressed vowel. Loss of
+syllabicity would retain that material as /j/, in keeping with
+ordinary Anglian palatal spellings. Hogg's \emph{*kla.wu} >
+\emph{*kla.u} > \emph{*klau} ‘claw’, and *cnēo* and *trēo*,
+show that adjacent vowels can combine through desyllabification;
+they do not show formation of a final front consonant. *Weġ*
+shows that /ej/ was a possible structure, but supplies it by
+a different history [@HoggGrammar1992, §3.19]. Taken together,
+these comparisons motivate direct gliding, not a choice between
+direct and protected ancestry in an individual witness.
 
-[^hiatus-controls]: Campbell's loanwords illustrate prevocalic gliding. Metrical synizesis need not represent ordinary syllabification [@Campbell1959, §§512, 553–557].
+If the nucleus was long, gliding could still retain the inherited
+palatal (H1b), but only with a further operation transferring weight
+from the second vowel to the first. This is a quantitative variant,
+not an implication of retaining the segment.[^hiatus-controls]
 
-If the stranded palatal had become a full short vowel, the
-two nuclei can be analysed as bearing one mora each. With a
-nonmoraic final consonant, \emph{*hej} (H1a) would lose the
-second mora. Mosionek and
-Zembrzuski's analysis of *nerian* preserves the mora count
-instead: /i/ becomes an onset glide and the preceding /r/
-becomes a moraic coda [@MosionekZembrzuski2019, pp. 8–12].
-Neither structural condition holds in the free monosyllable
-‘hay’. The ban on a moraic word-final consonant is itself
-an analytical assumption, not a demonstrated restriction of
-the relevant early dialect.
-
-A second possibility, \emph{*he.i} > \emph{*hēj} (H1b),
-retains the melody of /i/ in consonantal /j/ and its mora in
-the preceding vowel. This separates segmental survival from
-weight preservation. The reassociation is analogous in
-prosodic terms to Opalińska's analysis of *feoh/fēos*, in
-which the suffix vowel, not the lost dorsal, donates weight
-to the root [@Opalinska2004, pp. 239–242]. There the donor's
-melody disappears; neither study provides a historical example
-of both a retained vowel-derived final glide and an independently
-lengthened preceding vowel. The short or long gliding outcomes
-are distinct hypotheses, not two attestations of one law.
+[^hiatus-controls]: A two-mora input and a nonmoraic final /j/ would make short gliding lose a mora; the assumed treatment of final consonants is not independently established for the dialect. In *nerian*, internal /i/ becomes an onset glide and /r/ a moraic coda [@MosionekZembrzuski2019, pp. 8–12]. In *feoh/fēos*, the suffix vowel donates weight but loses its melody [@Opalinska2004, pp. 239–242]. Neither supplies a matched historical case of independent lengthening and final glide retention. Campbell's loanwords illustrate prevocalic gliding; metrical synizesis need not represent ordinary syllabification [@Campbell1959, §§512, 553–557].
 
 <!-- P-hiatus-river -->
 
@@ -858,6 +844,14 @@ the order of apocope and gemination.
 
 <!-- P-quantity-quality -->
 
+Farman's ⟨hóeg⟩ aligns more readily with his spellings for mutated
+long nuclei than with his spellings of short *weg* and *dæg*.
+That strengthens a local preference for length, not an inference
+of protected rounding. The same hand can write the relevant
+long vowel with or without ⟨o⟩, and ⟨oe⟩ has other origins too.[^farman-quality]
+
+[^farman-quality]: Compare *gehóerde* at Mt 9:12 and *geherde* at Mt 15:12, and the mutated long-nucleus controls *ceigde* at Mt 20:25 and *geceigde* at Mk 1:20 [@Kuhn1945, pp. 659–661 §§12–13; @Tamoto2013, at the passages]. Farman's hand ends at Mk 2:15, so Mk 6:13 is not a same-hand comparison.
+
 The West Saxon evidence raises a question of quality rather than
 quantity. Whereas the Anglian spellings point to a mid vowel,
 West Saxon *hig* and *hyg* point to high vocalism. Neither
@@ -880,8 +874,8 @@ historical basis for West Saxon than a raising process for
 which there is no comparable evidence. The two Eadwine spellings
 do not localize an early ⟨ie⟩ stage (Section 2.2), and *hig* and
 *hyg* do not establish length, prove a particular intermediate
-diphthong or identify the operation by which the vowel entered
-the direct singular. The case for protected vocalism in West
+diphthong or distinguish regular inheritance under late loss
+from substitution under early loss. The case for protected vocalism in West
 Saxon does not show that the Anglian vowel was borrowed too.
 
 <!-- P-quantity-close -->
