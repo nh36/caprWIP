@@ -938,13 +938,8 @@ Old English datives of ‘hay’ do not give an equivalent test.
 
 <!-- P-morph-reconstruct -->
 
-Which cells could have preserved a stem available for
-transfer? Table 5 starts from inherited inflectional shapes
-and compares their West Germanic forms at gemination.
-Only the nominative–accusative singular contains the nasal
-ending at issue. If it was lost early, the direct singular
-became \emph{*hawi}, without prevocalic \emph{*j}; if the
-ending remained, the stem geminated. In the genitive singular,
+Only the direct singular is sensitive to nasal apocope
+(Table 5). In the genitive singular,
 dative singular and nominative–accusative plural, a vowel
 followed \emph{*j} in either order. The inherited dative
 \emph{*-ai > -ē} and neuter plural \emph{*-ō > -u} had
@@ -963,26 +958,18 @@ both orders [@HoggFulk2011, §§2.19, 2.22–2.23;
 
 : Selected reconstructed cells. In both orders the protected stem develops from \emph{*hawwj-} to \emph{*hauj-}, then via fronting to \emph{*hēaj-} and by umlaut to \emph{*īej-}. The diphthongal predictions use normalized West Saxon forms, not manuscript readings.
 
-Wright’s *hīeġes* and *hīeġe* likewise illustrate the
-grammatical paradigm, not a series of manuscript attestations
-[@Wright1914, §270 and note, §357]. Even if the plural was
-rare, either oblique singular would make a protected stem
-available in the reconstruction. What the reconstruction
-establishes is the possibility of an alternation under early
-apocope. Its survival, the relative availability of its
-members and the direction of any remodelling are separate
-questions for the record.
+Even if the plural was rare, either oblique singular could
+have supplied the protected stem. Wright’s *hīeġes* and
+*hīeġe* illustrate the paradigm, not manuscript attestations
+[@Wright1914, §270 and note, §357]. Neither reconstruction
+nor normalization identifies a donor in the record.
 
 <!-- P-morph-census -->
 
-Table 6 asks which cells are actually attested and whether
-they distinguish the reconstructed stems. It counts each
-occurrence in a distinct manuscript once, including dependent
-texts, but excludes two duplicate glossary editions and two
-editorially supplied Vitellius readings. Only the three Paris
-datives have overt endings. The earliest secure direct forms
-are already endingless, as both histories predict; there is
-no secure genitive or plural in the surviving sample.
+The earliest secure direct forms are endingless under
+either history, and the sample yields no secure genitive
+or plural (Table 6). The surviving contrast is between
+overt and endingless datives.[^morph-counts]
 
 | Syntactic classification | All | Verified | 9th–11th c. verified | Earliest secure dated verified witness |
 |----------------------|-------:|----------:|--------------:|--------------------------------------|
@@ -996,19 +983,11 @@ no secure genitive or plural in the surviving sample.
 
 : Simplex occurrences by grammatical function. Verification comprises separate checks of editions, apparatus or manuscript images. Unverified readings and case assignments follow the corpus contexts in Appendix A.
 
-Of the 123 occurrences, 66 have been separately verified,
-including 60 in ninth- to eleventh-century witnesses and 11
-checked in manuscript images. The remaining 57 follow corpus
-contexts. Of the 51 case-assigned occurrences, 47 are direct
-singulars and four are datives; 36 of the 51 have been
-separately verified. Grouping by gloss or text rather than by copy
-gives 24 distinguishable source groups, 19 in the verified
-set. The related John glosses count as one group, as do
-copies of the *Dialogues* and copies of the West Saxon
-Gospels. Even separately grouped Psalter glosses may share
-material through borrowing or transmission. These restricted
-contexts, many of them biblical glosses, do not provide a
-representative estimate of prehistoric case or stem frequency.
+The preponderance of direct singulars does not measure
+prehistoric case or stem frequency: the contexts are restricted
+and many witnesses are related.
+
+[^morph-counts]: Each manuscript occurrence counts once, including dependent texts; two duplicate glossary editions and two editorially supplied Vitellius readings are excluded. Of 123 occurrences, 66 were separately verified, including 60 in ninth- to eleventh-century witnesses and 11 inspected in manuscript images. The other 57 follow corpus contexts. Of 51 case assignments, 47 are direct and four are datives; 36 were separately verified. Grouping by text or gloss yields 24 source groups, 19 verified. The related John glosses, copies of the *Dialogues*, and copies of the West Saxon Gospels each count as one group; even separately grouped Psalters may share material through transmission.
 
 The three Paris Psalter forms *hege* are important because
 they attest a dative with an ending. At Pss 101:4 and 101:9

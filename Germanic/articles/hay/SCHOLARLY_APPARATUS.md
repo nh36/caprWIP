@@ -17,7 +17,7 @@ the appendix. The source-bearing IDs resolve through the
 | T-hiatus | P-hiatus-contract | E14, E19, C06 | Keep Table 3: sequence, position, outcome and loci; accompanying prose distinguishes matched features from unmatched conditions. |
 | T-farman | P-quantity-farman | E15, E24, C07 | Keep Table 4: extent, control groups, token and surface-type denominators, roles of related lexical types, uncertainty and Tamoto citation. No extrapolation from two target tokens. |
 | T-cells | P-morph-reconstruct | E02, E04, E18, C02 | Keep Table 5: selected reconstructed cells; distinguish retained vowel from choice of direct chronology. Label predictions and dialect conventions. |
-| T-census | P-morph-census | E17, E29, C08 | Keep Table 6: all, verified and dated counts, earliest secure witness per class, overt/endingless distinction and corpus selection. |
+| T-census | P-morph-census | E17, E29, C08 | Keep Table 6 and the overt/endingless distinction in prose. `morph-counts` gives selection, verification, exclusions and grouping. |
 | T-psalters | P-app-guide | E16, E29 | Keep Table 7 in Appendix A: parallel loci, dates and editions; document corpus-only readings and edition numbering differences. |
 | A-parallels | P-app-guide, P-app-checks | E16, E17, E29 | Preserve Appendix A, edition pages, images and damaged/supplied readings, parsing of secure accusatives, homograph and duplicate exclusions. Do not send readers to internal concordances. |
 | N-char-date | P-char-reading, P-char-document | E06, E28 | `s1196` retains Lowe's qualifiers; `char-date` gives the date slip, witness-list, copying and hands. The prose distinguishes sheet, transaction and access clause. |
