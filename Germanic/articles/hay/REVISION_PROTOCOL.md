@@ -62,6 +62,14 @@ that repository, copy writings, or transform any published passage.
 
 ## Decision record
 
+**Accepted upstream reassessment:** The owner accepted `d1191050`.
+The separate argument and thesis checkpoint is `a7cedf8f`. Implement
+E47–E51, C12 and dependent C/H claims through the existing R0–R9
+sequence, preserving baseline `82373e59`, the frozen derivations and
+independent compositional and simplex warrants. The
+[implementation receipt](research/comparative-memoranda/Hay_implementation_receipt.md)
+records sensitivity results and publication identity.
+
 | Decision | Status | Scope and invariants |
 |---|---|---|
 | D-architecture | Approved in principle by owner in Cycle 15, with amendments | R0–R9 and paragraph plan; only R1–R2 authorized for implementation now. Include E32, preserve the primacy of the survival question, and give argumentative units nonprinting anchors. Later blocks require separate authorization. |

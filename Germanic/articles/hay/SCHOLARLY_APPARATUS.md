@@ -20,7 +20,7 @@ the appendix. The source-bearing IDs resolve through the
 | T-census | P-morph-census | E17, E29, C08 | Keep Table 6: all, verified and dated counts, earliest secure witness per class, overt/endingless distinction and corpus selection. |
 | T-psalters | P-app-guide | E16, E29 | Keep Table 7 in Appendix A: parallel loci, dates and editions; document corpus-only readings and edition numbering differences. |
 | A-parallels | P-app-guide, P-app-checks | E16, E17, E29 | Preserve Appendix A, edition pages, images and damaged/supplied readings, parsing of secure accusatives, homograph and duplicate exclusions. Do not send readers to internal concordances. |
-| N-char-date | P-char-reading, P-char-document | E06, E28 | Retain `s1196` with Lowe's qualifiers, date slip, witness-list and copying alternatives; text retains sheet vs. transaction and Cooper's exclusion as substantive distinctions. |
+| N-char-date | P-char-reading, P-char-document | E06, E28 | `s1196` retains Lowe's qualifiers; `char-date` gives the date slip, witness-list, copying and hands. The prose distinguishes sheet, transaction and access clause. |
 | N-bryan | P-char-positive | E07, E08 | Retain `bryan`: XXVI versus XXIV, and attribution to Miller and Chadwick; *dei* and its significance stay in prose. |
 | N-dahl | P-char-positive | E07 | Retain `dahl`: 839 misprint versus 859; keep Dahl's adoption and limited independent force in prose. |
 | N-char-minor | P-char-phon, P-char-close | E10, E27 | `char-minor` puts the subsidiary enclosure interpretation in a note; `early-hei` lists bounded search loci. The scope of the negative and the Worcester counterexample stay in prose. |

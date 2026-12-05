@@ -1287,7 +1287,9 @@ before apocope and takes Dutch to follow the southern pattern
 The doublets establish that two shapes coexisted, not whether
 the ungeminated member was inherited without gemination or
 was secondary. Nor do they establish which way English
-levelled. Gothic *hawi* supports the comparative input and
+levelled. The Old Saxon gloss ⟨hógias⟩ renders genitive
+Latin *fēnī* (Wadstein, p. 96 l. 15); it is not a direct
+*hōi* token. Gothic *hawi* supports the comparative input and
 attests an ungeminated form outside West Germanic; it cannot
 show that a West Germanic direct form escaped gemination.
 
