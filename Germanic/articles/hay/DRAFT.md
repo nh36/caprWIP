@@ -326,14 +326,18 @@ identification of the second element as ‘way’. The shared
 material does not give three independent early attestations
 of the vowel in ‘hay’.[^road-witnesses]
 
-Direct-stem survival is consequently a motivated alternative,
-not the ancestry selected by the compound. Early apocope supplies
-\emph{*hei} independently; the lexical and compositional evidence
-makes its use here credible. But those same observations fit a
-compound formed from the protected stem. They support ‘hay-road’
-more strongly than they support conservation of an unlevelled
-stem. Even on the survival account, a still-current direct stem
-could have entered a later compound.
+We propose that *heiweg* preserves the inherited direct stem.
+Early apocope independently supplies \emph{*hei}; the positive
+identification of ‘hay’ makes the written correspondence
+significant, and the hay-house compounds establish the viability
+of a direct-shaped first member. This gives a historical warrant
+for retention, not just a resemblance between letters. The
+proposal requires no replacement of that stem by protected
+material. Nevertheless, the protected stem can also account
+for the spelling: the lexical preference is firmer than the
+ancestry proposal. Retention need not mean that the compound
+predates the sound changes, since a surviving direct stem
+could enter a later formation.
 
 The thirteenth-century Worcester glossary's *hei* ‘hay’ beside
 *wei* ‘way’ further shows why the letters need not continue
@@ -1061,12 +1065,25 @@ weighing these histories against the spelling and phonology.
 
 <!-- P-compare-forms -->
 
-The Anglian simplex poses a test independent of *heiweg*:
-did the mid vowel and palatal share a history? Gliding
-preserves both, contraction followed by secondary supply
-preserves only the source of the vowel, and either protected
-history gives both a protected origin. Neither the spellings
-nor the datives decide among those ancestries.
+The attraction of direct inheritance is historical continuity.
+Under early apocope, the mid vowel develops independently,
+and loss of \emph{*w} places inherited palatal material beside
+it. Final gliding would preserve both components in a form
+consistent with ordinary Anglian spelling. Its weakness is
+equally specific: no matched final control establishes that
+operation, and ‘river’ requires a chronological explanation.
+Contraction followed by palatal supply preserves less of this
+continuity and requires an independently available source for
+the new consonant.
+
+The uniform protected account is economical in a different
+respect: one stem yields the regional vowels and palatal by
+established developments. Under early apocope it requires
+substitution, for which West Saxon gives positive phonological
+grounds that Anglian does not. That contrast motivates testing
+direct retention in Anglian, rather than treating either the
+number of operations or the breadth of the protected account
+as decisive.
 
 <!-- P-compare-failure -->
 
