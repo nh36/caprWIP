@@ -779,44 +779,18 @@ Saxon does not show that the Anglian vowel was borrowed too.
 
 <!-- P-quantity-close -->
 
-Metre does not settle the Anglian quantity. In Old English
-verse a monosyllable closed by /j/ can occupy a heavy lift
-without independently establishing a long nucleus. That
-metrical convention is not proof of a moraic final /j/ at
-the earlier stage. An inflected form might give a better test if
-the intervocalic consonant begins the second syllable, leaving
-the first open. Consider Paris Psalter Ps 101:4 *ic eom hege
-gelic* ‘I am like hay’ and Ps 101:9 *and ic hege gelic* ‘and I
-[am] like hay’ [@Krapp1932PPs, pp. 72–73]. In both verses, if the
-initial words are unstressed and *-lic* takes the second lift,
-the pattern is type B: dip, lift, dip, lift. With a single /j/
-as onset of the second syllable (/he.je/), short *he-* and
-unstressed *-ge* can together fill the first lift by resolution;
-only the prefix *ge-* of *gelic* occupies the medial dip. With
-long /heː.je/, *hē-* alone fills the first lift, and *-ge* and
-the prefix fill a two-syllable dip. The short parse depends on
-the open first syllable; it would not be a case of resolution
-if ⟨g⟩ closed that syllable. On the stated assumptions, neither
-verse requires one vowel quantity rather than the other.
+Metre does not settle the quantity. A monosyllable closed
+by /j/ can fill a heavy lift without a long nucleus; the
+inflected Paris Psalter *hege* also permits both short- and
+long-vowel scansions.[^quantity-metre] Middle English agreement
+between ‘hay’ and ‘way’ is likewise nondiagnostic after the
+merger of short and long vowels before /j/
+[@Minkova2014, p. 178]. Farman therefore provides a local
+preference for length, not a general Anglian quantity or a
+choice among the long-vowel histories. Morphology supplies
+the remaining test of transfer.
 
-That ambiguity is distinct from the limits of the witness.
-Fulk finds irregularities in the distribution of unstressed
-syllables and in alliteration in the metrical Psalms, and argues
-that a reviser Saxonized an Anglian text, sometimes retaining
-forms needed for the metre. This makes fine quantitative
-inferences from a transmitted spelling especially insecure
-[@Fulk1992Meter, pp. 410–414; @Toswell1990, ch. 6]. Middle
-English offers no independent check either: once short and
-long vowels before /j/ merged, ‘hay’ and ‘way’ could agree
-even if their Old English vowels differed in length. The
-agreement does not show that they were already alike
-[@Minkova2014, p. 178].
-
-The evidence thus favours length locally in Farman, not
-necessarily in Vespasian or Anglian generally. It cannot
-distinguish the long-vowel histories. That leaves the
-morphological test: is there independent evidence for
-transfer of the whole stem or of the palatal alone?
+[^quantity-metre]: Paris Ps 101:4 *ic eom hege gelic* ‘I am like hay’ and 101:9 *and ic hege gelic* ‘and I [am] like hay’ [@Krapp1932PPs, pp. 72–73] admit type B if the initial words are unstressed and *-lic* takes the second lift. With /he.je/, the open short first syllable and *-ge* resolve into the first lift; *ge-* of *gelic* fills the dip. With /heː.je/, *hē-* fills that lift and *-ge ge-* a two-syllable dip. The short analysis requires onset /j/, not a closed first syllable. Heavy monosyllabic scansion does not independently establish earlier coda moraicity. Separately, Fulk's account of an Anglian text revised toward West Saxon, with irregular unstressed syllables and alliteration, limits fine inference from the transmitted forms [@Fulk1992Meter, pp. 410–414; @Toswell1990, ch. 6].
 
 # 4. Historical morphology
 
@@ -872,51 +846,37 @@ opposite direction. Van Bree derives *houwe* from uninflected
 Woordenboek* distinguishes direct *houw* from inherited
 inflected *hooyes/hooye* and records extension of the direct
 shape, as in inflected *howes* [@MNWHouwe, s.v. *houwe* I,
-*Geneesk. Handb.* 93r]. Standard Dutch *hooi* shows the other
-direction eventually prevailed. Like Old High German
-*hewi/houwi*, the Dutch forms show the importance of identifying
-the two stems; they do not decide whether the singleton
-ultimately escaped gemination (Section 6).
+*Geneesk. Handb.* 93r]. Standard Dutch *hooi* shows the eventual success of the
+inflected stem there, not in every dialect. Van Bree pairs
+\emph{*gawi > gouw} ‘district’ with \emph{*gauj- > Gooi}
+on the same page. This non-mass comparison confirms the
+structural relevance of contrasting stems without making mass
+semantics their explanation. Like Old High German *hewi/houwi*,
+these doublets do not decide whether the singleton originally
+escaped gemination (Section 6).
 
-‘Meal, flour’ supplies an Old English comparison. The written
-record has both direct *melu* and *meolu* and genitive *melwes*
-and *meolwes*. On Ball and Stiles’s account, direct
-\emph{*melu} lacked the \emph{*lw} cluster that caused breaking
-in the protected stem, \emph{*melw- > *meolw-}. They propose
-that after breaking, but before back-mutation, the frequent
-direct singular of this uncountable noun supplied its
-monophthong to the inflected forms, creating new
-\emph{*melw-} variants alongside the broken stem. When regular
-back-mutation then produced *meolu*, the monophthongal
-inflected variants in turn helped maintain direct *melu*.
-Thus each set of forms could support the other at a different
-stage. Luick and Sievers–Brunner instead explain direct *melu*
-from inflected forms that escaped back-mutation. The spelling
-distribution alone does not choose between these explanations:
-Ball and Stiles’s initial outward transfer depends on their
-reconstruction of breaking in the inflected forms before
-back-mutation [@BallStiles1983, p. 18, §4.3;
+Old English *melu/meolu* ‘meal, flour’ beside genitive
+*melwes/meolwes* offers a comparable directional question.
+Ball and Stiles derive broken *meolw-* in the inflected
+stem, then infer outward extension of frequent direct *melu*
+before back-mutation. The renewed *melw-* could subsequently
+support *melu* against regular direct *meolu*. Luick and
+Sievers–Brunner instead derive direct *melu* from inflected
+forms unaffected by back-mutation. The distribution does not
+choose between them independently of the proposed breaking
+chronology [@BallStiles1983, p. 18, §4.3;
 @SieversBrunner1965, §110.1].
 
-They apply the same reasoning to ‘fat’. In addition to
-inflected *smer(u)w-* in the medical texts, they cite the
-early Épinal–Érfurt dative *smeruui* (gloss 944), with
-monophthongal vocalism already in an inflected form. On their
-account this is evidence for outward transfer before
-back-mutation. ‘Tar’, however, has early *teru/tero* but
-no inflected *terw-* in their material. The reported genitive
-plural *teorwena* may point to uses other than as a mass noun;
-the surviving distribution could also be an accident of
-transmission [@BallStiles1983, pp. 18–19, §4.3 and n. 18].
-Meaning alone does not determine the direction of levelling.
-
-Dutch makes retention and outward spread a concrete possibility
-for this very lexeme. Ball and Stiles show why that direction may
-also make sense in an Old English mass noun, not that mass use
-determines the direction. They infer relative frequency rather
-than measure it, and their *wa*-stems had different conditioning
-and attested inflected variants with contrasting vowels. The
-Old English datives of ‘hay’ do not give an equivalent test.
+For ‘fat’, their early Épinal–Érfurt dative *smeruui*
+(gloss 944), alongside medical *smer(u)w-*, similarly motivates
+outward transfer before back-mutation. ‘Tar’ is the counterweight:
+early *teru/tero* has no corresponding inflected *terw-* in
+their material. Plural *teorwena* may suggest non-mass uses,
+or the difference may reflect transmission [@BallStiles1983,
+pp. 18–19, §4.3 and n. 18]. Their argument infers relative
+frequency; it does not measure it or establish a semantic law.
+These *wa*-stems also have different conditioning and diagnostic
+inflected variants that the English datives of ‘hay’ lack.
 
 ## 4.2 The reconstructed and attested paradigm
 
