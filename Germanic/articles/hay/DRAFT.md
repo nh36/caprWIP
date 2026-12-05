@@ -314,7 +314,7 @@ vowels. A diagnostic contrast with the contemporary simplex,
 not merely agreement with a predicted sequence, would favour
 direct ancestry.
 
-[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. Compare direct-shaped *hrycgmearh* and *cynlīc*, and connectors in *rīcedōm*, *endeleas* and *lǣcecræft* [@Campbell1959, §§348–349 n. 3, 359]. No connector is visible in *heiweg* or the hay-house forms; an argument from one would require its reconstruction and subsequent loss. Absence of a connector does not establish a prosodic-word edge: in Opalińska's *furlang* analysis, integration changes the domain of dorsal loss without changing the retained coda's weight [@Opalinska2004, pp. 247–248 nn. 15–16]. Neither the spacing of *heiweg* nor *hegforde* dates comparable integration.
+[^compound-forms]: *Highus* glosses *faenile*, *heghus* glosses *fenile* [@WrightWuelcker1884, I, cols. 186.13, 237.36]. Compare direct-shaped *hrycgmearh* and *cynlīc*, and connectors in *rīcedōm*, *endeleas* and *lǣcecræft* [@Campbell1959, §§348–349 n. 3, 359]. Dutch *ree(weg)* ‘corpse-road’ beside *reeuw(roof)* preserves divergent stem outcomes in compounds within Van Bree's account of uninflected and inflected forms [@VanBree1987, p. 141 §28.2]; it supplies a comparative possibility, not the ancestry or date of *heiweg*. No connector is visible in *heiweg* or the hay-house forms; an argument from one would require its reconstruction and subsequent loss. Absence of a connector does not establish a prosodic-word edge: in Opalińska's *furlang* analysis, integration changes the domain of dorsal loss without changing the retained coda's weight [@Opalinska2004, pp. 247–248 nn. 15–16]. Neither the spacing of *heiweg* nor *hegforde* dates comparable integration.
 
 <!-- P-char-close -->
 
@@ -1091,9 +1091,12 @@ The proposal has separable points of failure. A long vowel
 would exclude short gliding locally, not every inherited-vowel
 history; contraction still needs secondary palatal supply,
 for which neither bare \emph{*hē} nor a diagnostic contemporary
-alternation is attested. Failure of all direct simplex
-continuations would leave the independently motivated
-compositional proposal intact. Conversely, rejection of
+alternation is attested. Simplex-specific objections need
+not defeat the compositional proposal, but a failure of their
+common derivation would affect both. Nor does composition
+exempt the stem from a phonological objection if the relevant
+environment was the same; a distinct prehistoric prosodic
+domain for *heiweg* has not been established. Conversely, rejection of
 ‘hay-road’ would remove the Kentish argument without removing
 the phonological case for testing Anglian direct inheritance.
 

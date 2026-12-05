@@ -185,6 +185,12 @@ supply into a direct singular.
   and later composition with a still-current direct stem remain distinct.
   C05 is a correspondence, not this ancestry claim.
 
+**E09 comparative supplement.** Van Bree 1987:141 §28.2 places
+*ree(weg)/reeuw(roof)* beside the historical uninflected/inflected
+alternation. These compounds support the possibility of divergent
+stem outcomes outside inflection, not direct ancestry or early dating
+of English *heiweg*.
+
 C04 is positively supported but provisional. C06 motivates H1a as
 the leading direct-inheritance continuation **where short quantity
 permits**, not as superior to every protected route. H1 retains the
@@ -299,3 +305,10 @@ C09's graph row tracks the positive simplex consequence only. The
 regular divergence (C01/C02) and compositional consequence (C12) do
 not require C10 or E20. E20 controls the independent continental
 comparative support for the early order.
+
+Independence of C12 from H1/H2 is evidential, not immunity to common
+phonological constraints. Both arguments require C01. A witness-specific
+quantity or transfer objection to the simplex need not reject composition;
+a refuted common derivation would. A later phonological objection also
+applies to both if their relevant environments were the same. No distinct
+prehistoric prosodic domain for *heiweg* is established.

@@ -62,6 +62,15 @@ that repository, copy writings, or transform any published passage.
 
 ## Decision record
 
+**Reviewer-response preparation:** Against `48685f1c`, the owner permits
+further justified revisions while preparing the replies. The supplement
+to THREE_REVIEW_ADJUDICATION accepts two units: P-char-compound adds the
+checked Dutch comparison in its note; P-compare-failure distinguishes
+separate attestation warrants from shared phonological constraints.
+Propagate E09/C12 and allocations first. No table body, derivation,
+production input or validator changes. The source checkpoint precedes
+the matching publication and reviewer-response commit.
+
 **Three-review adjudication:** Against `b734127a`, the owner authorizes
 independent historical reassessment and implementation. The
 [adjudication](research/THREE_REVIEW_ADJUDICATION.md) restricts C12's

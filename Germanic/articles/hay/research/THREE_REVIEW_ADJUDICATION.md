@@ -9,6 +9,51 @@ retained so that the change in judgement is explicit.
 
 ## Identity
 
+### Response-preparation supplement
+
+**Identity and question.** Article-only revision against `48685f1c`;
+authorized by the owner's request for reviewer responses and any justified
+further corrections. Does independence of the two attestation arguments
+imply immunity to a shared phonological objection? Can the already checked
+Dutch compound comparison strengthen the morphological warrant without
+claiming English ancestry?
+
+**Current state and diagnosis.** P-compare-failure says failure of all
+direct simplex continuations leaves composition intact without qualifying
+the reason for failure. That is too broad. C12 has independent attestation
+warrants but shares C01 and may share later phonological conditioning.
+Executable behavior, selected computational inputs, firing census,
+counterfactual runs and registry witnesses: not applicable; none changes.
+
+**Literature.** The existing reassessment recognizes that neither a
+prosodic edge nor a distinct integrated-compound environment is established
+for *heiweg*. Van Bree 1987:141 §28.2, rechecked at DBNL, gives
+*ree(weg)/reeuw(roof)* alongside *ree/reeuw* and the different historical
+outcomes of uninflected and inflected stems. This supports a comparative
+possibility, not the age, phonology or ancestry of *heiweg*.
+
+**Historical analysis and verdict.** RESTRICT the independence claim:
+a witness-specific quantity or transfer objection need not affect both
+arguments; a refuted common derivation, or a phonological objection in
+the same independently established environment, does. Composition is not
+a grammatical exemption from sound change. RETAIN the affirmative C12
+proposal, H1/H2 ranking, adverse river comparison and existing chronology.
+No chronology edge is added. The protected rival remains viable;
+the Dutch comparison supplies no new evidence of English analogy.
+
+**Propagation.** Two units only: P-char-compound (comparative note)
+and P-compare-failure (qualified independence), with E09/C12, thesis,
+paragraph/apparatus allocations and the dependency-index explanation.
+Keep all required graph edges: neither C12 nor C10 becomes a prerequisite
+of the other. Preserve all seven table bodies, sources and production.
+
+**Residue and checks.** The prehistoric compound boundary and hiatus
+resolution remain unknown. Test both witness-specific failure and failure
+of the shared C01 premise; inspect graph reachability together with the
+historical qualification, not as proof of phonological immunity.
+
+Registry-verdict: not applicable (no SC or executable change).
+
 Article-level historical adjudication; no SC identifier or executable
 change. Branch: `research/hay-canterbury-revision`. Reviewed publication:
 `b734127af2d3019285c148e0ffa5309d6425c6bc`.

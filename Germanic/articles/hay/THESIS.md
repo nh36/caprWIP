@@ -28,6 +28,10 @@ written correspondence, not the ancestry claim. The absence of an
 exclusive discriminator does not reduce the proposal to an empty
 possibility.
 
+Composition and simplex have separate attestation warrants, not separate
+sound laws. A shared derivational failure affects both; a simplex-specific
+objection need not. A distinct prehistoric compound domain is not established.
+
 **Reconstructive qualification (E01/E04).** Fulk's objection to the
 consonantal input and labial resolution limits the chronological test.
 The table compares orders within a chosen reconstruction, not all
