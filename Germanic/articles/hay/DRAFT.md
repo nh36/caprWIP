@@ -569,7 +569,7 @@ account for the letters in the Anglian simplex.
 <!-- P-hiatus-glide -->
 
 Where the recorded vowel can have been short, the leading direct
-continuation is \emph{*he.i} > \emph{*hej} (H1a). Earlier
+continuation is \emph{*he.i} > \emph{*hej}. Earlier
 \emph{*j} had become syllabic \emph{*i}, and independent
 \emph{*w}-loss brought it next to the stressed vowel. Gliding
 would restore consonantal realization to the same inherited
@@ -582,11 +582,13 @@ show that adjacent vowels can combine through desyllabification;
 they do not show formation of a final front consonant. *Weġ*
 shows that /ej/ was a possible structure, but supplies it by
 a different history [@HoggGrammar1992, §3.19]. Taken together,
-these comparisons motivate direct gliding, not a choice between
-direct and protected ancestry in an individual witness.
+these comparisons motivate direct gliding. They do not establish
+its final front-vowel environment, and therefore do not make it
+preferable to the protected history merely because it avoids
+analogy.
 
 If the nucleus was long, gliding could still retain the inherited
-palatal (H1b), but only with a further operation transferring weight
+palatal, but only with a further operation transferring weight
 from the second vowel to the first. This is a quantitative variant,
 not an implication of retaining the segment.[^hiatus-controls]
 
@@ -679,11 +681,11 @@ comparison in more detail.
 
 <!-- P-hiatus-result -->
 
-Long /eːj/ could thus contain an inherited palatal (H1b),
-a secondarily supplied one (H2), or two components from
-the protected stem. Independent length would exclude only
-unlengthened H1a at that witness. It would not identify the
-source of either component.
+Long /eːj/ could contain a palatal retained through lengthening
+gliding, one supplied after contraction, or both vowel and
+palatal from the protected stem. Independent length would
+exclude unlengthened gliding locally, not select among those
+histories.
 
 ## 3.3 Orthography and vowel quantity
 
