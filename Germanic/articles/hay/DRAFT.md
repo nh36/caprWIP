@@ -669,6 +669,36 @@ lengthened preceding vowel. The short or long gliding outcomes
 are distinct hypotheses, not two attestations of one law.
 
 <!-- P-hiatus-river -->
+
+The strongest objection to final gliding is the oblique of ‘river’.
+Beside direct *ea*, the Old English *Orosius* has mutated obliques
+written *ie*, and the *Chronicle* A has genitive *e* in 894
+[@SweetOrosius1883, pp. 8–10; @PlummerChronicle1892, p. 87.22].
+On the inherited root-noun analysis, short \emph{*-i} produced
+southern \emph{*iehi} or Anglian \emph{*ehi}. Dorsal loss in the
+latter would give the same final short \emph{*e.i} as in ‘hay’,
+yet the genitive has no written palatal. This comparison weighs
+against both short and lengthening gliding as uniform outcomes.[^river-forms]
+The same Kentish hand that wrote *heiweg* also wrote genitive
+*ee* ‘river’ in S 332 (863). Its two letters attest a palatal-less
+spelling, not a particular duration or syllabification.[^river-kent]
+
+The two words reached hiatus by different routes. In ‘prepare’,
+\emph{*w}-loss before unstressed \emph{*i} bled general syncope;
+in ‘cover’, syncope protected the dorsal by making it
+preconsonantal. Ordinary intervocalic dorsal loss thus followed
+syncope, whereas \emph{*w}-loss had already created hiatus in
+‘hay’. Final gliding may have operated before the hiatus in
+‘river’ arose, but the ordering does not establish such an
+interval for gliding. Nor does the origin of the final vowels
+in a vocalized \emph{*j} and an inherited ending establish a
+phonological contrast when they met the stressed vowel
+[@RingeTaylor2014, pp. 258–261, 313–318].
+
+[^river-forms]: Comparative evidence supports a short root. An inherited mutated oblique is preferable to fresh mutation of contracted *ēa*: the early alternation tracks case, and later genitive *eas* independently shows remodelling out of the root-noun pattern. Neither point measures the quantity of written *ie* or equates the singular with the inherited feminine plural. Campbell's ‘free’ comparison does not give final gliding: *frīgne* has *-gn-*, and *frīges* and *frīge* have prevocalic palatals [@Campbell1959, pp. 254–255, §§410, 648; @HoggFulk2011, §§2.111, 3.127; @RingeTaylor2014, pp. 315–318].
+
+[^river-kent]: The letters in *be eastan ee* are visible at the beginning of a line in the [Ordnance Survey facsimile](https://archive.org/details/facsimilesofangl01grea/page/n52/mode/1up). The editors identify the genitive singular [@BrooksKellyCanterbury2013, pp. 753, 756–757].
+
 <!-- P-hiatus-contract -->
 
 Contraction is a genuine competitor to glide formation.
@@ -702,53 +732,7 @@ contraction of final \emph{*e.i} in ‘hay’
 
 ‘Flock’ does not date contraction relative to the loss of
 short final high vowels: the \emph{*ī} after the dental in
-\emph{*e.i.dī} was long. A different comparison comes from
-‘river’. Alongside direct *ea*, the Old English *Orosius*
-has mutated obliques written *ie* in I.1 [@SweetOrosius1883,
-pp. 8–10]; the *Chronicle* A annal 894 has genitive *e* in
-the Buttington passage [@PlummerChronicle1892, p. 87.22].
-A short root is supported comparatively.
-If the mutated singular continues root-noun inflection,
-short unstressed \emph{*-i} gave rise to southern
-\emph{*iehi} or Anglian \emph{*ehi}; intervocalic dorsal
-loss in the latter gives precisely final short \emph{*e.i},
-but the genitive shows no palatal. Inheritance of the oblique
-is preferable to new mutation of contracted *ēa*: the early
-alternation tracks grammatical cells, and the later genitive
-*eas* provides independent evidence of renewal in the opposite
-direction, out of the root paradigm. Neither inference measures
-quantity from the written *ie* or requires this singular to
-share the inherited feminine plural ending
-[@Campbell1959, pp. 254–255; @HoggFulk2011, §§2.111, 3.127;
-@RingeTaylor2014, pp. 315–318].
-
-There is a Kentish comparison within Scribe 7's own work:
-in S 332 (863), the diploma places meadows *be eastan ee*.
-The two letters are visible at the beginning of a line in
-the [Ordnance Survey facsimile](https://archive.org/details/facsimilesofangl01grea/page/n52/mode/1up).
-The editors take *ee* as genitive singular of ‘river’. The
-double vowel in this palatal-less spelling does not by itself
-establish hiatus, an inherited short first vowel, or identity
-with the Anglian outcome [@BrooksKellyCanterbury2013,
-pp. 753, 756–757].
-
-The absence of a written palatal in ‘river’ weighs against
-both short and weight-preserving final gliding if either
-is taken as uniform and the inherited oblique is right.
-The two hiatuses need not have arisen together. In ‘prepare’,
-loss of \emph{*w} before unstressed \emph{*i} bleeds general
-syncope; the dorsal in ‘cover’ is retained where prior
-syncope made it preconsonantal. This independently places
-ordinary intervocalic dorsal loss later than the creation
-of hiatus by \emph{*w}-loss, but does not place gliding in
-the interval between them [@RingeTaylor2014, pp. 258–261,
-313–318]. The two sources of unstressed /i/ could have had
-different prosodic histories, but neither the morphology nor
-the spellings independently support such a difference at the
-point of resolution. Campbell's ‘free’ comparison is not
-final gliding either: *frīgne* has *-gn-*, whereas *frīges*
-and *frīge* illustrate the prevocalic palatal in that
-paradigm [@Campbell1959, §§410, 648].
+\emph{*e.i.dī} was long.
 
 If final contraction took place before \emph{*i} could
 become a glide, \emph{*he.i} > \emph{*hē} would preserve
