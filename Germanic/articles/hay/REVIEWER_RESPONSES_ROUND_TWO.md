@@ -392,7 +392,8 @@ to discriminate. Those additions are not needed to state the present
 hypothesis accurately, and the reports themselves do not require them
 as conditions of acceptance.
 
-The publication receipt records the final source identity, structural
+The [publication receipt](research/comparative-memoranda/Hay_implementation_receipt.md#second-round-adjudication-and-publication)
+records the final source identity, structural
 and scope checks, unchanged evidence, PDF build and rendered inspection.
 No production CAPR inputs or frozen derivational outputs have been
 changed.

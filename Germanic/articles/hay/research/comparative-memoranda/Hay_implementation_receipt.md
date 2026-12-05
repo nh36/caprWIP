@@ -324,3 +324,149 @@ probes and the standalone publication build: no new scientific
 compilation, fixture, sweep, concurrency change or production-runtime
 certification. Production CAPR, frozen computational evidence and SC050
 are unchanged; no Nathanification was undertaken.
+
+## Second-round adjudication and publication
+
+**Reviewed publication:** `004b433f20127fca150659087a9bc95ee2c59d79`.
+The [round-two adjudication](../ROUND_TWO_ADJUDICATION.md) records the
+independent decisions and bounded source checks. The
+[new replies](../../REVIEWER_RESPONSES_ROUND_TWO.md) address each
+reviewer separately, including recommendations not adopted or deferred.
+The first-round reports, responses and adjudication remain historical
+records, not silently rewritten versions of the present assessment.
+
+### Substantive before-and-after account
+
+| Area | Before | Revised argument and allocation |
+|---|---|---|
+| Comparative standing | Replies conceded more than some manuscript formulations made clear. | The abstract, thesis, charter conclusion and synthesis retain affirmative direct survival but explicitly distinguish it from a preferred ancestry. The protected history is the stronger comprehensive account. |
+| Reconstructive premise | Fulk's objection was recognized, but lack of a complete rival paradigm could appear to answer it. | The article explicitly investigates the consonantal reconstruction conditionally; an inherited diphthong changes the input. Late retention of consonantal *j* after labial resolution is an additional undated assumption. |
+| Received account and scope | Simplex replacement and replacement across the lexical family could be conflated. | Ringe–Taylor's account concerns the regional simplex; compound survival can extend it without refuting it. Early fossilization, later composition and protected formation have different consequences. |
+| Gliding | “Restoration” could blur continuity and mechanism; long gliding had one prominent representation. | Adjacency motivates proposed desyllabification; *j > i > j* describes continuity within the direct stem, not etymological conditioning. Lengthening remains additional. Contraction has the stronger comparative basis without ‘hay’ as the target. |
+| Regional history | The regional paragraph largely repeated quality and quantity results. | It now states the extra historical commitment: differential substitution or continued alternants through mutation followed by regional selection. No dialect boundary or gliding interval is dated. |
+| Comparative morphology | Dutch ‘district’ mainly qualified the mass-noun argument. | Gothic alternations and Dutch doublets foreground paradigmatic generalization, lexical differentiation and protected-type onomastic *Gooi*. *Nachtschade/schaduw* adds a closer semantic-isolation comparison. English alternatives and counterexamples remain. |
+| Quantitative evidence | Full tables and verification categories occupied the main narrative; Appendix A was inadequately identified with the census's authority. | Unchanged Tables S1–S2 and the complete occurrence/accent records are public in the supplement. Prose retains 2/2 against 1/26, the 1/14 long-root comparison, missing matched long control, and diagnostic datives. Farman's inference is explicitly conditional on a quantitative acute. |
+| Conclusion | Conditional historical consequences predominated. | It first states the achieved conditional derivation to hiatus and the resulting location of the substitution question, then the positive hypothesis, then its unestablished historical consequences. |
+| Exposition | Repeated donor cautions, research prompts and minor subdivisions obscured the argument. | Shorter opening, attestation framing, quantity discussion and ‘glee’ comparison; integrated §5; five main tables; no A/B2 headings. All previous citation keys and all seven scientific table bodies survive. |
+
+The Markdown source decreases from 11,652 to 10,631 whitespace-delimited
+tokens (about 8.8%). Excluding table rows and footnote-definition lines
+gives 8,163 to 7,501 (about 8.1%); neither measure is a count of typeset
+prose alone. These are descriptive checks, not editorial targets.
+The PDF decreases from 21 to 20 pages despite additional historical
+clarifications. The supplement preserves rather than deletes the
+relocated evidence.
+
+### Controlled checkpoints
+
+The upstream decision and supplement were committed first at `60311c6d`;
+`3e6d64fd` aligned abstract and thesis. Subsequent source-only increments
+record their immediate parent and authorized units in their commit
+messages:
+
+| Checkpoint | Scope |
+|---|---|
+| `c2aeb4f4` | P-trace-diverge, P-trace-end; precise legacy-header compatibility and focused guard tests. |
+| `9d8ada39` | P-tradeoff, P-substitution. |
+| `fa4a3ae4` | P-char-compound, P-char-close. |
+| `02d92b7e` | Citation-only correction to N-compounds. |
+| `5d5327cf` | P-hiatus-glide, P-hiatus-contract. |
+| `7a647ebb` | P-quantity-farman, P-quantity-quality. |
+| `744ca7b8` | P-morph-meal, P-morph-census. |
+| `dabf7e38` | P-morph-scope, P-morph-glee. |
+| `8e0201bf` | P-compare-forms, P-compare-regions. |
+| `60e90ab5` | P-compare-continental, P-compare-bed. |
+| `400addfc` | P-compare-failure, P-conclusion. |
+| `6c643460` | P-simplex-anchor, P-loss; stylistic consolidation. |
+| `f6558632` | P-hiatus-test, P-quantity-close; stylistic consolidation. |
+| `3bf4c05f` | P-char-phon, P-char-close; stylistic correction. |
+| `b6655d21` | Mechanical table references, supplementary links and §5 headings. |
+| `183a8fcc` | Governing-document synchronization and separate reviewer replies; manuscript unchanged. |
+| `5e610943` | Publication-only note-marker punctuation and article-local bracket boxing. |
+
+Each increment was checked and pushed before the next. No prose
+increment changed more than two substantive units. The PDF remained
+the reviewed baseline until this final publication.
+
+### Validation and exact publication identity
+
+**Final build source:** `5e61094349f221e3a1c6cbb5be69e80395a78f4b`.
+The publication commit containing this receipt and the PDF changes
+no manuscript, bibliography, filter or other build input.
+
+| Artifact | SHA-256 |
+|---|---|
+| Manuscript | `6acea75f48512efc357a1d4d85e314f8867644744eed04e5d478ca8fb6df98bb` |
+| Article-local angle filter | `15b80d667eb2f3051a7431a2abace47554659f728981d31bb0a69041215903a8` |
+| Article bibliography | `4032b3378f69a916397275470552e9534f1ee3564c87c4ae5ed91e642d411cd4` |
+| Corresponding PDF | `1220783f45c7618058bae0aeb9aa6aa4f5bb31d081145edb9fe2b9fe40a1d3f3` |
+
+- **Structure and scope:** 70 historical IDs, 10 complete R0–R9 blocks,
+  46 implemented paragraph anchors and 28 apparatus items. Each
+  immediate-parent scope and the cumulative authorized scope against
+  `004b433f` pass. Negative controls reject an out-of-scope opening
+  change and a return to a pending unit.
+- **Preservation:** every scientific cell in all seven original tables
+  is unchanged; the two relocated bodies match Supplement S1/S2
+  exactly. Only the documented Table 1 header labels differ.
+  All previous citation keys remain. The occurrence and accent data,
+  article bibliography, derivations, frozen baseline and experiments
+  are unchanged.
+- **Counts:** reproduced 127 records, 123 counted occurrences, 66
+  separately checked (54 edition, one apparatus, 11 image), 57 corpus
+  readings, 60 checked ninth–eleventh-century occurrences and 36
+  checked case assignments. The closest Farman comparison reproduces
+  1/26 and the full selected short group 1/53. These checks are not
+  new collation or evidence of statistical independence.
+- **Dependency sensitivity:** eight withdrawal checks cover lexical
+  rejection, shared C01 failure, each gliding variant separately,
+  both gliding variants together, each necessary H2 premise, and
+  loss of all formulated direct-simplex routes. Shared C01 failure
+  removes both composition and simplex claims; loss of the lexical
+  identification does not remove the independent simplex argument.
+  Either-groups fail only when all alternatives fail. The tests do
+  not turn supporting edges into prerequisites or certify history.
+- **Focused tests:** `python3 -m pytest -q --validation-mode=portable
+  Germanic/tests/test_hay_exposition.py`: four passed. Three protect
+  the exact header migration and reject altered scientific/header
+  content; one exercises actual Pandoc conversion across a hyphen,
+  emphasis and escaped content.
+- **Build:** `bash Germanic/articles/hay/build_article_docker.sh`
+  completed with zero unresolved references and no missing-glyph
+  warning. Intermittent Pandoc ticker diagnostics did not prevent
+  either output. Five main tables, both pinned supplementary links,
+  page continuity and the cited bibliography were checked.
+- **Visual inspection:** rendered and reviewed all 20 pages at 110 dpi,
+  including tables, manuscript/reconstructed notation, complete notes,
+  references and the revised conclusion. Inspection found a detached
+  closing bracket after ⟨hei-⟩ and adjacent notes 6/7. The final
+  article-local repair keeps bracketed spellings unbroken and separates
+  the note markers. The rebuilt page 4 was inspected individually;
+  the other 19 page images are pixel-identical to those already reviewed.
+
+**Validation-cost entry:** four small article-local tests, including
+one short host-Pandoc conversion; no scientific compilation, enlarged
+fixture, sweep, rebuild fixture or runtime-concurrency change. The
+existing canonical publication build was repeated only after the
+observed layout repair. The initial default pytest preflight stopped
+on an unavailable Meillet holding; the targeted checker/filter tests
+then ran explicitly in portable mode. Neither those tests nor the
+standalone publication lane certify original holdings or fresh Foma
+execution. This article is not consumed by the production book or
+scientific artifact graph, so no production-runtime certification
+or general artifact regeneration was undertaken.
+
+### Outstanding historical questions and stopping point
+
+The consonantal input and labial resolution, Kentish stem ancestry and
+formation date, final gliding and its chronology relative to ‘river’,
+early Anglian quantity, Farman's accent/digraph conventions, palatal-only
+renewal and the distribution of surviving alternants remain open.
+Continental singleton ancestry remains a separate chronological question.
+Wallenberg and Dal acquisition, the uncollated Farman folios and the
+remaining Evesham/Charlton checks have not been promoted to completed
+work; see [UNRESOLVED.md](../../UNRESOLVED.md).
+
+Production CAPR, frozen scientific inputs and SC050 are unchanged.
+No Nathanification was undertaken. The revision is complete and stops
+for scholarly review; it does not initiate another research campaign.
