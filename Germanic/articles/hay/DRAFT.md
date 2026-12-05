@@ -1140,22 +1140,26 @@ Latin *fēnī* [@Wadstein1899, p. 96 l. 15]; it is not a direct
 attests an ungeminated form outside West Germanic; it cannot
 show that a West Germanic direct form escaped gemination.
 
-Dahl changes the input rather than merely the ordering.
-He treats the material before \emph{*j} as a diphthong and
-does not posit gemination in this English class. In his
-account the diphthong differentiates before \emph{*j}
-becomes final. He allows the inflected forms to preserve or
-restore the final palatal; his derivation of the direct
-singular shows loss after umlaut and subsequent restoration.
-His account of the vowel is not a development through \emph{*he.i}, and
-his account of the whole form is not analogy-free
-[@Dahl1938, pp. 81–86, 97]. A similar \emph{*auj} shape in
-Ringe and Taylor results from resolution of a geminated
-sequence, not from an inherited diphthong
-[@RingeTaylor2014, pp. 53, 173]. Convergence on that shape
-does not decide between the reconstructions. The comparison
-of the two orders here remains conditional on consonantal
-\emph{*wj}.
+Dahl instead changes the input. His diphthong differentiates
+before \emph{*j} becomes final, without gemination in this
+English class. His direct singular nevertheless loses the
+palatal after umlaut and restores it; the inflected forms
+could preserve or restore it. This is neither a development
+through \emph{*he.i} nor an analogy-free history
+[@Dahl1938, pp. 81–86, 97]. Ringe and Taylor reach a similar
+\emph{*auj} through reversible gemination, not an inherited
+diphthong [@RingeTaylor2014, pp. 53, 173].
+
+Fulk's later objection gives the reconstructive disagreement
+present force (Section 1.2). His expected retention of the
+labial in ‘strew’ challenges the resolution assumed in the
+table; conversely, his alternative must accommodate the
+continental labial forms. He explicitly notes the contrast
+between Old English *hieg*, Old Saxon *hōi* and geminated
+Old High German *houwi* [@Fulk2018, p. 128 §6.15 n. 2].
+Those remarks do not supply a complete alternative paradigm
+for ‘hay’. They do show why changing the reconstruction is
+not equivalent to changing only the apocope order.
 
 <!-- P-compare-bed -->
 
@@ -1189,6 +1193,12 @@ themselves secure the vernacular case, and the evidence
 does not date nasal apocope in every West Germanic variety
 [@Stiles2013, pp. 15–16; @RingeTaylor2014, pp. 44–47;
 @Boutkan1995, pp. 211–212, 435–436].[^bed-glosses]
+
+Fulk likewise treats *mene*, *beti* and the relation between
+*hyse* and *hysses* as evidence for earlier ungeminated direct
+forms [@Fulk2018, p. 153 §7.11 n. 5]. His objection to the
+labial history therefore cannot be transferred into an
+objection to early apocope as such.
 
 [^bed-glosses]: The [*Althochdeutsches Wörterbuch*, I, cols. 935–937, s.v. *betti*](https://awb.saw-leipzig.de/?sigle=AWB&lemid=B00752) indexes *peti* with Latin *stratum* (Steinmeyer–Sievers, *Die althochdeutschen Glossen*, II, p. 221, l. 60; Munich, Clm 18550a, fol. 154v, l. 22), *beti* with *area* (IV, p. 228, l. 15), and *bedi* with *culcitram* (Paulus, *Historia Langobardorum*, 1878 edition, p. 144, l. 4, apparatus p). These are edition-based readings: *peti*, in particular, is the editorial rendering of *p&i*, not a diplomatic transcription.
 
