@@ -810,33 +810,38 @@ the direct West Saxon history does not predict.
 
 <!-- P-morph-meal -->
 
-Dutch ‘hay’ provides the closest comparative case for the
-opposite direction. Van Bree derives *houwe* from uninflected
+Dutch ‘hay’ provides the closest comparison. Gothic
+*hawi : haujis* and *gawi : gaujis* already show the
+contrasting stem syllabifications; Van Bree relates them
+to Dutch *houwe : hooi* ‘hay’ and *gouw : Gooi* ‘district’.
+He derives *houwe* from uninflected
 \emph{*hawi} after reduction and loss of \emph{*i}, and
 *hooi* from the protected stem \emph{*hauj-} through \emph{*ōj}
 [@VanBree1987, p. 141 §28.4]. The *Middelnederlandsch
 Woordenboek* distinguishes direct *houw* from inherited
 inflected *hooyes/hooye* and records extension of the direct
 shape, as in inflected *howes* [@MNWHouwe, s.v. *houwe* I,
-*Geneesk. Handb.* 93r]. Standard Dutch *hooi* shows the eventual success of the
-inflected stem there, not in every dialect. Van Bree pairs
-\emph{*gawi > gouw} ‘district’ with \emph{*gauj- > Gooi}
-on the same page. This non-mass comparison confirms the
-structural relevance of contrasting stems without making mass
-semantics their explanation. Like Old High German *hewi/houwi*,
-these doublets do not decide whether the singleton originally
-escaped gemination (Section 6).
+*Geneesk. Handb.* 93r]. Standard Dutch *hooi* reflects
+generalization of the inflected stem there, not a demonstrated
+reversal within one dialect.
 
-Old English *melu/meolu* ‘meal, flour’ beside genitive
-*melwes/meolwes* offers a comparable directional question.
-Ball and Stiles derive broken *meolw-* in the inflected
-stem, then infer outward extension of frequent direct *melu*
-before back-mutation. The renewed *melw-* could subsequently
-support *melu* against regular direct *meolu*. Luick and
-Sievers–Brunner instead derive direct *melu* from inflected
-forms unaffected by back-mutation. The distribution does not
-choose between them independently of the proposed breaking
-chronology [@BallStiles1983, p. 18, §4.3;
+Such doublets can become lexical, semantic or geographical
+variants rather than remain alternants in one paradigm.
+The name *Gooi* preserves the protected-type outcome: names
+need not favour direct stems. The non-mass noun also shows
+that mass semantics is not the cause of the alternation.
+This is evidence for contrasting stems and their subsequent
+differentiation, not for outward levelling in every pair or
+for a particular date of West Germanic gemination (Section 6).
+
+The English mass nouns offer a less direct comparison.
+For *melu/meolu* ‘meal, flour’ beside *melwes/meolwes*,
+Ball and Stiles infer outward extension of frequent direct
+*melu* into broken *meolw-* before back-mutation; renewed
+*melw-* could then support *melu* against regular *meolu*.
+Luick and Sievers–Brunner instead derive *melu* from inflected
+forms unaffected by back-mutation. The choice depends on
+the breaking chronology [@BallStiles1983, p. 18, §4.3;
 @SieversBrunner1965, §110.1].
 
 For ‘fat’, their early Épinal–Érfurt dative *smeruui*
@@ -882,28 +887,15 @@ nor normalization identifies a donor in the record.
 
 <!-- P-morph-census -->
 
-The earliest secure direct forms are endingless under
-either history, and the sample yields no secure genitive
-or plural (Table 6). The surviving contrast is between
-overt and endingless datives.[^morph-counts]
+The collected 123 occurrences yield no secure genitive or
+plural. Of 51 case assignments, 47 are direct singulars and
+four datives; 36 have separate edition, apparatus or image
+checks. The preponderance of direct forms cannot measure
+prehistoric frequency in these restricted, often textually
+related contexts.[^morph-counts] For stem history the important
+contrast is between overt and endingless datives.
 
-| Syntactic classification | All | Verified | 9th–11th c. verified | Earliest secure dated verified witness |
-|----------------------|-------:|----------:|--------------:|--------------------------------------|
-| Nom. sg. | 2 | 2 | 2 | Late 10th c., Aldred *heig* and Owun *heg*, Jn 6:10 |
-| Acc. sg. | 45 | 30 | 29 | 9th c., Vespasian *heg*, e.g. Ps 103:14 |
-| Dat. sg., endingless | 1 | 1 | 1 | 11th c., Colloquy *mid hig* |
-| Dat. sg., overt | 3 | 3 | 3 | Mid-11th c., Paris *hege*, PPs 101:4, 101:9, 102:14 |
-| Uncertain case | 68 | 26 | 22 | 9th c., Vespasian comparisons |
-| Isolated glossary equivalent | 4 | 4 | 3 | Cleopatra A.iii, late 10th/early 11th c. |
-| Total | 123 | 66 | 60 |  |
-
-: Simplex occurrences by grammatical function. Verification comprises separate checks of editions, apparatus or manuscript images. Unverified readings and case assignments follow the corpus contexts in Appendix A.
-
-The preponderance of direct singulars does not measure
-prehistoric case or stem frequency: the contexts are restricted
-and many witnesses are related.
-
-[^morph-counts]: Each manuscript occurrence counts once, including dependent texts; two duplicate glossary editions and two editorially supplied Vitellius readings are excluded. Of 123 occurrences, 66 were separately verified, including 60 in ninth- to eleventh-century witnesses and 11 inspected in manuscript images. The other 57 follow corpus contexts. Of 51 case assignments, 47 are direct and four are datives; 36 were separately verified. Grouping by text or gloss yields 24 source groups, 19 verified. The related John glosses, copies of the *Dialogues*, and copies of the West Saxon Gospels each count as one group; even separately grouped Psalters may share material through transmission.
+[^morph-counts]: The [supplementary evidence, S2](https://github.com/nh36/caprWIP/blob/60311c6dd5f5b1b639f6f35b72bc97a4e8aec885/Germanic/articles/hay/SUPPLEMENTARY_EVIDENCE.md#s2-morphological-occurrences-and-textual-authority), provides the full concordance, counts, exclusions and source-status definitions. Of 123 counted occurrences, 66 were separately checked, including 60 in ninth- to eleventh-century witnesses and 11 against manuscript images; the other 57 follow corpus contexts. Appendix A is a parallel Psalter comparison, not the census's complete inventory.
 
 The three Paris Psalter forms *hege* are important because
 they attest a dative with an ending. At Pss 101:4 and 101:9
