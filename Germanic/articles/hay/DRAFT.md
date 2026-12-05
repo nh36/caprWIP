@@ -3,19 +3,18 @@ title: "Old English ‘hay’ and the scope of paradigmatic levelling"
 abstract: |
   Early nasal apocope allows the continental singleton forms of ‘bed’
   to be inherited, but is thought to require protected-stem substitution
-  in Old English ‘hay’. On a consonantal reconstruction, early loss gives
-  the direct singular an inherited mid vowel in \emph{*he.i}; late loss
-  instead gives a protected-type stem regularly. Ninth-century Kentish
-  *heiweg* is preferably read as ‘hay-road’. The same scribe's *dei*
-  clarifies the spelling, but not its quantity or stem ancestry.
-  Final gliding could produce a short or a compensatorily lengthened
-  nucleus; contraction followed by secondary palatal supply would
-  preserve only the source of the vowel. Neither continuation is
-  established, and palatal-less obliques of ‘river’ weigh against
-  uniform gliding. West Saxon high vocalism favours a protected source
-  under early loss. The Anglian evidence does not demonstrate transfer
-  of the vowel, but neither does it establish a regular alternative
-  or decide the chronology.
+  in Old English ‘hay’. On the consonantal reconstruction, early loss
+  gives the inherited direct singular \emph{*hei}, initially with
+  hiatus; late loss instead gives a protected-type stem regularly.
+  We propose that the direct stem survives in composition in Kentish
+  *heiweg* ‘hay-road’, and that some Anglian *heg* forms may continue
+  it through gliding of the final vowel. The palatal-less oblique of
+  ‘river’ tests the gliding account; relative chronology allowed the
+  two words different opportunities to resolve hiatus. West Saxon high
+  vocalism, by contrast, favours a protected stem. The Old English
+  forms need not reflect uniform replacement: composition and the
+  regional simplex constrain its scope in different ways, without
+  settling the order of nasal apocope and gemination.
 bibliography: ["../../../docs/refs.bib", "article_refs.bib"]
 reference-section-title: "References"
 header-includes:
@@ -94,11 +93,15 @@ with the outcome of the unremodelled stem
 
 <!-- P-thesis -->
 
-The question is how far the Anglian form requires substitution.
-Regular development can be established as far as hiatus.
-Beyond it, the origin of the vowel must be tested separately
-from that of the palatal: even if the latter were supplied
-from the paradigm, the former could be inherited.
+We propose that the inherited direct stem survived in the Kentish
+compound. This is a claim about its ancestry, not a reading of
+⟨hei⟩ as a phonetic transcription. Independently, some Anglian
+simplex forms may continue the same stem if inherited final
+\emph{*i} became /j/. Even if the palatal was supplied later,
+the vowel could still be inherited. West Saxon high vocalism
+favours protected-stem material. The question is therefore not
+whether the protected stem can account for the Old English forms,
+but where it is needed and what that implies for early apocope.
 
 ## 1.2 The two regular derivations
 
