@@ -1067,9 +1067,8 @@ the ungeminated member was inherited without gemination or
 was secondary. Nor do they establish which way English
 levelled. The Old Saxon gloss ⟨hógias⟩ renders genitive
 Latin *fēnī* [@Wadstein1899, p. 96 l. 15]; it is not a direct
-*hōi* token. Gothic *hawi* supports the comparative input and
-attests an ungeminated form outside West Germanic; it cannot
-show that a West Germanic direct form escaped gemination.
+*hōi* token. The Gothic alternation discussed in Section 4.1
+does not date the West Germanic changes.
 
 Dahl instead changes the input. His diphthong differentiates
 before \emph{*j} becomes final, without gemination in this
@@ -1081,16 +1080,16 @@ through \emph{*he.i} nor an analogy-free history
 \emph{*auj} through reversible gemination, not an inherited
 diphthong [@RingeTaylor2014, pp. 53, 173].
 
-Fulk's later objection gives the reconstructive disagreement
-present force (Section 1.2). His expected retention of the
-labial in ‘strew’ challenges the resolution assumed in the
-table; conversely, his alternative must accommodate the
-continental labial forms. He explicitly notes the contrast
-between Old English *hieg*, Old Saxon *hōi* and geminated
-Old High German *houwi* [@Fulk2018, p. 128 §6.15 n. 2].
-Those remarks do not supply a complete alternative paradigm
-for ‘hay’. They do show why changing the reconstruction is
-not equivalent to changing only the apocope order.
+Fulk's expected retention of the labial in ‘strew’ challenges
+the resolution assumed here, even without a complete alternative
+paradigm for ‘hay’. He explicitly contrasts Old English *hieg*,
+Old Saxon *hōi* and geminated Old High German *houwi*
+[@Fulk2018, p. 128 §6.15 n. 2]. The present argument is thus
+a reassessment within the consonantal reconstruction. Adopting
+an inherited diphthong would remove its starting derivation
+through \emph{*hawi}, not merely choose the other apocope
+column. Dahl's later palatal restoration is his particular
+solution, not a requirement of every diphthongal reconstruction.
 
 <!-- P-compare-bed -->
 
@@ -1101,14 +1100,13 @@ applied. For ‘bed’ and ‘net’ the two orders give
 against \emph{*nett}, while protected cells such as
 *bedde* and *nette* supply doubled comparanda under either
 order. In ‘kin’, early \emph{*cyne} contrasts with late
-\emph{*cyn}: the late model creates a geminate but shortens
+\emph{*cyn}: the late history creates a geminate but shortens
 it in final position. The attested *cynn/cyn* variation
 cannot be replaced by a single predicted nominative spelling.
 ‘Hue’ gives early \emph{*hī} against late \emph{*hīew},
 with protected \emph{*hīewes} in both; the variation
 *hiewes/hiwes* and recorded *hīwe* caution against identifying
-every protected form with the model's reconstruction. These are
-cell comparisons, not a tally of regional outcomes
+every protected form with the reconstruction
 [@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23].
 The converse test needs ungeminated
 forms whose ancestry can be established independently.
@@ -1129,7 +1127,12 @@ Fulk likewise treats *mene*, *beti* and the relation between
 *hyse* and *hysses* as evidence for earlier ungeminated direct
 forms [@Fulk2018, p. 153 §7.11 n. 5]. His objection to the
 labial history therefore cannot be transferred into an
-objection to early apocope as such.
+objection to early apocope as such. More specifically, he
+rejects Boutkan's identification of early \emph{*-a(z)} loss
+with the much later loss of \emph{*-i}, which survived to
+condition umlaut. That independently weakens Boutkan's
+secondary account; it does not by itself date nasal
+\emph{*-ą} loss.
 
 [^bed-glosses]: The [*Althochdeutsches Wörterbuch*, I, cols. 935–937, s.v. *betti*](https://awb.saw-leipzig.de/?sigle=AWB&lemid=B00752) indexes *peti* with Latin *stratum* (Steinmeyer–Sievers, *Die althochdeutschen Glossen*, II, p. 221, l. 60; Munich, Clm 18550a, fol. 154v, l. 22), *beti* with *area* (IV, p. 228, l. 15), and *bedi* with *culcitram* (Paulus, *Historia Langobardorum*, 1878 edition, p. 144, l. 4, apparatus p). These are edition-based readings: *peti*, in particular, is the editorial rendering of *p&i*, not a diplomatic transcription.
 
