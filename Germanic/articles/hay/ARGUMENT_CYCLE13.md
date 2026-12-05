@@ -113,6 +113,36 @@ it does not depend on the glossary identification (Campbell §237.1b;
 Ringe & Taylor pp. 259–260, 318). E31's independent support for
 *w*-loss is unchanged, as are the timing and scope limits of E14.
 
+## Publication revision: quantity and the scope of the inference
+
+| ID | Proposition, basis and status | Assumption, counterevidence and consequence of rejection |
+|---|---|---|
+| E41 | Opalińska 2004:239–247 distinguishes an inherited suffix-vowel mora from one assigned to a sonorant at an intermediate level. **Analytical distinction, not two recoverable dates.** | The sonorant lengthening itself is challenged by Goering 2026 §§3–8. Neither case shows a surviving final glide coexisting with added nuclear length. |
+| E42 | Mosionek–Zembrzuski 2019:8–12, 17–21 preserve the count in prevocalic gliding by placing weight on an internal coda; the final consonant is nonmoraic under their Nonfinality. **Model assumptions and scope.** | The dating and domain of this restriction in ‘hay’ are not independently established; preservation of the count does not establish the same association or history. |
+| E43 | H1b retains the melody of final *i* as *j* and, if *i* was still moraic, its mora in a long first nucleus. **New hypothesis, no matched independent application.** | Requires both donor weight and independently plausible reassociation before contraction. Long vowel plus glide is also compatible with H2–H4. |
+| E44 | The reconstructed ‘river’ oblique is adverse to both uniform H1 variants; a lexicalized compound might instead alter the domain of Nonfinality. **Conditional comparison.** | Neither different source of final *i* nor spelling identifies a prosodic difference. S 332 and *furlang* do not independently date the respective boundaries. |
+| E45 | The dictionary's *hēah-weg* uses S 1196 itself; no independent matched opportunity occurs in the same-hand scope. **Lexical audit.** | The absence is not a frequency result. The Roman road positively supports the rival context, not a lexical gloss; *dei* supplies positive spelling evidence only. |
+| E46 | Herzfeld (1900:140 l. 3 and apparatus) reports B ⟨Tiges⟩ and C's rephrasing without the name. Rauer's online index identifies the two surviving witnesses for entry 147. **One edition-verified palatal witness, not two.** | The genitive in the weekday compound is not another case or a controlled intervening stage. Neither the direction of transfer nor preservation of quantity follows. |
+
+The relevant [source dossier and candidate comparison](research/MORAIC_HIATUS.md)
+distinguish the conditional predictions from historical evidence. The old
+H1 observations keep their original meaning: E25 is specifically H1a.
+H1 remains the parent; retained hiatus is a formal comparison, not a
+supported palatal-spelling branch. H2 still needs both E33 and E34.
+C10 distinguishes a demonstrated inherited vowel **at hiatus**, possible
+later histories, and an unestablished application to historical *heg*.
+Neither H1b's formal admissibility nor failure to prove H3 supports a
+positive claim of survival. C09's positive weakening remains conditional
+on independent support for at least one continuation in the relevant
+environment. H3–H5 are unchanged; long quantity rules out only
+unlengthened H1a at the relevant witness, and C11 needs a discriminator
+against secondary palatal supply and protected vocalism.
+
+| Variant | Necessary premises | Fit and historical status |
+|---|---|---|
+| H1a Short gliding | Final *i* becomes consonantal before contraction; the short nucleus survives; input weight is lost, already absent, or retained in a coda if historically licensed. | /ej/; no matched independent demonstration, and secure early length would exclude the unlengthened form locally. |
+| H1b Weight-preserving gliding | A still-moraic final *i* becomes consonantal before contraction and its mora reassociates to the first nucleus. | /eːj/; no matched historical witness. Independent length cannot distinguish this variant from H2, H3 or H4. |
+
 ## Dependency index
 
 **Required** entries are conjunctive; **Either** lists alternative branches
@@ -139,13 +169,15 @@ For reverse exposition links run the validator with `--trace ID`.
 | C01 | E01, E02, E03 | — | E30, E40 |
 | C02 | E01, E02, E04 | — | E20, E30, E40 |
 | C03 | E02, E04, E05 | — | E18 |
-| C04 | E06, E07 | — | E26, E27, E28, E35, E36 |
+| C04 | E06, E07 | — | E26, E27, E28, E35, E36, E45 |
 | C05 | C01, C04 | — | E08, E09, E10, E35, E36, C02 |
 | C06 | C01, E11, E12, E13, E14 | — | E25, E37, E38 |
 | C07 | E13, E15, E16 | — | E08, E24, E29 |
 | C08 | C02, E17, E18 | — | E19, E21, E22, E23 |
-| H1 | C01, E13, E25 | — | C05, C07, E37 |
-| H2 | C01, E33, E34 | — | C07, C08, E38, E39 |
+| H1 | C01, E13 | H1a, H1b | C05, C07, E37, E44 |
+| H1a | E25 | — | E42, E44 |
+| H1b | E43 | — | E41, E42, E44 |
+| H2 | C01, E33, E34 | — | C07, C08, E38, E39, E46 |
 | H3 | C03 | — | C07, C08 |
 | H4 | C02 | — | E20, C07 |
 | H5 | E16 | H1, H2, H3 | C07, C08 |
@@ -153,8 +185,8 @@ For reverse exposition links run the validator with `--trace ID`.
 | C11 | H1 | — | C05, C07, H2, H3, H4 |
 | C09 | C10, E20 | — | C05, C08, C11 |
 
-**Additional premises.** H1 requires gliding before contraction and no
-incompatible quantity discriminator at the locus; special ⟨g⟩ for retained
+**Additional premises.** Both H1 variants require gliding before contraction
+and no incompatible quantity discriminator at the locus; special ⟨g⟩ for retained
 hiatus is an unsupported reserve, not a second live branch. H2 requires
 final contraction **and** an accessible source and actual secondary
 supply of /j/ (neither entailed by E18–19); H3 requires actual

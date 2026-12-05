@@ -127,10 +127,13 @@ def load():
         if key != "C09":  # Its formulation is maintained, not assigned a new ID.
             conclusions[key] = []
     histories = rows(base, r"(H\d+)\s+.+", 2)
-    claims = evidence | conclusions | histories
+    variants = rows(historical, r"(H\d+[a-z])\s+.+", 2)
+    if unknown := {key[:-1] for key in variants} - histories.keys():
+        raise ValueError(f"unknown history variant parents: {', '.join(sorted(unknown))}")
+    claims = evidence | conclusions | histories | variants
     deps = {key: tuple(map(ids, cells))
-            for key, cells in rows(index, r"([ECH]\d+)", 3).items()}
-    for key in conclusions.keys() | histories.keys():
+            for key, cells in rows(index, r"([EC]\d+|H\d+[a-z]?)", 3).items()}
+    for key in conclusions.keys() | histories.keys() | variants.keys():
         if key not in deps or not any(deps[key][:2]):
             raise ValueError(f"{key}: missing necessary dependency")
     for key, groups in deps.items():

@@ -1,30 +1,21 @@
 ---
 title: "Old English ‘hay’ and the scope of paradigmatic levelling"
 abstract: |
-  Whether West Germanic gemination preceded nasal apocope determines
-  whether light neuter ja-stems geminated in the direct singular.
-  Potentially inherited continental singleton forms of ‘bed’ favour
-  considering early loss, but ‘hay’ appears to require an additional
-  analogy on that order. Late loss gives a protected-type stem
-  regularly; under early loss, Ringe and Taylor (2014) obtain it by
-  substituting the protected stem before i-umlaut, accounting for
-  both Anglian and West Saxon. Without substitution, regular
-  development reaches \emph{*he.i} at hiatus. The ninth-century
-  Kentish compound *heiweg* is preferably read as ‘hay-road’, although
-  the boundary may follow a Roman public road. The same hand writes
-  *dei* ‘day’, and probably wrote *hegforde* in a nearby meadow grant.
-  These comparisons make a palatal reading of ⟨hei⟩ intelligible
-  without establishing quantity, syllabification or stem ancestry.
-  Phonological parallels motivate desyllabification, which
-  would preserve both inherited components, or contraction with
-  secondary palatal supply, which would preserve only the source of
-  the vowel. The inherited oblique of ‘river’ weighs against uniform
-  final gliding, and the contraction account still needs an identifiable
-  source for the palatal. Neither continuation is established for
-  ‘hay’. West Saxon high vocalism favours a protected source under early loss,
-  but the earliest Anglian evidence does not require one. The
-  possibility of entirely regular survival remains open, and the
-  apparent additional objection to early apocope is diminished.
+  Early nasal apocope allows the continental singleton forms of ‘bed’
+  to be inherited, but is thought to require protected-stem substitution
+  in Old English ‘hay’. On a consonantal reconstruction, early loss gives
+  the direct singular an inherited mid vowel in \emph{*he.i}; late loss
+  instead gives a protected-type stem regularly. Ninth-century Kentish
+  *heiweg* is preferably read as ‘hay-road’. The same scribe's *dei*
+  clarifies the spelling, but not its quantity or stem ancestry.
+  Final gliding could produce a short or a compensatorily lengthened
+  nucleus; contraction followed by secondary palatal supply would
+  preserve only the source of the vowel. Neither continuation is
+  established, and palatal-less obliques of ‘river’ weigh against
+  uniform gliding. West Saxon high vocalism favours a protected source
+  under early loss. The Anglian evidence does not demonstrate transfer
+  of the vowel, but neither does it establish a regular alternative
+  or decide the chronology.
 bibliography: ["../../../docs/refs.bib", "article_refs.bib"]
 reference-section-title: "References"
 header-includes:
@@ -84,9 +75,7 @@ outcome by replacing direct \emph{*hæwi} with the stem
 derive both the high West Saxon and the mid Anglian reflexes
 [@RingeTaylor2014, pp. 53, 173, 246].
 If that substitution is necessary, ‘hay’ adds a historical
-requirement under early apocope that the late order does
-not have. The question is whether that apparent disadvantage
-can be removed or reduced.
+requirement under early apocope that the late order does not have.
 
 <!-- P-motivation -->
 
@@ -105,15 +94,11 @@ with the outcome of the unremodelled stem
 
 <!-- P-thesis -->
 
-The first question, then, is whether the inherited direct
-singular could have survived by regular sound change in early
-Anglian. If it did not, a second question is whether the vowel
-could still be inherited: contraction could preserve its source
-even if a palatal had to be supplied from another form. The
-high West Saxon vowels favour the protected stem under early
-loss, but the Anglian mid vowel need not have the same source.
-Either Anglian history would diminish the apparent disadvantage
-of early apocope without deciding the chronology.
+The question is how far the Anglian form requires substitution.
+Regular development can be established as far as hiatus.
+Beyond it, the origin of the vowel must be tested separately
+from that of the palatal: even if the latter were supplied
+from the paradigm, the former could be inherited.
 
 ## 1.2 The two regular derivations
 
@@ -318,12 +303,16 @@ written ⟨ei⟩. The ‘highway’ interpretation must additionally
 explain what became of the velar fricative of *hēah-* before
 the *w* of *weg* and how that development yielded a form
 written ⟨hei-⟩.
-Neither dictionary supplies such a local correspondence, and
-the charter comparison found no securely comparable
-ninth-century Kentish example. This does not make the required
-development impossible, but it does give ‘hay’ the better
-phonological comparison. The spelling alone does not determine
-the vowel’s quality or quantity.[^char-minor]
+The dictionary entry for *hēah-weg* cites this very token;
+*hēah-strǣt* has a different following consonant, and
+*hēan* from \emph{*hēahan} illustrates loss between vowels.
+The poetic phrase *ofer hēah wæter* retains the dorsal
+before /w/, but across a free word boundary [@BosworthToller1898,
+s.v. *hēah*, citing *Genesis* 1451]. The same-hand passages
+contain no securely identified matched
+opportunity, so their silence does not count against the
+development. The positive orthographic comparison is with
+*dei*, not with a known local reflex of *hēah-w-*.[^char-minor]
 
 [^char-minor]: An enclosure term is semantically possible but likewise has no demonstrated local ⟨hei-⟩ reflex [@Wager2017, pp. 169–174].
 
@@ -351,14 +340,8 @@ the choice of first element [@BrooksKellyCanterbury2013, pp. 747–752;
 
 <!-- P-char-verdict -->
 
-The topography supports both readings and cannot decide
-between them. The meadow context, *hegforde*, and other
-agricultural road names support ‘hay’. The same hand’s *dei*
-makes ⟨ei⟩ intelligible for a palatal in that word; there
-is no corresponding local comparison for the required
-reflex of *hēah-*. ‘Hay-road’ is preferable, not certain.
-Establishing the more likely lexeme would still not identify
-which historical stem supplied the first element.
+The meadow context, probable *hegforde*, and *dei* favour
+‘hay-road’. The Roman road makes ‘highway’ a serious rival.
 
 <!-- P-char-compound -->
 
@@ -382,6 +365,15 @@ followed \emph{*j}, it could preserve the environment for
 gemination. That history would require evidence of the connector,
 the age of the compound and the subsequent loss of the vowel.
 Neither *heiweg* nor the hay-house forms preserves such a connector.
+
+Even without a connector, the end of a first member need not
+be the end of a prosodic word. In Opalińska's analysis of
+*furlang*, integration changes the context for dorsal loss
+but not the weight of the retained coda [@Opalinska2004, pp. 247–248
+nn. 15–16]. A first-member glide could likewise be nonfinal in
+an integrated word; this depends on the date and degree of
+integration. Neither the spacing of *heiweg* nor comparison
+with *hegforde* identifies that prehistoric domain.
 
 A protected stem could also give ⟨hei⟩. Kentish *ċēgan* ‘call’
 independently illustrates a mid-vowel outcome of
@@ -411,13 +403,7 @@ continue the Kentish form. Neither Worcester nor the later Middle
 English variants supplies another Old English attestation of ⟨hei⟩
 [@MiddleEnglishDictionaryHei, s.v. *hei*].
 
-The early correspondence calls for explanation, but it does
-not establish short quantity, retained hiatus or descent
-from the inherited direct singular. A compound can preserve
-a stem shape without revealing its grammatical source.
-To investigate the survival of the inherited direct singular
-more directly, we turn to simplex attestations in which the
-grammatical function of the noun can be established.
+The grammatical test instead requires case-assigned simplex forms.
 
 [^early-hei]: The comparison covered the *híg/hég* and road-name entries, the principal glossary loci, and the Kentish road comparanda [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61].
 
@@ -646,30 +632,40 @@ account for the letters in the Anglian simplex.
 
 <!-- P-hiatus-glide -->
 
-The second vowel could instead have become a glide. Hogg
-reconstructs \emph{*kla.wu} > \emph{*kla.u} > \emph{*klau}
-in the history of Old English *clēa* ‘claw’: after loss
-of \emph{*w}, the formerly unstressed vowel joined the
-preceding nucleus rather than disappearing. The plurals
-*cnēo* ‘knees’ and *trēo* ‘trees’ provide related comparisons
-in his account [@HoggGrammar1992, §3.19]. Those outcomes
-continue established back-vowel diphthong types. The proposed
-front-vowel development need not extend the diphthong
-inventory: /ej/ consists of a stressed mid vowel and a
-consonantal palatal glide, a structure Old English already
-had in words such as *weġ* ‘way’.[^hiatus-controls]
+Loss of syllabicity need not entail loss of the second vowel's
+melody. Hogg's \emph{*kla.wu} > \emph{*kla.u} > \emph{*klau}
+‘claw’ illustrates incorporation into the nucleus, as do
+*cnēo* and *trēo* in his account [@HoggGrammar1992, §3.19].
+Neither incorporation nor the accepted back-vowel diphthongs
+demonstrate formation of a final consonant. Conversely, *weġ*
+illustrates the consonantal structure /ej/ with a different
+historical source.[^hiatus-controls]
 
-The comparison motivates \emph{*he.i} > \emph{*hej}:
-fully unstressed final /i/ after stressed short /e/
-could lose syllabicity after \emph{*w}-loss, provided
-contraction had not already eliminated the sequence.
-The structural precedent and the ordinary reading of ⟨heg⟩
-give this proposal independent motivation and an attested
-target, respectively. Neither settles whether it operated
-with these front vowels in final position, whether it
-preceded contraction, or in which varieties it occurred.
+[^hiatus-controls]: Campbell's loanwords illustrate prevocalic gliding. Metrical synizesis need not represent ordinary syllabification [@Campbell1959, §§512, 553–557].
 
-[^hiatus-controls]: Campbell’s loanword examples concern gliding before another vowel; his metrical synizesis examples need not reflect ordinary lexical syllabification [@Campbell1959, §§512, 553–557]. Vespasian ⟨siem⟩ supports persistence, not the proposed desyllabification: its second vowel is not the high vowel posited for ‘hay’.
+If the stranded palatal had become a full short vowel, the
+two nuclei can be analysed as bearing one mora each. With a
+nonmoraic final consonant, \emph{*hej} (H1a) would lose the
+second mora. Mosionek and
+Zembrzuski's analysis of *nerian* preserves the mora count
+instead: /i/ becomes an onset glide and the preceding /r/
+becomes a moraic coda [@MosionekZembrzuski2019, pp. 8–12].
+Neither structural condition holds in the free monosyllable
+‘hay’. The ban on a moraic word-final consonant is itself
+an analytical assumption, not a demonstrated restriction of
+the relevant early dialect.
+
+A second possibility, \emph{*he.i} > \emph{*hēj} (H1b),
+retains the melody of /i/ in consonantal /j/ and its mora in
+the preceding vowel. This separates segmental survival from
+weight preservation. The reassociation is analogous in
+prosodic terms to Opalińska's analysis of *feoh/fēos*, in
+which the suffix vowel, not the lost dorsal, donates weight
+to the root [@Opalinska2004, pp. 239–242]. There the donor's
+melody disappears; neither study provides a historical example
+of both a retained vowel-derived final glide and an independently
+lengthened preceding vowel. The short or long gliding outcomes
+are distinct hypotheses, not two attestations of one law.
 
 <!-- P-hiatus-contract -->
 
@@ -735,7 +731,8 @@ with the Anglian outcome [@BrooksKellyCanterbury2013,
 pp. 753, 756–757].
 
 The absence of a written palatal in ‘river’ weighs against
-uniform final gliding if the inherited oblique is right.
+both short and weight-preserving final gliding if either
+is taken as uniform and the inherited oblique is right.
 The two hiatuses need not have arisen together. In ‘prepare’,
 loss of \emph{*w} before unstressed \emph{*i} bleeds general
 syncope; the dorsal in ‘cover’ is retained where prior
@@ -743,13 +740,13 @@ syncope made it preconsonantal. This independently places
 ordinary intervocalic dorsal loss later than the creation
 of hiatus by \emph{*w}-loss, but does not place gliding in
 the interval between them [@RingeTaylor2014, pp. 258–261,
-313–318]. Consonantalization of a syllabic front vowel
-before another vowel, as in Campbell’s account of *frīgne*,
-and incorporation of the second vowel into a nucleus, as in
-‘claw’, ‘trees’ or neuter ‘three’, establish different
-processes, not a second example of final short
-\emph{*e.i} becoming /ej/ [@Campbell1959, §410;
-@HoggGrammar1992, §3.19; @RingeTaylor2014, pp. 174–175].
+313–318]. The two sources of unstressed /i/ could have had
+different prosodic histories, but neither the morphology nor
+the spellings independently support such a difference at the
+point of resolution. Campbell's ‘free’ comparison is not
+final gliding either: *frīgne* has *-gn-*, whereas *frīges*
+and *frīge* illustrate the prevocalic palatal in that
+paradigm [@Campbell1959, §§410, 648].
 
 If final contraction took place before \emph{*i} could
 become a glide, \emph{*he.i} > \emph{*hē} would preserve
@@ -772,39 +769,20 @@ comparison in more detail.
 
 <!-- P-hiatus-result -->
 
-The early-apocope derivation supplies an inherited mid
-vowel at hiatus. Its subsequent fate is less certain.
-Desyllabification before contraction could preserve both
-inherited components as short /ej/. Contraction with
-secondary restoration could preserve the source of the
-nucleus in long /eːj/ while giving the consonant a
-different history. Protected-stem substitution also
-yields Anglian /eːj/, but requires the actual replacement
-of the direct stem, not merely the existence of a
-protected alternant. Failure to show an inherited source
-for the glide would not establish that the vowel was
-replaced. Conversely, retaining more inherited material
-is no substitute for evidence that final contraction and
-secondary supply of the glide both took place.
-
-These accounts differ in what would rule them out. An
-independent demonstration of length in a particular early
-witness would exclude unlengthened /ej/ as a direct
-explanation of that witness. Can the spellings and
-metrical evidence establish such a distinction?
+Long /eːj/ could thus contain an inherited palatal (H1b),
+a secondarily supplied one (H2), or two components from
+the protected stem. Independent length would exclude only
+unlengthened H1a at that witness. It would not identify the
+source of either component.
 
 ## 3.3 Orthography and vowel quantity
 
 <!-- P-quantity-test -->
 
-An independently long vowel in an early Anglian witness would
-rule out unlengthened /hej/ there, but would not distinguish
-contraction with glide restoration from protected-stem vocalism.
-Conversely, independent evidence for short /ej/ would count
-against both long-vowel histories as formulated. The macron in
-conventional *hēġ* is not such evidence: insofar as the length
-comes from deriving the form from the protected stem (Section 1.3),
-using the macron to establish that derivation would be circular.
+Independent short quantity would count against H1b and
+the other long-vowel histories as formulated. The macron
+in conventional *hēġ* is not evidence for the derivation
+on which that normalization rests.
 
 Vespasian ⟨heg⟩ and Northumbrian ⟨heg⟩ and ⟨heig⟩ accommodate
 a mid vowel plus /j/ without distinguishing /e/ from /eː/.
@@ -922,10 +900,11 @@ Saxon does not show that the Anglian vowel was borrowed too.
 
 <!-- P-quantity-close -->
 
-Metre does not settle the Anglian quantity. If the direct forms
-are monosyllables closed by /j/, the coda makes the syllable heavy
-even with a short vowel. A heavy lift therefore does not require
-a long nucleus. An inflected form might give a better test if
+Metre does not settle the Anglian quantity. In Old English
+verse a monosyllable closed by /j/ can occupy a heavy lift
+without independently establishing a long nucleus. That
+metrical convention is not proof of a moraic final /j/ at
+the earlier stage. An inflected form might give a better test if
 the intervocalic consonant begins the second syllable, leaving
 the first open. Consider Paris Psalter Ps 101:4 *ic eom hege
 gelic* ‘I am like hay’ and Ps 101:9 *and ic hege gelic* ‘and I
@@ -954,19 +933,11 @@ even if their Old English vowels differed in length. The
 agreement does not show that they were already alike
 [@Minkova2014, p. 178].
 
-The earliest Anglian spellings thus leave both short and long
-mid vowels open, and neither metre nor the later merger decides
-between them. Desyllabification remains a motivated account of
-a short inherited nucleus. Farman’s spellings favour length in
-his own gloss, not in Vespasian or Anglian generally. Contraction
-can account for an inherited long mid vowel if a secondary
-palatal was supplied; transfer from a protected stem can
-account for the same Anglian outcome and has positive support
-from the high West Saxon vowel under early apocope. Since the
-available quantity evidence cannot distinguish the two
-long-vowel histories, the next question is what independent
-grounds the noun’s morphology provides for transferring a
-stem or supplying the palatal alone.
+The evidence thus favours length locally in Farman, not
+necessarily in Vespasian or Anglian generally. It cannot
+distinguish the long-vowel histories. That leaves the
+morphological test: is there independent evidence for
+transfer of the whole stem or of the palatal alone?
 
 # 4. Historical morphology
 
@@ -1153,15 +1124,10 @@ order of appearance.
 
 <!-- P-morph-scope -->
 
-Survival of the inherited direct stem need not entail its
-extension. If its vowel did spread to the inflected stem,
-the dative could still retain *-e*. Conversely, an endingless
-dative such as *mid hig* could arise by loss of the ending
-without borrowing a direct stem. Paris *hege* therefore
-attests inflection, but written ⟨e⟩ does not distinguish an
-inherited direct mid vowel from a mid-vowel reflex of the
-protected stem. Neither dative establishes the donor or the
-direction of levelling.
+Neither overt nor endingless datives identify the direction
+of transfer: an innovating stem can retain *-e*, and a
+continuing stem can lose it. Written ⟨e⟩ does not distinguish
+inherited direct vocalism from a mid-vowel protected reflex.
 
 Transfer into the direct singular can itself have different
 scopes. Ringe and Taylor’s pre-umlaut substitution brings
@@ -1178,12 +1144,8 @@ not independent evidence that it happened in ‘hay’ or that
 a glide formed regularly from final /e.i/
 [@Wright1914, §270 and note, §357].
 
-The comparisons give reasons to consider either direction
-of levelling, but the reconstructed and attested cells do
-not tell us which way ‘hay’ was remodelled, if at all.
-The structurally comparable ‘glee’ provides a further test of how
-far a comparison can support consonantal re-formation
-without replacement of the nucleus.
+‘Glee’ offers a test for consonantal re-formation without
+replacement of the nucleus.
 
 <!-- P-morph-glee -->
 
@@ -1228,12 +1190,15 @@ sequence [@SieversBrunner1965, §130 n. 3, §173 n. 2,
 The written alternations are independently real: the
 *Pastoral Care* has *glige* in Hatton and *gligge* in
 Cotton in the same dative context (Sweet, p. 183.25);
-Exeter Book *gliwes* is a genitive with *w*. Likewise
-*Tīges* in the Sixtus entry of the *Martyrology* puts the
-palatal spelling in a genitive, beside the *w*-stem genitive
-in *Tīwesdæg* [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
-These distributions establish alternants, not the order
-in which they arose.
+Exeter Book *gliwes* is a genitive with *w*. In the
+*Martyrology* entry for Sixtus, the Cotton witness has
+⟨Tiges⟩ before ‘idol’; the Cambridge witness rephrases
+without the name [@Herzfeld1900Martyrology, p. 140 l. 3
+and apparatus]. Compare the genitival *Tīwes-* in the
+weekday name [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
+The variation therefore compares different settings for
+a genitive, not a donor and recipient cell or a dated
+change of consonant with independently unchanged quantity.
 
 Campbell’s account gives a reason to consider limited
 re-formation, not proof of the two steps that ‘hay’ would
@@ -1261,81 +1226,35 @@ weighing these histories against the spelling and phonology.
 
 <!-- P-compare-forms -->
 
-The earliest Anglian forms require a mid vowel and, on the
-ordinary reading of ⟨heg⟩ and ⟨heig⟩, a palatal glide.
-Their nominative or accusative use identifies the direct
-singular, but neither its written vowel nor the attested
-datives determine which stem supplied that vowel or how long
-it was. Kentish *heiweg*, if ‘hay-road’ as argued in Section
-2.1, supplies an exact written counterpart to the hiatus
-stage \emph{*he.i} reached under early apocope. It does not
-establish hiatus in pronunciation or identify a grammatical
-cell. The Anglian simplex remains evidence for the direct
-singular even if the charter compound is interpreted otherwise.
-
-Early apocope offers two ways to keep the inherited vowel.
-Desyllabification of final /i/ would yield short /hej/ and
-preserve both components without analogy. The comparison
-with *clēa* motivates the structural change, not its
-application to final /e.i/ (Section 3.2). This is a stronger
-regular-survival reading of ⟨heg⟩ than retained hiatus,
-which needs a use of ⟨g⟩ not independently established there.
-Alternatively, contraction to \emph{*hē} followed by
-secondary supply of /j/ would give long /eːj/ without
-replacing the nucleus. Neither step has been established
-for this form.
-
-The same long vowel and glide can have a protected-type
-history. Ringe and Taylor replace direct \emph{*hæwi}
-with protected \emph{*hēaj-} before i-umlaut (Section 1.3);
-they do not transfer the already developed Anglian vowel
-and glide at a later stage. A reconstructible donor and
-independently motivated cases of levelling make this a
-serious alternative. The datives do not establish that it
-occurred in Anglian. Late apocope gives the same protected-type
-outcome directly, without English stem transfer; the
-ungeminated continental forms raise a separate question
-(Section 6). And a single order of apocope and gemination
-need not entail identical subsequent histories in Anglian
-and West Saxon.
+The case-assigned Anglian simplex forms attest the direct
+singular with a mid vowel and, on the ordinary reading of
+⟨heg⟩ and ⟨heig⟩, a palatal glide. The simplex evidence
+stands even if *heiweg* is not ‘hay-road’. Under early
+apocope the gliding and contraction proposals differ in
+quantity and in the ancestry of the palatal (Section 3.2).
+Neither the letters nor the dative alternation distinguish
+those proposals from Ringe and Taylor's pre-umlaut
+substitution. Late apocope supplies a protected-type stem
+without requiring that transfer (Section 1.2).
 
 <!-- P-compare-failure -->
 
-If desyllabification did not operate in early Anglian final
-/e.i/, the analogy-free account loses its means of supplying
-the glide. This would not establish that the vowel was
-borrowed. The nonfinal contraction parallels give independent
-grounds for considering an inherited long vowel, but
-contraction must occur in the relevant final environment,
-and a source accessible at that time must actually supply
-/j/ without replacing the vowel. Campbell’s ‘glee’ comparison
-motivates a re-formation of that scope; it establishes
-neither event in ‘hay’. Neither a bare \emph{*hē} ‘hay’
-nor a contemporaneous, diagnostic alternation has been found.
-
-Paradigmatic uniformity provides independent grounds for
-whole-stem levelling, but the Anglian evidence does not
-require transfer of the donor’s vowel. This distinction
-rests on at least one inherited-vowel history remaining
-defensible. If desyllabification were excluded and either
-final contraction or secondary palatal supply failed, the
-positive case against obligatory replacement would be lost.
-The written evidence, the different regular predictions of
-the two orders and the limits of the quantity evidence
-would still stand.
+Failure of either gliding analysis says nothing by itself
+about the other, or about contraction. For contraction,
+neither a bare \emph{*hē} ‘hay’ nor a contemporary alternation
+demonstrating palatal transfer has been found. If no
+inherited-vowel continuation gains independent support in
+the relevant environment, the positive case against
+obligatory replacement remains conditional. That is not
+positive evidence for actual replacement.
 
 ## 5.2 Farman and West Saxon
 
 <!-- P-compare-regions -->
 
-The regional evidence weighs differently on these histories.
-In the earliest Anglian spellings the vowel is mid and its
-length remains open. Farman’s repeated use of the acute and
-⟨oe⟩ favours length in his gloss (Section 3.3). If independently
-confirmed, length would rule out unchanged short /hej/ for
-Farman, but not distinguish contraction with palatal supply,
-protected-stem substitution, or regular late apocope. His
-spellings date neither contraction nor levelling elsewhere.
+Farman's spelling favours length in his gloss (Section 3.3).
+This weighs against unchanged H1a locally, not against
+H1b or the other long-vowel histories.
 
 West Saxon ⟨hig⟩ and ⟨hyg⟩, by contrast, point to a high vowel.
 Neither direct continuation through \emph{*he.i} supplies that
@@ -1429,57 +1348,37 @@ does not date nasal apocope in every West Germanic variety
 
 [^bed-glosses]: The [*Althochdeutsches Wörterbuch*, I, cols. 935–937, s.v. *betti*](https://awb.saw-leipzig.de/?sigle=AWB&lemid=B00752) indexes *peti* with Latin *stratum* (Steinmeyer–Sievers, *Die althochdeutschen Glossen*, II, p. 221, l. 60; Munich, Clm 18550a, fol. 154v, l. 22), *beti* with *area* (IV, p. 228, l. 15), and *bedi* with *culcitram* (Paulus, *Historia Langobardorum*, 1878 edition, p. 144, l. 4, apparatus p). These are edition-based readings: *peti*, in particular, is the editorial rendering of *p&i*, not a diplomatic transcription.
 
-In ‘hay’, resolution of the labial-palatal sequence removes
-the corresponding surface test: the Anglian vowel is not
-itself a surviving geminate, and early direct development
-supplies a mid vowel independently. Even if the final
-palatal was supplied anew, the operation would not have to
-replace the vowel. That difference in scope is not a reason
-to prefer the account simply because it replaces less;
-each operation needs its own historical motivation.
-Rather, the independently motivated Anglian alternatives
-weaken an apparent objection to the same early order that
-can explain the continental singleton forms of ‘bed’ as
-inherited. The Kentish written match gives some corroboration
-to the early prediction, though a protected stem could also
-have supplied the first element of the compound (Section 2.1).
-The comparison turns on the ancestry of particular forms and
-the evidence for each development, not a tally of analogies.
+‘Hay’ lacks the equivalent consonant-count test: labial-palatal
+resolution obscures the earlier geminate contrast. Its apparent
+cost under early loss is whole-stem substitution. Regular
+development to \emph{*he.i} narrows that claim to the unresolved
+history after hiatus, rather than deriving the observed form.
+If an independently supported continuation preserved the vowel,
+the objection from Anglian ‘hay’ would lose force without making
+the continental singletons of ‘bed’ any more securely inherited.
+Until then, the two evidential burdens remain distinct.
 
 # 7. Conclusion
 
 <!-- P-conclusion -->
 
-Under early nasal apocope, regular development gives the
-inherited direct singular a mid vowel at the hiatus stage
-\emph{*he.i}. On the preferable reading ‘hay-road’, Kentish
-*heiweg* gives an exact written counterpart, not a record
-of its pronunciation or stem ancestry. The Anglian simplex
-forms independently admit an inherited source for their
-vowel. Desyllabification could preserve the whole stem;
-contraction followed by secondary palatal supply could
-preserve the source of the vowel alone. Both continuations
-have independent motivation in other environments, but
-neither has a matched historical demonstration.
-The palatal-less mutated oblique of ‘river’ weighs against
-a uniform final gliding rule. The independently defensible
-ordering of the two consonant losses does not date either
-resolution. The West Saxon high vowel gives particular grounds for
-protected vocalism under early apocope without making
-whole-stem replacement the only defensible Anglian history.
+The Canterbury evidence supplies two different comparisons:
+*dei* supports a palatal reading of *heiweg*, preferably
+‘hay-road’, while the same hand's *ee* ‘river’ records a
+palatal-less outcome. Neither comparison measures the inherited
+quantity in ‘hay’. West Saxon high vocalism favours a protected
+source if apocope was early; the Anglian mid vowel could instead
+continue the direct vowel reached regularly at \emph{*he.i}.
 
-A securely dated direct form with independent quantity
-evidence and a distinguishable protected alternant would
-help separate these histories. An independently dated
-development in the precise final hiatus environment would
-also change their relative standing. The potentially inherited
-continental singleton forms of ‘bed’ give independent grounds
-for considering early nasal apocope. The apparent necessity
-of a further substitution in ‘hay’ has weighed in the other
-direction. In Anglian, an entirely regular continuation remains
-possible; even with secondary palatal supply, the vowel could
-be inherited. These alternatives diminish that objection to
-early apocope without settling the relative chronology.
+The early chronology therefore presents an unresolved
+development after hiatus, not a demonstrated need to replace
+the direct vowel. Equally, no independent witness establishes
+short gliding, weight-preserving gliding or contraction with
+secondary palatal supply in the required setting. A securely
+dated direct form with independent quantity and a distinguishable
+protected alternant, or an independent example of final hiatus
+resolution, would narrow the choice. The continental ‘bed’
+evidence must still be judged on the ancestry of its singletons.
 
 # Appendix A. Parallel Psalter readings
 

@@ -33,7 +33,7 @@ the appendix. The source-bearing IDs resolve through the
 | N-glee | P-morph-glee | E19 | `glee-variants`: Brunner's ‘new’ and ‘glee’ compounds and the genitive variants. Keep the competing mechanisms, Campbell's cross-lexical model and both conditions on limited restoration in prose. |
 | N-doublets | P-compare-continental | E20, E30 | Proposed: supplementary comparative details and exact references, not the conditional nature of the stem identifications or Gothic's exclusion from West Germanic gemination. |
 | N-hiatus-spelling | P-hiatus-test, P-hiatus-retain | E13 | `hiatus-spelling`: doubtful Lindisfarne and glossary forms and Campbell’s vocalization comparisons. *Deg/dei* and *weig* establish ordinary glide spelling in prose; R6 retains the independent quantity question. |
-| N-hiatus-controls | P-hiatus-glide, P-hiatus-contract | E12, E14 | `hiatus-controls`: prevocalic loanword gliding, synizesis and the limits of *siem*. The principal conditioning limits of the glide and contraction comparisons remain in prose. |
+| N-hiatus-controls | P-hiatus-glide, P-hiatus-contract | E12, E14, E42, E43 | `hiatus-controls`: prevocalic loanword gliding and synizesis. Moraic candidate representations and ranking audit are in `research/MORAIC_HIATUS.md`; the historical distinctions remain in prose. |
 
 No separate supplement is presently necessary: Appendix A and Tables 2–7
 carry the public evidence at the needed resolution. Private holdings,

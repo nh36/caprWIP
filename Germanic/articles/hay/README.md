@@ -3,10 +3,10 @@
 **Status:** Under early apocope, the inherited direct singular regularly
 reaches \*he.i. Kentish *heiweg*, preferably ‘hay-road’, supplies an
 exact early written counterpart, not a demonstration of hiatus or
-inherited direct case. The earliest Anglian spellings permit short
-/hej/; contraction and glide restoration would also preserve the
-origin of the nucleus. West Saxon high vowels give separate positive
-grounds for protected vocalism under early apocope.
+inherited direct case. Short gliding, compensatory gliding and
+contraction with secondary palatal supply are distinct, unestablished
+continuations. West Saxon high vowels favour protected vocalism under
+early apocope.
 
 ## Entry points
 
@@ -28,6 +28,9 @@ grounds for protected vocalism under early apocope.
    [revision review](research/CANTERBURY_REVISION_REVIEW.md) document
    the charted source holding, the historical recheck and outstanding
    discriminating evidence.
+6. The [moraic hiatus dossier](research/MORAIC_HIATUS.md) records the
+   two supplied studies, the candidate comparison, present source
+   gaps and the accepted-production crosswalk.
 
 ## Approved editorial architecture and staged implementation
 
@@ -36,8 +39,8 @@ The [rhetorical architecture](RHETORICAL_ARCHITECTURE.md),
 [scholarly apparatus](SCHOLARLY_APPARATUS.md) are approved in principle.
 The draft and PDF implement R0–R9, including the abstract, appendix
 and scholarly apparatus review. The [Cycle 23 consolidation plan](REVISION_PROTOCOL.md#proposed-cycle-23-structural-and-rhetorical-consolidation)
-awaits authorization. Author-specific stylistic revision is a separate,
-later stage.
+was used for the bounded publication revision. The wider programme
+and author-specific stylistic revision remain paused.
 Use the [revision protocol](REVISION_PROTOCOL.md)
 before any substantive edit; the [*heiweg* demonstration](HEIWEG_DEMONSTRATION.md)
 shows which passages would change after a new lexical finding and
@@ -49,10 +52,10 @@ apparatus; any model, block, paragraph or apparatus ID works.
 
 ## Current assessments versus historical conclusions
 
-Use the [Canterbury revision review](research/CANTERBURY_REVISION_REVIEW.md)
-for the latest article-critical assessments, and the Cycle 13 memo and the
-**Current status after Cycle 13** section at
-the top of [`UNRESOLVED.md`](UNRESOLVED.md) for present assessments.
+Use the [moraic hiatus dossier](research/MORAIC_HIATUS.md) and
+[`UNRESOLVED.md`](UNRESOLVED.md) for present assessments. The
+[Canterbury revision review](research/CANTERBURY_REVISION_REVIEW.md)
+preserves the preceding, source-specific assessment.
 Earlier cycle memos (including `RESEARCH_MEMO_CYCLE8.md`, now flagged as
 superseded) preserve the research history; they are not current verdicts.
 In particular:
@@ -61,7 +64,7 @@ In particular:
   `OEWLossBeforeI`, the eowu/cleweþa "controls", the
   obligatory-whole-stem-levelling verdict, the bedd-equivalent weighting
   of 'hay', and the mene/hay minimal-pair symmetry are all withdrawn.
-- Quantity: long under contraction or protected-stem derivations;
+- Quantity: long under H1b, H2 or protected-stem derivations;
   earliest Anglian spellings do not independently establish this
   quantity. Farman provides moderate evidence for his own usage only.
 - The Eadwine ⟨hieg⟩ readings remain directly verified but dialectally
@@ -105,18 +108,20 @@ Registered bibliographic records, holdings, and page maps are indexed in
 `docs/references/projects/hay-article.tsv`, and
 `docs/references/hay-article-literature-2026-11-24/{holdings.tsv,page_map.tsv}`.
 The private PDFs and searchable extracts are under the Git-ignored
-`docs/references/local/` directory. They were verified in the checkout used
-for this handoff: all 13 hay holdings and 26 listed PDF/text files exist and
-match their recorded SHA-256 values. `docs/references/validate_catalogue.py`
+`docs/references/local/` directory. The prior handoff verified 13
+holdings and 26 files in its own checkout. This revision independently
+verified both new PDF/extract pairs and their page maps in the article
+worktree. `docs/references/validate_catalogue.py`
 also checks catalogue paths, hashes, and privacy boundaries. This local
 directory is per-worktree and does not automatically appear in a fresh
 checkout. Before source-heavy work in another worktree, confirm that its
 registered files exist and match the recorded SHA-256 values; do not
 redistribute restricted copies.
 
-Dal (1934), Wallenberg (1931), and Brooks & Kelly (2013) are being handled
-separately by the project owner. They are not prerequisites for this
-handoff.
+The combined partial Brooks–Kelly holding is registered in the
+[Canterbury dossier](research/CANTERBURY_DOSSIER.md); it is not the full
+edition. See the moraic dossier's exact gaps for the Opalińska
+dissertation and chapter, and the remaining targeted edition pages.
 
 ## Standalone article build
 

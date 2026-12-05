@@ -1,5 +1,18 @@
 # Hay research unresolved evidence
 
+## Current publication revision
+
+The [moraic hiatus dossier](research/MORAIC_HIATUS.md) supersedes the
+earlier strength assessment below. Final *e.i* is the supported
+early-apocope endpoint, not a demonstrated reading of *heg*. No
+matched evidence establishes H1a (short gliding), H1b (gliding with
+weight reassociation) or both operations of H2 (contraction and
+secondary supply). ‘River’ limits uniform gliding; the relative dates
+of the two consonant losses do not date either resolution. Secure early
+length could exclude H1a locally but would not distinguish the
+palatal's sources. See the dossier for exact sources still outstanding;
+the 2004 and 2019 papers have been received and consulted.
+
 ## Current status after Cycle 13
 
 - The principal result does not depend on regular final gliding:
