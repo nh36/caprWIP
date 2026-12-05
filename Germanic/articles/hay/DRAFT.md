@@ -41,21 +41,15 @@ nasal ending.
 
 <!-- P-tradeoff -->
 
-This difference changes the relation between the stems of light
-neuter ja-nouns. If the nominative–accusative singular lost its
-final vowel early, its \emph{*j} ceased to be prevocalic and the
-stem escaped gemination. Forms such as the genitive and dative
-retained a following vowel. Continental *peti*, *beti* and
-*bedi* ‘bed’ give positive comparative grounds for early loss
-if they continue the inherited ungeminated direct stem.
-On that chronology, Old English direct *bedd* can be explained
-by extension from the independently attested geminated stem
-of *bedde*, *beddes* and *beddum*. Those forms make the transfer
-possible; they do not establish that it took place. The late
-order gives direct *bedd* regularly but needs a separate
-explanation for the continental singleton forms. Boutkan’s
-account makes the latter secondary rather than inherited
-without gemination (Section 6)
+Early loss in a light neuter ja-noun leaves the nominative–accusative
+singular without prevocalic \emph{*j}, allowing it to escape
+gemination. The genitive and dative retain a following vowel:
+their stem is termed *protected* here. Continental *peti*, *beti*
+and *bedi* ‘bed’ favour early loss if their singleton is inherited.
+English *bedd* would then require extension of the geminated
+stem attested in *bedde*, *beddes* and *beddum*. Late loss
+instead gives *bedd* regularly, but requires a secondary history
+for the continental singletons, as in Boutkan's account (Section 6)
 [@RingeTaylor2014, pp. 44–47; @HoggFulk2011, §2.23;
 @Boutkan1995, pp. 211–213, 435–436; @Stiles2013, pp. 15–16;
 @Thorpe1835Paris, p. 99, Ps 40:3]; compare *Beowulf*, lines 1240, 1791.
@@ -178,34 +172,25 @@ quoted from either grammar.[^trace-labials]
 
 <!-- P-substitution -->
 
-Even under early loss, the protected cells have a following
-vowel at gemination. In Ringe and Taylor’s analysis, their
-stem develops along the line \emph{*[hawʲwʲ-]} >
-\emph{*hauj-} > \emph{*hēaj-}. For English
-they set out the substitution in their treatment of
-umlaut [@RingeTaylor2014, pp. 53, 173, 246]:
+The inflected stem retains a following vowel through gemination
+under either order. Ringe and Taylor derive \emph{*[hawʲwʲ-]} >
+\emph{*hauj-} > \emph{*hēaj-}, then posit replacement in
+the English direct singular [@RingeTaylor2014, pp. 53, 173, 246]:
 
 **Substitution before i-umlaut:** direct \emph{*hæwi} is replaced by
 protected \emph{*hēaj-}, as endingless \emph{*hēaj}.
 
-This replacement abandons the continuation of \emph{*hæwi}
-through \emph{*hewi} to hiatus: both the short stem vowel
-and the final syllabic \emph{*i} are replaced. After the
-substitution, i-umlaut conditioned by \emph{*j} and regular
-dialectal development give West Saxon *hīeġ* and Mercian
-and Northumbrian *hēġ*. Ringe and Taylor do not identify
-the English donor cell or continue the unremodelled English
-line beyond \emph{*hæwi} in these passages. Their account
-shows how the protected stem can yield the attested dialectal
-contrast; it does not show that the contrast requires
-replacement in Anglian. To determine what the direct stem
-could have supplied, the recorded forms must be examined
-for what they establish about the vowel and the palatal.
-
-The protected cells follow the same course under both orders
-(Section 4.2, Table 5). They supply possible donor stems, not
-attested donors. The Old High German comparison is taken up
-separately in Section 6.
+The replacement supplies both nucleus and consonantal palatal,
+interrupting the direct development through \emph{*hewi} to
+hiatus. Mutation and dialectal development then give West Saxon
+*hīeġ* and Mercian and Northumbrian *hēġ*. The cited account
+explains those regional simplex forms; it neither identifies an
+English donor cell nor asserts replacement in every lexicalized
+compound. The present inquiry extends it to composition and asks
+whether substitution is necessary in all the simplex witnesses.
+A surviving compound could coexist with complete levelling of
+the free noun. Section 4.2 compares the inflected forms, and
+Section 6 returns to the continental evidence.
 
 [^trace-notation]: Initial *h* is conventional throughout. Both derivations front the initial fricative from [x] to [ç] before umlaut. The notation \emph{*aeu} is schematic for a fronted diphthong stage, not three syllabic vowels.
 
