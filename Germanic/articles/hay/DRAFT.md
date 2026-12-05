@@ -965,7 +965,21 @@ the direct West Saxon history does not predict.
 
 <!-- P-morph-meal -->
 
-‘Meal, flour’ presents the opposite possibility. The written
+Dutch ‘hay’ provides the closest comparative case for the
+opposite direction. Van Bree derives *houwe* from uninflected
+\emph{*hawi} after reduction and loss of \emph{*i}, and
+*hooi* from the protected stem \emph{*hauj-} through \emph{*ōj}
+[@VanBree1987, p. 141 §28.4]. The *Middelnederlandsch
+Woordenboek* distinguishes direct *houw* from inherited
+inflected *hooyes/hooye* and records extension of the direct
+shape, as in inflected *howes* [@MNWHouwe, s.v. *houwe* I,
+*Geneesk. Handb.* 93r]. Standard Dutch *hooi* shows the other
+direction eventually prevailed. Like Old High German
+*hewi/houwi*, the Dutch forms show the importance of identifying
+the two stems; they do not decide whether the singleton
+ultimately escaped gemination (Section 6).
+
+‘Meal, flour’ supplies an Old English comparison. The written
 record has both direct *melu* and *meolu* and genitive *melwes*
 and *meolwes*. On Ball and Stiles’s account, direct
 \emph{*melu} lacked the \emph{*lw} cluster that caused breaking
@@ -997,16 +1011,13 @@ the surviving distribution could also be an accident of
 transmission [@BallStiles1983, pp. 18–19, §4.3 and n. 18].
 Meaning alone does not determine the direction of levelling.
 
-If direct singular ‘hay’ was likewise frequent relative to
-its inflected forms, retaining its vocalism or extending it
-to other cells is historically motivated, not merely the
-absence of protected-to-direct transfer. But Ball and Stiles
-infer relative frequency; they do not measure it. Their
-*wa*-stems had a different conditioning environment and
-attested inflected variants with contrasting vowels. For the
-*ja*-stem ‘hay’, the recorded datives do not give that test.
-The comparison supplies a reason to consider the other
-direction, not evidence that ‘hay’ took it.
+Dutch makes retention and outward spread a concrete possibility
+for this very lexeme. Ball and Stiles show why that direction may
+also make sense in an Old English mass noun, not that mass use
+determines the direction. They infer relative frequency rather
+than measure it, and their *wa*-stems had different conditioning
+and attested inflected variants with contrasting vowels. The
+Old English datives of ‘hay’ do not give an equivalent test.
 
 ## 4.2 The reconstructed and attested paradigm
 
@@ -1176,9 +1187,11 @@ Exeter Book *gliwes* is a genitive with *w*. In the
 without the name [@Herzfeld1900Martyrology, p. 140 l. 3
 and apparatus]. Compare the genitival *Tīwes-* in the
 weekday name [@BosworthToller1898, s.vv. *glig*, *gliw*, *Tíw*].
-The variation therefore compares different settings for
-a genitive, not a donor and recipient cell or a dated
-change of consonant with independently unchanged quantity.
+On Campbell's analysis *Tīges* illustrates outward spread of a
+direct-shaped stem [@Campbell1959, §§411, 585; @HoggGrammar1992,
+§4.9(2)]. The texts themselves compare different genitival
+settings; they neither date that extension nor demonstrate a
+transfer of /j/ alone with independently unchanged quantity.
 
 Campbell’s account gives a reason to consider limited
 re-formation, not proof of the two steps that ‘hay’ would
