@@ -143,6 +143,58 @@ against secondary palatal supply and protected vocalism.
 | H1a Short gliding | Final *i* becomes consonantal before contraction; the short nucleus survives; input weight is lost, already absent, or retained in a coda if historically licensed. | /ej/; no matched independent demonstration, and secure early length would exclude the unlengthened form locally. |
 | H1b Weight-preserving gliding | A still-moraic final *i* becomes consonantal before contraction and its mora reassociates to the first nucleus. | /eːj/; no matched historical witness. Independent length cannot distinguish this variant from H2, H3 or H4. |
 
+## Accepted upstream reassessment
+
+The [adjudication](research/comparative-memoranda/Hay_implementation_receipt.md)
+records the approved intervention and its fault tests. The earlier entries
+remain the historical record. E46's verification now rests on Rauer
+2013:154–155, 279 and Shaw 2002:141–142: one B spelling, probable
+original divine reference, not necessarily an original spelling or a
+phonetic /j/. Campbell §§411, 585 and Hogg §4.9(2) interpret it as
+extension of the direct shape into the genitive, not protected palatal
+supply into a direct singular.
+
+| ID | Reassessment | Limit |
+|---|---|---|
+| E47 | Worcestershire ‘hay-road’: S 80 is spurious; S 203 is assigned to 840–852; S 1599 is undated. Late witnesses share Sandbrook → road → Northam. | Positive lexical and compositional comparison, not independent early phonological witnesses or proof of direct copying among all three. |
+| E48 | Charlton *Heiweie*, c. 1220, is a distinct survey-level comparison (Mawer, Stenton & Houghton 1927:191). | No direct register collation or stem-ancestry inference; the bounded search yielded no second independently diagnostic early name. |
+| E49 | Wadstein 96.15 attests Old Saxon genitive ⟨hógias⟩, not direct *hōi*. Van Bree 1987:141 derives Dutch direct *houwe* from *hawi* and oblique *hooi* from *hauj-*; MNW s.v. *houwe I* reports outward extension of the direct form (e.g. *howes*). | Dutch also shows eventual extension of the oblique stem into the standard direct form. Neither direction fixes West Germanic chronology or English usage. |
+| E50 | Same-hand Farman comparison: short *weg/dæg*, mutated long *ēa* in *her-/hoer-* and *ceg-/ceig-*, and separate sources of ⟨oe⟩. | Local preference for length; neither independently established protected rounding nor ancestry. |
+| E51 | ‘Prepare’ and ‘cover’ order *w*-loss before syncope and intervocalic dorsal loss after it; the hiatus in ‘hay’ has an earlier opportunity for resolution than that in ‘river’. | Gliding may have operated before the later hiatus arose, but no independent evidence dates such a window. No demonstrated prosodic distinction follows from the different origins of the vowels. |
+
+- **C12, survival in composition.** Under the early order we propose
+  that Kentish *heiweg* preserves the inherited direct stem. C01
+  supplies a regular stem independently; the positive ‘hay-road’
+  identification makes the exact written match relevant, and direct-shaped
+  first members are morphologically viable. The Worcestershire material
+  supports the compound type. The protected rival is viable too: Kentish
+  mutated *ēa* can yield a mid vowel and contemporary spelling can
+  represent the usual palatal. The direct analysis explains the specific
+  match without requiring protected material, but neither the spelling
+  nor the lexical interpretation entails ancestry. Early fossilization
+  and later composition with a still-current direct stem remain distinct.
+  C05 is a correspondence, not this ancestry claim.
+
+C04 is positively supported but provisional. C06 motivates H1a as
+the leading direct-inheritance continuation **where short quantity
+permits**, not as superior to every protected route. H1 retains the
+historical palatal material by gliding; H1b additionally needs weight
+reassociation. H2 independently needs final contraction and actual
+secondary palatal supply. C07 and H5 retain local and regional scope:
+West Saxon high vocalism favours protected material, not H3 over H4;
+Farman favours local length, not protected ancestry. C08 recognizes
+positive comparative motivation for outward extension without
+establishing a recipient or directional transfer in ‘hay’.
+
+C10 and C11 concern the simplex, not composition. C10 depends on
+either H1 or H2; C11 requires H1 and independent discrimination
+from the rivals before actual descent can be asserted. C09 distinguishes
+three consequences: distinct derivational predictions regardless of
+survival; C12 as a proposed limit on uniform replacement across
+formations; and a positive weakening of the simplex objection only
+if an inherited-vowel simplex route gains independent support. The
+separate comparative case from the singletons remains conditional.
+
 ## Dependency index
 
 **Required** entries are conjunctive; **Either** lists alternative branches
@@ -158,32 +210,37 @@ For reverse exposition links run the validator with `--trace ID`.
 | E03 | E01, E02, E31 | — | — |
 | E04 | E01, E02 | — | — |
 | E05 | E04 | — | — |
-| E07 | E06 | — | E08, E26, E27, E28 |
+| E07 | E06 | — | E08, E26, E27, E28, E47, E48 |
+| E10 | — | — | E47, E48 |
 | E14 | — | — | E03 |
-| E15 | — | — | E13, E24 |
+| E15 | — | — | E13, E24, E50 |
 | E18 | E04, E17 | — | — |
-| E22 | E21 | — | E23 |
-| E25 | E03, E11, E12, E13 | — | E14 |
+| E20 | — | — | E49 |
+| E22 | E21 | — | E23, E46 |
+| E25 | E03, E11, E12, E13 | — | E14, E51 |
 | E33 | E03, E14 | — | — |
-| E34 | — | — | E18, E19 |
+| E34 | — | — | E18, E19, E46 |
+| E44 | — | — | E51 |
+| E51 | — | — | E13, E37 |
 | C01 | E01, E02, E03 | — | E30, E40 |
 | C02 | E01, E02, E04 | — | E20, E30, E40 |
 | C03 | E02, E04, E05 | — | E18 |
-| C04 | E06, E07 | — | E26, E27, E28, E35, E36, E45 |
+| C04 | E06, E07 | — | E26, E27, E28, E35, E36, E45, E47, E48 |
 | C05 | C01, C04 | — | E08, E09, E10, E35, E36, C02 |
-| C06 | C01, E11, E12, E13, E14 | — | E25, E37, E38 |
-| C07 | E13, E15, E16 | — | E08, E24, E29 |
-| C08 | C02, E17, E18 | — | E19, E21, E22, E23 |
-| H1 | C01, E13 | H1a, H1b | C05, C07, E37, E44 |
+| C06 | C01, E11, E12, E13, E14 | — | E25, E37, E38, E51 |
+| C07 | E13, E15, E16 | — | E08, E24, E29, E50 |
+| C08 | C02, E17, E18 | — | E19, E21, E22, E23, E46, E49 |
+| H1 | C01, E13 | H1a, H1b | C05, C07, E37, E44, E51 |
 | H1a | E25 | — | E42, E44 |
 | H1b | E43 | — | E41, E42, E44 |
 | H2 | C01, E33, E34 | — | C07, C08, E38, E39, E46 |
 | H3 | C03 | — | C07, C08 |
 | H4 | C02 | — | E20, C07 |
 | H5 | E16 | H1, H2, H3 | C07, C08 |
-| C10 | C01, C07 | H1, H2 | C05, C06, H3, H4, H5 |
+| C10 | C01, C07 | H1, H2 | C05, C06, C12, H3, H4, H5 |
 | C11 | H1 | — | C05, C07, H2, H3, H4 |
-| C09 | C10, E20 | — | C05, C08, C11 |
+| C09 | C10, E20 | — | C05, C08, C11, C12 |
+| C12 | C01, C05 | — | C02, E09, E47, E48, E49 |
 
 **Additional premises.** Both H1 variants require gliding before contraction
 and no incompatible quantity discriminator at the locus; special ⟨g⟩ for retained
