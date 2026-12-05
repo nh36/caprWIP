@@ -1,23 +1,22 @@
 ---
 title: "Old English ‘hay’ and the scope of paradigmatic levelling"
 abstract: |
-  Early nasal apocope allows the continental singleton forms of ‘bed’
-  to be inherited, but is thought to require protected-stem substitution
-  in Old English ‘hay’. On the consonantal reconstruction, early loss
-  gives the inherited direct singular \emph{*hei}, initially with
-  hiatus; late loss instead gives a protected-type stem regularly.
-  We propose that the direct stem survives in Kentish *heiweg*
-  ‘hay-road’, and that some Anglian *heg* forms continue it through
-  final gliding. This would restore consonantal realization to
-  inherited palatal material, rather than introduce a new consonant.
-  West Saxon high vocalism instead favours the protected stem.
-  The proposal gives composition and the regional simplex distinct
-  histories, challenging the assumption of uniform replacement.
-  Its principal phonological test is the palatal-less oblique of
-  ‘river’; the two words reached hiatus at different times, though
-  that does not date gliding. We assess the protected-stem rival
-  and the disputed labial reconstruction without claiming that
-  ‘hay’ settles the apocope chronology.
+  On the disputed consonantal reconstruction of ‘hay’, early nasal
+  apocope gives the inherited direct singular \emph{*he.i}, with
+  hiatus; late apocope gives a protected-type stem. This locates
+  the unresolved phonological development on which the necessity
+  of paradigmatic replacement depends. We propose that the direct
+  stem survives in Kentish *heiweg* ‘hay-road’ and may also underlie
+  some Anglian *heg* through final gliding. The compound's spelling
+  does not favour that ancestry over the protected alternative.
+  Gliding would preserve continuity within the direct stem, but
+  requires a change not independently dated before the comparable
+  hiatus in ‘river’. West Saxon high vocalism favours protected
+  material. Dutch comparisons show how contrasting stems can undergo
+  levelling, lexical differentiation or preservation in compounds.
+  The proposed English history would distinguish these domains;
+  neither its historical realization nor the relative chronology
+  of nasal apocope and gemination is established.
 bibliography: ["../../../docs/refs.bib", "article_refs.bib"]
 reference-section-title: "References"
 header-includes:
@@ -99,14 +98,15 @@ with the outcome of the unremodelled stem
 We propose a differentiated history: retention of the direct
 stem in Kentish composition, possible continuation of that
 stem by final gliding in Anglian, and protected material in
-West Saxon. The gliding proposal restores consonantal
-realization to inherited palatal material after an intervening
-syllabic stage. It thus offers more than a way to supply the
-letters of *heg*. Even if the palatal was supplied later,
-the vowel could still continue the direct stem. A uniform
-protected history remains a strong competitor; the following
-argument asks where direct inheritance has a positive warrant
-and where the phonological evidence instead favours replacement.
+West Saxon. This is a positive historical hypothesis, not a
+demonstrated or generally preferable account. In Kentish the
+lexical reading is firmer than the stem identification; in
+Anglian short gliding leads among direct continuations only
+where quantity permits. The protected account remains the
+better-supported comprehensive explanation. The distinction
+is between continuity within the direct stem and renewal
+from another paradigm member: even a renewed palatal could
+ultimately descend from the same inherited \emph{*j}.
 
 ## 1.2 The two regular derivations
 
