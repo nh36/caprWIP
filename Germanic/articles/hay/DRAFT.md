@@ -321,25 +321,12 @@ development. The positive orthographic comparison is with
 
 <!-- P-char-document -->
 
-The written year and indiction agree in dating the charter
-to 859, but Æthelwulf died in 858, and Æthelbald appears
-as the king’s son rather than in his later standing. The
-witness list suits a diploma of 853–855. Brooks and Kelly
-suggest that the private sale, possibly in 859, adapted
-an earlier royal diploma. The surviving parchment is
-mid-ninth-century; neither the model's date nor the date
-of the boundary wording can be recovered from that proposal.
-The witness list is in a smaller script with a finer pen,
-but assigned to the principal scribe. Another hand added a
-clause in darker ink after the anathema and supplied
-*et*, probably for English *æt*, before the seller's name.
-The added common-road
-provision regulates access, probably by a gate on the
-track between the road and the ford. It is not a gloss on
-*heiweg* and does not alter its reading. These layers
-matter to the reconstruction of the transaction, not to
-the choice of first element [@BrooksKellyCanterbury2013, pp. 747–752;
-@Cooper2003, p. 61 nn. 151, 155].
+The first hand wrote *heiweg* on the surviving mid-ninth-century
+parchment. The boundary wording need not date from the same
+transaction as the diploma, and the common-road provision added by
+another hand regulates access rather than glossing the name.[^char-date]
+
+[^char-date]: The year and indiction give 859, but Æthelwulf died in 858 and Æthelbald appears as the king's son. The witness list fits 853–855; Brooks and Kelly suggest that a private sale, possibly in 859, adapted an earlier royal diploma. The witness list is in smaller script with a finer pen but is assigned to the principal scribe. A later hand wrote the access clause in darker ink after the anathema and supplied *et*, probably English *æt*, before the seller's name. The clause probably concerns a gate on the track between road and ford [@BrooksKellyCanterbury2013, pp. 747–752; @Cooper2003, p. 61 nn. 151, 155].
 
 <!-- P-char-verdict -->
 
@@ -393,22 +380,33 @@ could distinguish histories that the letters alone leave open.
 
 <!-- P-char-close -->
 
-On the preferred reading of S 1196, the regular early-apocope
-sequence has an exact written counterpart in a probable
-ninth-century form of ‘hay’. In the sources examined, no
-other early example of exact ⟨hei⟩ was found: ⟨heig⟩
-is a different spelling.[^early-hei] The thirteenth-century
-Worcester glossary F.174 has *Fenum, hei, uel græs* beside
-*hig* in the older Julius parallel; Worcester also writes
-*wei* ‘way’ [@WrightWuelcker1884, I, cols. 325.21, 547].
-Worcester’s ⟨hei⟩ therefore need not preserve hiatus or
-continue the Kentish form. Neither Worcester nor the later Middle
-English variants supplies another Old English attestation of ⟨hei⟩
-[@MiddleEnglishDictionaryHei, s.v. *hei*].
+The Worcestershire bounds support the lexical interpretation:
+variants of a road-name occupy the same place between Sandbrook
+and Northam, and S 203 independently writes the head ‘way’ with
+⟨weiges⟩ nearby. The shared bounds support a compound ‘hay-road’,
+not three independent early attestations of its vowel.[^road-witnesses]
 
-The grammatical test instead requires case-assigned simplex forms.
+We propose that Kentish *heiweg* preserves the direct stem.
+Early apocope supplies \emph{*hei} independently of the charter;
+the hay-house compounds show that the direct-shaped stem could
+enter composition, and the Kentish and Worcestershire evidence
+favours identifying the element as ‘hay’. The proposal accounts
+for the written match without requiring either a protected stem
+or a connector. It does not exclude a protected stem: Kentish
+mutation could give the right vowel quality on that account too,
+and ⟨hei⟩ does not distinguish the two histories. Nor need the
+compound have been formed as early as the sound changes: a surviving
+direct stem could have entered a later formation.
 
-[^early-hei]: The comparison covered the *híg/hég* and road-name entries, the principal glossary loci, and the Kentish road comparanda [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61].
+The Worcester glossary writes both *hei* ‘hay’ and *wei* ‘way’
+in the thirteenth century; that correspondence need not continue
+Kentish hiatus. No other exact Old English ⟨hei⟩ has been identified
+in the sources examined.[^early-hei] Composition and the
+case-assigned simplex thus provide separate tests.
+
+[^road-witnesses]: S 80, a spurious confirmation dated 709 (Birch 125, I:183–185; Kemble III:376–377), S 203, assigned to 840–852 rather than Birch's 854 (Birch 482, II:83; Kemble III:394), and undated S 1599 (Kemble 1368) share the Sandbrook–road–Northam sequence in later transmission. The shared material does not show direct copying between every pair. The ⟨heig-⟩ spelling is not exact ⟨hei⟩. Charlton ⟨Heiweie⟩, c.1220, is verified in the county survey, not collated to the register [@MawerStentonHoughton1927, p. 191].
+
+[^early-hei]: The comparison covered the *híg/hég* and road-name entries, the principal glossary loci, and the Kentish road comparanda [@BosworthToller1898, s.v. *hēah-weg*; @Toller1921, s.v. *híg*; @WrightWuelcker1884, I, cols. 289.45, 325.21, 402.36, 547; @Cooper2003, p. 61]. Worcester F.174, *Fenum, hei, uel græs*, has *hig* in the older Julius parallel (cols. 325.21, 547); see also the later variants in the *Middle English Dictionary* [@MiddleEnglishDictionaryHei, s.v. *hei*].
 
 ## 2.2 Simplex forms
 
