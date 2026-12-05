@@ -922,47 +922,29 @@ of transfer: an innovating stem can retain *-e*, and a
 continuing stem can lose it. Written ⟨e⟩ does not distinguish
 inherited direct vocalism from a mid-vowel protected reflex.
 
-Transfer into the direct singular can itself have different
-scopes. Ringe and Taylor’s pre-umlaut substitution brings
-the protected vowel and palatal in together. If the inherited
-direct vowel first contracted, by contrast, only the palatal
-would need to be supplied. Such an account needs a source of
-/j/ accessible after contraction in the variety concerned,
-and a reason for the consonant to spread without the vowel.
-Reconstructing a protected stem with /j/ is not sufficient.
-Wright proposes that a secondary glide formed between vowels
-in inflected forms and then spread to the direct singular in
-‘hay’ and ‘island’. This is a model for a limited transfer,
-not independent evidence that it happened in ‘hay’ or that
-a glide formed regularly from final /e.i/
+Ringe and Taylor's substitution replaces vowel and palatal
+together; after contraction, only a palatal would be needed.
+Wright proposes intervocalic glide formation in inflected
+‘hay’ and ‘island’, followed by extension to the direct singular.
+That models limited transfer, not regular gliding of final /e.i/
 [@Wright1914, §270 and note, §357].
-
-‘Glee’ offers a test for consonantal re-formation without
-replacement of the nucleus.
 
 <!-- P-morph-glee -->
 
-‘Glee’ is a close comparison because it is another light
-neuter in which the early direct and protected stems could
-differ at gemination. On Ringe and Taylor’s analysis, the
-direct development is \emph{*gliwi > *gli.i} > *glī*, with
-loss of \emph{*w} as in ‘hay’. Contraction of identical
-vowels does not establish what happened to final /e.i/.
-For morphology the important contrast is with the protected
-genitive: their geminated reconstruction is reflected in
-*glīowes*, an inflected form retaining a labial
+The light neuter ‘glee’ offers a closer test of consonantal
+renewal without replacement of the nucleus. Ringe and Taylor
+derive direct \emph{*gliwi > *gli.i} > *glī*, contrasting
+with protected genitive *glīowes*, which reflects their
+geminated reconstruction and retains a labial
 [@RingeTaylor2014, pp. 53, 250, 259, 318].
 
-Campbell takes *glīg* and *glīges* to be re-formations beside
-*glīw/glīow*. He compares words in which final *w* was lost
-after *i*, but labial forms arose by restoration from
-inflected forms. The resulting alternations include *Tīg*
-beside *Tīwes-* (the god’s name), with *Tīges* showing that
-the *g*-form could itself spread to an inflected cell.
-The model for ‘glee’ is that cross-lexical alternation, not
-transfer of a *g* from the *w*-bearing genitive *glīowes*.
-On this analysis re-formation could alter the end of the
-word without importing a different nucleus
+Campbell derives *glīg* and *glīges* by re-formation beside
+*glīw/glīow*, on the model of words with final *w*-loss
+after *i* and labial restoration from inflected forms.
+His comparators include *Tīg* beside *Tīwes-* (the god's
+name) and genitive *Tīges*. This cross-lexical alternation,
+not *g*-transfer from labial *glīowes*, could renew the
+consonant without importing another nucleus
 [@Campbell1959, §§120.2, 411, 579(4)].[^glee-variants]
 
 Brunner instead derives the palatal from inherited *j*:
@@ -998,25 +980,13 @@ transfer of /j/ alone with independently unchanged quantity.
 
 [^tiges-text]: Cotton has no preposition here. Rauer follows Herzfeld in supplying *to* as a syntactic repair; the genitive ⟨Tiges⟩ is in the witness, not supplied [@Herzfeld1900Martyrology, p. 140 l. 3 and apparatus; @Rauer2013, p. 279 nn. 239–240]. Shaw argues that omission of the source-appropriate divine names in the revised branch is more economical than independent restoration of both; the argument concerns the references, not the age or sound value of Cotton's letters [@Shaw2002, pp. 141–142; @Rauer2013, p. 279 n. 239 and p. 290 n. 299].
 
-Campbell’s account gives a reason to consider limited
-re-formation, not proof of the two steps that ‘hay’ would
-require. Final /e.i/ must first contract in the relevant
-variety. A historically accessible source must then actually
-supply /j/ without replacing the vowel. Neither ‘glee’
-analysis establishes that source or its availability at the
-required time. Replacing less material does not by itself
-make the account preferable.
-
-The morphology thus supplies more than a reconstructible
-protected stem. Other paradigms show why an inflected stem
-might spread into the direct singular, and the mass-noun
-comparisons show why frequent direct forms might instead
-resist replacement or extend their vocalism. Neither
-motivation measures usage in prehistoric ‘hay’; its attested
-datives establish inflection, not a direction of levelling.
-The qualified precedent for limited re-formation makes it
-worth distinguishing from whole-stem substitution when
-weighing these histories against the spelling and phonology.
+For ‘hay’, limited re-formation still requires contraction
+of final /e.i/ and a source supplying /j/ alone at the
+appropriate time. Neither account of ‘glee’ establishes
+those events; replacing less material is not intrinsically
+preferable. The morphology supports possible transfers in
+both directions and with different scope, but the English
+datives do not select one.
 
 # 5. The interpretation of the Old English forms
 
