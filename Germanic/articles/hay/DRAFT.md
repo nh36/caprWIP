@@ -348,19 +348,17 @@ an independent test.
 
 <!-- P-simplex-anchor -->
 
-What form did ‘hay’ have when used as a singular subject or direct
-object in its own right? The earliest secure direct objects occur
-in the ninth-century Mercian gloss of the Vespasian Psalter. It has
-eleven instances of endingless *heg* in the Psalms and one in the
-canticles. Four Psalm occurrences are secure direct objects
-(103:14, 104:35, 105:20, 146:8). In *forð gelædes heg neatum*
-‘you bring forth hay for cattle’ (103:14), for example, *heg* is
-the thing brought forth [@Stevenson1843VP; @Kuhn1965VP]. The
-Old English Bede gives independent accusative evidence: in
-*on sumera heg ne māweþ* ‘does not mow hay in summer’, *heg*
-is the object of ‘mow’. This is the reading of Miller’s composite
-edition, not a reading independently checked across the surviving
-tenth-century copies [@Miller1890, I, p. 28].
+The earliest secure accusatives occur in the ninth-century
+Mercian Vespasian gloss. Of eleven endingless *heg* in the
+Psalms, four are unambiguous direct objects (103:14, 104:35,
+105:20, 146:8), as in *forð gelædes heg neatum* ‘you bring
+forth hay for cattle’ (103:14); one further *heg* occurs
+in the canticles [@Stevenson1843VP; @Kuhn1965VP].
+Independent accusative evidence comes from Bede's *on sumera
+heg ne māweþ* ‘does not mow hay in summer’, here cited
+from Miller's composite edition rather than separately collated
+against the surviving tenth-century copies
+[@Miller1890, I, p. 28].
 
 The late tenth-century Gospel glosses add evidence from both
 functions. At Mt 6:30 Aldred’s *gers ɫ heg* and Farman’s
@@ -368,14 +366,10 @@ functions. At Mt 6:30 Aldred’s *gers ɫ heg* and Farman’s
 Aldred’s *gærs ɫ heig micil* is the subject of the existential
 clause; Owun has *heg ɫ gers micel* in the corresponding
 gloss [@Skeat1887, p. 59; @Tamoto2013, p. 19; @Skeat1878, p. 55].
-These syntactic contexts identify the direct function, not the
-ancestry of the stem or the sounds represented by its letters.
-Other contexts do not permit an equally secure case assignment.[^simplex-case]
-The dates are those of the surviving English writing: the Latin
-manuscripts may be older than their glosses, while a copy may
-postdate the English translation or gloss it transmits. The
-date of copying does not by itself establish the age of the
-exemplar.
+These are direct forms, whatever their stem ancestry.
+Other contexts leave the case uncertain.[^simplex-case]
+Dates throughout refer to the English writing, not an older
+Latin manuscript or a reconstructed date for the English exemplar.
 
 [^simplex-case]: Neither Aldred’s *ofer heg* nor Farman’s *on hóeg* at Mt 14:19 has distinctive case marking [@Skeat1887, p. 123; @Tamoto2013, p. 47]. A positional reading of *gesittan on hóeg* favours the dative; taking the hay as the goal of sitting down permits an accusative. Position does not require the dative after *ofer*: CCCC 140, Mk 6:39, has accusative agreement in *sæte ofer þæt grene hig* despite the seated posture [@Skeat1871, pp. 48–49]. In Vespasian Hymn 7:4, snow falls *ofer heg* in a comparison with rain falling *ofer græs*: motion favours the accusative, but the English does not determine it. Nor does *swa swa* assign case: in withering similes such as *spe spe heg eorðan* (Ps 71:16), an elliptical comparison with the subject is plausible, but there is no separate subject agreement with the noun [@Stevenson1843VP; @Kuhn1965VP]. The corresponding Latin cases do not resolve these English ambiguities.
 
@@ -466,9 +460,7 @@ available to the direct stem, particularly once loss of
 
 <!-- P-loss -->
 
-Can the inherited direct singular supply the vowel and final
-segment suggested by the Anglian spellings? On the consonantal
-analysis, early apocope gives the following regular development:
+On the consonantal analysis, early apocope gives:
 
 \emph{*hawją} > \emph{*hawi} > \emph{*hæwi} > \emph{*hewi} > \emph{*he.i}.
 
@@ -499,10 +491,8 @@ after i-umlaut: on their analysis, the mid vowel of *eowu*
 then removed the environment for loss. They acknowledge
 *cleweþa* ‘itch’ as exceptional and suggest analogy with
 *clāwan* ‘scratch’ or competition between suffixes with
-different vowels [@RingeTaylor2014, pp. 259–261]. The
-application to ‘hay’ requires no special consonant loss:
-given \emph{*hewi}, it yields \emph{*he.i}. What became of
-the hiatus is a separate question.
+different vowels [@RingeTaylor2014, pp. 259–261]. The loss thus yields \emph{*he.i} from \emph{*hewi};
+the subsequent treatment of hiatus remains to be determined.
 
 [^loss-controls]: Compare also \emph{*āwi} > *ǣ* ‘law’ and \emph{*niwi-} > *nī-* in compounds such as *nī-cenned* ‘newborn’. Anglian *ēde* ‘flock of sheep’ preserves evidence of the loss, whereas Ringe and Taylor explain West Saxon *eowede* by remodelling on *eowu*. The weak verbs often restore *w* by levelling; independent evidence for its loss includes *gierede* ‘prepared’, Northumbrian *strēdun* ‘they strewed’ and Vespasian *gecēd* ‘called’ [@RingeTaylor2014, pp. 258–260; @Campbell1959, pp. 100, 166–167, 327–328]. The early glossary spellings *streidæ/streide* are less secure: they may belong to *stregdan*, as discussed below.
 
