@@ -255,3 +255,72 @@ supply and continental singleton questions, together with the uncompleted
 acquisitions and manuscript collations. No Nathanification or SC050 work
 was undertaken. Production CAPR and all frozen scientific inputs are
 unchanged from the reviewed baseline.
+
+## Reviewer-response publication
+
+The owner requested a separately sendable response to each report,
+permitting further justified corrections. The complete
+[reviewer responses](../../REVIEWER_RESPONSES.md) address the reports
+against `b734127a` and distinguish accepted, partially adopted and
+unimplemented recommendations. In particular, they do not claim the
+requested 30–40% abridgement, relocation of the seven tables, or completion
+of pending literature and manuscript checks.
+
+### Additional controlled revision
+
+- **Parent publication:** `48685f1c75f0e9f0ecb5cbbeec392c8c0f31e7`.
+- **Source checkpoint, committed and pushed:**
+  `a6d0c3250dc8fd6320f700a2956c4326a1c8facf`.
+- **P-char-compound / N-compounds:** add Van Bree's checked
+  *ree(weg)/reeuw(roof)* comparison in the existing note. Its role is
+  comparative compositional possibility, not English ancestry or dating.
+- **P-compare-failure:** distinguish simplex-specific objections from
+  shared derivational or phonological failure. Separate attestation
+  warrants do not make composition immune to a sound law applying in
+  the same environment.
+- **Upstream propagation:** the adjudication supplement, E09/C12
+  explanation, dependency-index qualification, thesis and paragraph/
+  apparatus allocations agree. Required graph edges and the affirmative
+  proposal are unchanged. No general research campaign or new sound-law
+  claim was introduced.
+
+### Checks and publication identity
+
+The exposition and immediate-parent scope checks pass for the two units:
+70 historical IDs, 10 rhetorical blocks, 46 implemented paragraph anchors
+and 28 apparatus items. All seven table bodies remain byte-identical
+to `b734127a`; footnote references and definitions agree. Response links
+resolve. The validator is unchanged.
+
+Six dependency probes pass: rejection of the Kentish lexical
+identification removes C12, not C10; rejection of both simplex routes
+removes C10, not C12; rejection of contraction or secondary supply removes
+H2, not H1; rejection of gliding removes C11 while H2 can retain C10;
+rejection of shared C01 removes both C10 and C12. These are logical
+dependency probes, not demonstrations of historical truth. Human review
+also verifies the shared-environment qualification, which cannot be
+inferred from missing graph edges.
+
+The canonical `bash Germanic/articles/hay/build_article_docker.sh`
+completed with zero unresolved references. Its intermittent Pandoc ticker
+diagnostics did not prevent either output. The PDF remains 21 pages.
+All pages were rendered and compared with the previously inspected
+publication: pages 4–7 and 15–21 changed and were visually reinspected;
+the other ten page images are identical. The new compound note, the
+revised failure paragraph, page transitions, tables, appendix, citations
+and complete bibliography were checked. No internal holding paths or
+research-cycle notes appear in the rendered bibliography.
+
+| Artifact | SHA-256 |
+|---|---|
+| Manuscript | `a25fd948b6e242f5847af93bf6e8249deafceca81241a47becf800f95db46487` |
+| Corresponding PDF | `7e9454d412e09e43dc549572479e70562588d00c58401bc9ec6476e5e9560bc6` |
+
+The publication commit adds the responses, this receipt and the PDF
+without changing the manuscript or build inputs at `a6d0c325`.
+The existing outstanding-source and historical-question register remains
+in force. Validation cost is limited to article structure, dependency
+probes and the standalone publication build: no new scientific
+compilation, fixture, sweep, concurrency change or production-runtime
+certification. Production CAPR, frozen computational evidence and SC050
+are unchanged; no Nathanification was undertaken.
