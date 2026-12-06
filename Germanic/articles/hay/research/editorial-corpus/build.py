@@ -14,8 +14,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
-BASE = "d90e8dddd2b47ff831472c1241bda73fd1d731c4"
-ANNOTATIONS = ("pilot", "philology", "comparison", "phonology", "hay")
+ANNOTATIONS = ("pilot", "philology", "comparison", "phonology", "hay", "hay-r3")
 SLUG = re.compile(r"[a-z][a-z0-9-]*\Z")
 PRINTED_PAGE = re.compile(r"^\s*===\s*(?:printed\s+)?page\s+(\d+)\b", re.I)
 NOISE = re.compile(
@@ -36,9 +35,9 @@ def require(condition, message):
 
 
 def input_text(record):
-    if record["id"] == "hay":
+    if record.get("commit"):
         return subprocess.check_output(
-            ["git", "show", f"{BASE}:{record['witness']}"], cwd=ROOT
+            ["git", "show", f"{record['commit']}:{record['witness']}"], cwd=ROOT
         )
     path = (ROOT / record["witness"]).resolve()
     require(path.is_relative_to(ROOT / "docs/references"), f"outside library: {path}")
@@ -65,7 +64,7 @@ def clean(text, markdown):
 def interpret(record, raw):
     key = record["id"]
     require(bool(SLUG.fullmatch(key)), f"bad ID: {key}")
-    markdown = key == "hay"
+    markdown = record["witness"].endswith(".md")
     lines = raw.decode("utf-8-sig").replace("\r\n", "\n").split("\n")
     first, last = record["body"]
     require(1 <= first <= last <= len(lines), f"{key}: invalid main range")
@@ -258,7 +257,7 @@ def interpret(record, raw):
                                  "genre", "audience", "access")},
         "source": {"witness": record["witness"],
                    "sha256": hashlib.sha256(raw).hexdigest(),
-                   "commit": BASE if markdown else None,
+                   "commit": record.get("commit"),
                    "main_range": locator(first, last), "line_count": len(lines)},
         "sections": sections,
         "paratext": [{**p, "locator": locator(p["start"], p["start"])} for p in paratext],
@@ -364,7 +363,9 @@ def main():
         for name in ANNOTATIONS:
             records.extend(json.loads((HERE / f"{name}.json").read_text()))
         require(len({r["id"] for r in records}) == len(records), "duplicate article ID")
-        require(sum(r["id"] == "hay" for r in records) == 1, "need exactly one hay target")
+        require(all(r.get("commit") for r in records if r["witness"].endswith(".md")),
+                "markdown targets must be commit-pinned")
+        require(sum(r["id"] == "hay" for r in records) == 1, "need exactly one hay baseline")
         profiles = []
         if args.check_export:
             profiles = json.loads((HERE / "corpus.json").read_text())

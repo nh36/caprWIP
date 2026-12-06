@@ -1,8 +1,11 @@
 # Comparative editorial corpus
 
-Fifteen published comparisons and one separately identified manuscript, the
-[second-round ‘hay’ revision](profiles/hay.md) at
-`d90e8dddd2b47ff831472c1241bda73fd1d731c4`. This corpus supports editorial
+Fifteen published comparisons and two separately identified manuscript
+snapshots: the [second-round ‘hay’ revision](profiles/hay.md) at
+`d90e8dddd2b47ff831472c1241bda73fd1d731c4` (the diagnosis baseline) and the
+[post-corpus structural revision](profiles/hay-r3.md) at
+`697a5bfcd6d586ac0ee78f90983ce24af822f9ad`. Each manuscript record carries
+its own `commit` pin. This corpus supports editorial
 comparison, not new historical adjudication or attribution of authorship.
 See the [comparative diagnosis](DIAGNOSIS.md) and [proposed article](PROPOSAL.md).
 

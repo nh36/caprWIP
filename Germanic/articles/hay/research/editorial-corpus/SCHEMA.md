@@ -31,7 +31,7 @@ implies a prescribed introduction/method/results structure.
 |---|---|
 | `id`, `authors`, `year`, `title`, `publication`, `url` | Stable key and bibliographic identity. `null` URL means no verified link, not restricted access. The review manuscript is not assigned a publication year. |
 | `genre`, `audience`, `access` | Comparative genre and inferred readership; witness provenance, edition status and access or extraction limits. |
-| `witness`, `body` | Root-relative source path and inclusive bounds of the measured argument. The target witness is read from the pinned Git commit, not current working text. |
+| `witness`, `commit`, `body` | Root-relative source path and inclusive bounds of the measured argument. A Markdown target witness is read from its record's pinned Git `commit`, not current working text; library witnesses omit `commit`. |
 | `sections` | `[id, parent-or-null, start, label, function]` in ascending order. Labels are descriptive, not transcripts. `[inline]` keeps the heading-line prose; `[unheaded]` marks an analytical division. Entries outside `body` describe paratext and are not counted. |
 | `readings` | `[first, last, tag, judgment]`. Capture the rhetorical action through original description at a specific passage, not through borrowed prose. Tags are deliberately open vocabulary. |
 | `arguments` | `[id, first, last, kind, interpretation, prerequisites]`; `kind` is `claim`, `evidence`, `objection` or `limit`. Links are inputs to an inference or assessment, not necessarily supports. This reading map neither models every proof nor overrides the scholarly ledger. |

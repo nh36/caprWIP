@@ -8239,7 +8239,2774 @@
       "joins": []
     },
     "folio_overrides": [],
-    "annotation_sha256": "528de111a3fec1aace624ea86b4eb820d36d25b855f84aa01fb1c92fb30a4f35"
+    "annotation_sha256": "e80735ba81b384823073f17441f6601490ff710ca73915445a77c27ae606150f"
+  },
+  {
+    "schema_version": 1,
+    "id": "hay-r3",
+    "authors": [],
+    "year": null,
+    "title": "Old English ‘hay’ and the scope of paradigmatic levelling",
+    "publication": "Review manuscript, post-corpus structural revision; not a published comparator",
+    "url": "https://github.com/nh36/caprWIP/blob/697a5bfcd6d586ac0ee78f90983ce24af822f9ad/Germanic/articles/hay/hay-article.pdf",
+    "genre": "Single-lexeme historical argument with philological, comparative and chronological tests",
+    "audience": "Germanic historical linguists, especially scholars of Old English phonology and morphology",
+    "access": "Commit-pinned Markdown; published-format PDF is linked for collation. Authors are not named in the analyzed manuscript. Main allocation ends before Appendix A; assess the appendix, abstract and end-positioned notes through separate locators.",
+    "source": {
+      "witness": "Germanic/articles/hay/DRAFT.md",
+      "sha256": "b7b84e68877aa7b0be34ff7564023b55f7cf3573fb5da26e1e4b5cb6f7b531ab",
+      "commit": "697a5bfcd6d586ac0ee78f90983ce24af822f9ad",
+      "main_range": {
+        "lines": [
+          28,
+          321
+        ]
+      },
+      "line_count": 353
+    },
+    "sections": [
+      {
+        "id": "introduction",
+        "parent": null,
+        "start": 28,
+        "label": "§1 Introduction",
+        "function": "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal.",
+        "body_tokens": 591,
+        "blocks": 4,
+        "heading_type": "heading",
+        "end": 45,
+        "own_range": {
+          "lines": [
+            28,
+            45
+          ]
+        },
+        "subtree_tokens": 591,
+        "subtree_end": 45,
+        "subtree_range": {
+          "lines": [
+            28,
+            45
+          ]
+        },
+        "empty_parent_proxy": false,
+        "pdf_heading_page": 1
+      },
+      {
+        "id": "evidence",
+        "parent": null,
+        "start": 46,
+        "label": "§2 The Old English evidence",
+        "function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "body_tokens": 1631,
+        "blocks": 14,
+        "heading_type": "heading",
+        "end": 125,
+        "own_range": {
+          "lines": [
+            46,
+            125
+          ]
+        },
+        "subtree_tokens": 1631,
+        "subtree_end": 125,
+        "subtree_range": {
+          "lines": [
+            46,
+            125
+          ]
+        },
+        "empty_parent_proxy": false,
+        "pdf_heading_page": 2
+      },
+      {
+        "id": "direct-stem",
+        "parent": null,
+        "start": 126,
+        "label": "§3 The history of the direct stem",
+        "function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "body_tokens": 2129,
+        "blocks": 24,
+        "heading_type": "heading",
+        "end": 236,
+        "own_range": {
+          "lines": [
+            126,
+            236
+          ]
+        },
+        "subtree_tokens": 2129,
+        "subtree_end": 236,
+        "subtree_range": {
+          "lines": [
+            126,
+            236
+          ]
+        },
+        "empty_parent_proxy": false,
+        "pdf_heading_page": 5
+      },
+      {
+        "id": "survival",
+        "parent": null,
+        "start": 237,
+        "label": "§4 Stem survival and replacement",
+        "function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "body_tokens": 2476,
+        "blocks": 20,
+        "heading_type": "heading",
+        "end": 314,
+        "own_range": {
+          "lines": [
+            237,
+            314
+          ]
+        },
+        "subtree_tokens": 2476,
+        "subtree_end": 314,
+        "subtree_range": {
+          "lines": [
+            237,
+            314
+          ]
+        },
+        "empty_parent_proxy": false,
+        "pdf_heading_page": 10
+      },
+      {
+        "id": "conclusion",
+        "parent": null,
+        "start": 315,
+        "label": "§5 Conclusion",
+        "function": "Develop the consequences of the conditional result and name the decisive open questions.",
+        "body_tokens": 299,
+        "blocks": 2,
+        "heading_type": "heading",
+        "end": 321,
+        "own_range": {
+          "lines": [
+            315,
+            321
+          ]
+        },
+        "subtree_tokens": 299,
+        "subtree_end": 321,
+        "subtree_range": {
+          "lines": [
+            315,
+            321
+          ]
+        },
+        "empty_parent_proxy": false,
+        "pdf_heading_page": 14
+      }
+    ],
+    "paratext": [
+      {
+        "id": "appendix",
+        "start": 323,
+        "label": "Appendix A",
+        "function": "Make the parallel Psalter audit inspectable outside the measured body.",
+        "locator": {
+          "lines": [
+            323,
+            323
+          ]
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "p0032",
+        "locator": {
+          "lines": [
+            32,
+            32
+          ]
+        },
+        "section": "introduction",
+        "kind": "prose",
+        "words_proxy": 104,
+        "boundary": "Markdown block",
+        "preceding": null,
+        "following": "p0036",
+        "reading_ids": [
+          "r0032-0044-opening"
+        ],
+        "close_reading_tags": [
+          "opening"
+        ],
+        "section_function": "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal.",
+        "ledger_unit": "P-opening",
+        "interpretation": {
+          "function": "Opens with the charter datum and the regional simplex contrast before any framework.",
+          "relations": [
+            {
+              "target": "p0036",
+              "type": "motivates"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0036",
+        "locator": {
+          "lines": [
+            36,
+            36
+          ]
+        },
+        "section": "introduction",
+        "kind": "prose",
+        "words_proxy": 153,
+        "boundary": "Markdown block",
+        "preceding": "p0032",
+        "following": "p0040",
+        "reading_ids": [
+          "r0032-0044-opening"
+        ],
+        "close_reading_tags": [
+          "opening"
+        ],
+        "section_function": "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal.",
+        "ledger_unit": "P-stakes"
+      },
+      {
+        "id": "p0040",
+        "locator": {
+          "lines": [
+            40,
+            40
+          ]
+        },
+        "section": "introduction",
+        "kind": "prose",
+        "words_proxy": 167,
+        "boundary": "Markdown block",
+        "preceding": "p0036",
+        "following": "p0044",
+        "reading_ids": [
+          "r0032-0044-opening"
+        ],
+        "close_reading_tags": [
+          "opening"
+        ],
+        "section_function": "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal.",
+        "ledger_unit": "P-test"
+      },
+      {
+        "id": "p0044",
+        "locator": {
+          "lines": [
+            44,
+            44
+          ]
+        },
+        "section": "introduction",
+        "kind": "prose",
+        "words_proxy": 167,
+        "boundary": "Markdown block",
+        "preceding": "p0040",
+        "following": "p0050",
+        "reading_ids": [
+          "r0032-0044-opening"
+        ],
+        "close_reading_tags": [
+          "opening"
+        ],
+        "section_function": "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal.",
+        "ledger_unit": "P-proposal",
+        "interpretation": {
+          "function": "States the differentiated survival proposal at the close of the introduction.",
+          "relations": [
+            {
+              "target": "p0319",
+              "type": "is taken up by"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0050",
+        "locator": {
+          "lines": [
+            50,
+            50
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 99,
+        "boundary": "Markdown block",
+        "preceding": "p0044",
+        "following": "p0052",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-reading"
+      },
+      {
+        "id": "p0052",
+        "locator": {
+          "lines": [
+            52,
+            52
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 34,
+        "boundary": "Markdown block",
+        "preceding": "p0050",
+        "following": "p0054",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-reading"
+      },
+      {
+        "id": "p0054",
+        "locator": {
+          "lines": [
+            54,
+            54
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 95,
+        "boundary": "Markdown block",
+        "preceding": "p0052",
+        "following": "p0058",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-reading"
+      },
+      {
+        "id": "p0058",
+        "locator": {
+          "lines": [
+            58,
+            58
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 196,
+        "boundary": "Markdown block",
+        "preceding": "p0054",
+        "following": "p0060",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology",
+        "interpretation": {
+          "function": "Faces the Roman-road rival before the positive etymology.",
+          "relations": [
+            {
+              "target": "p0074",
+              "type": "licenses"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0060",
+        "locator": {
+          "lines": [
+            60,
+            60
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 57,
+        "boundary": "Markdown block",
+        "preceding": "p0058",
+        "following": "p0062",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0062",
+        "locator": {
+          "lines": [
+            62,
+            62
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 52,
+        "boundary": "Markdown block",
+        "preceding": "p0060",
+        "following": "p0064",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0064",
+        "locator": {
+          "lines": [
+            64,
+            64
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 72,
+        "boundary": "Markdown block",
+        "preceding": "p0062",
+        "following": "p0066",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0066",
+        "locator": {
+          "lines": [
+            66,
+            66
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 202,
+        "boundary": "Markdown block",
+        "preceding": "p0064",
+        "following": "p0068",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0068",
+        "locator": {
+          "lines": [
+            68,
+            68
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 16,
+        "boundary": "Markdown block",
+        "preceding": "p0066",
+        "following": "p0070",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0070",
+        "locator": {
+          "lines": [
+            70,
+            70
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 73,
+        "boundary": "Markdown block",
+        "preceding": "p0068",
+        "following": "p0074",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-etymology"
+      },
+      {
+        "id": "p0074",
+        "locator": {
+          "lines": [
+            74,
+            74
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 165,
+        "boundary": "Markdown block",
+        "preceding": "p0070",
+        "following": "p0076",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-stem"
+      },
+      {
+        "id": "p0076",
+        "locator": {
+          "lines": [
+            76,
+            76
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 111,
+        "boundary": "Markdown block",
+        "preceding": "p0074",
+        "following": "p0078",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-stem"
+      },
+      {
+        "id": "p0078",
+        "locator": {
+          "lines": [
+            78,
+            78
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 124,
+        "boundary": "Markdown block",
+        "preceding": "p0076",
+        "following": "p0080",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-stem"
+      },
+      {
+        "id": "p0080",
+        "locator": {
+          "lines": [
+            80,
+            80
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 48,
+        "boundary": "Markdown block",
+        "preceding": "p0078",
+        "following": "p0084",
+        "reading_ids": [
+          "r0050-0080-charter-adjudication"
+        ],
+        "close_reading_tags": [
+          "charter adjudication"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-charter-stem"
+      },
+      {
+        "id": "p0084",
+        "locator": {
+          "lines": [
+            84,
+            84
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 89,
+        "boundary": "Markdown block",
+        "preceding": "p0080",
+        "following": "p0086",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-anchor"
+      },
+      {
+        "id": "p0086",
+        "locator": {
+          "lines": [
+            86,
+            86
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 87,
+        "boundary": "Markdown block",
+        "preceding": "p0084",
+        "following": "p0088",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-anchor"
+      },
+      {
+        "id": "p0088",
+        "locator": {
+          "lines": [
+            88,
+            88
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 138,
+        "boundary": "Markdown block",
+        "preceding": "p0086",
+        "following": "p0092",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-anchor"
+      },
+      {
+        "id": "p0092",
+        "locator": {
+          "lines": [
+            92,
+            92
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 104,
+        "boundary": "Markdown block",
+        "preceding": "p0088",
+        "following": "p0094",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0094",
+        "locator": {
+          "lines": [
+            94,
+            94
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 56,
+        "boundary": "Markdown block",
+        "preceding": "p0092",
+        "following": "p0096",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0096",
+        "locator": {
+          "lines": [
+            96,
+            110
+          ]
+        },
+        "section": "evidence",
+        "kind": "display",
+        "words_proxy": 233,
+        "boundary": "Markdown block",
+        "preceding": "p0094",
+        "following": "p0112",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0112",
+        "locator": {
+          "lines": [
+            112,
+            112
+          ]
+        },
+        "section": "evidence",
+        "kind": "display",
+        "words_proxy": 14,
+        "boundary": "Markdown block",
+        "preceding": "p0096",
+        "following": "p0114",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0114",
+        "locator": {
+          "lines": [
+            114,
+            114
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 81,
+        "boundary": "Markdown block",
+        "preceding": "p0112",
+        "following": "p0116",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0116",
+        "locator": {
+          "lines": [
+            116,
+            116
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 106,
+        "boundary": "Markdown block",
+        "preceding": "p0114",
+        "following": "p0120",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-distribution"
+      },
+      {
+        "id": "p0120",
+        "locator": {
+          "lines": [
+            120,
+            120
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 125,
+        "boundary": "Markdown block",
+        "preceding": "p0116",
+        "following": "p0122",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-eadwine"
+      },
+      {
+        "id": "p0122",
+        "locator": {
+          "lines": [
+            122,
+            122
+          ]
+        },
+        "section": "evidence",
+        "kind": "prose",
+        "words_proxy": 56,
+        "boundary": "Markdown block",
+        "preceding": "p0120",
+        "following": "p0124",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-eadwine"
+      },
+      {
+        "id": "p0124",
+        "locator": {
+          "lines": [
+            124,
+            124
+          ]
+        },
+        "section": "evidence",
+        "kind": "note",
+        "words_proxy": 100,
+        "boundary": "Markdown block",
+        "preceding": "p0122",
+        "following": "p0130",
+        "reading_ids": [
+          "r0084-0124-simplex-witnesses"
+        ],
+        "close_reading_tags": [
+          "simplex witnesses"
+        ],
+        "section_function": "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution.",
+        "ledger_unit": "P-simplex-eadwine"
+      },
+      {
+        "id": "p0130",
+        "locator": {
+          "lines": [
+            130,
+            130
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 135,
+        "boundary": "Markdown block",
+        "preceding": "p0124",
+        "following": "p0132",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0132",
+        "locator": {
+          "lines": [
+            132,
+            132
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "display",
+        "words_proxy": 56,
+        "boundary": "Markdown block",
+        "preceding": "p0130",
+        "following": "p0134",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0134",
+        "locator": {
+          "lines": [
+            134,
+            147
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "display",
+        "words_proxy": 184,
+        "boundary": "Markdown block",
+        "preceding": "p0132",
+        "following": "p0149",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0149",
+        "locator": {
+          "lines": [
+            149,
+            149
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "display",
+        "words_proxy": 28,
+        "boundary": "Markdown block",
+        "preceding": "p0134",
+        "following": "p0151",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0151",
+        "locator": {
+          "lines": [
+            151,
+            151
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 92,
+        "boundary": "Markdown block",
+        "preceding": "p0149",
+        "following": "p0153",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0153",
+        "locator": {
+          "lines": [
+            153,
+            153
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 32,
+        "boundary": "Markdown block",
+        "preceding": "p0151",
+        "following": "p0155",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0155",
+        "locator": {
+          "lines": [
+            155,
+            155
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 69,
+        "boundary": "Markdown block",
+        "preceding": "p0153",
+        "following": "p0159",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-derivations"
+      },
+      {
+        "id": "p0159",
+        "locator": {
+          "lines": [
+            159,
+            159
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 7,
+        "boundary": "Markdown block",
+        "preceding": "p0155",
+        "following": "p0161",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-loss"
+      },
+      {
+        "id": "p0161",
+        "locator": {
+          "lines": [
+            161,
+            161
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 9,
+        "boundary": "Markdown block",
+        "preceding": "p0159",
+        "following": "p0163",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-loss"
+      },
+      {
+        "id": "p0163",
+        "locator": {
+          "lines": [
+            163,
+            163
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 98,
+        "boundary": "Markdown block",
+        "preceding": "p0161",
+        "following": "p0165",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-loss"
+      },
+      {
+        "id": "p0165",
+        "locator": {
+          "lines": [
+            165,
+            165
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 121,
+        "boundary": "Markdown block",
+        "preceding": "p0163",
+        "following": "p0167",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-loss"
+      },
+      {
+        "id": "p0167",
+        "locator": {
+          "lines": [
+            167,
+            167
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 80,
+        "boundary": "Markdown block",
+        "preceding": "p0165",
+        "following": "p0171",
+        "reading_ids": [
+          "r0130-0167-derivation-display"
+        ],
+        "close_reading_tags": [
+          "derivation display"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-loss"
+      },
+      {
+        "id": "p0171",
+        "locator": {
+          "lines": [
+            171,
+            171
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 90,
+        "boundary": "Markdown block",
+        "preceding": "p0167",
+        "following": "p0173",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-retain"
+      },
+      {
+        "id": "p0173",
+        "locator": {
+          "lines": [
+            173,
+            173
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 130,
+        "boundary": "Markdown block",
+        "preceding": "p0171",
+        "following": "p0175",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-retain"
+      },
+      {
+        "id": "p0175",
+        "locator": {
+          "lines": [
+            175,
+            175
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 85,
+        "boundary": "Markdown block",
+        "preceding": "p0173",
+        "following": "p0177",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-retain"
+      },
+      {
+        "id": "p0177",
+        "locator": {
+          "lines": [
+            177,
+            177
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 72,
+        "boundary": "Markdown block",
+        "preceding": "p0175",
+        "following": "p0181",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-retain"
+      },
+      {
+        "id": "p0181",
+        "locator": {
+          "lines": [
+            181,
+            181
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 127,
+        "boundary": "Markdown block",
+        "preceding": "p0177",
+        "following": "p0183",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-glide",
+        "interpretation": {
+          "function": "Advances final gliding as the leading direct continuation of the hiatus.",
+          "relations": [
+            {
+              "target": "p0189",
+              "type": "is tested by"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0183",
+        "locator": {
+          "lines": [
+            183,
+            183
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 33,
+        "boundary": "Markdown block",
+        "preceding": "p0181",
+        "following": "p0185",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-glide"
+      },
+      {
+        "id": "p0185",
+        "locator": {
+          "lines": [
+            185,
+            185
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 81,
+        "boundary": "Markdown block",
+        "preceding": "p0183",
+        "following": "p0189",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-glide"
+      },
+      {
+        "id": "p0189",
+        "locator": {
+          "lines": [
+            189,
+            189
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 109,
+        "boundary": "Markdown block",
+        "preceding": "p0185",
+        "following": "p0191",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-river",
+        "interpretation": {
+          "function": "The adverse river comparison demands an independently ordered interval.",
+          "relations": [
+            {
+              "target": "p0181",
+              "type": "limits"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0191",
+        "locator": {
+          "lines": [
+            191,
+            191
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 91,
+        "boundary": "Markdown block",
+        "preceding": "p0189",
+        "following": "p0193",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-river"
+      },
+      {
+        "id": "p0193",
+        "locator": {
+          "lines": [
+            193,
+            193
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 72,
+        "boundary": "Markdown block",
+        "preceding": "p0191",
+        "following": "p0195",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-river"
+      },
+      {
+        "id": "p0195",
+        "locator": {
+          "lines": [
+            195,
+            195
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 27,
+        "boundary": "Markdown block",
+        "preceding": "p0193",
+        "following": "p0199",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-river"
+      },
+      {
+        "id": "p0199",
+        "locator": {
+          "lines": [
+            199,
+            199
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 158,
+        "boundary": "Markdown block",
+        "preceding": "p0195",
+        "following": "p0201",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-contract"
+      },
+      {
+        "id": "p0201",
+        "locator": {
+          "lines": [
+            201,
+            208
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "display",
+        "words_proxy": 133,
+        "boundary": "Markdown block",
+        "preceding": "p0199",
+        "following": "p0210",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-contract"
+      },
+      {
+        "id": "p0210",
+        "locator": {
+          "lines": [
+            210,
+            210
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "display",
+        "words_proxy": 8,
+        "boundary": "Markdown block",
+        "preceding": "p0201",
+        "following": "p0212",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-contract"
+      },
+      {
+        "id": "p0212",
+        "locator": {
+          "lines": [
+            212,
+            212
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 23,
+        "boundary": "Markdown block",
+        "preceding": "p0210",
+        "following": "p0214",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-contract"
+      },
+      {
+        "id": "p0214",
+        "locator": {
+          "lines": [
+            214,
+            214
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 60,
+        "boundary": "Markdown block",
+        "preceding": "p0212",
+        "following": "p0218",
+        "reading_ids": [
+          "r0171-0214-hiatus-continuations"
+        ],
+        "close_reading_tags": [
+          "hiatus continuations"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-hiatus-contract"
+      },
+      {
+        "id": "p0218",
+        "locator": {
+          "lines": [
+            218,
+            218
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 65,
+        "boundary": "Markdown block",
+        "preceding": "p0214",
+        "following": "p0220",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0220",
+        "locator": {
+          "lines": [
+            220,
+            220
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 43,
+        "boundary": "Markdown block",
+        "preceding": "p0218",
+        "following": "p0222",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0222",
+        "locator": {
+          "lines": [
+            222,
+            222
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 164,
+        "boundary": "Markdown block",
+        "preceding": "p0220",
+        "following": "p0224",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0224",
+        "locator": {
+          "lines": [
+            224,
+            224
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 49,
+        "boundary": "Markdown block",
+        "preceding": "p0222",
+        "following": "p0226",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0226",
+        "locator": {
+          "lines": [
+            226,
+            226
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 51,
+        "boundary": "Markdown block",
+        "preceding": "p0224",
+        "following": "p0228",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0228",
+        "locator": {
+          "lines": [
+            228,
+            228
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 40,
+        "boundary": "Markdown block",
+        "preceding": "p0226",
+        "following": "p0232",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-farman"
+      },
+      {
+        "id": "p0232",
+        "locator": {
+          "lines": [
+            232,
+            232
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "prose",
+        "words_proxy": 123,
+        "boundary": "Markdown block",
+        "preceding": "p0228",
+        "following": "p0234",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-close",
+        "interpretation": {
+          "function": "Closes the phonological record as unable to choose among the histories.",
+          "relations": [
+            {
+              "target": "p0297",
+              "type": "supplies the weighting for"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0234",
+        "locator": {
+          "lines": [
+            234,
+            234
+          ]
+        },
+        "section": "direct-stem",
+        "kind": "note",
+        "words_proxy": 116,
+        "boundary": "Markdown block",
+        "preceding": "p0232",
+        "following": "p0241",
+        "reading_ids": [
+          "r0218-0235-quantity-verdict"
+        ],
+        "close_reading_tags": [
+          "quantity verdict"
+        ],
+        "section_function": "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive.",
+        "ledger_unit": "P-quantity-close"
+      },
+      {
+        "id": "p0241",
+        "locator": {
+          "lines": [
+            241,
+            241
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 30,
+        "boundary": "Markdown block",
+        "preceding": "p0234",
+        "following": "p0243",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-protected",
+        "interpretation": {
+          "function": "Displays the substitution and adds the West Saxon quality argument.",
+          "relations": [
+            {
+              "target": "p0232",
+              "type": "complements"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0243",
+        "locator": {
+          "lines": [
+            243,
+            244
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 13,
+        "boundary": "Markdown block",
+        "preceding": "p0241",
+        "following": "p0246",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-protected"
+      },
+      {
+        "id": "p0246",
+        "locator": {
+          "lines": [
+            246,
+            246
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 82,
+        "boundary": "Markdown block",
+        "preceding": "p0243",
+        "following": "p0248",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-protected"
+      },
+      {
+        "id": "p0248",
+        "locator": {
+          "lines": [
+            248,
+            248
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 165,
+        "boundary": "Markdown block",
+        "preceding": "p0246",
+        "following": "p0252",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-protected"
+      },
+      {
+        "id": "p0252",
+        "locator": {
+          "lines": [
+            252,
+            252
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 134,
+        "boundary": "Markdown block",
+        "preceding": "p0248",
+        "following": "p0254",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-paradigm"
+      },
+      {
+        "id": "p0254",
+        "locator": {
+          "lines": [
+            254,
+            259
+          ]
+        },
+        "section": "survival",
+        "kind": "display",
+        "words_proxy": 71,
+        "boundary": "Markdown block",
+        "preceding": "p0252",
+        "following": "p0261",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-paradigm"
+      },
+      {
+        "id": "p0261",
+        "locator": {
+          "lines": [
+            261,
+            261
+          ]
+        },
+        "section": "survival",
+        "kind": "display",
+        "words_proxy": 36,
+        "boundary": "Markdown block",
+        "preceding": "p0254",
+        "following": "p0263",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-paradigm"
+      },
+      {
+        "id": "p0263",
+        "locator": {
+          "lines": [
+            263,
+            263
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 36,
+        "boundary": "Markdown block",
+        "preceding": "p0261",
+        "following": "p0265",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-paradigm"
+      },
+      {
+        "id": "p0265",
+        "locator": {
+          "lines": [
+            265,
+            265
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 51,
+        "boundary": "Markdown block",
+        "preceding": "p0263",
+        "following": "p0269",
+        "reading_ids": [
+          "r0241-0265-substitution-and-paradigm"
+        ],
+        "close_reading_tags": [
+          "substitution and paradigm"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-paradigm"
+      },
+      {
+        "id": "p0269",
+        "locator": {
+          "lines": [
+            269,
+            269
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 199,
+        "boundary": "Markdown block",
+        "preceding": "p0265",
+        "following": "p0271",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-datives"
+      },
+      {
+        "id": "p0271",
+        "locator": {
+          "lines": [
+            271,
+            271
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 52,
+        "boundary": "Markdown block",
+        "preceding": "p0269",
+        "following": "p0273",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-datives"
+      },
+      {
+        "id": "p0273",
+        "locator": {
+          "lines": [
+            273,
+            273
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 97,
+        "boundary": "Markdown block",
+        "preceding": "p0271",
+        "following": "p0277",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-datives"
+      },
+      {
+        "id": "p0277",
+        "locator": {
+          "lines": [
+            277,
+            277
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 171,
+        "boundary": "Markdown block",
+        "preceding": "p0273",
+        "following": "p0279",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-direction"
+      },
+      {
+        "id": "p0279",
+        "locator": {
+          "lines": [
+            279,
+            279
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 128,
+        "boundary": "Markdown block",
+        "preceding": "p0277",
+        "following": "p0281",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-direction"
+      },
+      {
+        "id": "p0281",
+        "locator": {
+          "lines": [
+            281,
+            281
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 171,
+        "boundary": "Markdown block",
+        "preceding": "p0279",
+        "following": "p0285",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-direction"
+      },
+      {
+        "id": "p0285",
+        "locator": {
+          "lines": [
+            285,
+            285
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 86,
+        "boundary": "Markdown block",
+        "preceding": "p0281",
+        "following": "p0287",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-renewal"
+      },
+      {
+        "id": "p0287",
+        "locator": {
+          "lines": [
+            287,
+            287
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 145,
+        "boundary": "Markdown block",
+        "preceding": "p0285",
+        "following": "p0289",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-renewal"
+      },
+      {
+        "id": "p0289",
+        "locator": {
+          "lines": [
+            289,
+            289
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 48,
+        "boundary": "Markdown block",
+        "preceding": "p0287",
+        "following": "p0291",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-renewal"
+      },
+      {
+        "id": "p0291",
+        "locator": {
+          "lines": [
+            291,
+            291
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 166,
+        "boundary": "Markdown block",
+        "preceding": "p0289",
+        "following": "p0293",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-renewal"
+      },
+      {
+        "id": "p0293",
+        "locator": {
+          "lines": [
+            293,
+            293
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 62,
+        "boundary": "Markdown block",
+        "preceding": "p0291",
+        "following": "p0297",
+        "reading_ids": [
+          "r0269-0293-datives-and-renewal"
+        ],
+        "close_reading_tags": [
+          "datives and renewal"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-renewal"
+      },
+      {
+        "id": "p0297",
+        "locator": {
+          "lines": [
+            297,
+            297
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 162,
+        "boundary": "Markdown block",
+        "preceding": "p0293",
+        "following": "p0299",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-synthesis",
+        "interpretation": {
+          "function": "Weighs direct retention against the comprehensive protected rival.",
+          "relations": [
+            {
+              "target": "p0319",
+              "type": "draws together"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p0299",
+        "locator": {
+          "lines": [
+            299,
+            299
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 117,
+        "boundary": "Markdown block",
+        "preceding": "p0297",
+        "following": "p0303",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-synthesis"
+      },
+      {
+        "id": "p0303",
+        "locator": {
+          "lines": [
+            303,
+            303
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 187,
+        "boundary": "Markdown block",
+        "preceding": "p0299",
+        "following": "p0305",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-continental"
+      },
+      {
+        "id": "p0305",
+        "locator": {
+          "lines": [
+            305,
+            305
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 146,
+        "boundary": "Markdown block",
+        "preceding": "p0303",
+        "following": "p0309",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-continental"
+      },
+      {
+        "id": "p0309",
+        "locator": {
+          "lines": [
+            309,
+            309
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 208,
+        "boundary": "Markdown block",
+        "preceding": "p0305",
+        "following": "p0311",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-bed"
+      },
+      {
+        "id": "p0311",
+        "locator": {
+          "lines": [
+            311,
+            311
+          ]
+        },
+        "section": "survival",
+        "kind": "note",
+        "words_proxy": 70,
+        "boundary": "Markdown block",
+        "preceding": "p0309",
+        "following": "p0313",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-bed"
+      },
+      {
+        "id": "p0313",
+        "locator": {
+          "lines": [
+            313,
+            313
+          ]
+        },
+        "section": "survival",
+        "kind": "prose",
+        "words_proxy": 151,
+        "boundary": "Markdown block",
+        "preceding": "p0311",
+        "following": "p0319",
+        "reading_ids": [
+          "r0297-0313-synthesis-and-wider-objections"
+        ],
+        "close_reading_tags": [
+          "synthesis and wider objections"
+        ],
+        "section_function": "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections.",
+        "ledger_unit": "P-bed"
+      },
+      {
+        "id": "p0319",
+        "locator": {
+          "lines": [
+            319,
+            319
+          ]
+        },
+        "section": "conclusion",
+        "kind": "prose",
+        "words_proxy": 176,
+        "boundary": "Markdown block",
+        "preceding": "p0313",
+        "following": "p0321",
+        "reading_ids": [
+          "r0319-0321-closure"
+        ],
+        "close_reading_tags": [
+          "closure"
+        ],
+        "section_function": "Develop the consequences of the conditional result and name the decisive open questions.",
+        "ledger_unit": "P-conclusion"
+      },
+      {
+        "id": "p0321",
+        "locator": {
+          "lines": [
+            321,
+            321
+          ]
+        },
+        "section": "conclusion",
+        "kind": "prose",
+        "words_proxy": 123,
+        "boundary": "Markdown block",
+        "preceding": "p0319",
+        "following": null,
+        "reading_ids": [
+          "r0319-0321-closure"
+        ],
+        "close_reading_tags": [
+          "closure"
+        ],
+        "section_function": "Develop the consequences of the conditional result and name the decisive open questions.",
+        "ledger_unit": "P-conclusion"
+      }
+    ],
+    "readings": [
+      {
+        "id": "r0003-0019-abstract",
+        "locator": {
+          "lines": [
+            3,
+            19
+          ]
+        },
+        "tag": "abstract",
+        "judgment": "Opens with the charter datum rather than the methodological frame; the conditional derivation, the positive proposal and its limits are each stated once."
+      },
+      {
+        "id": "r0032-0044-opening",
+        "locator": {
+          "lines": [
+            32,
+            44
+          ]
+        },
+        "tag": "opening",
+        "judgment": "Evidence-first exordium: the exact letters and the regional simplex contrast precede the ordering problem, and the differentiated proposal arrives within the first section."
+      },
+      {
+        "id": "r0050-0080-charter-adjudication",
+        "locator": {
+          "lines": [
+            50,
+            80
+          ]
+        },
+        "tag": "charter adjudication",
+        "judgment": "Reading, documentary context, the Roman-road rival and the verdict are consolidated; the rival is faced before the positive etymology and the stem implication is bounded immediately."
+      },
+      {
+        "id": "r0084-0124-simplex-witnesses",
+        "locator": {
+          "lines": [
+            84,
+            124
+          ]
+        },
+        "tag": "simplex witnesses",
+        "judgment": "Witness authority, distribution and the Eadwine objection are kept distinct; related transmission is not counted as independent innovation."
+      },
+      {
+        "id": "r0130-0167-derivation-display",
+        "locator": {
+          "lines": [
+            130,
+            167
+          ]
+        },
+        "tag": "derivation display",
+        "judgment": "The staged comparison distinguishes the orders at hiatus; the w-loss warrant follows directly instead of standing in a separate subsection."
+      },
+      {
+        "id": "r0171-0214-hiatus-continuations",
+        "locator": {
+          "lines": [
+            171,
+            214
+          ]
+        },
+        "tag": "hiatus continuations",
+        "judgment": "Four candidate continuations are argued serially with their controls adjacent: persistence, gliding, the adverse river comparison and contraction."
+      },
+      {
+        "id": "r0218-0235-quantity-verdict",
+        "locator": {
+          "lines": [
+            218,
+            235
+          ]
+        },
+        "tag": "quantity verdict",
+        "judgment": "Farman's marks and the closing three-source analysis are adjoined; the West Saxon quality argument has moved to the morphological comparison where it does its work."
+      },
+      {
+        "id": "r0241-0265-substitution-and-paradigm",
+        "locator": {
+          "lines": [
+            241,
+            265
+          ]
+        },
+        "tag": "substitution and paradigm",
+        "judgment": "The substitution display, the quality argument and the reconstructed donor cells form one continuous comparison; Hogg's levelling models are allocated to a note."
+      },
+      {
+        "id": "r0269-0293-datives-and-renewal",
+        "locator": {
+          "lines": [
+            269,
+            293
+          ]
+        },
+        "tag": "datives and renewal",
+        "judgment": "The census, the directional comparanda and the glee/Tiges material are consolidated; the direction-of-transfer limit is stated once."
+      },
+      {
+        "id": "r0297-0313-synthesis-and-wider-objections",
+        "locator": {
+          "lines": [
+            297,
+            313
+          ]
+        },
+        "tag": "synthesis and wider objections",
+        "judgment": "The weighting of the two histories, the continental input objection and the bed comparison close the section in sequence rather than as separate numbered sections."
+      },
+      {
+        "id": "r0319-0321-closure",
+        "locator": {
+          "lines": [
+            319,
+            321
+          ]
+        },
+        "tag": "closure",
+        "judgment": "The conclusion develops consequences, distinguishing a proposed limitation on replacement from an established one, and names what would decide the question."
+      },
+      {
+        "id": "r0327-0348-appendix",
+        "locator": {
+          "lines": [
+            327,
+            348
+          ]
+        },
+        "tag": "appendix",
+        "judgment": "The parallel-reading audit remains inspectable with loci, editions and damage records; end-positioned note definitions belong to body footnotes."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "input-limit",
+        "locator": {
+          "lines": [
+            303,
+            305
+          ]
+        },
+        "kind": "limit",
+        "interpretation": "The consonantal starting analysis is disputed; an inherited diphthong does not merely switch the order within it.",
+        "prerequisites": []
+      },
+      {
+        "id": "orders",
+        "locator": {
+          "lines": [
+            32,
+            44
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Early and late apocope differ in the direct singular, not the protected cells, on the adopted reconstruction.",
+        "prerequisites": [
+          "input-limit"
+        ]
+      },
+      {
+        "id": "loss",
+        "locator": {
+          "lines": [
+            159,
+            167
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Early apocope licenses fronting, umlaut and w-loss to yield inherited direct hiatus.",
+        "prerequisites": [
+          "orders"
+        ]
+      },
+      {
+        "id": "charter-reading",
+        "locator": {
+          "lines": [
+            50,
+            70
+          ]
+        },
+        "kind": "evidence",
+        "interpretation": "The Kentish charter reading supports a ‘hay-road’ interpretation, not one particular stem ancestry.",
+        "prerequisites": []
+      },
+      {
+        "id": "simplex",
+        "locator": {
+          "lines": [
+            84,
+            124
+          ]
+        },
+        "kind": "evidence",
+        "interpretation": "Anglian mid-vowel spellings and West Saxon high-vowel spellings differ, subject to textual provenance.",
+        "prerequisites": []
+      },
+      {
+        "id": "river",
+        "locator": {
+          "lines": [
+            189,
+            195
+          ]
+        },
+        "kind": "objection",
+        "interpretation": "The later comparable hiatus demonstrably need not glide; dating the proposed gliding interval is an open burden.",
+        "prerequisites": [
+          "loss"
+        ]
+      },
+      {
+        "id": "quantity",
+        "locator": {
+          "lines": [
+            218,
+            235
+          ]
+        },
+        "kind": "limit",
+        "interpretation": "Neither ordinary orthography nor metre establishes early Anglian quantity; Farman only weakly favours local length.",
+        "prerequisites": []
+      },
+      {
+        "id": "direct",
+        "locator": {
+          "lines": [
+            181,
+            214
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Final gliding offers a specific direct history with continuity of inherited palatal material.",
+        "prerequisites": [
+          "loss",
+          "river",
+          "quantity"
+        ]
+      },
+      {
+        "id": "protected-history",
+        "locator": {
+          "lines": [
+            241,
+            248
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Early replacement of the direct stem by protected material explains overlap with a regular late protected outcome, and West Saxon high vocalism favours protected material independently of quantity.",
+        "prerequisites": [
+          "orders",
+          "simplex"
+        ]
+      },
+      {
+        "id": "datives",
+        "locator": {
+          "lines": [
+            269,
+            273
+          ]
+        },
+        "kind": "limit",
+        "interpretation": "Dative variation does not identify a donor or a direction of replacement.",
+        "prerequisites": [
+          "orders"
+        ]
+      },
+      {
+        "id": "proposal",
+        "locator": {
+          "lines": [
+            297,
+            299
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Propose direct survival in the compound and possible Anglian continuation, without ranking direct charter ancestry above protection.",
+        "prerequisites": [
+          "charter-reading",
+          "direct",
+          "protected-history",
+          "datives"
+        ]
+      },
+      {
+        "id": "scope",
+        "locator": {
+          "lines": [
+            319,
+            321
+          ]
+        },
+        "kind": "claim",
+        "interpretation": "Confirmation in the compound would limit replacement across formations; only simplex survival would directly limit replacement in the free noun.",
+        "prerequisites": [
+          "proposal"
+        ]
+      },
+      {
+        "id": "bed",
+        "locator": {
+          "lines": [
+            309,
+            313
+          ]
+        },
+        "kind": "limit",
+        "interpretation": "The continental bed evidence requires a separate ancestry argument.",
+        "prerequisites": []
+      }
+    ],
+    "measurement": {
+      "body_words_proxy": 7126,
+      "prose_blocks": 55,
+      "median_prose_words_proxy": 123,
+      "display_blocks_proxy": 9,
+      "markdown_note_blocks": 31,
+      "excluded_nonblank_lines": {
+        "heading": 5
+      },
+      "visible_divisions": 5,
+      "empty_parent_proxies": 0
+    },
+    "exclusions": [],
+    "paragraph_overrides": {
+      "starts": [],
+      "joins": []
+    },
+    "folio_overrides": [],
+    "annotation_sha256": "216e64ffc8e112f22a2d99613c1dffbc27e5b2f06604fba392b0d063964eef3d"
   },
   {
     "schema_version": 1,

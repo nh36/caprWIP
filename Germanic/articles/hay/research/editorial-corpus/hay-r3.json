@@ -1,0 +1,355 @@
+[
+ {
+  "id": "hay-r3",
+  "authors": [],
+  "year": null,
+  "title": "Old English ‘hay’ and the scope of paradigmatic levelling",
+  "publication": "Review manuscript, post-corpus structural revision; not a published comparator",
+  "url": "https://github.com/nh36/caprWIP/blob/697a5bfcd6d586ac0ee78f90983ce24af822f9ad/Germanic/articles/hay/hay-article.pdf",
+  "genre": "Single-lexeme historical argument with philological, comparative and chronological tests",
+  "audience": "Germanic historical linguists, especially scholars of Old English phonology and morphology",
+  "witness": "Germanic/articles/hay/DRAFT.md",
+  "commit": "697a5bfcd6d586ac0ee78f90983ce24af822f9ad",
+  "access": "Commit-pinned Markdown; published-format PDF is linked for collation. Authors are not named in the analyzed manuscript. Main allocation ends before Appendix A; assess the appendix, abstract and end-positioned notes through separate locators.",
+  "body": [
+   28,
+   321
+  ],
+  "sections": [
+   [
+    "introduction",
+    null,
+    28,
+    "§1 Introduction",
+    "Open with the charter and the regional contrast; state the chronological stakes, the differential test and the proposal."
+   ],
+   [
+    "evidence",
+    null,
+    46,
+    "§2 The Old English evidence",
+    "Argue the charter reading and etymology, bound its historical implication, and establish the simplex distribution."
+   ],
+   [
+    "direct-stem",
+    null,
+    126,
+    "§3 The history of the direct stem",
+    "Derive the inherited hiatus, weigh its four continuations, and close the quantity record as non-decisive."
+   ],
+   [
+    "survival",
+    null,
+    237,
+    "§4 Stem survival and replacement",
+    "Weigh protected substitution against differentiated survival through morphology, comparanda and the continental objections."
+   ],
+   [
+    "conclusion",
+    null,
+    315,
+    "§5 Conclusion",
+    "Develop the consequences of the conditional result and name the decisive open questions."
+   ],
+   [
+    "appendix",
+    null,
+    323,
+    "Appendix A",
+    "Make the parallel Psalter audit inspectable outside the measured body."
+   ]
+  ],
+  "readings": [
+   [
+    3,
+    19,
+    "abstract",
+    "Opens with the charter datum rather than the methodological frame; the conditional derivation, the positive proposal and its limits are each stated once."
+   ],
+   [
+    32,
+    44,
+    "opening",
+    "Evidence-first exordium: the exact letters and the regional simplex contrast precede the ordering problem, and the differentiated proposal arrives within the first section."
+   ],
+   [
+    50,
+    80,
+    "charter adjudication",
+    "Reading, documentary context, the Roman-road rival and the verdict are consolidated; the rival is faced before the positive etymology and the stem implication is bounded immediately."
+   ],
+   [
+    84,
+    124,
+    "simplex witnesses",
+    "Witness authority, distribution and the Eadwine objection are kept distinct; related transmission is not counted as independent innovation."
+   ],
+   [
+    130,
+    167,
+    "derivation display",
+    "The staged comparison distinguishes the orders at hiatus; the w-loss warrant follows directly instead of standing in a separate subsection."
+   ],
+   [
+    171,
+    214,
+    "hiatus continuations",
+    "Four candidate continuations are argued serially with their controls adjacent: persistence, gliding, the adverse river comparison and contraction."
+   ],
+   [
+    218,
+    235,
+    "quantity verdict",
+    "Farman's marks and the closing three-source analysis are adjoined; the West Saxon quality argument has moved to the morphological comparison where it does its work."
+   ],
+   [
+    241,
+    265,
+    "substitution and paradigm",
+    "The substitution display, the quality argument and the reconstructed donor cells form one continuous comparison; Hogg's levelling models are allocated to a note."
+   ],
+   [
+    269,
+    293,
+    "datives and renewal",
+    "The census, the directional comparanda and the glee/Tiges material are consolidated; the direction-of-transfer limit is stated once."
+   ],
+   [
+    297,
+    313,
+    "synthesis and wider objections",
+    "The weighting of the two histories, the continental input objection and the bed comparison close the section in sequence rather than as separate numbered sections."
+   ],
+   [
+    319,
+    321,
+    "closure",
+    "The conclusion develops consequences, distinguishing a proposed limitation on replacement from an established one, and names what would decide the question."
+   ],
+   [
+    327,
+    348,
+    "appendix",
+    "The parallel-reading audit remains inspectable with loci, editions and damage records; end-positioned note definitions belong to body footnotes."
+   ]
+  ],
+  "arguments": [
+   [
+    "input-limit",
+    303,
+    305,
+    "limit",
+    "The consonantal starting analysis is disputed; an inherited diphthong does not merely switch the order within it.",
+    []
+   ],
+   [
+    "orders",
+    32,
+    44,
+    "claim",
+    "Early and late apocope differ in the direct singular, not the protected cells, on the adopted reconstruction.",
+    [
+     "input-limit"
+    ]
+   ],
+   [
+    "loss",
+    159,
+    167,
+    "claim",
+    "Early apocope licenses fronting, umlaut and w-loss to yield inherited direct hiatus.",
+    [
+     "orders"
+    ]
+   ],
+   [
+    "charter-reading",
+    50,
+    70,
+    "evidence",
+    "The Kentish charter reading supports a ‘hay-road’ interpretation, not one particular stem ancestry.",
+    []
+   ],
+   [
+    "simplex",
+    84,
+    124,
+    "evidence",
+    "Anglian mid-vowel spellings and West Saxon high-vowel spellings differ, subject to textual provenance.",
+    []
+   ],
+   [
+    "river",
+    189,
+    195,
+    "objection",
+    "The later comparable hiatus demonstrably need not glide; dating the proposed gliding interval is an open burden.",
+    [
+     "loss"
+    ]
+   ],
+   [
+    "quantity",
+    218,
+    235,
+    "limit",
+    "Neither ordinary orthography nor metre establishes early Anglian quantity; Farman only weakly favours local length.",
+    []
+   ],
+   [
+    "direct",
+    181,
+    214,
+    "claim",
+    "Final gliding offers a specific direct history with continuity of inherited palatal material.",
+    [
+     "loss",
+     "river",
+     "quantity"
+    ]
+   ],
+   [
+    "protected-history",
+    241,
+    248,
+    "claim",
+    "Early replacement of the direct stem by protected material explains overlap with a regular late protected outcome, and West Saxon high vocalism favours protected material independently of quantity.",
+    [
+     "orders",
+     "simplex"
+    ]
+   ],
+   [
+    "datives",
+    269,
+    273,
+    "limit",
+    "Dative variation does not identify a donor or a direction of replacement.",
+    [
+     "orders"
+    ]
+   ],
+   [
+    "proposal",
+    297,
+    299,
+    "claim",
+    "Propose direct survival in the compound and possible Anglian continuation, without ranking direct charter ancestry above protection.",
+    [
+     "charter-reading",
+     "direct",
+     "protected-history",
+     "datives"
+    ]
+   ],
+   [
+    "scope",
+    319,
+    321,
+    "claim",
+    "Confirmation in the compound would limit replacement across formations; only simplex survival would directly limit replacement in the free noun.",
+    [
+     "proposal"
+    ]
+   ],
+   [
+    "bed",
+    309,
+    313,
+    "limit",
+    "The continental bed evidence requires a separate ancestry argument.",
+    []
+   ]
+  ],
+  "exclusions": [],
+  "pdf_heading_pages": {
+   "introduction": 1,
+   "evidence": 2,
+   "direct-stem": 5,
+   "survival": 10,
+   "conclusion": 14
+  },
+  "block_annotations": [
+   [
+    32,
+    "Opens with the charter datum and the regional simplex contrast before any framework.",
+    [
+     [
+      36,
+      "motivates"
+     ]
+    ]
+   ],
+   [
+    44,
+    "States the differentiated survival proposal at the close of the introduction.",
+    [
+     [
+      319,
+      "is taken up by"
+     ]
+    ]
+   ],
+   [
+    58,
+    "Faces the Roman-road rival before the positive etymology.",
+    [
+     [
+      74,
+      "licenses"
+     ]
+    ]
+   ],
+   [
+    181,
+    "Advances final gliding as the leading direct continuation of the hiatus.",
+    [
+     [
+      189,
+      "is tested by"
+     ]
+    ]
+   ],
+   [
+    189,
+    "The adverse river comparison demands an independently ordered interval.",
+    [
+     [
+      181,
+      "limits"
+     ]
+    ]
+   ],
+   [
+    232,
+    "Closes the phonological record as unable to choose among the histories.",
+    [
+     [
+      297,
+      "supplies the weighting for"
+     ]
+    ]
+   ],
+   [
+    241,
+    "Displays the substitution and adds the West Saxon quality argument.",
+    [
+     [
+      232,
+      "complements"
+     ]
+    ]
+   ],
+   [
+    297,
+    "Weighs direct retention against the comprehensive protected rival.",
+    [
+     [
+      319,
+      "draws together"
+     ]
+    ]
+   ]
+  ]
+ }
+]
