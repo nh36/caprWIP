@@ -1,0 +1,169 @@
+[
+  {
+    "id": "kroonen2006",
+    "authors": ["Guus Kroonen"],
+    "year": 2006,
+    "title": "Gemination and Allomorphy in the Proto-Germanic mn-Stems: bottom and rime",
+    "publication": "Amsterdamer Beiträge zur älteren Germanistik 61 (2006), 17–25",
+    "url": null,
+    "genre": "Short comparative etymological journal article",
+    "audience": "Germanic and Indo-European comparativists familiar with historical morphology",
+    "witness": "docs/references/kroonen_2006_mn_stems_bottom_rime.txt",
+    "page_starts": [[1,17]],
+    "access": "Local layout extract, with damaged special characters; see catalogue record Kroonen2006. Not redistributed.",
+    "body": [5, 355],
+    "sections": [
+      ["suffix", null, 5, "§1 Suffix and lexical problem [inline]", "Establish the comparative basis of the suffix and introduce the Germanic puzzle."],
+      ["geminates", null, 44, "§2 Origin of geminates [inline]", "Situate and motivate the historical mechanism."],
+      ["shortening", null, 86, "§3 Shortening [inline]", "Add a conditioning development."],
+      ["alternation", null, 96, "§4 Paradigmatic effects [inline]", "Make the alternation and possible remodelling inspectable."],
+      ["objection", null, 131, "§5 Analogical alternatives [inline]", "Test an alternative donor and offer a derivational source."],
+      ["other-sources", null, 165, "§6 Limits of the mechanism [inline]", "Separate unrelated long stops from the proposed historical class."],
+      ["applications", null, 197, "§7 Two lexical applications [inline]", "Group attested variants before inferring their lexical histories."],
+      ["split", null, 342, "§8 Result [inline]", "Connect shared morphology to divergent lexical outcomes."]
+    ],
+    "readings": [
+      [5,43,"opening","Comparative suffix evidence and the individual lexical puzzle appear together; the reader learns why the mechanism matters before its full exposition."],
+      [44,95,"scholarship and derivation","The historiography leads into a conditioning argument rather than a detached literature survey. Explicit forms carry much of the notation-heavy reasoning."],
+      [96,130,"display and apparatus","A compact paradigm gives the reader an alternation to inspect; notes qualify comparative forms and intermediate-stage notation without opening another section."],
+      [154,164,"objection","An unattested donor is a substantive objection to one analogical account; a derivational route is proposed in its place."],
+      [165,196,"scope","Other explanations for geminates delimit the class rather than being treated as exceptions that the same mechanism must explain."],
+      [197,341,"evidence and sequence","The extended final application handles sets of cognates before proposing ancestral distributions; the brief technical partitions are not all given equal space."],
+      [278,283,"uncertainty","The uncertain dental is isolated where the relevant forms are discussed rather than infecting every statement of the lexical proposal."],
+      [342,355,"closure","The ending restates the lexical result as the dispersal of old stem alternants, not a tour of each preceding division."]
+    ],
+    "arguments": [
+      ["suffix-evidence",5,43,"evidence","The suffix has a comparative basis independent of the proposed Germanic allomorphy.",[]],
+      ["alternating-stops",44,130,"claim","Gemination, shortening and paradigm structure allow different stop grades to coexist.",["suffix-evidence"]],
+      ["donor-objection",154,164,"objection","One proposed analogical donor is not attested; derivation offers another route.",[]],
+      ["lexical-split",197,355,"claim","The two lexical histories can distribute inherited stem variants across later lexemes.",["alternating-stops"]],
+      ["dental-limit",278,283,"limit","The dental of a subset of forms is unresolved.",[]]
+    ],
+    "exclusions": [[100,104,"interleaved notes; confirm against PDF before exact measurement"]],
+    "block_annotations": [
+      [96,"Introduces the reconstructed paradigm the display will make concrete.",[[86,"derives a morphological consequence from"],[131,"provides the contrast behind"]]],
+      [154,"Turns an unattested donor into a reason to explore a derivational source.",[[131,"answers"]]],
+      [342,"Reunites the two applications through the mechanism of allomorph separation.",[[96,"applies"]]]
+    ]
+  },
+  {
+    "id": "laker2007",
+    "authors": ["Stephen Laker"],
+    "year": 2007,
+    "title": "Palatalization of Velars: A Major Link of Old English and Old Frisian",
+    "publication": "Amsterdamer Beiträge zur älteren Germanistik 64 (2007), 165–184, thematic volume Advances in Old Frisian Philology",
+    "url": null,
+    "genre": "Comparative chronology and rebuttal in a thematic journal volume",
+    "audience": "Old English and Frisian historical phonologists and scholars of subgrouping",
+    "witness": "docs/references/laker_2007_palatalization_of_velars.txt",
+    "access": "Local repaired legacy-font extract; catalogue record Laker2007. Reordered notes precede running text on many pages. Opening witness lines before the first page marker lack a reliable mapped folio.",
+    "body": [85,1106],
+    "sections": [
+      ["opening",null,85,"§1 Introduction","Name the common-origin thesis and its chronological test."],
+      ["distribution",null,147,"§2 Distribution","Separate positions, orthographic notation, palatalization and later assibilation."],
+      ["history",null,272,"§3 History","Adjudicate earlier versus later dating and assess contact evidence."],
+      ["debate",null,495,"§4 Chronology under dispute","Explain the evidential burden for claiming either shared or independent change."],
+      ["breaking","debate",570,"§4.1 Breaking and diphthongization","Compare the derivations rather than treating their spellings as direct equivalents."],
+      ["fricative","debate",668,"§4.2 Voiceless fricative","Test whether the claimed contrast requires divergent histories."],
+      ["au","debate",747,"§4.3 Reflexes of au","Expose the strongest residual chronology objection."],
+      ["conditioning","debate",894,"§4.4 Conditioning","Explain mismatches with segmental conditioning and morphological levelling."],
+      ["conclusion",null,1061,"§5 Conclusion","Rank rejected objections against the one still live."]
+    ],
+    "readings": [
+      [133,145,"opening and test","The introduction places the positive common-origin claim beside the test that could undermine it; scope limitations follow from what comparative chronology can establish."],
+      [149,195,"evidence and notation","Positional conditioning is collected in a compact framework and exemplified; the author explains what the editorial dot means rather than assuming a manuscript distinction."],
+      [261,270,"technical prose","A concrete phonetic sequence makes the distinction between palatalization and assibilation do argumentative work."],
+      [413,439,"apparatus","Notes distinguish loanword substitution from the historical change and acknowledge a possible additional contact mechanism without derailing the running chronology."],
+      [495,569,"nonempty parent","The parent is itself an argument about the status of a shared innovation; the subsections provide individually consequential countertests."],
+      [622,643,"derivation display","Competing outputs are aligned explicitly, because it is the sequence and domain of changes, not an orthographic resemblance, that matter."],
+      [886,892,"unresolved countercase","The local conclusion leaves the au case genuinely open rather than imposing the same verdict as in the other subsections."],
+      [1033,1048,"citation and qualification","A note admits spelling ambiguity in an example used against the rival while keeping the broader response in the main text."],
+      [1063,1106,"closure","The conclusion evaluates the objections asymmetrically, reopening only the genuinely unresolved case."]
+    ],
+    "arguments": [
+      ["position",149,270,"evidence","Positional distributions and the distinction from assibilation define the comparison.",[]],
+      ["dating",272,494,"claim","Later textual or contact reflexes need not date the earlier phonetic change.",["position"]],
+      ["relative-order",570,746,"claim","The breaking and fricative contrasts do not force independent palatalizations.",["position"]],
+      ["au-residue",747,892,"objection","The nonparallel treatment of the au reflex leaves an unresolved chronology argument.",["position"]],
+      ["conditioned-mismatches",894,1060,"claim","Conditioning and levelling explain important mismatches independently of an independent-origin hypothesis.",["position"]],
+      ["shared-origin",1061,1106,"claim","The comparative balance favours shared palatalization, without eliminating every objection.",["dating","relative-order","au-residue","conditioned-mismatches"]]
+    ],
+    "block_annotations": [
+      [133,"Formulates the rival origin claims as a comparative historical test.",[[886,"anticipates the unresolved case in"]]],
+      [886,"Treats the most difficult objection as open rather than pairing it with a forced rebuttal.",[[133,"partly limits"]]]
+    ],
+    "exclusions": [
+      [108,118,"header and notes"],[160,180,"header and notes"],[247,260,"header and notes"],
+      [300,306,"header and notes"],[345,355,"header and notes"],[358,383,"header and notes"],
+      [409,440,"header and notes"],[466,487,"header and notes"],[521,540,"header and notes"],
+      [575,594,"header and notes"],[645,667,"header and notes"],[701,729,"header and notes"],
+      [754,769,"header and notes"],[806,834,"header and notes"],[863,885,"header and notes"],
+      [917,941,"header and notes"],[974,992,"header and notes"],[1029,1049,"header and notes"],[1081,1084,"header"]
+    ]
+  },
+  {
+    "id": "versloot2026",
+    "authors": ["Arjen Pieter Versloot"],
+    "year": 2026,
+    "title": "Reconstructing the historical phonology of Old English",
+    "publication": "English Language and Linguistics 30(1), 103–141 (2026; first published online 2025)",
+    "url": "https://doi.org/10.1017/S1360674324000674",
+    "genre": "Corpus-based comparison of historical phonological chronologies",
+    "audience": "Historical English linguists, comparative Germanic phonologists and corpus users",
+    "witness": "docs/references/versloot_2025_reconstructing_historical_phonology_of_oe.txt",
+    "access": "Publisher PDF-derived local witness; publication marked CC BY-NC. Local extract is not redistributed. Page furniture and some interleaved notes remain.",
+    "body": [94,1953],
+    "sections": [
+      ["intro",null,94,"§1 Introduction","Frame the central reconstruction question."],
+      ["standard","intro",96,"§1.1 Received chronology","State the ordered system and the grounds for challenging it."],
+      ["alternative","intro",248,"§1.2 Alternative","Specify testable predictions and deliberately limit the vowel and source scope."],
+      ["methods",null,359,"§2 Method","Establish source independence, spelling reliability and etymological inclusion."],
+      ["account",null,539,"§3 New approach","Develop a family of historical accounts."],
+      ["vowel","account",541,"§3.1 Proto-Germanic a","Specify the core phonological problem and working assumptions."],
+      ["lexical","account",565,"§3.2 Distribution","Identify the contexts that give the competing histories traction."],
+      ["lengthening","account",718,"§3.3 Breaking","Motivate a phonetic account of the central change."],
+      ["smoothing","account",892,"§3.4 Smoothing","Reconsider an apparent need for a later corrective rule."],
+      ["mutation","account",976,"§3.5 Mutation","Develop probabilistic and contextual conditioning."],
+      ["palatals","account",1096,"§3.6 Palatals and back mutation","Test rival explanations of a small set of forms."],
+      ["test",null,1154,"§4 Comparison","Explain the common prediction task."],
+      ["st","test",1191,"§4.1 Standard prediction","Translate the received chronology into explicit inputs for the comparison."],
+      ["af","test",1241,"§4.2 Anglo-Frisian prediction","Separate tests for the two glossary witnesses."],
+      ["epinal","af",1242,"§4.2.1 Épinal","Give explicit changes, worked predictions, and results."],
+      ["erfurt","af",1363,"§4.2.2 Erfurt","Test with source-specific conditioning."],
+      ["early-fronting","test",1412,"§4.3 Variant within the alternative","Reconsider motivating assumptions under an early-fronting variant."],
+      ["differences",null,1528,"§5 Systematic differences","Compare where similar total scores conceal different accounts."],
+      ["agreement","differences",1531,"§5.1 Agreement","Establish that the two accounts largely succeed and fail together."],
+      ["fronting","differences",1573,"§5.2 Fronting and retraction","Identify small and nondecisive discriminant sets."],
+      ["imutation","differences",1597,"§5.3 i-mutation","Distinguish categorical fit from a better contextual account."],
+      ["breaking","differences",1634,"§5.4 Breaking and smoothing","Assess the environments that actually distinguish the chronologies."],
+      ["balance","differences",1770,"§5.5 Comparative balance","Resolve the test by partitioning fit and explanatory economy."],
+      ["northumbrian",null,1805,"§6 Early Northumbrian","Use a small independent body of early forms as a compatibility check."],
+      ["conclusion",null,1870,"§7 Conclusion","State the compact chronology and why it is preferred without claiming much better aggregate prediction."]
+    ],
+    "readings": [
+      [248,337,"opening and scope","The alternative is introduced before procedural detail; the opening explicitly separates testable short-a predictions from topics deferred for substantive and space reasons."],
+      [359,536,"method and source criticism","This article can justify a freestanding method section: manuscript heterogeneity, etymological denominator and dating affect all subsequent tests."],
+      [613,627,"counts in prose","An asymmetry in contexts with and without breaking is stated with actual denominators and a counterexample before it becomes a historical inference."],
+      [719,742,"typology and mechanism","Old Frisian supplies an overlapping environment for lengthening, while the Old English spelling evidence does not directly measure that length."],
+      [1154,1190,"nonempty parent","The parent owns the methodological bridge from reconstructing changes to scoring their predictions."],
+      [1290,1340,"worked example and display","Individual predictions show how the comparison works; aggregate tables then compress the test. The near tie is acknowledged in the prose."],
+      [1461,1525,"live variant","The variant changes an earlier step while retaining key claims about later breaking. Costs and benefits are not identical for every environment."],
+      [1531,1537,"evidential hierarchy","Agreement at token level tells the reader why the total-score comparison is insufficient, motivating subsequent treatment of discriminant contexts."],
+      [1770,1803,"interim conclusion","Preference becomes clearest on a subset of environments; the local conclusion conditions what the next, smaller witness can add."],
+      [1870,1953,"closure","The ending presents a historical sequence, a bounded preference and a comparison with Frisian, not a claim of sweeping predictive superiority."]
+    ],
+    "arguments": [
+      ["reliable-test",359,536,"evidence","Early witnesses and defensible etymological inputs define the test, subject to transmission uncertainty.",[]],
+      ["late-breaking",565,975,"claim","The lexical distribution motivates a later and narrower breaking process.",["reliable-test"]],
+      ["variant",1412,1525,"limit","A variant with earlier fronting is compatible with important features of the alternative.",["late-breaking"]],
+      ["overall-fit",1191,1411,"evidence","Comparable tests return similar aggregate prediction quality.",["late-breaking","reliable-test"]],
+      ["discriminants",1531,1803,"claim","Theories are better compared in distinguishing contexts than by overall score.",["overall-fit","variant"]],
+      ["preference",1870,1953,"claim","Compactness, comparative parallels and the contextual results justify preference for the alternative.",["discriminants"]]
+    ],
+    "block_annotations": [
+      [1155,"Recasts the mechanisms in §3 as competing predictions to score.",[[1174,"introduces"]]],
+      [1174,"Explains why the etymological input is independent enough to test vowel predictions.",[[1155,"specifies"]]]
+    ],
+    "exclusions": [[1529,1529,"wrapped heading continuation"]]
+  }
+]
