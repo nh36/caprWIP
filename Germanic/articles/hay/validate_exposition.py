@@ -17,15 +17,12 @@ APPARATUS = "SCHOLARLY_APPARATUS.md"
 DRAFT = "DRAFT.md"
 IMPLEMENTED = {
     "R0": None,
-    "R1": ("## 1.1 The chronological test", "## 1.2 The two regular derivations"),
-    "R2": ("## 1.2 The two regular derivations", "# 2. The Old English attestations"),
-    "R3": ("## 2.1 *Cyniges heiweg*", "## 2.2 Simplex forms"),
-    "R4": ("## 2.2 Simplex forms", "# 3. Historical phonology"),
-    "R5": ("# 3. Historical phonology", "## 3.3 Orthography and vowel quantity"),
-    "R6": ("## 3.3 Orthography and vowel quantity", "# 4. Historical morphology"),
-    "R7": ("# 4. Historical morphology", "# 5. The interpretation of the Old English forms"),
-    "R8": ("# 5. The interpretation of the Old English forms", "# Appendix A. Parallel Psalter readings"),
-    "R9": ("# Appendix A. Parallel Psalter readings", None),
+    "R1": ("# 1. Introduction", "# 2. The Old English evidence"),
+    "R2": ("# 2. The Old English evidence", "# 3. The history of the direct stem"),
+    "R3": ("# 3. The history of the direct stem", "# 4. Stem survival and replacement"),
+    "R4": ("# 4. Stem survival and replacement", "# 5. Conclusion"),
+    "R5": ("# 5. Conclusion", "# Appendix A. Parallel Psalter readings"),
+    "R6": ("# Appendix A. Parallel Psalter readings", None),
 }
 ANCHOR = re.compile(r"^<!-- (pending:)?(P-[a-z-]+) -->$", re.MULTILINE)
 ABSTRACT = re.compile(r"^abstract: \|\n(?:^  [^\n]*\n)+", re.MULTILINE)
