@@ -7,6 +7,40 @@ gate. The [checkpoint and prefix experiments](
 https://github.com/nh36/caprWIP/blob/64e8a83569f1005d89b37b4ac345c6903a2bcc39/docs/FOMA_INCREMENTAL_BUILD.md)
 remain opt-in, not certification inputs.
 
+## Integration certification
+
+The candidate was tested in a new detached worktree with the pinned
+arm64 Foma `0.10.0alpha` backend. No previous runtime artifacts were
+restored. The first refresh cold-built the canonical production and
+stage exports and rebuilt the application models, then stopped because
+a declared local text holding had not been provisioned. Supplying the
+existing holdings allowed refresh to reach `CONTROL PLANE CLEAN` and
+the read-only check to reach `STATUS OK`, without rebuilding the
+same valid binaries or changing tracked sources. Strict serial passed
+2,165 tests and 10,249 subtests with five intentional historical-replay
+skips, followed by 26 exclusive tests (534 s and 210 s wall, respectively).
+Both receipts identify a clean `a2321b7f`. The exclusive lane independently
+exercised a fresh canonical evidence rebuild. A separate fresh canonical
+trace matched the committed body for all 404 entries across 122 checkpoints.
+The hardened comparator matched the independent `59baee49` reference on
+all 131 expected archives: 129 normalized serializations and two complete
+paired-label graph identities, including the parser and both model exports
+in the inventory.
+
+A accepted all 404 selected inputs with 395 matches; B2 accepted all
+404 with 396 matches and eight documented mismatches. Neither produced
+an ambiguous selected output. The B2 migration fingerprint remains
+`61497bca835cfcb47d4a660570999ba71e175b54f078e3a7943a3705988074fe`.
+Strict publication passed from the clean candidate in 482 s, including the
+index and reference checks. Its only tracked output changes were four
+regenerated PDFs, all with extracted text identical to the tracked
+versions. No regeneration was committed. The
+[certification record](foma-integration-certification.json) records the
+runtime identity, command durations, receipts by hash and proof results.
+`update` is still at
+`59baee49`; see the [guarded fast-forward command](FOMA_INTEGRATION_CLOSEOUT.md#integration-command-not-executed).
+No deployment was made.
+
 ## What the workflow actually costs
 
 The sample is deliberately small: completed SC083, SC034 and SC127

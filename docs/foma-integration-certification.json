@@ -1,0 +1,166 @@
+{
+  "certified_revision": "a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7",
+  "production_reference": "59baee495c5ca07a0b538b49cec0b8623b310dda",
+  "fst_sha256": "e1fd964edaa658e7fcdd141ff40f7eea374f3b694ff0a4914ae5787f4756e9d3",
+  "environment": {
+    "image": "sha256:a5e586ac0343df2f113cb3854ec9f0104472b3ec222ca6d29158667f57b05648",
+    "platform": "linux/arm64",
+    "foma_version": "0.10.0alpha",
+    "foma_sha256": "b2e1c7d8bc966624367cd03c9ccfad04760eac6f2e64d49403639f865b89e824"
+  },
+  "runs": {
+    "refresh": {
+      "started_at": "2026-12-11T21:58:30Z",
+      "finished_at": "2026-12-11T22:02:14Z",
+      "returncode": 1,
+      "source_changed": false,
+      "stdout_sha256": "3a4add9543070c3b96bc11b15cc1b48f80bcad67cc49e50e50497ffd8a584661",
+      "stderr_sha256": "0b73cda85b78c5bbd6e957a361e51716c8c3a125046c2683e7acecfa2815d252",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 224.0,
+      "receipt_sha256": "5938ee298a378adb270f708010bb4f39f4475716bca18269de729c5fb17167c1"
+    },
+    "refresh-provisioned": {
+      "started_at": "2026-12-11T22:02:49Z",
+      "finished_at": "2026-12-11T22:03:58Z",
+      "returncode": 0,
+      "source_changed": false,
+      "stdout_sha256": "156f829ee1e05802b1130de7431412b61d57882947c737964123af9a6937d240",
+      "stderr_sha256": "cfc7ca66d20c5194e21d07427d1f48f9eb401fb60b27a6dff14c974fbf72d366",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 69.0,
+      "receipt_sha256": "b71a06604e00509ca4fbfe6c89e4d8007e8d69f9815f6e7d436346eafd7dcbc7"
+    },
+    "status": {
+      "started_at": "2026-12-11T22:03:58Z",
+      "finished_at": "2026-12-11T22:04:33Z",
+      "returncode": 0,
+      "source_changed": false,
+      "stdout_sha256": "23155cfd261e6bcd711b17cb05566629b8c16b81935464bfc09dea9cab1fb8e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 35.0,
+      "receipt_sha256": "9c9a8fd8a2590524d20c80f39dbb1ebbef9ef90887bcb5f5f8df2c44301d2e9e"
+    },
+    "serial": {
+      "started_at": "2026-12-11T22:04:33Z",
+      "finished_at": "2026-12-11T22:13:27Z",
+      "returncode": 0,
+      "source_changed": false,
+      "stdout_sha256": "e5fd07169b7471bfffa38417d9e3656e130a523203ab81fc4d3d93e556f63315",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 534.0,
+      "receipt_sha256": "2dbffd265c20f721ceec57cc26d4f9fd4585ec4f832dbc130b90de0c3cb79013",
+      "test_counts": {
+        "tests": 12419,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 5
+      },
+      "junit_sha256": "15792dbb0558e32f3e02e83acc592aad826ab8cc0be8c9fd04dede6011f78ea0"
+    },
+    "exclusive": {
+      "started_at": "2026-12-11T22:13:27Z",
+      "finished_at": "2026-12-11T22:16:57Z",
+      "returncode": 0,
+      "source_changed": false,
+      "stdout_sha256": "2c004f52a7d5215ffac7283be5a80b72763f60ff83f52acb893fcf8b9172322b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 210.0,
+      "receipt_sha256": "69d6c4c9f0d5d0e6fb55c385ed5bd77756140d4c7f0baed77a8217c523a84aa7",
+      "test_counts": {
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "junit_sha256": "b234e32d4bcaff3b1ad78cc4e856881cd0d4bd54e8c4f96dfb3deb2b06835e55"
+    },
+    "publication": {
+      "started_at": "2026-12-11T22:16:57Z",
+      "finished_at": "2026-12-11T22:24:59Z",
+      "returncode": 0,
+      "source_changed": true,
+      "stdout_sha256": "49079706a4426132bae353d511da6d7b07cd252883d783fd7c6623877d794cf9",
+      "stderr_sha256": "94b60b15619d251d962a28a620da9f6067bc67c38ede26bcae837b47c99c0903",
+      "source_identity_sha256": "d679783f45274410159d59cd09eda8b2468e744e38db03fb9f4ab0213bd57db5",
+      "elapsed_s": 482.0,
+      "receipt_sha256": "6233d8c733db282d890cd133cb2932e7443b3963bb7b370e583db5fd95d09745"
+    }
+  },
+  "initial_refresh_failure": "Missing declared local text holding after successful cold stage and A/B2 builds.",
+  "canonical_trace": {
+    "body_sha256": "3bea92502a5d9d4e38730ab5bb4aee01446751cd32d52c306705814dea37deb8",
+    "entries": 404,
+    "stages": 122
+  },
+  "canonical_exports": {
+    "serialized": 129,
+    "paired-graph": 2
+  },
+  "export_proof_json_sha256": "0682f6a56797f2ad5f43ecd3831ec3ed92b8f28e30255a6c661ff31b4bf69c93",
+  "publication_text_sha256": {
+    "Germanic/docs/assembly/capr_book_draft_alpha_01.pdf": "b98d2c323f8ed5077872c5733c6806f5fdf753e865cd00c76147c7e49e852acd",
+    "Germanic/docs/assembly/capr_book_intro_alpha_01.pdf": "89e8e930a7df805aca82544b3aa35f1cae445bf68737b34a353b521853f55c73",
+    "Germanic/docs/assembly/lexical_volume_alpha_01.pdf": "0f93a9801eebc9ac7e29d1552cd7afc48a74266fb93c7147b993405b680182d2",
+    "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.pdf": "c4a932d6d83cfe19400b385df40c5ec01359bb43049bc36e1dd9c1469291df16"
+  },
+  "publication_text_extractor": "pdftotext -layout",
+  "selected_models": {
+    "A": {
+      "accepted": 404,
+      "matches": 395,
+      "ambiguous": 0
+    },
+    "B2": {
+      "accepted": 404,
+      "matches": 396,
+      "ambiguous": 0
+    }
+  },
+  "workflow_host_trials": {
+    "commands": {
+      "prepare": [
+        "python3",
+        "Germanic/tools/adjudicate.py",
+        "SC006",
+        "--prepare"
+      ],
+      "compare": [
+        "python3",
+        "Germanic/tools/incremental_regression.py",
+        "--reference",
+        "59baee49",
+        "--no-refresh"
+      ],
+      "focused": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "--validation-mode=portable",
+        "Germanic/tests/test_sc047_adjudication.py",
+        "Germanic/tests/test_sc047_models.py::test_adoption_capture_is_bound_to_active_source_and_preserves_historical_controls"
+      ]
+    },
+    "wall_s": {
+      "prepare": [
+        0.248,
+        0.163,
+        0.141
+      ],
+      "compare": [
+        1.984,
+        2.167,
+        1.985
+      ],
+      "focused": [
+        2.658,
+        2.26,
+        2.264
+      ]
+    }
+  }
+}
