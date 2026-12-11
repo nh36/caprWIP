@@ -3294,12 +3294,13 @@ define OEWsPalatalUmlaut Ctx([
 # representing it would add unused states. See the adjudication memo.
 define PGmcNasalLossBeforeX Ctx([
     [
-    {*a} -> {*ã} || _ EnglishStarNasal {*x},
-    {*i} -> {*ī} || _ EnglishStarNasal {*x},
-    {*u} -> {*ū} || _ EnglishStarNasal {*x},
-    {*á} -> {*ã} || _ EnglishStarNasal {*x},
-    {*í} -> {*ī} || _ EnglishStarNasal {*x},
-    {*ú} -> {*ū} || _ EnglishStarNasal {*x}
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal {*x}
 ] .o. [
     EnglishStarNasal -> 0 || _ {*x}
 ]
@@ -3333,14 +3334,15 @@ define PGmcNasalLossBeforeX Ctx([
 # their nasality (Brunner §67 p. 59, §186.1).
 # CHRONOLOGY: must precede OE i-umlaut, or umlauted vowels are not lengthened.
 define EAFNasalSpirantLengthening [
-    {*a} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*i} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*u} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
     # Stressed variants (*á -> *ã: stress absorbed into length, no stressed
     # long low tier exists):
-    {*á} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*í} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*ú} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal EnglishStarNSGmcSpirant
 ];
 
 # SC027 North Sea Germanic nasal-spirant law, step 2 of 2: deletion of the
@@ -3432,28 +3434,30 @@ define OEPalatalFricativeMerger [
 # Ordinary process before i-mutation (Fulk 2018:74; R/T 2014:215-217).
 # NOTE: {*e} must not match inside diphthongs {*ea}/{*eo} — use right context
 # to exclude sequences where {*e} is followed by {*a}/{*o}.
+define OEWsDiphthongPalatal [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}];
 define OEWsPalatalDiphthongization FootCtx([
-    {*æ} -> {*ea} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.],
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.],
-    {*e} -> {*ie} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.],
-    {*ē} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.],
+    {*æ} -> {*ea},
+    {*ǣ} -> {*ēa},
+    {*e} -> {*ie},
+    {*ē} -> {*īe},
     # Stressed variant (stress preserved):
-    {*é} -> {*íe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.],
+    {*é} -> {*íe},
     # §17.46 stressed long *ḗ — same diphthongization, stress dropped on output
     # (no *ī́e this branch).
-    {*ḗ} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.]
+    {*ḗ} -> {*īe}
+        || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 
 # Retained late approximation, not an adjudicated complete sc-conditioner.
 # R/T 2014:235; Campbell 1959:68-69 distinguish this from ordinary PD.
 define OELatePalatalDiphthong Ctx([
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [OEAnyConsonant | .#.]
+    {*ǣ} -> {*ēa} || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 
 define OEVelarFricativePalatalization Ctx([
     {*x} -> {*ç} || _ EnglishStarFrontVowel,
-    {*x} -> {*ç} || EnglishStarFrontVowel _,
-    {*x} -> {*ç} || _ {*j}
+                    EnglishStarFrontVowel _,
+                    _ {*j}
 ]
     .o. EnglishStarAlphabet*);
 
@@ -3510,13 +3514,14 @@ define OEHighVowelApocope FootCtx([
 # SC117 realizes the early medial component of SC072, before HVD;
 # final long vowels remain long here (Goering 2016 pp.186-188).
 define OEMedLongShort FootCtx([
-    {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ū} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ȳ} -> {*y} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ǣ} -> {*æ} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}]
+    {*ī} -> {*i},
+    {*ū} -> {*u},
+    {*ȳ} -> {*y},
+    {*ā} -> {*a},
+    {*ē} -> {*e},
+    {*ǣ} -> {*æ},
+    {*ō} -> {*o}
+        || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
 ]);
 
 # SC047: nasal fragment of early WGmc short-low-vowel loss, alongside SC041.
@@ -3866,8 +3871,9 @@ define English EnglishReflexes .o. RemoveStars .o. EnglishSurface;
 define SC047FinalOi Ctx([{*ō} {*i} -> {*ē} || _ .#.]);
 define SC047FinalIi Ctx([{*í} {*i} -> {*ḯ} || _ .#.]);
 define PNWGmcFinalHighShort Ctx([
-    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
-    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+    {*ī} -> {*i},
+    {*ū} -> {*u}
+        || EnglishStarVocalic EnglishStarConsonant+ _ .#.
 ]);
 define EarlyDorsalWLossU Ctx([
     {*w} -> 0 || EnglishStarVocalic {*k} _ {*u}
