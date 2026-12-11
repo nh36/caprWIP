@@ -20,6 +20,8 @@ sys.path.insert(0, str(GERMANIC / "tools"))
 import pytest
 import oe_pipeline
 from capr_runtime import check_build_manifest, layout, run_in_runner
+from executable_facts import parse_defines
+from test_sc047_adjudication import before_foma_elegance
 
 
 def rows(path):
@@ -42,12 +44,12 @@ class Sc112Tests(unittest.TestCase):
             self.text.index("PNWGmcMonosyllabicFinalRLengthening"),
             self.text.index("define EAFRhotacism"),
         )
-        body = re.search(
-            r"define PNWGmcMonosyllabicFinalRLengthening \[(.*?)\n\];",
-            self.text,
-            re.S,
-        ).group(1)
-        self.assertIn("EnglishStarConsonant* _ {*r} .#.", body)
+        definitions = parse_defines(self.text)
+        body = definitions["PNWGmcMonosyllabicFinalRLengthening"].body
+        self.assertTrue(body.startswith("MonosyllableRewrite("))
+        self.assertTrue(" ".join(body.split()).endswith("EnglishStarConsonant*, {*r} )"))
+        self.assertIn("Mapping -> || .#. Onset _ Coda .#.",
+                      definitions["MonosyllableRewrite"].body)
         self.assertNotIn("concept", body)
 
     def test_live_sc015_definition_remains_the_adopted_rule(self):
@@ -180,7 +182,9 @@ class Sc112Tests(unittest.TestCase):
                                ("ó", "ō"), ("ú", "ū")):
             self.assertIn(f"{{*{source}}} -> {{*{target}}}", experimental)
         self.assertIn("EnglishStarConsonant* _ {*r} .#.", experimental)
-        self.assertIn("EnglishStarConsonant* _ {*r} .#.", self.text)
+        historical = before_foma_elegance(parse_defines(self.text))
+        self.assertIn("EnglishStarConsonant* _ {*r} .#.",
+                      historical["PNWGmcMonosyllabicFinalRLengthening"].body)
         self.assertNotIn("{*æ} -> {*ǣ}", experimental)
 
     def test_new_rows_and_targets(self):

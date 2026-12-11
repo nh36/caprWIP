@@ -11,6 +11,7 @@ AUDIT = ROOT / "Germanic/docs/sound_changes/audits/sc042-experiments"
 sys.path.insert(0, str(ROOT / "Germanic/tools"))
 from executable_facts import parse_defines
 from oe_trace_parse import parse_entries
+from test_sc047_adjudication import before_foma_elegance
 
 
 def evidence():
@@ -89,7 +90,7 @@ def test_immutable_assays_authenticate_logs_and_preserve_the_sc042_definition():
             for field in ("stdout_log", "stderr_log"):
                 content = archive.read("execution/" + Path(receipt[field]).name)
                 assert hashlib.sha256(content).hexdigest() == receipt[field.replace("_log", "_sha256")]
-    current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
+    current = before_foma_elegance(parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
     assayed = parse_defines(source)
     rule = "PWGmcSurvivingBimoricOUnrounding"
     assert current[rule].body == assayed[rule].body.replace(
@@ -166,7 +167,7 @@ def test_verification_preserves_genuine_failure_and_authenticates_the_local_repa
         repair = next(r for r in recipes["recipes"] if r["id"] == "trimoric-z")
         prototype = parse_defines(repair["definitions"])["AF20"].body
         original = parse_defines(archive.read("initial/snapshot/current_fst.txt").decode())
-    current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
+    current = before_foma_elegance(parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
     normalize = lambda body: " ".join(body.split())
     expected = original["EAFFinalZDeletion"].body.replace(
         "EnglishStarVocalic ?* _ .#.", "[EnglishStarVocalic | {*ô}] ?* _ .#.")

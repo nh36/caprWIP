@@ -359,14 +359,14 @@ class Sc096ProxyEnvironmentGuardTests(unittest.TestCase):
 def _extract_define_closure(source: str, roots: list[str]) -> str:
     """Extract the transitive `define` closure for the given root networks
     from the foma source, preserving source order."""
-    define_re = re.compile(r"^define\s+([A-Za-z][A-Za-z0-9]*)\s(.*?);",
+    define_re = re.compile(r"^define\s+([A-Za-z][A-Za-z0-9_]*)(?:\([^\n)]*\))?\s(.*?);",
                            re.M | re.S)
-    defines: dict[str, tuple[int, str]] = {}
+    defines: dict[str, tuple[int, str, str]] = {}
     for m in define_re.finditer(source):
         name = m.group(1)
         # Keep the FIRST definition of each name.
         if name not in defines:
-            defines[name] = (m.start(), m.group(0))
+            defines[name] = (m.start(), m.group(0), m.group(2))
     needed: set[str] = set()
     stack = list(roots)
     name_re = re.compile(r"[A-Za-z][A-Za-z0-9]*")
@@ -375,12 +375,12 @@ def _extract_define_closure(source: str, roots: list[str]) -> str:
         if name in needed or name not in defines:
             continue
         needed.add(name)
-        body = defines[name][1].split(None, 2)[2]
+        body = defines[name][2]
         for ref in name_re.findall(body):
             if ref in defines and ref not in needed:
                 stack.append(ref)
     ordered = sorted((defines[n] for n in needed), key=lambda t: t[0])
-    return "\n".join(text for _, text in ordered)
+    return "\n".join(text for _, text, _ in ordered)
 
 
 class Sc097SyntheticControlTests(unittest.TestCase):

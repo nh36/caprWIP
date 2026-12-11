@@ -7,6 +7,8 @@ import subprocess
 import unittest
 
 from test_sc043_component_split import SC, SOURCE, definition, rows, segmental_definition
+from test_sc047_adjudication import before_foma_elegance
+from executable_facts import parse_defines
 import oe_pipeline
 
 
@@ -54,19 +56,21 @@ class PalatalClassSplitTests(unittest.TestCase):
                            "oe_palatal_class_recipes.json").read_text())
         recipe = next(row for row in data["recipes"] if row["id"] == "p-coupled")
         source = SOURCE.read_text()
+        historical = before_foma_elegance(parse_defines(source))
         for current, private in (
             ("OEWsPalatalDiphthongization", "AFOrd"),
             ("OELatePalatalDiphthong", "AFLate"),
             ("OEPalatalFricativeMerger", "AFMerge"),
             ("OEIntervocalicJVocalization", "AFJV"),
         ):
-            self.assertEqual(compact(source, current),
+            self.assertEqual(compact(historical[current].definition_raw, current),
                              compact(recipe["definitions"], private), current)
         private = compact(recipe["definitions"], "AFPal")
         self.assertEqual(private[1:-1].removesuffix(".o.OEVelarPalatalization"),
                          compact(source, "OEGFricativePalatal"))
-        self.assertEqual(compact(recipe["definitions"], "AFSuffix")[1:-1],
-                         compact(source, "OELateUnstressedAgSuffix"))
+        suffix = "OELateUnstressedAgSuffix"
+        self.assertEqual(compact(historical[suffix].definition_raw, suffix),
+                         compact(recipe["definitions"], "AFSuffix")[1:-1])
         self.assertEqual(compact(source, "OEVelarPalatalization"),
                          "[OEGFricativePalatal.o.OEVelarPalatalizationStops]")
 

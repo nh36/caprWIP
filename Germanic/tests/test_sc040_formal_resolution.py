@@ -88,6 +88,7 @@ def test_corrected_component_and_wrapper_pass_the_unchanged_formal_gate(report):
 def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
     """The archived proof covers decoded inputs, not arbitrary carrier-bearing probes."""
     from test_sc044_adjudication import before_sc044_adoption
+    from test_sc047_adjudication import before_foma_elegance
     from test_rainbow_stress_domains import before_joint_adoption
     from executable_facts import parse_defines
     from oe_pipeline import parse_stages
@@ -98,6 +99,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         certified = parse_defines(archive.extractfile(snapshot).read().decode())
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
     previous = before_sc044_adoption(current)
+    before_elegance = before_foma_elegance(current)
     names = ["MP" + suffix for suffix in (
         "C", "V", "VStart", "Short", "Long", "Prefix", "L", "H", "S",
         "First", "Rest", "Syll", "Accent", "Unsyll", "Foot", "Decode", "ULower")]
@@ -111,7 +113,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         expected = previous[name].body
         if name == "EnglishStarShortVowel":
             expected = "[" + expected + " | {*ǽ}]"
-        assert compact(current[name].body) == compact(expected), name
+        assert compact(before_elegance[name].body) == compact(expected), name
     pipeline = [stage.foma_identifier for stage in parse_stages()]
     assert pipeline.index("OEBreaking") < pipeline.index("OEMedUnstressedULowering")
     assert "{*ǽ}->{*æ}" in compact(before_joint_adoption(current)["OEBreaking"].body)
