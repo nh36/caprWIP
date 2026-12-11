@@ -1092,11 +1092,12 @@ define EnglishStarAlphabet [
 # Nonsegmental context is lifted once around a rule's phonological domain.
 # The transient *áeu must remain visible before diphthong leveling.
 define ContextSegments [[EnglishStarAlphabet - [{*ᵘ}|{*ᶜ}]] | {*áeu}];
+define ContextSegmentRun ContextSegments*;
 define SentenceCtx(T) [
     [{*ᵘ}|{*ᶜ}|0]
     [[ContextSegments|{*ᶠ}]* .o. T]
 ];
-define Ctx(T) SentenceCtx([[{*ᶠ}|0] [ContextSegments* .o. T]]);
+define Ctx(T) SentenceCtx([[{*ᶠ}|0] [ContextSegmentRun .o. T]]);
 
 # Positive primary stress identifies one pretonic syllable before the root
 # accent is consumed. No prefix identity, grammatical class or inferred
@@ -1111,8 +1112,8 @@ define OEStressFootContext SentenceCtx([
     | [EnglishStarAlphabet* - OEPretonicInput]
 ]);
 define FootCtx(T) SentenceCtx([
-    {*ᶠ} OEAnyConsonant* EnglishStarVocalic [ContextSegments* .o. T]
-    | [ContextSegments* .o. T]
+    [{*ᶠ} OEOnset EnglishStarVocalic | 0]
+    [ContextSegmentRun .o. T]
 ]);
 
 define EnglishIUmlautIntervening [EnglishStarConsonantNoJ | EnglishPalatalConsonant]*;
@@ -2834,34 +2835,37 @@ define MPSyll [
     .o. [{*ʃ} {*w} {ᵇ} -> {ᵇ} {*ʃ} {*w} || _ MPV]
     .o. [{*θ} {*r} {ᵇ} -> {ᵇ} {*θ} {*r} || _ MPV]
     .o. [{*θ} {*w} {ᵇ} -> {ᵇ} {*θ} {*w} || _ MPV]
-    .o. [{*b} {ᵇ} -> {ᵇ} {*b} || _ MPV,
-         {*β} {ᵇ} -> {ᵇ} {*β} || _ MPV,
-         {*d} {ᵇ} -> {ᵇ} {*d} || _ MPV,
-         {*f} {ᵇ} -> {ᵇ} {*f} || _ MPV,
-         {*g} {ᵇ} -> {ᵇ} {*g} || _ MPV,
-         {*k} {ᵇ} -> {ᵇ} {*k} || _ MPV,
-         {*l} {ᵇ} -> {ᵇ} {*l} || _ MPV,
-         {*m} {ᵇ} -> {ᵇ} {*m} || _ MPV,
-         {*n} {ᵇ} -> {ᵇ} {*n} || _ MPV,
-         {*p} {ᵇ} -> {ᵇ} {*p} || _ MPV,
-         {*r} {ᵇ} -> {ᵇ} {*r} || _ MPV,
-         {*s} {ᵇ} -> {ᵇ} {*s} || _ MPV,
-         {*t} {ᵇ} -> {ᵇ} {*t} || _ MPV,
-         {*w} {ᵇ} -> {ᵇ} {*w} || _ MPV,
-         {*x} {ᵇ} -> {ᵇ} {*x} || _ MPV,
-         {*z} {ᵇ} -> {ᵇ} {*z} || _ MPV,
-         {*θ} {ᵇ} -> {ᵇ} {*θ} || _ MPV,
-         {*ð} {ᵇ} -> {ᵇ} {*ð} || _ MPV,
-         {*ŋ} {ᵇ} -> {ᵇ} {*ŋ} || _ MPV,
-         {*ɡ} {ᵇ} -> {ᵇ} {*ɡ} || _ MPV,
-         {*ʧ} {ᵇ} -> {ᵇ} {*ʧ} || _ MPV,
-         {*ʤ} {ᵇ} -> {ᵇ} {*ʤ} || _ MPV,
-         {*ʝ} {ᵇ} -> {ᵇ} {*ʝ} || _ MPV,
-         {*ʃ} {ᵇ} -> {ᵇ} {*ʃ} || _ MPV,
-         {*ç} {ᵇ} -> {ᵇ} {*ç} || _ MPV,
-         {*ʒ} {ᵇ} -> {ᵇ} {*ʒ} || _ MPV,
-         {*j} {ᵇ} -> {ᵇ} {*j} || _ MPV,
-         {*h} {ᵇ} -> {ᵇ} {*h} || _ MPV]
+    .o. [
+        {*b} {ᵇ} -> {ᵇ} {*b},
+        {*β} {ᵇ} -> {ᵇ} {*β},
+        {*d} {ᵇ} -> {ᵇ} {*d},
+        {*f} {ᵇ} -> {ᵇ} {*f},
+        {*g} {ᵇ} -> {ᵇ} {*g},
+        {*k} {ᵇ} -> {ᵇ} {*k},
+        {*l} {ᵇ} -> {ᵇ} {*l},
+        {*m} {ᵇ} -> {ᵇ} {*m},
+        {*n} {ᵇ} -> {ᵇ} {*n},
+        {*p} {ᵇ} -> {ᵇ} {*p},
+        {*r} {ᵇ} -> {ᵇ} {*r},
+        {*s} {ᵇ} -> {ᵇ} {*s},
+        {*t} {ᵇ} -> {ᵇ} {*t},
+        {*w} {ᵇ} -> {ᵇ} {*w},
+        {*x} {ᵇ} -> {ᵇ} {*x},
+        {*z} {ᵇ} -> {ᵇ} {*z},
+        {*θ} {ᵇ} -> {ᵇ} {*θ},
+        {*ð} {ᵇ} -> {ᵇ} {*ð},
+        {*ŋ} {ᵇ} -> {ᵇ} {*ŋ},
+        {*ɡ} {ᵇ} -> {ᵇ} {*ɡ},
+        {*ʧ} {ᵇ} -> {ᵇ} {*ʧ},
+        {*ʤ} {ᵇ} -> {ᵇ} {*ʤ},
+        {*ʝ} {ᵇ} -> {ᵇ} {*ʝ},
+        {*ʃ} {ᵇ} -> {ᵇ} {*ʃ},
+        {*ç} {ᵇ} -> {ᵇ} {*ç},
+        {*ʒ} {ᵇ} -> {ᵇ} {*ʒ},
+        {*j} {ᵇ} -> {ᵇ} {*j},
+        {*h} {ᵇ} -> {ᵇ} {*h}
+            || _ MPV
+    ]
 ];
 define MPAccent [
     {*a} -> {*à} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ},
