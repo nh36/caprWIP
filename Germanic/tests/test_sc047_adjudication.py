@@ -69,8 +69,32 @@ def before_foma_composition(current):
     return {**current, bundle: previous[bundle], core: previous[core]}
 
 
+@functools.lru_cache(maxsize=1)
+def foma_foundation_sources():
+    return tuple(parse_defines(subprocess.check_output(
+        ["git", "show", commit + ":Germanic/fsts/germanic.txt"], cwd=ROOT, text=True))
+        for commit in ("a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7",
+                       "ed5bb82905cb9bfaf66bbe8faa9946669d7f6aaa"))
+
+
+def before_foma_foundations(current):
+    """Project back only the exact paired-grammar refactor."""
+    before, after = foma_foundation_sources()
+    result = dict(current)
+    for name, fact in after.items():
+        if name in before and fact.definition_raw == before[name].definition_raw:
+            continue
+        assert current[name].definition_raw == fact.definition_raw, name
+        if name in before:
+            result[name] = before[name]
+        else:
+            del result[name]
+    return result
+
+
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    current = before_foma_foundations(current)
     current = before_foma_elegance(before_foma_composition(current))
     compact = lambda body: "".join(body.split())
     pre_nuclei = parse_defines(subprocess.check_output(

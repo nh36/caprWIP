@@ -1,0 +1,131 @@
+# Germanic Foma foundations: Campaign V
+
+The comparison base is `a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7`, not
+`update`. This is a source refactor of the existing two-tape grammar, not a
+change to historical analyses or a migration of Dutch. See the [separate
+scientific assessment](FOMA_PHONOTACTIC_ASSESSMENT.md) for deferred questions.
+
+## Baseline inventory and dependencies
+
+The [baseline inventory](foma-foundations-baseline.json) contains the
+comment-stripped definitions, direct in-source dependencies (`uses`), and
+reverse consumers (`used_by`) at the comparison revision. These are definition
+references, not historical chronology edges. They do not include top-level
+export commands or calls made by Python tools.
+
+| Layer | Exact membership and interpretation |
+|---|---|
+| Lexical consonants | 20 one-to-one mappings: stops `p b t d k g`; fricatives `f s z θ ð x ɣ`; nasals `m n ŋ`; liquids `l r`; glides `j w`. Each maps to its atomic starred counterpart. `ɣ` is onset-only in the singleton edge sets; `n g` and single `ŋ` are different input labels. |
+| Plain lexical nuclei | `a e i o u y` and the written acute/grave variants of `a e i o u`; acute and grave mark primary and secondary stress, respectively. Long oral `ā ē ī ō ū`, trimoric `ô`, and the separately spelled primary-stress forms `ḯ ḗ` are in `pgrmLongVowel`, along with long nasal `ǭ`. `pgrmNasalVowel` has short `ą ę ų`; it is not the set of all nasal vowels. |
+| Lexical diphthongs | Atomic `ai au eu iu` and `ái áu éu íu`, mapped to the corresponding atomic starred labels. A lexical shape built from `a i` would instead map to two labels; surface serialization of unstarred forms can conceal the distinction. |
+| Operational vowels | The broad `PGmcStarVowel` is a cascade alphabet, not an inventory of reconstructed Proto-Germanic. It includes front unrounded (`e ĕ i æ ɛ`), front rounded (`y ø œ`), low/back (`a ɑ o ɔ u ʊ`), central (`ə ɜ ʉ`), and quantity/stress variants. The executable front class includes `ʉ`, so it is not identical to the phonetic grouping. `ã` is precomposed long nasal low *ą̄*, `ǭ` long nasal rounded, and `ǽ` secondary-stressed fronted *à*, not stressed long *ǣ*. The English short, long, and mutation classes are separate operational subsets; `ô` is supplied explicitly to `EnglishStarAlphabet` and selected rules. |
+| Operational consonants | `PGmcStarConsonant` is the lexical consonant alphabet plus *β. The English palatal class also admits later *ʧ/*ʤ/*ʝ/*ʃ/*ç/*ʒ and lexical *j; the labial class admits later *v. Velars include *k/*g/*ŋ/*x/*ɣ, not only the two velar stops. The coronal class is defined by exclusions; neither it nor the operational *m/*n set should be repaired by linguistic intuition. |
+| Product and transient labels | The starred diphthong alphabet additionally holds breaking, back-mutation, palatal-diphthongization and contraction products. Short vs. long are operational distinctions used by weight-sensitive rules. `{*Kn}`, `{*Gn}`, `{*áeu}`, `{XS}`, `*GH` and `ᵇ` are intermediate symbols; `{*ᵘ}`, `{*ᶜ}` and `{*ᶠ}` represent contextual/prosodic information. Such labels do not imply reconstructed phonemes. |
+| Daughter surface tokens | Dutch, German, English and Old English have distinct `*SurfaceVowel` and `*SurfaceConsonant` sets. E.g. German uses atomic `pf` and `ts`; Dutch uses atomic `ɛɪ` and `œy`; English uses atomic `aɪ` and `ɪə`; Old English allows atomic `sc`, `sċ`, and a separate `ˈ` token. Each word filter is a positive repetition of a vowel-bearing shape, with up to three consonant tokens on each side per shape; the boundary between two shapes can thus allow more than three consonant tokens. |
+
+The older unstarred `ProtoWord` used by `DutchReflexes` has a strong nucleus,
+optional clusters, up to two coda cores, and up to two weak templates. Its
+consonants, nuclei and quantity conventions are not the two-level inventories.
+The two-level `pgrmWord`, used directly by German, has distinct light, heavy
+and nasal-root templates, optional `bi`/`ga` prefixes, and a compound branch
+with a deleted hyphen, bounded linking vowels, and a heavy tailed second root.
+The heavy-root relation is a lexical template, not a universal historical
+definition of syllable weight: compare the independent `Hv*` domains in the
+Old English cascade.
+
+`EnglishProtoNative` adds sentence markers and nine additional `PGWeakTails`
+for specified prefixed/unprefixed strong or nasal roots. `PGCellRaw` adds heavy
+roots followed by zero or more restricted vowel-plus-singleton-coda stem
+increments and one explicitly enumerated ending. `EnglishProtoInput` prefers
+the native upper domain before trying the productive parser; `SC047ProtoInput`
+prefers the result of that union before adding its extra branch. Both preserve
+the `_unambpart` constructions. `PGCellInput` is not that production parser:
+the source documents that its factored tokenization re-exposes a pinned
+delayed-alignment defect if composed back into admission.
+
+`pgrmWeakTailVowel` originally has 80 arms and 78 distinct pairs. The duplicates
+are `as` and `ōr`. Its lexical shapes include stem-forming `-il-`, `-īn-`,
+weak-verbal sequences such as `-ijaną`/`-ōdē`, the numeral tail `-wōr`, and
+purpose-built diagnostic forms at different points in the cascade.
+`pgrmInputTailVowel` adds exactly `aizōz` and `izōz`; they must not propagate
+to conditioning. `EnglishWeakTailVowel` adds `{*ɔ̆}` to the full paired
+`pgrmWeakTailVowel` relation, not merely its starred range. A-restoration
+subtracts its own strong-O tail exceptions, and the Modern English uses
+retain their own narrower surroundings. The older `EnglishWeakTailVowelStar`
+has no in-source consumer but is exported and probed by
+`verify_sc017_nasal_vowel.py`, so it is not dead code.
+
+### External and documentary consumers
+
+`oe_pipeline.py`, `generate_oe_sandbox.py`, and `rebuild_oe_bins.sh` build
+the production and stage paths. `sc047_models.py` and
+`build_germanic_models.py` use the SC047 admission gate for Model A/B2.
+`artifact_graph.py` uses `EnglishProtoInput` for interaction claims;
+`cascade_interaction_harness.py` and the SC004 and Anglo-Frisian experiment
+tools also instantiate named input relations. The trace tools label and
+report the gate but are not its definition owners. Publication reads
+generated provenance and traces, so a change of spelling can require
+regeneration even if all pairs and derivation bodies remain unchanged.
+
+The base `pgrmWeakTailVowel` body has **no named executable dependency**.
+`EAFFinalZDeletion`, `PWGmcFinalBareALoss` and `PWGmcEarlyIApocope` occur
+in the explanatory īn-stem comment, not in the grammar. The old prefix
+experiment's raw-text scan therefore overapproximated cache invalidation;
+its transitive route through that comment is not an executable dependency.
+
+## Candidate selection
+
+| Candidate | Readability / expected construction gain | Main proof risk |
+|---|---|---|
+| Reuse singleton consonant pairs; factor residual onset and coda shapes | High / uncertain | The 19 singleton codas and the four medials are reused directly. Explicit paired-label factoring preserves the same 22 residual onsets and 112 complex codas with no additions or losses. The 12 redundant onset alternatives are `bl br dr fl fr gl gr kl kr mr nr pr`. |
+| Factor fixed tail shapes | High / uncertain | Keep two tapes and atomic `ai`. Explicit paired factoring preserves 78 distinct paths and their sigma. The īn stem has bare and four explicitly bounded suffixed forms. |
+| Reuse the heavy-root relation, the full starred diphthong set and the bounded surface edge | Medium / small | Check independent exports, helper substitution, both inventories and inherited tokenization. |
+| Generalize stem classes, rewrite productive admission, or migrate Dutch | Not an equivalent cleanup | Defer; no Cartesian broadening, parser replacement or dialect migration. |
+
+**Rejected experiment:** composing bare lexical cluster/tail acceptors with
+a general segment-mapping closure is not interchangeable with direct
+paired factoring in the pinned compiler. It retained unused upper labels
+in the medial, coda and tail sigmas. More importantly, the tail retained
+its 78 original paths **and** gained an `a i` upper path with split lower
+`* a * i` rather than the original atomic `{ai}:{*ai}`. A static list of
+listed shapes missed that compiled path. The adopted source uses direct
+paired alternatives; no wildcard or delayed-alignment assumption is needed.
+
+## Reproduction
+
+Use the isolated backend and the repository's pinned Foma. Copy the complete
+base and candidate sources to distinct paths in the container; copy the
+baseline inventory to a writable mounted directory. All build output paths
+must be new. For each source run:
+
+```sh
+python3 tools/foma_foundations_experiment.py --source "$source" \
+  --inventory "$inventory" --out "$foundations"
+python3 tools/foma_composition_experiment.py reference --source "$source" \
+  --out "$production"
+python3 tools/foma_composition_experiment.py reference --stages \
+  --source "$source" --out "$stages"
+python3 tools/foma_composition_experiment.py reference --research \
+  --source "$source" --out "$research"
+```
+
+Invoke the first driver with `--compare BEFORE AFTER --inventory "$inventory"`
+for the named relations and the existing composition driver with
+`--compare BEFORE AFTER --inventory canonical` (or `stages`, `production`,
+`research`, as appropriate). The exact inventory rejects missing, additional,
+non-regular and reused files. The proof compares normalized serialization or
+an isomorphism of the reachable input/output-labeled graph, including epsilon,
+finality and the complete sigma. Domain/range equality or corpus agreement
+alone is insufficient. Independent graphs need not be isomorphic to encode
+the same relation, so an unmatched graph is not in itself a counterexample.
+
+The matched benchmark lanes use Foma wall time, child user/system CPU and
+peak RSS from the existing cold driver, not Docker startup, archive hashing
+or cache lookup. Compiler completion timestamps are cumulative and include
+diagnostic reporting; do not infer sub-millisecond definition savings from
+them. Lookup uses the existing `--lookup` mode with
+`foma-composition-inverse-queries.json`, which separates empty-process launch
+from batches. The opt-in experiment does not add a compilation, subprocess
+sweep, fixture or concurrency change to normal pytest. The two adapted
+historical source guards still assert their original exact conditions after
+checking the precisely pinned grammar delta.

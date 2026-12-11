@@ -1,0 +1,1825 @@
+{
+  "ProtoVowel": {
+    "definition": "define ProtoVowel [ a|ā|ą| æ| e|ē| i|ī| o|ō| u|ū| ɑ|ɔ|ə|ɛ|ɜ|ʉ|ʊ|ø|œ|y ];",
+    "uses": [],
+    "used_by": [
+      "Vowel"
+    ]
+  },
+  "ProtoConsonant": {
+    "definition": "define ProtoConsonant [b|d|f|g|h|j|k|l|m|n|p|r|s|t|v|w|x|z|ð|ŋ|ɡ|ɣ|ɪ|ʃ|ʋ|ʌ|ʤ|ʧ];",
+    "uses": [],
+    "used_by": [
+      "ProtoWeakOnset",
+      "Cons"
+    ]
+  },
+  "ProtoNucleus": {
+    "definition": "define ProtoNucleus [ a|ā|ą|e|ē|i|ī|o|ō|u|ū| {ai}|{au}|{eu} ];",
+    "uses": [],
+    "used_by": [
+      "ProtoStrongSyllable"
+    ]
+  },
+  "ProtoOnsetCore": {
+    "definition": "define ProtoOnsetCore [ b|d|f|g|j|k|l|m|n|p|r|s|t|w|x|z|θ| bb|bj|bl|bn|br|bs|dj|dm|dr|dw|fl|fn|fr|ft|gj|gl|gn|gr|gw| kj|kk|kl|kn|kr|kw|lb|ld|lf|lg|lj|lk|ll|lm|lp|lt|lθ| mb|mm|mn|mr|nd|ng|nj|nk|nn|nr|nθ|pn|pp|rb|rd|rg|rk|rm|rn|rp|rr|rt|rw|rx|rθ| sk|sl|sm|sn|sp|st|sw|tj|tn|tr|tt|wj|wr|ww| xm|xn|xr|xs|xt|xw|zd|zj|zn|zw|θl|θr| kkj|ldr|lgw|llj|ltj|ndj|ndl|ndr|ngj|ngr|ngw|ntr|nxst|rst|rwj|rxt|spr|stj|str|wwj|xtj|nxwst ];",
+    "uses": [],
+    "used_by": [
+      "ProtoOnset"
+    ]
+  },
+  "ProtoOnset": {
+    "definition": "define ProtoOnset [0|ProtoOnsetCore];",
+    "uses": [
+      "ProtoOnsetCore"
+    ],
+    "used_by": [
+      "ProtoStrongSyllable"
+    ]
+  },
+  "ProtoCodaCore": {
+    "definition": "define ProtoCodaCore [ b|d|f|g|j|k|l|m|n|p|r|s|t|w|x|z|θ| bb|bj|bl|bn|br|bs|dj|dm|dr|dw|fl|fn|ft|gj|gl|gn|gw| kj|kk|kn|kz|lb|ld|lf|lg|lj|lk|ll|lm|lp|lt|lθ| mb|mm|mn|mr|nd|ng|nj|nk|nn|nr|nθ|pn|pp|rb|rd|rg|rk|rm|rn|rp|rr|rt|rw|rx|rθ| sk|sl|sm|st|sz|tj|tn|tr|tt|wj|ww|wz| xm|xs|xt|xw|xz|zd|zj|zn|zw|θl|θr|θz| kkj|ldr|lgw|llj|ltj|ndj|ndl|ndr|ndz|ngj|ngr|ngw|nsz|ntr|nxst|rst|rwj|rxt|stj|stz|wwj|xtj|xtz|nxwst ];",
+    "uses": [],
+    "used_by": [
+      "ProtoCoda"
+    ]
+  },
+  "ProtoCoda": {
+    "definition": "define ProtoCoda (0 | ProtoCodaCore | ProtoCodaCore ProtoCodaCore);",
+    "uses": [
+      "ProtoCodaCore"
+    ],
+    "used_by": [
+      "ProtoStrongSyllable"
+    ]
+  },
+  "ProtoStrongSyllable": {
+    "definition": "define ProtoStrongSyllable ProtoOnset ProtoNucleus ProtoCoda;",
+    "uses": [
+      "ProtoCoda",
+      "ProtoNucleus",
+      "ProtoOnset"
+    ],
+    "used_by": [
+      "ProtoWord"
+    ]
+  },
+  "ProtoWeakOnset": {
+    "definition": "define ProtoWeakOnset [0 | ProtoConsonant];",
+    "uses": [
+      "ProtoConsonant"
+    ],
+    "used_by": [
+      "ProtoWeakOralSyllable",
+      "ProtoWeakNasalSyllable"
+    ]
+  },
+  "ProtoWeakOralNucleus": {
+    "definition": "define ProtoWeakOralNucleus [a|e|i|o|u|ō|ī|ē|ū];",
+    "uses": [],
+    "used_by": [
+      "ProtoWeakOralSyllable"
+    ]
+  },
+  "ProtoWeakNasalNucleus": {
+    "definition": "define ProtoWeakNasalNucleus [ą];",
+    "uses": [],
+    "used_by": [
+      "ProtoWeakNasalSyllable"
+    ]
+  },
+  "ProtoWeakCoda": {
+    "definition": "define ProtoWeakCoda [0 | z | n | s | r | d | t | l | m | k | g];",
+    "uses": [],
+    "used_by": [
+      "ProtoWeakOralSyllable"
+    ]
+  },
+  "ProtoWeakOralSyllable": {
+    "definition": "define ProtoWeakOralSyllable ProtoWeakOnset ProtoWeakOralNucleus ProtoWeakCoda;",
+    "uses": [
+      "ProtoWeakCoda",
+      "ProtoWeakOnset",
+      "ProtoWeakOralNucleus"
+    ],
+    "used_by": [
+      "ProtoWeakTail"
+    ]
+  },
+  "ProtoWeakNasalSyllable": {
+    "definition": "define ProtoWeakNasalSyllable ProtoWeakOnset ProtoWeakNasalNucleus 0;",
+    "uses": [
+      "ProtoWeakNasalNucleus",
+      "ProtoWeakOnset"
+    ],
+    "used_by": [
+      "ProtoWeakTail"
+    ]
+  },
+  "ProtoWeakTail": {
+    "definition": "define ProtoWeakTail [ 0 | ProtoWeakOralSyllable | ProtoWeakNasalSyllable | ProtoWeakOralSyllable ProtoWeakOralSyllable | ProtoWeakOralSyllable ProtoWeakNasalSyllable ];",
+    "uses": [
+      "ProtoWeakNasalSyllable",
+      "ProtoWeakOralSyllable"
+    ],
+    "used_by": [
+      "ProtoWord"
+    ]
+  },
+  "ProtoWord": {
+    "definition": "define ProtoWord ProtoStrongSyllable ProtoWeakTail;",
+    "uses": [
+      "ProtoStrongSyllable",
+      "ProtoWeakTail"
+    ],
+    "used_by": [
+      "DutchReflexes"
+    ]
+  },
+  "Cons": {
+    "definition": "define Cons ProtoConsonant;",
+    "uses": [
+      "ProtoConsonant"
+    ],
+    "used_by": [
+      "DutchVowelRules",
+      "DutchReductions"
+    ]
+  },
+  "Vowel": {
+    "definition": "define Vowel ProtoVowel;",
+    "uses": [
+      "ProtoVowel"
+    ],
+    "used_by": [
+      "DutchSibilantRules"
+    ]
+  },
+  "pgrmInitSimple": {
+    "definition": "define pgrmInitSimple [ p:{*p} | t:{*t} | k:{*k} | b:{*b} | d:{*d} | g:{*g} | f:{*f} | s:{*s} | x:{*x} | m:{*m} | n:{*n} | ŋ:{*ŋ} | l:{*l} | r:{*r} | j:{*j} | w:{*w} | z:{*z} | ð:{*ð} | θ:{*θ} | ɣ:{*ɣ} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmOnsetCore",
+      "PGCellStrip"
+    ]
+  },
+  "pgrmMedial": {
+    "definition": "define pgrmMedial [ r:{*r} | l:{*l} | j:{*j} | w:{*w} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmOnsetCore"
+    ]
+  },
+  "pgrmOnsetCore": {
+    "definition": "define pgrmOnsetCore [ pgrmInitSimple | pgrmInitSimple pgrmMedial | b:{*b} l:{*l} | b:{*b} r:{*r} | d:{*d} r:{*r} | f:{*f} l:{*l} | f:{*f} r:{*r} | g:{*g} l:{*l} | g:{*g} r:{*r} | k:{*k} l:{*l} | k:{*k} n:{*n} | k:{*k} r:{*r} | l:{*l} b:{*b} | l:{*l} d:{*d} | l:{*l} g:{*g} | l:{*l} p:{*p} | l:{*l} t:{*t} | m:{*m} r:{*r} | n:{*n} d:{*d} | n:{*n} g:{*g} | n:{*n} r:{*r} | p:{*p} r:{*r} | r:{*r} b:{*b} | r:{*r} d:{*d} | r:{*r} g:{*g} | r:{*r} k:{*k} | r:{*r} p:{*p} | s:{*s} k:{*k} | s:{*s} p:{*p} | s:{*s} t:{*t} | s:{*s} k:{*k} r:{*r} | s:{*s} p:{*p} r:{*r} | s:{*s} t:{*t} r:{*r} | s:{*s} m:{*m} | s:{*s} n:{*n} | x:{*x} n:{*n} ];",
+    "uses": [
+      "pgrmInitSimple",
+      "pgrmMedial"
+    ],
+    "used_by": [
+      "pgrmOnset"
+    ]
+  },
+  "pgrmOnset": {
+    "definition": "define pgrmOnset [0 | pgrmOnsetCore];",
+    "uses": [
+      "pgrmOnsetCore"
+    ],
+    "used_by": [
+      "pgrmStrongPlainLight",
+      "pgrmStrongPlainHeavy",
+      "pgrmStrongNasal",
+      "PGCellRoot",
+      "SC047ExtraCell"
+    ]
+  },
+  "pgrmShortVowel": {
+    "definition": "define pgrmShortVowel [ a:{*a} | e:{*e} | i:{*i} | o:{*o} | u:{*u} | y:{*y} | á:{*á} | é:{*é} | í:{*í} | ó:{*ó} | ú:{*ú} | à:{*à} | è:{*è} | ì:{*ì} | ò:{*ò} | ù:{*ù} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmStrongPlainLight",
+      "pgrmStrongPlainHeavy",
+      "PGCellRoot",
+      "PGCellStrip",
+      "SC047ExtraCell"
+    ]
+  },
+  "pgrmNasalVowel": {
+    "definition": "define pgrmNasalVowel [ ą:{*ą} | ę:{*ę} | ų:{*ų} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmStrongNasal",
+      "PGCellStrip"
+    ]
+  },
+  "pgrmLongVowel": {
+    "definition": "define pgrmLongVowel [ ā:{*ā} | ē:{*ē} | ī:{*ī} | ō:{*ō} | ǭ:{*ǭ} | ū:{*ū} | ô:{*ô} | {ḯ}:{*ḯ} | {ḗ}:{*ḗ} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmStrongPlainHeavy",
+      "PGCellRoot",
+      "PGCellStrip",
+      "SC047ExtraCell"
+    ]
+  },
+  "pgrmDiphthong": {
+    "definition": "define pgrmDiphthong [ {ai}:{*ai} | {au}:{*au} | {eu}:{*eu} | {iu}:{*iu} | {ái}:{*ái} | {áu}:{*áu} | {éu}:{*éu} | {íu}:{*íu} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmStrongPlainHeavy",
+      "PGCellRoot"
+    ]
+  },
+  "pgrmCodaSimple": {
+    "definition": "define pgrmCodaSimple [ m:{*m} | n:{*n} | ŋ:{*ŋ} | s:{*s} | z:{*z} | r:{*r} | l:{*l} | p:{*p} | t:{*t} | k:{*k} | b:{*b} | d:{*d} | g:{*g} | f:{*f} | w:{*w} | j:{*j} | θ:{*θ} | ð:{*ð} | x:{*x} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmCodaNonEmpty",
+      "pgrmCoda",
+      "PGCellStem"
+    ]
+  },
+  "pgrmCodaComplex": {
+    "definition": "define pgrmCodaComplex [ b:{*b} b:{*b} | b:{*b} j:{*j} | b:{*b} l:{*l} | b:{*b} n:{*n} | b:{*b} r:{*r} | b:{*b} s:{*s} | d:{*d} j:{*j} | d:{*d} m:{*m} | d:{*d} r:{*r} | d:{*d} w:{*w} | f:{*f} l:{*l} | f:{*f} n:{*n} | f:{*f} t:{*t} | g:{*g} j:{*j} | g:{*g} l:{*l} | g:{*g} m:{*m} | g:{*g} n:{*n} | g:{*g} w:{*w} | k:{*k} j:{*j} | k:{*k} k:{*k} | k:{*k} n:{*n} | k:{*k} z:{*z} | l:{*l} b:{*b} | l:{*l} d:{*d} | l:{*l} f:{*f} | l:{*l} g:{*g} | l:{*l} j:{*j} | l:{*l} k:{*k} | l:{*l} l:{*l} | l:{*l} m:{*m} | l:{*l} p:{*p} | l:{*l} t:{*t} | l:{*l} θ:{*θ} | m:{*m} b:{*b} | m:{*m} b:{*b} r:{*r} | m:{*m} m:{*m} | m:{*m} n:{*n} | m:{*m} r:{*r} | n:{*n} d:{*d} | n:{*n} g:{*g} | n:{*n} j:{*j} | n:{*n} k:{*k} | n:{*n} n:{*n} | n:{*n} r:{*r} | n:{*n} θ:{*θ} | n:{*n} ð:{*ð} | p:{*p} n:{*n} | p:{*p} p:{*p} | r:{*r} b:{*b} | r:{*r} d:{*d} | r:{*r} ð:{*ð} | r:{*r} g:{*g} | r:{*r} k:{*k} | r:{*r} m:{*m} | r:{*r} n:{*n} | r:{*r} p:{*p} | r:{*r} r:{*r} | r:{*r} t:{*t} | r:{*r} w:{*w} | r:{*r} x:{*x} | r:{*r} θ:{*θ} | s:{*s} k:{*k} | s:{*s} l:{*l} | s:{*s} m:{*m} | s:{*s} t:{*t} | s:{*s} z:{*z} | t:{*t} j:{*j} | t:{*t} n:{*n} | t:{*t} r:{*r} | t:{*t} t:{*t} | w:{*w} j:{*j} | w:{*w} w:{*w} | w:{*w} z:{*z} | x:{*x} m:{*m} | x:{*x} s:{*s} | x:{*x} t:{*t} | x:{*x} w:{*w} | x:{*x} z:{*z} | z:{*z} d:{*d} | z:{*z} j:{*j} | z:{*z} n:{*n} | z:{*z} w:{*w} | θ:{*θ} l:{*l} | θ:{*θ} r:{*r} | θ:{*θ} z:{*z} | ð:{*ð} l:{*l} | k:{*k} k:{*k} j:{*j} | l:{*l} d:{*d} r:{*r} | l:{*l} g:{*g} w:{*w} | l:{*l} l:{*l} j:{*j} | l:{*l} t:{*t} j:{*j} | n:{*n} d:{*d} j:{*j} | n:{*n} d:{*d} l:{*l} | n:{*n} d:{*d} r:{*r} | n:{*n} d:{*d} z:{*z} | n:{*n} g:{*g} j:{*j} | n:{*n} g:{*g} r:{*r} | n:{*n} g:{*g} w:{*w} | n:{*n} s:{*s} z:{*z} | n:{*n} t:{*t} r:{*r} | r:{*r} s:{*s} t:{*t} | r:{*r} w:{*w} j:{*j} | r:{*r} x:{*x} t:{*t} | s:{*s} t:{*t} j:{*j} | s:{*s} t:{*t} z:{*z} | w:{*w} w:{*w} j:{*j} | x:{*x} t:{*t} j:{*j} | x:{*x} t:{*t} z:{*z} | n:{*n} x:{*x} s:{*s} t:{*t} | n:{*n} x:{*x} t:{*t} | n:{*n} x:{*x} w:{*w} s:{*s} t:{*t} | t:{*t} t:{*t} m:{*m} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmCodaNonEmpty",
+      "pgrmCoda"
+    ]
+  },
+  "pgrmCodaNonEmpty": {
+    "definition": "define pgrmCodaNonEmpty [pgrmCodaSimple | pgrmCodaComplex];",
+    "uses": [
+      "pgrmCodaComplex",
+      "pgrmCodaSimple"
+    ],
+    "used_by": [
+      "pgrmStrongPlainHeavy",
+      "PGCellRoot"
+    ]
+  },
+  "pgrmCoda": {
+    "definition": "define pgrmCoda [0 | pgrmCodaSimple | pgrmCodaComplex];",
+    "uses": [
+      "pgrmCodaComplex",
+      "pgrmCodaSimple"
+    ],
+    "used_by": [
+      "pgrmStrongPlainHeavy",
+      "PGCellRoot"
+    ]
+  },
+  "pgrmStrongPlainLight": {
+    "definition": "define pgrmStrongPlainLight pgrmOnset pgrmShortVowel 0;",
+    "uses": [
+      "pgrmOnset",
+      "pgrmShortVowel"
+    ],
+    "used_by": [
+      "pgrmStrongPlain",
+      "pgrmCompoundFirst"
+    ]
+  },
+  "pgrmStrongPlainHeavy": {
+    "definition": "define pgrmStrongPlainHeavy [ pgrmOnset [pgrmLongVowel | pgrmDiphthong] pgrmCoda | pgrmOnset pgrmShortVowel pgrmCodaNonEmpty ];",
+    "uses": [
+      "pgrmCoda",
+      "pgrmCodaNonEmpty",
+      "pgrmDiphthong",
+      "pgrmLongVowel",
+      "pgrmOnset",
+      "pgrmShortVowel"
+    ],
+    "used_by": [
+      "pgrmStrongPlain",
+      "pgrmStrongPlainHeavyPrefixed",
+      "pgrmSimpleWord",
+      "pgrmCompoundFirst",
+      "pgrmCompoundSecond",
+      "EnglishProtoNative"
+    ]
+  },
+  "pgrmStrongPlain": {
+    "definition": "define pgrmStrongPlain [pgrmStrongPlainLight | pgrmStrongPlainHeavy];",
+    "uses": [
+      "pgrmStrongPlainHeavy",
+      "pgrmStrongPlainLight"
+    ],
+    "used_by": [
+      "pgrmStrongPlainPrefixed",
+      "pgrmSimpleWord"
+    ]
+  },
+  "pgrmStrongNasal": {
+    "definition": "define pgrmStrongNasal pgrmOnset pgrmNasalVowel;",
+    "uses": [
+      "pgrmNasalVowel",
+      "pgrmOnset"
+    ],
+    "used_by": [
+      "pgrmStrongNasalPrefixed",
+      "pgrmSimpleWord",
+      "EnglishProtoNative"
+    ]
+  },
+  "pgrmPrefixBi": {
+    "definition": "define pgrmPrefixBi [b:{*b} i:{*i}];",
+    "uses": [],
+    "used_by": [
+      "pgrmPrefix"
+    ]
+  },
+  "pgrmPrefixGa": {
+    "definition": "define pgrmPrefixGa [g:{*g} a:{*a}];",
+    "uses": [],
+    "used_by": [
+      "pgrmPrefix"
+    ]
+  },
+  "pgrmPrefix": {
+    "definition": "define pgrmPrefix [pgrmPrefixBi | pgrmPrefixGa];",
+    "uses": [
+      "pgrmPrefixBi",
+      "pgrmPrefixGa"
+    ],
+    "used_by": [
+      "pgrmStrongPlainPrefixed",
+      "pgrmStrongPlainHeavyPrefixed",
+      "pgrmStrongNasalPrefixed",
+      "PGCellPrefixed",
+      "SC047ExtraCell"
+    ]
+  },
+  "pgrmStrongPlainPrefixed": {
+    "definition": "define pgrmStrongPlainPrefixed [pgrmPrefix pgrmStrongPlain];",
+    "uses": [
+      "pgrmPrefix",
+      "pgrmStrongPlain"
+    ],
+    "used_by": [
+      "pgrmSimpleWord"
+    ]
+  },
+  "pgrmStrongPlainHeavyPrefixed": {
+    "definition": "define pgrmStrongPlainHeavyPrefixed [pgrmPrefix pgrmStrongPlainHeavy];",
+    "uses": [
+      "pgrmPrefix",
+      "pgrmStrongPlainHeavy"
+    ],
+    "used_by": [
+      "pgrmSimpleWord",
+      "EnglishProtoNative"
+    ]
+  },
+  "pgrmStrongNasalPrefixed": {
+    "definition": "define pgrmStrongNasalPrefixed [pgrmPrefix pgrmStrongNasal];",
+    "uses": [
+      "pgrmPrefix",
+      "pgrmStrongNasal"
+    ],
+    "used_by": [
+      "pgrmSimpleWord",
+      "EnglishProtoNative"
+    ]
+  },
+  "pgrmWeakTailVowel": {
+    "definition": "define pgrmWeakTailVowel [ a:{*a} | i:{*i} | a:{*a} g:{*g} ą:{*ą} | a:{*a} l:{*l} ō:{*ō} | a:{*a} n:{*n} | a:{*a} n:{*n} ą:{*ą} | a:{*a} n:{*n} a:{*a} z:{*z} | a:{*a} n:{*n} ē:{*ē} | j:{*j} a:{*a} n:{*n} ą:{*ą} | i:{*i} j:{*j} a:{*a} n:{*n} ą:{*ą} | a:{*a} r:{*r} a:{*a} z:{*z} | a:{*a} r:{*r} a:{*a} s:{*s} | a:{*a} s:{*s} | a:{*a} z:{*z} | a:{*a} s:{*s} | {ai}:{*ai} | e:{*e} n:{*n} a:{*a} z:{*z} | e:{*e} r:{*r} | e:{*e} r:{*r} a:{*a} z:{*z} | e:{*e} z:{*z} | i:{*i} l:{*l} a:{*a} z:{*z} | i:{*i} l:{*l} a:{*a} s:{*s} | i:{*i} l:{*l} ō:{*ō} | i:{*i} l:{*l} ō:{*ō} n:{*n} | u:{*u} l:{*l} ô:{*ô} | i:{*i} n:{*n} a:{*a} z:{*z} | i:{*i} n:{*n} g:{*g} a:{*a} z:{*z} | i:{*i} s:{*s} t:{*t} u:{*u} z:{*z} | i:{*i} z:{*z} | i:{*i} j:{*j} a:{*a} z:{*z} | o:{*o} | o:{*o} n:{*n} | w:{*w} ō:{*ō} r:{*r} | ō:{*ō} r:{*r} | o:{*o} r:{*r} | o:{*o} n:{*n} ų:{*ų} | u:{*u} | u:{*u} d:{*d} ą:{*ą} | u:{*u} k:{*k} a:{*a} z:{*z} | u:{*u} k:{*k} z:{*z} | u:{*u} n:{*n} | u:{*u} n:{*n} a:{*a} z:{*z} | u:{*u} n:{*n} d:{*d} ī:{*ī} | u:{*u} n:{*n} θ:{*θ} i:{*i} z:{*z} | u:{*u} n:{*n} θ:{*θ} | u:{*u} w:{*w} ō:{*ō} n:{*n} | w:{*w} ō:{*ō} n:{*n} | u:{*u} z:{*z} | a:{*a} m:{*m} i:{*i} z:{*z} | u:{*u} m:{*m} | ą:{*ą} | j:{*j} ą:{*ą} | ē:{*ē} n:{*n} ą:{*ą} | ē:{*ē} r:{*r} | ī:{*ī} n:{*n} | ī:{*ī} n:{*n} a:{*a} z:{*z} | ī:{*ī} n:{*n} i:{*i} | ī:{*ī} n:{*n} ų:{*ų} | ī:{*ī} n:{*n} i:{*i} z:{*z} | ō:{*ō} | ǭ:{*ǭ} | a:{*a} n:{*n} j:{*j} ō:{*ō} | a:{*a} n:{*n} ǭ:{*ǭ} | ō:{*ō} r:{*r} | ô:{*ô} | ō:{*ō} j:{*j} a:{*a} n:{*n} ą:{*ą} | ō:{*ō} n:{*n} ą:{*ą} | ō:{*ō} n:{*n} | ō:{*ō} n:{*n} d:{*d} z:{*z} | ō:{*ō} r:{*r} e:{*e} z:{*z} | ō:{*ō} θ:{*θ} i:{*i} | ō:{*ō} θ:{*θ} | ō:{*ō} d:{*d} ē:{*ē} | a:{*a} θ:{*θ} | ō:{*ō} θ:{*θ} z:{*z} | ō:{*ō} z:{*z} | i:{*i} θ:{*θ} ō:{*ō} | ē:{*ē} θ:{*θ} i:{*i} | ē:{*ē} s:{*s} i:{*i} | ē:{*ē} ];",
+    "uses": [],
+    "used_by": [
+      "pgrmInputTailVowel",
+      "pgrmSimpleWord",
+      "EnglishWeakTailVowel"
+    ]
+  },
+  "pgrmCausativeSuffix": {
+    "definition": "define pgrmCausativeSuffix [ō:{*ō} j:{*j}];",
+    "uses": [],
+    "used_by": [
+      "pgrmSimpleWord"
+    ]
+  },
+  "pgrmInputTailVowel": {
+    "definition": "define pgrmInputTailVowel [ pgrmWeakTailVowel | {ai}:{*ai} z:{*z} ō:{*ō} z:{*z} | i:{*i} z:{*z} ō:{*ō} z:{*z} ];",
+    "uses": [
+      "pgrmWeakTailVowel"
+    ],
+    "used_by": [
+      "pgrmSimpleWord",
+      "pgrmCompoundSecond"
+    ]
+  },
+  "pgrmSimpleWord": {
+    "definition": "define pgrmSimpleWord [ [pgrmStrongPlainHeavy | pgrmStrongPlainHeavyPrefixed] pgrmInputTailVowel | [pgrmStrongPlainHeavy | pgrmStrongPlainHeavyPrefixed] pgrmCausativeSuffix pgrmWeakTailVowel | [pgrmStrongPlain | pgrmStrongPlainPrefixed] pgrmWeakTailZero | [pgrmStrongNasal | pgrmStrongNasalPrefixed] pgrmWeakTailVowel | [pgrmStrongNasal | pgrmStrongNasalPrefixed] pgrmWeakTailZero ];",
+    "uses": [
+      "pgrmCausativeSuffix",
+      "pgrmInputTailVowel",
+      "pgrmStrongNasal",
+      "pgrmStrongNasalPrefixed",
+      "pgrmStrongPlain",
+      "pgrmStrongPlainHeavy",
+      "pgrmStrongPlainHeavyPrefixed",
+      "pgrmStrongPlainPrefixed",
+      "pgrmWeakTailVowel",
+      "pgrmWeakTailZero"
+    ],
+    "used_by": [
+      "pgrmWord"
+    ]
+  },
+  "pgrmCompoundSep": {
+    "definition": "define pgrmCompoundSep [{-}:0];",
+    "uses": [],
+    "used_by": [
+      "pgrmCompoundWord"
+    ]
+  },
+  "pgrmLinkingVowel": {
+    "definition": "define pgrmLinkingVowel [a:{*a} | i:{*i} | u:{*u} | 0];",
+    "uses": [],
+    "used_by": [
+      "pgrmCompoundFirst"
+    ]
+  },
+  "pgrmCompoundFirst": {
+    "definition": "define pgrmCompoundFirst [ pgrmStrongPlainHeavy pgrmLinkingVowel | pgrmStrongPlainLight [a:{*a} | 0] ];",
+    "uses": [
+      "pgrmLinkingVowel",
+      "pgrmStrongPlainHeavy",
+      "pgrmStrongPlainLight"
+    ],
+    "used_by": [
+      "pgrmCompoundWord"
+    ]
+  },
+  "pgrmCompoundSecond": {
+    "definition": "define pgrmCompoundSecond [pgrmStrongPlainHeavy pgrmInputTailVowel];",
+    "uses": [
+      "pgrmInputTailVowel",
+      "pgrmStrongPlainHeavy"
+    ],
+    "used_by": [
+      "pgrmCompoundWord"
+    ]
+  },
+  "pgrmCompoundWord": {
+    "definition": "define pgrmCompoundWord [pgrmCompoundFirst pgrmCompoundSep pgrmCompoundSecond];",
+    "uses": [
+      "pgrmCompoundFirst",
+      "pgrmCompoundSecond",
+      "pgrmCompoundSep"
+    ],
+    "used_by": [
+      "pgrmWord"
+    ]
+  },
+  "pgrmWord": {
+    "definition": "define pgrmWord [pgrmSimpleWord | pgrmCompoundWord];",
+    "uses": [
+      "pgrmCompoundWord",
+      "pgrmSimpleWord"
+    ],
+    "used_by": [
+      "GermanProtoInput",
+      "EnglishProtoNative"
+    ]
+  },
+  "PGmcStarVowel": {
+    "definition": "define PGmcStarVowel [[ {*a} | {*e} | {*ĕ} | {*i} | {*o} | {*u} | {*y} | {*ỳ} | {*ȳ} | {*æ} | {*ø} | {*ā} | {*ą} | {*ã} | {*ē} | {*ę} | {*ī} | {*ō} | {*ǭ} | {*œ} | {*ū} | {*ų} | {*ɑ} | {*ɔ} | {*ɔ̆} | {*ə} | {*ɛ} | {*ɜ} | {*ʉ} | {*ʊ} | {*ǣ} | {*á} | {*é} | {*í} | {*ó} | {*ú} | {*ḯ} | {*ḗ} | {*à} | {*è} | {*ì} | {*ò} | {*ù} ] | {*ǽ}];",
+    "uses": [],
+    "used_by": [
+      "PGmcStarVocalic",
+      "GermanConsonantShift"
+    ]
+  },
+  "PGmcStarAcuteVowel": {
+    "definition": "define PGmcStarAcuteVowel [{*á}|{*é}|{*í}|{*ó}|{*ú}|{*ḯ}|{*ḗ}];",
+    "uses": [],
+    "used_by": [
+      "OEHeadedVowel"
+    ]
+  },
+  "PGmcStarGraveVowel": {
+    "definition": "define PGmcStarGraveVowel [[{*à}|{*è}|{*ì}|{*ò}|{*ù}] | {*ǽ}];",
+    "uses": [],
+    "used_by": []
+  },
+  "PGmcStarDiphthong": {
+    "definition": "define PGmcStarDiphthong [ {*ai} | {*au} | {*ea} | {*ēa} | {*ei} | {*eo} | {*ēo} | {*eu} | {*ie} | {*īe} | {*io} | {*īo} | {*iu} | {*ái} | {*áu} | {*éu} | {*íu} | {*éa} | {*ḗa} | {*éo} | {*ḗo} | {*ío} | {*íe} ];",
+    "uses": [],
+    "used_by": [
+      "PGmcStarVocalic"
+    ]
+  },
+  "PGmcStarVocalic": {
+    "definition": "define PGmcStarVocalic [ PGmcStarVowel | PGmcStarDiphthong ];",
+    "uses": [
+      "PGmcStarDiphthong",
+      "PGmcStarVowel"
+    ],
+    "used_by": [
+      "EnglishStarVocalic",
+      "PGmcBAllophony",
+      "PWGmcEarlyIApocope"
+    ]
+  },
+  "PGmcStarConsonant": {
+    "definition": "define PGmcStarConsonant [ {*b} | {*d} | {*f} | {*g} | {*j} | {*k} | {*l} | {*m} | {*n} | {*p} | {*r} | {*s} | {*t} | {*w} | {*x} | {*z} | {*ð} | {*ŋ} | {*ɣ} | {*θ} | {*β} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarConsonant",
+      "PWGmcEarlyIApocope",
+      "GermanStopShiftCodaRight",
+      "GermanVowelAdjustments"
+    ]
+  },
+  "PGmcStarFrontVowel": {
+    "definition": "define PGmcStarFrontVowel [[ {*e} | {*ĕ} | {*i} | {*y} | {*ȳ} | {*æ} | {*ø} | {*ē} | {*ḗ} | {*ī} | {*œ} | {*ɛ} | {*ʉ} | {*ǣ} | {*é} | {*í} | {*è} | {*ì} ] | {*ǽ}];",
+    "uses": [],
+    "used_by": [
+      "PGmcStarFrontTrigger",
+      "EnglishStarFrontVowel"
+    ]
+  },
+  "PGmcStarBackVowel": {
+    "definition": "define PGmcStarBackVowel [ {*a} | {*o} | {*u} | {*ā} | {*ō} | {*ǭ} | {*ū} | {*ã} | {*ɑ} | {*ɔ} | {*ʊ} | {*á} | {*ó} | {*ú} | {*à} | {*ò} | {*ù} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarBackVowel"
+    ]
+  },
+  "PGmcStarFrontTrigger": {
+    "definition": "define PGmcStarFrontTrigger [ PGmcStarFrontVowel | {*ai} | {*ei} | {*eu} | {*iu} | {*ái} | {*éu} | {*íu} ];",
+    "uses": [
+      "PGmcStarFrontVowel"
+    ],
+    "used_by": [
+      "GermanXPalatalization"
+    ]
+  },
+  "GermanProtoInput": {
+    "definition": "define GermanProtoInput pgrmWord;",
+    "uses": [
+      "pgrmWord"
+    ],
+    "used_by": [
+      "GermanAfterEw",
+      "GermanReflexes"
+    ]
+  },
+  "DutchSurfaceVowel": {
+    "definition": "define DutchSurfaceVowel [ {aː} | {eː} | {iː} | {oː} | {uː} | {yː} | {øː} | {ɑ} | {ɑu} | {ɔ} | {ə} | {ɛ} | {ɛɪ} | {ɪ} | {ʉ} | {œy} ];",
+    "uses": [],
+    "used_by": [
+      "DutchSurfaceSyllable"
+    ]
+  },
+  "DutchSurfaceConsonant": {
+    "definition": "define DutchSurfaceConsonant [ {b} | {d} | {f} | {h} | {j} | {k} | {l} | {m} | {n} | {p} | {r} | {s} | {t} | {v} | {x} | {z} | {ŋ} | {ɣ} | {ʋ} ];",
+    "uses": [],
+    "used_by": [
+      "DutchSurfaceOnset",
+      "DutchSurfaceCoda"
+    ]
+  },
+  "DutchSurfaceOnset": {
+    "definition": "define DutchSurfaceOnset [ 0 | DutchSurfaceConsonant | DutchSurfaceConsonant DutchSurfaceConsonant | DutchSurfaceConsonant DutchSurfaceConsonant DutchSurfaceConsonant ];",
+    "uses": [
+      "DutchSurfaceConsonant"
+    ],
+    "used_by": [
+      "DutchSurfaceSyllable"
+    ]
+  },
+  "DutchSurfaceCoda": {
+    "definition": "define DutchSurfaceCoda [ 0 | DutchSurfaceConsonant | DutchSurfaceConsonant DutchSurfaceConsonant | DutchSurfaceConsonant DutchSurfaceConsonant DutchSurfaceConsonant ];",
+    "uses": [
+      "DutchSurfaceConsonant"
+    ],
+    "used_by": [
+      "DutchSurfaceSyllable"
+    ]
+  },
+  "DutchSurfaceSyllable": {
+    "definition": "define DutchSurfaceSyllable DutchSurfaceOnset DutchSurfaceVowel DutchSurfaceCoda;",
+    "uses": [
+      "DutchSurfaceCoda",
+      "DutchSurfaceOnset",
+      "DutchSurfaceVowel"
+    ],
+    "used_by": [
+      "DutchSurface"
+    ]
+  },
+  "DutchSurface": {
+    "definition": "define DutchSurface DutchSurfaceSyllable+;",
+    "uses": [
+      "DutchSurfaceSyllable"
+    ],
+    "used_by": [
+      "Dutch"
+    ]
+  },
+  "GermanSurfaceShortVowel": {
+    "definition": "define GermanSurfaceShortVowel [{a} | {ą} | {e} | {i} | {o} | {u} | {y} | {ɔ} | {ə} | {ɛ} | {ɪ} | {ʊ}];",
+    "uses": [],
+    "used_by": [
+      "GermanSurfaceVowel"
+    ]
+  },
+  "GermanSurfaceMacronVowel": {
+    "definition": "define GermanSurfaceMacronVowel [{ā} | {ē} | {ī} | {ō} | {ū}];",
+    "uses": [],
+    "used_by": [
+      "GermanSurfaceVowel"
+    ]
+  },
+  "GermanSurfaceDiphthong": {
+    "definition": "define GermanSurfaceDiphthong [{ai} | {au} | {ɔy}];",
+    "uses": [],
+    "used_by": [
+      "GermanSurfaceVowel"
+    ]
+  },
+  "GermanSurfaceVowel": {
+    "definition": "define GermanSurfaceVowel [GermanSurfaceDiphthong | GermanSurfaceMacronVowel | GermanSurfaceShortVowel];",
+    "uses": [
+      "GermanSurfaceDiphthong",
+      "GermanSurfaceMacronVowel",
+      "GermanSurfaceShortVowel"
+    ],
+    "used_by": [
+      "GermanSurfaceSyllable"
+    ]
+  },
+  "GermanSurfaceConsonant": {
+    "definition": "define GermanSurfaceConsonant [ {b} | {d} | {f} | {h} | {j} | {k} | {l} | {m} | {n} | {p} | {pf} | {r} | {s} | {t} | {ts} | {v} | {x} | {z} | {ŋ} | {ɡ} | {ʃ} | {ç} | {w} | {ʁ} ];",
+    "uses": [],
+    "used_by": [
+      "GermanSurfaceOnset",
+      "GermanSurfaceCoda"
+    ]
+  },
+  "GermanSurfaceOnset": {
+    "definition": "define GermanSurfaceOnset [ 0 | GermanSurfaceConsonant | GermanSurfaceConsonant GermanSurfaceConsonant | GermanSurfaceConsonant GermanSurfaceConsonant GermanSurfaceConsonant ];",
+    "uses": [
+      "GermanSurfaceConsonant"
+    ],
+    "used_by": [
+      "GermanSurfaceSyllable"
+    ]
+  },
+  "GermanSurfaceCoda": {
+    "definition": "define GermanSurfaceCoda [ 0 | GermanSurfaceConsonant | GermanSurfaceConsonant GermanSurfaceConsonant | GermanSurfaceConsonant GermanSurfaceConsonant GermanSurfaceConsonant ];",
+    "uses": [
+      "GermanSurfaceConsonant"
+    ],
+    "used_by": [
+      "GermanSurfaceSyllable"
+    ]
+  },
+  "GermanSurfaceSyllable": {
+    "definition": "define GermanSurfaceSyllable GermanSurfaceOnset GermanSurfaceVowel GermanSurfaceCoda;",
+    "uses": [
+      "GermanSurfaceCoda",
+      "GermanSurfaceOnset",
+      "GermanSurfaceVowel"
+    ],
+    "used_by": [
+      "GermanSurface"
+    ]
+  },
+  "GermanSurface": {
+    "definition": "define GermanSurface GermanSurfaceSyllable+;",
+    "uses": [
+      "GermanSurfaceSyllable"
+    ],
+    "used_by": [
+      "German"
+    ]
+  },
+  "EnglishSurfaceVowel": {
+    "definition": "define EnglishSurfaceVowel [ {a} | {e} | {i} | {o} | {u} | {y} | {aɪ} | {aʊ} | {eɪ} | {iː} | {uː} | {æ} | {ɑː} | {ɔ} | {ɔː} | {ə} | {əʊ} | {ɛ} | {ɛə} | {ɜː} | {ɪ} | {ɪə} | {ʊ} | {ʌ} | {ā} | {ē} | {ī} | {ō} | {ū} | {ą} | {ę} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishSurfaceSyllable",
+      "EnglishPlainVocalic"
+    ]
+  },
+  "EnglishSurfaceConsonant": {
+    "definition": "define EnglishSurfaceConsonant [ {b} | {d} | {f} | {g} | {h} | {j} | {k} | {l} | {m} | {n} | {p} | {r} | {s} | {t} | {v} | {w} | {z} | {ð} | {ŋ} | {ɡ} | {ʃ} | {ʋ} | {ʤ} | {ʧ} | {θ} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishSurfaceOnset",
+      "EnglishSurfaceCoda"
+    ]
+  },
+  "EnglishSurfaceOnset": {
+    "definition": "define EnglishSurfaceOnset [ 0 | EnglishSurfaceConsonant | EnglishSurfaceConsonant EnglishSurfaceConsonant | EnglishSurfaceConsonant EnglishSurfaceConsonant EnglishSurfaceConsonant ];",
+    "uses": [
+      "EnglishSurfaceConsonant"
+    ],
+    "used_by": [
+      "EnglishSurfaceSyllable"
+    ]
+  },
+  "EnglishSurfaceCoda": {
+    "definition": "define EnglishSurfaceCoda [ 0 | EnglishSurfaceConsonant | EnglishSurfaceConsonant EnglishSurfaceConsonant | EnglishSurfaceConsonant EnglishSurfaceConsonant EnglishSurfaceConsonant ];",
+    "uses": [
+      "EnglishSurfaceConsonant"
+    ],
+    "used_by": [
+      "EnglishSurfaceSyllable"
+    ]
+  },
+  "EnglishSurfaceSyllable": {
+    "definition": "define EnglishSurfaceSyllable EnglishSurfaceOnset EnglishSurfaceVowel EnglishSurfaceCoda;",
+    "uses": [
+      "EnglishSurfaceCoda",
+      "EnglishSurfaceOnset",
+      "EnglishSurfaceVowel"
+    ],
+    "used_by": [
+      "EnglishSurface"
+    ]
+  },
+  "EnglishSurface": {
+    "definition": "define EnglishSurface EnglishSurfaceSyllable+;",
+    "uses": [
+      "EnglishSurfaceSyllable"
+    ],
+    "used_by": [
+      "English"
+    ]
+  },
+  "OldEnglishSurfaceVowel": {
+    "definition": "define OldEnglishSurfaceVowel [ {a} | {e} | {i} | {o} | {u} | {y} | {æ} | {ā} | {ē} | {ī} | {ō} | {ū} | {ǣ} | {ȳ} | {ea} | {ēa} | {eo} | {ēo} | {io} | {īo} | {ie} | {īe} | {ä} | {ọ} | {ự} | {ɔ} | {ɔ̆} | {ɪ} ];",
+    "uses": [],
+    "used_by": [
+      "OldEnglishSurfaceSyllable"
+    ]
+  },
+  "OldEnglishSurfaceConsonant": {
+    "definition": "define OldEnglishSurfaceConsonant [ {b} | {c} | {d} | {f} | {g} | {h} | {l} | {m} | {n} | {p} | {r} | {s} | {t} | {w} | {x} | {þ} | {ð} | {ċ} | {ġ} | {sc} | {sċ} ];",
+    "uses": [],
+    "used_by": [
+      "OldEnglishSurfaceOnset",
+      "OldEnglishSurfaceCoda"
+    ]
+  },
+  "OldEnglishSurfaceStress": {
+    "definition": "define OldEnglishSurfaceStress [{ˈ}];",
+    "uses": [],
+    "used_by": [
+      "OldEnglishSurfaceSyllable"
+    ]
+  },
+  "OldEnglishSurfaceOnset": {
+    "definition": "define OldEnglishSurfaceOnset [ 0 | OldEnglishSurfaceConsonant | OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant | OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant ];",
+    "uses": [
+      "OldEnglishSurfaceConsonant"
+    ],
+    "used_by": [
+      "OldEnglishSurfaceSyllable"
+    ]
+  },
+  "OldEnglishSurfaceCoda": {
+    "definition": "define OldEnglishSurfaceCoda [ 0 | OldEnglishSurfaceConsonant | OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant | OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant ];",
+    "uses": [
+      "OldEnglishSurfaceConsonant"
+    ],
+    "used_by": [
+      "OldEnglishSurfaceSyllable"
+    ]
+  },
+  "OldEnglishSurfaceSyllable": {
+    "definition": "define OldEnglishSurfaceSyllable (OldEnglishSurfaceStress | 0) OldEnglishSurfaceOnset OldEnglishSurfaceVowel OldEnglishSurfaceCoda;",
+    "uses": [
+      "OldEnglishSurfaceCoda",
+      "OldEnglishSurfaceOnset",
+      "OldEnglishSurfaceStress",
+      "OldEnglishSurfaceVowel"
+    ],
+    "used_by": [
+      "OldEnglishSurface"
+    ]
+  },
+  "OldEnglishSurface": {
+    "definition": "define OldEnglishSurface OldEnglishSurfaceSyllable+;",
+    "uses": [
+      "OldEnglishSurfaceSyllable"
+    ],
+    "used_by": [
+      "OldEnglishReflexes"
+    ]
+  },
+  "EnglishPlainVocalic": {
+    "definition": "define EnglishPlainVocalic [ EnglishSurfaceVowel | {e} | {o} | {u} | {oː} ];",
+    "uses": [
+      "EnglishSurfaceVowel"
+    ],
+    "used_by": [
+      "EnglishPostVocalicRLoss"
+    ]
+  },
+  "EnglishStarFrontVowel": {
+    "definition": "define EnglishStarFrontVowel PGmcStarFrontVowel;",
+    "uses": [
+      "PGmcStarFrontVowel"
+    ],
+    "used_by": [
+      "EnglishEarlyPalatalisation",
+      "OEEpentheticInsertion",
+      "OEWsPalatalUmlaut",
+      "OESkPalatalization",
+      "OEVelarPalatalizationKFront",
+      "OEGFricativePalatal",
+      "OEVelarPalatalizationStops",
+      "OEVelarFricativePalatalization"
+    ]
+  },
+  "EnglishStarBackVowel": {
+    "definition": "define EnglishStarBackVowel PGmcStarBackVowel;",
+    "uses": [
+      "PGmcStarBackVowel"
+    ],
+    "used_by": [
+      "EnglishBackMutationTrigger",
+      "OEARestorationTriggerVowel",
+      "OEEpentheticInsertion",
+      "OEEpentheticBackShift"
+    ]
+  },
+  "EnglishStarShortDiphthong": {
+    "definition": "define EnglishStarShortDiphthong [ {*ea} | {*eo} | {*io} | {*éa} | {*éo} | {*ío} | {*íe} | {*ie} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarDiphthong",
+      "EnglishStarShortNucleus"
+    ]
+  },
+  "EnglishStarLongDiphthong": {
+    "definition": "define EnglishStarLongDiphthong [ {*ai} | {*au} | {*ei} | {*eu} | {*iu} | {*ēa} | {*ēo} | {*īe} | {*īo} | {*ái} | {*áu} | {*éu} | {*íu} | {*ḗa} | {*ḗo} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarDiphthong",
+      "PWGmcUnstressedWordFinalIApocope",
+      "HvL"
+    ]
+  },
+  "EnglishStarDiphthong": {
+    "definition": "define EnglishStarDiphthong [EnglishStarShortDiphthong | EnglishStarLongDiphthong];",
+    "uses": [
+      "EnglishStarLongDiphthong",
+      "EnglishStarShortDiphthong"
+    ],
+    "used_by": [
+      "OEJLossAfterHeavy"
+    ]
+  },
+  "EnglishStarLongVowel": {
+    "definition": "define EnglishStarLongVowel [{*ā} | {*ē} | {*ḗ} | {*ī} | {*ō} | {*ǭ} | {*ū} | {*ȳ} | {*ǣ} | {*ḯ} | {*ã}];",
+    "uses": [],
+    "used_by": [
+      "PWGmcUnstressedWordFinalIApocope",
+      "OEJLossAfterHeavy",
+      "HvL"
+    ]
+  },
+  "EnglishStarShortVowel": {
+    "definition": "define EnglishStarShortVowel [[ {*a} | {*e} | {*ĕ} | {*i} | {*o} | {*u} | {*y} | {*æ} | {*ą} | {*á} | {*é} | {*í} | {*ó} | {*ú} | {*à} | {*è} | {*ì} | {*ò} | {*ù} ] | {*ǽ}];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarShortNucleus",
+      "PWGmcUnstressedWordFinalIApocope",
+      "PWGmcSyllabicJ",
+      "PWGmcJGemination",
+      "OEJLossAfterHeavy"
+    ]
+  },
+  "EnglishStarShortNucleus": {
+    "definition": "define EnglishStarShortNucleus [EnglishStarShortVowel | EnglishStarShortDiphthong];",
+    "uses": [
+      "EnglishStarShortDiphthong",
+      "EnglishStarShortVowel"
+    ],
+    "used_by": [
+      "MPShort",
+      "HvS",
+      "OELAdjacentSyncope"
+    ]
+  },
+  "EnglishStarConsonant": {
+    "definition": "define EnglishStarConsonant PGmcStarConsonant;",
+    "uses": [
+      "PGmcStarConsonant"
+    ],
+    "used_by": [
+      "EnglishStarConsonantNoJ",
+      "EnglishStarConsonantNoR",
+      "EnglishStarConsonantNoLabial",
+      "EnglishStarCoronal",
+      "OEAnyConsonant",
+      "PNWGmcMonosyllabicFinalRLengthening",
+      "PWGmcUnstressedWordFinalIApocope",
+      "EnglishORaisedClosed",
+      "EnglishShortAFronting",
+      "EnglishShortVowelContextual",
+      "EnglishStrutRescue",
+      "EnglishRhoticColoring",
+      "EnglishPostVocalicRLoss",
+      "PNWGmcAToUBeforeM",
+      "PWGmcIjContraction",
+      "PWGmcSyllabicJ",
+      "PNWGmcPreconsonantalXLoss",
+      "EnglishOpenSyllableLengthening",
+      "EnglishBreakingLContext",
+      "EnglishBreakingWContext",
+      "OELHWeakRaising",
+      "EAFBrighteningUnstressed",
+      "EAFBrighteningStressed",
+      "OEARestorationIntervening",
+      "PNWGmcULowering",
+      "PNWGmcILowering",
+      "EAFLongAFronting",
+      "OEWLossBeforeI",
+      "OEWICombinativeUUmlaut",
+      "OESkPalatalization",
+      "OEGFricativePalatal",
+      "OEVelarPalatalizationStops",
+      "OERMetathesis",
+      "PNWGmcFinalHighShort"
+    ]
+  },
+  "EnglishStarVocalic": {
+    "definition": "define EnglishStarVocalic PGmcStarVocalic;",
+    "uses": [
+      "PGmcStarVocalic"
+    ],
+    "used_by": [
+      "EnglishStarAlphabet",
+      "FootCtx",
+      "EAFRhotacism",
+      "EAFFinalZDeletion",
+      "RootNounNomZLoss",
+      "MonosyllabicFinalZLoss",
+      "PWGmcSurvivingBimoricOUnrounding",
+      "EnglishGhMarker",
+      "EnglishGlideDeletion",
+      "EnglishGhDeletion",
+      "EnglishORaisedFront",
+      "EnglishShortVowelContextual",
+      "PNWGmcAToUBeforeM",
+      "EnglishOpenSyllableLengthening",
+      "EnglishBreakingWContext",
+      "OEAwLongDiphthong",
+      "EAFBrighteningLongFinal",
+      "PNWGmcFinalLongORaising",
+      "PNWGmcMnDissimilation",
+      "EAFHiatusWInsertion",
+      "OEUnstressedLongVowelShortening1",
+      "OEUnstressedLongVowelShortening2",
+      "OEUnstressedLongVowelShortening3",
+      "OEEarlyOShortening",
+      "OELateOShortening",
+      "OEMedUnstressedORaising",
+      "OEFinalUnstressedOLowering",
+      "OEUnstressedLongVowelShortening5",
+      "OEUnstressedLongVowelShortening6",
+      "OEUnstressedLongVowelShortening7",
+      "OEUnstressedLongVowelShortening8",
+      "MPV",
+      "MPULower",
+      "OEMedUnstressedILowering1",
+      "OEUnstressedAFronting",
+      "OEWeakTailReduction3",
+      "OELateUnstressedAgSuffix",
+      "OEWLossBeforeI",
+      "OEJStrengtheningAfterFrontDiphthong",
+      "OEIntervocalicJVocalization",
+      "OEUnstressedEIContraction",
+      "OENonHighSyn",
+      "OEMedLongShort",
+      "OELAdjacentSyncope",
+      "OEHighLinkSyncope",
+      "OEPostVelarWLoss",
+      "OEHLoss",
+      "PNWGmcFinalHighShort",
+      "EarlyDorsalWLossU",
+      "FNG"
+    ]
+  },
+  "EnglishStarNasal": {
+    "definition": "define EnglishStarNasal [{*m} | {*n}];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarCoronal",
+      "EnglishORaisedFront",
+      "EnglishShortVowelContextual",
+      "EnglishStrutRescue",
+      "EnglishTailConsonant",
+      "EnglishStarTailConsonant",
+      "EAFBrighteningUnstressed",
+      "EAFBrighteningStressed",
+      "PNWGmcULowering",
+      "EAFLongANasalRounding",
+      "EAFLongAFronting",
+      "OEWeakTailReduction1b",
+      "PGmcNasalLossBeforeX",
+      "EAFNasalSpirantLengthening",
+      "EAFNasalSpirantLoss",
+      "OESonorant"
+    ]
+  },
+  "EnglishStarLiquid": {
+    "definition": "define EnglishStarLiquid [{*l} | {*r}];",
+    "uses": [],
+    "used_by": [
+      "PGmcBAllophony",
+      "EnglishShortVowelContextual",
+      "EnglishTailConsonant",
+      "EnglishStarTailConsonant",
+      "OEBackMutation",
+      "OESonorant"
+    ]
+  },
+  "EnglishStarVelarStop": {
+    "definition": "define EnglishStarVelarStop [{*k} | {*g}];",
+    "uses": [],
+    "used_by": [
+      "EnglishShortVowelContextual",
+      "AngloFrisianVelarShortening"
+    ]
+  },
+  "EnglishStarLabial": {
+    "definition": "define EnglishStarLabial [{*b} | {*β} | {*p} | {*f} | {*v} | {*m} | {*w}];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarConsonantNoLabial",
+      "EnglishStarVelarOrLabial",
+      "OEBackMutation"
+    ]
+  },
+  "EnglishStarFricative": {
+    "definition": "define EnglishStarFricative [{*f} | {*β} | {*s} | {*θ} | {*ð} | {*x}];",
+    "uses": [],
+    "used_by": []
+  },
+  "EnglishStarNSGmcSpirant": {
+    "definition": "define EnglishStarNSGmcSpirant [{*f} | {*s} | {*θ}];",
+    "uses": [],
+    "used_by": [
+      "EAFNasalSpirantLengthening",
+      "EAFNasalSpirantLoss"
+    ]
+  },
+  "EnglishIUmlautTrigger": {
+    "definition": "define EnglishIUmlautTrigger [{*i} | {*ī} | {*ḯ} | {*j}];",
+    "uses": [],
+    "used_by": [
+      "EAFLongAFronting",
+      "OEIUmlautFronting",
+      "OEIUmlautRaising",
+      "OEIUmlautDiphthong"
+    ]
+  },
+  "EnglishBackMutationTrigger": {
+    "definition": "define EnglishBackMutationTrigger [EnglishStarBackVowel | {*w}];",
+    "uses": [
+      "EnglishStarBackVowel"
+    ],
+    "used_by": [
+      "OEBackMutation"
+    ]
+  },
+  "EnglishStarConsonantNoJ": {
+    "definition": "define EnglishStarConsonantNoJ [EnglishStarConsonant - {*j}];",
+    "uses": [
+      "EnglishStarConsonant"
+    ],
+    "used_by": [
+      "EnglishIUmlautIntervening",
+      "EnglishBreakingRContext",
+      "PNWGmcULowering"
+    ]
+  },
+  "EnglishStarConsonantNoR": {
+    "definition": "define EnglishStarConsonantNoR [EnglishStarConsonant - {*r}];",
+    "uses": [
+      "EnglishStarConsonant"
+    ],
+    "used_by": [
+      "OEJLossAfterHeavy"
+    ]
+  },
+  "EnglishStarConsonantNoLabial": {
+    "definition": "define EnglishStarConsonantNoLabial [EnglishStarConsonant - EnglishStarLabial];",
+    "uses": [
+      "EnglishStarConsonant",
+      "EnglishStarLabial"
+    ],
+    "used_by": []
+  },
+  "EnglishStarGeminate": {
+    "definition": "define EnglishStarGeminate [ {*p} {*p} | {*t} {*t} | {*k} {*k} | {*b} {*b} | {*d} {*d} | {*g} {*g} | {*f} {*f} | {*s} {*s} | {*θ} {*θ} | {*m} {*m} | {*n} {*n} | {*l} {*l} | {*r} {*r} | {*w} {*w} ];",
+    "uses": [],
+    "used_by": [
+      "OEARestorationIntervening"
+    ]
+  },
+  "EnglishStarVelar": {
+    "definition": "define EnglishStarVelar [{*k} | {*g} | {*ŋ} | {*x} | {*ɣ}];",
+    "uses": [],
+    "used_by": [
+      "EnglishStarVelarOrLabial"
+    ]
+  },
+  "EnglishStarVelarOrLabial": {
+    "definition": "define EnglishStarVelarOrLabial [EnglishStarVelar | EnglishStarLabial];",
+    "uses": [
+      "EnglishStarLabial",
+      "EnglishStarVelar"
+    ],
+    "used_by": [
+      "EnglishStarCoronal"
+    ]
+  },
+  "EnglishStarCoronal": {
+    "definition": "define EnglishStarCoronal [EnglishStarConsonant - EnglishStarVelarOrLabial - {*j} - EnglishStarNasal];",
+    "uses": [
+      "EnglishStarConsonant",
+      "EnglishStarNasal",
+      "EnglishStarVelarOrLabial"
+    ],
+    "used_by": []
+  },
+  "EnglishPalatalConsonant": {
+    "definition": "define EnglishPalatalConsonant [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*ç} | {*ʒ} | {*j}];",
+    "uses": [],
+    "used_by": [
+      "OEAnyConsonant",
+      "EnglishIUmlautIntervening",
+      "OEJLossAfterHeavy"
+    ]
+  },
+  "OEAnyConsonant": {
+    "definition": "define OEAnyConsonant [EnglishStarConsonant | EnglishPalatalConsonant];",
+    "uses": [
+      "EnglishPalatalConsonant",
+      "EnglishStarConsonant"
+    ],
+    "used_by": [
+      "OEOnset",
+      "EnglishStarAlphabet",
+      "OEPretonicInput",
+      "EAFFinalZDeletion",
+      "RootNounNomZLoss",
+      "PWGmcSurvivingBimoricOUnrounding",
+      "OEBreakingA",
+      "OEBreakingE",
+      "OEBreakingI",
+      "OEBreakingLong",
+      "EAFBrighteningLongFinal",
+      "OEARestoration",
+      "PNWGmcFinalLongORaising",
+      "OEUnstressedLongVowelShortening1",
+      "OEUnstressedLongVowelShortening2",
+      "OEUnstressedLongVowelShortening3",
+      "OEEarlyOShortening",
+      "OELateOShortening",
+      "OEMedUnstressedORaising",
+      "OEFinalUnstressedOLowering",
+      "OEUnstressedLongVowelShortening5",
+      "OEUnstressedLongVowelShortening6",
+      "OEUnstressedLongVowelShortening7",
+      "OEUnstressedLongVowelShortening8",
+      "MPC",
+      "MPULower",
+      "OEMedUnstressedILowering1",
+      "OEPrefixIReduction",
+      "OEPrefixAReduction",
+      "OEUnstressedAFronting",
+      "OEWeakTailReduction3",
+      "OEUnstressedAEMerger",
+      "OEEpentheticInsertion",
+      "OEEpentheticBackShift",
+      "OELateUnstressedAgSuffix",
+      "SieversLawSyncope",
+      "OEJLossAfterHeavy",
+      "OEUnstressedEIContraction",
+      "OEBackMutation",
+      "OEWsPalatalDiphthongization",
+      "OELatePalatalDiphthong",
+      "OENonHighSyn",
+      "HvH",
+      "HvI",
+      "HvP",
+      "OEHighVowelApocope",
+      "OEMedLongShort",
+      "OEHeavySyllableNasalApocope",
+      "OELAdjacentSyncope",
+      "OEHighLinkSyncope",
+      "FON",
+      "FNG"
+    ]
+  },
+  "OEOnset": {
+    "definition": "define OEOnset OEAnyConsonant*;",
+    "uses": [
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "FootCtx",
+      "EAFFinalZDeletion",
+      "RootNounNomZLoss",
+      "MonosyllabicFinalZLoss",
+      "PNWGmcStressedMonosyllableORaising"
+    ]
+  },
+  "EnglishStarAlphabet": {
+    "definition": "define EnglishStarAlphabet [ {*ᶜ} | EnglishStarVocalic | OEAnyConsonant | {*Kn} | {*Gn} | {*ǭ} | {*ô} ];",
+    "uses": [
+      "EnglishStarVocalic",
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "ContextSegments",
+      "OEPretonicInput",
+      "OEStressFootContext",
+      "PWGmcUnstressedWordFinalIApocope",
+      "OEGFricativePalatal",
+      "OEVelarFricativePalatalization"
+    ]
+  },
+  "ContextSegments": {
+    "definition": "define ContextSegments [[EnglishStarAlphabet - [{*ᵘ}|{*ᶜ}]] | {*áeu}];",
+    "uses": [
+      "EnglishStarAlphabet"
+    ],
+    "used_by": [
+      "ContextSegmentRun",
+      "SentenceCtx",
+      "EnglishBreakingLContext",
+      "OEEarlyOShortening"
+    ]
+  },
+  "ContextSegmentRun": {
+    "definition": "define ContextSegmentRun ContextSegments*;",
+    "uses": [
+      "ContextSegments"
+    ],
+    "used_by": [
+      "Ctx",
+      "FootCtx"
+    ]
+  },
+  "OEHeadedVowel": {
+    "definition": "define OEHeadedVowel [PGmcStarAcuteVowel|{*ái}|{*áu}|{*éu}|{*íu}];",
+    "uses": [
+      "PGmcStarAcuteVowel"
+    ],
+    "used_by": [
+      "OEPretonicInput"
+    ]
+  },
+  "OEPretonicInput": {
+    "definition": "define OEPretonicInput [ OEAnyConsonant* [{*a}|{*e}|{*i}|{*o}|{*u}|{*æ}] OEAnyConsonant+ OEHeadedVowel EnglishStarAlphabet* ];",
+    "uses": [
+      "EnglishStarAlphabet",
+      "OEAnyConsonant",
+      "OEHeadedVowel"
+    ],
+    "used_by": [
+      "OEStressFootContext"
+    ]
+  },
+  "EnglishIUmlautIntervening": {
+    "definition": "define EnglishIUmlautIntervening [EnglishStarConsonantNoJ | EnglishPalatalConsonant]*;",
+    "uses": [
+      "EnglishPalatalConsonant",
+      "EnglishStarConsonantNoJ"
+    ],
+    "used_by": [
+      "EnglishIUmlautThroughU",
+      "OEIUmlautRaising",
+      "OEIUmlautDiphthong"
+    ]
+  },
+  "EnglishIUmlautThroughU": {
+    "definition": "define EnglishIUmlautThroughU [EnglishIUmlautIntervening [{*u} EnglishIUmlautIntervening]*];",
+    "uses": [
+      "EnglishIUmlautIntervening"
+    ],
+    "used_by": [
+      "OEIUmlautFronting"
+    ]
+  },
+  "EnglishWeakTailVowel": {
+    "definition": "define EnglishWeakTailVowel [pgrmWeakTailVowel | {*ɔ̆}];",
+    "uses": [
+      "pgrmWeakTailVowel"
+    ],
+    "used_by": [
+      "EnglishShortVowelContextual",
+      "EnglishStrutRescue",
+      "EnglishWeakTailReductions",
+      "OEARestorationWeakTailVowel"
+    ]
+  },
+  "EnglishWeakTailVowelStar": {
+    "definition": "define EnglishWeakTailVowelStar [ {*a} | {*i} | {*a} {*g} {*ą} | {*a} {*l} {*ō} | {*a} {*n} | {*a} {*n} {*ą} | {*a} {*n} {*ē} | {*a} {*r} {*a} {*z} | {*a} {*n} {*a} {*z} | {*j} {*a} {*n} {*ą} | {*i} {*j} {*a} {*n} {*ą} | {*i} {*n} {*a} {*z} | {*i} {*j} {*a} {*z} | {*u} {*n} {*a} {*z} | {*a} {*z} | {*e} {*n} {*a} {*z} | {*e} {*r} | {*e} {*r} {*a} {*z} | {*e} {*z} | {*i} {*l} {*a} {*z} | {*i} {*l} {*ō} | {*i} {*l} {*ō} {*n} | {*i} {*s} {*t} {*u} {*z} | {*i} {*z} | {*o} | {*o} {*n} | {*o} {*n} {*ų} | {*u} | {*u} {*d} {*ą} | {*u} {*k} {*a} {*z} | {*u} {*k} {*z} | {*u} {*n} | {*u} {*n} {*d} {*ī} | {*u} {*n} {*θ} {*i} {*z} | {*u} {*w} {*ō} {*n} | {*u} {*z} | {*ą} | {*ē} {*n} {*ą} | {*ē} {*r} | {*ī} {*n} | {*ō} | {*ǭ} | {*ō} {*j} {*a} {*n} {*ą} | {*ō} {*n} | {*ō} {*n} {*d} {*z} | {*ō} {*r} {*e} {*z} | {*ō} {*θ} {*z} ];",
+    "uses": [],
+    "used_by": []
+  },
+  "EnglishTailConsonant": {
+    "definition": "define EnglishTailConsonant [ EnglishStarNasal | EnglishStarLiquid | {n} | {m} | {l} | {r} ];",
+    "uses": [
+      "EnglishStarLiquid",
+      "EnglishStarNasal"
+    ],
+    "used_by": [
+      "EnglishNoFinalWeakTail"
+    ]
+  },
+  "EnglishStarTailConsonant": {
+    "definition": "define EnglishStarTailConsonant [ EnglishStarNasal | EnglishStarLiquid ];",
+    "uses": [
+      "EnglishStarLiquid",
+      "EnglishStarNasal"
+    ],
+    "used_by": [
+      "EnglishWeakTailCleanup"
+    ]
+  },
+  "PGmcStarStressedVowel": {
+    "definition": "define PGmcStarStressedVowel [ {*á} | {*é} | {*í} | {*ó} | {*ú} | {*ā} | {*ē} | {*ḗ} | {*ī} | {*ō} | {*ū} | {*áu} | {*éu} | {*íu} ];",
+    "uses": [],
+    "used_by": [
+      "PWGmcEarlyIApocope"
+    ]
+  },
+  "EnglishBreakingHContext": {
+    "definition": "define EnglishBreakingHContext [{*x}];",
+    "uses": [],
+    "used_by": [
+      "OEBreakingA",
+      "OEBreakingE",
+      "OEBreakingI",
+      "OEBreakingLong"
+    ]
+  },
+  "EnglishBreakingRContext": {
+    "definition": "define EnglishBreakingRContext [{*r} EnglishStarConsonantNoJ];",
+    "uses": [
+      "EnglishStarConsonantNoJ"
+    ],
+    "used_by": [
+      "OEBreakingA",
+      "OEBreakingE",
+      "OEBreakingI"
+    ]
+  },
+  "EnglishBreakingLContext": {
+    "definition": "define EnglishBreakingLContext [ {*l} [EnglishStarConsonant - [{*l}|{*j}]] | {*l} {*l} [[ContextSegments - {*j}] | .#.] ];",
+    "uses": [
+      "ContextSegments",
+      "EnglishStarConsonant"
+    ],
+    "used_by": [
+      "OEBreakingA"
+    ]
+  },
+  "EnglishBreakingLContextE": {
+    "definition": "define EnglishBreakingLContextE [{*l} [{*x} | {*w}]];",
+    "uses": [],
+    "used_by": [
+      "OEBreakingE"
+    ]
+  },
+  "EnglishBreakingWContext": {
+    "definition": "define EnglishBreakingWContext [ {*w} [[EnglishStarVocalic | EnglishStarConsonant] - [{*i} | {*ì} | {*í} | {*ī} | {*ḯ} | {*j}]] | {*w} .#. ];",
+    "uses": [
+      "EnglishStarConsonant",
+      "EnglishStarVocalic"
+    ],
+    "used_by": [
+      "OEBreakingE",
+      "OEBreakingI"
+    ]
+  },
+  "EnglishBreakingLContextI": {
+    "definition": "define EnglishBreakingLContextI [{*l} {*x}];",
+    "uses": [],
+    "used_by": [
+      "OEBreakingI"
+    ]
+  },
+  "OEARestorationTriggerVowel": {
+    "definition": "define OEARestorationTriggerVowel [EnglishStarBackVowel | {*ô} | {*ǭ}];",
+    "uses": [
+      "EnglishStarBackVowel"
+    ],
+    "used_by": [
+      "OEARestoration"
+    ]
+  },
+  "OEARestorationIntervening": {
+    "definition": "define OEARestorationIntervening [ EnglishStarConsonant | {*s} EnglishStarConsonant | {*f} EnglishStarConsonant | EnglishStarGeminate ];",
+    "uses": [
+      "EnglishStarConsonant",
+      "EnglishStarGeminate"
+    ],
+    "used_by": [
+      "OEARestoration"
+    ]
+  },
+  "OEARestorationStrongOTail": {
+    "definition": "define OEARestorationStrongOTail [ {*i} {*l} {*ō} | {*i} {*l} {*ō} {*n} | {*u} {*w} {*ō} {*n} | {*ō} | {*ô} | {*ō} {*j} {*a} {*n} {*ą} | {*ō} {*n} | {*ō} {*n} {*d} {*z} | {*ō} {*r} {*e} {*z} | {*ō} {*θ} {*z} ];",
+    "uses": [],
+    "used_by": [
+      "OEARestorationWeakTailVowel"
+    ]
+  },
+  "OEARestorationWeakTailVowel": {
+    "definition": "define OEARestorationWeakTailVowel [ EnglishWeakTailVowel - OEARestorationStrongOTail ];",
+    "uses": [
+      "EnglishWeakTailVowel",
+      "OEARestorationStrongOTail"
+    ],
+    "used_by": [
+      "OEARestoration"
+    ]
+  },
+  "EnglishStarNonHighVowel": {
+    "definition": "define EnglishStarNonHighVowel [ {*a} | {*ā} | {*ą} | {*e} | {*ē} | {*ḗ} | {*o} | {*ō} | {*ǭ} | {*ɔ̆} | {*ô} | {*à} | {*è} | {*ò} ];",
+    "uses": [],
+    "used_by": [
+      "PNWGmcULowering"
+    ]
+  },
+  "MPC": {
+    "definition": "define MPC OEAnyConsonant;",
+    "uses": [
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "MPPrefix",
+      "MPL",
+      "MPH",
+      "MPAccent"
+    ]
+  },
+  "MPV": {
+    "definition": "define MPV EnglishStarVocalic;",
+    "uses": [
+      "EnglishStarVocalic"
+    ],
+    "used_by": [
+      "MPLong",
+      "MPPrefix",
+      "MPSyll"
+    ]
+  },
+  "MPVStart": {
+    "definition": "define MPVStart [{a}|{e}|{ĕ}|{i}|{o}|{u}|{y}|{ȳ}|{æ}|{ø}|{ā}|{ą}|{ã}|{ē}|{ę}|{ī}|{ō}|{ǭ}|{œ}|{ū}|{ų}|{ɑ}|{ɔ}|{ə}|{ɛ}|{ɜ}|{ʉ}|{ʊ}|{ǣ}|{á}|{é}|{í}|{ó}|{ú}|{ḯ}|{ḗ}|{à}|{è}|{ì}|{ò}|{ù}];",
+    "uses": [],
+    "used_by": [
+      "MPSyll"
+    ]
+  },
+  "MPShort": {
+    "definition": "define MPShort EnglishStarShortNucleus;",
+    "uses": [
+      "EnglishStarShortNucleus"
+    ],
+    "used_by": [
+      "MPLong",
+      "MPL",
+      "MPH"
+    ]
+  },
+  "MPLong": {
+    "definition": "define MPLong [MPV - MPShort];",
+    "uses": [
+      "MPShort",
+      "MPV"
+    ],
+    "used_by": [
+      "MPH"
+    ]
+  },
+  "OEHCluster": {
+    "definition": "define OEHCluster [{*x} [{*t} | {*p} | {*s}]];",
+    "uses": [],
+    "used_by": [
+      "OEWsPalatalUmlaut"
+    ]
+  },
+  "OEWsDiphthongPalatal": {
+    "definition": "define OEWsDiphthongPalatal [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}];",
+    "uses": [],
+    "used_by": [
+      "OEWsPalatalDiphthongization",
+      "OELatePalatalDiphthong"
+    ]
+  },
+  "HvS": {
+    "definition": "define HvS EnglishStarShortNucleus;",
+    "uses": [
+      "EnglishStarShortNucleus"
+    ],
+    "used_by": [
+      "HvV",
+      "HvH",
+      "HvI",
+      "HvP",
+      "OEHighVowelApocope"
+    ]
+  },
+  "HvL": {
+    "definition": "define HvL [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];",
+    "uses": [
+      "EnglishStarLongDiphthong",
+      "EnglishStarLongVowel"
+    ],
+    "used_by": [
+      "HvV",
+      "HvH",
+      "OEHighVowelApocope"
+    ]
+  },
+  "HvV": {
+    "definition": "define HvV [HvS|HvL];",
+    "uses": [
+      "HvL",
+      "HvS"
+    ],
+    "used_by": [
+      "HvI"
+    ]
+  },
+  "HvH": {
+    "definition": "define HvH [HvL OEAnyConsonant* | HvS OEAnyConsonant OEAnyConsonant+];",
+    "uses": [
+      "HvL",
+      "HvS",
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "HvI",
+      "HvP"
+    ]
+  },
+  "HvI": {
+    "definition": "define HvI [HvH | HvS OEAnyConsonant HvV OEAnyConsonant+];",
+    "uses": [
+      "HvH",
+      "HvS",
+      "HvV",
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "OEHighVowelApocope"
+    ]
+  },
+  "HvP": {
+    "definition": "define HvP [ HvH | HvS OEAnyConsonant HvS OEAnyConsonant | HvS OEAnyConsonant HvH ];",
+    "uses": [
+      "HvH",
+      "HvS",
+      "OEAnyConsonant"
+    ],
+    "used_by": [
+      "OEHighVowelApocope"
+    ]
+  },
+  "OESonorant": {
+    "definition": "define OESonorant [EnglishStarNasal | EnglishStarLiquid];",
+    "uses": [
+      "EnglishStarLiquid",
+      "EnglishStarNasal"
+    ],
+    "used_by": [
+      "OEPreconsonantalDegemTT",
+      "OEPreconsonantalDegemNN"
+    ]
+  },
+  "PGWeakTails": {
+    "definition": "define PGWeakTails [ ō:{*ō} n:{*n} u:{*u} n:{*n} z:{*z} | ō:{*ō} n:{*n} i:{*i} z:{*z} | ō:{*ō} n:{*n} i:{*i} | ō:{*ō} n:{*n} ų:{*ų} | ō:{*ō} m:{*m} a:{*a} z:{*z} | a:{*a} n:{*n} ų:{*ų} | a:{*a} m:{*m} a:{*a} z:{*z} | a:{*a} m:{*m} m:{*m} a:{*a} z:{*z} | o:{*o} n:{*n} m:{*m} i:{*i} z:{*z} ];",
+    "uses": [],
+    "used_by": [
+      "EnglishProtoNative"
+    ]
+  },
+  "EnglishProtoNative": {
+    "definition": "define EnglishProtoNative [ [{ᵘ}:{*ᵘ} | {ᶜ}:{*ᶜ} | 0] pgrmWord | [{ᵘ}:{*ᵘ} | {ᶜ}:{*ᶜ} | 0] [pgrmStrongPlainHeavy | pgrmStrongPlainHeavyPrefixed | pgrmStrongNasal | pgrmStrongNasalPrefixed] PGWeakTails ];",
+    "uses": [
+      "PGWeakTails",
+      "pgrmStrongNasal",
+      "pgrmStrongNasalPrefixed",
+      "pgrmStrongPlainHeavy",
+      "pgrmStrongPlainHeavyPrefixed",
+      "pgrmWord"
+    ],
+    "used_by": [
+      "EnglishProtoInput"
+    ]
+  },
+  "PGCellStem": {
+    "definition": "define PGCellStem [ [a:{*a}|e:{*e}|i:{*i}|u:{*u}|ī:{*ī}] pgrmCodaSimple ];",
+    "uses": [
+      "pgrmCodaSimple"
+    ],
+    "used_by": [
+      "PGCellPlain",
+      "PGCellPrefixed",
+      "SC047ExtraCell"
+    ]
+  },
+  "PGCellEnd": {
+    "definition": "define PGCellEnd [ ō:{*ō}|ǭ:{*ǭ}|ō:{*ō} z:{*z}|ô:{*ô} z:{*z}| ô:{*ô} i:{*i}|a:{*a} s:{*s}|a:{*a} n:{*n} z:{*z}| a:{*a}|ą:{*ą}|{ai}:{*ai}|i:{*i}|0 ];",
+    "uses": [],
+    "used_by": [
+      "PGCellPlain",
+      "PGCellPrefixed"
+    ]
+  },
+  "PGCellRoot": {
+    "definition": "define PGCellRoot [ pgrmOnset [pgrmLongVowel | pgrmDiphthong] pgrmCoda | pgrmOnset pgrmShortVowel pgrmCodaNonEmpty ];",
+    "uses": [
+      "pgrmCoda",
+      "pgrmCodaNonEmpty",
+      "pgrmDiphthong",
+      "pgrmLongVowel",
+      "pgrmOnset",
+      "pgrmShortVowel"
+    ],
+    "used_by": [
+      "PGCellPlain",
+      "PGCellPrefixed",
+      "SC047ExtraCell"
+    ]
+  },
+  "PGCellPlain": {
+    "definition": "define PGCellPlain [PGCellRoot PGCellStem* PGCellEnd];",
+    "uses": [
+      "PGCellEnd",
+      "PGCellRoot",
+      "PGCellStem"
+    ],
+    "used_by": [
+      "PGCellRaw"
+    ]
+  },
+  "PGCellPrefixed": {
+    "definition": "define PGCellPrefixed [pgrmPrefix PGCellRoot PGCellStem* PGCellEnd];",
+    "uses": [
+      "PGCellEnd",
+      "PGCellRoot",
+      "PGCellStem",
+      "pgrmPrefix"
+    ],
+    "used_by": [
+      "PGCellRaw"
+    ]
+  },
+  "PGCellRaw": {
+    "definition": "define PGCellRaw [PGCellPlain | PGCellPrefixed];",
+    "uses": [
+      "PGCellPlain",
+      "PGCellPrefixed"
+    ],
+    "used_by": [
+      "PGCellCanonical",
+      "EnglishProtoInput"
+    ]
+  },
+  "PGCellCanonical": {
+    "definition": "define PGCellCanonical _unambpart(PGCellRaw);",
+    "uses": [
+      "PGCellRaw"
+    ],
+    "used_by": [
+      "PGCellInput"
+    ]
+  },
+  "PGCellStrip": {
+    "definition": "define PGCellStrip [ {*}:0 | pgrmInitSimple.u | pgrmShortVowel.u | pgrmLongVowel.u | pgrmNasalVowel.u ]*;",
+    "uses": [
+      "pgrmInitSimple",
+      "pgrmLongVowel",
+      "pgrmNasalVowel",
+      "pgrmShortVowel"
+    ],
+    "used_by": [
+      "PGCellInput"
+    ]
+  },
+  "PGCellInput": {
+    "definition": "define PGCellInput [PGCellStrip.i .o. PGCellCanonical.l];",
+    "uses": [
+      "PGCellCanonical",
+      "PGCellStrip"
+    ],
+    "used_by": []
+  },
+  "EnglishProtoInput": {
+    "definition": "define EnglishProtoInput [ _unambpart(EnglishProtoNative) | _unambpart([[PGCellRaw.u - EnglishProtoNative.u] .o. PGCellRaw]) ];",
+    "uses": [
+      "EnglishProtoNative",
+      "PGCellRaw"
+    ],
+    "used_by": [
+      "EnglishPreModernCore",
+      "SC047ProtoInput"
+    ]
+  },
+  "SC047ExtraCell": {
+    "definition": "define SC047ExtraCell [pgrmPrefix | 0] [ PGCellRoot PGCellStem* [ō:{*ō} [i:{*i} | m:{*m} i:{*i} z:{*z}] | i:{*i} d:{*d} ē:{*ē} | [a:{*a} | u:{*u}] m:{*m} [a:{*a} | i:{*i}] z:{*z}] | pgrmOnset pgrmShortVowel n:{*n} x:{*x} a:{*a} n:{*n} ą:{*ą} | pgrmOnset [pgrmShortVowel | pgrmLongVowel] k:{*k} w:{*w} [a:{*a} | u:{*u}] [d:{*d} | ð:{*ð}] [a:{*a} [0 | z:{*z}] | ō:{*ō}] | PGCellRoot [ī:{*ī} | ū:{*ū}] ];",
+    "uses": [
+      "PGCellRoot",
+      "PGCellStem",
+      "pgrmLongVowel",
+      "pgrmOnset",
+      "pgrmPrefix",
+      "pgrmShortVowel"
+    ],
+    "used_by": [
+      "SC047ProtoInput"
+    ]
+  },
+  "SC047ProtoInput": {
+    "definition": "define SC047ProtoInput [EnglishProtoInput | _unambpart([[SC047ExtraCell.u - EnglishProtoInput.u] .o. SC047ExtraCell])];",
+    "uses": [
+      "EnglishProtoInput",
+      "SC047ExtraCell"
+    ],
+    "used_by": [
+      "OldEnglishCore"
+    ]
+  },
+  "GermanStopShiftBackVowel": {
+    "definition": "define GermanStopShiftBackVowel [{*a} | {*ā} | {*ą} | {*o} | {*ō} | {*u} | {*ū} | {*au}];",
+    "uses": [],
+    "used_by": [
+      "GermanStopShiftBackLeft"
+    ]
+  },
+  "GermanStopShiftFrontVowel": {
+    "definition": "define GermanStopShiftFrontVowel [{*e} | {*ē} | {*ḗ} | {*ę} | {*i} | {*ī} | {*y} | {*ai} | {*ei} | {*iu} | {*eu}];",
+    "uses": [],
+    "used_by": [
+      "GermanStopShiftFrontLeft"
+    ]
+  },
+  "GermanStopShiftLiquid": {
+    "definition": "define GermanStopShiftLiquid [{*l} | {*r}];",
+    "uses": [],
+    "used_by": [
+      "GermanStopShiftBackLeft",
+      "GermanStopShiftFrontLeft"
+    ]
+  },
+  "GermanStopShiftBackLeft": {
+    "definition": "define GermanStopShiftBackLeft [ GermanStopShiftBackVowel | GermanStopShiftBackVowel GermanStopShiftLiquid ];",
+    "uses": [
+      "GermanStopShiftBackVowel",
+      "GermanStopShiftLiquid"
+    ],
+    "used_by": [
+      "GermanStopShift"
+    ]
+  },
+  "GermanStopShiftFrontLeft": {
+    "definition": "define GermanStopShiftFrontLeft [ GermanStopShiftFrontVowel | GermanStopShiftFrontVowel GermanStopShiftLiquid ];",
+    "uses": [
+      "GermanStopShiftFrontVowel",
+      "GermanStopShiftLiquid"
+    ],
+    "used_by": [
+      "GermanStopShift"
+    ]
+  },
+  "GermanStopShiftSuffix": {
+    "definition": "define GermanStopShiftSuffix [ ({*a} | {*ą} | {*i}) ({*z} | {*n} | 0) | {*ō} ({*j} | 0) | {*ē} ({*n} | 0) ];",
+    "uses": [],
+    "used_by": [
+      "GermanStopShift"
+    ]
+  },
+  "GermanStopShiftCodaRight": {
+    "definition": "define GermanStopShiftCodaRight [(PGmcStarConsonant ?*) | .#.];",
+    "uses": [
+      "PGmcStarConsonant"
+    ],
+    "used_by": [
+      "GermanStopShift"
+    ]
+  },
+  "GermanAuMonophthContext": {
+    "definition": "define GermanAuMonophthContext [{*d} | {*ð} | {*t} | {*θ} | {*n} | {*m} | {*x}];",
+    "uses": [],
+    "used_by": [
+      "GermanAuMonophth"
+    ]
+  }
+}
