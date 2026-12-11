@@ -33,8 +33,32 @@ def west_saxon_sources():
                        "56d42581e06c2ca5c8e2b36593083c7ba635b965"))
 
 
+@functools.lru_cache(maxsize=1)
+def foma_elegance_sources():
+    return tuple(parse_defines(subprocess.check_output(
+        ["git", "show", commit + ":Germanic/fsts/germanic.txt"], cwd=ROOT, text=True))
+        for commit in ("59baee495c5ca07a0b538b49cec0b8623b310dda",
+                       "789bff8193937bd6eb1f0419f0f508a51e627471"))
+
+
+def before_foma_elegance(current):
+    """Undo only the reviewed, equivalent source spellings for historical guards."""
+    before, after = foma_elegance_sources()
+    result = dict(current)
+    for name, fact in after.items():
+        if name in before and fact.definition_raw == before[name].definition_raw:
+            continue
+        assert current[name].definition_raw == fact.definition_raw, name
+        if name in before:
+            result[name] = before[name]
+        else:
+            del result[name]
+    return result
+
+
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
+    current = before_foma_elegance(current)
     compact = lambda body: "".join(body.split())
     pre_nuclei = parse_defines(subprocess.check_output(
         ["git", "show", "c6575fdfa281030a5631e4d7f4be6dd2553e36e0:Germanic/fsts/germanic.txt"],

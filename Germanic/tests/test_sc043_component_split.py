@@ -45,8 +45,10 @@ class FrontingComponentTests(unittest.TestCase):
                          " .o. [ {*à} -> {*ǽ} || _ [EnglishStarConsonant - EnglishStarNasal | .#.] ]")
         self.assertEqual(segmental_definition(text, "EAFBrighteningUnstressed"),
                          "[ {*a} -> {*æ} || _ [EnglishStarConsonant - EnglishStarNasal] ]")
+        self.assertEqual(definition(text, "OEAnyConsonant"),
+                         "[EnglishStarConsonant | EnglishPalatalConsonant]")
         self.assertEqual(segmental_definition(text, "EAFBrighteningLongFinal"),
-                         "[ {*ā} -> {*ǣ} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#. ]")
+                         "[ {*ā} -> {*ǣ} || EnglishStarVocalic OEAnyConsonant+ _ .#. ]")
         self.assertRegex(text, r"\.o\. EAFBrighteningUnstressed\s+"
                          r"\.o\. EAFBrightening\s+"
                          r"\.o\. EAFBrighteningLongFinal\s+\.o\. OEBreaking")
@@ -78,8 +80,9 @@ class FrontingComponentTests(unittest.TestCase):
             names = re.findall(r"\bdefine (\w+)", block)
             self.assertEqual(len(names), 1)
             name = names[0]
-            self.assertEqual(segmental_definition(block, name),
-                             segmental_definition(source, name), name)
+            expanded = re.sub(r"\bOEAnyConsonant\b", definition(source, "OEAnyConsonant"),
+                              segmental_definition(source, name))
+            self.assertEqual(segmental_definition(block, name), expanded, name)
         self.assertNotIn("AngloFrisianBrighteningStressed", reader)
 
     def test_prefix_and_final_quantity_constraints_are_component_local(self):

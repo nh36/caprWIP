@@ -24,6 +24,7 @@ from test_sc037_adjudication import (
     CONSOLIDATION_CHANGED, FINAL_Z_QUANTITY_CHANGED, FINAL_NASAL_CHANGED,
     assert_intervention_scope, before_flask_adoption,
 )
+from test_sc047_adjudication import before_foma_elegance
 
 
 def receipt():
@@ -118,7 +119,7 @@ def test_context_lifting_preserves_the_other_segmental_rule_kernels():
 
 
 def test_reader_prints_adopted_definitions_and_all_material_scholarship():
-    source = oe_pipeline._define_bodies(oe_pipeline._strip_comments(
+    source = before_foma_elegance(parse_defines(
         (ROOT / "Germanic/fsts/germanic.txt").read_text()))
     for identifier, filename in (
         ("OEPrefixAReduction", "035-pretonic-front-vowel-raising.md"),
@@ -128,7 +129,7 @@ def test_reader_prints_adopted_definitions_and_all_material_scholarship():
     ):
         reader = (SC / "reader_facing" / filename).read_text()
         body = oe_pipeline._define_bodies(oe_pipeline._strip_comments(reader))[identifier]
-        assert re.sub(r"\s+", "", body) == re.sub(r"\s+", "", source[identifier])
+        assert re.sub(r"\s+", "", body) == re.sub(r"\s+", "", source[identifier].body)
     reader = (SC / "reader_facing/035-pretonic-front-vowel-raising.md").read_text()
     for key in ("HoggGrammar1992", "MinkovaZhou2022", "RieggerBogelWalkden2024", "Berg2014"):
         assert "@" + key + "," in reader
