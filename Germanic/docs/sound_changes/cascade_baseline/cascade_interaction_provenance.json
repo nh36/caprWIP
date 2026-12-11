@@ -1,6 +1,6 @@
 {
-  "definition_networks": 86,
-  "definitions_sha256": "7652d5f4a38fc644749009b847c35742c94798015bb7f43d63015933e8615207",
+  "definition_networks": 89,
+  "definitions_sha256": "e58b28b811c116c6baa4807abd92f2a66ad40513d184138144f63e21c411b635",
   "earlier_stages": "nwgmc,pnwgmc",
   "generator": "Germanic/tools/artifact_graph.py",
   "harness_sha256": "7d9edfc0459d883e3243b159c2d58f52f59a9cc8ef0fb2eab8de7dcee34be98f",
@@ -8,5 +8,5 @@
   "note": "CURRENT-STATE analysis: hash covers harness source, stage-derived pair list, and the executable_facts definition closure; pure cascade reorders do not invalidate it, rule edits do.",
   "pair_count": 150,
   "pairs_sha256": "4e9c56389ebf275908a9b87cb537a5a52f5e74132ca9d60b20e6df0a7d7fa4fe",
-  "provenance_sha256": "c22df9341bd3ba0b971dcabfd3f89c7ec8e09396b954cf1192339ffc91acf152"
+  "provenance_sha256": "98ed4b07a4b3d1ad0337c007fb742f03f1e7fda18218b32848890b71a990027a"
 }

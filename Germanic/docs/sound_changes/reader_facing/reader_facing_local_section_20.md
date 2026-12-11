@@ -189,12 +189,13 @@ and conditioning of the two laws, not an independent dating.
 ```foma
 define PGmcNasalLossBeforeX Ctx([
     [
-    {*a} -> {*ã} || _ EnglishStarNasal {*x},
-    {*i} -> {*ī} || _ EnglishStarNasal {*x},
-    {*u} -> {*ū} || _ EnglishStarNasal {*x},
-    {*á} -> {*ã} || _ EnglishStarNasal {*x},
-    {*í} -> {*ī} || _ EnglishStarNasal {*x},
-    {*ú} -> {*ū} || _ EnglishStarNasal {*x}
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal {*x}
 ] .o. [
     EnglishStarNasal -> 0 || _ {*x}
 ]
@@ -417,7 +418,7 @@ This change is distinct from the two later final-\emph{*z} developments. It was 
 
 ```foma
 define RootNounNomZLoss Ctx([
-    [{*z} -> 0 || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    [{*z} -> 0 || .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 ```
 
@@ -541,8 +542,9 @@ alternative raising-and-redistribution account
 
 ```foma
 define PNWGmcFinalHighShort Ctx([
-    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
-    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+    {*ī} -> {*i},
+    {*ū} -> {*u}
+        || EnglishStarVocalic EnglishStarConsonant+ _ .#.
 ]);
 ```
 
@@ -950,16 +952,10 @@ date, and they do not determine the order of
 ### \CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening} {#rule-PNWGmcMonosyllabicFinalRLengthening}
 
 ```foma
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
+define PNWGmcMonosyllabicFinalRLengthening MonosyllableRewrite(
+    [{*á}:{*ā} | {*é}:{*ē} | {*í}:{*ī} | {*ó}:{*ō} | {*ú}:{*ū}],
+    EnglishStarConsonant*, {*r}
+);
 ```
 
 The early working placement preserves inherited final \emph{r} before
@@ -1014,10 +1010,8 @@ both the scope of raising and its interaction with later loss.
 ```foma
 define PNWGmcFinalLongORaising Ctx([
     [
-    {*ō} -> {*u}
-        || EnglishStarVocalic
-           [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
-    ]
+    {*ō} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ .#.
+]
 ]);
 ```
 
@@ -1818,8 +1812,8 @@ At the boundary with Chapter 2's Northwest Germanic sequence, the derivation of 
 ```foma
 define EAFFinalZDeletion Ctx([
     [{*z} -> 0 ||
-    .#. ?* EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
-    .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    .#. ?* EnglishStarVocalic OEAnyConsonant+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
+    .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 ```
 
@@ -3140,11 +3134,9 @@ Its input is final \emph{*ō} in a stressed monosyllable.
 ### \CAPRRuleHeading{SC018. Raising of final stressed monosyllabic \emph{*ō}}{PNWGmcStressedMonosyllableORaising} {#rule-PNWGmcStressedMonosyllableORaising}
 
 ```foma
-define PNWGmcStressedMonosyllableORaising Ctx([
-    [
-    {*ō} -> {*ū} || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* _ .#.
-]
-]);
+define PNWGmcStressedMonosyllableORaising Ctx(
+    MonosyllableRewrite({*ō}:{*ū}, OEOnset, 0)
+);
 ```
 
 Campbell's *cū* 'cow', *hū* 'how', and *tū* 'two' establish final stressed monosyllabic \emph{*ō} > \emph{*ū}.
@@ -3233,18 +3225,17 @@ The corpus now witnesses this change directly. The interrogative pronoun 'who' i
 ### \CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss} {#rule-MonosyllabicFinalZLoss}
 
 ```foma
-define MonosyllabicFinalZLoss [
-    {*a} -> {*ā}, {*á} -> {*ā},
-    {*e} -> {*ē}, {*é} -> {*ḗ},
-    {*i} -> {*ī}, {*í} -> {*ḯ},
-    {*o} -> {*ō}, {*ó} -> {*ō},
-    {*u} -> {*ū}, {*ú} -> {*ū}
-        || .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            _ {*z} .#.
-] .o. [
-    {*z} -> 0 ||
-        .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            EnglishStarVocalic+ _ .#.
+define MonosyllabicFinalZLoss MonosyllableRewrite(
+    [
+        {*a}:{*ā} | {*á}:{*ā} |
+        {*e}:{*ē} | {*é}:{*ḗ} |
+        {*i}:{*ī} | {*í}:{*ḯ} |
+        {*o}:{*ō} | {*ó}:{*ō} |
+        {*u}:{*ū} | {*ú}:{*ū}
+    ],
+    OEOnset, {*z}
+) .o. [
+    {*z} -> 0 || .#. OEOnset EnglishStarVocalic+ _ .#.
 ];
 ```
 
@@ -3410,14 +3401,15 @@ chronological [@Barrack1975, p. 34].
 
 ```foma
 define EAFNasalSpirantLengthening [
-    {*a} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*i} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*u} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
     # Stressed variants (*á -> *ã: stress absorbed into length, no stressed
     # long low tier exists):
-    {*á} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*í} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*ú} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal EnglishStarNSGmcSpirant
 ];
 ```
 
@@ -5070,7 +5062,7 @@ Campbell's discussion of fronting and restoration, Hogg's separate historical ch
 
 ```foma
 define PWGmcSurvivingBimoricOUnrounding Ctx([
-    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 ```
 
@@ -5234,7 +5226,7 @@ be used to date this stressed rule.
 
 ```foma
 define EAFBrighteningLongFinal Ctx([
-    {*ā} -> {*ǣ} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    {*ā} -> {*ǣ} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 ```
 
@@ -5554,8 +5546,8 @@ breaking is a comparative check, not a shared inherited date.
 ```foma
 define OEVelarFricativePalatalization Ctx([
     {*x} -> {*ç} || _ EnglishStarFrontVowel,
-    {*x} -> {*ç} || EnglishStarFrontVowel _,
-    {*x} -> {*ç} || _ {*j}
+                    EnglishStarFrontVowel _,
+                    _ {*j}
 ]
     .o. EnglishStarAlphabet*);
 ```
@@ -5795,7 +5787,7 @@ than that of the preceding allophony rule.
 
 ```foma
 define SieversLawSyncope Ctx([
-    {*i} -> 0 || [EnglishStarConsonant | EnglishPalatalConsonant] _ {*j}
+    {*i} -> 0 || OEAnyConsonant _ {*j}
 ]);
 ```
 
@@ -6389,12 +6381,13 @@ Proto-Germanic nominative is not established
 
 ```foma
 define OEWsPalatalDiphthongization FootCtx([
-    {*æ} -> {*ea} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*e} -> {*ie} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ē} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*é} -> {*íe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ḗ} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.]
+    {*æ} -> {*ea},
+    {*ǣ} -> {*ēa},
+    {*e} -> {*ie},
+    {*ē} -> {*īe},
+    {*é} -> {*íe},
+    {*ḗ} -> {*īe}
+        || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 ```
 
@@ -6653,7 +6646,7 @@ not on promoting the former rule's displacement bounds.
 
 ```foma
 define OELatePalatalDiphthong Ctx([
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.]
+    {*ǣ} -> {*ēa} || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 ```
 
@@ -7113,7 +7106,7 @@ split in the model, not a newly demonstrated strict historical boundary.
 ```foma
 define PGmcBAllophony Ctx([
     {*b} -> {*β} || PGmcStarVocalic _,
-    {*b} -> {*β} || [{*l} | {*r}] _
+    {*b} -> {*β} || EnglishStarLiquid _
 ] .o. [
     {*β} -> {*b} || _ {*b}
 ]);
@@ -7130,13 +7123,14 @@ not an independently dated new lenition law or compound-specific exemption.
 
 ```foma
 define OEMedLongShort FootCtx([
-    {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ū} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ȳ} -> {*y} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ǣ} -> {*æ} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}]
+    {*ī} -> {*i},
+    {*ū} -> {*u},
+    {*ȳ} -> {*y},
+    {*ā} -> {*a},
+    {*ē} -> {*e},
+    {*ǣ} -> {*æ},
+    {*ō} -> {*o}
+        || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
 ]);
 ```
 
@@ -7517,7 +7511,7 @@ ordering witness.
 ```foma
 define OELAdjacentSyncope Ctx([
     {*i} -> 0 ||
-        [EnglishStarShortVowel|EnglishStarShortDiphthong]
+        EnglishStarShortNucleus
         [OEAnyConsonant - [{*d}|{*θ}|{*f}]] _ {*l} EnglishStarVocalic
 ]);
 ```
@@ -7732,7 +7726,7 @@ have more closely defined relations.
 define OEEarlyOShortening Ctx([
     # Final *ōn survives to SC071/SC100, after unstressed fronting.
     # Adopted northern ending route: Ringe/Taylor 2014:164, scenario 3.
-    {*ō} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*ō} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _
     [{*m} | {*n} ContextSegments]
 ]);
 ```
@@ -7834,7 +7828,7 @@ define OELateOShortening Ctx([
     # hard-coded the final-syllable outcome for all positions (van Helten's
     # refuted conditioning aside, medial *ō would have surfaced wrongly as a:
     # **wundade).
-    {*ō} -> {*o} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]*
+    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant*
 ]);
 ```
 
@@ -7861,7 +7855,7 @@ Moving the rule before [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFront
 
 ```foma
 define OEMedUnstressedORaising Ctx([
-    {*o} -> {*u} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic
+    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* EnglishStarVocalic
 ]);
 ```
 
@@ -7878,7 +7872,7 @@ diagnostic derivation is PGmc [wúndōdē]{.recon} ‘wounded’ > [wundode]{.pr
 
 ```foma
 define OEFinalUnstressedOLowering Ctx([
-    {*o} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]* .#.
+    {*o} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* .#.
 ]);
 ```
 
@@ -8077,7 +8071,7 @@ and [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 ```foma
 define OEMedUnstressedILowering1 FootCtx([
-    {*i} -> {*e} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
 ```
 
@@ -8329,7 +8323,7 @@ fixed only by the final \emph{nn} outcome in the following derivation.
 ```foma
 define OEJLossAfterHeavy [
     {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong) [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel [EnglishStarConsonant | EnglishPalatalConsonant] [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 ```
 
@@ -8441,7 +8435,7 @@ reflect the distinction [@RingeTaylor2014, p. 228].
 
 ```foma
 define OEUnstressedEIContraction FootCtx([
-    {*e} -> 0 || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*i}
+    {*e} -> 0 || EnglishStarVocalic OEAnyConsonant+ _ {*i}
 ]);
 ```
 
@@ -8885,14 +8879,11 @@ These are the printed pages, not the PDF sheet labels.
 
 ```foma
 define OELateUnstressedAgSuffix (
-    [{*a} -> {*e} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*g}]
+    [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
-    [{*g} -> {*ʝ} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ {*e} _ .#.]
+    [{*g} -> {*ʝ} || EnglishStarVocalic OEAnyConsonant+ {*e} _ .#.]
     .o.
-    [{*e} -> {*i} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [{*ʝ}|{*ʤ}]]
+    [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
 );
 ```
 
