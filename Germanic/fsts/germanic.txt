@@ -16,9 +16,8 @@ define ProtoVowel [
 ];
 define ProtoConsonant [b|d|f|g|h|j|k|l|m|n|p|r|s|t|v|w|x|z|ð|ŋ|ɡ|ɣ|ɪ|ʃ|ʋ|ʌ|ʤ|ʧ];
 
-# Proto-Germanic templates loosely based on the attested lexicon. This keeps the
-# search space finite and filters out wildly ill-formed candidates when inverting
-# the daughter rules.
+# Legacy unstarred templates, used by Dutch. Their bounded word shapes limit
+# inverse search; they are not an exhaustive syllabification of Proto-Germanic.
 define ProtoNucleus [
     a|ā|ą|e|ē|i|ī|o|ō|u|ū|
     {ai}|{au}|{eu}
@@ -68,61 +67,32 @@ define Cons ProtoConsonant;
 define Vowel ProtoVowel;
 
 ##############################################
-## Pending two-level Proto-Germanic profile  ##
+## Two-level Proto-Germanic input templates ##
 ##############################################
 
-# The `pgrm*` definitions mirror the Burmish inventory style: lexical segments
-# carry an asterisk and are paired with their surface counterparts. They are not
-# wired into the language transducers yet; we will migrate stacks gradually.
+# These templates map unstarred lexical spellings to atomic starred cascade
+# symbols. German uses pgrmWord directly; English and Old English extend it
+# through additional admission branches. Dutch retains ProtoWord above.
 
-define pgrmInitSimple [
+define pgrmMedial [r:{*r} | l:{*l} | j:{*j} | w:{*w}];
+
+define pgrmCodaSimple [
     p:{*p} | t:{*t} | k:{*k} | b:{*b} | d:{*d} | g:{*g} |
     f:{*f} | s:{*s} | x:{*x} |
-    m:{*m} | n:{*n} | ŋ:{*ŋ} |
-    l:{*l} | r:{*r} | j:{*j} | w:{*w} |
-    z:{*z} | ð:{*ð} | θ:{*θ} | ɣ:{*ɣ}
+    m:{*m} | n:{*n} | ŋ:{*ŋ} | pgrmMedial |
+    z:{*z} | ð:{*ð} | θ:{*θ}
 ];
 
-define pgrmMedial [
-    r:{*r} | l:{*l} | j:{*j} | w:{*w}
-];
+define pgrmInitSimple [pgrmCodaSimple | ɣ:{*ɣ}];
 
 define pgrmOnsetCore [
     pgrmInitSimple |
     pgrmInitSimple pgrmMedial |
-    b:{*b} l:{*l} |
-    b:{*b} r:{*r} |
-    d:{*d} r:{*r} |
-    f:{*f} l:{*l} |
-    f:{*f} r:{*r} |
-    g:{*g} l:{*l} |
-    g:{*g} r:{*r} |
-    k:{*k} l:{*l} |
     k:{*k} n:{*n} |
-    k:{*k} r:{*r} |
-    l:{*l} b:{*b} |
-    l:{*l} d:{*d} |
-    l:{*l} g:{*g} |
-    l:{*l} p:{*p} |
-    l:{*l} t:{*t} |
-    m:{*m} r:{*r} |
-    n:{*n} d:{*d} |
-    n:{*n} g:{*g} |
-    n:{*n} r:{*r} |
-    p:{*p} r:{*r} |
-    r:{*r} b:{*b} |
-    r:{*r} d:{*d} |
-    r:{*r} g:{*g} |
-    r:{*r} k:{*k} |
-    r:{*r} p:{*p} |
-    s:{*s} k:{*k} |
-    s:{*s} p:{*p} |
-    s:{*s} t:{*t} |
-    s:{*s} k:{*k} r:{*r} |
-    s:{*s} p:{*p} r:{*r} |
-    s:{*s} t:{*t} r:{*r} |
-    s:{*s} m:{*m} |
-    s:{*s} n:{*n} |
+    [l:{*l} | r:{*r}] [b:{*b} | d:{*d} | g:{*g} | p:{*p}] |
+    l:{*l} t:{*t} | r:{*r} k:{*k} |
+    n:{*n} [d:{*d} | g:{*g}] |
+    s:{*s} [[k:{*k} | p:{*p} | t:{*t}] [0 | r:{*r}] | m:{*m} | n:{*n}] |
     x:{*x} n:{*n}
 ];
 
@@ -157,126 +127,43 @@ define pgrmDiphthong [
 # now conditions on position (word-final) rather than on a diacritic tier.
 # See DEV_NOTES §17.12.
 
-define pgrmCodaSimple [
-    m:{*m} | n:{*n} | ŋ:{*ŋ} | s:{*s} | z:{*z} | r:{*r} | l:{*l} |
-    p:{*p} | t:{*t} | k:{*k} | b:{*b} | d:{*d} | g:{*g} | f:{*f} |
-    w:{*w} | j:{*j} |
-    θ:{*θ} | ð:{*ð} | x:{*x}
-];
-
+# Stem-edge allow-list, not a claim that every cluster is one phonetic coda.
+# Factoring by first segment preserves the different continuations of each row.
 define pgrmCodaComplex [
-    b:{*b} b:{*b} |
-    b:{*b} j:{*j} |
-    b:{*b} l:{*l} |
-    b:{*b} n:{*n} |
-    b:{*b} r:{*r} |
-    b:{*b} s:{*s} |
-    d:{*d} j:{*j} |
-    d:{*d} m:{*m} |
-    d:{*d} r:{*r} |
-    d:{*d} w:{*w} |
-    f:{*f} l:{*l} |
-    f:{*f} n:{*n} |
-    f:{*f} t:{*t} |
-    g:{*g} j:{*j} |
-    g:{*g} l:{*l} |
-    g:{*g} m:{*m} |
-    g:{*g} n:{*n} |
-    g:{*g} w:{*w} |
-    k:{*k} j:{*j} |
-    k:{*k} k:{*k} |
-    k:{*k} n:{*n} |
-    k:{*k} z:{*z} |
-    l:{*l} b:{*b} |
-    l:{*l} d:{*d} |
-    l:{*l} f:{*f} |
-    l:{*l} g:{*g} |
-    l:{*l} j:{*j} |
-    l:{*l} k:{*k} |
-    l:{*l} l:{*l} |
-    l:{*l} m:{*m} |
-    l:{*l} p:{*p} |
-    l:{*l} t:{*t} |
-    l:{*l} θ:{*θ} |
-    m:{*m} b:{*b} |
-    m:{*m} b:{*b} r:{*r} |
-    m:{*m} m:{*m} |
-    m:{*m} n:{*n} |
-    m:{*m} r:{*r} |
-    n:{*n} d:{*d} |
-    n:{*n} g:{*g} |
-    n:{*n} j:{*j} |
-    n:{*n} k:{*k} |
-    n:{*n} n:{*n} |
-    n:{*n} r:{*r} |
-    n:{*n} θ:{*θ} |
-    n:{*n} ð:{*ð} |
-    p:{*p} n:{*n} |
-    p:{*p} p:{*p} |
-    r:{*r} b:{*b} |
-    r:{*r} d:{*d} |
-    r:{*r} ð:{*ð} |
-    r:{*r} g:{*g} |
-    r:{*r} k:{*k} |
-    r:{*r} m:{*m} |
-    r:{*r} n:{*n} |
-    r:{*r} p:{*p} |
-    r:{*r} r:{*r} |
-    r:{*r} t:{*t} |
-    r:{*r} w:{*w} |
-    r:{*r} x:{*x} |
-    r:{*r} θ:{*θ} |
-    s:{*s} k:{*k} |
-    s:{*s} l:{*l} |
-    s:{*s} m:{*m} |
-    s:{*s} t:{*t} |
-    s:{*s} z:{*z} |
-    t:{*t} j:{*j} |
-    t:{*t} n:{*n} |
-    t:{*t} r:{*r} |
-    t:{*t} t:{*t} |
-    w:{*w} j:{*j} |
-    w:{*w} w:{*w} |
-    w:{*w} z:{*z} |
-    x:{*x} m:{*m} |
-    x:{*x} s:{*s} |
-    x:{*x} t:{*t} |
-    x:{*x} w:{*w} |
-    x:{*x} z:{*z} |
-    z:{*z} d:{*d} |
-    z:{*z} j:{*j} |
-    z:{*z} n:{*n} |
-    z:{*z} w:{*w} |
-    θ:{*θ} l:{*l} |
-    θ:{*θ} r:{*r} |
-    θ:{*θ} z:{*z} |
+    # Nasal- and liquid-led edges.
+    m:{*m} [b:{*b} [0 | r:{*r}] | m:{*m} | n:{*n} | r:{*r}] |
+    n:{*n} [
+        d:{*d} [0 | j:{*j} | l:{*l} | r:{*r} | z:{*z}] |
+        g:{*g} [0 | j:{*j} | r:{*r} | w:{*w}] |
+        j:{*j} | k:{*k} | n:{*n} | r:{*r} | θ:{*θ} | ð:{*ð} |
+        s:{*s} z:{*z} | t:{*t} r:{*r} |
+        x:{*x} [0 | [0 | w:{*w}] s:{*s}] t:{*t}
+    ] |
+    l:{*l} [
+        b:{*b} | d:{*d} [0 | r:{*r}] | f:{*f} | g:{*g} [0 | w:{*w}] |
+        j:{*j} | k:{*k} | l:{*l} [0 | j:{*j}] | m:{*m} | p:{*p} |
+        t:{*t} [0 | j:{*j}] | θ:{*θ}
+    ] |
+    r:{*r} [
+        b:{*b} | d:{*d} | ð:{*ð} | g:{*g} | k:{*k} | m:{*m} | n:{*n} |
+        p:{*p} | r:{*r} | t:{*t} | w:{*w} [0 | j:{*j}] | x:{*x} [0 | t:{*t}] |
+        θ:{*θ} | s:{*s} t:{*t}
+    ] |
+    # Stop-led edges, including permitted geminates and their extensions.
+    b:{*b} [b:{*b} | j:{*j} | l:{*l} | n:{*n} | r:{*r} | s:{*s}] |
+    d:{*d} [j:{*j} | m:{*m} | r:{*r} | w:{*w}] |
+    g:{*g} [j:{*j} | l:{*l} | m:{*m} | n:{*n} | w:{*w}] |
+    k:{*k} [j:{*j} | k:{*k} [0 | j:{*j}] | n:{*n} | z:{*z}] |
+    p:{*p} [n:{*n} | p:{*p}] |
+    t:{*t} [j:{*j} | n:{*n} | r:{*r} | t:{*t} [0 | m:{*m}]] |
+    # Fricative- and glide-led edges.
+    f:{*f} [l:{*l} | n:{*n} | t:{*t}] |
+    s:{*s} [k:{*k} | l:{*l} | m:{*m} | t:{*t} [0 | j:{*j} | z:{*z}] | z:{*z}] |
+    x:{*x} [m:{*m} | s:{*s} | t:{*t} [0 | j:{*j} | z:{*z}] | w:{*w} | z:{*z}] |
+    z:{*z} [d:{*d} | j:{*j} | n:{*n} | w:{*w}] |
+    θ:{*θ} [l:{*l} | r:{*r} | z:{*z}] |
     ð:{*ð} l:{*l} |
-    k:{*k} k:{*k} j:{*j} |
-    l:{*l} d:{*d} r:{*r} |
-    l:{*l} g:{*g} w:{*w} |
-    l:{*l} l:{*l} j:{*j} |
-    l:{*l} t:{*t} j:{*j} |
-    n:{*n} d:{*d} j:{*j} |
-    n:{*n} d:{*d} l:{*l} |
-    n:{*n} d:{*d} r:{*r} |
-    n:{*n} d:{*d} z:{*z} |
-    n:{*n} g:{*g} j:{*j} |
-    n:{*n} g:{*g} r:{*r} |
-    n:{*n} g:{*g} w:{*w} |
-    n:{*n} s:{*s} z:{*z} |
-    n:{*n} t:{*t} r:{*r} |
-    r:{*r} s:{*s} t:{*t} |
-    r:{*r} w:{*w} j:{*j} |
-    r:{*r} x:{*x} t:{*t} |
-    s:{*s} t:{*t} j:{*j} |
-    s:{*s} t:{*t} z:{*z} |
-    w:{*w} w:{*w} j:{*j} |
-    x:{*x} t:{*t} j:{*j} |
-    x:{*x} t:{*t} z:{*z} |
-    n:{*n} x:{*x} s:{*s} t:{*t} |
-    n:{*n} x:{*x} t:{*t} |
-    n:{*n} x:{*x} w:{*w} s:{*s} t:{*t} |
-    t:{*t} t:{*t} m:{*m}
+    w:{*w} [j:{*j} | w:{*w} [0 | j:{*j}] | z:{*z}]
 ];
 
 define pgrmCodaNonEmpty [pgrmCodaSimple | pgrmCodaComplex];
@@ -299,24 +186,16 @@ define pgrmStrongPlainHeavyPrefixed [pgrmPrefix pgrmStrongPlainHeavy];
 define pgrmStrongNasalPrefixed [pgrmPrefix pgrmStrongNasal];
 
 define pgrmWeakTailZero [0];
+# Exact tail templates, not freely combinable stems and endings. The same
+# relation also feeds downstream conditioning; admission-only tails are below.
+# The plain-a shapes date to the breve migration (§17.10.12, Phase 1d).
 define pgrmWeakTailVowel [
-    # §17.10.12 Phase 1d-α: plain-a twin of every breve shape, added during
-    # migration. Once Phase 1d-β is complete and the TSV no longer produces
-    # breve tails, the breve shapes will be removed (Phase 1d-δ).
-    a:{*a} |
-    i:{*i} |
-    a:{*a} g:{*g} ą:{*ą} |
-    a:{*a} l:{*l} ō:{*ō} |
-    a:{*a} n:{*n} |
-    a:{*a} n:{*n} ą:{*ą} |
-    a:{*a} n:{*n} a:{*a} z:{*z} |
-    a:{*a} n:{*n} ē:{*ē} |
+    a:{*a} | i:{*i} | a:{*a} g:{*g} ą:{*ą} | a:{*a} l:{*l} ō:{*ō} |
+    a:{*a} n:{*n} [0 | ą:{*ą} | a:{*a} z:{*z} | ē:{*ē}] |
     j:{*j} a:{*a} n:{*n} ą:{*ą} |
     # Sievers' Law: heavy-stem Class I weak infinitive *-ijăną (R/T vol.2 pp.69-70)
     i:{*i} j:{*j} a:{*a} n:{*n} ą:{*ą} |
-    a:{*a} r:{*r} a:{*a} z:{*z} |
-    a:{*a} r:{*r} a:{*a} s:{*s} |
-    a:{*a} s:{*s} |
+    a:{*a} r:{*r} a:{*a} [z:{*z} | s:{*s}] |
     a:{*a} z:{*z} |
     # Gen.sg. of a-stem masc./neut.: PGmc *-as → OE -es
     # Used for geminate-stem nouns where medial geminate is preserved
@@ -332,18 +211,12 @@ define pgrmWeakTailVowel [
     # via the word-final right context. See DEV_NOTES §17.12.
     # e.g. *spannai → spanne
     {ai}:{*ai} |
-    e:{*e} n:{*n} a:{*a} z:{*z} |
-    e:{*e} r:{*r} |
-    e:{*e} r:{*r} a:{*a} z:{*z} |
-    e:{*e} z:{*z} |
-    i:{*i} l:{*l} a:{*a} z:{*z} |
+    e:{*e} [n:{*n} a:{*a} z:{*z} | r:{*r} [0 | a:{*a} z:{*z}] | z:{*z}] |
     # Gen.sg. of *-ila- a-stem masc.: PGmc *-ilas → OE -les (paradigm-cell
     # target for *þístilas → þistles; see DEV_NOTES §17.18). Parallel to
     # *-ilaz nom.sg. but with gen.sg. *-as ending — cluster is medial,
     # so no parasiting (Campbell §363, Hogg §6.36).
-    i:{*i} l:{*l} a:{*a} s:{*s} |
-    i:{*i} l:{*l} ō:{*ō} |
-    i:{*i} l:{*l} ō:{*ō} n:{*n} |
+    i:{*i} l:{*l} [a:{*a} [z:{*z} | s:{*s}] | ō:{*ō} [0 | n:{*n}]] |
     # m. n-stem with inherited medial *u (PGmc *-ulô, NomSg trimoric *ô):
     # PROTOFORM *nábulô → OE nafola (R/T 2014 p.191, p.270; canonical
     # derivation PNWGmc *nabulō > *næbula > nafola). The medial *u is
@@ -359,30 +232,21 @@ define pgrmWeakTailVowel [
     # standard *n + *g cluster (cf. *brínganą, *fíngraz, *kuningaz);
     # phonetically [ŋg], orthographically ng. See DEV_NOTES §17.35.
     i:{*i} n:{*n} g:{*g} a:{*a} z:{*z} |
-    i:{*i} s:{*s} t:{*t} u:{*u} z:{*z} |
-    i:{*i} z:{*z} |
-    i:{*i} j:{*j} a:{*a} z:{*z} |
-    o:{*o} |
-    o:{*o} n:{*n} |
+    i:{*i} [s:{*s} t:{*t} u:{*u} z:{*z} | z:{*z} | j:{*j} a:{*a} z:{*z}] |
+    o:{*o} [0 | n:{*n}] |
     # Numeral tail: *-wōr (e.g. PGmc *fedwōr 'four', Go. fidwōr)
     # Structure: *fed (heavy) + -wōr (tail)
     # R/T vol.2 §3.1.4: Bimoric *ō → *a before word-final *r in PWGmc
     # Then regular *dw → *ww: *fedwōr → *fedwar → *fewwar → *feuwar → OE fēower
     # Stiles 1985-6, NOWELE 6.81-104, 7.3-27, 8.3-25.
-    w:{*w} ō:{*ō} r:{*r} |
-    ō:{*ō} r:{*r} |
-    o:{*o} r:{*r} |
+    w:{*w} ō:{*ō} r:{*r} | ō:{*ō} r:{*r} | o:{*o} r:{*r} |
     # Acc.sg. of an-stem nouns: PGmc *-onų (Fulk §7.31)
     # e.g. *hemonų 'heaven (acc.sg.)' → OE heofon
     o:{*o} n:{*n} ų:{*ų} |
-    u:{*u} |
-    u:{*u} d:{*d} ą:{*ą} |
-    u:{*u} k:{*k} a:{*a} z:{*z} |
-    u:{*u} k:{*k} z:{*z} |
-    u:{*u} n:{*n} |
-    u:{*u} n:{*n} a:{*a} z:{*z} |
-    u:{*u} n:{*n} d:{*d} ī:{*ī} |
-    u:{*u} n:{*n} θ:{*θ} i:{*i} z:{*z} |
+    u:{*u} [
+        0 | d:{*d} ą:{*ą} | k:{*k} [0 | a:{*a}] z:{*z} |
+        n:{*n} [0 | a:{*a} z:{*z} | d:{*d} ī:{*ī} | θ:{*θ} i:{*i} z:{*z}]
+    ] |
     # *-unþi- ABSTRACT SUFFIX with early apocope of -i (DEV_NOTES.md §14.9)
     #
     # This pattern handles forms like *jugunþ (youth), *dugunþ (virtue) where
@@ -404,20 +268,16 @@ define pgrmWeakTailVowel [
     # i-umlaut (nothing to trigger it!) → OE ġeoguþ
     #
     u:{*u} n:{*n} θ:{*θ} |
-    u:{*u} w:{*w} ō:{*ō} n:{*n} |
-    w:{*w} ō:{*ō} n:{*n} |
+    [0 | u:{*u}] w:{*w} ō:{*ō} n:{*n} |
     u:{*u} z:{*z} |
     # Full a-stem instrumental plural: SC005 raises *a and SC006
     # protects the final *i in *-umiz.
     a:{*a} m:{*m} i:{*i} z:{*z} |
     # Later dative shape following final *z and *a loss.
-    u:{*u} m:{*m} |
-    ą:{*ą} |
+    u:{*u} m:{*m} | ą:{*ą} |
     # ja-stem neuter nom/acc sg (2026-03-18): *-ją, e.g. *natją 'net'
     j:{*j} ą:{*ą} |
-    ē:{*ē} n:{*n} ą:{*ą} |
-    ē:{*ē} r:{*r} |
-    ī:{*ī} n:{*n} |
+    ē:{*ē} [n:{*n} ą:{*ą} | r:{*r}] |
     # Fem. in-stem (abstract / weak adjective) full PGmc oblique-singular and
     # plural inflectional tails. PROTOFORMs ending in any of these run through
     # EAFFinalZDeletion (gsg. *-īnaz → *-īna; npl. *-īniz → *-īni) →
@@ -427,10 +287,7 @@ define pgrmWeakTailVowel [
     # Reconstruction per Kroonen 2011: 37 (Goth. bairandei paradigm),
     # Bammesberger 1990 §7.3.4, Fulk Comp.Gr. §7.34, R/T vol.2 §7.2.2.
     # See DEV_NOTES §17.45.3c.
-    ī:{*ī} n:{*n} a:{*a} z:{*z} |
-    ī:{*ī} n:{*n} i:{*i} |
-    ī:{*ī} n:{*n} ų:{*ų} |
-    ī:{*ī} n:{*n} i:{*i} z:{*z} |
+    ī:{*ī} n:{*n} [0 | a:{*a} z:{*z} | i:{*i} [0 | z:{*z}] | ų:{*ų}] |
     ō:{*ō} |
     # Inherited nasal bimoric accusative, distinct from oral ō and trimoric ô
     # (Ringe 2017 pp. 242-243; Fulk 2018 p. 155).
@@ -444,26 +301,20 @@ define pgrmWeakTailVowel [
     # *a fronts (Campbell §334 / Luick §301,3 / Brunner §366 Anm. 3 treat the
     # nom.sg. *-en as analogical from exactly this cell). See DEV_NOTES §17.10.30.
     a:{*a} n:{*n} ǭ:{*ǭ} |
-    ō:{*ō} r:{*r} |
-    ô:{*ô} |
-    ō:{*ō} j:{*j} a:{*a} n:{*n} ą:{*ą} |
+    ô:{*ô} | ō:{*ō} j:{*j} a:{*a} n:{*n} ą:{*ą} |
     # Class II weak infinitive: *-ōną (fientive/inchoative verbs)
     # R/T vol.2 §3.3.1: "fientive verbs in *-nō- ~ *-na-" e.g. *liznōną 'to learn'
     # The *-n- is part of the verbal stem (fientive suffix), not the infinitive ending.
     # This allows e.g. *leznōną → leornian with correct *e-grade.
-    ō:{*ō} n:{*n} ą:{*ą} |
-    ō:{*ō} n:{*n} |
-    ō:{*ō} n:{*n} d:{*d} z:{*z} |
+    ō:{*ō} n:{*n} [ą:{*ą} | 0 | d:{*d} z:{*z}] |
     ō:{*ō} r:{*r} e:{*e} z:{*z} |
-    ō:{*ō} θ:{*θ} i:{*i} |
     # 3sg after early i-apocope: *-ōθ (needed for vowel shortening to apply)
-    ō:{*ō} θ:{*θ} |
+    ō:{*ō} θ:{*θ} [i:{*i} | 0 | z:{*z}] |
     # Class II weak preterite 3sg: *-ōdē, e.g. *wundōdē > OE wundude.
     # This is the medial-syllable diagnostic in Stausland Johnsen 2015: 28--31.
     ō:{*ō} d:{*d} ē:{*ē} |
     # 3sg after vowel shortening: *-aθ (output of *ō → *a shortening)
     a:{*a} θ:{*θ} |
-    ō:{*ō} θ:{*θ} z:{*z} |
     ō:{*ō} z:{*z} |
     i:{*i} θ:{*θ} ō:{*ō} |
     # Class III weak paradigm cells (for testing archaic forms)
@@ -696,7 +547,10 @@ define GermanProtoInput pgrmWord;
 ## Surface phonotactics (baggy filters)     ##
 ##############################################
 
-# Dutch surface strings share the same "at least one vowel" requirement.
+# Computational filters: at most three consonant tokens on either edge of a
+# vowel. They preserve surface tokenization, not language-specific cluster laws.
+define SurfaceEdge(C) [0 | C | C C | C C C];
+
 define DutchSurfaceVowel [
     {aː} | {eː} | {iː} | {oː} | {uː} | {yː} | {øː} | {ɑ} | {ɑu} |
     {ɔ} | {ə} | {ɛ} | {ɛɪ} | {ɪ} | {ʉ} | {œy}
@@ -705,18 +559,8 @@ define DutchSurfaceConsonant [
     {b} | {d} | {f} | {h} | {j} | {k} | {l} | {m} | {n} | {p} |
     {r} | {s} | {t} | {v} | {x} | {z} | {ŋ} | {ɣ} | {ʋ}
 ];
-define DutchSurfaceOnset [
-    0 |
-    DutchSurfaceConsonant |
-    DutchSurfaceConsonant DutchSurfaceConsonant |
-    DutchSurfaceConsonant DutchSurfaceConsonant DutchSurfaceConsonant
-];
-define DutchSurfaceCoda [
-    0 |
-    DutchSurfaceConsonant |
-    DutchSurfaceConsonant DutchSurfaceConsonant |
-    DutchSurfaceConsonant DutchSurfaceConsonant DutchSurfaceConsonant
-];
+define DutchSurfaceOnset SurfaceEdge(DutchSurfaceConsonant);
+define DutchSurfaceCoda DutchSurfaceOnset;
 define DutchSurfaceSyllable DutchSurfaceOnset DutchSurfaceVowel DutchSurfaceCoda;
 define DutchSurface DutchSurfaceSyllable+;
 
@@ -730,18 +574,8 @@ define GermanSurfaceConsonant [
     {p} | {pf} | {r} | {s} | {t} | {ts} | {v} | {x} | {z} | {ŋ} |
     {ɡ} | {ʃ} | {ç} | {w} | {ʁ}
 ];
-define GermanSurfaceOnset [
-    0 |
-    GermanSurfaceConsonant |
-    GermanSurfaceConsonant GermanSurfaceConsonant |
-    GermanSurfaceConsonant GermanSurfaceConsonant GermanSurfaceConsonant
-];
-define GermanSurfaceCoda [
-    0 |
-    GermanSurfaceConsonant |
-    GermanSurfaceConsonant GermanSurfaceConsonant |
-    GermanSurfaceConsonant GermanSurfaceConsonant GermanSurfaceConsonant
-];
+define GermanSurfaceOnset SurfaceEdge(GermanSurfaceConsonant);
+define GermanSurfaceCoda GermanSurfaceOnset;
 define GermanSurfaceSyllable GermanSurfaceOnset GermanSurfaceVowel GermanSurfaceCoda;
 define GermanSurface GermanSurfaceSyllable+;
 
@@ -763,18 +597,8 @@ define EnglishSurfaceConsonant [
     {r} | {s} | {t} | {v} | {w} | {z} | {ð} | {ŋ} | {ɡ} | {ʃ} | {ʋ} |
     {ʤ} | {ʧ} | {θ}
 ];
-define EnglishSurfaceOnset [
-    0 |
-    EnglishSurfaceConsonant |
-    EnglishSurfaceConsonant EnglishSurfaceConsonant |
-    EnglishSurfaceConsonant EnglishSurfaceConsonant EnglishSurfaceConsonant
-];
-define EnglishSurfaceCoda [
-    0 |
-    EnglishSurfaceConsonant |
-    EnglishSurfaceConsonant EnglishSurfaceConsonant |
-    EnglishSurfaceConsonant EnglishSurfaceConsonant EnglishSurfaceConsonant
-];
+define EnglishSurfaceOnset SurfaceEdge(EnglishSurfaceConsonant);
+define EnglishSurfaceCoda EnglishSurfaceOnset;
 define EnglishSurfaceSyllable EnglishSurfaceOnset EnglishSurfaceVowel EnglishSurfaceCoda;
 define EnglishSurface EnglishSurfaceSyllable+;
 
@@ -792,18 +616,8 @@ define OldEnglishSurfaceConsonant [
     {t} | {w} | {x} | {þ} | {ð} | {ċ} | {ġ} | {sc} | {sċ}
 ];
 define OldEnglishSurfaceStress [{ˈ}];
-define OldEnglishSurfaceOnset [
-    0 |
-    OldEnglishSurfaceConsonant |
-    OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant |
-    OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant
-];
-define OldEnglishSurfaceCoda [
-    0 |
-    OldEnglishSurfaceConsonant |
-    OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant |
-    OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant OldEnglishSurfaceConsonant
-];
+define OldEnglishSurfaceOnset SurfaceEdge(OldEnglishSurfaceConsonant);
+define OldEnglishSurfaceCoda OldEnglishSurfaceOnset;
 define OldEnglishSurfaceSyllable (OldEnglishSurfaceStress | 0)
     OldEnglishSurfaceOnset OldEnglishSurfaceVowel OldEnglishSurfaceCoda;
 define OldEnglishSurface OldEnglishSurfaceSyllable+;
@@ -997,7 +811,7 @@ define EnglishStarLongDiphthong [
     # Inherited long diphthongs (*ai, *au, *eu, *iu) and their acute counterparts;
 ];
 
-define EnglishStarDiphthong [EnglishStarShortDiphthong | EnglishStarLongDiphthong];
+define EnglishStarDiphthong [PGmcStarDiphthong];
 
 define EnglishStarLongVowel [{*ā} | {*ē} | {*ḗ} | {*ī} | {*ō} | {*ǭ} | {*ū} | {*ȳ} | {*ǣ} | {*ḯ} | {*ã}];
 
@@ -1014,6 +828,7 @@ define EnglishStarConsonant PGmcStarConsonant;
 
 define EnglishStarVocalic PGmcStarVocalic;
 
+# Operational m/n set, not all nasal symbols: *ŋ belongs to the velar class.
 define EnglishStarNasal [{*m} | {*n}];
 
 define EnglishStarLiquid [{*l} | {*r}];
@@ -1120,6 +935,7 @@ define EnglishIUmlautIntervening [EnglishStarConsonantNoJ | EnglishPalatalConson
 define EnglishIUmlautThroughU [EnglishIUmlautIntervening [{*u} EnglishIUmlautIntervening]*];
 
 define EnglishWeakTailVowel [pgrmWeakTailVowel | {*ɔ̆}];
+# Historical named relation retained for the SC017 replay tool.
 define EnglishWeakTailVowelStar [
     # §17.10.12 Phase 1d-α: plain-a twins mirroring pgrmWeakTailVowel.
     {*a} |
@@ -3822,10 +3638,7 @@ define PGCellEnd [
     ô:{*ô} i:{*i}|a:{*a} s:{*s}|a:{*a} n:{*n} z:{*z}|
     a:{*a}|ą:{*ą}|{ai}:{*ai}|i:{*i}|0
 ];
-define PGCellRoot [
-    pgrmOnset [pgrmLongVowel | pgrmDiphthong] pgrmCoda |
-    pgrmOnset pgrmShortVowel pgrmCodaNonEmpty
-];
+define PGCellRoot pgrmStrongPlainHeavy;
 define PGCellPlain [PGCellRoot PGCellStem* PGCellEnd];
 define PGCellPrefixed [pgrmPrefix PGCellRoot PGCellStem* PGCellEnd];
 define PGCellRaw [PGCellPlain | PGCellPrefixed];
