@@ -1008,6 +1008,8 @@ define EnglishStarShortVowel [[
     {*à} | {*è} | {*ì} | {*ò} | {*ù}
 ] | {*ǽ}];
 
+define EnglishStarShortNucleus [EnglishStarShortVowel | EnglishStarShortDiphthong];
+
 define EnglishStarConsonant PGmcStarConsonant;
 
 define EnglishStarVocalic PGmcStarVocalic;
@@ -1070,6 +1072,12 @@ define EnglishStarCoronal [EnglishStarConsonant - EnglishStarVelarOrLabial - {*j
 
 define EnglishPalatalConsonant [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*ç} | {*ʒ} | {*j}];
 define OEAnyConsonant [EnglishStarConsonant | EnglishPalatalConsonant];
+define OEOnset OEAnyConsonant*;
+
+# Mapping pairs supply the nucleus; Onset and Coda exclude the boundaries.
+define MonosyllableRewrite(Mapping,Onset,Coda) [
+    Mapping -> || .#. Onset _ Coda .#.
+];
 
 # Broaden sigma for early OE rules to avoid rejecting symbols not referenced in a rule.
 define EnglishStarAlphabet [
@@ -1192,16 +1200,10 @@ define EnglishWGlideRule [{*w} -> {*ʋ}];
 # qualified early working placement: before rhotacism, while inherited *r
 # remains distinguishable from secondary *r < *z.  The preceding-vocalic
 # guard excludes disyllabic forms.
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
+define PNWGmcMonosyllabicFinalRLengthening MonosyllableRewrite(
+    [{*á}:{*ā} | {*é}:{*ē} | {*í}:{*ī} | {*ó}:{*ō} | {*ú}:{*ū}],
+    EnglishStarConsonant*, {*r}
+);
 
 # Rhotacism: surviving *z > *r (R/T vol.2 p.87: "first *z was lost in
 # a variety of environments ..., then all surviving *z became *r
@@ -1298,7 +1300,7 @@ define PGmcGmSimplification Ctx([
 define EAFFinalZDeletion Ctx([
     [{*z} -> 0 ||
     .#. ?* EnglishStarVocalic OEAnyConsonant+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
-    .#. OEAnyConsonant* EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
+    .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 define EAFFinalZLoss EAFFinalZDeletion;
 
@@ -1352,7 +1354,7 @@ define PWGmcUnstressedWordFinalIApocope [
 # new TSV protoform matching the proxy environment) fails the suite
 # and forces historical adjudication.
 define RootNounNomZLoss Ctx([
-    [{*z} -> 0 || .#. OEAnyConsonant* EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
+    [{*z} -> 0 || .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 
 # SC097: northern WGmc loss of word-final *-z in stressed monosyllables,
@@ -1367,15 +1369,17 @@ define RootNounNomZLoss Ctx([
 # compensatory lengthening; *maiz > *mai with the bimoric nucleus
 # preserved — see test_final_z_firing_populations.py). Bimoric nuclei
 # (long vowels, diphthongs) lose *-z without further lengthening.
-define MonosyllabicFinalZLoss [
-    {*a} -> {*ā}, {*á} -> {*ā},
-    {*e} -> {*ē}, {*é} -> {*ḗ},
-    {*i} -> {*ī}, {*í} -> {*ḯ},
-    {*o} -> {*ō}, {*ó} -> {*ō},
-    {*u} -> {*ū}, {*ú} -> {*ū}
-        || .#. OEAnyConsonant* _ {*z} .#.
-] .o. [
-    {*z} -> 0 || .#. OEAnyConsonant* EnglishStarVocalic+ _ .#.
+define MonosyllabicFinalZLoss MonosyllableRewrite(
+    [
+        {*a}:{*ā} | {*á}:{*ā} |
+        {*e}:{*ē} | {*é}:{*ḗ} |
+        {*i}:{*ī} | {*í}:{*ḯ} |
+        {*o}:{*ō} | {*ó}:{*ō} |
+        {*u}:{*ū} | {*ú}:{*ū}
+    ],
+    OEOnset, {*z}
+) .o. [
+    {*z} -> 0 || .#. OEOnset EnglishStarVocalic+ _ .#.
 ];
 
 # PWGmc final bare-a loss (R/T §§3.1-3.4, §6.1-6.2).
@@ -2479,11 +2483,9 @@ define NWGmcInStemNLoss Ctx([{*n} -> 0 || {*ī} _ .#.]);
 # `.#. C* _ .#.`. By Germanic root-stress, the only stressed syllable
 # is the first; a word with no preceding vowel is by definition a
 # stressed monosyllable.
-define PNWGmcStressedMonosyllableORaising Ctx([
-    [
-    {*ō} -> {*ū} || .#. OEAnyConsonant* _ .#.
-]
-]);
+define PNWGmcStressedMonosyllableORaising Ctx(
+    MonosyllableRewrite({*ō}:{*ū}, OEOnset, 0)
+);
 
 # R/T vol.2 p.267: "word-final bimoric non-nasalized long *-ō became
 # short *-u in unstressed syllables in PNWGmc."
@@ -2785,7 +2787,7 @@ define OEUnstressedLongVowelShortening FootCtx(OEUnstressedLongVowelShortening1
 define MPC OEAnyConsonant;
 define MPV EnglishStarVocalic;
 define MPVStart [{a}|{e}|{ĕ}|{i}|{o}|{u}|{y}|{ȳ}|{æ}|{ø}|{ā}|{ą}|{ã}|{ē}|{ę}|{ī}|{ō}|{ǭ}|{œ}|{ū}|{ų}|{ɑ}|{ɔ}|{ə}|{ɛ}|{ɜ}|{ʉ}|{ʊ}|{ǣ}|{á}|{é}|{í}|{ó}|{ú}|{ḯ}|{ḗ}|{à}|{è}|{ì}|{ò}|{ù}];
-define MPShort [EnglishStarShortVowel|EnglishStarShortDiphthong];
+define MPShort EnglishStarShortNucleus;
 define MPLong [MPV - MPShort];
 define MPPrefix [{*ᶠ} {ᵇ} MPC* MPV MPC*|0];
 define MPL [{ᵇ} MPC* MPShort];
@@ -3495,7 +3497,7 @@ define OENonHighSyn [FootCtx([
 
 # SC063: quantitative HVD, following Fulk 2010 pp.129-134 and
 # Goering 2016 pp.186-188 / 2023 pp.67-68. No post-h deletion.
-define HvS [EnglishStarShortVowel|EnglishStarShortDiphthong];
+define HvS EnglishStarShortNucleus;
 define HvL [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];
 define HvV [HvS|HvL];
 define HvH [HvL OEAnyConsonant* | HvS OEAnyConsonant OEAnyConsonant+];
@@ -3562,7 +3564,7 @@ define OEMedialSyncope ?*;
 # Both light weight and a following vowel are required.
 define OELAdjacentSyncope Ctx([
     {*i} -> 0 ||
-        [EnglishStarShortVowel|EnglishStarShortDiphthong]
+        EnglishStarShortNucleus
         [OEAnyConsonant - [{*d}|{*θ}|{*f}]] _ {*l} EnglishStarVocalic
 ]);
 
