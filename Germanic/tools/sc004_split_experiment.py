@@ -26,6 +26,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from oe_pipeline import _define_bodies, _strip_comments
+
 MANIFEST = Path("docs/sound_changes/cascade_baseline/cascade_order_manifest.tsv")
 
 A_DEF = "define SC014Exp [ {*ai} -> {*ē} || _ .#. ];"
@@ -49,6 +51,10 @@ def build(after_rule: str, b_mode: str) -> str:
     idx = seq.index(after_rule)
     seq = seq[:idx + 1] + ["SC004ExpGeneral"] + seq[idx + 1:]
     comp = "\n    .o. ".join(seq)
+    text = Path("fsts/germanic.txt").read_text(encoding="utf-8")
+    bundle = _define_bodies(_strip_comments(text))["EnglishProtoToOE"]
+    reference = ("EnglishProtoToOE(EnglishProtoInput)" if bundle.startswith("(Input)")
+                 else "EnglishProtoInput .o. EnglishProtoToOE")
     return f"""source fsts/germanic.txt
 {A_DEF}
 {b_def(b_mode)}
@@ -59,7 +65,7 @@ define ExpCascade (
 );
 clear stack
 regex [ EnglishProtoInput .o. ExpCascade ];
-regex [ EnglishProtoInput .o. EnglishProtoToOE ];
+regex [ {reference} ];
 test equivalent
 quit
 """

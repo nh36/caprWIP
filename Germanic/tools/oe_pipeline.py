@@ -64,6 +64,7 @@ SNAPSHOT_PREFIX = "old_english_sandbox_after_"
 # consonant prelude, and the surface filter are part of the physical
 # execution sequence (exec_index) but outside this numbering.
 CASCADE_ENTRY_BUNDLE = "EnglishProtoToOE"
+CASCADE_CORE = "OldEnglishCore"
 CASCADE_SURFACE_STAGE = "OldEnglishSurface"
 
 _IDENT_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*$")
@@ -120,15 +121,15 @@ class Stage:
 
 def _bundle_names(text: str) -> set[str]:
     names = set()
+    leading_marker = False
     for line in text.splitlines():
-        if BUNDLE_MARKER not in line:
-            continue
         comment = line.find("#")
-        if comment < 0 or BUNDLE_MARKER not in line[comment:]:
-            continue
-        m = re.match(r"\s*define\s+([A-Za-z][A-Za-z0-9_]*)", line)
-        if m:
-            names.add(m.group(1))
+        if leading_marker or (comment >= 0 and BUNDLE_MARKER in line[comment:]):
+            m = re.match(r"\s*define\s+([A-Za-z][A-Za-z0-9_]*)", line)
+            if m:
+                names.add(m.group(1))
+        # Foma can incorporate inline comments into native function bodies.
+        leading_marker = line.strip() == f"# {BUNDLE_MARKER}"
     return names
 
 
@@ -202,6 +203,26 @@ def _composition_members(body: str) -> List[str]:
     return [m for m in members if m]
 
 
+def _composition_bodies(raw: str) -> Dict[str, str]:
+    bodies = _define_bodies(_strip_comments(raw))
+    bundle = bodies.get(CASCADE_ENTRY_BUNDLE, "")
+    if not bundle.startswith("(Input)"):
+        return bodies
+    laws = _composition_members(bundle.removeprefix("(Input)"))
+    core = re.fullmatch(rf"{CASCADE_ENTRY_BUNDLE}\(\s*(\[.+\])\s*\)",
+                        bodies.get(CASCADE_CORE, ""), re.S)
+    if core is None or len(laws) < 2 or laws[0] != "Input" or "Input" in laws[1:]:
+        raise ValueError(f"invalid admitted composition of {CASCADE_ENTRY_BUNDLE}")
+    prelude = _composition_members(core[1])
+    if not prelude or any(not _IDENT_RE.fullmatch(member) for member in prelude):
+        raise ValueError(f"invalid admitted prelude of {CASCADE_CORE}")
+    # Present the prelude and historical bundle separately to preserve
+    # stage ownership, legacy SC positions and archived source support.
+    bodies[CASCADE_ENTRY_BUNDLE] = " .o. ".join(laws[1:])
+    bodies[CASCADE_CORE] = " .o. ".join([*prelude, CASCADE_ENTRY_BUNDLE])
+    return bodies
+
+
 def parse_stages(fst_path: Path | None = None) -> List[Stage]:
     """Parse the complete production OE execution sequence from germanic.txt."""
     fst_path = fst_path or layout().germanic_fst
@@ -211,7 +232,7 @@ def parse_stages(fst_path: Path | None = None) -> List[Stage]:
         raise ValueError(
             f"root define {ROOT_IDENTIFIER!r} is not marked '# {BUNDLE_MARKER}' "
             f"in {fst_path}")
-    bodies = _define_bodies(_strip_comments(raw))
+    bodies = _composition_bodies(raw)
 
     flat: List[Tuple[str, str, str, str, frozenset]] = []
     # (identifier, origin, kind, inline_text, ancestor bundle set)
@@ -308,23 +329,25 @@ def next_stage(identifier: str) -> Stage | None:
 
 
 # ---------------------------------------------------------------------------
-# Composition structure (raw, unexpanded)
+# Composition structure (logical, unexpanded)
 # ---------------------------------------------------------------------------
 
 @lru_cache(maxsize=None)
 def _cached_composition_map(fst_path: Path) -> Dict[str, Tuple[str, ...]]:
     raw = fst_path.read_text(encoding="utf-8")
-    bodies = _define_bodies(_strip_comments(raw))
+    bodies = _composition_bodies(raw)
     return {name: tuple(_composition_members(body))
             for name, body in bodies.items()}
 
 
 def composition_members_of(identifier: str,
                            fst_path: Path | None = None) -> List[str]:
-    """Raw depth-0 member expressions of one define (unexpanded).
+    """Logical depth-0 member expressions of one define (unexpanded).
 
     This is the ONE parser for production composition membership; tools
-    must not re-parse germanic.txt with their own regexes.
+    must not re-parse germanic.txt with their own regexes. The admitted
+    cascade call is projected to the same prelude and bundle as older
+    sources; other definitions expose their literal members.
     """
     comp = _cached_composition_map(fst_path or layout().germanic_fst)
     if identifier not in comp:

@@ -3920,8 +3920,12 @@ define FNG Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
 
 # Canonical Old English composition: Model A. B2 swaps the adjacent
 # nasal-apocope/FNG block and j-gemination in the same inventory.
-define EnglishProtoToOE [ # capr:bundle
-    PGmcNasalLossBeforeX
+# Supply the admitted prelude at the left of the composition. For research
+# on the unrestricted historical relation, use EnglishProtoToOE(?*).
+# capr:bundle
+define EnglishProtoToOE(Input) [
+    Input
+    .o. PGmcNasalLossBeforeX
     .o. RootNounNomZLoss
     .o. PNWGmcUnstressedAiMonophthongization
     .o. SC047FinalOi
@@ -3997,9 +4001,10 @@ define EnglishProtoToOE [ # capr:bundle
     .o. EnglishLateShared
 ];
 
-define OldEnglishCore SC047ProtoInput # capr:bundle
-    .o. EarlyGermanicConsonantPipeline
-    .o. EnglishProtoToOE;
+# capr:bundle
+define OldEnglishCore EnglishProtoToOE([
+    SC047ProtoInput .o. EarlyGermanicConsonantPipeline
+]);
 
 define OldEnglishAfterEpenthesis OldEnglishCore # capr:bundle
     .o. OEEpentheticVowel;

@@ -32,6 +32,7 @@ import re
 import unittest
 from pathlib import Path
 from test_sc043_component_split import segmental_definition
+import oe_pipeline
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SC_DIR = REPO_ROOT / "Germanic/docs/sound_changes"
@@ -241,15 +242,11 @@ class ProductionCascadeTests(unittest.TestCase):
         # SC028 PNWGmcPreconsonantalXLoss used to head this block; the SC028
         # adjudication moved it to its northern West Germanic position, so the
         # block is now anchored on EAFHiatusWInsertion.
-        pat = re.compile(
-            r"\.o\. EAFHiatusWInsertion\b.*\n(?:\s*#.*\n)*"
-            r"\s*\.o\. EAFLongANasalRounding\b.*\n(?:\s*#.*\n)*"
-            r"\s*\.o\. EAFNasalizedLowRounding\b.*\n(?:\s*#.*\n)*"
-            r"\s*\.o\. EAFLongAFronting\b.*\n(?:\s*#.*\n)*"
-            r"\s*\.o\. OEStressFootContext\b.*\n(?:\s*#.*\n)*"
-            r"\s*\.o\. EAFAiMonophthongization\b")
-        canonical = self.src.split("define EnglishProtoToOE [", 1)[1].split("];", 1)[0]
-        self.assertEqual(len(pat.findall(canonical)), 1)
+        canonical = oe_pipeline.composition_members_of("EnglishProtoToOE", FST_SOURCE)
+        block = ["EAFHiatusWInsertion", "EAFLongANasalRounding", "EAFNasalizedLowRounding",
+                 "EAFLongAFronting", "OEStressFootContext", "EAFAiMonophthongization"]
+        self.assertEqual(sum(canonical[i:i + len(block)] == block
+                             for i in range(len(canonical))), 1)
 
     def test_alias_is_not_composed(self):
         self.assertNotIn(".o. PWGmcAiMonophthongization", self.src)

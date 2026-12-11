@@ -56,9 +56,22 @@ def before_foma_elegance(current):
     return result
 
 
+def before_foma_composition(current):
+    """Undo exactly the admitted-first wrapper, retaining the pinned law order."""
+    _, previous = foma_elegance_sources()
+    bundle, core = "EnglishProtoToOE", "OldEnglishCore"
+    expected = previous[bundle].definition_raw.replace(
+        f"define {bundle} [", f"define {bundle} (Input) [ Input .o.", 1)
+    assert current[bundle].definition_raw == expected, bundle
+    expected = (f"define {core} {bundle}([ "
+                "SC047ProtoInput .o. EarlyGermanicConsonantPipeline ]);")
+    assert current[core].definition_raw == expected, core
+    return {**current, bundle: previous[bundle], core: previous[core]}
+
+
 def before_compatibility_retirement(current):
     """Keep the original source guards on the last compatibility tree."""
-    current = before_foma_elegance(current)
+    current = before_foma_elegance(before_foma_composition(current))
     compact = lambda body: "".join(body.split())
     pre_nuclei = parse_defines(subprocess.check_output(
         ["git", "show", "c6575fdfa281030a5631e4d7f4be6dd2553e36e0:Germanic/fsts/germanic.txt"],
