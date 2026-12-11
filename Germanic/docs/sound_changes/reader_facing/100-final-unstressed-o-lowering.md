@@ -4,7 +4,7 @@
 
 ```foma
 define OEFinalUnstressedOLowering Ctx([
-    {*o} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]* .#.
+    {*o} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* .#.
 ]);
 ```
 

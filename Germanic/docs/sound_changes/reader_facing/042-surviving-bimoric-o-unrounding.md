@@ -14,7 +14,7 @@ Campbell's discussion of fronting and restoration, Hogg's separate historical ch
 
 ```foma
 define PWGmcSurvivingBimoricOUnrounding Ctx([
-    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 ```
 

@@ -22,7 +22,7 @@ have more closely defined relations.
 define OEEarlyOShortening Ctx([
     # Final *ōn survives to SC071/SC100, after unstressed fronting.
     # Adopted northern ending route: Ringe/Taylor 2014:164, scenario 3.
-    {*ō} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*ō} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _
     [{*m} | {*n} ContextSegments]
 ]);
 ```

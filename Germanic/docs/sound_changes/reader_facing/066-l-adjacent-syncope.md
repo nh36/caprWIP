@@ -18,7 +18,7 @@ ordering witness.
 ```foma
 define OELAdjacentSyncope Ctx([
     {*i} -> 0 ||
-        [EnglishStarShortVowel|EnglishStarShortDiphthong]
+        EnglishStarShortNucleus
         [OEAnyConsonant - [{*d}|{*θ}|{*f}]] _ {*l} EnglishStarVocalic
 ]);
 ```

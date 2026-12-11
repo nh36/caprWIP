@@ -80,14 +80,15 @@ chronological [@Barrack1975, p. 34].
 
 ```foma
 define EAFNasalSpirantLengthening [
-    {*a} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*i} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*u} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
     # Stressed variants (*á -> *ã: stress absorbed into length, no stressed
     # long low tier exists):
-    {*á} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*í} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*ú} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal EnglishStarNSGmcSpirant
 ];
 ```
 

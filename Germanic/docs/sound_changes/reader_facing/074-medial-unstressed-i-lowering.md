@@ -64,7 +64,7 @@ and [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 ```foma
 define OEMedUnstressedILowering1 FootCtx([
-    {*i} -> {*e} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
 ```
 

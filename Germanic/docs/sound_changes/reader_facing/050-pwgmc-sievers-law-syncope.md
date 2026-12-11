@@ -17,7 +17,7 @@ than that of the preceding allophony rule.
 
 ```foma
 define SieversLawSyncope Ctx([
-    {*i} -> 0 || [EnglishStarConsonant | EnglishPalatalConsonant] _ {*j}
+    {*i} -> 0 || OEAnyConsonant _ {*j}
 ]);
 ```
 

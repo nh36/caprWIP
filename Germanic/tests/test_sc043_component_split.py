@@ -80,9 +80,8 @@ class FrontingComponentTests(unittest.TestCase):
             names = re.findall(r"\bdefine (\w+)", block)
             self.assertEqual(len(names), 1)
             name = names[0]
-            expanded = re.sub(r"\bOEAnyConsonant\b", definition(source, "OEAnyConsonant"),
-                              segmental_definition(source, name))
-            self.assertEqual(segmental_definition(block, name), expanded, name)
+            self.assertEqual(segmental_definition(block, name),
+                             segmental_definition(source, name), name)
         self.assertNotIn("AngloFrisianBrighteningStressed", reader)
 
     def test_prefix_and_final_quantity_constraints_are_component_local(self):

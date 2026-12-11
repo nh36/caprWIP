@@ -9,16 +9,10 @@ date, and they do not determine the order of
 ## SC112. Stressed monosyllabic lengthening before inherited final \emph{r} (`PNWGmcMonosyllabicFinalRLengthening`) {#rule-PNWGmcMonosyllabicFinalRLengthening}
 
 ```foma
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
+define PNWGmcMonosyllabicFinalRLengthening MonosyllableRewrite(
+    [{*á}:{*ā} | {*é}:{*ē} | {*í}:{*ī} | {*ó}:{*ō} | {*ú}:{*ū}],
+    EnglishStarConsonant*, {*r}
+);
 ```
 
 The early working placement preserves inherited final \emph{r} before

@@ -4,7 +4,7 @@
 
 ```foma
 define OELatePalatalDiphthong Ctx([
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.]
+    {*ǣ} -> {*ēa} || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 ```
 

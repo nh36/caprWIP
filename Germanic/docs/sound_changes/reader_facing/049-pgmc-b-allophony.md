@@ -40,7 +40,7 @@ split in the model, not a newly demonstrated strict historical boundary.
 ```foma
 define PGmcBAllophony Ctx([
     {*b} -> {*β} || PGmcStarVocalic _,
-    {*b} -> {*β} || [{*l} | {*r}] _
+    {*b} -> {*β} || EnglishStarLiquid _
 ] .o. [
     {*β} -> {*b} || _ {*b}
 ]);

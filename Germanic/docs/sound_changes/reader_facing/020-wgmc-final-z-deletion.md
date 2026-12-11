@@ -15,8 +15,8 @@ At the boundary with Chapter 2's Northwest Germanic sequence, the derivation of 
 ```foma
 define EAFFinalZDeletion Ctx([
     [{*z} -> 0 ||
-    .#. ?* EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
-    .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    .#. ?* EnglishStarVocalic OEAnyConsonant+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
+    .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 ```
 

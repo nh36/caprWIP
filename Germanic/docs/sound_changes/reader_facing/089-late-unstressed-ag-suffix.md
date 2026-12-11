@@ -13,14 +13,11 @@ These are the printed pages, not the PDF sheet labels.
 
 ```foma
 define OELateUnstressedAgSuffix (
-    [{*a} -> {*e} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*g}]
+    [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
-    [{*g} -> {*ʝ} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ {*e} _ .#.]
+    [{*g} -> {*ʝ} || EnglishStarVocalic OEAnyConsonant+ {*e} _ .#.]
     .o.
-    [{*e} -> {*i} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [{*ʝ}|{*ʤ}]]
+    [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
 );
 ```
 

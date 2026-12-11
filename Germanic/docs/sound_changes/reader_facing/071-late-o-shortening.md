@@ -20,7 +20,7 @@ define OELateOShortening Ctx([
     # hard-coded the final-syllable outcome for all positions (van Helten's
     # refuted conditioning aside, medial *ō would have surfaced wrongly as a:
     # **wundade).
-    {*ō} -> {*o} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]*
+    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant*
 ]);
 ```
 

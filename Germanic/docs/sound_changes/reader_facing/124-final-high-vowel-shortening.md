@@ -4,8 +4,9 @@
 
 ```foma
 define PNWGmcFinalHighShort Ctx([
-    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
-    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+    {*ī} -> {*i},
+    {*ū} -> {*u}
+        || EnglishStarVocalic EnglishStarConsonant+ _ .#.
 ]);
 ```
 

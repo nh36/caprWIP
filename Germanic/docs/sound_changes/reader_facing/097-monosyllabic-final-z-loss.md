@@ -13,18 +13,17 @@ The corpus now witnesses this change directly. The interrogative pronoun 'who' i
 ## SC097. Northern monosyllabic final \emph{*z}-loss (`MonosyllabicFinalZLoss`) {#rule-MonosyllabicFinalZLoss}
 
 ```foma
-define MonosyllabicFinalZLoss [
-    {*a} -> {*ā}, {*á} -> {*ā},
-    {*e} -> {*ē}, {*é} -> {*ḗ},
-    {*i} -> {*ī}, {*í} -> {*ḯ},
-    {*o} -> {*ō}, {*ó} -> {*ō},
-    {*u} -> {*ū}, {*ú} -> {*ū}
-        || .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            _ {*z} .#.
-] .o. [
-    {*z} -> 0 ||
-        .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            EnglishStarVocalic+ _ .#.
+define MonosyllabicFinalZLoss MonosyllableRewrite(
+    [
+        {*a}:{*ā} | {*á}:{*ā} |
+        {*e}:{*ē} | {*é}:{*ḗ} |
+        {*i}:{*ī} | {*í}:{*ḯ} |
+        {*o}:{*ō} | {*ó}:{*ō} |
+        {*u}:{*ū} | {*ú}:{*ū}
+    ],
+    OEOnset, {*z}
+) .o. [
+    {*z} -> 0 || .#. OEOnset EnglishStarVocalic+ _ .#.
 ];
 ```
 

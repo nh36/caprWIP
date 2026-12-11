@@ -21,10 +21,8 @@ both the scope of raising and its interaction with later loss.
 ```foma
 define PNWGmcFinalLongORaising Ctx([
     [
-    {*ō} -> {*u}
-        || EnglishStarVocalic
-           [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
-    ]
+    {*ō} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ .#.
+]
 ]);
 ```
 

@@ -48,12 +48,13 @@ and conditioning of the two laws, not an independent dating.
 ```foma
 define PGmcNasalLossBeforeX Ctx([
     [
-    {*a} -> {*ã} || _ EnglishStarNasal {*x},
-    {*i} -> {*ī} || _ EnglishStarNasal {*x},
-    {*u} -> {*ū} || _ EnglishStarNasal {*x},
-    {*á} -> {*ã} || _ EnglishStarNasal {*x},
-    {*í} -> {*ī} || _ EnglishStarNasal {*x},
-    {*ú} -> {*ū} || _ EnglishStarNasal {*x}
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal {*x}
 ] .o. [
     EnglishStarNasal -> 0 || _ {*x}
 ]

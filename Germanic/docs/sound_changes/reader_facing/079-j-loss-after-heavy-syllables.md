@@ -17,7 +17,7 @@ fixed only by the final \emph{nn} outcome in the following derivation.
 ```foma
 define OEJLossAfterHeavy [
     {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong) [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel [EnglishStarConsonant | EnglishPalatalConsonant] [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 ```
 

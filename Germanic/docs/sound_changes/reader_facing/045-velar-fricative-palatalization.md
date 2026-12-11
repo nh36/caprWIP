@@ -5,8 +5,8 @@
 ```foma
 define OEVelarFricativePalatalization Ctx([
     {*x} -> {*ç} || _ EnglishStarFrontVowel,
-    {*x} -> {*ç} || EnglishStarFrontVowel _,
-    {*x} -> {*ç} || _ {*j}
+                    EnglishStarFrontVowel _,
+                    _ {*j}
 ]
     .o. EnglishStarAlphabet*);
 ```

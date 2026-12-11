@@ -4,7 +4,7 @@
 
 ```foma
 define EAFBrighteningLongFinal Ctx([
-    {*ā} -> {*ǣ} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    {*ā} -> {*ǣ} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 ```
 

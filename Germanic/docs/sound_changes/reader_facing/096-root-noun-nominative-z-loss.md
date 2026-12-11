@@ -16,7 +16,7 @@ This change is distinct from the two later final-\emph{*z} developments. It was 
 
 ```foma
 define RootNounNomZLoss Ctx([
-    [{*z} -> 0 || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    [{*z} -> 0 || .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 ```
 

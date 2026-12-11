@@ -10,7 +10,7 @@ reflect the distinction [@RingeTaylor2014, p. 228].
 
 ```foma
 define OEUnstressedEIContraction FootCtx([
-    {*e} -> 0 || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*i}
+    {*e} -> 0 || EnglishStarVocalic OEAnyConsonant+ _ {*i}
 ]);
 ```
 
