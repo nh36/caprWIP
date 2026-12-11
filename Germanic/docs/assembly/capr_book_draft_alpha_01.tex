@@ -785,12 +785,13 @@ independent dating.
 \begin{ReaderFacingFoma}
 define PGmcNasalLossBeforeX Ctx([
     [
-    {*a} -> {*ã} || _ EnglishStarNasal {*x},
-    {*i} -> {*ī} || _ EnglishStarNasal {*x},
-    {*u} -> {*ū} || _ EnglishStarNasal {*x},
-    {*á} -> {*ã} || _ EnglishStarNasal {*x},
-    {*í} -> {*ī} || _ EnglishStarNasal {*x},
-    {*ú} -> {*ū} || _ EnglishStarNasal {*x}
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal {*x}
 ] .o. [
     EnglishStarNasal -> 0 || _ {*x}
 ]
@@ -1125,11 +1126,13 @@ whose ending was gone long before.
 \subsection{\texorpdfstring{SC096. Root-noun nominative \emph{*-z} loss
 (\texttt{RootNounNomZLoss})}{SC096. Root-noun nominative  loss (RootNounNomZLoss)}}\label{rule-RootNounNomZLoss}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define RootNounNomZLoss Ctx([
-    [{*z} -> 0 || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    [{*z} -> 0 || .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The rule deletes word-final \emph{*z} after a consonant in a
 monosyllable. Three claims of different kinds meet here and must be kept
@@ -1526,8 +1529,9 @@ shortening}\label{early-final-high-vowel-shortening}
 \noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define PNWGmcFinalHighShort Ctx([
-    {*ī} -> {*i} || EnglishStarVocalic EnglishStarConsonant+ _ .#.,
-    {*ū} -> {*u} || EnglishStarVocalic EnglishStarConsonant+ _ .#.
+    {*ī} -> {*i},
+    {*ū} -> {*u}
+        || EnglishStarVocalic EnglishStarConsonant+ _ .#.
 ]);
 \end{ReaderFacingFoma}
 \end{minipage}
@@ -2178,18 +2182,14 @@ Proto-Germanic date, and they do not determine the order of
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC112. Stressed monosyllabic lengthening before inherited final \emph{r}}{PNWGmcMonosyllabicFinalRLengthening}}{}}\label{rule-PNWGmcMonosyllabicFinalRLengthening}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
-define PNWGmcMonosyllabicFinalRLengthening [
-    [
-        {*á} -> {*ā},
-        {*é} -> {*ē},
-        {*í} -> {*ī},
-        {*ó} -> {*ō},
-        {*ú} -> {*ū}
-        || .#. EnglishStarConsonant* _ {*r} .#.
-    ]
-];
+define PNWGmcMonosyllabicFinalRLengthening MonosyllableRewrite(
+    [{*á}:{*ā} | {*é}:{*ē} | {*í}:{*ī} | {*ó}:{*ō} | {*ú}:{*ū}],
+    EnglishStarConsonant*, {*r}
+);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The early working placement preserves inherited final \emph{r} before
 rhotacism, so secondary \emph{r} does not trigger the rule. The guard
@@ -2250,10 +2250,8 @@ with later loss.
 \begin{ReaderFacingFoma}
 define PNWGmcFinalLongORaising Ctx([
     [
-    {*ō} -> {*u}
-        || EnglishStarVocalic
-           [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
-    ]
+    {*ō} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ .#.
+]
 ]);
 \end{ReaderFacingFoma}
 \end{minipage}
@@ -3329,8 +3327,8 @@ raising runs (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014,
 \begin{ReaderFacingFoma}
 define EAFFinalZDeletion Ctx([
     [{*z} -> 0 ||
-    .#. ?* EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
-    .#. [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic+ [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.]
+    .#. ?* EnglishStarVocalic OEAnyConsonant+ [EnglishStarVocalic | {*ô}] ?* _ .#.,
+    .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 \end{ReaderFacingFoma}
 
@@ -5172,11 +5170,9 @@ stressed monosyllable.
 
 \noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
-define PNWGmcStressedMonosyllableORaising Ctx([
-    [
-    {*ō} -> {*ū} || .#. [EnglishStarConsonant | EnglishPalatalConsonant]* _ .#.
-]
-]);
+define PNWGmcStressedMonosyllableORaising Ctx(
+    MonosyllableRewrite({*ō}:{*ū}, OEOnset, 0)
+);
 \end{ReaderFacingFoma}
 \end{minipage}
 
@@ -5374,18 +5370,17 @@ present, is word-internal.
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC097. Northern monosyllabic final \emph{*z}-loss}{MonosyllabicFinalZLoss}}{}}\label{rule-MonosyllabicFinalZLoss}
 
 \begin{ReaderFacingFoma}
-define MonosyllabicFinalZLoss [
-    {*a} -> {*ā}, {*á} -> {*ā},
-    {*e} -> {*ē}, {*é} -> {*ḗ},
-    {*i} -> {*ī}, {*í} -> {*ḯ},
-    {*o} -> {*ō}, {*ó} -> {*ō},
-    {*u} -> {*ū}, {*ú} -> {*ū}
-        || .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            _ {*z} .#.
-] .o. [
-    {*z} -> 0 ||
-        .#. [EnglishStarConsonant | EnglishPalatalConsonant]*
-            EnglishStarVocalic+ _ .#.
+define MonosyllabicFinalZLoss MonosyllableRewrite(
+    [
+        {*a}:{*ā} | {*á}:{*ā} |
+        {*e}:{*ē} | {*é}:{*ḗ} |
+        {*i}:{*ī} | {*í}:{*ḯ} |
+        {*o}:{*ō} | {*ó}:{*ō} |
+        {*u}:{*ū} | {*ú}:{*ū}
+    ],
+    OEOnset, {*z}
+) .o. [
+    {*z} -> 0 || .#. OEOnset EnglishStarVocalic+ _ .#.
 ];
 \end{ReaderFacingFoma}
 
@@ -5664,14 +5659,15 @@ are formal rather than chronological (\citeproc{ref-Barrack1975}{Barrack
 
 \begin{ReaderFacingFoma}
 define EAFNasalSpirantLengthening [
-    {*a} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*i} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*u} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
+    {*a} -> {*ã},
+    {*i} -> {*ī},
+    {*u} -> {*ū},
     # Stressed variants (*á -> *ã: stress absorbed into length, no stressed
     # long low tier exists):
-    {*á} -> {*ã} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*í} -> {*ī} || _ EnglishStarNasal EnglishStarNSGmcSpirant,
-    {*ú} -> {*ū} || _ EnglishStarNasal EnglishStarNSGmcSpirant
+    {*á} -> {*ã},
+    {*í} -> {*ī},
+    {*ú} -> {*ū}
+        || _ EnglishStarNasal EnglishStarNSGmcSpirant
 ];
 \end{ReaderFacingFoma}
 
@@ -7915,11 +7911,13 @@ grammar cited for long-vowel quantity above is Hogg's monograph in its
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC042. Unrounding of the surviving bimoric \emph{*ō}}{PWGmcSurvivingBimoricOUnrounding}}{}}\label{rule-PWGmcSurvivingBimoricOUnrounding}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define PWGmcSurvivingBimoricOUnrounding Ctx([
-    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    [{*ō}|{*ǭ}] -> {*ā} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The operation merges surviving final oral and nasal bimoric vowels in
 \emph{*ā} before English final-vowel fronting. Its preceding-nucleus and
@@ -8116,11 +8114,13 @@ representation}\label{technical-support-retained-final-vowel-representation}
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC108. Retained final-vowel representation}{EAFBrighteningLongFinal}}{}}\label{rule-EAFBrighteningLongFinal}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define EAFBrighteningLongFinal Ctx([
-    {*ā} -> {*ǣ} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ .#.
+    {*ā} -> {*ǣ} || EnglishStarVocalic OEAnyConsonant+ _ .#.
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 In \emph{ræste} `rest', this helper receives the length-preserved
 outcome of \hyperref[rule-PWGmcSurvivingBimoricOUnrounding]{SC042
@@ -8473,8 +8473,8 @@ palatalization}\label{velar-fricative-palatalization}
 \begin{ReaderFacingFoma}
 define OEVelarFricativePalatalization Ctx([
     {*x} -> {*ç} || _ EnglishStarFrontVowel,
-    {*x} -> {*ç} || EnglishStarFrontVowel _,
-    {*x} -> {*ç} || _ {*j}
+                    EnglishStarFrontVowel _,
+                    _ {*j}
 ]
     .o. EnglishStarAlphabet*);
 \end{ReaderFacingFoma}
@@ -8808,7 +8808,7 @@ sharply defined than that of the preceding allophony rule.
 \noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define SieversLawSyncope Ctx([
-    {*i} -> 0 || [EnglishStarConsonant | EnglishPalatalConsonant] _ {*j}
+    {*i} -> 0 || OEAnyConsonant _ {*j}
 ]);
 \end{ReaderFacingFoma}
 \end{minipage}
@@ -9538,12 +9538,13 @@ diphthongization}\label{west-saxon-palatal-diphthongization}
 
 \begin{ReaderFacingFoma}
 define OEWsPalatalDiphthongization FootCtx([
-    {*æ} -> {*ea} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*e} -> {*ie} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ē} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*é} -> {*íe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.],
-    {*ḗ} -> {*īe} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.]
+    {*æ} -> {*ea},
+    {*ǣ} -> {*ēa},
+    {*e} -> {*ie},
+    {*ē} -> {*īe},
+    {*é} -> {*íe},
+    {*ḗ} -> {*īe}
+        || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 \end{ReaderFacingFoma}
 
@@ -9859,11 +9860,13 @@ diphthongization}\label{technical-support-late-palatal-diphthongization}
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC105. Retained late palatal-diphthongization approximation}{OELatePalatalDiphthong}}{}}\label{rule-OELatePalatalDiphthong}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OELatePalatalDiphthong Ctx([
-    {*ǣ} -> {*ēa} || .#. [{*ʧ} | {*ʤ} | {*ʝ} | {*ʃ} | {*j}] _ [EnglishStarConsonant | EnglishPalatalConsonant | .#.]
+    {*ǣ} -> {*ēa} || .#. OEWsDiphthongPalatal _ [OEAnyConsonant | .#.]
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 This support operation retains exactly the former postmutation
 long-vowel clause. Its sole current application is \emph{sċēaþ}
@@ -10402,7 +10405,7 @@ demonstrated strict historical boundary.
 \begin{ReaderFacingFoma}
 define PGmcBAllophony Ctx([
     {*b} -> {*β} || PGmcStarVocalic _,
-    {*b} -> {*β} || [{*l} | {*r}] _
+    {*b} -> {*β} || EnglishStarLiquid _
 ] .o. [
     {*β} -> {*b} || _ {*b}
 ]);
@@ -10422,13 +10425,14 @@ shortening}\label{early-medial-realization-of-unstressed-shortening}
 
 \begin{ReaderFacingFoma}
 define OEMedLongShort FootCtx([
-    {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ū} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ȳ} -> {*y} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ǣ} -> {*æ} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}],
-    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic|{*ô}]
+    {*ī} -> {*i},
+    {*ū} -> {*u},
+    {*ȳ} -> {*y},
+    {*ā} -> {*a},
+    {*ē} -> {*e},
+    {*ǣ} -> {*æ},
+    {*ō} -> {*o}
+        || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
 ]);
 \end{ReaderFacingFoma}
 
@@ -10864,7 +10868,7 @@ syncope
 \begin{ReaderFacingFoma}
 define OELAdjacentSyncope Ctx([
     {*i} -> 0 ||
-        [EnglishStarShortVowel|EnglishStarShortDiphthong]
+        EnglishStarShortNucleus
         [OEAnyConsonant - [{*d}|{*θ}|{*f}]] _ {*l} EnglishStarVocalic
 ]);
 \end{ReaderFacingFoma}
@@ -11113,14 +11117,16 @@ OEUnstressedLongVowelShortening}, have more closely defined relations.
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC069. Early shortening of unstressed \emph{*ō} before m and nonfinal n}{OEEarlyOShortening}}{}}\label{rule-OEEarlyOShortening}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OEEarlyOShortening Ctx([
     # Final *ōn survives to SC071/SC100, after unstressed fronting.
     # Adopted northern ending route: Ringe/Taylor 2014:164, scenario 3.
-    {*ō} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*ō} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _
     [{*m} | {*n} ContextSegments]
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The rule shortens unstressed long \emph{*ō} before \emph{m}, and before
 \emph{n} when another segment follows. Its product can undergo later
@@ -11239,7 +11245,7 @@ define OELateOShortening Ctx([
     # hard-coded the final-syllable outcome for all positions (van Helten's
     # refuted conditioning aside, medial *ō would have surfaced wrongly as a:
     # **wundade).
-    {*ō} -> {*o} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]*
+    {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant*
 ]);
 \end{ReaderFacingFoma}
 
@@ -11274,7 +11280,7 @@ o}\label{medial-raising-of-shortened-unstressed-o}
 
 \begin{ReaderFacingFoma}
 define OEMedUnstressedORaising Ctx([
-    {*o} -> {*u} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]* EnglishStarVocalic
+    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* EnglishStarVocalic
 ]);
 \end{ReaderFacingFoma}
 
@@ -11295,11 +11301,13 @@ o}\label{final-lowering-of-shortened-unstressed-o}
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC100. Final lowering of shortened unstressed \emph{*o}}{OEFinalUnstressedOLowering}}{}}\label{rule-OEFinalUnstressedOLowering}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OEFinalUnstressedOLowering Ctx([
-    {*o} -> {*a} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [EnglishStarConsonant | EnglishPalatalConsonant]* .#.
+    {*o} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* .#.
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 In a final syllable the same shortened vowel gives \emph{a}. Thus the
 existing month control continues PGmc \Recon{mḗnōθz} `month' through
@@ -11537,11 +11545,13 @@ OEUnstressedLongVowelShortening} and
 
 \subsection{\texorpdfstring{\CAPRRuleHeading{SC074. First medial unstressed-\emph{i} lowering}{OEMedUnstressedILowering1}}{}}\label{rule-OEMedUnstressedILowering1}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OEMedUnstressedILowering1 FootCtx([
-    {*i} -> {*e} || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _
+    {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The rule lowers medial unstressed \emph{*i} to \emph{*e} after a
 preceding vocalic syllable. The resulting \emph{e}-outcome is reversed
@@ -11844,7 +11854,7 @@ syllables
 \begin{ReaderFacingFoma}
 define OEJLossAfterHeavy [
     {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong) [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel [EnglishStarConsonant | EnglishPalatalConsonant] [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 \end{ReaderFacingFoma}
 
@@ -12020,11 +12030,13 @@ restricted to forms with a following heavy syllable. Early spellings
 with \emph{i} or \emph{iġ} reflect the distinction
 (\citeproc{ref-RingeTaylor2014}{Ringe and Taylor 2014, 228}).
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OEUnstressedEIContraction FootCtx([
-    {*e} -> 0 || EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*i}
+    {*e} -> 0 || EnglishStarVocalic OEAnyConsonant+ _ {*i}
 ]);
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The preceding rule represents the weak sequence as \emph{e.i}. Removing
 \emph{e} in that representation approximates the historical weak-vowel
@@ -12568,18 +12580,17 @@ intermediate can survive before a back vowel
 \subsection{\texorpdfstring{SC089. Late suffix consumer
 (\texttt{OELateUnstressedAgSuffix})}{SC089. Late suffix consumer (OELateUnstressedAgSuffix)}}\label{rule-OELateUnstressedAgSuffix}
 
+\noindent\begin{minipage}{\linewidth}
 \begin{ReaderFacingFoma}
 define OELateUnstressedAgSuffix (
-    [{*a} -> {*e} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ {*g}]
+    [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
-    [{*g} -> {*ʝ} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ {*e} _ .#.]
+    [{*g} -> {*ʝ} || EnglishStarVocalic OEAnyConsonant+ {*e} _ .#.]
     .o.
-    [{*e} -> {*i} ||
-        EnglishStarVocalic [EnglishStarConsonant | EnglishPalatalConsonant]+ _ [{*ʝ}|{*ʤ}]]
+    [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
 );
 \end{ReaderFacingFoma}
+\end{minipage}
 
 The singleton consonant is a palatal fricative, not an early affricate
 (\citeproc{ref-Fulk2018}{Fulk 2018, 130--32}). The raising consumer
