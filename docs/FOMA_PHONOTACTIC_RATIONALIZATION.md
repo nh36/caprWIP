@@ -142,6 +142,7 @@ checking the precisely pinned grammar delta.
 |---|---:|---:|
 | 176 foundational relations | 146 | 30 |
 | 131 canonical exports (including application A/B2) | 129 | 2 |
+| Unrestricted `EnglishProtoToOE(?*)` | 1 | 0 |
 
 No named relation changed state or arc count. Examples: residual-plus-general
 onset `44/98`, complex coda `83/178`, weak tail `114/172`, native English
@@ -150,9 +151,11 @@ and SC047 gate `1353/8884` (states/arcs). The canonical trace body hash is
 `3bea92502a5d9d4e38730ab5bb4aee01446751cd32d52c306705814dea37deb8`
 in both revisions (404 entries, 122 checkpoints). The new A/B2 capture
 differs only in `fst_sha256`; both application graphs and all recorded
-corpus, paradigm and control results are unchanged. The frozen production
+corpus, paradigm and control results are unchanged: A matches 395 and B2
+matches 396, each with 404 accepted and no ambiguity. The frozen production
 baseline is still 404 accepted, 396 matched, eight mismatched and zero
-ambiguous.
+ambiguous. The unrestricted research network is unchanged at 2,392,335
+states and 31,734,200 arcs.
 
 72 paired forward/inverse probes cover tokenization, stress, both admission
 gates and daughter filters. Native `gai` has both `*g*a*i` and `*g*ai`;
@@ -171,4 +174,46 @@ historical guard stays unchanged. Running
 `incremental_regression.py --reference a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7 --fail-on-change --no-refresh`
 on `da9cf7a3` compared the two authenticated source-and-trace states with no
 Foma invocations and found no changes across the 404 entries or 122
-checkpoints. The next strict run has a valid immediate predecessor as well.
+checkpoints. The final strict run had a valid immediate predecessor and
+used the unmodified automatic guard.
+
+## Computational results and recommendation
+
+The [machine-readable evidence](foma-phonotactic-results.json) records
+individual timings, archive sizes, normalized and paired-graph proof
+digests, probe outputs, and exact tested revisions. Raw logs and independent
+archives were retained locally, not committed. All measurements used the
+same arm64 backend image and Foma 0.10.0alpha; the production and stage rows
+each use three cold trials per source, with no competing full builds or
+validation lanes. The trials were collected in separate baseline and candidate
+blocks, not randomized.
+
+| Cold lane | Base wall median (range), s | Candidate wall median (range), s | CPU median, base → candidate, s | Peak RSS median, base → candidate, KiB |
+|---|---:|---:|---:|---:|
+| Production | 49.54 (41.81–58.89) | 41.95 (41.95–42.63) | 49.53 → 41.95 | 1,012,512 → 1,012,592 |
+| Production plus checkpoints | 125.05 (110.17–132.49) | 107.69 (107.10–112.44) | 125.00 → 107.67 | 1,902,696 → 1,902,688 |
+
+The lower observed wall medians do **not** establish a construction speedup:
+the fastest base production run was at least as fast as the candidate, the
+checkpoint ranges overlap, the minimized sizes and memory are unchanged
+for practical purposes, and the early grammar definitions together finished
+within approximately 30 ms in the named-export runs. The single cold
+unrestricted build was 130.82 s versus 132.37 s. The bounded lookup workloads
+gave byte-identical responses in both directions for Dutch, German, English,
+Old English, and B2; representative Old English median batch times were
+0.275 → 0.270 s forward and 0.516 → 0.508 s inverse, including process launch.
+These small differences do not warrant a performance claim.
+
+**Validation:** canonical refresh and read-only status completed cleanly.
+Strict serial and exclusive passed at `658c2b36161ca89ce143830a79a7d1846cdb19d1`
+(2,165 tests and 10,249 subtests, five intentional historical-replay skips;
+then 26 exclusive tests). Strict publication completed separately on
+`da9cf7a35c28bbcaace7f1373de918817d2b96e0`: all four PDF layout-text digests
+match the certified render, and the two regenerated model companion texts
+also match. The difference between the two tested revisions is only this
+engineering report, not a publication input. No frozen baseline was rebuilt.
+
+Recommend adopting the source refactor for readability and maintenance:
+it reduces the FST from 4,322 to 4,135 lines without changing admission,
+conditioning or outputs. No scientific proposal in the separate assessment
+is part of this recommendation.

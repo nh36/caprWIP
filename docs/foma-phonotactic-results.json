@@ -1,0 +1,1219 @@
+{
+  "base_revision": "a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7",
+  "source_refactor_revision": "ed5bb82905cb9bfaf66bbe8faa9946669d7f6aaa",
+  "foma_source_sha256": {
+    "baseline": "e1fd964edaa658e7fcdd141ff40f7eea374f3b694ff0a4914ae5787f4756e9d3",
+    "candidate": "0a839a86eb052029c1b26d2b1b2af807cbb1a6faa0238e874ecec8c49915263f"
+  },
+  "runtime": {
+    "platform": "linux/arm64",
+    "image_sha256": "a5e586ac0343df2f113cb3854ec9f0104472b3ec222ca6d29158667f57b05648",
+    "foma_version": "0.10.0alpha",
+    "foma_sha256": "b2e1c7d8bc966624367cd03c9ccfad04760eac6f2e64d49403639f865b89e824"
+  },
+  "cold_trials": {
+    "production": {
+      "base": [
+        {
+          "wall_s": 41.806403395,
+          "user_s": 40.975085,
+          "sys_s": 0.8227319999999999,
+          "peak_rss_kib": 1012528
+        },
+        {
+          "wall_s": 58.89218635999998,
+          "user_s": 56.885507,
+          "sys_s": 1.988754,
+          "peak_rss_kib": 1012512
+        },
+        {
+          "wall_s": 49.54410948000003,
+          "user_s": 48.093864,
+          "sys_s": 1.432257,
+          "peak_rss_kib": 1012492
+        }
+      ],
+      "candidate": [
+        {
+          "wall_s": 42.62544043600019,
+          "user_s": 41.604668,
+          "sys_s": 1.012301,
+          "peak_rss_kib": 1012444
+        },
+        {
+          "wall_s": 41.95436960200004,
+          "user_s": 41.198425,
+          "sys_s": 0.746965,
+          "peak_rss_kib": 1012592
+        },
+        {
+          "wall_s": 41.94666310299999,
+          "user_s": 41.108679,
+          "sys_s": 0.826743,
+          "peak_rss_kib": 1012616
+        }
+      ]
+    },
+    "stages": {
+      "base": [
+        {
+          "wall_s": 110.16519438399999,
+          "user_s": 108.435258,
+          "sys_s": 1.697506,
+          "peak_rss_kib": 1902696
+        },
+        {
+          "wall_s": 125.05155135000001,
+          "user_s": 122.585229,
+          "sys_s": 2.419432,
+          "peak_rss_kib": 1902716
+        },
+        {
+          "wall_s": 132.49236793600005,
+          "user_s": 129.535012,
+          "sys_s": 2.8523389999999997,
+          "peak_rss_kib": 1902432
+        }
+      ],
+      "candidate": [
+        {
+          "wall_s": 107.68888200599986,
+          "user_s": 106.393918,
+          "sys_s": 1.279462,
+          "peak_rss_kib": 1902688
+        },
+        {
+          "wall_s": 107.0984590070002,
+          "user_s": 105.768605,
+          "sys_s": 1.3097189999999999,
+          "peak_rss_kib": 1902836
+        },
+        {
+          "wall_s": 112.43795850900005,
+          "user_s": 110.560612,
+          "sys_s": 1.8528699999999998,
+          "peak_rss_kib": 1902652
+        }
+      ]
+    }
+  },
+  "approximate_definition_median_ms": {
+    "base": {
+      "pgrmInitSimple": 1.0,
+      "pgrmOnsetCore": 2.0,
+      "pgrmCodaComplex": 5.0,
+      "pgrmWeakTailVowel": 5.0,
+      "pgrmWord": 1.0,
+      "PGCellRaw": 0.0,
+      "EnglishProtoNative": 2.0,
+      "EnglishProtoInput": 9.0,
+      "SC047ProtoInput": 7.0,
+      "DutchSurface": 1.0,
+      "GermanSurface": 1.0,
+      "EnglishSurface": 0.0,
+      "OldEnglishSurface": 0.0
+    },
+    "candidate": {
+      "pgrmInitSimple": 0.0,
+      "pgrmOnsetCore": 1.0,
+      "pgrmCodaComplex": 3.0,
+      "pgrmWeakTailVowel": 3.0,
+      "pgrmWord": 0.0,
+      "PGCellRaw": 0.0,
+      "EnglishProtoNative": 2.0,
+      "EnglishProtoInput": 8.0,
+      "SC047ProtoInput": 6.0,
+      "DutchSurface": 0.0,
+      "GermanSurface": 0.0,
+      "EnglishSurface": 0.0,
+      "OldEnglishSurface": 0.0
+    }
+  },
+  "named_export_timing": {
+    "baseline": {
+      "wall_s": 50.431431689999954,
+      "user_s": 49.376026,
+      "sys_s": 1.043347,
+      "peak_rss_kib": 1012484
+    },
+    "candidate": {
+      "wall_s": 45.781189896,
+      "user_s": 44.729111,
+      "sys_s": 1.027686,
+      "peak_rss_kib": 1012548
+    }
+  },
+  "research_build_timing": {
+    "baseline": {
+      "wall_s": 130.8172015590003,
+      "user_s": 126.079363,
+      "sys_s": 4.692973,
+      "peak_rss_kib": 5450188
+    },
+    "candidate": {
+      "wall_s": 132.37466051699994,
+      "user_s": 127.611267,
+      "sys_s": 4.724878,
+      "peak_rss_kib": 5450224
+    }
+  },
+  "lookup": {
+    "base": [
+      {
+        "batch_s": [
+          0.27380241699984254,
+          0.33854158299982373,
+          0.27506191700013005
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.27506191700013005,
+        "median_startup_s": 0.21442954200028908,
+        "network": "old_english",
+        "repetitions": 64,
+        "response_multisets_sha256": "d34ee7f95f54dc57c4928ff012d49757a438660b31d48fd8d26962f44a282b02",
+        "responses_sha256": "059e5bffff9090b24546b5baf04d5ec1642a99d721b7e981c8bc23fb56055d00",
+        "startup_s": [
+          0.21442954200028908,
+          0.2146437500000502,
+          0.20667516699995758
+        ]
+      },
+      {
+        "batch_s": [
+          0.5160564590000831,
+          0.5171981260000393,
+          0.5076236250001784
+        ],
+        "direction": "inverse",
+        "inputs": 5,
+        "median_batch_s": 0.5160564590000831,
+        "median_startup_s": 0.2003014169999915,
+        "network": "old_english",
+        "repetitions": 3,
+        "response_multisets_sha256": "1638989c63e824f7e61def6098de5dbd0e5a84c7158afcd51e935168fe19445d",
+        "responses_sha256": "f1c5faf773f2a1433f85a6bd76e44751a7f223d621cd8c32cedf6b69d329d218",
+        "startup_s": [
+          0.19942608299970743,
+          0.20684858300000997,
+          0.2003014169999915
+        ]
+      },
+      {
+        "batch_s": [
+          0.26443595899991124,
+          0.2531949160002114,
+          0.26505854100014403
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.26443595899991124,
+        "median_startup_s": 0.205187291999664,
+        "network": "english",
+        "repetitions": 64,
+        "response_multisets_sha256": "7c3899673d5b8f88c349713bd50157fad420bced81c60a527faeee7ea38408c5",
+        "responses_sha256": "151e0343301ba1c7f2fd3983a55b3c1c316eb7120986df10a10ed40abbc39a3d",
+        "startup_s": [
+          0.21004774999983056,
+          0.205187291999664,
+          0.2046002080001017
+        ]
+      },
+      {
+        "batch_s": [
+          1.4719275850002305,
+          1.5235620009998456,
+          1.415314834000128
+        ],
+        "direction": "inverse",
+        "inputs": 3,
+        "median_batch_s": 1.4719275850002305,
+        "median_startup_s": 0.21762891599973955,
+        "network": "english",
+        "repetitions": 3,
+        "response_multisets_sha256": "9b38f7015fe6e5324a66ae140c27d5a4acdad257372ababde29718bec66407ff",
+        "responses_sha256": "1a1d4d3aabc7324f201d345327ead36ecded1459dadf818801403acdab2ade04",
+        "startup_s": [
+          0.22048966700003803,
+          0.20169591700005185,
+          0.21762891599973955
+        ]
+      },
+      {
+        "batch_s": [
+          0.014000250000208325,
+          0.011409791000005498,
+          0.011435459000040282
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.011435459000040282,
+        "median_startup_s": 0.002064333999896917,
+        "network": "dutch",
+        "repetitions": 64,
+        "response_multisets_sha256": "d6a9941c023f6588afb51194b1f54863614832addebdd02666cba36926513d2b",
+        "responses_sha256": "ba65bd2b60c769be3ac8950fb619fde0738bcde49738a949547798b7d9cea038",
+        "startup_s": [
+          0.004098333999991155,
+          0.002064333999896917,
+          0.001904334000300878
+        ]
+      },
+      {
+        "batch_s": [
+          0.0028781660003005527,
+          0.0018711249999796564,
+          0.0017825420000008307
+        ],
+        "direction": "inverse",
+        "inputs": 12,
+        "median_batch_s": 0.0018711249999796564,
+        "median_startup_s": 0.0022473750000244763,
+        "network": "dutch",
+        "repetitions": 3,
+        "response_multisets_sha256": "c141d011a6580cd36a15e82ceb9aec1a7acd8786f977b326de32bfaf9685820f",
+        "responses_sha256": "dd59b7ab2950e4b83cde2e4ff16822321ab143f26e64c45868ade548f223ef26",
+        "startup_s": [
+          0.0023790410000401607,
+          0.0022473750000244763,
+          0.0017046250000021246
+        ]
+      },
+      {
+        "batch_s": [
+          0.01424124999994092,
+          0.013274417000047833,
+          0.014060916999824258
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.014060916999824258,
+        "median_startup_s": 0.0024737499998082058,
+        "network": "german",
+        "repetitions": 64,
+        "response_multisets_sha256": "dbecdff2e6f36bc0974c8574c6d979318043d6a7f8b972a98fbfadd06b9905ba",
+        "responses_sha256": "d534f91a590e86d9751105afe31b7a504d2e9c419459a29e926a9cd0911e7e3c",
+        "startup_s": [
+          0.0033172499997817795,
+          0.0023564169996461715,
+          0.0024737499998082058
+        ]
+      },
+      {
+        "batch_s": [
+          0.007198041999799898,
+          0.008666582999921957,
+          0.00953008399983446
+        ],
+        "direction": "inverse",
+        "inputs": 12,
+        "median_batch_s": 0.008666582999921957,
+        "median_startup_s": 0.002355584000270028,
+        "network": "german",
+        "repetitions": 3,
+        "response_multisets_sha256": "c77efca5ddbee1ffd4f6ff0c16be2105168909071b3311a451260929cafbb168",
+        "responses_sha256": "737597d177bf4b40356eaeb26f20109b7c4dfcce262d9f49cb68b1103c87d925",
+        "startup_s": [
+          0.0022848749999866413,
+          0.0026672079998206755,
+          0.002355584000270028
+        ]
+      },
+      {
+        "batch_s": [
+          0.3849122090000492,
+          0.2782350829997995,
+          0.2729358750002575
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.2782350829997995,
+        "median_startup_s": 0.2035907069998757,
+        "network": "germanic-model-bins/old_english_B2",
+        "repetitions": 64,
+        "response_multisets_sha256": "0389671c5af79fad6e58893d98198f753e7bef9adf566bb6899bb5ecb432e19a",
+        "responses_sha256": "b1a3bc2b02884a223009159219e9d239570e845708ff6f7bab0a43f71c2a89b6",
+        "startup_s": [
+          0.26851091700018515,
+          0.1988279170000169,
+          0.2035907069998757
+        ]
+      },
+      {
+        "batch_s": [
+          0.5553108330000214,
+          0.5109381659999599,
+          0.5094654170002286
+        ],
+        "direction": "inverse",
+        "inputs": 5,
+        "median_batch_s": 0.5109381659999599,
+        "median_startup_s": 0.19682816700014882,
+        "network": "germanic-model-bins/old_english_B2",
+        "repetitions": 3,
+        "response_multisets_sha256": "c86a7631404f037dd393c5cffd3f167805c22f71434c3d4e45533494879b3ae8",
+        "responses_sha256": "1ddffee4aa16b8db8479e1d0acc2eceaf7aa536cecb01e127be4540ab55d0185",
+        "startup_s": [
+          0.19682816700014882,
+          0.19323525000027075,
+          0.2029492090000531
+        ]
+      }
+    ],
+    "candidate": [
+      {
+        "batch_s": [
+          0.2694689169998128,
+          0.26554629199972624,
+          0.2724921260000883
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.2694689169998128,
+        "median_startup_s": 0.1955416249998052,
+        "network": "old_english",
+        "repetitions": 64,
+        "response_multisets_sha256": "d34ee7f95f54dc57c4928ff012d49757a438660b31d48fd8d26962f44a282b02",
+        "responses_sha256": "059e5bffff9090b24546b5baf04d5ec1642a99d721b7e981c8bc23fb56055d00",
+        "startup_s": [
+          0.19339250000030006,
+          0.1955416249998052,
+          0.20233587499978967
+        ]
+      },
+      {
+        "batch_s": [
+          0.5085637089996453,
+          0.5079056250001486,
+          0.5070220839998001
+        ],
+        "direction": "inverse",
+        "inputs": 5,
+        "median_batch_s": 0.5079056250001486,
+        "median_startup_s": 0.19625120799992146,
+        "network": "old_english",
+        "repetitions": 3,
+        "response_multisets_sha256": "1638989c63e824f7e61def6098de5dbd0e5a84c7158afcd51e935168fe19445d",
+        "responses_sha256": "f1c5faf773f2a1433f85a6bd76e44751a7f223d621cd8c32cedf6b69d329d218",
+        "startup_s": [
+          0.19289954099986062,
+          0.19625120799992146,
+          0.20022066699993957
+        ]
+      },
+      {
+        "batch_s": [
+          0.27853220799988776,
+          0.25481700000000274,
+          0.24502320900000996
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.25481700000000274,
+        "median_startup_s": 0.22079829199992673,
+        "network": "english",
+        "repetitions": 64,
+        "response_multisets_sha256": "7c3899673d5b8f88c349713bd50157fad420bced81c60a527faeee7ea38408c5",
+        "responses_sha256": "151e0343301ba1c7f2fd3983a55b3c1c316eb7120986df10a10ed40abbc39a3d",
+        "startup_s": [
+          0.22095737500012547,
+          0.22079829199992673,
+          0.2088696250002613
+        ]
+      },
+      {
+        "batch_s": [
+          1.6485282510002435,
+          1.4457651669999905,
+          1.401572834000035
+        ],
+        "direction": "inverse",
+        "inputs": 3,
+        "median_batch_s": 1.4457651669999905,
+        "median_startup_s": 0.20651912500034086,
+        "network": "english",
+        "repetitions": 3,
+        "response_multisets_sha256": "9b38f7015fe6e5324a66ae140c27d5a4acdad257372ababde29718bec66407ff",
+        "responses_sha256": "1a1d4d3aabc7324f201d345327ead36ecded1459dadf818801403acdab2ade04",
+        "startup_s": [
+          0.1974237079998602,
+          0.2412275840001712,
+          0.20651912500034086
+        ]
+      },
+      {
+        "batch_s": [
+          0.011334625000017695,
+          0.011710708999999042,
+          0.01569358300002932
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.011710708999999042,
+        "median_startup_s": 0.0021432920002553146,
+        "network": "dutch",
+        "repetitions": 64,
+        "response_multisets_sha256": "d6a9941c023f6588afb51194b1f54863614832addebdd02666cba36926513d2b",
+        "responses_sha256": "ba65bd2b60c769be3ac8950fb619fde0738bcde49738a949547798b7d9cea038",
+        "startup_s": [
+          0.002914333999797236,
+          0.0019778749997385603,
+          0.0021432920002553146
+        ]
+      },
+      {
+        "batch_s": [
+          0.0018726250000327127,
+          0.0017979169997488498,
+          0.0017282500002693268
+        ],
+        "direction": "inverse",
+        "inputs": 12,
+        "median_batch_s": 0.0017979169997488498,
+        "median_startup_s": 0.0019936250000682776,
+        "network": "dutch",
+        "repetitions": 3,
+        "response_multisets_sha256": "c141d011a6580cd36a15e82ceb9aec1a7acd8786f977b326de32bfaf9685820f",
+        "responses_sha256": "dd59b7ab2950e4b83cde2e4ff16822321ab143f26e64c45868ade548f223ef26",
+        "startup_s": [
+          0.0019936250000682776,
+          0.0016549590000067838,
+          0.0022786660001656855
+        ]
+      },
+      {
+        "batch_s": [
+          0.013317000000370172,
+          0.014193874999818945,
+          0.014058083000236365
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.014058083000236365,
+        "median_startup_s": 0.002746458999808965,
+        "network": "german",
+        "repetitions": 64,
+        "response_multisets_sha256": "dbecdff2e6f36bc0974c8574c6d979318043d6a7f8b972a98fbfadd06b9905ba",
+        "responses_sha256": "d534f91a590e86d9751105afe31b7a504d2e9c419459a29e926a9cd0911e7e3c",
+        "startup_s": [
+          0.0026567089998934534,
+          0.0039111670002967,
+          0.002746458999808965
+        ]
+      },
+      {
+        "batch_s": [
+          0.00783991700018305,
+          0.007602083000165294,
+          0.007980416999998852
+        ],
+        "direction": "inverse",
+        "inputs": 12,
+        "median_batch_s": 0.00783991700018305,
+        "median_startup_s": 0.002284958000018378,
+        "network": "german",
+        "repetitions": 3,
+        "response_multisets_sha256": "c77efca5ddbee1ffd4f6ff0c16be2105168909071b3311a451260929cafbb168",
+        "responses_sha256": "737597d177bf4b40356eaeb26f20109b7c4dfcce262d9f49cb68b1103c87d925",
+        "startup_s": [
+          0.002284958000018378,
+          0.002156624999770429,
+          0.002535082999656879
+        ]
+      },
+      {
+        "batch_s": [
+          0.2651860000000852,
+          0.26896774999977424,
+          0.2783994999999777
+        ],
+        "direction": "forward",
+        "inputs": 412,
+        "median_batch_s": 0.26896774999977424,
+        "median_startup_s": 0.19602954199990563,
+        "network": "germanic-model-bins/old_english_B2",
+        "repetitions": 64,
+        "response_multisets_sha256": "0389671c5af79fad6e58893d98198f753e7bef9adf566bb6899bb5ecb432e19a",
+        "responses_sha256": "b1a3bc2b02884a223009159219e9d239570e845708ff6f7bab0a43f71c2a89b6",
+        "startup_s": [
+          0.19763304199977938,
+          0.19602954199990563,
+          0.1933387919998495
+        ]
+      },
+      {
+        "batch_s": [
+          0.5061772499998369,
+          0.5052713749996656,
+          0.5057374170000912
+        ],
+        "direction": "inverse",
+        "inputs": 5,
+        "median_batch_s": 0.5057374170000912,
+        "median_startup_s": 0.1984935000000405,
+        "network": "germanic-model-bins/old_english_B2",
+        "repetitions": 3,
+        "response_multisets_sha256": "c86a7631404f037dd393c5cffd3f167805c22f71434c3d4e45533494879b3ae8",
+        "responses_sha256": "1ddffee4aa16b8db8479e1d0acc2eceaf7aa536cecb01e127be4540ab55d0185",
+        "startup_s": [
+          0.1968145010000626,
+          0.20203429200000755,
+          0.1984935000000405
+        ]
+      }
+    ]
+  },
+  "proof_columns": [
+    "proof",
+    "states",
+    "arcs",
+    "baseline_bytes",
+    "candidate_bytes",
+    "identity_sha256"
+  ],
+  "proofs": {
+    "foundations": {
+      "Cons.bin": ["serialized", 2, 28, 293, 294, "0add290fcb9861a8619c85763b1b4c177097e5b90a8b367e03c940a5d5467911"],
+      "ContextSegmentRun.bin": ["serialized", 12, 104, 686, 685, "0890d186e02dcbcb6bed5337aaac786b8d7c39b929504263c00dbe7d18d6de03"],
+      "ContextSegments.bin": ["serialized", 13, 96, 685, 686, "575a846425eec852c12e59d97fc187fd9b2a3445b6c752142ef119f2f41ec03f"],
+      "DutchSurface.bin": ["serialized", 12, 314, 588, 588, "1623244933b20b3ca169b07daed34414bd995f78c8c0b6f06e453f8d85fe6639"],
+      "DutchSurfaceCoda.bin": ["serialized", 4, 57, 313, 315, "bec565c5c34da3336f847f193729f8295f1ef5330b7756f325d1ad02f00b942a"],
+      "DutchSurfaceConsonant.bin": ["serialized", 2, 19, 236, 235, "cbd2e3971675c53db99c833808af191c9bb8cb04ed6bfb1faf4bb14c0ec09084"],
+      "DutchSurfaceOnset.bin": ["serialized", 4, 57, 314, 315, "bec565c5c34da3336f847f193729f8295f1ef5330b7756f325d1ad02f00b942a"],
+      "DutchSurfaceSyllable.bin": ["serialized", 12, 212, 594, 596, "11e9bb44b977a49d43c9b4459c5b6641a5ee3b2fe7840eb41a5e2599b2c9e73c"],
+      "DutchSurfaceVowel.bin": ["serialized", 6, 18, 250, 250, "edd08ac7201e5a5944c5012bf8e706e27f292d479f194805207acb2108a31246"],
+      "EnglishBackMutationTrigger.bin": ["serialized", 3, 19, 265, 265, "65f9401de7d5929d28af59dcd5ef32810daff24b39841a9b37794f26d1e19da8"],
+      "EnglishBreakingHContext.bin": ["serialized", 3, 2, 117, 119, "5cc250984d29678eb6c2a9de7e53d83d378d23f2e418e19660e523333c03158a"],
+      "EnglishBreakingLContext.bin": ["serialized", 17, 119, 721, 722, "ed517f463294a3c90df94671259969f5ba13c234fe7e3ae3dea2b11dbca18399"],
+      "EnglishBreakingLContextE.bin": ["serialized", 5, 5, 161, 161, "02420f2f726133b00660b4f4c7c6f72f8dc52b3537eab499a364486a16164c66"],
+      "EnglishBreakingLContextI.bin": ["serialized", 5, 4, 154, 154, "9346d0c89e2fc3d5469f9a6ca3ea54c1147f92414a959c5445207bb4435d1d3c"],
+      "EnglishBreakingRContext.bin": ["serialized", 5, 23, 273, 273, "7cb2bb0f738891ca0930c763887f8ec124015d8ae7a3683c5dcaabce0340dc6f"],
+      "EnglishBreakingWContext.bin": ["serialized", 12, 82, 616, 616, "7662c90c2555640376c5f4831fcae6994c0e29bdf1387779a03c5c950290feb3"],
+      "EnglishIUmlautIntervening.bin": ["serialized", 2, 28, 303, 303, "914b66776a38ac275802b911a86ed883b7704b5736b168593247b20f5f07335b"],
+      "EnglishIUmlautThroughU.bin": ["serialized", 2, 29, 308, 310, "bf7c57b35c1d79869ba753b0f279a42b8f8502d2b3a511dbebd5bd767758d7a5"],
+      "EnglishIUmlautTrigger.bin": ["serialized", 3, 5, 169, 169, "b1d2e7b0098ebdb2e5cdc302fb04ffffe3709a2a0c45adc4826d7432e1098933"],
+      "EnglishPalatalConsonant.bin": ["serialized", 3, 8, 190, 188, "9a8bca94f033130cda1abd8db3ac7ef07c04bace7b1edb8a3ea620f5bb6d5736"],
+      "EnglishPlainVocalic.bin": ["serialized", 8, 29, 314, 314, "f3addabfeb621c505df8122826823d6179c1eef25d00b8fc883111770e0018ea"],
+      "EnglishProtoInput.bin": ["serialized", 1313, 8612, 13301, 13303, "f49f842f94cab23bc15290f8f75c63f6940eaf285a152b4265cd65d658846d90"],
+      "EnglishProtoNative.bin": ["paired-graph", 694, 4182, 6386, 6399, "650d57407a31f9777f09a46d952143f477b7f9c25aa98fd27a75abb57ac4ff64"],
+      "EnglishStarAlphabet.bin": ["serialized", 11, 93, 670, 671, "1dde972f7451c1e5afff10ad6c1e918f1b99415c411df6e4254a57657301e96d"],
+      "EnglishStarBackVowel.bin": ["serialized", 3, 18, 263, 262, "baea02ef5d8f4654ba5d98b1dba40611d083d16583982b0b830d17c561726477"],
+      "EnglishStarConsonant.bin": ["serialized", 3, 22, 266, 267, "04d8033bcc00a9c41e009dada89f677f497041b5dd5bd3251b1bf1c08df40409"],
+      "EnglishStarConsonantNoJ.bin": ["serialized", 3, 21, 264, 262, "4bcf40b4f08169c8719a6b0c27fdd3bcb6e794f9e0f1528dd4a79b61b167c5ab"],
+      "EnglishStarConsonantNoLabial.bin": ["serialized", 3, 16, 258, 258, "b3aca233f3de7da26e8c2bac563fda26dcb0e7cf70ed5c11809f2d8be7e8f831"],
+      "EnglishStarConsonantNoR.bin": ["serialized", 3, 21, 265, 261, "ae6ee1effe27b821ea18626286429de2c076e117401d769d9e2fe71abc0cc5ce"],
+      "EnglishStarCoronal.bin": ["serialized", 3, 9, 246, 245, "49314c10c1d3db0b72503b59b6fe9b19db6136445b9678c35d1a167e072aee95"],
+      "EnglishStarDiphthong.bin": ["paired-graph", 9, 26, 248, 245, "d32a7e261360804805687e15395cde554f7831da5a7b54f6b3298b663f9e5835"],
+      "EnglishStarFricative.bin": ["serialized", 3, 7, 179, 179, "72d35c8bd977134870b93dfaf6c9b8d5fae88454a05c8e6e891fcc9e2f4e1aeb"],
+      "EnglishStarFrontVowel.bin": ["serialized", 3, 20, 277, 278, "7d334fbd59b23bbbc60d63aaab23b1c47d708883cd16109a3826e695484fed3c"],
+      "EnglishStarGeminate.bin": ["serialized", 31, 43, 331, 331, "a556376120c9d2fe218d0cbab550964d323a841e2938ee9d54068cc2a1b51da9"],
+      "EnglishStarLabial.bin": ["serialized", 3, 8, 180, 178, "9517b8ad46e672499d8dd8d72141fddeb39815478f94ee3ebf7473085c58bcbe"],
+      "EnglishStarLiquid.bin": ["serialized", 3, 3, 149, 149, "350c6b566620ee649f3e0c16ba3beafac8d8ce7962d17a6270988a158ef7538c"],
+      "EnglishStarLongDiphthong.bin": ["serialized", 7, 17, 234, 235, "871e159d29a9061639344056a50efa60e0041cbd1eef55f508ddaa1565825632"],
+      "EnglishStarLongVowel.bin": ["serialized", 3, 12, 224, 224, "76053e3702cec2be62a696838a433b75f514ec1f8245a29af61c889915a68696"],
+      "EnglishStarNSGmcSpirant.bin": ["serialized", 3, 4, 156, 156, "d16c2d75ac16f0cf115c350f69d3df76aafb91f728370034c688105706800000"],
+      "EnglishStarNasal.bin": ["serialized", 3, 3, 146, 149, "3090a348f48d533039cdd0113bbf6870cc4fe3faed45850516f95d0f4496d84f"],
+      "EnglishStarNonHighVowel.bin": ["serialized", 4, 16, 253, 255, "184e28210d0379ba5221c2d58bfcfa504c6358e3b187b42eb8d035300429cb29"],
+      "EnglishStarShortDiphthong.bin": ["serialized", 5, 9, 182, 182, "24cd41ec65bd3ce0f5deb9d25360db664dcacdfcdd58c4a84f9ab94f2a1d9ddf"],
+      "EnglishStarShortNucleus.bin": ["serialized", 5, 25, 287, 286, "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab"],
+      "EnglishStarShortVowel.bin": ["serialized", 3, 21, 270, 271, "fd157b9b484d1e9837a0f46aa80794747fb9144c503885a1fff634781f5e4c88"],
+      "EnglishStarTailConsonant.bin": ["serialized", 3, 5, 158, 159, "6169c4f58da27f3df04b929fef08bd461da2cebd56b9a524685fd259caf801b1"],
+      "EnglishStarVelar.bin": ["serialized", 3, 6, 174, 174, "5960a8d62b3219b4f1b010f80a60d78027f25526d9efc780652843aa828dff0e"],
+      "EnglishStarVelarOrLabial.bin": ["serialized", 3, 13, 218, 219, "5e23a0fba8337334c87b923d9f6fd5fd74e89203aff62c64c748b6da464e9c3f"],
+      "EnglishStarVelarStop.bin": ["serialized", 3, 3, 149, 148, "c4c7af9cd59a4ea0868bdad91c6d3a5b5d079c8156f0064ac092b43500d06635"],
+      "EnglishStarVocalic.bin": ["serialized", 10, 61, 478, 478, "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4"],
+      "EnglishSurface.bin": ["serialized", 10, 400, 724, 722, "c8d924d09e9c58d81806e625c7e868e4b74d636cf4104c6c22ff3056e2d425bb"],
+      "EnglishSurfaceCoda.bin": ["serialized", 4, 75, 374, 376, "f203f802029a7cfb55cfa1bf94fd13f76f87421bac78dfebbfef448da5d86c6f"],
+      "EnglishSurfaceConsonant.bin": ["serialized", 2, 25, 277, 276, "7d10f548740737aedd15cd353df93c2aeeb00e2fd6e46f49ef1a2821f27deb62"],
+      "EnglishSurfaceOnset.bin": ["serialized", 4, 75, 376, 374, "f203f802029a7cfb55cfa1bf94fd13f76f87421bac78dfebbfef448da5d86c6f"],
+      "EnglishSurfaceSyllable.bin": ["serialized", 14, 370, 784, 784, "8876bbfb5b7a15528cacd0a8b6dbd4c0911b4e2c794d99f57cedf60d9f109dcc"],
+      "EnglishSurfaceVowel.bin": ["serialized", 8, 29, 313, 314, "e71ee3336f4c0044138e300aca30e2e2252511df3b9508f98241d926ebc43f0a"],
+      "EnglishTailConsonant.bin": ["serialized", 3, 9, 161, 163, "ecf7a6efa7edbf34fc8c8919da361cd9e6e8b9e816ece7876172247bb5dec239"],
+      "EnglishWeakTailVowel.bin": ["serialized", 116, 175, 1011, 1015, "4a661639af031c2a8de912005944bc6438c19a67e47722090b1ff332349315a9"],
+      "EnglishWeakTailVowelStar.bin": ["serialized", 61, 95, 564, 563, "284094148e2b9b4bfab74fcfc7c17539777732428b1f8317c22d1e31ae0c2b3c"],
+      "GermanAuMonophthContext.bin": ["serialized", 3, 8, 183, 180, "031cc26251d5b24b33c0cbee205f92fc7ea8ac3d576c0e8cc6591bc207581099"],
+      "GermanProtoInput.bin": ["paired-graph", 660, 3964, 6153, 6159, "2f4f514d67e5839af941dc33dbab6ae380f8b40d82ccd3039cfe985358d539e0"],
+      "GermanStopShiftBackLeft.bin": ["serialized", 6, 13, 209, 209, "0560007dd3b73bdbc8c018db1946b604e3752dd959fb6f36ce0056f7767ffe26"],
+      "GermanStopShiftBackVowel.bin": ["serialized", 4, 9, 191, 192, "ffa29e2b15cf3d8ae6bbb7ec5583a89f0df8c6b2723156045b9ad11cf64ccc58"],
+      "GermanStopShiftCodaRight.bin": ["serialized", 4, 46, 300, 299, "c69e1e9652f58bf10545253520db5c04a78aa6f4d36dfc5ea255193a8b645b23"],
+      "GermanStopShiftFrontLeft.bin": ["serialized", 8, 18, 234, 233, "54baa9d2f7d154e94cfbbc0631d47b3b910e2e0c187b3fb8b63ea8f00f9d739d"],
+      "GermanStopShiftFrontVowel.bin": ["serialized", 6, 13, 218, 218, "4a8347f6ac48545a5ed4c5c160acfa85195ae4e94f0979025f1ecd46748273f5"],
+      "GermanStopShiftLiquid.bin": ["serialized", 3, 3, 148, 150, "350c6b566620ee649f3e0c16ba3beafac8d8ce7962d17a6270988a158ef7538c"],
+      "GermanStopShiftSuffix.bin": ["serialized", 9, 15, 217, 213, "fee4e03a8583341581f69e39ece36cee46e7a3ceba82e0eac850d2ff34799d2b"],
+      "GermanSurface.bin": ["serialized", 20, 716, 741, 741, "2a47387ea7dc3bea1180524db03a78f4d459b78c963cee9af886e1b9c9e8cb70"],
+      "GermanSurfaceCoda.bin": ["serialized", 10, 156, 383, 383, "0030214f5ed8b7d3bbaed8858761f05a9f635467bb2d05655cd3514419bf764d"],
+      "GermanSurfaceConsonant.bin": ["serialized", 4, 24, 268, 267, "10c0b6a8e2c765e0df8059263ecf9875b4e502000b5e06af39e65e6cbaddddc2"],
+      "GermanSurfaceDiphthong.bin": ["serialized", 4, 5, 167, 166, "51b041ee54fca38639fe47358ee840fe25c0a2c2bc6c91fb9f3477d6c1e7066d"],
+      "GermanSurfaceMacronVowel.bin": ["serialized", 2, 5, 166, 164, "a6085be07e15e6562cd3c8c5fdd7310036bdcebb5f77067e884a69c6e6a656ff"],
+      "GermanSurfaceOnset.bin": ["serialized", 10, 156, 384, 382, "0030214f5ed8b7d3bbaed8858761f05a9f635467bb2d05655cd3514419bf764d"],
+      "GermanSurfaceShortVowel.bin": ["serialized", 2, 12, 206, 206, "e8fdb7b6772634fbbeb424230380e7ab25d2698fc5b480f9acdd8480e6dd1b90"],
+      "GermanSurfaceSyllable.bin": ["serialized", 22, 529, 747, 749, "1ad40323c8b637338586ca7f2110b63cfbd44d08405bfae4d7f6305b3860a988"],
+      "GermanSurfaceVowel.bin": ["serialized", 4, 20, 253, 252, "c619486320898c83c6c295f5435078ca86a97e489b0d328e11c10ee4d763b99c"],
+      "HvH.bin": ["serialized", 13, 112, 649, 650, "edd90c1f8f44b92d5687ce7ff539258c0a1eeede022930baf32097677ed549cd"],
+      "HvI.bin": ["serialized", 21, 194, 777, 776, "39143eaa134c96217accc0f43405bcd261ec6431ba98298a47d9991e4abc9449"],
+      "HvL.bin": ["serialized", 7, 26, 293, 293, "cd266e796d5f16278f716b4993076bc8a8280949e181218db26aaeded15e71c8"],
+      "HvP.bin": ["serialized", 19, 188, 745, 745, "e240b554aa09e33fa1f43aa89056a9a45265fed25fec13618f499c2e3ed27efa"],
+      "HvS.bin": ["serialized", 5, 25, 285, 286, "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab"],
+      "HvV.bin": ["serialized", 9, 49, 394, 393, "6dfe06dc5b6f5f3973318755334d1e0c5c23671082ecb3cec388a6dd58c372bc"],
+      "MPC.bin": ["serialized", 3, 28, 303, 303, "7bd09892618d0502a83ce228b6002aeaf177e3dc158a94bbc770a94a104f1181"],
+      "MPLong.bin": ["serialized", 8, 38, 437, 436, "9af8651e635a05b86ba42f369a2899b67692051077f9070cbc95dcda86d718f0"],
+      "MPShort.bin": ["serialized", 5, 25, 287, 286, "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab"],
+      "MPV.bin": ["serialized", 10, 61, 477, 478, "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4"],
+      "MPVStart.bin": ["serialized", 2, 41, 406, 406, "b103a323685d8c55a140a55e742c35cac5d35cdf55296e2d39416dd915199057"],
+      "OEARestorationIntervening.bin": ["serialized", 29, 68, 417, 413, "ce5047249d507ff2627a072bbac5d55e85ab72df0926bbb5785bf4ed17630a11"],
+      "OEARestorationStrongOTail.bin": ["serialized", 28, 33, 324, 327, "e51a2404cd869a0da9bd24f351a577bcf3dbc9904dc440f3984dad103f57e547"],
+      "OEARestorationTriggerVowel.bin": ["serialized", 3, 19, 264, 265, "f1dcbbd87255742771fd89250cbf3c70b728660793bdc75c4cd999efb689f27a"],
+      "OEARestorationWeakTailVowel.bin": ["serialized", 116, 175, 1012, 1015, "4a661639af031c2a8de912005944bc6438c19a67e47722090b1ff332349315a9"],
+      "OEAnyConsonant.bin": ["serialized", 3, 28, 304, 302, "7bd09892618d0502a83ce228b6002aeaf177e3dc158a94bbc770a94a104f1181"],
+      "OEHCluster.bin": ["serialized", 5, 6, 164, 164, "6af585380382d658006cd695c76236e439c2b1d53435b84bf99458875012cf21"],
+      "OEHeadedVowel.bin": ["serialized", 5, 11, 213, 213, "54dc4a56d1bfeafa9a2baf8cdd61b07b77965beed740981b5052b4057c211ea0"],
+      "OEOnset.bin": ["serialized", 2, 28, 302, 302, "73e660617b98fa189c509eb26f3c98e63c5d4a37041dc23357c666a81055dddb"],
+      "OEPretonicInput.bin": ["serialized", 17, 199, 855, 855, "a2b730144a666f41da3b6aecdeb171e46c6ce1d251e6bc129ae95b3f2f50d44d"],
+      "OESonorant.bin": ["serialized", 3, 5, 157, 157, "6169c4f58da27f3df04b929fef08bd461da2cebd56b9a524685fd259caf801b1"],
+      "OEWsDiphthongPalatal.bin": ["serialized", 3, 6, 176, 176, "3e152dbbdaaa7a5f8006cba1987b119128d4808f9e7a1fe74c461ff5bf83c685"],
+      "OldEnglishSurface.bin": ["serialized", 16, 582, 702, 704, "c307b70fed627be52cbdce1f787a9f19bedf9a0b0df342988477854e9fd5e14b"],
+      "OldEnglishSurfaceCoda.bin": ["serialized", 7, 97, 336, 337, "b9792acf812010b365cffebbf5ca575567aa4e7f7063d589c96a98cb1455bbb0"],
+      "OldEnglishSurfaceConsonant.bin": ["serialized", 3, 21, 247, 246, "7e80267f4c6fe3869d17360f6bbd82740d6ff8f64cb6d80d702890dbea165c9a"],
+      "OldEnglishSurfaceOnset.bin": ["serialized", 7, 97, 337, 337, "b9792acf812010b365cffebbf5ca575567aa4e7f7063d589c96a98cb1455bbb0"],
+      "OldEnglishSurfaceStress.bin": ["serialized", 2, 1, 109, 109, "23290cdd4c1da6314729b5ff10dd4d548ea042b54b291b5b458d9d36ad1f3167"],
+      "OldEnglishSurfaceSyllable.bin": ["serialized", 18, 428, 712, 713, "add787a49bc56d867689d4b691a3677a3662ba5dd01ad81ec07fc0ce38b6c335"],
+      "OldEnglishSurfaceVowel.bin": ["serialized", 5, 24, 285, 283, "df9df54698f7e411d0600f86bf18d972de89829e191ae49fe1e81d3e1b8a37ec"],
+      "PGCellCanonical.bin": ["serialized", 293, 2109, 3251, 3254, "48aa0222cd646d93f062611069b58a85233337ee796717dc4f9c790d035ebceb"],
+      "PGCellEnd.bin": ["serialized", 15, 22, 266, 268, "0d06c4c1bef78f2ffc5035611903f731ce29e6598e534486e652bfec70ac3344"],
+      "PGCellInput.bin": ["paired-graph", 202, 1977, 2116, 2124, "81878c5c3a45757f05c73190f5f91e0a2fe5ab4582426100c5a6b19615571201"],
+      "PGCellPlain.bin": ["paired-graph", 176, 885, 1818, 1819, "9ee9947a99a9e907006722404b8662b8ef89015e88b2b226c7248582f6ce93b7"],
+      "PGCellPrefixed.bin": ["paired-graph", 183, 893, 1906, 1917, "631b8766a412dac10af6f5846f9052f8142b882073f7bc01e6c9076cc1e5a51d"],
+      "PGCellRaw.bin": ["paired-graph", 252, 1922, 2592, 2577, "2e7fbd669a81fd714b70513933dc72f492e2ddba56b5f0397ebef079b23f0353"],
+      "PGCellRoot.bin": ["paired-graph", 156, 558, 1593, 1588, "bf2b83bdd5aa5da720c78fb96bbaab7e74755aa52413ce1e40b534dd9924f441"],
+      "PGCellStem.bin": ["paired-graph", 27, 48, 416, 417, "7adf52050ac893ace8efbafe9a16b533dee8700b4ca9213d41c87fe4bc08f536"],
+      "PGCellStrip.bin": ["paired-graph", 1, 49, 440, 441, "57e5e9606d213d15a7c6075b2b17cc38bcbc04c6e8cf6d5c377471e4f4eeeaf1"],
+      "PGWeakTails.bin": ["serialized", 30, 36, 338, 336, "f70eb03b4f0a837ca2e2617684c44047687f24091b8945817297b71711f8ae92"],
+      "PGmcStarAcuteVowel.bin": ["serialized", 3, 8, 194, 193, "3c97bbffc69b67c2759f743ee58b35c583172bc505d2b936684965ce765b25ff"],
+      "PGmcStarBackVowel.bin": ["serialized", 3, 18, 262, 262, "baea02ef5d8f4654ba5d98b1dba40611d083d16583982b0b830d17c561726477"],
+      "PGmcStarConsonant.bin": ["serialized", 3, 22, 266, 266, "04d8033bcc00a9c41e009dada89f677f497041b5dd5bd3251b1bf1c08df40409"],
+      "PGmcStarDiphthong.bin": ["serialized", 9, 26, 244, 245, "891ff59264ac7b1b7c85e9d5e98c5faac0b052abb8b6e10254f6b645e3296479"],
+      "PGmcStarFrontTrigger.bin": ["serialized", 6, 26, 306, 308, "7eeffeab21470e6abdda4ad6e3ec00d7f73480d1c456832e9be0a54d3a27ecb7"],
+      "PGmcStarFrontVowel.bin": ["serialized", 3, 20, 278, 278, "7d334fbd59b23bbbc60d63aaab23b1c47d708883cd16109a3826e695484fed3c"],
+      "PGmcStarGraveVowel.bin": ["serialized", 3, 7, 184, 184, "ed07725a9f8387bfc575b252aa4ccfd668bf03f17f48744992da6605bf243465"],
+      "PGmcStarStressedVowel.bin": ["serialized", 4, 13, 233, 233, "d393ced2dff8c7c8206679b80d4e4d1ee6f4b1dccd45a25c508db6a3a51e20cb"],
+      "PGmcStarVocalic.bin": ["serialized", 10, 61, 477, 479, "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4"],
+      "PGmcStarVowel.bin": ["serialized", 4, 45, 441, 443, "f55a9c486aa10c39694e4b5434cc44f4292ce1aeff7898943468d1346a4cb29d"],
+      "ProtoCoda.bin": ["serialized", 3, 244, 1096, 1098, "1ae3143c2cd0841de1a27dfcf6d70b5828fe812f8af629d7221b95dcd0100004"],
+      "ProtoCodaCore.bin": ["serialized", 2, 122, 863, 863, "b5041fdec89b84b58c1fcd41b48f6b51bcfc3cf905496cfbf030d1ef8afa1316"],
+      "ProtoConsonant.bin": ["serialized", 2, 28, 296, 295, "0add290fcb9861a8619c85763b1b4c177097e5b90a8b367e03c940a5d5467911"],
+      "ProtoNucleus.bin": ["serialized", 4, 14, 210, 211, "08743b89e3fd6b4e71b3d986634d4888f08610457c493b3b3aa7f76dae821cd4"],
+      "ProtoOnset.bin": ["serialized", 2, 126, 883, 885, "7b89984f661f971c967629a4e52da450ac3bf5b5d385bbfc819ec968562e73de"],
+      "ProtoOnsetCore.bin": ["serialized", 2, 126, 887, 885, "61ad0666227fc435bad83c8e30614876a65f14cefb21547386ac539a863166f5"],
+      "ProtoStrongSyllable.bin": ["serialized", 7, 639, 1566, 1567, "e0f5c4b6612a42dd7d38fc837bcc1ca6662ad5bb97c09ec47eb146b3117573ae"],
+      "ProtoVowel.bin": ["serialized", 2, 22, 275, 273, "25e027f56fee0367cef33ca5de0cec7186048f63c246aa8350829fe09fccfaa0"],
+      "ProtoWeakCoda.bin": ["serialized", 2, 10, 181, 179, "24be038e8f5f3d08cb8e4fe300cc8ad1adeb8063ff831b6f1923acf677b25fb9"],
+      "ProtoWeakNasalNucleus.bin": ["serialized", 2, 1, 109, 110, "e35be71ea4db451b48cd065392975487ebc08f7d9a7f488151215a9b56b483c0"],
+      "ProtoWeakNasalSyllable.bin": ["serialized", 3, 30, 308, 309, "1a110701bbdfa93a985fadb65470d29291fc22899fd7861e238417feae624100"],
+      "ProtoWeakOnset.bin": ["serialized", 2, 28, 295, 294, "9bd36c1d834f791428a420a1e22c27b6d13aa05de954b24082056e8eca564790"],
+      "ProtoWeakOralNucleus.bin": ["serialized", 2, 9, 183, 185, "22955624f5fe2cc6028229efcefcc10cacd746950980104eab0beca62c7ffcd5"],
+      "ProtoWeakOralSyllable.bin": ["serialized", 4, 56, 386, 389, "073b2d42223a68a8cd454b7f8cdb3affe15f1aff91e62c55d5cf271ee07c4bfd"],
+      "ProtoWeakTail.bin": ["serialized", 7, 144, 515, 513, "408f62ffd26c02b23324f5f7494754f85c079f0ad6ddcb5941f567341fd292aa"],
+      "ProtoWord.bin": ["serialized", 13, 868, 1931, 1927, "d9cc7d75874051fc00f7da7eed5ace3d109809aadf94b1544b10fe85ea8f35a1"],
+      "SC047ExtraCell.bin": ["paired-graph", 331, 2204, 3287, 3287, "8833fc4d88ba5ee97b02400d3e885bf3abda91b3db76cf27156a7fc2f7ba24cd"],
+      "SC047ProtoInput.bin": ["serialized", 1353, 8884, 13824, 13822, "7d3f26d52c967fe8fdbf44ab28b2a8bf26267130aae3f5b6a4885d9b6978ce42"],
+      "Vowel.bin": ["serialized", 2, 22, 272, 275, "25e027f56fee0367cef33ca5de0cec7186048f63c246aa8350829fe09fccfaa0"],
+      "pgrmCausativeSuffix.bin": ["serialized", 5, 4, 160, 161, "2c38d514cf1b642d74997f40b55457e5a27fbd80fd45c52c9efe73d0ab927ade"],
+      "pgrmCoda.bin": ["paired-graph", 84, 181, 835, 824, "ea21de6ff630b71425f9a01c50af893db692f3b7e54498825442e7f5715dc4e9"],
+      "pgrmCodaComplex.bin": ["paired-graph", 83, 178, 813, 809, "bfff48d788700a5390fd779f6b35ecb7c68013a950441aceb265395355ae6e4c"],
+      "pgrmCodaNonEmpty.bin": ["paired-graph", 84, 181, 833, 826, "90965eb5191433337c2ccf5819301dd7b84866b9cf5e2bb17c8f82257b0bd53b"],
+      "pgrmCodaSimple.bin": ["paired-graph", 21, 38, 357, 356, "952854f4dbfa83d89586ecd069c7815a0156424d79d2e1403c457d9d599b9e44"],
+      "pgrmCompoundFirst.bin": ["paired-graph", 160, 643, 1660, 1653, "acdf3af805ce270918cf0567ec279656489111c960dfddd7a6ca9043e8df137a"],
+      "pgrmCompoundSecond.bin": ["paired-graph", 276, 1052, 2548, 2543, "c8b9102162106decdeef139abc7f7ec0013b81dd7548b1e745f0157440943f5e"],
+      "pgrmCompoundSep.bin": ["serialized", 2, 1, 131, 133, "3783c54d536ad769aa9b7ac734b7b9974dd46ff0cac7e3f7fd7824f90bed860f"],
+      "pgrmCompoundWord.bin": ["paired-graph", 436, 1724, 3835, 3826, "67ccdfaa09352220fd395123cddeda21ec435f9d0f2a3189385a96fcdcb03d06"],
+      "pgrmDiphthong.bin": ["serialized", 10, 16, 229, 229, "3f535b33baca82504b5daf8cacd23981debd8f5935c448aa8d728a548a938512"],
+      "pgrmInitSimple.bin": ["paired-graph", 22, 40, 369, 367, "4378f18d2275bc8dc237819fa3b0ad9d3a7932f58ca2608570810b64ece20876"],
+      "pgrmInputTailVowel.bin": ["serialized", 121, 179, 1037, 1033, "3b39fb7a04596945376bc57832b0652ca6e6378f63e391f6fdaecb88505737ea"],
+      "pgrmLinkingVowel.bin": ["serialized", 5, 6, 166, 166, "ca09d871293cdec89ad3c69ee34f30e50359e7bfc32a68998ee4efc7414af86e"],
+      "pgrmLongVowel.bin": ["serialized", 11, 18, 259, 260, "93dbc2d3b78dc4281b91f7cd4039be43b134383895624a722c286c869d7457e1"],
+      "pgrmMedial.bin": ["serialized", 6, 8, 178, 179, "e8a4a7fb75186411058dcc3e1ef25ad810922f077551c073543fcfb555eb8809"],
+      "pgrmNasalVowel.bin": ["serialized", 5, 6, 175, 174, "c4ede658efa0e9b318e593dac182fcec76c2f53a7842872438d860703796c4bf"],
+      "pgrmOnset.bin": ["paired-graph", 44, 98, 531, 531, "c9f46c5a0860d45bcc4c682a3c15850065015bea44c7fcbe0cdc30b2eb5f486b"],
+      "pgrmOnsetCore.bin": ["paired-graph", 44, 98, 531, 530, "45b5b6629252bc72faccea9bdfd7a7cc6782e8c322318241ce54f40c077c3057"],
+      "pgrmPrefix.bin": ["serialized", 8, 8, 180, 179, "9f80502201402077396b1cbb7c7cb62d37fcf3ce97c79157b7464771f16756e1"],
+      "pgrmPrefixBi.bin": ["serialized", 5, 4, 156, 157, "c61c70c787ad25c687f3a6a6b2480d0b31c817c1f89191fe9ef7e329b8f2f3dc"],
+      "pgrmPrefixGa.bin": ["serialized", 5, 4, 156, 156, "5d267e24b880fac601e5a605ff60473693aed369295f39426ab9f3544e3d97ad"],
+      "pgrmShortVowel.bin": ["serialized", 18, 32, 326, 325, "04f663083d722fe70f39a80674f45a33c25146e3ed24556319ef8e947dcf5c2f"],
+      "pgrmSimpleWord.bin": ["paired-graph", 371, 2307, 3525, 3537, "67f93604bff7c2546b1e06a257084e2ef66069606a3511d1c6543664552541d5"],
+      "pgrmStrongNasal.bin": ["paired-graph", 48, 128, 595, 593, "037d329fe8714b2806cd8aab0cbc7e20b7d7e449918feb9ef53a7acbb7a41bfe"],
+      "pgrmStrongNasalPrefixed.bin": ["paired-graph", 55, 136, 649, 644, "683090ff2bc39c72a6641ae519d3d1dddf25f9cc1e35364d6455794081dd18de"],
+      "pgrmStrongPlain.bin": ["paired-graph", 154, 538, 1565, 1567, "91a6bb93487dd7d9579fc4ce0da671263eacf27fc6f3d7b2234d27626cd4d544"],
+      "pgrmStrongPlainHeavy.bin": ["paired-graph", 156, 558, 1592, 1588, "bf2b83bdd5aa5da720c78fb96bbaab7e74755aa52413ce1e40b534dd9924f441"],
+      "pgrmStrongPlainHeavyPrefixed.bin": ["paired-graph", 163, 566, 1647, 1657, "1aa5c49e680cdda0a41641504b6a85196440ce7415508cad8a9fe235acdf7c38"],
+      "pgrmStrongPlainLight.bin": ["paired-graph", 61, 258, 758, 758, "ce54553bff16d89abef6773913c11c2f8eb7dd346b9911cc236a72bcbed3ff26"],
+      "pgrmStrongPlainPrefixed.bin": ["paired-graph", 161, 546, 1637, 1645, "c12d4b6e5f150c10a46dc10693f5ef50daa70ea7548d184fd7dfa784f3a11ee0"],
+      "pgrmWeakTailVowel.bin": ["serialized", 114, 172, 991, 991, "89f71b8e80fbcc147adf744068cb36ecd40fb90102ac008f39f656ad242cf580"],
+      "pgrmWord.bin": ["paired-graph", 660, 3964, 6154, 6160, "2f4f514d67e5839af941dc33dbab6ae380f8b40d82ccd3039cfe985358d539e0"]
+    },
+    "canonical": {
+      "dutch.bin": ["serialized", 41, 555, 1553, 1554, "d92b2c32cbdb620bd726d619bf2651359bac12df91e59c34298c42b94d380aff"],
+      "english.bin": ["serialized", 215305, 2021411, 5118449, 5118449, "65facfe7524b56b2f61bcc3c4b909983c9233a1c11148fdd68fc90af16dcecf3"],
+      "german.bin": ["paired-graph", 446, 6161, 6568, 6561, "83c86ea7ec00d2a7c0c58e549df0c4d20052123abb1fbb85d8d567ab632d6f39"],
+      "germanic-model-bins/dutch.bin": ["serialized", 41, 555, 1552, 1553, "d92b2c32cbdb620bd726d619bf2651359bac12df91e59c34298c42b94d380aff"],
+      "germanic-model-bins/english.bin": ["serialized", 215305, 2021411, 5118449, 5118449, "65facfe7524b56b2f61bcc3c4b909983c9233a1c11148fdd68fc90af16dcecf3"],
+      "germanic-model-bins/german.bin": ["paired-graph", 446, 6161, 6568, 6561, "83c86ea7ec00d2a7c0c58e549df0c4d20052123abb1fbb85d8d567ab632d6f39"],
+      "germanic-model-bins/old_english_A.bin": ["serialized", 188946, 2066370, 4352975, 4352977, "1a367996e2d5e38088e957a6c50dab5b7a62396703b5d6e504fe59390db38bc3"],
+      "germanic-model-bins/old_english_B2.bin": ["serialized", 190054, 2071728, 4375658, 4375658, "35e4b16e70be2155f3f8ce67fb67bddbc076cba2e030e8c4c6f3960c3a23913e"],
+      "old_english.bin": ["serialized", 188946, 2066370, 4352975, 4352976, "1a367996e2d5e38088e957a6c50dab5b7a62396703b5d6e504fe59390db38bc3"],
+      "old_english_sandbox_after_eaf_ai_monophthongization.bin": ["serialized", 10967, 81245, 128372, 128373, "ca84068c99dac72a87c5f2196dcc7dc57d5852dc3913f8e3575fc4a78f6dfcc8"],
+      "old_english_sandbox_after_eaf_brightening.bin": ["serialized", 11979, 89954, 141974, 141974, "fb4b3c98e7f11584c1d4c5d181f54a51f6ba5d5c9e476abb947f3938ce480f03"],
+      "old_english_sandbox_after_eaf_brightening_long_final.bin": ["serialized", 11996, 90150, 142276, 142272, "4c3e072622568c471615c7f624b77e5a1d30361523a79ab77546409941e7c897"],
+      "old_english_sandbox_after_eaf_brightening_unstressed.bin": ["serialized", 11928, 89603, 141209, 141209, "7cf852cbdd7ebcb31ea13c396e840cbdf2c06a560dd8255d756987f2ef564aa7"],
+      "old_english_sandbox_after_eaf_final_z_deletion.bin": ["serialized", 5216, 33695, 58217, 58217, "40ca63e005818d599ee96cf5303caf095fc0509f85e733d2241bb761ab3d2458"],
+      "old_english_sandbox_after_eaf_hiatus_w_insertion.bin": ["serialized", 13656, 102465, 161971, 161971, "3bb455e009c9c6391bf79f6af89ce2e9ea3f1cab64e05cc9afa8062fe0c4bfee"],
+      "old_english_sandbox_after_eaf_l_th_voicing.bin": ["serialized", 6631, 47981, 76759, 76762, "b7c2dc17de42f833c1a3156d2583ca046761a2228e74e399a6755c1f94d38a30"],
+      "old_english_sandbox_after_eaf_long_a_fronting.bin": ["serialized", 13870, 103176, 164719, 164716, "aea3aae3fc10db265785796750d44d7ea220b47ce51912f95c5026d63cce944e"],
+      "old_english_sandbox_after_eaf_long_a_nasal_rounding.bin": ["serialized", 13705, 102526, 162779, 162779, "5ad41e884297351c14b69497a0eb7e7087473043edb9d4a963d8ff25ef29a00a"],
+      "old_english_sandbox_after_eaf_nasal_spirant_lengthening.bin": ["serialized", 13646, 102875, 161369, 161373, "aeaf9e795197f2fa5bbb902f74fbb6899f756cd83f72b1b70a9344ce59bc8d8f"],
+      "old_english_sandbox_after_eaf_nasal_spirant_loss.bin": ["serialized", 13590, 101561, 160205, 160204, "7b2d04dbab63766fc27b232ad117b356c18ad6d662c76c5e68dc7120b98a9225"],
+      "old_english_sandbox_after_eaf_nasalized_low_rounding.bin": ["serialized", 13705, 102526, 162477, 162481, "91a051f5a48f2813087688cd0daf9abae1a637e78adad5b51effd2176c6c5e30"],
+      "old_english_sandbox_after_eaf_rhotacism.bin": ["serialized", 13377, 100825, 157244, 157243, "9c6365d28482308b1ce5212732ef5ef994a4347193c691dff73fac70d062eb62"],
+      "old_english_sandbox_after_early_dorsal_w_loss_u.bin": ["serialized", 6396, 46028, 72960, 72960, "07e285035568459077c73e5552c1c524310dffedfcca44dfa7f0956ae30897c4"],
+      "old_english_sandbox_after_final_iju.bin": ["serialized", 4954, 31882, 54549, 54548, "a328fd65216f9c0ca18d5b512cea51e864a062c55c80a161ebb704132136da06"],
+      "old_english_sandbox_after_fng.bin": ["serialized", 5527, 37501, 61817, 61814, "769403b4adaa87a39112a769af391a1342b9aa070a6ef3e7a21d5511081b5e50"],
+      "old_english_sandbox_after_fon.bin": ["serialized", 5360, 36285, 60066, 60065, "28b91eaaf9425fcc2778ecd83662db389a1c4fbab8065fec162b613d2f1bb477"],
+      "old_english_sandbox_after_fw.bin": ["serialized", 6622, 48313, 76492, 76495, "39a60df593bec146befd79d580f11ddce478a321ce6f5ded8978b1f08b9c0440"],
+      "old_english_sandbox_after_lab_join.bin": ["serialized", 6666, 48618, 76867, 76865, "e5a91aa370aebb664313303e0be86e5075b498eedbb685c15e272066aa125649"],
+      "old_english_sandbox_after_lab_open_loss.bin": ["serialized", 6657, 48582, 76717, 76716, "3f34e52c6cf0fe121d82066d16166d8f9573f4ce4dc1c6140e523f8aabe8cc34"],
+      "old_english_sandbox_after_monosyllabic_final_z_loss.bin": ["serialized", 13370, 100993, 157210, 157209, "eb6b6d9eac95ccb6db089d7795fdcab350dae09608407bc39019a090916266b2"],
+      "old_english_sandbox_after_nwgmc_in_stem_n_loss.bin": ["serialized", 11800, 89242, 139294, 139296, "c54ef9fa80368145e9bd712da4638c2b34acef71ca659f2c02d1f238fb0804bb"],
+      "old_english_sandbox_after_oe_a_restoration.bin": ["serialized", 16034, 120374, 197286, 197286, "a9d040fc7ea29f981ec7cf79f827e5eb4a4adfe1675d18cea7ae8cb18f17cd95"],
+      "old_english_sandbox_after_oe_au_brightening.bin": ["serialized", 11359, 83598, 133796, 133799, "aeda091d5074cc9e6f1e4017ee156b2bae50c755b4c1f8b27c9119f92a3fcb6f"],
+      "old_english_sandbox_after_oe_awwj_resolution.bin": ["serialized", 11122, 82316, 130333, 130334, "75604047a0881cb8a00b1a166c524619c4309b91e297fe8dbfb41313820ac187"],
+      "old_english_sandbox_after_oe_back_mutation.bin": ["serialized", 41674, 290269, 564015, 564016, "4f79fc78311ac9b11f60394cc5aac6c514df4c9a7312ad84246b2f0ac7e07940"],
+      "old_english_sandbox_after_oe_breaking.bin": ["serialized", 13228, 100495, 159455, 159455, "a9ff51517d84063c56347d05c88b9b808deec845435b0c6bf3a59aaeaf4c7be5"],
+      "old_english_sandbox_after_oe_cj_cleanup.bin": ["serialized", 235501, 1844076, 4866615, 4866618, "bbee17629f5a7811962e8fbd4e95f467a067a60e860b359001171cfa2a9c2a0d"],
+      "old_english_sandbox_after_oe_compound_linking_syncope.bin": ["serialized", 11321, 83381, 133378, 133378, "07f7ce35c28abf61baf2ee13e47b433be819ad57d33000d7bae756545f1b0455"],
+      "old_english_sandbox_after_oe_contraction.bin": ["serialized", 205399, 1519551, 4122942, 4122940, "1b55eca3d9c4fb1483646b704d5386abbb41a2ca76f4450b329067dfbdbcef46"],
+      "old_english_sandbox_after_oe_dental_assimilation.bin": ["serialized", 93854, 672846, 1390249, 1390248, "7e077a39be52fb3a5d1b0c0a25d2c96afacce521bcbcce829b15002b70e51435"],
+      "old_english_sandbox_after_oe_diphthong_leveling.bin": ["serialized", 11321, 83381, 132385, 132380, "ca80b73f403198e3c7d1cc9f01f053454a3ea7146e8afb7955cf2ec937b1f00c"],
+      "old_english_sandbox_after_oe_early_o_shortening.bin": ["serialized", 96163, 699212, 1451376, 1451378, "38604617f1e05eafb17b27dbdc2a0083c3590238f3af220c29b6ed873a8bc9c8"],
+      "old_english_sandbox_after_oe_epenthetic_vowel.bin": ["serialized", 228080, 1768636, 4705756, 4705756, "5b3828ace9284b7e6c0efaffca7ed4bea889ea244ce7190f574908c81106b36d"],
+      "old_english_sandbox_after_oe_ew_long_diphthong.bin": ["serialized", 11243, 83101, 132056, 132051, "f3d9382465db39fc5fb0d603334bda8d6fb4f93b8e110a02c09c72b78f95911a"],
+      "old_english_sandbox_after_oe_final_geminate_simplification.bin": ["serialized", 186437, 1319641, 3544101, 3544101, "b9598d69f8883fcac9a325b30fd8f8a3d3de2450a36336f44c5e4b36d629e06f"],
+      "old_english_sandbox_after_oe_final_unstressed_o_lowering.bin": ["serialized", 102589, 731612, 1536749, 1536751, "553cf47ba8570d9f357278e337e3900405d9d247454a12ff34595c3d0999a9e5"],
+      "old_english_sandbox_after_oe_h_loss.bin": ["serialized", 193870, 1414906, 3812075, 3812082, "4e27b89ad99b1d2cfcdfe432aeb0f597865091eec3fc6d8302145be4434872bd"],
+      "old_english_sandbox_after_oe_heavy_syllable_nasal_apocope.bin": ["serialized", 5363, 36408, 60147, 60150, "7f687a0237b3a340233666f77484693602961aafe66626c091f0e0e0051973d2"],
+      "old_english_sandbox_after_oe_high_link_syncope.bin": ["serialized", 89451, 613064, 1289601, 1289601, "2c059053c099fbe1b917f7fc040ef429dfc020f13260481c2fe9efbf56aeaafc"],
+      "old_english_sandbox_after_oe_high_stress_decode.bin": ["serialized", 92789, 653844, 1361777, 1361776, "006f8cf0e2622efce226531ce9113f5ac142e8b62133791dbf2c41b32c942f64"],
+      "old_english_sandbox_after_oe_high_vowel_apocope.bin": ["serialized", 89203, 611689, 1291486, 1291492, "26b8bdbca93a989cf9118dc3352f1b518754999e7252b81b5c6c7253e32b6b24"],
+      "old_english_sandbox_after_oe_i_umlaut.bin": ["serialized", 36574, 247771, 487023, 487021, "5a2fc22e575f867134499df8d999815d1da0fd0663dfdd15beafdb939b0509e3"],
+      "old_english_sandbox_after_oe_inter_stress_raising.bin": ["serialized", 11420, 84589, 134125, 134126, "a73751e6c9524014af6b93443ba109f7dac3e2f0faf2c8af49a743ce6840c9a0"],
+      "old_english_sandbox_after_oe_intervocalic_j_vocalization.bin": ["serialized", 187734, 1333455, 3574481, 3574482, "96b6855fa404b5761638b8a552b8aa39c81a0955310defeda96e7965fe46776a"],
+      "old_english_sandbox_after_oe_j_cluster_coalescence.bin": ["serialized", 39032, 273025, 528349, 528346, "9b843a2229dcb499af9cb0e4790ad009f5874b38fc6414de4d9a4f2f6cf265a9"],
+      "old_english_sandbox_after_oe_j_glide_io.bin": ["serialized", 11725, 86672, 137977, 137976, "24dae91bb7f8df4aa6fac71f011d8ad31f9a88043bbc9d64dcf204314a3e77e3"],
+      "old_english_sandbox_after_oe_j_loss_after_heavy.bin": ["serialized", 185759, 1308286, 3540787, 3540788, "af8c60bea1c937096161533a36c910377033f670efe0c59043ff1260f27385f0"],
+      "old_english_sandbox_after_oe_j_strengthening_after_front_diphthong.bin": ["serialized", 186999, 1325709, 3556001, 3556004, "42247ef1a993e46f19029b88c9c276be0d2bb48158af3c66ebeae0034ad847e6"],
+      "old_english_sandbox_after_oe_jww_simplification.bin": ["serialized", 11351, 84203, 132919, 132919, "0d8578e137612555e0418d75304805e386c7814e8a2b96d9235168722546e638"],
+      "old_english_sandbox_after_oe_l_adjacent_syncope.bin": ["serialized", 92718, 652687, 1359129, 1359126, "310be76abdb88d666d959053872e4ca9fecb3af042eb22fc2c9748eba7902b21"],
+      "old_english_sandbox_after_oe_late_o_shortening.bin": ["serialized", 97521, 709036, 1472961, 1472960, "6237c6751bd467eac216242f1a7fc4c6ea0ce2d863f05d5fca60af69f680d932"],
+      "old_english_sandbox_after_oe_late_palatal_diphthong.bin": ["serialized", 38896, 271853, 526360, 526358, "20f4dd758ce70d4deb9030e40967d0c26ee168f2d3ed34304949905a39a8734e"],
+      "old_english_sandbox_after_oe_late_unstressed_ag_suffix.bin": ["serialized", 234710, 1828909, 4865767, 4865766, "4aa8eb74de0ec6641aaeebc5e12d538c3bbf37161bf2c636c901f8e9193ed67f"],
+      "old_english_sandbox_after_oe_med_long_short.bin": ["serialized", 57421, 396060, 790867, 790870, "536fb8abb8eef2057b086148fde88801f4ccd86fe5da8455c738dd14e436330f"],
+      "old_english_sandbox_after_oe_med_unstressed_i_lowering.bin": ["serialized", 105714, 767063, 1601964, 1601965, "c1481db60dfa573857da581433bb23a5dc42d4ed590c4cbec27e558a316f995d"],
+      "old_english_sandbox_after_oe_med_unstressed_i_lowering_1.bin": ["serialized", 104724, 758584, 1581397, 1581398, "26e045d172ee6ca2b342edbadbe6831cae6868cc8be3586ad042c339675410af"],
+      "old_english_sandbox_after_oe_med_unstressed_o_raising.bin": ["serialized", 102860, 733538, 1539558, 1539559, "72f1f09222722c664fdd04bd1f29c56e850adf68492ee73fa2a3203c79cc8605"],
+      "old_english_sandbox_after_oe_med_unstressed_u_lowering.bin": ["serialized", 184415, 1292571, 3502422, 3502420, "72d6f9a79b6c1ed73b679ae0b8424ea47d638be38a2de58591eecf9ce8fae9fa"],
+      "old_english_sandbox_after_oe_medial_syncope.bin": ["serialized", 89203, 611689, 1281637, 1281641, "e788d1b790640e845f08f075234a38515fac4089d3fb918db57c57637270fa86"],
+      "old_english_sandbox_after_oe_non_high_syn.bin": ["serialized", 52745, 362976, 720487, 720482, "7e959e2931aa628115131c4df38125ae60e4ca50fa0b57773b12b079e4c70ed5"],
+      "old_english_sandbox_after_oe_palatal_fricative_merger.bin": ["serialized", 234703, 1828902, 4840303, 4840303, "77fd5350cd315111b91c2e0e5f56620dd8526dc88756fd45169ff8480b53c124"],
+      "old_english_sandbox_after_oe_post_velar_w_loss.bin": ["serialized", 18459, 141043, 235778, 235779, "6ba50c3bf597de47cd4f72055cd20291500ed4e8ea04622b1257ce9967ddad52"],
+      "old_english_sandbox_after_oe_preconsonantal_degemination.bin": ["serialized", 96051, 698229, 1449421, 1449420, "bebfc1adbbccc9fffd02d5021f0d916bbc63fb544a8dce3b33355f8efbc4ead8"],
+      "old_english_sandbox_after_oe_prefix_a_reduction.bin": ["serialized", 18114, 138383, 230530, 230525, "3a2b5f2cd634dd5dd3b0037a5ad94babc222308f034d6a7022b02832f5d48f81"],
+      "old_english_sandbox_after_oe_prefix_i_reduction.bin": ["serialized", 184325, 1292273, 3504654, 3504661, "770ca66628eed4085060ab7ded0a92eb40f3f0aafb03eb0f9c5e25acb00328fc"],
+      "old_english_sandbox_after_oe_r_metathesis.bin": ["serialized", 218161, 1652946, 4466871, 4466872, "149af4473e91c63aa4f3a2653c26a7d5f2cd66e2dc0ddf0273a3495be65f046d"],
+      "old_english_sandbox_after_oe_secondary_nasalization.bin": ["serialized", 16077, 120835, 198214, 198214, "b4b29f8cce3fdcabe1d2ef8d2e5290d8da487ddbd7a8ce73ab93427d68316de5"],
+      "old_english_sandbox_after_oe_sk_palatalization.bin": ["serialized", 16735, 129741, 208576, 208576, "d1be5342e2a843024ce90c4f54f79761ad4cf69046e17237cbe100dff1a8d38c"],
+      "old_english_sandbox_after_oe_stress_foot_context.bin": ["serialized", 10981, 81259, 129036, 129035, "8a078f3fcf9beebb536fee80a615d6752b7aa7473c45312bffdb48a1210c6bb8"],
+      "old_english_sandbox_after_oe_strip_secondary_stress.bin": ["serialized", 11311, 83371, 132235, 132238, "f00c8fd1baf7a97d1b9c23802afb82935783320d3af8f0b347ba7042231e8a6d"],
+      "old_english_sandbox_after_oe_unstressed_ae_merger.bin": ["serialized", 102586, 740419, 1542703, 1542703, "bd4bf79c0fa0c06e16df0bbaff596017962635c9a105157419fbc4f5b907d1d8"],
+      "old_english_sandbox_after_oe_unstressed_ei_contraction.bin": ["serialized", 191743, 1385013, 3725574, 3725571, "569582ad18e12cd166b05622ab83fd9501c3c74ab75e5c0e682d57ce19372214"],
+      "old_english_sandbox_after_oe_unstressed_fronting_early.bin": ["serialized", 97389, 707548, 1472359, 1472362, "65df567c8085754ddf4ce2ee47c4dc881c89180a93e17754c992a83f6ccf84ec"],
+      "old_english_sandbox_after_oe_unstressed_long_vowel_shortening.bin": ["serialized", 102438, 736013, 1541967, 1541976, "366a853cab62615481b054d734db873dd4cb4f1d34b58d4541421ee3c5da2e54"],
+      "old_english_sandbox_after_oe_velar_fricative_palatalization.bin": ["serialized", 13726, 103318, 167922, 167924, "c9d40c9f4b1a94e6eab5af3f1fc1b0164f242bf5241303e53a2fdb8ebd7a8e5c"],
+      "old_english_sandbox_after_oe_velar_palatalization.bin": ["serialized", 18078, 138183, 229940, 229945, "69ca1b66a58d6cc59efafd5181ae1ea5502b090ca5b1d25a2dad9e79dd888a98"],
+      "old_english_sandbox_after_oe_w_loss_before_i.bin": ["serialized", 38809, 271412, 523938, 523940, "8b9c318ce296202b738f4f21ddd7273794c5133548deef67048f043d4cb3eb7c"],
+      "old_english_sandbox_after_oe_weak_tail_nasal_loss.bin": ["serialized", 42673, 295210, 575632, 575634, "6f9fa28ac013f2ddaec7b2d6bc172a581d22c147d127e6cda1885835a6d663b2"],
+      "old_english_sandbox_after_oe_weak_tail_reduction.bin": ["serialized", 184347, 1291627, 3492409, 3492407, "c6fdf75e6e97e0dfa5fd6fc3fec28398f4026d9e2c41a6f07fd3c8f93703b66a"],
+      "old_english_sandbox_after_oe_weight_cleanup.bin": ["serialized", 191743, 1385013, 3674892, 3674890, "d9056a5e9b1f9222fe7b25d0a8c9a357d30430ab17a08f706a9aaa6ce22150cb"],
+      "old_english_sandbox_after_oe_weight_markers.bin": ["serialized", 42673, 295210, 576636, 576632, "2cd0d5c0a99295af374c61b5aa1d8c38855d3baceb85a2cd338ea9d030443c65"],
+      "old_english_sandbox_after_oe_wi_combinative_u_umlaut.bin": ["serialized", 11749, 88247, 138341, 138340, "573acbf653e38dd43018f186cee6edfe9c100352937380a1f4c1efabdc4d91ef"],
+      "old_english_sandbox_after_oe_ws_io_merger.bin": ["serialized", 237813, 1863862, 4966059, 4966061, "66fdf927e91008f72fb261d61e147e7c5b197ab75ef23aaf1291fe3a90a12b3f"],
+      "old_english_sandbox_after_oe_ws_palatal_diphthongization.bin": ["serialized", 19279, 146458, 247899, 247895, "37fc635c412420c4eaaed3cc490728bce0f918a27ede0a1f53fc8fbf9993d56d"],
+      "old_english_sandbox_after_oe_ws_palatal_glide.bin": ["serialized", 237005, 1930832, 4953698, 4953701, "02e8128e95091e890cd38271a4dc1df1b1b6fd65e2703e298c68208f645f198d"],
+      "old_english_sandbox_after_oe_ws_palatal_umlaut.bin": ["serialized", 42673, 295210, 576076, 576077, "4c3a17ce1a78567c255c7f88a873aa314869093d2ee4773c6b9c36e9a7a98614"],
+      "old_english_sandbox_after_oe_ww_simplification.bin": ["serialized", 3489, 23901, 38329, 38330, "bdbb5514da10f74ef8cef3a1df0015a0d5f6dc1f64774aa979600bbc8dcbdb28"],
+      "old_english_sandbox_after_oe_xs_merge.bin": ["serialized", 237524, 1862587, 4958655, 4958653, "6f732cdd6bf285d420c95780c9e4e18a3743dc229d1ee26978b6e77444cc645e"],
+      "old_english_sandbox_after_old_english_orthography.bin": ["serialized", 230579, 1871093, 4863368, 4863365, "a87fbc8a997d08c0445b77b8afe5f6eb90ea78033b71f1a7b324fa6dc6991d52"],
+      "old_english_sandbox_after_old_english_remove_stars.bin": ["serialized", 176280, 1818007, 4075115, 4075115, "8231901df0b038c8158cdf3cb8a6dc28c0a92a0ab0edc963cb4fcbd808630d20"],
+      "old_english_sandbox_after_old_english_surface.bin": ["serialized", 188946, 2066370, 4351668, 4351668, "ea75e5cedf137ec4b125d6443611b7f07c3a1e2d5bf7e83ae52814316cddbd0b"],
+      "old_english_sandbox_after_pgmc_b_allophony.bin": ["serialized", 54145, 378990, 744707, 744710, "56c46e5d51bf284949597d12fd93d5c81f191979815b35e1ce7d09d8958c3f22"],
+      "old_english_sandbox_after_pgmc_gm_simplification.bin": ["serialized", 1367, 9074, 14157, 14156, "663a992b1a951f15aece94096def642ce1421910ade30e1c526d1a812b1c5d0a"],
+      "old_english_sandbox_after_pgmc_nasal_loss_before_x.bin": ["serialized", 1392, 9438, 14622, 14626, "155d5890c520d4059f2502edc0b8a971284e6a00d2197f175607bb795cd57bcc"],
+      "old_english_sandbox_after_pnwgmc_a_to_u_before_m.bin": ["serialized", 2109, 14405, 22633, 22630, "d5b62690b8c19e4fc2e7738d2e0c2299275230b7e90dd8f9d3464bbd859ac8ec"],
+      "old_english_sandbox_after_pnwgmc_final_high_short.bin": ["serialized", 2109, 14617, 22749, 22751, "740c9972bf69c4d18f498adf26dd688a53e0242aaeb212258c3f96a44920793d"],
+      "old_english_sandbox_after_pnwgmc_final_long_o_raising.bin": ["serialized", 4931, 31691, 54003, 54004, "155f914a91e82d8af240f7a7bbbe6d4f5fb1bbecaa546337ba4b95a544df9410"],
+      "old_english_sandbox_after_pnwgmc_i_lowering.bin": ["serialized", 6766, 49391, 78413, 78415, "d0994fe0cd327cc02d11e36064004f49817937b38d39f203fe20f07a864ffc97"],
+      "old_english_sandbox_after_pnwgmc_long_e_lowering.bin": ["serialized", 2101, 14397, 22640, 22642, "9034bfb93cda70e1618b85dda562ed5a5f29f5b5bf3544dc11e26bbf4b59a1bf"],
+      "old_english_sandbox_after_pnwgmc_mn_dissimilation.bin": ["serialized", 13445, 101288, 158303, 158304, "0f62b4a07a5482bc0b22b755df76e92d9af8ac2f4c42db6e6be79dfdca7ce3cf"],
+      "old_english_sandbox_after_pnwgmc_monosyllabic_final_r_lengthening.bin": ["serialized", 4933, 31688, 54716, 54717, "ce193d3d0fad201e2c5ea7ed94917c027c2ced644088f5b843ea429ca2ccc140"],
+      "old_english_sandbox_after_pnwgmc_n_stem_n_loss.bin": ["serialized", 2107, 14544, 22797, 22799, "02d32ce6c9c24af9c2391c80c164292f7809b7fa32ebbd75386c1700be6662b8"],
+      "old_english_sandbox_after_pnwgmc_preconsonantal_x_loss.bin": ["serialized", 6552, 47242, 75260, 75256, "529ac82ab31e743743d9741d40c84d4cd70b6de255eae80d03d0d004b10c7f55"],
+      "old_english_sandbox_after_pnwgmc_stressed_monosyllable_o_raising.bin": ["serialized", 6766, 49391, 78331, 78334, "d2e2541f0932dc5c67da08ddc0b494722bc3306a8af83e2154deb53337c05d52"],
+      "old_english_sandbox_after_pnwgmc_u_lowering.bin": ["serialized", 4932, 31680, 54167, 54162, "7a6a54c244340bd8abea7c5a0c94aceb6d4e19e98c753e926ff49c8e9b6078d9"],
+      "old_english_sandbox_after_pnwgmc_unstressed_ai_monophthongization.bin": ["serialized", 1590, 10849, 17036, 17038, "a233ca6075ba243671468753ec2e4f25eeb3669b9668390990a9578bb4dc4036"],
+      "old_english_sandbox_after_pwgmc_coronal_w_assimilation.bin": ["serialized", 3237, 22247, 35444, 35447, "fef6ee9cc3a67d487a04241c38e65907b9984bfcb88993381c7a858745644ec3"],
+      "old_english_sandbox_after_pwgmc_dental_hardening.bin": ["serialized", 6582, 47932, 76090, 76087, "16b384c93e569eda5bc1c670538404bba417fb41809dd3ca5f06fc10665c9592"],
+      "old_english_sandbox_after_pwgmc_early_i_apocope.bin": ["serialized", 3142, 21154, 33817, 33818, "2401e8955bcd2a0c023ae72dc00676e7188f6b83629ce873e4b6d705652504e2"],
+      "old_english_sandbox_after_pwgmc_final_bare_a_loss.bin": ["serialized", 5206, 34679, 58585, 58585, "eeaa9d8ebc86ebdcc5f51dc8bba82b3d347e319b24b6b50f84426734bf1222c5"],
+      "old_english_sandbox_after_pwgmc_final_or_lowering.bin": ["serialized", 3154, 21323, 33869, 33869, "98d404c4456da81eb1a9179bc88d9a32259de420cad20e62194a86cc9304a84a"],
+      "old_english_sandbox_after_pwgmc_ij_contraction.bin": ["serialized", 3573, 24912, 39452, 39453, "81d4769bd719ab4fd17876eb2906683ad0d003a77fa74da4ca81d43ab88e834d"],
+      "old_english_sandbox_after_pwgmc_j_gemination.bin": ["serialized", 6321, 45466, 71919, 71917, "34b72e57073517d2325271814712bf8b8e9ef78d74de0ad7bf5c53c6765f000f"],
+      "old_english_sandbox_after_pwgmc_surviving_bimoric_o_unrounding.bin": ["serialized", 11854, 89687, 140512, 140511, "8944b00aa2b41820b3da48806e26e3306a6ea066288f5ece3a2179300ec3a9a9"],
+      "old_english_sandbox_after_pwgmc_syllabic_j.bin": ["serialized", 6396, 46028, 73518, 73514, "fa2933a15f6d1327828e325cefc4ad5522bcd32a2b00274592b4d6c975d549ed"],
+      "old_english_sandbox_after_pwgmc_unstressed_word_final_i_apocope.bin": ["serialized", 13300, 100162, 155656, 155652, "c0651608c13195b83d61ad1842fa0ca9e5a63303037f25b6cdf4bd8964d0df8a"],
+      "old_english_sandbox_after_root_noun_nom_z_loss.bin": ["serialized", 1593, 10852, 17032, 17033, "6607de94b1b169877c654726c3534198767b1db465fc98f1ea7a52da3ae52de8"],
+      "old_english_sandbox_after_sc_047_final_ii.bin": ["serialized", 38838, 271575, 525745, 525745, "b0ce3c1455d618897f055b87072f4d7034994cdf07e52d6f21dabe7051421506"],
+      "old_english_sandbox_after_sc_047_final_oi.bin": ["serialized", 1607, 11179, 17338, 17338, "51db322d98cb068f61cf0c786bdc9890766fdc1bac4c898d34602dacfe4f7078"],
+      "old_english_sandbox_after_sc_047_proto_input.bin": ["serialized", 1353, 8884, 13822, 13824, "7d3f26d52c967fe8fdbf44ab28b2a8bf26267130aae3f5b6a4885d9b6978ce42"],
+      "old_english_sandbox_after_sievers_law_syncope.bin": ["serialized", 16141, 124315, 201013, 201012, "d361703e0fb1aeb8c986299ebac328f1df3af82b6c8443be491bb71b9cf102f1"]
+    },
+    "unrestricted": {
+      "unrestricted.bin": ["serialized", 2392335, 31734200, 58064479, 58064469, "440ab179f7352319b0f1c367bb7483789b9188f09c7186b401ef670fd34d9822"]
+    }
+  },
+  "trace": {
+    "body_sha256": "3bea92502a5d9d4e38730ab5bb4aee01446751cd32d52c306705814dea37deb8",
+    "entries": 404,
+    "stages": 122
+  },
+  "frozen_baseline": {
+    "accepted": 404,
+    "ambiguous_outputs": 0,
+    "legacy_subset_count": 380,
+    "legacy_subset_sha256": "9fe482c605175b72de6424a5bfb829b85f57f9ac14bac8c253d0485c6f6478b3",
+    "lexical_outputs_sha256": "5a00895fb9c2f7ef5ec32a85e12a15a884ab5b5d582624c565a0eb03bbc14eea",
+    "matched": 396,
+    "mismatched": 8,
+    "outputs_sha256": "61497bca835cfcb47d4a660570999ba71e175b54f078e3a7943a3705988074fe",
+    "rejected": 0,
+    "total_lexemes": 404
+  },
+  "models": {
+    "A": {
+      "rows": 404,
+      "matched": 395,
+      "ambiguous": 0,
+      "rejected": 0,
+      "controls": 18
+    },
+    "B2": {
+      "rows": 404,
+      "matched": 396,
+      "ambiguous": 0,
+      "rejected": 0,
+      "controls": 18
+    }
+  },
+  "synthetic": [
+    {
+      "network": "pgrmOnsetCore",
+      "direction": "forward",
+      "results": {
+        "bl": [
+          "*b*l"
+        ],
+        "jj": [
+          "*j*j"
+        ],
+        "ɣw": [
+          "*ɣ*w"
+        ],
+        "skw": [],
+        "skrr": [],
+        "ŋr": [
+          "*ŋ*r"
+        ]
+      }
+    },
+    {
+      "network": "pgrmCodaSimple",
+      "direction": "forward",
+      "results": {
+        "ɣ": [],
+        "ŋ": [
+          "*ŋ"
+        ]
+      }
+    },
+    {
+      "network": "pgrmCodaComplex",
+      "direction": "forward",
+      "results": {
+        "nxt": [
+          "*n*x*t"
+        ],
+        "nxst": [
+          "*n*x*s*t"
+        ],
+        "nxwst": [
+          "*n*x*w*s*t"
+        ],
+        "nxwt": [],
+        "ŋxt": [],
+        "ngj": [
+          "*n*g*j"
+        ],
+        "ŋj": [],
+        "ttm": [
+          "*t*t*m"
+        ],
+        "ttn": []
+      }
+    },
+    {
+      "network": "pgrmCodaComplex",
+      "direction": "inverse",
+      "results": {
+        "*n*x*w*s*t": [
+          "nxwst"
+        ],
+        "*ŋ*x*w*s*t": [],
+        "*n*g*j": [
+          "ngj"
+        ]
+      }
+    },
+    {
+      "network": "pgrmWeakTailVowel",
+      "direction": "forward",
+      "results": {
+        "ai": [
+          "*ai"
+        ],
+        "aizōz": [],
+        "izōz": [],
+        "īn": [
+          "*ī*n"
+        ],
+        "īnaz": [
+          "*ī*n*a*z"
+        ],
+        "īni": [
+          "*ī*n*i"
+        ],
+        "īniz": [
+          "*ī*n*i*z"
+        ],
+        "īną": [],
+        "īnų": [
+          "*ī*n*ų"
+        ],
+        "ǭ": [
+          "*ǭ"
+        ]
+      }
+    },
+    {
+      "network": "pgrmWeakTailVowel",
+      "direction": "inverse",
+      "results": {
+        "*ai": [
+          "ai"
+        ],
+        "*a*i": [],
+        "*ī*n*i*z": [
+          "īniz"
+        ],
+        "*ī*n*ą": []
+      }
+    },
+    {
+      "network": "pgrmInputTailVowel",
+      "direction": "forward",
+      "results": {
+        "aizōz": [
+          "*ai*z*ō*z"
+        ],
+        "izōz": [
+          "*i*z*ō*z"
+        ],
+        "aizôz": []
+      }
+    },
+    {
+      "network": "pgrmWord",
+      "direction": "forward",
+      "results": {
+        "gód": [
+          "*g*ó*d"
+        ],
+        "gòd": [
+          "*g*ò*d"
+        ],
+        "gód-anaz": [
+          "*g*ó*d*a*n*a*z"
+        ],
+        "gód--anaz": [],
+        "blákst": [],
+        "θánxtē": [
+          "*θ*á*n*x*t*ē"
+        ]
+      }
+    },
+    {
+      "network": "EnglishProtoInput",
+      "direction": "forward",
+      "results": {
+        "gai": [],
+        "ggai": [],
+        "g-géua": [],
+        "ɣó": [
+          "*ɣ*ó"
+        ],
+        "ᵘgód": [
+          "*ᵘ*g*ó*d"
+        ],
+        "ᶜgód": [
+          "*ᶜ*g*ó*d"
+        ],
+        "sáiwalōi": [],
+        "wúllôz": [
+          "*w*ú*l*l*ô*z"
+        ]
+      }
+    },
+    {
+      "network": "SC047ProtoInput",
+      "direction": "forward",
+      "results": {
+        "gai": [],
+        "ggai": [],
+        "g-géua": [],
+        "ɣó": [
+          "*ɣ*ó"
+        ],
+        "ᵘgód": [
+          "*ᵘ*g*ó*d"
+        ],
+        "ᶜgód": [
+          "*ᶜ*g*ó*d"
+        ],
+        "sáiwalōi": [
+          "*s*ái*w*a*l*ō*i"
+        ],
+        "wúllôz": [
+          "*w*ú*l*l*ô*z"
+        ],
+        "θínxaną": [
+          "*θ*í*n*x*a*n*ą"
+        ]
+      }
+    },
+    {
+      "network": "GermanSurface",
+      "direction": "forward",
+      "results": {
+        "pfat": [
+          "pfat"
+        ],
+        "apf": [
+          "apf"
+        ],
+        "a": [
+          "a"
+        ],
+        "pf": [],
+        "tttta": [],
+        "atttttta": [
+          "atttttta"
+        ]
+      }
+    },
+    {
+      "network": "OldEnglishSurface",
+      "direction": "forward",
+      "results": {
+        "ˈsċea": [
+          "ˈsċea"
+        ],
+        "sċ": [],
+        "ˈˈsċea": [],
+        "atttttta": [
+          "atttttta"
+        ]
+      }
+    },
+    {
+      "network": "EnglishProtoNative",
+      "direction": "forward",
+      "results": {
+        "gai": [
+          "*g*a*i",
+          "*g*ai"
+        ]
+      }
+    },
+    {
+      "network": "PGCellRaw",
+      "direction": "forward",
+      "results": {
+        "gai": [
+          "*g*ai"
+        ]
+      }
+    }
+  ],
+  "validation": {
+    "refresh": {
+      "commit": "97bdece6f5d886558b43a739cff96c34563e1355",
+      "source_changed": true,
+      "returncode": 0,
+      "receipt_sha256": "5beb269ccf53ed7f990304f2378fd497546ec2e770726fbb046751e2f2526ff9",
+      "stdout_summary": "CONTROL PLANE CLEAN"
+    },
+    "status": {
+      "commit": "97bdece6f5d886558b43a739cff96c34563e1355",
+      "source_changed": false,
+      "returncode": 0,
+      "receipt_sha256": "51f3b164a49b5d57ad12ea23338aac47633569da791e664dc97cdfe4d2f49667",
+      "stdout_summary": "STATUS OK (scientific/publication axes consistent; full validation must still be run)"
+    },
+    "serial": {
+      "commit": "658c2b36161ca89ce143830a79a7d1846cdb19d1",
+      "source_changed": false,
+      "returncode": 0,
+      "receipt_sha256": "d13331586616285bc69e479f741dc783928f54fbe86970696431f82761ed721d",
+      "stdout_summary": "2165 passed, 5 skipped, 10249 subtests passed in 456.77s (0:07:36)"
+    },
+    "exclusive": {
+      "commit": "658c2b36161ca89ce143830a79a7d1846cdb19d1",
+      "source_changed": false,
+      "returncode": 0,
+      "receipt_sha256": "20d18ae4e58b5d0d38b4dfd6cafdb3b84b376db6690b4ff5d6b42ed701ca0645",
+      "stdout_summary": "26 passed in 182.04s (0:03:02)"
+    },
+    "publication": {
+      "commit": "da9cf7a35c28bbcaace7f1373de918817d2b96e0",
+      "source_changed": true,
+      "returncode": 0,
+      "receipt_sha256": "ff1299c667074008c90aa2650ac928cf61dab550ec7374e94a39603c4edf416e",
+      "stdout_summary": "Generated /Users/nathanhill/code/capr/.capr-work/worktrees/phonotactic-publication/Germanic/docs/assembly/capr_book_draft_alpha_01.pdf"
+    }
+  },
+  "publication_pdftotext_layout_sha256": {
+    "Germanic/docs/assembly/capr_book_draft_alpha_01.pdf": "b98d2c323f8ed5077872c5733c6806f5fdf753e865cd00c76147c7e49e852acd",
+    "Germanic/docs/assembly/capr_book_intro_alpha_01.pdf": "89e8e930a7df805aca82544b3aa35f1cae445bf68737b34a353b521853f55c73",
+    "Germanic/docs/assembly/lexical_volume_alpha_01.pdf": "0f93a9801eebc9ac7e29d1552cd7afc48a74266fb93c7147b993405b680182d2",
+    "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.pdf": "c4a932d6d83cfe19400b385df40c5ec01359bb43049bc36e1dd9c1469291df16"
+  },
+  "companion_pdftotext_sha256": {
+    "A": "9cec1bd5830017dbdb5163431493e65670f7658ba085b763953931247f889a06",
+    "B2": "7109a342d5a8e0336fa6959d541b355e92617890bb98a4c0e9293d710c39ad98"
+  }
+}
