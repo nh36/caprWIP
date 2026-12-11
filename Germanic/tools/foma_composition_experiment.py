@@ -21,6 +21,38 @@ SOURCE = Path("/usr/app/fsts/germanic.txt")
 SANDBOX = SOURCE.with_name("old_english_sandbox.txt")
 BUNDLE = "EnglishProtoToOE"
 CORE = "OldEnglishCore"
+PRODUCTION = frozenset(Path(f"{name}.bin") for name in
+                       ("old_english", "english", "dutch", "german"))
+APPLICATION = frozenset(Path("germanic-model-bins") / name for name in
+                        ("old_english_A.bin", "old_english_B2.bin",
+                         "english.bin", "dutch.bin", "german.bin"))
+INVENTORIES = ("production", "stages", "canonical", "research", "marker")
+SPECIAL_SIGMA = (b"@_EPSILON_SYMBOL_@", b"@_UNKNOWN_SYMBOL_@", b"@_IDENTITY_SYMBOL_@")
+
+
+def expected_exports(inventory, source=None):
+    if inventory in ("research", "marker"):
+        return {Path("unrestricted.bin" if inventory == "research" else "marker.bin")}
+    if inventory == "production":
+        return PRODUCTION
+    if inventory not in ("stages", "canonical"):
+        raise ValueError(f"unknown export inventory: {inventory}")
+    from oe_pipeline import parse_stages
+    from capr_runtime import layout
+
+    stages = {Path(stage.snapshot_bin) for stage in parse_stages(source or layout().germanic_fst)
+              if stage.kind == "named"}
+    return PRODUCTION | stages | (APPLICATION if inventory == "canonical" else set())
+
+
+def validate_inventory(root, expected):
+    actual = {p.relative_to(root) for pattern in ("*.bin", "germanic-model-bins/*.bin")
+              for p in root.glob(pattern)}
+    if not expected or actual != expected:
+        raise ValueError(f"{root}: missing {sorted(expected - actual)}; "
+                         f"unexpected {sorted(actual - expected)}")
+    if any(not (root / path).is_file() or (root / path).is_symlink() for path in actual):
+        raise ValueError(f"{root}: exports must be regular files")
 
 
 def compose(parts):
@@ -85,12 +117,20 @@ def prototype(source, strategy, checkpoints):
     return replace_definition(text, CORE, f"define {CORE} {expr};")
 
 
+def network_header(stream, path):
+    if (stream.readline() != b"##foma-net 1.0##\n"
+            or stream.readline() != b"##props##\n"):
+        raise ValueError(f"unsupported Foma header: {path}")
+    props = stream.readline().split()
+    if (len(props) != 13 or any(not re.fullmatch(rb"-?\d+", item) for item in props[:-1])
+            or int(props[0]) not in (1, 2) or int(props[1]) <= 0 or int(props[2]) <= 0):
+        raise ValueError(f"invalid Foma properties: {path}")
+    return props
+
+
 def bin_info(path):
     with gzip.open(path, "rb") as stream:
-        if not (stream.readline().startswith(b"##foma-net ")
-                and stream.readline() == b"##props##\n"):
-            raise ValueError(f"invalid Foma network: {path}")
-        props = stream.readline().split()
+        props = network_header(stream, path)
         digest = hashlib.sha256(b" ".join(props[:-1]))
         for data in iter(lambda: stream.read(1024 * 1024), b""):
             digest.update(data)
@@ -98,76 +138,115 @@ def bin_info(path):
             "bytes": path.stat().st_size, "normalized_sha256": digest.hexdigest()}
 
 
-def paired_graph_digest(path):
-    """Canonical BFS of the reachable deterministic paired-label graph."""
+def paired_graph_digest(path, *, validate_only=False):
+    """Validate one compiled graph; optionally hash its canonical BFS."""
     with gzip.open(path, "rb") as stream:
-        stream.readline()
-        stream.readline()
-        props = stream.readline().split()
+        props = network_header(stream, path)
+        arc_count, state_count = int(props[1]), int(props[2])
         if stream.readline() != b"##sigma##\n":
             raise ValueError(f"missing Foma sigma: {path}")
         sigma = {}
+        seen_symbols = set()
         for line in stream:
             if line == b"##states##\n":
                 break
             number, symbol = line.rstrip(b"\n").split(b" ", 1)
-            sigma[int(number)] = symbol
+            number = int(number)
+            if number < 0 or number in sigma or not symbol or symbol in seen_symbols:
+                raise ValueError(f"invalid Foma sigma: {path}")
+            if (number < len(SPECIAL_SIGMA) and symbol != SPECIAL_SIGMA[number]
+                    or symbol in SPECIAL_SIGMA and number != SPECIAL_SIGMA.index(symbol)):
+                raise ValueError(f"invalid reserved Foma label: {path}")
+            symbol.decode("utf-8")
+            sigma[number] = symbol
+            seen_symbols.add(symbol)
+        else:
+            raise ValueError(f"missing Foma state section: {path}")
         symbols = sorted(sigma.values())
-        ranks = {number: symbols.index(symbol) for number, symbol in sigma.items()}
+        by_symbol = {symbol: rank for rank, symbol in enumerate(symbols)}
+        ranks = {number: by_symbol[symbol] for number, symbol in sigma.items()}
         width = len(symbols)
-        offsets, labels, targets = array("I"), array("I"), array("I")
-        finals = bytearray()
+        starts = array("I", [0]) * state_count
+        ends = array("I", [0]) * state_count
+        labels, targets = array("I"), array("I")
+        finals = bytearray([255]) * state_count
+        state = None
+        seen_labels = set()
+        empty_state = False
+        records = 0
         for line in stream:
-            parts = list(map(int, line.split()))
-            if parts[0] == -1:
+            if line == b"-1 -1 -1 -1 -1\n":
                 break
-            if len(parts) >= 4:
+            records += 1
+            parts = list(map(int, line.split()))
+            if len(parts) in (4, 5):
+                if state is not None:
+                    ends[state] = len(labels)
                 state, final = parts.pop(0), parts.pop()
-                if state != len(finals) or final not in (0, 1):
-                    raise ValueError(f"unexpected Foma state record: {line!r}")
-                offsets.append(len(labels))
-                finals.append(final)
+                if not 0 <= state < state_count or finals[state] != 255 or final not in (0, 1):
+                    raise ValueError(f"{path}: unexpected Foma state record: {line!r}")
+                starts[state] = len(labels)
+                finals[state] = final
+                seen_labels.clear()
+                empty_state = parts == [-1, -1]
+                if empty_state:
+                    continue
+            elif len(parts) not in (2, 3) or state is None or empty_state:
+                raise ValueError(f"unexpected Foma arc record: {line!r}")
             upper, dest = parts[0], parts[-1]
             lower = parts[1] if len(parts) == 3 else upper
-            if dest >= 0:
-                labels.append(ranks[upper] * width + ranks[lower])
-                targets.append(dest)
-        offsets.append(len(labels))
-        if (len(finals), len(labels)) != (int(props[2]), int(props[1])):
+            if (not 0 <= dest < state_count or upper not in ranks or lower not in ranks
+                    or (props[0] == b"1" and upper != lower)):
+                raise ValueError(f"invalid Foma arc: {line!r}")
+            label = ranks[upper] * width + ranks[lower]
+            if label in seen_labels:
+                raise ValueError(f"nondeterministic paired-label graph: {path}")
+            seen_labels.add(label)
+            labels.append(label)
+            targets.append(dest)
+        else:
+            raise ValueError(f"missing Foma state terminator: {path}")
+        if stream.readline() != b"##end##\n" or stream.read(1):
+            raise ValueError(f"expected exactly one Foma network: {path}")
+        if state is not None:
+            ends[state] = len(labels)
+        if 255 in finals or (len(labels), records + 1, sum(finals)) != (
+            arc_count, int(props[3]), int(props[4])
+        ):
             raise ValueError(f"incomplete Foma graph: {path}")
     digest = hashlib.sha256(json.dumps([symbol.hex() for symbol in symbols]).encode())
     queue, numbers = array("I", [0]), array("i", [-1]) * len(finals)
     numbers[0] = 0
     for state in queue:
-        arcs = sorted(zip(labels[offsets[state]:offsets[state + 1]],
-                          targets[offsets[state]:offsets[state + 1]]))
+        if validate_only:
+            for index in range(starts[state], ends[state]):
+                target = targets[index]
+                if numbers[target] == -1:
+                    numbers[target] = len(queue)
+                    queue.append(target)
+            continue
+        arcs = sorted(zip(labels[starts[state]:ends[state]], targets[starts[state]:ends[state]]))
         digest.update(struct.pack(">BI", finals[state], len(arcs)))
-        previous = -1
         for label, target in arcs:
-            if label == previous:
-                raise ValueError(f"nondeterministic paired-label graph: {path}")
             if numbers[target] == -1:
                 numbers[target] = len(queue)
                 queue.append(target)
             digest.update(struct.pack(">II", label, numbers[target]))
-            previous = label
     if len(queue) != len(finals):
         raise ValueError(f"unreachable Foma states: {path}")
     return digest.hexdigest()
 
 
-def compare_exports(before, after):
-    def paths(root):
-        return {p.relative_to(root) for pattern in ("*.bin", "germanic-model-bins/*.bin")
-                for p in root.glob(pattern)}
-
-    exports = paths(before)
-    if not exports or exports != paths(after):
-        raise ValueError(f"different export inventories: {sorted(exports ^ paths(after))}")
+def compare_exports(before, after, expected):
+    validate_inventory(before, expected)
+    validate_inventory(after, expected)
     result = {}
-    for path in sorted(exports):
+    for path in sorted(expected):
+        if (before / path).samefile(after / path):
+            raise ValueError(f"comparison requires independent files: {path}")
         old, new = bin_info(before / path), bin_info(after / path)
         if old["normalized_sha256"] == new["normalized_sha256"]:
+            paired_graph_digest(before / path, validate_only=True)
             proof = "serialized"
         else:
             old["paired_graph_sha256"] = paired_graph_digest(before / path)
@@ -224,17 +303,21 @@ def main():
     mode.add_argument("--research", action="store_true")
     mode.add_argument("--lookup", type=Path, metavar="INVERSE_QUERIES_JSON")
     mode.add_argument("--compare", type=Path, nargs=2, metavar=("BEFORE", "AFTER"))
+    parser.add_argument("--inventory", choices=INVENTORIES, help="expected --compare export set")
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--source", type=Path, default=SOURCE)
+    parser.add_argument("--source", type=Path)
     args = parser.parse_args()
     if args.compare:
         if args.strategy:
             parser.error("--compare is not a compilation strategy")
-        result = compare_exports(*args.compare)
+        result = compare_exports(*args.compare, expected_exports(args.inventory or "canonical",
+                                                                 args.source))
         print(json.dumps(result, sort_keys=True))
         if any(record["proof"] == "different" for record in result.values()):
             raise SystemExit(1)
         return
+    if args.inventory:
+        parser.error("--inventory requires --compare")
     if args.lookup:
         if args.strategy:
             parser.error("--lookup is not a compilation strategy")
@@ -242,6 +325,9 @@ def main():
         return
     if args.strategy is None:
         parser.error("select a compilation strategy or --lookup")
+    if args.out and (args.out.exists() or args.out.is_symlink()):
+        parser.error("compilation --out must be a new directory")
+    args.source = args.source or SOURCE
     if args.research and args.strategy not in ("reference", "lazy"):
         parser.error("--research needs reference or lazy")
     if args.strategy == "reuse" and not args.stages:
@@ -283,14 +369,12 @@ def main():
         usage = resource.getrusage(resource.RUSAGE_CHILDREN)
         if status or diagnostics:
             raise SystemExit(f"Foma failed ({status}): {''.join(diagnostics)}")
+        inventory = "research" if args.research else "marker" if marker else (
+            "stages" if args.stages else "production")
+        validate_inventory(directory, expected_exports(inventory, args.source))
         bins = {p.name: bin_info(p) for p in sorted(directory.glob("*.bin"))}
-        if len(bins) != (1 if args.research or marker else 126 if args.stages else 4):
-            raise SystemExit(f"unexpected number of exports: {len(bins)}")
-        empty = sorted(name for name, info in bins.items() if not info["arcs"])
-        if empty:
-            raise SystemExit(f"empty exports: {', '.join(empty)}")
         if args.out:
-            args.out.mkdir(parents=True, exist_ok=True)
+            args.out.mkdir(parents=True)
             for name in bins:
                 shutil.move(directory / name, args.out / name)
         print(json.dumps({
