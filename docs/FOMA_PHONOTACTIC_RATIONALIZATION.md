@@ -73,6 +73,12 @@ in the explanatory īn-stem comment, not in the grammar. The old prefix
 experiment's raw-text scan therefore overapproximated cache invalidation;
 its transitive route through that comment is not an executable dependency.
 
+`PGmcStarGraveVowel` is used by the SC037 historical controls even though
+production does not instantiate it by name. `EnglishStarFricative`,
+`EnglishStarConsonantNoLabial`, and `EnglishStarCoronal` have no executable
+consumers found in the tracked Foma, tools or tests; they were retained
+rather than treating a reference audit as authority to retire an identifier.
+
 ## Candidate selection
 
 | Candidate | Readability / expected construction gain | Main proof risk |
@@ -129,3 +135,40 @@ from batches. The opt-in experiment does not add a compilation, subprocess
 sweep, fixture or concurrency change to normal pytest. The two adapted
 historical source guards still assert their original exact conditions after
 checking the precisely pinned grammar delta.
+
+## Exact equivalence observed
+
+| Independent networks | Normalized serialization | Identical paired-label graph |
+|---|---:|---:|
+| 176 foundational relations | 146 | 30 |
+| 131 canonical exports (including application A/B2) | 129 | 2 |
+
+No named relation changed state or arc count. Examples: residual-plus-general
+onset `44/98`, complex coda `83/178`, weak tail `114/172`, native English
+`694/4182`, productive `PGCellRaw` `252/1922`, English gate `1313/8612`,
+and SC047 gate `1353/8884` (states/arcs). The canonical trace body hash is
+`3bea92502a5d9d4e38730ab5bb4aee01446751cd32d52c306705814dea37deb8`
+in both revisions (404 entries, 122 checkpoints). The new A/B2 capture
+differs only in `fst_sha256`; both application graphs and all recorded
+corpus, paradigm and control results are unchanged. The frozen production
+baseline is still 404 accepted, 396 matched, eight mismatched and zero
+ambiguous.
+
+72 paired forward/inverse probes cover tokenization, stress, both admission
+gates and daughter filters. Native `gai` has both `*g*a*i` and `*g*ai`;
+the final English gate rejects it instead of using the singleton productive
+analysis. The weak tail accepts atomic `ai` and rejects inverse `*a*i`;
+`aizōz` is accepted only by the input-tail extension. `nxwst` and `ngj`
+round-trip; their excluded neighbors do not. `gód-anaz` is admitted,
+`gód--anaz` is not, and Old English `ˈsċea` is admitted without admitting
+a second stress marker.
+
+Canonical regeneration changed provenance, not the frozen baselines or
+interaction matrix outcomes. The first strict serial run on `da9cf7a3`
+reported one failure: its immediate parent was intentionally an intermediate
+source-review commit with an outdated generated trace. The automatic
+historical guard stays unchanged. Running
+`incremental_regression.py --reference a2321b7fe96be8b4f1f54c0f90891d4b2b5b57b7 --fail-on-change --no-refresh`
+on `da9cf7a3` compared the two authenticated source-and-trace states with no
+Foma invocations and found no changes across the 404 entries or 122
+checkpoints. The next strict run has a valid immediate predecessor as well.
