@@ -55,15 +55,15 @@
 
 ## Reader-facing example rows by role
 
-- `diagnostic_comparator`: 310
+- `diagnostic_comparator`: 311
 - `example_input`: 58
 - `expected_output`: 54
 - `model_stage`: 149
-- `notation_or_segment`: 1275
+- `notation_or_segment`: 1277
 - `yielded_output`: 49
 
-- Reader-facing include_in_example_index=yes: 620
-- Reader-facing include_in_example_index=no: 1275
+- Reader-facing include_in_example_index=yes: 621
+- Reader-facing include_in_example_index=no: 1277
 
 ## Print-unique entry audit
 
@@ -178,7 +178,7 @@
 
 ### Included rows by role
 
-- `diagnostic_comparator`: 310
+- `diagnostic_comparator`: 311
 - `example_input`: 58
 - `expected_output`: 54
 - `model_stage`: 149
@@ -191,7 +191,7 @@
 - `goth`: 16
 - `lat`: 1
 - `nsgmc`: 5
-- `oe`: 120
+- `oe`: 121
 - `ofris`: 3
 - `ohg`: 10
 - `on`: 15
@@ -204,11 +204,11 @@
 
 ### Included rows by main-index overlap
 
-- `no`: 461
+- `no`: 462
 - `yes`: 159
 
 - Included whole-form rows with asterisks: 443
-- Included whole-form rows without asterisks: 177
+- Included whole-form rows without asterisks: 178
 - Included rows inferred_language=oe with leading asterisk: 20
 - Included rows inferred_language=pgmc but OE-output-like form shape: 31
 
@@ -251,11 +251,11 @@ _None._
 
 ## Reader-facing example rows (sample)
 
-- `*tor` (ohg, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1012)
-- `*dorą` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1018)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1028)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1028)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1029)
-- `*ǭ` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1029)
-- `*ô` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1030)
-- `*wullō` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1035)
+- `*tor` (ohg, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1006)
+- `*dorą` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1012)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1022)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1022)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1023)
+- `*ǭ` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1023)
+- `*ô` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1024)
+- `*wullō` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1029)

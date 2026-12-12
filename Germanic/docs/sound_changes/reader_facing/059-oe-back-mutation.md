@@ -34,9 +34,7 @@ define OEBackMutation FootCtx([
     {*æ} -> {*ea} || .#. OEAnyConsonant* _
         EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
-]) .o. Ctx([
-    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
+    {*é} -> {*éo}, {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
     {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);

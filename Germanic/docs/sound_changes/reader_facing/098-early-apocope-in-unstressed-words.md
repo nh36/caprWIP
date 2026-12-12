@@ -47,13 +47,15 @@ later northern loss of stressed-monosyllabic final \emph{z}
 ([@RingeTaylor2014, pp. 41--42, 55, 57--58]).
 
 The staged strong contexts retain the high vowel in the histories of
-*ġiest* 'guest' and *fȳr* 'fire'. A weak-final and context yields *and* 'and', whereas
-the proposed proclitic context retains the vowel in *ymbe* through the
-later apocope corridor. The right-boundary annotation is removed only
-after [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope) has had the
-opportunity to apply. These controls implement the defended exceptionless
-account; they do not claim direct observation of prehistoric sentence
-stress or lexical optionality ([@RingeTaylor2014, pp. 55, 57--58]).
+*ġiest* 'guest' and *fȳr* 'fire'. The weak-final assay for *and* 'and'
+shows loss, whereas the proposed proclitic history of *ymbe* 'around'
+requires later retention ([@RingeTaylor2014, pp. 55, 57--58]). The
+annotation changes sides here so that it can distinguish those paths
+through [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope). That is
+the intended use, not a result of the full current cascade: an
+intervening segment filter rejects the relocated nonfinal mark before
+[SC063 OEHighVowelApocope](#rule-OEHighVowelApocope) can use or remove
+it. The weak-final and citation paths do not carry that mark.
 
 The corresponding English realization of \emph{iu+w} belongs to
 [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not a late

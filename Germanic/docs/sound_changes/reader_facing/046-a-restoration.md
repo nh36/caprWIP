@@ -27,11 +27,11 @@ define OEARestorationRightContext [
 ```
 
 ```foma
-define OEARestoration [FootCtx((
+define OEARestoration [FootCtx([
     {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
-))] .o. [FootCtx((
+])] .o. [FootCtx([
     {*ǽ} -> {*à} || _ OEARestorationRightContext
-))];
+])];
 ```
 
 The working account requires a stressed short front target and a historically back following vowel; stress on the target must not be confused with stress or subsequent changes in the following vowel. Singleton examples are strongest. Geminates include both *crabba* 'crab' and *racca* 'sailyard ring' as positives and *tæppa* 'tap' as a substantive negative. Neither a blanket geminate ban nor a special ban on *pp* is established. Evidence for *sk* and *st* does not equally license every *sC*, and the very limited *fC* evidence is specifically questioned by Hogg. A few consonant-plus-liquid forms do not establish an unrestricted extension to that class [@Campbell1959, p. 61, §§158--159; @HoggGrammar2011, pp. 93--96, §§5.35--37; @RingeTaylor2014, pp. 189--192].

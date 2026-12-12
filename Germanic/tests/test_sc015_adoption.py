@@ -85,9 +85,10 @@ class SC015AdoptionTests(unittest.TestCase):
             self.assertEqual(old[name].body, new[name].body, name)
         self.assertNotIn("EnglishStarNonVelar", source)
         reader = (SC / "reader_facing/015-stressed-i-lowering.md").read_text()
-        block = next(block for block in re.findall(r"```foma\n(.*?)```", reader, re.S)
-                     if "define PNWGmcILowering " in block)
-        self.assertEqual(compact(parse_defines(block)["PNWGmcILowering"].body), compact(RULE))
+        from generate_registry_views import printed_foma_definitions
+
+        self.assertIn("PNWGmcILowering", printed_foma_definitions(
+            reader, parse_defines(FST.read_text())))
 
     def test_complete_census_and_exact_intermediate_changes(self):
         a, b = self.before["rows"], self.after["rows"]

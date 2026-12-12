@@ -80,24 +80,58 @@ and technical stress decoding remain separate operations.
 ## SC063. Quantitative deletion of short unstressed high vowels (`OEHighVowelApocope`) {#rule-OEHighVowelApocope}
 
 ```foma
+define HvdShortNucleus EnglishStarShortNucleus;
+```
+
+```foma
+define HvdLongNucleus [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];
+```
+
+```foma
+define HvdNucleus [HvdShortNucleus|HvdLongNucleus];
+```
+
+```foma
+define HvdHeavyGroup [
+    HvdLongNucleus OEAnyConsonant* | HvdShortNucleus OEAnyConsonant OEAnyConsonant+
+];
+```
+
+```foma
+define HvdInitialGroup [
+    HvdHeavyGroup | HvdShortNucleus OEAnyConsonant HvdNucleus OEAnyConsonant+
+];
+```
+
+```foma
+define HvdLaterGroup [
+    HvdHeavyGroup |
+    HvdShortNucleus OEAnyConsonant HvdShortNucleus OEAnyConsonant |
+    HvdShortNucleus OEAnyConsonant HvdHeavyGroup
+];
+```
+
+```foma
 define OEHighVowelApocope FootCtx([
     [{*i}|{*u}|{*y}|{*ų}] -> 0 ||
-        .#. OEAnyConsonant* HvI HvP* _
-        [.#. | OEAnyConsonant [HvL | HvS OEAnyConsonant [.#.|OEAnyConsonant]]]
+        .#. OEOnset HvdInitialGroup HvdLaterGroup* _
+        [.#. | OEAnyConsonant
+            [HvdLongNucleus | HvdShortNucleus OEAnyConsonant [.#.|OEAnyConsonant]]]
 ] .o. [{*ᶜ} -> 0]);
 ```
 
-Read `HvS` as a short nucleus, including the short diphthong class,
-and `HvL` as a long vowel, long diphthong, or trimoric \emph{*ô}.
-`HvV` means either. `HvH` recognizes a single heavy configuration:
+`HvdShortNucleus` includes the short diphthong class;
+`HvdLongNucleus` includes long vowels, long diphthongs, and trimoric
+\emph{*ô}. `HvdNucleus` means either.
+`HvdHeavyGroup` recognizes a single heavy configuration:
 a long nucleus with any number of following consonants (including none),
 or a short nucleus followed by at least two consonants.
 
-`HvI` admits an initial heavy configuration or a short nucleus,
+`HvdInitialGroup` admits an initial heavy configuration or a short nucleus,
 one consonant, either kind of nucleus, and at least one consonant.
-`HvP` admits each later group: a heavy configuration by itself, or a
+`HvdLaterGroup` admits each later group: a heavy configuration by itself, or a
 short nucleus and one consonant followed by either a short nucleus
-and one consonant or a heavy configuration. Thus `HvI` and `HvP`
+and one consonant or a heavy configuration. Thus the initial and later groups
 can span two nuclei; neither denotes a class of syllable nuclei.
 
 After those groups, the target may stand at the edge, or before a

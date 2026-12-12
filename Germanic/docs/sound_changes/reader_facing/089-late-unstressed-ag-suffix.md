@@ -12,13 +12,13 @@ These are the printed pages, not the PDF sheet labels.
 ## SC089. Late suffix consumer (`OELateUnstressedAgSuffix`) {#rule-OELateUnstressedAgSuffix}
 
 ```foma
-define OELateUnstressedAgSuffix (
+define OELateUnstressedAgSuffix [
     [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
     [{*g} -> {*ʝ} || EnglishStarVocalic OEAnyConsonant+ {*e} _ .#.]
     .o.
     [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
-);
+];
 ```
 
 The singleton consonant is a palatal fricative, not an early affricate

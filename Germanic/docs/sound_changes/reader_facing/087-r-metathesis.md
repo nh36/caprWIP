@@ -75,14 +75,10 @@ it does not delimit the whole historical phenomenon.
 
 ```foma
 define OERMetathesis [
-    {*r} {*e} -> {*e} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*u} -> {*u} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*i} -> {*i} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*o} -> {*o} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*a} -> {*a} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*é} -> {*é} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*ó} -> {*ó} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*á} -> {*á} {*r} || EnglishStarConsonant _ {*s} {*t}
+    {*r} {*e} -> {*e} {*r}, {*r} {*u} -> {*u} {*r}, {*r} {*i} -> {*i} {*r},
+    {*r} {*o} -> {*o} {*r}, {*r} {*a} -> {*a} {*r},
+    {*r} {*é} -> {*é} {*r}, {*r} {*ó} -> {*ó} {*r}, {*r} {*á} -> {*á} {*r}
+        || EnglishStarConsonant _ {*s} {*t}
 ];
 ```
 

@@ -5,45 +5,25 @@
 The rule contracts selected vowel pairs, including those left by
 [SC085 OEHLoss](#rule-OEHLoss).
 
+The first five lines pair coalescence of identical short vowels with absorption by the corresponding long monophthong. The acute long vowels have their own absorbing correspondences. The final five lines show the restricted pairings with broken nuclei.
+
 ```foma
 define OEContraction [
-    {*īo} {*a} -> {*īo},
-    {*īo} {*æ} -> {*īo},
-    {*éo} {*a} -> {*ḗo},
-    {*ḗo} {*a} -> {*ḗo},
-    {*éa} {*a} -> {*ḗa},
-    {*ḗa} {*a} -> {*ḗa},
-    {*eo} {*æ} -> {*ēo},
-    {*ēo} {*æ} -> {*ēo},
-    {*éo} {*æ} -> {*ḗo},
-    {*ḗo} {*æ} -> {*ḗo},
-    {*a} {*a} -> {*ā},
-    {*e} {*e} -> {*ē},
-    {*i} {*i} -> {*ī},
-    {*o} {*o} -> {*ō},
-    {*u} {*u} -> {*ū},
-    {*ea} {*a} -> {*ēa},
-    {*ēa} {*a} -> {*ēa},
-    {*eo} {*a} -> {*ēo},
-    {*ēo} {*a} -> {*ēo},
-    {*eo} {*o} -> {*ēo},
-    {*ēo} {*o} -> {*ēo},
-    {*éo} {*o} -> {*ḗo},
-    {*ḗo} {*o} -> {*ḗo},
-    {*ā} {*a} -> {*ā},
-    {*ā} {*e} -> {*ā},
-    {*ē} {*a} -> {*ē},
-    {*ē} {*e} -> {*ē},
-    {*ḗ} {*a} -> {*ḗ},
-    {*ḗ} {*e} -> {*ḗ},
-    {*ī} {*a} -> {*ī},
-    {*ī} {*e} -> {*ī},
-    {*ḯ} {*a} -> {*ḯ},
-    {*ḯ} {*e} -> {*ḯ},
-    {*ō} {*a} -> {*ō},
-    {*ō} {*e} -> {*ō},
-    {*ū} {*a} -> {*ū},
-    {*ū} {*e} -> {*ū}
+
+    [{*a} {*a} | {*ā} [{*a}|{*e}]] -> {*ā},
+    [{*e} {*e} | {*ē} [{*a}|{*e}]] -> {*ē},
+    [{*i} {*i} | {*ī} [{*a}|{*e}]] -> {*ī},
+    [{*o} {*o} | {*ō} [{*a}|{*e}]] -> {*ō},
+    [{*u} {*u} | {*ū} [{*a}|{*e}]] -> {*ū},
+    {*ḗ} [{*a}|{*e}] -> {*ḗ},
+    {*ḯ} [{*a}|{*e}] -> {*ḯ},
+
+
+    [{*eo}|{*ēo}] [{*a}|{*æ}|{*o}] -> {*ēo},
+    [{*éo}|{*ḗo}] [{*a}|{*æ}|{*o}] -> {*ḗo},
+    [{*ea}|{*ēa}] {*a} -> {*ēa},
+    [{*éa}|{*ḗa}] {*a} -> {*ḗa},
+    {*īo} [{*a}|{*æ}] -> {*īo}
 ];
 ```
 

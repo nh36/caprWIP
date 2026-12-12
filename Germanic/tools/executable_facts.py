@@ -40,11 +40,26 @@ FST_REL = "Germanic/fsts/germanic.txt"
 # A '#' that is not part of the .#. word-boundary symbol starts a comment.
 _COMMENT_RE = re.compile(r"(?<!\.)#(?!\.)")
 _DEFINE_RE = re.compile(r"\bdefine\s+([A-Za-z][A-Za-z0-9_]*)")
+_PAREN_TOKEN = re.compile(
+    r'\.\#\.?|#[^\n]*|%[\s\S]|"(?:\\.|[^"\\])*"|{[^}]*}|'
+    r'[A-Za-z_][A-Za-z_0-9]*\(|(?P<optional>\()'
+)
 
 # A source anchor with no line number in it: the stable form that may be
 # stored. Anything matching _LINE_REF is display-only.
 STABLE_ANCHOR_RE = re.compile(r"^define\s+[A-Za-z][A-Za-z0-9_]*$")
 LINE_REF_RE = re.compile(r"\(\s*line\s+\d+\s*\)|\blines?\s+\d+", re.I)
+
+
+def regex_parentheses(text: str) -> list[tuple[int, int]]:
+    """Locate bare optionality operators, not literals, comments or calls."""
+    positions = []
+    for token in _PAREN_TOKEN.finditer(text):
+        if token.lastgroup == "optional":
+            start = token.start()
+            positions.append((text.count("\n", 0, start) + 1,
+                              start - text.rfind("\n", 0, start)))
+    return positions
 
 
 @dataclass(frozen=True)

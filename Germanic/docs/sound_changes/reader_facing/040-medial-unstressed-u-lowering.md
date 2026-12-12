@@ -2,8 +2,44 @@
 
 ## SC040. Lowering of medial unstressed \emph{*u} (`OEMedUnstressedULowering`) {#rule-OEMedUnstressedULowering}
 
+The first two definitions group the intermediate marker-delimited units: `MPH` and `MPL` are the computed heavy and light configurations, and `MPS` admits either. `MPAccent` selects a closed short vowel after the initial and intervening groups. The outer operation computes, uses, then clears temporary prominence.
+
 ```foma
-define OEMedUnstressedULowering [MPFoot .o. MPULower .o. MPDecode];
+define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
+```
+
+```foma
+define MedialFollowingFoot [MPH [0 | MPL] | MPL];
+```
+
+```foma
+define MPAccent [
+    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
+        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
+];
+```
+
+```foma
+define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+```
+
+```foma
+define OELowerUnmarkedMedialU FootCtx([
+    {*u} -> {*o} || [EnglishStarVocalic - [{*u}|{*ū}|{*ú}|{*ù}]]
+        OEAnyConsonant+ _ [OEAnyConsonant - {*m}]
+]);
+```
+
+```foma
+define OEClearMedialProminence Ctx([
+    {*à}->{*a}, {*è}->{*e}, {*ì}->{*i}, {*ò}->{*o}, {*ù}->{*u}
+]);
+```
+
+```foma
+define OEMedUnstressedULowering [
+    OEMarkMedialProminence .o. OELowerUnmarkedMedialU .o. OEClearMedialProminence
+];
 ```
 
 Medial unstressed \emph{*u} lowers to \emph{*o} in the later Old

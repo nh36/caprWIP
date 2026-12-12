@@ -442,16 +442,8 @@ permission to erase those differences
 
 ```foma
 define PNWGmcILowering Ctx([
-    {*i} -> {*e} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}],
-    {*í} -> {*é} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}]
+    {*i} -> {*e}, {*í} -> {*é} ||
+        .#. EnglishStarConsonant* _ [{*z} [EnglishStarConsonant | .#.] | {*s} {*t} | {*r}]
 ]);
 ```
 

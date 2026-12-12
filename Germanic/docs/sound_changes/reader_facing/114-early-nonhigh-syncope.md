@@ -196,8 +196,7 @@ The earlier proxy's apparent dependency on grave removal did not date a universa
 ```foma
 define OENonHighSyn [FootCtx([
     [{*a}|{*æ}|{*e}] -> 0 ||
-        .#. OEAnyConsonant* EnglishStarVocalic
-        [OEAnyConsonant+ EnglishStarVocalic]* OEAnyConsonant+
+        .#. OEOnset [EnglishStarVocalic OEAnyConsonant+]+
         _ OEAnyConsonant EnglishStarVocalic
         [OEAnyConsonant|EnglishStarVocalic|{*ô}]* .#.
 ])] .o. OESecondaryFrontDecode;

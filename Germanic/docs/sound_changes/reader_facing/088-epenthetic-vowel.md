@@ -3,6 +3,12 @@
 ## SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel}
 
 ```foma
+define OEEpentheticInsertion [
+    {*r} -> {*E} {*r} || OEAnyConsonant+ _ .#.
+];
+```
+
+```foma
 define OEEpentheticVowel OEEpentheticInsertion
     .o. OEEpentheticBackShift
     .o. OEEpentheticFront

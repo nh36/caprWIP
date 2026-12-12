@@ -17,6 +17,7 @@ adjudications (see Germanic/docs/RESEARCH_ADJUDICATION_PROTOCOL.md):
 """
 
 import csv
+import sys
 import unittest
 from pathlib import Path
 
@@ -39,6 +40,17 @@ SC_REGISTRY = SC_DOCS / "registry" / "sc_registry.tsv"
 GRAPH_DIR = SC_DOCS / "order_tests" / "chronology_graph"
 EDGES = GRAPH_DIR / "first_break_edges.tsv"
 NODES = GRAPH_DIR / "first_break_nodes.tsv"
+
+
+def test_foma_optional_regex_material_is_explicit():
+    sys.path.insert(0, str(GERMANIC / "tools"))
+    from executable_facts import FST, regex_parentheses
+
+    text = 'define Wrap(T) Wrap([0 | T]); # (comment)\nregex {"("} "(" %( .#. (a);\n'
+    assert regex_parentheses(text) == [(2, text.splitlines()[1].index("(a)") + 1)]
+    assert regex_parentheses("define A Wrap((T));") == [(1, 15)]
+    positions = regex_parentheses(FST.read_text(encoding="utf-8"))
+    assert not positions, f"Use [0 | expression] for Foma optionality at {positions}"
 
 VERDICT_VOCABULARY = (
     "RETAIN",

@@ -88,7 +88,7 @@ def test_corrected_component_and_wrapper_pass_the_unchanged_formal_gate(report):
 def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
     """The archived proof covers decoded inputs, not arbitrary carrier-bearing probes."""
     from test_sc044_adjudication import before_sc044_adoption
-    from test_sc047_adjudication import before_foma_elegance
+    from test_sc047_adjudication import before_foma_elegance, before_formal_correctness
     from test_rainbow_stress_domains import before_joint_adoption
     from executable_facts import parse_defines
     from oe_pipeline import parse_stages
@@ -99,7 +99,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         certified = parse_defines(archive.extractfile(snapshot).read().decode())
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
     previous = before_sc044_adoption(current)
-    before_elegance = before_foma_elegance(current)
+    before_elegance = before_foma_elegance(before_formal_correctness(current))
     names = ["MP" + suffix for suffix in (
         "C", "V", "VStart", "Short", "Long", "Prefix", "L", "H", "S",
         "First", "Rest", "Syll", "Accent", "Unsyll", "Foot", "Decode", "ULower")]

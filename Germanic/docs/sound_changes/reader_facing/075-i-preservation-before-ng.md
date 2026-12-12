@@ -4,10 +4,16 @@
 
 The following rule reverses the lowering before \emph{*ng}.
 
+Here the operation raises e to i before ng. The legacy stage name is retained for cross-references; it does not describe the direction of the mapping.
+
 ```foma
-define OEMedUnstressedILowering Ctx([
+define OERaiseEBeforeNg Ctx([
     {*e} -> {*i} || _ {*n} {*g}
 ]);
+```
+
+```foma
+define OEMedUnstressedILowering OERaiseEBeforeNg;
 ```
 
 The rule restores \emph{*i} before \emph{*ng}, preventing the broader lowering from producing the wrong medial vowel in forms such as *sċilling* ‘shilling’.

@@ -49,8 +49,7 @@ implements the regular singleton history
 
 ```foma
 define OEEwLongDiphthong Ctx([
-    {*i} {*w} {*w} -> {*iu} {*w} || _ {*j},
-    {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
+    {*i} {*w} {*w} -> {*iu} {*w}, {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
 ]);
 ```
 

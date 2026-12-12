@@ -17,14 +17,35 @@ later boundary of the merger.
 
 ## SC072. Shortening of unstressed long vowels (`OEUnstressedLongVowelShortening`) {#rule-OEUnstressedLongVowelShortening}
 
+Read the four operations in order. The middle two guard against matching a long monophthong spelling inside a marked diphthong. The last states four exact correspondences under one preceding nucleus and consonant run. It does not include plain long o.
+
 ```foma
-define OEUnstressedLongVowelShortening FootCtx(OEUnstressedLongVowelShortening1
-    .o. OEUnstressedLongVowelShortening2
-    .o. OEUnstressedLongVowelShortening3
-    .o. OEUnstressedLongVowelShortening5
-    .o. OEUnstressedLongVowelShortening6
-    .o. OEUnstressedLongVowelShortening7
-    .o. OEUnstressedLongVowelShortening8);
+define OEShortenLongA [{*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _];
+```
+
+```foma
+define OEShortenLongE [
+    {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [a | o]] | .#.]
+];
+```
+
+```foma
+define OEShortenLongI [
+    {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [e | o]] | .#.]
+];
+```
+
+```foma
+define OEShortenWithoutOffglideGuard [
+    {*ū} -> {*u}, {*ǣ} -> {*æ}, {*ǭ} -> {*æ}, {*ô} -> {*a}
+        || EnglishStarVocalic OEAnyConsonant+ _
+];
+```
+
+```foma
+define OEUnstressedLongVowelShortening FootCtx(
+    OEShortenLongA .o. OEShortenLongE .o. OEShortenLongI .o. OEShortenWithoutOffglideGuard
+);
 ```
 
 An earlier medial component is separately realized in

@@ -118,6 +118,7 @@ def before_conditioning_source():
 
 def before_conditioning_vocabulary(current):
     """Keep archived shape guards on the last pre-vocabulary source."""
+    current = before_formal_correctness(current)
     shapes = {
         "PGmcStarShortHighVowel": "3ec13c9f3487f37725a43fd5ecb4b4cfcffc6a9bbaab7438c041a0ba6dcc4661",
         "PWGmcUnprotectedPenult": "9e13cd7172e100a130407f6020f2b598a4943fc8108e3b48778e46d39c4d7f26",
@@ -138,6 +139,28 @@ def before_conditioning_vocabulary(current):
         else:
             del result[name]
     return result
+
+
+@functools.lru_cache(maxsize=1)
+def before_formal_correctness_source():
+    return parse_defines(subprocess.check_output(
+        ["git", "show", "cd2821f41be4c9a8720375f68ed1c51b573e3bf9:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+
+
+def before_formal_correctness(current):
+    """Verify the exact compiled-equivalent campaign delta before historical replay."""
+    before = before_formal_correctness_source()
+    delta = "\n".join(
+        f"{name}\t{current[name].definition_raw if name in current else '-'}"
+        for name in sorted(before.keys() | current.keys())
+        if name not in before or name not in current
+        or before[name].definition_raw != current[name].definition_raw
+    )
+    assert hashlib.sha256(delta.encode()).hexdigest() == (
+        "1e78a6af2acc50334095c400395003537afe5169a0bf6716e50888a2b0b018ef"
+    ), "Live definitions differ from the independently compared formal-correctness delta"
+    return before
 
 
 @functools.lru_cache(maxsize=1)

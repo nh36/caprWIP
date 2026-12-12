@@ -164,11 +164,11 @@ define AFOpaqueUm FootCtx(AFOpaqueFront .o. OEIUmlautRaising .o. OEIUmlautDiphth
     closeout_helpers = """
 define AFHvHeavy [OEHighVowelApocope .o. FootCtx([
     [{*i}|{*u}|{*y}|{*ų}] -> 0 ||
-    .#. OEAnyConsonant* HvH _ OEAnyConsonant EnglishStarVocalic
+    .#. OEAnyConsonant* HvdHeavyGroup _ OEAnyConsonant EnglishStarVocalic
 ])];
 define AFHvHap [OEHighVowelApocope .o. FootCtx([
     [{*i}|{*u}|{*y}|{*ų}] -> 0 ||
-    .#. OEAnyConsonant* HvH EnglishStarVocalic OEAnyConsonant+ _ .#.
+    .#. OEAnyConsonant* HvdHeavyGroup EnglishStarVocalic OEAnyConsonant+ _ .#.
 ])];
 define AFLClosed Ctx([
     {*i} -> 0 || [EnglishStarShortVowel|EnglishStarShortDiphthong]

@@ -43,7 +43,7 @@ define ProtoCodaCore [
     xm|xs|xt|xw|xz|zd|zj|zn|zw|θl|θr|θz|
     kkj|ldr|lgw|llj|ltj|ndj|ndl|ndr|ndz|ngj|ngr|ngw|nsz|ntr|nxst|rst|rwj|rxt|stj|stz|wwj|xtj|xtz|nxwst
 ];
-define ProtoCoda (0 | ProtoCodaCore | ProtoCodaCore ProtoCodaCore);
+define ProtoCoda [0 | ProtoCodaCore | ProtoCodaCore ProtoCodaCore];
 
 define ProtoStrongSyllable ProtoOnset ProtoNucleus ProtoCoda;
 
@@ -617,7 +617,7 @@ define OldEnglishSurfaceConsonant [
 define OldEnglishSurfaceStress [{ˈ}];
 define OldEnglishSurfaceOnset SurfaceEdge(OldEnglishSurfaceConsonant);
 define OldEnglishSurfaceCoda OldEnglishSurfaceOnset;
-define OldEnglishSurfaceSyllable (OldEnglishSurfaceStress | 0)
+define OldEnglishSurfaceSyllable [0 | OldEnglishSurfaceStress]
     OldEnglishSurfaceOnset OldEnglishSurfaceVowel OldEnglishSurfaceCoda;
 define OldEnglishSurface OldEnglishSurfaceSyllable+;
 
@@ -995,12 +995,12 @@ define EnglishInitialKnMarkers [
     {*g} {*n} -> {*Gn} || .#. _
 ];
 
-define OEJClusterCoalescence Ctx((
+define OEJClusterCoalescence Ctx([
     # *bj coalescence removed: BAllophony (*b→*β) + JLossAfterHeavy handle
     # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy.
     [{*g} {*j} -> {*ʤ}]
     .o. [{*k} {*j} -> {*ʧ}]
-));
+]);
 
 define EnglishEarlyPalatalisation [
     [{*s} {*k} -> {*ʃ} || _ EnglishStarFrontVowel]
@@ -1278,7 +1278,7 @@ define PGmcBAllophony Ctx([
 define EarlyGermanicConsonantPipeline PGmcGmSimplification; # capr:bundle
 
 define EnglishGhMarker [
-    {*x} -> {*GH} || EnglishStarVocalic _ ({*t} | {*d} | .#.)
+    {*x} -> {*GH} || EnglishStarVocalic _ [0 | {*t} | {*d} | .#.]
 ];
 
 define EnglishSilentInitialCleanup [
@@ -1291,12 +1291,12 @@ define EnglishGlideDeletion [
 ];
 
 define EnglishGhDeletion [
-    {*GH} -> 0 || EnglishStarVocalic _ ({*t} | {*d} | .#.)
+    {*GH} -> 0 || EnglishStarVocalic _ [0 | {*t} | {*d} | .#.]
 ];
 
 define EnglishRhoticWeakTail [{*ą} | {*ɔ̆}];
 
-define EnglishRhoticBreaking (
+define EnglishRhoticBreaking [
     # {*barwōn} (bier): smooth the {*rʋ} cluster into an ME /ɪə/ nucleus so later stages can drop /r/ normally.
     [{*æ} {*r} {*ʋ} -> {*ɪə} {*r}]
     .o.
@@ -1310,7 +1310,7 @@ define EnglishRhoticBreaking (
     [{*ɔː} {*r} {*d} EnglishRhoticWeakTail -> {*ɪə} {*r} {*d} EnglishRhoticWeakTail]
     .o.
     # {*burdiz}: rounded */ur/ before /d/ + high vowel becomes /ɜː/.
-    [{*ɔː} {*r} {*d} ({*i} | {*ī}) -> {*ɜː} {*r} {*d} ({*i} | {*ī})]
+    [{*ɔː} {*r} {*d} [0 | {*i} | {*ī}] -> {*ɜː} {*r} {*d} [0 | {*i} | {*ī}]]
     .o.
     # {*erθo}: map `{*rθ/ð}` to a single /ɜːθ/ branch and `{*rd}` to /ɜːd/ so no parallel outputs survive.
     [{*æ} {*r} {*θ} -> {*ɜː} {*θ}]
@@ -1318,7 +1318,7 @@ define EnglishRhoticBreaking (
     [{*æ} {*r} {*ð} -> {*ɜː} {*θ}]
     .o.
     [{*æ} {*r} {*d} -> {*ɜː} {*d}]
-);
+];
 
 # Proto-stage fronting/backing before Middle English developments.
 define EnglishProtoRhoticFronting [
@@ -1334,7 +1334,7 @@ define EnglishPreMEShortBackLowering [
 ];
 
 # Deterministic long-ō stage: targets for boot/foot/goose classes.
-define EnglishORaisedFront [{*ō} -> {*uː} || _ (EnglishStarNasal | {*l}) EnglishStarVocalic];
+define EnglishORaisedFront [{*ō} -> {*uː} || _ [0 | EnglishStarNasal | {*l}] EnglishStarVocalic];
 
 define EnglishORaisedClosed [{*ō} -> {*ʊ} || EnglishStarConsonant _ EnglishStarConsonant];
 
@@ -1345,7 +1345,7 @@ define EnglishOFrontContext EnglishORaisedFront
     .o. EnglishOFrontFallback;
 
 # Deterministic long-ū stage: house vs. oo contexts.
-define EnglishURaisedTargets [{*ū} -> {*aʊ} || _ ({*s} | {*n} | {*l} | .#.)];
+define EnglishURaisedTargets [{*ū} -> {*aʊ} || _ [0 | {*s} | {*n} | {*l} | .#.]];
 
 define EnglishUFrontFallback [{*ū} -> {*uː}];
 
@@ -1362,11 +1362,11 @@ define EnglishShortVowelContextual [
     {u} -> {ʊ} || _ EnglishStarVelarStop,
     {u} -> {ʊ} || _ {*z} EnglishStarVocalic,
     {u} -> {ʊ} || _ {*z} EnglishWeakTailContext,
-    {u} -> {ʊ} || _ ({*f} | {*s} | {*θ}) EnglishStarConsonant,
-    {u} -> {ʊ} || _ ({*f} | {*s} | {*θ}) .#.,
-    {u} -> {ʊ} || {*w} _ {*l} (EnglishStarConsonant | .#.),
+    {u} -> {ʊ} || _ [0 | {*f} | {*s} | {*θ}] EnglishStarConsonant,
+    {u} -> {ʊ} || _ [0 | {*f} | {*s} | {*θ}] .#.,
+    {u} -> {ʊ} || {*w} _ {*l} [0 | EnglishStarConsonant | .#.],
     {u} -> {ʊ} || {*w} _ {*l} EnglishWeakTailContext,
-    {e} -> {ɪ} || _ (EnglishStarNasal | EnglishStarLiquid) EnglishStarConsonant,
+    {e} -> {ɪ} || _ [0 | EnglishStarNasal | EnglishStarLiquid] EnglishStarConsonant,
     {e} -> {ɪ} || _ EnglishStarNasal .#.,
     {i} -> {ɪ} || _ EnglishStarConsonant,
     {i} -> {ɪ} || _ .#.
@@ -1380,7 +1380,7 @@ define EnglishShortVowelFallback [
 define EnglishLMEShortVowelSplit EnglishShortVowelContextual .o. EnglishShortVowelFallback;
 
 define EnglishStrutRescue [
-    {ʊ} -> {ʌ} || _ EnglishStarNasal (EnglishStarConsonant | .#.),
+    {ʊ} -> {ʌ} || _ EnglishStarNasal [0 | EnglishStarConsonant | .#.],
     {ʊ} -> {ʌ} || _ EnglishStarNasal EnglishWeakTailContext
 ];
 
@@ -1420,33 +1420,33 @@ define EnglishStarTailConsonant [
     EnglishStarLiquid
 ];
 
-define EnglishWeakTailReductions (
+define EnglishWeakTailReductions [
     {*a} -> {*ə} || _ .#.
-) .o. (
+] .o. [
     {*a} -> {*ə} || _ EnglishWeakTailContext
-) .o. (
+] .o. [
     {*ą} -> {*ə}
-) .o. (
+] .o. [
     {*ɔ̆} -> {*ə}
-);
+];
 
 define EnglishWeakTailSchwa [{*ə}];
 
-define EnglishWeakTailCleanup (
+define EnglishWeakTailCleanup [
     EnglishStarTailConsonant -> 0 || EnglishWeakTailSchwa _ .#.
-) .o. (
+] .o. [
     EnglishStarTailConsonant -> 0 || _ EnglishWeakTailSchwa .#.
-) .o. (
+] .o. [
     EnglishWeakTailSchwa -> 0 || _ .#.
-);
+];
 
 define EnglishWeakTailFinalDrop ["*" {ə} -> 0 || _ .#.];
 
-define EnglishNoFinalWeakTail ~[ ?* (EnglishTailConsonant | EnglishWeakTailSchwa) .#. ];
+define EnglishNoFinalWeakTail ~[?* [0 | EnglishTailConsonant | EnglishWeakTailSchwa] .#.];
 
 # Early Modern English post-vocalic /r/-loss.
 define EnglishPostVocalicRLoss [
-    {*r} -> 0 || EnglishPlainVocalic _ (EnglishStarConsonant | .#.)
+    {*r} -> 0 || EnglishPlainVocalic _ [0 | EnglishStarConsonant | .#.]
 ];
 
 define EnglishVowelRulesPreRhotic EnglishCoreVowelRules
@@ -1454,7 +1454,7 @@ define EnglishVowelRulesPreRhotic EnglishCoreVowelRules
     .o. EnglishStrutRescue;
 
 define EnglishOoLowering [
-    {*ʊ} -> {ʌ} || ({*b} | {*f}) {*l} _ ({*d} | {*t})
+    {*ʊ} -> {ʌ} || [0 | {*b} | {*f}] {*l} _ [0 | {*d} | {*t}]
 ];
 
 define EnglishVowelRulesPostRhotic EnglishPreMEShortBackLowering
@@ -1550,10 +1550,7 @@ define PWGmcFinalOrLowering Ctx([
 #   PGmc *izwiz 'you dat.pl.' (Goth. izwis) → *iwwi → PWGmc *iuwi → OE ēow
 # Stiles 1985-6, NOWELE 6: 89-94.
 define PWGmcCoronalWAssimilation Ctx([
-    [
-    {*d} -> {*w} || _ {*w},
-    {*z} -> {*w} || _ {*w}
-]
+    [{*d}|{*z}] -> {*w} || _ {*w}
 ]);
 
 # SC031: inherited/coronal-created short-Vww reanalysis (R/T pp.41-42,
@@ -1651,11 +1648,8 @@ define PWGmcEarlyIApocope Ctx([
 # Only *frijōndz has this sequence in our dataset. See DEV_NOTES.md for
 # relationship to PWGmcSyllabicJ and expert review flags.
 define PWGmcIjContraction Ctx([
-    [
-    {*i} {*j} {*ō} -> {*iu} || _ EnglishStarConsonant,
-    # Stressed variant (stress preserved):
-    {*í} {*j} {*ō} -> {*íu} || _ EnglishStarConsonant
-]
+    {*i} {*j} {*ō} -> {*iu}, {*í} {*j} {*ō} -> {*íu}
+        || _ EnglishStarConsonant
 ]);
 
 # PWGmc: Syllabic *j after loss of final *-a (R/T §3.1.2, p. 46).
@@ -1664,10 +1658,8 @@ define PWGmcIjContraction Ctx([
 # Examples: *harjaz > *hari, *rikija > *riki, *bazją > *bazja > *bazi
 # Light syllable = short vowel + single consonant.
 define PWGmcSyllabicJ Ctx([
-    [
-    {*j} {*a} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.,
-    {*j} {*ą} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.
-]
+    {*j} [{*a} | {*ą}] -> {*i}
+        || EnglishStarShortVowel EnglishStarConsonant _ .#.
 ]);
 
 # NWGmc/PWGmc: Word-internal *lþ → *ld (R/T §5.1.3, pp. 170-171).
@@ -1901,36 +1893,28 @@ define EnglishBreakingWContext [
         - [{*i} | {*ì} | {*í} | {*ī} | {*ḯ} | {*j}]] |
     {*w} .#.
 ];
+define EnglishBreakingRHW [
+    EnglishBreakingRContext | EnglishBreakingHContext | EnglishBreakingWContext
+];
+define EnglishAEBreakingFollowers [
+    EnglishBreakingRContext | EnglishBreakingLContext | EnglishBreakingHContext
+];
+define EnglishEBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextE];
 
 define OEBreakingA [
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingLContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingHContext
+    {*æ} -> {*ea} || .#. OEOnset _ EnglishAEBreakingFollowers
 ] .o. [
-    {*ǽ} -> {*ea} || _ EnglishBreakingRContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingLContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingHContext
+    {*ǽ} -> {*ea} || _ EnglishAEBreakingFollowers
 ];
 
 # Keep initial plain and explicitly marked stress domains in separate compositions.
 define OEBreakingE [
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingWContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingLContextE,
-    {*e} -> {*eo} || .#. OEAnyConsonant* {*s} _ {*l} {*k}
+    {*e} -> {*eo} || .#. OEOnset _ EnglishEBreakingFollowers,
+                    .#. OEOnset {*s} _ {*l} {*k}
 ] .o. [
-    {*é} -> {*éo} || _ EnglishBreakingRContext,
-    {*é} -> {*éo} || _ EnglishBreakingHContext,
-    {*é} -> {*éo} || _ EnglishBreakingWContext,
-    {*é} -> {*éo} || _ EnglishBreakingLContextE,
-    {*é} -> {*éo} || {*s} _ {*l} {*k}
+    {*é} -> {*éo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
 ] .o. [
-    {*è} -> {*eo} || _ EnglishBreakingRContext,
-    {*è} -> {*eo} || _ EnglishBreakingHContext,
-    {*è} -> {*eo} || _ EnglishBreakingWContext,
-    {*è} -> {*eo} || _ EnglishBreakingLContextE,
-    {*è} -> {*eo} || {*s} _ {*l} {*k}
+    {*è} -> {*eo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
 ];
 
 # Campbell §148: "i was broken, and appears as io (later eo in most dialects)"
@@ -1938,29 +1922,18 @@ define OEBreakingE [
 # NOT from breaking directly. See DEV_NOTES.md "Comprehensive Analysis: Breaking
 # of *i and I-Umlaut of Diphthongs (2026-04-07)" for full documentation.
 define EnglishBreakingLContextI [{*l} {*x}];
+define EnglishIBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextI];
 define OEBreakingI [
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingLContextI,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingWContext
+    {*i} -> {*io} || .#. OEOnset _ EnglishIBreakingFollowers
 ] .o. [
-    {*í} -> {*ío} || _ EnglishBreakingRContext,
-    {*í} -> {*ío} || _ EnglishBreakingHContext,
-    {*í} -> {*ío} || _ EnglishBreakingLContextI,
-    {*í} -> {*ío} || _ EnglishBreakingWContext,
-    {*ì} -> {*io} || _ EnglishBreakingRContext,
-    {*ì} -> {*io} || _ EnglishBreakingHContext,
-    {*ì} -> {*io} || _ EnglishBreakingLContextI,
-    {*ì} -> {*io} || _ EnglishBreakingWContext
+    {*í} -> {*ío}, {*ì} -> {*io} || _ EnglishIBreakingFollowers
 ];
 
 define OEBreakingLong [
-    {*ǣ} -> {*ēa} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*ē} -> {*ēo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*ī} -> {*īo} || .#. OEAnyConsonant* _ EnglishBreakingHContext
+    {*ǣ} -> {*ēa}, {*ē} -> {*ēo}, {*ī} -> {*īo}
+        || .#. OEOnset _ EnglishBreakingHContext
 ] .o. [
-    {*ḗ} -> {*ḗo} || _ EnglishBreakingHContext,
-    {*ḯ} -> {*īo} || _ EnglishBreakingHContext
+    {*ḗ} -> {*ḗo}, {*ḯ} -> {*īo} || _ EnglishBreakingHContext
 ];
 define OEBreaking FootCtx(OEBreakingA
     .o. OEBreakingE .o. OEBreakingI .o. OEBreakingLong
@@ -2050,8 +2023,7 @@ define OEJWWSimplification Ctx([
 define OEEwLongContext [{*w} {*j}];
 
 define OEEwLongDiphthong Ctx([
-    {*i} {*w} {*w} -> {*iu} {*w} || _ {*j},
-    {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
+    {*i} {*w} {*w} -> {*iu} {*w}, {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
 ]);
 
 # SC110: distinct long-io realization, before ordinary SC032.
@@ -2186,14 +2158,11 @@ define OEARestorationRightContext [
     - OEARestorationIntervening OEARestorationWeakTailVowel
 ];
 
-# NOTE: In foma replacement rules, parentheses around the context make it OPTIONAL.
-# Use `_ A` for required context, `_ (A)` for optional context.
-# The context here MUST be required, not optional.
-define OEARestoration [FootCtx((
+define OEARestoration [FootCtx([
     {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
-))] .o. [FootCtx((
+])] .o. [FootCtx([
     {*ǽ} -> {*à} || _ OEARestorationRightContext
-))];
+])];
 
 # NOTE (2026-02-06): EnglishLiquidLowering DELETED. Investigation showed no
 # evidence in literature for "lowering *ō before liquids". The real change is
@@ -2247,16 +2216,8 @@ define PNWGmcULowering [Ctx([
 # Preconsonantal/final z approximates tautosyllabicity; *twizna- remains
 # counterevidence, not a lexical exception. See sc015-adjudication.md.
 define PNWGmcILowering Ctx([
-    {*i} -> {*e} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}],
-    {*í} -> {*é} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}]
+    {*i} -> {*e}, {*í} -> {*é} ||
+        .#. EnglishStarConsonant* _ [{*z} [EnglishStarConsonant | .#.] | {*s} {*t} | {*r}]
 ]);
 
 # N-stem final -n loss with nasalization (R/T vol.2 §3.1.4, §3.3.1).
@@ -2478,14 +2439,12 @@ define OEWeakTailNasalLoss Ctx([
 # Unstressed long vowel shortening. Use composition (.o.) to avoid foma's
 # parallel rule context leakage bug (where contexts from one rule in [,]
 # syntax can affect other rules).
-define OEUnstressedLongVowelShortening1 [
-    {*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _
-];
-define OEUnstressedLongVowelShortening2 [
+define OEShortenLongA [{*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _];
+define OEShortenLongE [
     # Exclude *ē when followed by a/o (part of diphthongs *ēa, *ēo)
     {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [a | o]] | .#.]
 ];
-define OEUnstressedLongVowelShortening3 [
+define OEShortenLongI [
     # Do not match the first element of *īe or *īo as a monophthong.
     {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [e | o]] | .#.]
 ];
@@ -2549,33 +2508,15 @@ define OEMedUnstressedORaising Ctx([
 define OEFinalUnstressedOLowering Ctx([
     {*o} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* .#.
 ]);
-define OEUnstressedLongVowelShortening5 [
-    {*ū} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _
-];
-define OEUnstressedLongVowelShortening6 [
-    {*ǣ} -> {*æ} || EnglishStarVocalic OEAnyConsonant+ _
-];
-define OEUnstressedLongVowelShortening7 [
-    # Nasalized *ǭ (from fem. n-stem *-ōn): bimoric → *æ → OE -e
-    # R/T vol.2 §3.1.4: bimoric *-ō → PWGmc *-a → fronted to *-e.
-    # The *-ōn → *-ǭ (nasalized) was bimoric (unlike trimoric masc. *-ô).
-    {*ǭ} -> {*æ} || EnglishStarVocalic OEAnyConsonant+ _
-];
-define OEUnstressedLongVowelShortening8 [
-    # Trimoric *ô (masc. n-stem nom.sg.): trimoric → *a → OE -a
-    # R/T vol.2 §3.1.4: trimoric *-ō → PWGmc *-ō → *-a.
-    {*ô} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _
+define OEShortenWithoutOffglideGuard [
+    {*ū} -> {*u}, {*ǣ} -> {*æ}, {*ǭ} -> {*æ}, {*ô} -> {*a}
+        || EnglishStarVocalic OEAnyConsonant+ _
 ];
 
-# Composite shortening rule (without *ō, which is handled separately in two stages)
-define OEUnstressedLongVowelShortening FootCtx(OEUnstressedLongVowelShortening1
-    .o. OEUnstressedLongVowelShortening2
-    .o. OEUnstressedLongVowelShortening3
-    # OEUnstressedLongVowelShortening4 removed — replaced by OEEarlyOShortening + OELateOShortening
-    .o. OEUnstressedLongVowelShortening5
-    .o. OEUnstressedLongVowelShortening6
-    .o. OEUnstressedLongVowelShortening7
-    .o. OEUnstressedLongVowelShortening8);
+# Plain *ō is handled separately.
+define OEUnstressedLongVowelShortening FootCtx(
+    OEShortenLongA .o. OEShortenLongE .o. OEShortenLongI .o. OEShortenWithoutOffglideGuard
+);
 
 # SC040: later OE medial unstressed *u → *o, distinct from stressed
 # PNWGmcULowering. Campbell §373 pp.155-156 preserves *u after accented
@@ -2600,7 +2541,7 @@ define OEUnstressedLongVowelShortening FootCtx(OEUnstressedLongVowelShortening1
 # foot (Goering 2023 pp.79-84; McCully/Hogg 1990 pp.330-333).
 # These temporary short-vowel graves are computed and decoded only inside
 # SC040, not inherited secondary labels carried through breaking.
-# No initial boundary is added: stranded onset consonants precede MPFirst
+# No initial boundary is added: stranded onset consonants precede MedialInitialFoot
 # without contributing a nucleus or changing weight. See sc040-adjudication.md.
 define MPC OEAnyConsonant;
 define MPV EnglishStarVocalic;
@@ -2611,8 +2552,8 @@ define MPPrefix [{*ᶠ} {ᵇ} MPC* MPV MPC*|0];
 define MPL [{ᵇ} MPC* MPShort];
 define MPH [{ᵇ} MPC* [MPLong MPC* | MPShort MPC+]];
 define MPS [MPL|MPH];
-define MPFirst [MPH (MPL) | MPL MPS];
-define MPRest [MPH (MPL) | MPL];
+define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
+define MedialFollowingFoot [MPH [0 | MPL] | MPL];
 
 define MPSyll [
     [{*} -> {ᵇ*} || _ MPVStart]
@@ -2685,22 +2626,22 @@ define MPSyll [
     ]
 ];
 define MPAccent [
-    {*a} -> {*à} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ},
-    {*e} -> {*è} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ},
-    {*i} -> {*ì} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ},
-    {*o} -> {*ò} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ},
-    {*u} -> {*ù} || .#. MPPrefix MPC* MPFirst MPRest* {ᵇ} MPC* _ MPC+ {ᵇ}
+    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
+        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
 ];
 define MPUnsyll [{ᵇ} -> 0];
-define MPFoot SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
-define MPDecode Ctx([
+define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+define OEClearMedialProminence Ctx([
     {*à}->{*a}, {*è}->{*e}, {*ì}->{*i}, {*ò}->{*o}, {*ù}->{*u}
 ]);
 # The temporary headed *ù retains the canonical preceding-*u exclusion.
-define MPULower FootCtx([
-    {*u} -> {*o} || [EnglishStarVocalic - [{*u}|{*ū}|{*ú}|{*ù}]] OEAnyConsonant+ _ [OEAnyConsonant - {*m}]
+define OELowerUnmarkedMedialU FootCtx([
+    {*u} -> {*o} || [EnglishStarVocalic - [{*u}|{*ū}|{*ú}|{*ù}]]
+        OEAnyConsonant+ _ [OEAnyConsonant - {*m}]
 ]);
-define OEMedUnstressedULowering [MPFoot .o. MPULower .o. MPDecode];
+define OEMedUnstressedULowering [
+    OEMarkMedialProminence .o. OELowerUnmarkedMedialU .o. OEClearMedialProminence
+];
 
 # ===========================================================================
 # UNSTRESSED *i LOWERING (§17.36)
@@ -2726,7 +2667,7 @@ define OEMedUnstressedULowering [MPFoot .o. MPULower .o. MPDecode];
 #             OEMedUnstressedILowering1.
 # ===========================================================================
 
-define OEMedUnstressedILowering1 FootCtx([
+define OELowerUnstressedMedialI FootCtx([
     {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
 
@@ -2740,9 +2681,11 @@ define OEMedUnstressedILowering1 FootCtx([
 # (The *-ig, *-isc, *-iht suffixes mentioned in older comments are
 # protected by EnglishPalatalConsonant context handling elsewhere.)
 # See DEV_NOTES §17.35 and Germanic/docs/dossier-ing-lowering-2026.md.
-define OEMedUnstressedILowering Ctx([
+define OERaiseEBeforeNg Ctx([
     {*e} -> {*i} || _ {*n} {*g}
 ]);
+define OEMedUnstressedILowering1 OELowerUnstressedMedialI;
+define OEMedUnstressedILowering OERaiseEBeforeNg;
 
 # Later pretonic i-lowering (Hogg Grammar 6.50-6.54; R/T 2014:335),
 # after the ae/e merger. Positive prosody replaces the old bi/ni proxy.
@@ -2795,15 +2738,12 @@ define OEUnstressedAFronting [
 # §17.13: Breve {*ă} eliminated from grammar. OEWeakTailReduction1a
 # ({*ă}→{*a}) was the breve-to-plain-a conversion; now vacuous and
 # deleted. Nasalization branches (1b, 1c) retained.
-define OEWeakTailReduction1b [{*ą} -> {*a} || _ EnglishStarNasal];
-define OEWeakTailReduction1c [{*ą} -> {*ɔ̆}];
-define OEWeakTailReduction1 OEWeakTailReduction1b .o. OEWeakTailReduction1c;
-# §17.36.2: OEWeakTailReduction2 (word-final *ĭ → *e) removed; its work is
-# now done by OEMedUnstressedILowering (germanic.txt:2236-2247) which fires
-# upstream and consumes all *ĭ before this point. See dossier-ibreve-cleanup-2026.md.
+define OEDenasalizeABeforeNasal [{*ą} -> {*a} || _ EnglishStarNasal];
+define OEBackRoundedNasalA [{*ą} -> {*ɔ̆}];
+# The retired breve-*i reduction is not part of this rule.
 # R/T vol.2 §6.9.6: unstressed *æ merged with *e in inflectional syllables.
 # Restrict to non-initial syllables (after at least one vowel + consonant(s)).
-define OEWeakTailReduction3 [
+define OEMergeMedialAEWithE [
     {*æ} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ];
 # NOTE: OESecondaryNasalization removed from here and moved to main pipeline
@@ -2826,16 +2766,14 @@ define OEUnstressedFrontingEarly FootCtx(OEUnstressedAFronting);
 # Campbell §369: "æ, e, and i fell together in a sound written e"
 define OEUnstressedAEMerger SentenceCtx([
     [{*æ} -> {*e} || .#. {*ᶠ} OEAnyConsonant* _]
-    .o. FootCtx(OEWeakTailReduction3)
+    .o. FootCtx(OEMergeMedialAEWithE)
 ]);
 
-# Remaining weak tail reductions (runs after merger).
-# §17.36.2: OEWeakTailReduction2 removed (folded into OEMedUnstressedILowering).
-define OEWeakTailReduction OEWeakTailReduction1;
+# Remaining weak tail reductions (run after merger).
+define OEWeakTailReduction OEDenasalizeABeforeNasal .o. OEBackRoundedNasalA;
 
 define OEEpentheticInsertion [
-    {*r} -> {*E} {*r} || (EnglishStarFrontVowel | EnglishStarBackVowel)
-        OEAnyConsonant+ _ .#.
+    {*r} -> {*E} {*r} || OEAnyConsonant+ _ .#.
 ];
 
 define OEEpentheticBackShift [
@@ -2864,7 +2802,7 @@ define OEEpentheticVowel OEEpentheticInsertion
 # Examples: PGmc *modagaz > OE modig, *hailagaz > halig, *hunagą > hunig.
 # Before back vowels the intermediate -eg- can be preserved with velar g
 # (e.g. monegum), so palatalization is restricted to word-final position.
-define OELateUnstressedAgSuffix (
+define OELateUnstressedAgSuffix [
     # Step 1: front medial unstressed *a → *e before *g
     [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
@@ -2873,7 +2811,7 @@ define OELateUnstressedAgSuffix (
     .o.
     # Late raising is distinct from prehistoric i-mutation.
     [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
-);
+];
 
 define OEIUmlautFronting [
     {*a} -> {*æ}, {*e} -> {*i}, {*o} -> {*e}, {*u} -> {*y},
@@ -2944,8 +2882,7 @@ define SieversLawSyncope Ctx([
 
 # Loss of internal j after heavy syllables; block after r.
 define OEJLossAfterHeavy [
-    {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong) [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 
 # Final geminate simplification after j-loss (Campbell §457; Erdmann 1972).
@@ -3011,11 +2948,10 @@ define EnglishStarLabialOrLiquid [EnglishStarLabial | EnglishStarLiquid];
 define OEBackMutation FootCtx([
     {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid {*u}
 ]) .o. FootCtx([
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
+    {*æ} -> {*ea} || .#. OEAnyConsonant* _
+        EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
-]) .o. Ctx([
-    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
+    {*é} -> {*éo}, {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
     {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);
@@ -3050,19 +2986,8 @@ define OEWICombinativeUUmlaut Ctx([
 # NOTE: only SHORT diphthongs; long diphthongs (ēo, etc.) remain in WS.
 define OEHCluster [{*x} [{*t} | {*p} | {*s}]];
 define OEWsPalatalUmlaut Ctx([
-    {*eo} -> {*i} || _ OEHCluster .#.,
-    {*io} -> {*i} || _ OEHCluster .#.,
-    {*ie} -> {*i} || _ OEHCluster .#.,
-    {*eo} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*io} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*ie} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    # Stressed variants (stress absorbed: result is short i):
-    {*éo} -> {*i} || _ OEHCluster .#.,
-    {*ío} -> {*i} || _ OEHCluster .#.,
-    {*íe} -> {*i} || _ OEHCluster .#.,
-    {*éo} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*ío} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*íe} -> {*i} || _ OEHCluster EnglishStarFrontVowel
+    [{*eo}|{*io}|{*ie}|{*éo}|{*ío}|{*íe}] -> {*i}
+        || _ OEHCluster [.#. | EnglishStarFrontVowel]
 ]);
 
 # SC103 Proto-Germanic nasal loss before *x
@@ -3164,9 +3089,9 @@ define EAFNasalSpirantLoss [
 define OESkPalatalization Ctx([
     {*s} {*k} -> {*ʃ} || .#. _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _ (EnglishStarConsonant | .#.)
+    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || (EnglishStarConsonant | .#.) _ EnglishStarFrontVowel
+    {*s} {*k} -> {*ʃ} || _ EnglishStarFrontVowel
 ] .o. [
     {*s} {*k} -> {*ʃ} || _ {*j}
 ] .o. [
@@ -3296,28 +3221,32 @@ define OESecondaryFrontDecode Ctx([{*ǽ} -> {*æ}, {*à} -> {*a}, {*è} -> {*e}]
 
 define OENonHighSyn [FootCtx([
     [{*a}|{*æ}|{*e}] -> 0 ||
-        .#. OEAnyConsonant* EnglishStarVocalic
-        [OEAnyConsonant+ EnglishStarVocalic]* OEAnyConsonant+
+        .#. OEOnset [EnglishStarVocalic OEAnyConsonant+]+
         _ OEAnyConsonant EnglishStarVocalic
         [OEAnyConsonant|EnglishStarVocalic|{*ô}]* .#.
 ])] .o. OESecondaryFrontDecode;
 
 # SC063: quantitative HVD, following Fulk 2010 pp.129-134 and
 # Goering 2016 pp.186-188 / 2023 pp.67-68. No post-h deletion.
-define HvS EnglishStarShortNucleus;
-define HvL [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];
-define HvV [HvS|HvL];
-define HvH [HvL OEAnyConsonant* | HvS OEAnyConsonant OEAnyConsonant+];
-define HvI [HvH | HvS OEAnyConsonant HvV OEAnyConsonant+];
-define HvP [
-    HvH |
-    HvS OEAnyConsonant HvS OEAnyConsonant |
-    HvS OEAnyConsonant HvH
+define HvdShortNucleus EnglishStarShortNucleus;
+define HvdLongNucleus [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];
+define HvdNucleus [HvdShortNucleus|HvdLongNucleus];
+define HvdHeavyGroup [
+    HvdLongNucleus OEAnyConsonant* | HvdShortNucleus OEAnyConsonant OEAnyConsonant+
+];
+define HvdInitialGroup [
+    HvdHeavyGroup | HvdShortNucleus OEAnyConsonant HvdNucleus OEAnyConsonant+
+];
+define HvdLaterGroup [
+    HvdHeavyGroup |
+    HvdShortNucleus OEAnyConsonant HvdShortNucleus OEAnyConsonant |
+    HvdShortNucleus OEAnyConsonant HvdHeavyGroup
 ];
 define OEHighVowelApocope FootCtx([
     [{*i}|{*u}|{*y}|{*ų}] -> 0 ||
-        .#. OEAnyConsonant* HvI HvP* _
-        [.#. | OEAnyConsonant [HvL | HvS OEAnyConsonant [.#.|OEAnyConsonant]]]
+        .#. OEOnset HvdInitialGroup HvdLaterGroup* _
+        [.#. | OEAnyConsonant
+            [HvdLongNucleus | HvdShortNucleus OEAnyConsonant [.#.|OEAnyConsonant]]]
 ] .o. [{*ᶜ} -> 0]);
 
 # SC117 realizes the early medial component of SC072, before HVD;
@@ -3426,50 +3355,21 @@ define OEHLoss FootCtx([
 ]) .o. [{*ᶠ} -> 0];
 
 define OEContraction [
-    {*īo} {*a} -> {*īo},
-    {*īo} {*æ} -> {*īo},
-    {*éo} {*a} -> {*ḗo},
-    {*ḗo} {*a} -> {*ḗo},
-    {*éa} {*a} -> {*ḗa},
-    {*ḗa} {*a} -> {*ḗa},
-    {*eo} {*æ} -> {*ēo},
-    {*ēo} {*æ} -> {*ēo},
-    {*éo} {*æ} -> {*ḗo},
-    {*ḗo} {*æ} -> {*ḗo},
-    {*a} {*a} -> {*ā},
-    {*e} {*e} -> {*ē},
-    {*i} {*i} -> {*ī},
-    {*o} {*o} -> {*ō},
-    {*u} {*u} -> {*ū},
-    {*ea} {*a} -> {*ēa},
-    {*ēa} {*a} -> {*ēa},
-    {*eo} {*a} -> {*ēo},
-    {*ēo} {*a} -> {*ēo},
-    # Brunner §129.2: *eh + back-V (after intervocalic h-loss + breaking)
-    # contracts to long *ēo with velar second element.  Examples grouped
-    # there: *tehun → tēon, *tehunþō → tēoða, *tehuntiz → -tēontiz
-    # (in hundtēontig '100').  See DEV_NOTES §17.48 / §17.48.1.
-    {*eo} {*o} -> {*ēo},
-    {*ēo} {*o} -> {*ēo},
-    {*éo} {*o} -> {*ḗo},
-    {*ḗo} {*o} -> {*ḗo},
-    # R/T §6.6.1: long vowel absorbs following unstressed short vowel
-    # after intervocalic h-loss (e.g. *tāhe → tā, *rāha → rā, *slāhe → slā)
-    {*ā} {*a} -> {*ā},
-    {*ā} {*e} -> {*ā},
-    {*ē} {*a} -> {*ē},
-    {*ē} {*e} -> {*ē},
-    # §17.46 stressed long *ḗ absorbs following short the same way (kept stressed)
-    {*ḗ} {*a} -> {*ḗ},
-    {*ḗ} {*e} -> {*ḗ},
-    {*ī} {*a} -> {*ī},
-    {*ī} {*e} -> {*ī},
-    {*ḯ} {*a} -> {*ḯ},
-    {*ḯ} {*e} -> {*ḯ},
-    {*ō} {*a} -> {*ō},
-    {*ō} {*e} -> {*ō},
-    {*ū} {*a} -> {*ū},
-    {*ū} {*e} -> {*ū}
+    # Identical short vowels coalesce; long monophthongs absorb *a or *e.
+    [{*a} {*a} | {*ā} [{*a}|{*e}]] -> {*ā},
+    [{*e} {*e} | {*ē} [{*a}|{*e}]] -> {*ē},
+    [{*i} {*i} | {*ī} [{*a}|{*e}]] -> {*ī},
+    [{*o} {*o} | {*ō} [{*a}|{*e}]] -> {*ō},
+    [{*u} {*u} | {*ū} [{*a}|{*e}]] -> {*ū},
+    {*ḗ} [{*a}|{*e}] -> {*ḗ},
+    {*ḯ} [{*a}|{*e}] -> {*ḯ},
+
+    # Broken nuclei take only the listed following vowels.
+    [{*eo}|{*ēo}] [{*a}|{*æ}|{*o}] -> {*ēo},
+    [{*éo}|{*ḗo}] [{*a}|{*æ}|{*o}] -> {*ḗo},
+    [{*ea}|{*ēa}] {*a} -> {*ēa},
+    [{*éa}|{*ḗa}] {*a} -> {*ḗa},
+    {*īo} [{*a}|{*æ}] -> {*īo}
 ];
 
 # R-metathesis: Campbell §459, R/T §6.8.2 (p.341)
@@ -3487,15 +3387,10 @@ define OEContraction [
 # left-context, *róst was being mis-derived to *órst (→ orst).
 # See DEV_NOTES §17.42.
 define OERMetathesis [
-    {*r} {*e} -> {*e} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*u} -> {*u} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*i} -> {*i} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*o} -> {*o} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*a} -> {*a} {*r} || EnglishStarConsonant _ {*s} {*t},
-    # Stressed variants (stress preserved):
-    {*r} {*é} -> {*é} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*ó} -> {*ó} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*á} -> {*á} {*r} || EnglishStarConsonant _ {*s} {*t}
+    {*r} {*e} -> {*e} {*r}, {*r} {*u} -> {*u} {*r}, {*r} {*i} -> {*i} {*r},
+    {*r} {*o} -> {*o} {*r}, {*r} {*a} -> {*a} {*r},
+    {*r} {*é} -> {*é} {*r}, {*r} {*ó} -> {*ó} {*r}, {*r} {*á} -> {*á} {*r}
+        || EnglishStarConsonant _ {*s} {*t}
 ];
 
 # Inherited preprocessing sequence for the Modern English export.
@@ -3503,7 +3398,7 @@ define OERMetathesis [
 # Stages: PGmc → PWGmc → NWGmc → Anglo-Frisian → OE
 # Note: pipeline order reflects FST composition dependencies, not strict chronology.
 # Some PWGmc changes (e.g. j-gemination) are placed later due to token visibility needs.
-define EnglishPreModernChanges (
+define EnglishPreModernChanges [
     PGmcNasalLossBeforeX
     .o. RootNounNomZLoss
     .o. EarlyEnglishLineChanges
@@ -3555,7 +3450,7 @@ define EnglishPreModernChanges (
     .o. OEWsPalatalDiphthongization
     .o. OEIUmlaut
     .o. OEWLossBeforeI
-);
+];
 
 define EnglishLateShared [ # capr:bundle
     OELatePalatalDiphthong
@@ -3703,12 +3598,9 @@ define LabOpenLoss Ctx([
     {*w} -> 0 || [{*a}|{*á}|{*e}|{*é}] _ {*u} .#.
 ]);
 define LabJoin Ctx([
-    {*a} {*u} -> {*au} || _ .#.,
-    {*á} {*u} -> {*áu} || _ .#.,
-    {*e} {*u} -> {*eu} || _ .#.,
-    {*é} {*u} -> {*éu} || _ .#.,
-    {*i} {*u} -> {*iu} || _ .#.,
-    {*í} {*u} -> {*íu} || _ .#.
+    {*a} {*u} -> {*au}, {*á} {*u} -> {*áu},
+    {*e} {*u} -> {*eu}, {*é} {*u} -> {*éu},
+    {*i} {*u} -> {*iu}, {*í} {*u} -> {*íu} || _ .#.
 ]);
 define FON Ctx([{*i} {*j} -> {*ī} || OEAnyConsonant _ .#.])
     .o. Ctx([{*j} -> {*i} || OEAnyConsonant _ .#.])
@@ -3933,11 +3825,11 @@ define GermanStopShiftFrontLeft [
     GermanStopShiftFrontVowel GermanStopShiftLiquid
 ];
 define GermanStopShiftSuffix [
-    ({*a} | {*ą} | {*i}) ({*z} | {*n} | 0) |
-    {*ō} ({*j} | 0) |
-    {*ē} ({*n} | 0)
+    [0 | {*a} | {*ą} | {*i}] [0 | {*z} | {*n}] |
+    {*ō} [0 | {*j}] |
+    {*ē} [0 | {*n}]
 ];
-define GermanStopShiftCodaRight [(PGmcStarConsonant ?*) | .#.];
+define GermanStopShiftCodaRight [0 | PGmcStarConsonant ?* | .#.];
 
 define GermanStopShift [
     {*k} {*k} -> K,
@@ -3948,14 +3840,14 @@ define GermanStopShift [
 ];
 
 define GermanXPalatalization [
-    {*x} -> {*ç} || PGmcStarFrontTrigger _ ({*j} | PGmcStarFrontTrigger | .#.)
+    {*x} -> {*ç} || PGmcStarFrontTrigger _ [0 | {*j} | PGmcStarFrontTrigger | .#.]
 ];
 
 define GermanEToIBeforeW [ {*e} -> {*i} || _ {*w} ];
 
 define GermanWToUAfterI [ {*w} -> {*u} || {*i} _ ];
 
-define GermanIuToIi [ {*i} {*u} -> {*ī} || _ ({*a} | {*ą}) ];
+define GermanIuToIi [ {*i} {*u} -> {*ī} || _ [0 | {*a} | {*ą}] ];
 
 define GermanEwChain GermanEToIBeforeW
     .o. GermanWToUAfterI
@@ -3974,7 +3866,8 @@ define GermanLongVowelRules [
     {*ḗ} -> {*ā} || _ {*l},
     {*ō} {*w} -> {*ū},
     {*ō} -> {*ū} || {*d} _ {*n},
-    {*ō} -> {*ū} || _ ({*k} | {*g} | {*d} | {*θ} | {*t} | {*s} | {*z} | {*f} | {*l} | {*r} | {*w})
+    {*ō} -> {*ū} || _ [0 | {*k} | {*g} | {*d} | {*θ} | {*t} | {*s} |
+        {*z} | {*f} | {*l} | {*r} | {*w}]
 ];
 
 define GermanRemoveStars [
@@ -4040,7 +3933,7 @@ define GermanRemoveStars [
 ];
 
 define GermanFinalNasalLoss [
-    {*ą} -> 0 || _ .#
+    {*ą} -> 0
 ];
 
 define GermanAzLoss [
@@ -4048,13 +3941,13 @@ define GermanAzLoss [
 ];
 
 define GermanThemeApocope [
-    {*a} -> 0 || ({*x} | {*ç}) _ .#.,
-    {*i} -> 0 || ({*x} | {*ç}) _ .#.
+    {*a} -> 0 || [0 | {*x} | {*ç}] _ .#.,
+    {*i} -> 0 || [0 | {*x} | {*ç}] _ .#.
 ];
 
 ### Vowel and syllable adjustments
 define GermanVowelAdjustments [
-    {*u} -> {*ɔ} || _ ({*k} | K),
+    {*u} -> {*ɔ} || _ [0 | {*k} | K],
     {*e} -> {*ɛ},
     {*e} -> {*ɪ} || _ PGmcStarConsonant,
     {*θ} -> {*d}

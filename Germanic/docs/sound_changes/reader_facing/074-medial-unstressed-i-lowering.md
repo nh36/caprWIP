@@ -62,10 +62,16 @@ and [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 ## SC074. First medial unstressed-\emph{i} lowering (`OEMedUnstressedILowering1`) {#rule-OEMedUnstressedILowering1}
 
+The named operation lowers short medial i; the legacy stage name is retained for cross-references.
+
 ```foma
-define OEMedUnstressedILowering1 FootCtx([
+define OELowerUnstressedMedialI FootCtx([
     {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
+```
+
+```foma
+define OEMedUnstressedILowering1 OELowerUnstressedMedialI;
 ```
 
 The rule lowers medial unstressed \emph{*i} to \emph{*e} after a preceding

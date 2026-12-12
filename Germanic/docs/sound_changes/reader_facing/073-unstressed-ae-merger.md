@@ -5,9 +5,15 @@
 The following rule handles the merger stage.
 
 ```foma
+define OEMergeMedialAEWithE [
+    {*æ} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
+];
+```
+
+```foma
 define OEUnstressedAEMerger SentenceCtx([
     [{*æ} -> {*e} || .#. {*ᶠ} OEAnyConsonant* _]
-    .o. FootCtx(OEWeakTailReduction3)
+    .o. FootCtx(OEMergeMedialAEWithE)
 ]);
 ```
 

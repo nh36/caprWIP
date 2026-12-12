@@ -66,10 +66,14 @@ parts_front: list[str] = [
     "",
     "`A -> B || L _ R` replaces `A` with `B` between `L` and `R`;"
     " `.#.` marks the edge of the string seen by the rule and `0` the empty string."
-    " `|` gives alternatives, and a named class such as `EnglishStarShortVowel`"
+    " Square brackets group expressions, and `|` gives alternatives;"
+    " `[0 | X]` explicitly allows `X` to be absent."
+    " Parentheses belong to function calls, not ordinary grouping."
+    " A named class such as `EnglishStarShortVowel`"
     " selects exactly the spellings used by that operation."
     " Comma-separated mappings before one `||` share its environment and"
-    " apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.",
+    " apply in parallel. Context pairs after one `||` keep each left"
+    " and right flank together. In `A .o. B`, `B` instead reads the output of `A`.",
     "",
     "A named consonant or nucleus class is a fixed inventory, not an"
     " instruction to use every segment of that type. `OEAnyConsonant`"

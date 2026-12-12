@@ -36,9 +36,9 @@ identity between the cluster change and the later umlautal developments.
 define OESkPalatalization Ctx([
     {*s} {*k} -> {*ʃ} || .#. _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _ (EnglishStarConsonant | .#.)
+    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || (EnglishStarConsonant | .#.) _ EnglishStarFrontVowel
+    {*s} {*k} -> {*ʃ} || _ EnglishStarFrontVowel
 ] .o. [
     {*s} {*k} -> {*ʃ} || _ {*j}
 ] .o. [

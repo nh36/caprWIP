@@ -42,12 +42,27 @@ define OEBreaking FootCtx(OEBreakingA
 ### Short low front vowel {#rule-OEBreakingA}
 
 ```foma
-define OEBreakingA [ {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingLContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingHContext ]
-    .o. [ {*ǽ} -> {*ea} || _ EnglishBreakingRContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingLContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingHContext ];
+define EnglishBreakingRContext [{*r} EnglishStarConsonantNoJ];
+```
+
+```foma
+define EnglishBreakingRHW [
+    EnglishBreakingRContext | EnglishBreakingHContext | EnglishBreakingWContext
+];
+```
+
+```foma
+define EnglishAEBreakingFollowers [
+    EnglishBreakingRContext | EnglishBreakingLContext | EnglishBreakingHContext
+];
+```
+
+```foma
+define OEBreakingA [
+    {*æ} -> {*ea} || .#. OEOnset _ EnglishAEBreakingFollowers
+] .o. [
+    {*ǽ} -> {*ea} || _ EnglishAEBreakingFollowers
+];
 ```
 
 The ordinary stressed fronting in
@@ -103,22 +118,21 @@ surface agreement therefore does not independently date the change
 [@HoggGrammar2011, p.86, §5.22 n.3;
 @RingeTaylor2014, pp.187--188].
 
+The general right environment includes the shared r-, h-, and w-paths. The separate s–vowel–lk path must keep both flanks together.
+
 ```foma
-define OEBreakingE [ {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingWContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingLContextE,
-    {*e} -> {*eo} || .#. OEAnyConsonant* {*s} _ {*l} {*k} ]
-    .o. [ {*é} -> {*éo} || _ EnglishBreakingRContext,
-    {*é} -> {*éo} || _ EnglishBreakingHContext,
-    {*é} -> {*éo} || _ EnglishBreakingWContext,
-    {*é} -> {*éo} || _ EnglishBreakingLContextE,
-    {*é} -> {*éo} || {*s} _ {*l} {*k} ]
-    .o. [ {*è} -> {*eo} || _ EnglishBreakingRContext,
-    {*è} -> {*eo} || _ EnglishBreakingHContext,
-    {*è} -> {*eo} || _ EnglishBreakingWContext,
-    {*è} -> {*eo} || _ EnglishBreakingLContextE,
-    {*è} -> {*eo} || {*s} _ {*l} {*k} ];
+define EnglishEBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextE];
+```
+
+```foma
+define OEBreakingE [
+    {*e} -> {*eo} || .#. OEOnset _ EnglishEBreakingFollowers,
+                    .#. OEOnset {*s} _ {*l} {*k}
+] .o. [
+    {*é} -> {*éo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
+] .o. [
+    {*è} -> {*eo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
+];
 ```
 
 Short \emph{e} and \emph{i} also break before singleton \emph{w},
@@ -155,18 +169,15 @@ define EnglishBreakingLContextI [{*l} {*x}];
 ```
 
 ```foma
-define OEBreakingI [ {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingLContextI,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingWContext ]
-    .o. [ {*í} -> {*ío} || _ EnglishBreakingRContext,
-    {*í} -> {*ío} || _ EnglishBreakingHContext,
-    {*í} -> {*ío} || _ EnglishBreakingLContextI,
-    {*í} -> {*ío} || _ EnglishBreakingWContext,
-    {*ì} -> {*io} || _ EnglishBreakingRContext,
-    {*ì} -> {*io} || _ EnglishBreakingHContext,
-    {*ì} -> {*io} || _ EnglishBreakingLContextI,
-    {*ì} -> {*io} || _ EnglishBreakingWContext ];
+define EnglishIBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextI];
+```
+
+```foma
+define OEBreakingI [
+    {*i} -> {*io} || .#. OEOnset _ EnglishIBreakingFollowers
+] .o. [
+    {*í} -> {*ío}, {*ì} -> {*io} || _ EnglishIBreakingFollowers
+];
 ```
 
 Breaking is not an ordinary unstressed-vowel development. *fulwiht*
@@ -186,12 +197,12 @@ date for obligatory historical destressing
 ### Inherited long quantity {#rule-OEBreakingLong}
 
 ```foma
-define OEBreakingLong [ {*ǣ} -> {*ēa} || .#. OEAnyConsonant* _
-    EnglishBreakingHContext,
-    {*ē} -> {*ēo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*ī} -> {*īo} || .#. OEAnyConsonant* _ EnglishBreakingHContext ]
-    .o. [ {*ḗ} -> {*ḗo} || _ EnglishBreakingHContext,
-    {*ḯ} -> {*īo} || _ EnglishBreakingHContext ];
+define OEBreakingLong [
+    {*ǣ} -> {*ēa}, {*ē} -> {*ēo}, {*ī} -> {*īo}
+        || .#. OEOnset _ EnglishBreakingHContext
+] .o. [
+    {*ḗ} -> {*ḗo}, {*ḯ} -> {*īo} || _ EnglishBreakingHContext
+];
 ```
 
 West Saxon *nēah* 'near' continues long front \emph{ǣ}; the corresponding

@@ -12,7 +12,7 @@ The evidence ranges from broadly attested sound laws to lexical constraints that
 
 The star in `{*a}` is part of the cascade's internal spelling. Lexical input and written output use unstarred forms. Braces write a string of labels: `{ai}` is `a i`, not the single label `"ai"`. In the starred representation `{*ai}` is one marked nucleus, whereas `{*a}{*i}` marks two. The label sequence and the historical interpretation are separate questions.
 
-`A -> B || L _ R` replaces `A` with `B` between `L` and `R`; `.#.` marks the edge of the string seen by the rule and `0` the empty string. `|` gives alternatives, and a named class such as `EnglishStarShortVowel` selects exactly the spellings used by that operation. Comma-separated mappings before one `||` share its environment and apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.
+`A -> B || L _ R` replaces `A` with `B` between `L` and `R`; `.#.` marks the edge of the string seen by the rule and `0` the empty string. Square brackets group expressions, and `|` gives alternatives; `[0 | X]` explicitly allows `X` to be absent. Parentheses belong to function calls, not ordinary grouping. A named class such as `EnglishStarShortVowel` selects exactly the spellings used by that operation. Comma-separated mappings before one `||` share its environment and apply in parallel. Context pairs after one `||` keep each left and right flank together. In `A .o. B`, `B` instead reads the output of `A`.
 
 A named consonant or nucleus class is a fixed inventory, not an instruction to use every segment of that type. `OEAnyConsonant` adds the palatal consonant set to `EnglishStarConsonant`; neither name broadens the inherited inventory used in early i-apocope. A named environment can also subtract a blocking sequence, as in [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope).
 
@@ -700,10 +700,7 @@ The historical support rests on a small witness set. Both coronal inputs assimil
 
 ```foma
 define PWGmcCoronalWAssimilation Ctx([
-    [
-    {*d} -> {*w} || _ {*w},
-    {*z} -> {*w} || _ {*w}
-]
+    [{*d}|{*z}] -> {*w} || _ {*w}
 ]);
 ```
 
@@ -817,11 +814,8 @@ The change concerns a rare sequence attested only in the \emph{*frijōnd-} etymo
 
 ```foma
 define PWGmcIjContraction Ctx([
-    [
-    {*i} {*j} {*ō} -> {*iu} || _ EnglishStarConsonant,
-    # Stressed variant (stress preserved):
-    {*í} {*j} {*ō} -> {*íu} || _ EnglishStarConsonant
-]
+    {*i} {*j} {*ō} -> {*iu}, {*í} {*j} {*ō} -> {*íu}
+        || _ EnglishStarConsonant
 ]);
 ```
 
@@ -2233,10 +2227,8 @@ not high-vowel vocalization generally.
 
 ```foma
 define PWGmcSyllabicJ Ctx([
-    [
-    {*j} {*a} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.,
-    {*j} {*ą} -> {*i} || EnglishStarShortVowel EnglishStarConsonant _ .#.
-]
+    {*j} [{*a} | {*ą}] -> {*i}
+        || EnglishStarShortVowel EnglishStarConsonant _ .#.
 ]);
 ```
 
@@ -2593,12 +2585,9 @@ creates \emph{*u} rather than uncovering an existing vowel.
 
 ```foma
 define LabJoin Ctx([
-    {*a} {*u} -> {*au} || _ .#.,
-    {*á} {*u} -> {*áu} || _ .#.,
-    {*e} {*u} -> {*eu} || _ .#.,
-    {*é} {*u} -> {*éu} || _ .#.,
-    {*i} {*u} -> {*iu} || _ .#.,
-    {*í} {*u} -> {*íu} || _ .#.
+    {*a} {*u} -> {*au}, {*á} {*u} -> {*áu},
+    {*e} {*u} -> {*eu}, {*é} {*u} -> {*éu},
+    {*i} {*u} -> {*iu}, {*í} {*u} -> {*íu} || _ .#.
 ]);
 ```
 
@@ -3102,16 +3091,8 @@ permission to erase those differences
 
 ```foma
 define PNWGmcILowering Ctx([
-    {*i} -> {*e} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}],
-    {*í} -> {*é} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}]
+    {*i} -> {*e}, {*í} -> {*é} ||
+        .#. EnglishStarConsonant* _ [{*z} [EnglishStarConsonant | .#.] | {*s} {*t} | {*r}]
 ]);
 ```
 
@@ -3223,13 +3204,15 @@ later northern loss of stressed-monosyllabic final \emph{z}
 ([@RingeTaylor2014, pp. 41--42, 55, 57--58]).
 
 The staged strong contexts retain the high vowel in the histories of
-*ġiest* 'guest' and *fȳr* 'fire'. A weak-final and context yields *and* 'and', whereas
-the proposed proclitic context retains the vowel in *ymbe* through the
-later apocope corridor. The right-boundary annotation is removed only
-after [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope) has had the
-opportunity to apply. These controls implement the defended exceptionless
-account; they do not claim direct observation of prehistoric sentence
-stress or lexical optionality ([@RingeTaylor2014, pp. 55, 57--58]).
+*ġiest* 'guest' and *fȳr* 'fire'. The weak-final assay for *and* 'and'
+shows loss, whereas the proposed proclitic history of *ymbe* 'around'
+requires later retention ([@RingeTaylor2014, pp. 55, 57--58]). The
+annotation changes sides here so that it can distinguish those paths
+through [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope). That is
+the intended use, not a result of the full current cascade: an
+intervening segment filter rejects the relocated nonfinal mark before
+[SC063 OEHighVowelApocope](#rule-OEHighVowelApocope) can use or remove
+it. The weak-final and citation paths do not carry that mark.
 
 The corresponding English realization of \emph{iu+w} belongs to
 [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), not a late
@@ -4542,8 +4525,7 @@ implements the regular singleton history
 
 ```foma
 define OEEwLongDiphthong Ctx([
-    {*i} {*w} {*w} -> {*iu} {*w} || _ {*j},
-    {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
+    {*i} {*w} {*w} -> {*iu} {*w}, {*í} {*w} {*w} -> {*íu} {*w} || _ {*j}
 ]);
 ```
 
@@ -5312,12 +5294,27 @@ define OEBreaking FootCtx(OEBreakingA
 #### Short low front vowel {#rule-OEBreakingA}
 
 ```foma
-define OEBreakingA [ {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingLContext,
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishBreakingHContext ]
-    .o. [ {*ǽ} -> {*ea} || _ EnglishBreakingRContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingLContext,
-    {*ǽ} -> {*ea} || _ EnglishBreakingHContext ];
+define EnglishBreakingRContext [{*r} EnglishStarConsonantNoJ];
+```
+
+```foma
+define EnglishBreakingRHW [
+    EnglishBreakingRContext | EnglishBreakingHContext | EnglishBreakingWContext
+];
+```
+
+```foma
+define EnglishAEBreakingFollowers [
+    EnglishBreakingRContext | EnglishBreakingLContext | EnglishBreakingHContext
+];
+```
+
+```foma
+define OEBreakingA [
+    {*æ} -> {*ea} || .#. OEOnset _ EnglishAEBreakingFollowers
+] .o. [
+    {*ǽ} -> {*ea} || _ EnglishAEBreakingFollowers
+];
 ```
 
 The ordinary stressed fronting in
@@ -5373,22 +5370,21 @@ surface agreement therefore does not independently date the change
 [@HoggGrammar2011, p.86, §5.22 n.3;
 @RingeTaylor2014, pp.187--188].
 
+The general right environment includes the shared r-, h-, and w-paths. The separate s–vowel–lk path must keep both flanks together.
+
 ```foma
-define OEBreakingE [ {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingWContext,
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishBreakingLContextE,
-    {*e} -> {*eo} || .#. OEAnyConsonant* {*s} _ {*l} {*k} ]
-    .o. [ {*é} -> {*éo} || _ EnglishBreakingRContext,
-    {*é} -> {*éo} || _ EnglishBreakingHContext,
-    {*é} -> {*éo} || _ EnglishBreakingWContext,
-    {*é} -> {*éo} || _ EnglishBreakingLContextE,
-    {*é} -> {*éo} || {*s} _ {*l} {*k} ]
-    .o. [ {*è} -> {*eo} || _ EnglishBreakingRContext,
-    {*è} -> {*eo} || _ EnglishBreakingHContext,
-    {*è} -> {*eo} || _ EnglishBreakingWContext,
-    {*è} -> {*eo} || _ EnglishBreakingLContextE,
-    {*è} -> {*eo} || {*s} _ {*l} {*k} ];
+define EnglishEBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextE];
+```
+
+```foma
+define OEBreakingE [
+    {*e} -> {*eo} || .#. OEOnset _ EnglishEBreakingFollowers,
+                    .#. OEOnset {*s} _ {*l} {*k}
+] .o. [
+    {*é} -> {*éo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
+] .o. [
+    {*è} -> {*eo} || _ EnglishEBreakingFollowers, {*s} _ {*l} {*k}
+];
 ```
 
 Short \emph{e} and \emph{i} also break before singleton \emph{w},
@@ -5425,18 +5421,15 @@ define EnglishBreakingLContextI [{*l} {*x}];
 ```
 
 ```foma
-define OEBreakingI [ {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingRContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingLContextI,
-    {*i} -> {*io} || .#. OEAnyConsonant* _ EnglishBreakingWContext ]
-    .o. [ {*í} -> {*ío} || _ EnglishBreakingRContext,
-    {*í} -> {*ío} || _ EnglishBreakingHContext,
-    {*í} -> {*ío} || _ EnglishBreakingLContextI,
-    {*í} -> {*ío} || _ EnglishBreakingWContext,
-    {*ì} -> {*io} || _ EnglishBreakingRContext,
-    {*ì} -> {*io} || _ EnglishBreakingHContext,
-    {*ì} -> {*io} || _ EnglishBreakingLContextI,
-    {*ì} -> {*io} || _ EnglishBreakingWContext ];
+define EnglishIBreakingFollowers [EnglishBreakingRHW | EnglishBreakingLContextI];
+```
+
+```foma
+define OEBreakingI [
+    {*i} -> {*io} || .#. OEOnset _ EnglishIBreakingFollowers
+] .o. [
+    {*í} -> {*ío}, {*ì} -> {*io} || _ EnglishIBreakingFollowers
+];
 ```
 
 Breaking is not an ordinary unstressed-vowel development. *fulwiht*
@@ -5456,12 +5449,12 @@ date for obligatory historical destressing
 #### Inherited long quantity {#rule-OEBreakingLong}
 
 ```foma
-define OEBreakingLong [ {*ǣ} -> {*ēa} || .#. OEAnyConsonant* _
-    EnglishBreakingHContext,
-    {*ē} -> {*ēo} || .#. OEAnyConsonant* _ EnglishBreakingHContext,
-    {*ī} -> {*īo} || .#. OEAnyConsonant* _ EnglishBreakingHContext ]
-    .o. [ {*ḗ} -> {*ḗo} || _ EnglishBreakingHContext,
-    {*ḯ} -> {*īo} || _ EnglishBreakingHContext ];
+define OEBreakingLong [
+    {*ǣ} -> {*ēa}, {*ē} -> {*ēo}, {*ī} -> {*īo}
+        || .#. OEOnset _ EnglishBreakingHContext
+] .o. [
+    {*ḗ} -> {*ḗo}, {*ḯ} -> {*īo} || _ EnglishBreakingHContext
+];
 ```
 
 West Saxon *nēah* 'near' continues long front \emph{ǣ}; the corresponding
@@ -5638,11 +5631,11 @@ define OEARestorationRightContext [
 ```
 
 ```foma
-define OEARestoration [FootCtx((
+define OEARestoration [FootCtx([
     {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
-))] .o. [FootCtx((
+])] .o. [FootCtx([
     {*ǽ} -> {*à} || _ OEARestorationRightContext
-))];
+])];
 ```
 
 The working account requires a stressed short front target and a historically back following vowel; stress on the target must not be confused with stress or subsequent changes in the following vowel. Singleton examples are strongest. Geminates include both *crabba* 'crab' and *racca* 'sailyard ring' as positives and *tæppa* 'tap' as a substantive negative. Neither a blanket geminate ban nor a special ban on *pp* is established. Evidence for *sk* and *st* does not equally license every *sC*, and the very limited *fC* evidence is specifically questioned by Hogg. A few consonant-plus-liquid forms do not establish an unrestricted extension to that class [@Campbell1959, p. 61, §§158--159; @HoggGrammar2011, pp. 93--96, §§5.35--37; @RingeTaylor2014, pp. 189--192].
@@ -5872,9 +5865,9 @@ identity between the cluster change and the later umlautal developments.
 define OESkPalatalization Ctx([
     {*s} {*k} -> {*ʃ} || .#. _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _ (EnglishStarConsonant | .#.)
+    {*s} {*k} -> {*ʃ} || EnglishStarFrontVowel _
 ] .o. [
-    {*s} {*k} -> {*ʃ} || (EnglishStarConsonant | .#.) _ EnglishStarFrontVowel
+    {*s} {*k} -> {*ʃ} || _ EnglishStarFrontVowel
 ] .o. [
     {*s} {*k} -> {*ʃ} || _ {*j}
 ] .o. [
@@ -6711,12 +6704,11 @@ cluster adjustment the status of a major sound law [@Campbell1959, pp. 89,
 ### SC057. Coalescence of velar + \emph{*j} clusters (`OEJClusterCoalescence`) {#rule-OEJClusterCoalescence}
 
 ```foma
-define OEJClusterCoalescence Ctx((
-    # *bj coalescence removed: BAllophony (*b→*β) + JLossAfterHeavy handle
-    # non-geminated *bj; for geminated *bbj, *j is consumed by JLossAfterHeavy.
+define OEJClusterCoalescence Ctx([
+
     [{*g} {*j} -> {*ʤ}]
     .o. [{*k} {*j} -> {*ʧ}]
-));
+]);
 ```
 
 The forms *bīeġan* ‘bend’ and *sēċan* ‘seek’ determine the earlier boundary.
@@ -6771,9 +6763,7 @@ define OEBackMutation FootCtx([
     {*æ} -> {*ea} || .#. OEAnyConsonant* _
         EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
-]) .o. Ctx([
-    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
+    {*é} -> {*éo}, {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
     {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);
@@ -6842,20 +6832,13 @@ palatal-vowel change [@Campbell1959, pp. 107--108, §§248--251;
 ### \CAPRRuleHeading{SC060. West Saxon palatal umlaut before \emph{*h}-clusters}{OEWsPalatalUmlaut} {#rule-OEWsPalatalUmlaut}
 
 ```foma
+define OEHCluster [{*x} [{*t} | {*p} | {*s}]];
+```
+
+```foma
 define OEWsPalatalUmlaut Ctx([
-    {*eo} -> {*i} || _ OEHCluster .#.,
-    {*io} -> {*i} || _ OEHCluster .#.,
-    {*ie} -> {*i} || _ OEHCluster .#.,
-    {*eo} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*io} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*ie} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    # Stressed variants (stress absorbed: result is short i):
-    {*éo} -> {*i} || _ OEHCluster .#.,
-    {*ío} -> {*i} || _ OEHCluster .#.,
-    {*íe} -> {*i} || _ OEHCluster .#.,
-    {*éo} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*ío} -> {*i} || _ OEHCluster EnglishStarFrontVowel,
-    {*íe} -> {*i} || _ OEHCluster EnglishStarFrontVowel
+    [{*eo}|{*io}|{*ie}|{*éo}|{*ío}|{*íe}] -> {*i}
+        || _ OEHCluster [.#. | EnglishStarFrontVowel]
 ]);
 ```
 
@@ -7094,8 +7077,7 @@ The earlier proxy's apparent dependency on grave removal did not date a universa
 ```foma
 define OENonHighSyn [FootCtx([
     [{*a}|{*æ}|{*e}] -> 0 ||
-        .#. OEAnyConsonant* EnglishStarVocalic
-        [OEAnyConsonant+ EnglishStarVocalic]* OEAnyConsonant+
+        .#. OEOnset [EnglishStarVocalic OEAnyConsonant+]+
         _ OEAnyConsonant EnglishStarVocalic
         [OEAnyConsonant|EnglishStarVocalic|{*ô}]* .#.
 ])] .o. OESecondaryFrontDecode;
@@ -7310,24 +7292,58 @@ and technical stress decoding remain separate operations.
 ### \CAPRRuleHeading{SC063. Quantitative deletion of short unstressed high vowels}{OEHighVowelApocope} {#rule-OEHighVowelApocope}
 
 ```foma
+define HvdShortNucleus EnglishStarShortNucleus;
+```
+
+```foma
+define HvdLongNucleus [EnglishStarLongVowel|EnglishStarLongDiphthong|{*ô}];
+```
+
+```foma
+define HvdNucleus [HvdShortNucleus|HvdLongNucleus];
+```
+
+```foma
+define HvdHeavyGroup [
+    HvdLongNucleus OEAnyConsonant* | HvdShortNucleus OEAnyConsonant OEAnyConsonant+
+];
+```
+
+```foma
+define HvdInitialGroup [
+    HvdHeavyGroup | HvdShortNucleus OEAnyConsonant HvdNucleus OEAnyConsonant+
+];
+```
+
+```foma
+define HvdLaterGroup [
+    HvdHeavyGroup |
+    HvdShortNucleus OEAnyConsonant HvdShortNucleus OEAnyConsonant |
+    HvdShortNucleus OEAnyConsonant HvdHeavyGroup
+];
+```
+
+```foma
 define OEHighVowelApocope FootCtx([
     [{*i}|{*u}|{*y}|{*ų}] -> 0 ||
-        .#. OEAnyConsonant* HvI HvP* _
-        [.#. | OEAnyConsonant [HvL | HvS OEAnyConsonant [.#.|OEAnyConsonant]]]
+        .#. OEOnset HvdInitialGroup HvdLaterGroup* _
+        [.#. | OEAnyConsonant
+            [HvdLongNucleus | HvdShortNucleus OEAnyConsonant [.#.|OEAnyConsonant]]]
 ] .o. [{*ᶜ} -> 0]);
 ```
 
-Read `HvS` as a short nucleus, including the short diphthong class,
-and `HvL` as a long vowel, long diphthong, or trimoric \emph{*ô}.
-`HvV` means either. `HvH` recognizes a single heavy configuration:
+`HvdShortNucleus` includes the short diphthong class;
+`HvdLongNucleus` includes long vowels, long diphthongs, and trimoric
+\emph{*ô}. `HvdNucleus` means either.
+`HvdHeavyGroup` recognizes a single heavy configuration:
 a long nucleus with any number of following consonants (including none),
 or a short nucleus followed by at least two consonants.
 
-`HvI` admits an initial heavy configuration or a short nucleus,
+`HvdInitialGroup` admits an initial heavy configuration or a short nucleus,
 one consonant, either kind of nucleus, and at least one consonant.
-`HvP` admits each later group: a heavy configuration by itself, or a
+`HvdLaterGroup` admits each later group: a heavy configuration by itself, or a
 short nucleus and one consonant followed by either a short nucleus
-and one consonant or a heavy configuration. Thus `HvI` and `HvP`
+and one consonant or a heavy configuration. Thus the initial and later groups
 can span two nuclei; neither denotes a class of syllable nuclei.
 
 After those groups, the target may stand at the edge, or before a
@@ -7976,14 +7992,35 @@ later boundary of the merger.
 
 ### \CAPRRuleHeading{SC072. Shortening of unstressed long vowels}{OEUnstressedLongVowelShortening} {#rule-OEUnstressedLongVowelShortening}
 
+Read the four operations in order. The middle two guard against matching a long monophthong spelling inside a marked diphthong. The last states four exact correspondences under one preceding nucleus and consonant run. It does not include plain long o.
+
 ```foma
-define OEUnstressedLongVowelShortening FootCtx(OEUnstressedLongVowelShortening1
-    .o. OEUnstressedLongVowelShortening2
-    .o. OEUnstressedLongVowelShortening3
-    .o. OEUnstressedLongVowelShortening5
-    .o. OEUnstressedLongVowelShortening6
-    .o. OEUnstressedLongVowelShortening7
-    .o. OEUnstressedLongVowelShortening8);
+define OEShortenLongA [{*ā} -> {*a} || EnglishStarVocalic OEAnyConsonant+ _];
+```
+
+```foma
+define OEShortenLongE [
+    {*ē} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [a | o]] | .#.]
+];
+```
+
+```foma
+define OEShortenLongI [
+    {*ī} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [[? - [e | o]] | .#.]
+];
+```
+
+```foma
+define OEShortenWithoutOffglideGuard [
+    {*ū} -> {*u}, {*ǣ} -> {*æ}, {*ǭ} -> {*æ}, {*ô} -> {*a}
+        || EnglishStarVocalic OEAnyConsonant+ _
+];
+```
+
+```foma
+define OEUnstressedLongVowelShortening FootCtx(
+    OEShortenLongA .o. OEShortenLongE .o. OEShortenLongI .o. OEShortenWithoutOffglideGuard
+);
 ```
 
 An earlier medial component is separately realized in
@@ -8019,9 +8056,15 @@ date the early final-n law to this late corridor.
 The following rule handles the merger stage.
 
 ```foma
+define OEMergeMedialAEWithE [
+    {*æ} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
+];
+```
+
+```foma
 define OEUnstressedAEMerger SentenceCtx([
     [{*æ} -> {*e} || .#. {*ᶠ} OEAnyConsonant* _]
-    .o. FootCtx(OEWeakTailReduction3)
+    .o. FootCtx(OEMergeMedialAEWithE)
 ]);
 ```
 
@@ -8133,10 +8176,16 @@ and [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
 ### \CAPRRuleHeading{SC074. First medial unstressed-\emph{i} lowering}{OEMedUnstressedILowering1} {#rule-OEMedUnstressedILowering1}
 
+The named operation lowers short medial i; the legacy stage name is retained for cross-references.
+
 ```foma
-define OEMedUnstressedILowering1 FootCtx([
+define OELowerUnstressedMedialI FootCtx([
     {*i} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _
 ]);
+```
+
+```foma
+define OEMedUnstressedILowering1 OELowerUnstressedMedialI;
 ```
 
 The rule lowers medial unstressed \emph{*i} to \emph{*e} after a preceding
@@ -8154,10 +8203,16 @@ shortening and precedes the more specific \emph{*ng} preservation.
 
 The following rule reverses the lowering before \emph{*ng}.
 
+Here the operation raises e to i before ng. The legacy stage name is retained for cross-references; it does not describe the direction of the mapping.
+
 ```foma
-define OEMedUnstressedILowering Ctx([
+define OERaiseEBeforeNg Ctx([
     {*e} -> {*i} || _ {*n} {*g}
 ]);
+```
+
+```foma
+define OEMedUnstressedILowering OERaiseEBeforeNg;
 ```
 
 The rule restores \emph{*i} before \emph{*ng}, preventing the broader lowering from producing the wrong medial vowel in forms such as *sċilling* ‘shilling’.
@@ -8168,8 +8223,44 @@ Moving the rule before [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedIL
 
 ### \CAPRRuleHeading{SC040. Lowering of medial unstressed \emph{*u}}{OEMedUnstressedULowering} {#rule-OEMedUnstressedULowering}
 
+The first two definitions group the intermediate marker-delimited units: `MPH` and `MPL` are the computed heavy and light configurations, and `MPS` admits either. `MPAccent` selects a closed short vowel after the initial and intervening groups. The outer operation computes, uses, then clears temporary prominence.
+
 ```foma
-define OEMedUnstressedULowering [MPFoot .o. MPULower .o. MPDecode];
+define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
+```
+
+```foma
+define MedialFollowingFoot [MPH [0 | MPL] | MPL];
+```
+
+```foma
+define MPAccent [
+    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
+        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
+];
+```
+
+```foma
+define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+```
+
+```foma
+define OELowerUnmarkedMedialU FootCtx([
+    {*u} -> {*o} || [EnglishStarVocalic - [{*u}|{*ū}|{*ú}|{*ù}]]
+        OEAnyConsonant+ _ [OEAnyConsonant - {*m}]
+]);
+```
+
+```foma
+define OEClearMedialProminence Ctx([
+    {*à}->{*a}, {*è}->{*e}, {*ì}->{*i}, {*ò}->{*o}, {*ù}->{*u}
+]);
+```
+
+```foma
+define OEMedUnstressedULowering [
+    OEMarkMedialProminence .o. OELowerUnmarkedMedialU .o. OEClearMedialProminence
+];
 ```
 
 Medial unstressed \emph{*u} lowers to \emph{*o} in the later Old
@@ -8347,7 +8438,15 @@ reduction after unstressed fronting and before contraction.
 ### \CAPRRuleHeading{SC078. Reduction of remaining weak-tail vowels}{OEWeakTailReduction} {#rule-OEWeakTailReduction}
 
 ```foma
-define OEWeakTailReduction OEWeakTailReduction1;
+define OEDenasalizeABeforeNasal [{*ą} -> {*a} || _ EnglishStarNasal];
+```
+
+```foma
+define OEBackRoundedNasalA [{*ą} -> {*ɔ̆}];
+```
+
+```foma
+define OEWeakTailReduction OEDenasalizeABeforeNasal .o. OEBackRoundedNasalA;
 ```
 
 The rule reduces the remaining weak-tail vowels, preventing a broad class of
@@ -8377,6 +8476,11 @@ heavy environments, forms such as *lungen* ‘lungs’ acquire a final geminate.
 [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification)
 then removes the second nasal.
 
+Brunner discusses loss before a vocalic ending after consonants other
+than \emph{r}. He distinguishes inherited \emph{j} after West Germanic
+gemination from the corresponding \emph{i} after a long nucleus
+[@SieversBrunner1965, pp. 145--146, §177.3].
+
 [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) has a broad earlier boundary
 at [SC055 OEIUmlaut](#rule-OEIUmlaut).
 [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification) is
@@ -8386,22 +8490,19 @@ fixed only by the final \emph{nn} outcome in the following derivation.
 
 ```foma
 define OEJLossAfterHeavy [
-    {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong)
-        [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant
-        [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 ```
 
-Both clauses require a consonant immediately before \emph{*j}; that
-consonant cannot be \emph{*r}, although \emph{*r} may be earlier in a
-cluster. Read the second clause as short vowel plus two consonants.
-The first lists a long vowel or diphthong, but the round parentheses
-make that nucleus optional in the executable context. Taken in isolation,
-this branch therefore also admits a bare consonant before the glide.
-This is not the quantitative grouping used in
-[SC063 OEHighVowelApocope](#rule-OEHighVowelApocope); the accepted
-historical account and the literal domain of the relation are distinct.
+The executable operation tests the consonant immediately before
+\emph{*j}. It excludes \emph{*r} there, not earlier in a cluster.
+In the earlier formalization the first nucleus was optional, so any
+occurrence licensed by either weight branch already met the shorter
+consonantal test. Making that test explicit preserves the operation;
+it does not assert that every environment admitted by it is
+historically heavy. Nor does the rule itself require a following
+vocalic ending. The condition differs from the quantitative
+grouping in [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope).
 
 If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
 
@@ -8652,45 +8753,25 @@ If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc 
 The rule contracts selected vowel pairs, including those left by
 [SC085 OEHLoss](#rule-OEHLoss).
 
+The first five lines pair coalescence of identical short vowels with absorption by the corresponding long monophthong. The acute long vowels have their own absorbing correspondences. The final five lines show the restricted pairings with broken nuclei.
+
 ```foma
 define OEContraction [
-    {*īo} {*a} -> {*īo},
-    {*īo} {*æ} -> {*īo},
-    {*éo} {*a} -> {*ḗo},
-    {*ḗo} {*a} -> {*ḗo},
-    {*éa} {*a} -> {*ḗa},
-    {*ḗa} {*a} -> {*ḗa},
-    {*eo} {*æ} -> {*ēo},
-    {*ēo} {*æ} -> {*ēo},
-    {*éo} {*æ} -> {*ḗo},
-    {*ḗo} {*æ} -> {*ḗo},
-    {*a} {*a} -> {*ā},
-    {*e} {*e} -> {*ē},
-    {*i} {*i} -> {*ī},
-    {*o} {*o} -> {*ō},
-    {*u} {*u} -> {*ū},
-    {*ea} {*a} -> {*ēa},
-    {*ēa} {*a} -> {*ēa},
-    {*eo} {*a} -> {*ēo},
-    {*ēo} {*a} -> {*ēo},
-    {*eo} {*o} -> {*ēo},
-    {*ēo} {*o} -> {*ēo},
-    {*éo} {*o} -> {*ḗo},
-    {*ḗo} {*o} -> {*ḗo},
-    {*ā} {*a} -> {*ā},
-    {*ā} {*e} -> {*ā},
-    {*ē} {*a} -> {*ē},
-    {*ē} {*e} -> {*ē},
-    {*ḗ} {*a} -> {*ḗ},
-    {*ḗ} {*e} -> {*ḗ},
-    {*ī} {*a} -> {*ī},
-    {*ī} {*e} -> {*ī},
-    {*ḯ} {*a} -> {*ḯ},
-    {*ḯ} {*e} -> {*ḯ},
-    {*ō} {*a} -> {*ō},
-    {*ō} {*e} -> {*ō},
-    {*ū} {*a} -> {*ū},
-    {*ū} {*e} -> {*ū}
+
+    [{*a} {*a} | {*ā} [{*a}|{*e}]] -> {*ā},
+    [{*e} {*e} | {*ē} [{*a}|{*e}]] -> {*ē},
+    [{*i} {*i} | {*ī} [{*a}|{*e}]] -> {*ī},
+    [{*o} {*o} | {*ō} [{*a}|{*e}]] -> {*ō},
+    [{*u} {*u} | {*ū} [{*a}|{*e}]] -> {*ū},
+    {*ḗ} [{*a}|{*e}] -> {*ḗ},
+    {*ḯ} [{*a}|{*e}] -> {*ḯ},
+
+
+    [{*eo}|{*ēo}] [{*a}|{*æ}|{*o}] -> {*ēo},
+    [{*éo}|{*ḗo}] [{*a}|{*æ}|{*o}] -> {*ḗo},
+    [{*ea}|{*ēa}] {*a} -> {*ēa},
+    [{*éa}|{*ḗa}] {*a} -> {*ḗa},
+    {*īo} [{*a}|{*æ}] -> {*īo}
 ];
 ```
 
@@ -8876,14 +8957,10 @@ it does not delimit the whole historical phenomenon.
 
 ```foma
 define OERMetathesis [
-    {*r} {*e} -> {*e} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*u} -> {*u} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*i} -> {*i} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*o} -> {*o} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*a} -> {*a} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*é} -> {*é} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*ó} -> {*ó} {*r} || EnglishStarConsonant _ {*s} {*t},
-    {*r} {*á} -> {*á} {*r} || EnglishStarConsonant _ {*s} {*t}
+    {*r} {*e} -> {*e} {*r}, {*r} {*u} -> {*u} {*r}, {*r} {*i} -> {*i} {*r},
+    {*r} {*o} -> {*o} {*r}, {*r} {*a} -> {*a} {*r},
+    {*r} {*é} -> {*é} {*r}, {*r} {*ó} -> {*ó} {*r}, {*r} {*á} -> {*á} {*r}
+        || EnglishStarConsonant _ {*s} {*t}
 ];
 ```
 
@@ -8898,6 +8975,12 @@ rearrangement after breaking without placing it immediately beside contraction.
 ## Vowel insertion before a final resonant
 
 ### SC088. Old English epenthetic vowel (`OEEpentheticVowel`) {#rule-OEEpentheticVowel}
+
+```foma
+define OEEpentheticInsertion [
+    {*r} -> {*E} {*r} || OEAnyConsonant+ _ .#.
+];
+```
 
 ```foma
 define OEEpentheticVowel OEEpentheticInsertion
@@ -8950,13 +9033,13 @@ These are the printed pages, not the PDF sheet labels.
 ### SC089. Late suffix consumer (`OELateUnstressedAgSuffix`) {#rule-OELateUnstressedAgSuffix}
 
 ```foma
-define OELateUnstressedAgSuffix (
+define OELateUnstressedAgSuffix [
     [{*a} -> {*e} || EnglishStarVocalic OEAnyConsonant+ _ {*g}]
     .o.
     [{*g} -> {*ʝ} || EnglishStarVocalic OEAnyConsonant+ {*e} _ .#.]
     .o.
     [{*e} -> {*i} || EnglishStarVocalic OEAnyConsonant+ _ [{*ʝ}|{*ʤ}]]
-);
+];
 ```
 
 The singleton consonant is a palatal fricative, not an early affricate

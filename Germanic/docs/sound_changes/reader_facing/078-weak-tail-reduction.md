@@ -12,7 +12,15 @@ reduction after unstressed fronting and before contraction.
 ## SC078. Reduction of remaining weak-tail vowels (`OEWeakTailReduction`) {#rule-OEWeakTailReduction}
 
 ```foma
-define OEWeakTailReduction OEWeakTailReduction1;
+define OEDenasalizeABeforeNasal [{*ą} -> {*a} || _ EnglishStarNasal];
+```
+
+```foma
+define OEBackRoundedNasalA [{*ą} -> {*ɔ̆}];
+```
+
+```foma
+define OEWeakTailReduction OEDenasalizeABeforeNasal .o. OEBackRoundedNasalA;
 ```
 
 The rule reduces the remaining weak-tail vowels, preventing a broad class of
