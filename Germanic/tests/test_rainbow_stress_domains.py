@@ -141,10 +141,11 @@ def before_joint_adoption(current):
 
 
 def test_unapplied_review_diff_matches_the_exact_compiled_definitions():
+    from test_sc047_adjudication import before_foma_listing_cleanup
     from test_sc059_clause_separation import before_sc059_separation
     _, after = joint_sources()
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
-    current = before_sc059_separation(current)
+    current = before_sc059_separation(before_foma_listing_cleanup(current))
     mapping = json.loads((EVIDENCE / "manifest.json").read_text())["candidate_definitions"]
     assert {name: current[name].body for name in mapping.values()} == {
         name: after[name].body for name in mapping.values()}
