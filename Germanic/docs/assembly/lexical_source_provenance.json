@@ -7,7 +7,7 @@
     "Germanic/docs/assembly/build_full_lexical_volume.py": "5ae8765caa2b0e934e442ae81766b72629862a8feb976d1febd8024928664063",
     "Germanic/docs/assembly/lexical_editorial_order.tsv": "7cdafe042fb24f8be02533b762841917351e0e10037a7f79f23096cdc2240a5d",
     "Germanic/docs/assembly/section_introductions_draft.md": "5206dcea5ecbc91a6fc4433fecbb914eb8c684dd7baf67a3c8fd183032c5539e",
-    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "493f34ccf0750e26ac8b672461a64fa6e2a1b4799730f1b930e235aafddf0035",
+    "Germanic/docs/debug_snapshots/oe_full_trace_report.txt": "8f64561a7b88b236a703ee9f54af4afe5f43a75dff748db56eb9e98a273fad93",
     "Germanic/docs/lexeme_reports/model_entries/1933-adder-n\u01e3dre.model.md": "52549a9050ba8eb79643b769ec290b5ba323de44c757b9641ae0ed35ed04fb98",
     "Germanic/docs/lexeme_reports/model_entries/1934-bake-bacan.model.md": "bc4f7dd538d229bd655340269ba18dc7fa34653949f6873ea8fb8725e43e52e0",
     "Germanic/docs/lexeme_reports/model_entries/1936-ban-bannes.model.md": "e14c2eb8eaa31c708bca41b5d2e1d6d147e3b3bffd66a323f3daa9c4f74d6164",
@@ -204,7 +204,7 @@
     "Germanic/docs/lexeme_reports/model_entries/2348-tree-tr\u0113o.model.md": "5ffd91926d891b301e7803b6eaba51fbbda69cfacc3462096fb76703cd681f3e",
     "Germanic/docs/lexeme_reports/model_entries/2349-servant-\u00fe\u0113o.model.md": "c533e72c163daa7b02717ca350556b0bd27793d5091ab523681a09a3b368baff",
     "Germanic/docs/lexeme_reports/model_entries/2350-three-(neut.)-\u00fer\u0113o.model.md": "956a68382c5b47f004d730a3d2566f40bf3f3cb6e5be7f7df61d1becba5fbe84",
-    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "484519a365afb2881dbaa0428e800635eba0de998d6488afdc50325cbe6e8e3d",
+    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "af346d8eef8d0de0fa04ee365c85ddfca55e01c6e0d6f992df1f6756abe22f0b",
     "Germanic/fsts/old_english_sandbox.txt": "d3712b522ddff99dccac943a1d7e187d4dc12a6da5d0af914177c2ab51b0a24c",
     "Germanic/tools/artifact_graph.py": "054eeb0b680338e66076d9b9288c48449ac6880d54414a99a6bc8e2e738b9c79",
     "Germanic/tools/compact_trace_report.py": "c9891c25dc3beddc33403eae7191487ffb511af56f22f11602cc5bb560ef8dbc",
@@ -212,7 +212,7 @@
     "Germanic/tools/oe_derivation_class_trace_report.py": "90d9b6eecf4f7828ce4be953d7d50a82f3035d36576b3beb683ede1f5494b137",
     "Germanic/tools/oe_full_trace_report.py": "de6743604f05bf8827ccbe5bf9448e47ceb9a4d1544f4e9451cb2c446a7ca1e7",
     "Germanic/tools/sc047_comparison.py": "2eb267235a91bf6eb418bf4a0176b6aae2fe1434821ec8df5dde72f311fc7f9a",
-    "backend/oe_input_context.py": "d5ffa81382d7117d59a3ca031a038d98ef64e94d24e03a8152815f46c88d9b67"
+    "backend/oe_input_context.py": "3ccb489f698870a8b02fea81024024067f479cbb5540b5d23da7cd40d7986756"
   },
   "outputs": {
     "Germanic/docs/assembly/lexical_volume_alpha_01.md": "a1b549e48fe0457a049e7f99aac604dcabeddfb8fe17db59750d8d04997347af",
