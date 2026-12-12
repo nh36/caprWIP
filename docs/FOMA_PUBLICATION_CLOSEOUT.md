@@ -82,6 +82,78 @@ complete symbol inventories, paired labels and finality, including the
 candidate space seen by inverse lookup.
 The regenerated interaction matrix is byte-identical.
 
+## Certified candidate and review edition
+
+The integration candidate is `43f15c5536146ce50f2ec91a112758797c619de3`.
+Its strict serial run passed 2,167 tests and 10,249 subtests (five historical
+replay skips); the following exclusive run passed 26 tests. Both receipts
+record the clean source identity
+`82fd54b63c72a3df5d17be6fea3683d83ee4da09f229a35e4aa0468a66a0263d`.
+The Foma source SHA-256 is
+`21d321bb6bc781d188c4f44b0e733fca80d4bbdbe76e19a28baeb7a13bbbd784`.
+
+The strict publication run began from clean revision
+`4e1b2cfd8c84ffe99ec308c8584e1ee88d1f98bc`, source identity
+`e5394d9ba8e12bf3101c22cb9fe0d6d5fab66ec0d034db22346ea1c1bb082b55`.
+Only `Germanic/tests/test_rainbow_stress_domains.py` changed between
+publication and strict certification. It now uses the same authenticated
+projection as the other historical tests, with no change to rendering or
+scientific inputs. The publication run wrote PDFs, TeX and diagnostic
+reports in the separate render checkout, not into the integration tree.
+The model companions were rendered during canonical refresh; their
+publication provenance verifies the exact inputs and PDF files at the
+publication revision.
+
+The review edition is in the closeout worktree at
+`.ci-results/closeout/review-edition/`. Its `manifest.json` binds each PDF
+to its input, revision and SHA-256; `SHA256SUMS` verifies the delivered
+files. It contains the 368-page combined book, 150-page sound-change
+reader, 198-page lexical volume, both 10-page model companions and the
+standalone introduction. The rendered review covered all 29 listings
+changed since `update`, the seven previously over-width listings, long
+tables and their page continuations, glyphs and indentation, the B2
+appendix and companion distinctions, bibliography, and index entries.
+The strict build reported no unresolved internal references. Long tables
+can still continue across pages; the formerly clipped run-in listings
+now start on a full-width line.
+
+| Evidence in `.ci-results/closeout/` | SHA-256 |
+|---|---|
+| Strict serial receipt | `b92ea916a16a62256bba9d8f844aa08ba46600ccfbde2f09a7f080e786ed5690` |
+| Strict exclusive receipt | `eb8847bdb08286fb7a5a7982248cbf0c0f9e2e0a4b99862e6ee21176cd619551` |
+| Strict publication receipt | `37313d254c37a10f27c02455610878fbf260794128d6dd5c7e265c6f024f7dec` |
+| Review-edition manifest | `fe84238792339a69d4f41d21b7d5fbf67d6735e57642be09d8aeaa238fd0dcec` |
+| Foundation, canonical and unrestricted proofs | `85b68f336400be122c56d3f53c27d86346432a6b0f66aae9bc622d77367d10c0`, `f08716aae305099bce6e6639de33277fa6f63263fbc383fea76e8d4d6f971bf2`, `4e0a4573f38cbd3c3b828b1877e85975436a73b319f1ad7d262e164ff8dc772b` |
+
+This evidence-only record is outside the runtime, publication and test
+input closures. It records the receipts; it is not itself a fresh
+exact-commit certificate.
+
+### Guarded integration (not executed)
+
+The candidate descends from `update` at
+`59baee495c5ca07a0b538b49cec0b8623b310dda` through integration-ready,
+phonotactic rationalization and Campaign VI. The incremental experiments
+at `64e8a835` are not ancestors. After separate approval, a normal
+fast-forward push can install the **exact tested candidate**, not the
+subsequent evidence-only tip:
+
+```sh
+git fetch origin update engineering/formalization-publication-closeout
+base=59baee495c5ca07a0b538b49cec0b8623b310dda
+candidate=43f15c5536146ce50f2ec91a112758797c619de3
+test "$(git rev-parse origin/update)" = "$base" &&
+  git merge-base --is-ancestor "$base" "$candidate" &&
+  git merge-base --is-ancestor "$candidate" origin/engineering/formalization-publication-closeout &&
+  git push origin "$candidate:refs/heads/update"
+```
+
+The intermediate engineering commits are not individually deployable
+releases. If release policy requires a deployable tree at each new
+first-parent position, use a separately authorized integration merge
+instead and verify its tree against the certified candidate. Deployment
+requires independent authorization in either case.
+
 ## Return to historical phonology
 
 The frozen selected population is 404. Model A is the book's main order
