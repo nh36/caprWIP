@@ -1,0 +1,3389 @@
+{
+  "baseline_revision": "aa7a1c4ce3d637e700ab4560e1cfdeeecd8407ee",
+  "foma_sha256": "b2e1c7d8bc966624367cd03c9ccfad04760eac6f2e64d49403639f865b89e824",
+  "baseline_fst_sha256": "0a839a86eb052029c1b26d2b1b2af807cbb1a6faa0238e874ecec8c49915263f",
+  "candidate_fst_sha256": "df7ad3342282b0ce976919e1e54f670fcee4aef673ae15b6e8f986bf5acdeafd",
+  "checkpoint_count": 122,
+  "checkpoint_order_sha256": "bbf82c1e75afea2d76450d5860e053f819019be1c0d5e03241b9052d442b0405",
+  "full_trace_body_sha256": "3bea92502a5d9d4e38730ab5bb4aee01446751cd32d52c306705814dea37deb8",
+  "interaction_matrix_sha256": "8a661df8ef66d638d42649369909ee74e5ca5902795aa1ad5f3f3b19123e4764",
+  "selected_corpus": {
+    "A": {
+      "rows": 404,
+      "matches": 395,
+      "mismatches": 9,
+      "ambiguous": 0
+    },
+    "B2": {
+      "rows": 404,
+      "matches": 396,
+      "mismatches": 8,
+      "ambiguous": 0
+    }
+  },
+  "foundational_relations": {
+    "Cons.bin": {
+      "normalized_sha256": "0add290fcb9861a8619c85763b1b4c177097e5b90a8b367e03c940a5d5467911",
+      "states": 2,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "ContextSegmentRun.bin": {
+      "normalized_sha256": "0890d186e02dcbcb6bed5337aaac786b8d7c39b929504263c00dbe7d18d6de03",
+      "states": 12,
+      "arcs": 104,
+      "proof": "serialized"
+    },
+    "ContextSegments.bin": {
+      "normalized_sha256": "575a846425eec852c12e59d97fc187fd9b2a3445b6c752142ef119f2f41ec03f",
+      "states": 13,
+      "arcs": 96,
+      "proof": "serialized"
+    },
+    "DutchSurface.bin": {
+      "normalized_sha256": "1623244933b20b3ca169b07daed34414bd995f78c8c0b6f06e453f8d85fe6639",
+      "states": 12,
+      "arcs": 314,
+      "proof": "serialized"
+    },
+    "DutchSurfaceCoda.bin": {
+      "normalized_sha256": "bec565c5c34da3336f847f193729f8295f1ef5330b7756f325d1ad02f00b942a",
+      "states": 4,
+      "arcs": 57,
+      "proof": "serialized"
+    },
+    "DutchSurfaceConsonant.bin": {
+      "normalized_sha256": "cbd2e3971675c53db99c833808af191c9bb8cb04ed6bfb1faf4bb14c0ec09084",
+      "states": 2,
+      "arcs": 19,
+      "proof": "serialized"
+    },
+    "DutchSurfaceOnset.bin": {
+      "normalized_sha256": "bec565c5c34da3336f847f193729f8295f1ef5330b7756f325d1ad02f00b942a",
+      "states": 4,
+      "arcs": 57,
+      "proof": "serialized"
+    },
+    "DutchSurfaceSyllable.bin": {
+      "normalized_sha256": "11e9bb44b977a49d43c9b4459c5b6641a5ee3b2fe7840eb41a5e2599b2c9e73c",
+      "states": 12,
+      "arcs": 212,
+      "proof": "serialized"
+    },
+    "DutchSurfaceVowel.bin": {
+      "normalized_sha256": "edd08ac7201e5a5944c5012bf8e706e27f292d479f194805207acb2108a31246",
+      "states": 6,
+      "arcs": 18,
+      "proof": "serialized"
+    },
+    "EnglishBackMutationTrigger.bin": {
+      "normalized_sha256": "65f9401de7d5929d28af59dcd5ef32810daff24b39841a9b37794f26d1e19da8",
+      "states": 3,
+      "arcs": 19,
+      "proof": "serialized"
+    },
+    "EnglishBreakingHContext.bin": {
+      "normalized_sha256": "5cc250984d29678eb6c2a9de7e53d83d378d23f2e418e19660e523333c03158a",
+      "states": 3,
+      "arcs": 2,
+      "proof": "serialized"
+    },
+    "EnglishBreakingLContext.bin": {
+      "normalized_sha256": "ed517f463294a3c90df94671259969f5ba13c234fe7e3ae3dea2b11dbca18399",
+      "states": 17,
+      "arcs": 119,
+      "proof": "serialized"
+    },
+    "EnglishBreakingLContextE.bin": {
+      "normalized_sha256": "02420f2f726133b00660b4f4c7c6f72f8dc52b3537eab499a364486a16164c66",
+      "states": 5,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "EnglishBreakingLContextI.bin": {
+      "normalized_sha256": "9346d0c89e2fc3d5469f9a6ca3ea54c1147f92414a959c5445207bb4435d1d3c",
+      "states": 5,
+      "arcs": 4,
+      "proof": "serialized"
+    },
+    "EnglishBreakingRContext.bin": {
+      "normalized_sha256": "7cb2bb0f738891ca0930c763887f8ec124015d8ae7a3683c5dcaabce0340dc6f",
+      "states": 5,
+      "arcs": 23,
+      "proof": "serialized"
+    },
+    "EnglishBreakingWContext.bin": {
+      "normalized_sha256": "7662c90c2555640376c5f4831fcae6994c0e29bdf1387779a03c5c950290feb3",
+      "states": 12,
+      "arcs": 82,
+      "proof": "serialized"
+    },
+    "EnglishIUmlautIntervening.bin": {
+      "normalized_sha256": "914b66776a38ac275802b911a86ed883b7704b5736b168593247b20f5f07335b",
+      "states": 2,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "EnglishIUmlautThroughU.bin": {
+      "normalized_sha256": "bf7c57b35c1d79869ba753b0f279a42b8f8502d2b3a511dbebd5bd767758d7a5",
+      "states": 2,
+      "arcs": 29,
+      "proof": "serialized"
+    },
+    "EnglishIUmlautTrigger.bin": {
+      "normalized_sha256": "b1d2e7b0098ebdb2e5cdc302fb04ffffe3709a2a0c45adc4826d7432e1098933",
+      "states": 3,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "EnglishPalatalConsonant.bin": {
+      "normalized_sha256": "9a8bca94f033130cda1abd8db3ac7ef07c04bace7b1edb8a3ea620f5bb6d5736",
+      "states": 3,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "EnglishPlainVocalic.bin": {
+      "normalized_sha256": "f3addabfeb621c505df8122826823d6179c1eef25d00b8fc883111770e0018ea",
+      "states": 8,
+      "arcs": 29,
+      "proof": "serialized"
+    },
+    "EnglishProtoInput.bin": {
+      "normalized_sha256": "f49f842f94cab23bc15290f8f75c63f6940eaf285a152b4265cd65d658846d90",
+      "states": 1313,
+      "arcs": 8612,
+      "proof": "serialized"
+    },
+    "EnglishProtoNative.bin": {
+      "normalized_sha256": "5caa55e3942434166c2216e4d47e7ff844475958f7fc7e3d3224a070444e4c54",
+      "states": 694,
+      "arcs": 4182,
+      "proof": "serialized"
+    },
+    "EnglishShortVowelContextual.bin": {
+      "normalized_sha256": "0812c6f5bab35a08f838d5a9163021988d471977a5a73f2eb03e0b98e6af2fdd",
+      "states": 5,
+      "arcs": 94,
+      "proof": "serialized"
+    },
+    "EnglishStarAlphabet.bin": {
+      "normalized_sha256": "1dde972f7451c1e5afff10ad6c1e918f1b99415c411df6e4254a57657301e96d",
+      "states": 11,
+      "arcs": 93,
+      "proof": "serialized"
+    },
+    "EnglishStarBackVowel.bin": {
+      "normalized_sha256": "baea02ef5d8f4654ba5d98b1dba40611d083d16583982b0b830d17c561726477",
+      "states": 3,
+      "arcs": 18,
+      "proof": "serialized"
+    },
+    "EnglishStarConsonant.bin": {
+      "normalized_sha256": "04d8033bcc00a9c41e009dada89f677f497041b5dd5bd3251b1bf1c08df40409",
+      "states": 3,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "EnglishStarConsonantNoJ.bin": {
+      "normalized_sha256": "4bcf40b4f08169c8719a6b0c27fdd3bcb6e794f9e0f1528dd4a79b61b167c5ab",
+      "states": 3,
+      "arcs": 21,
+      "proof": "serialized"
+    },
+    "EnglishStarConsonantNoLabial.bin": {
+      "normalized_sha256": "b3aca233f3de7da26e8c2bac563fda26dcb0e7cf70ed5c11809f2d8be7e8f831",
+      "states": 3,
+      "arcs": 16,
+      "proof": "serialized"
+    },
+    "EnglishStarConsonantNoR.bin": {
+      "normalized_sha256": "ae6ee1effe27b821ea18626286429de2c076e117401d769d9e2fe71abc0cc5ce",
+      "states": 3,
+      "arcs": 21,
+      "proof": "serialized"
+    },
+    "EnglishStarCoronal.bin": {
+      "normalized_sha256": "49314c10c1d3db0b72503b59b6fe9b19db6136445b9678c35d1a167e072aee95",
+      "states": 3,
+      "arcs": 9,
+      "proof": "serialized"
+    },
+    "EnglishStarDiphthong.bin": {
+      "normalized_sha256": "891ff59264ac7b1b7c85e9d5e98c5faac0b052abb8b6e10254f6b645e3296479",
+      "states": 9,
+      "arcs": 26,
+      "proof": "serialized"
+    },
+    "EnglishStarFricative.bin": {
+      "normalized_sha256": "72d35c8bd977134870b93dfaf6c9b8d5fae88454a05c8e6e891fcc9e2f4e1aeb",
+      "states": 3,
+      "arcs": 7,
+      "proof": "serialized"
+    },
+    "EnglishStarFrontVowel.bin": {
+      "normalized_sha256": "7d334fbd59b23bbbc60d63aaab23b1c47d708883cd16109a3826e695484fed3c",
+      "states": 3,
+      "arcs": 20,
+      "proof": "serialized"
+    },
+    "EnglishStarGeminate.bin": {
+      "normalized_sha256": "a556376120c9d2fe218d0cbab550964d323a841e2938ee9d54068cc2a1b51da9",
+      "states": 31,
+      "arcs": 43,
+      "proof": "serialized"
+    },
+    "EnglishStarLabial.bin": {
+      "normalized_sha256": "9517b8ad46e672499d8dd8d72141fddeb39815478f94ee3ebf7473085c58bcbe",
+      "states": 3,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "EnglishStarLiquid.bin": {
+      "normalized_sha256": "350c6b566620ee649f3e0c16ba3beafac8d8ce7962d17a6270988a158ef7538c",
+      "states": 3,
+      "arcs": 3,
+      "proof": "serialized"
+    },
+    "EnglishStarLongDiphthong.bin": {
+      "normalized_sha256": "871e159d29a9061639344056a50efa60e0041cbd1eef55f508ddaa1565825632",
+      "states": 7,
+      "arcs": 17,
+      "proof": "serialized"
+    },
+    "EnglishStarLongVowel.bin": {
+      "normalized_sha256": "76053e3702cec2be62a696838a433b75f514ec1f8245a29af61c889915a68696",
+      "states": 3,
+      "arcs": 12,
+      "proof": "serialized"
+    },
+    "EnglishStarNSGmcSpirant.bin": {
+      "normalized_sha256": "d16c2d75ac16f0cf115c350f69d3df76aafb91f728370034c688105706800000",
+      "states": 3,
+      "arcs": 4,
+      "proof": "serialized"
+    },
+    "EnglishStarNasal.bin": {
+      "normalized_sha256": "3090a348f48d533039cdd0113bbf6870cc4fe3faed45850516f95d0f4496d84f",
+      "states": 3,
+      "arcs": 3,
+      "proof": "serialized"
+    },
+    "EnglishStarNonHighVowel.bin": {
+      "normalized_sha256": "184e28210d0379ba5221c2d58bfcfa504c6358e3b187b42eb8d035300429cb29",
+      "states": 4,
+      "arcs": 16,
+      "proof": "serialized"
+    },
+    "EnglishStarShortDiphthong.bin": {
+      "normalized_sha256": "24cd41ec65bd3ce0f5deb9d25360db664dcacdfcdd58c4a84f9ab94f2a1d9ddf",
+      "states": 5,
+      "arcs": 9,
+      "proof": "serialized"
+    },
+    "EnglishStarShortNucleus.bin": {
+      "normalized_sha256": "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab",
+      "states": 5,
+      "arcs": 25,
+      "proof": "serialized"
+    },
+    "EnglishStarShortVowel.bin": {
+      "normalized_sha256": "fd157b9b484d1e9837a0f46aa80794747fb9144c503885a1fff634781f5e4c88",
+      "states": 3,
+      "arcs": 21,
+      "proof": "serialized"
+    },
+    "EnglishStarTailConsonant.bin": {
+      "normalized_sha256": "6169c4f58da27f3df04b929fef08bd461da2cebd56b9a524685fd259caf801b1",
+      "states": 3,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "EnglishStarVelar.bin": {
+      "normalized_sha256": "5960a8d62b3219b4f1b010f80a60d78027f25526d9efc780652843aa828dff0e",
+      "states": 3,
+      "arcs": 6,
+      "proof": "serialized"
+    },
+    "EnglishStarVelarOrLabial.bin": {
+      "normalized_sha256": "5e23a0fba8337334c87b923d9f6fd5fd74e89203aff62c64c748b6da464e9c3f",
+      "states": 3,
+      "arcs": 13,
+      "proof": "serialized"
+    },
+    "EnglishStarVelarStop.bin": {
+      "normalized_sha256": "c4c7af9cd59a4ea0868bdad91c6d3a5b5d079c8156f0064ac092b43500d06635",
+      "states": 3,
+      "arcs": 3,
+      "proof": "serialized"
+    },
+    "EnglishStarVocalic.bin": {
+      "normalized_sha256": "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4",
+      "states": 10,
+      "arcs": 61,
+      "proof": "serialized"
+    },
+    "EnglishStrutRescue.bin": {
+      "normalized_sha256": "eb1ed56569b003ddffb4a5ed5113d04f5a706ccc248a37f5cfa12a5ceed76970",
+      "states": 5,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "EnglishSurface.bin": {
+      "normalized_sha256": "c8d924d09e9c58d81806e625c7e868e4b74d636cf4104c6c22ff3056e2d425bb",
+      "states": 10,
+      "arcs": 400,
+      "proof": "serialized"
+    },
+    "EnglishSurfaceCoda.bin": {
+      "normalized_sha256": "f203f802029a7cfb55cfa1bf94fd13f76f87421bac78dfebbfef448da5d86c6f",
+      "states": 4,
+      "arcs": 75,
+      "proof": "serialized"
+    },
+    "EnglishSurfaceConsonant.bin": {
+      "normalized_sha256": "7d10f548740737aedd15cd353df93c2aeeb00e2fd6e46f49ef1a2821f27deb62",
+      "states": 2,
+      "arcs": 25,
+      "proof": "serialized"
+    },
+    "EnglishSurfaceOnset.bin": {
+      "normalized_sha256": "f203f802029a7cfb55cfa1bf94fd13f76f87421bac78dfebbfef448da5d86c6f",
+      "states": 4,
+      "arcs": 75,
+      "proof": "serialized"
+    },
+    "EnglishSurfaceSyllable.bin": {
+      "normalized_sha256": "8876bbfb5b7a15528cacd0a8b6dbd4c0911b4e2c794d99f57cedf60d9f109dcc",
+      "states": 14,
+      "arcs": 370,
+      "proof": "serialized"
+    },
+    "EnglishSurfaceVowel.bin": {
+      "normalized_sha256": "e71ee3336f4c0044138e300aca30e2e2252511df3b9508f98241d926ebc43f0a",
+      "states": 8,
+      "arcs": 29,
+      "proof": "serialized"
+    },
+    "EnglishTailConsonant.bin": {
+      "normalized_sha256": "ecf7a6efa7edbf34fc8c8919da361cd9e6e8b9e816ece7876172247bb5dec239",
+      "states": 3,
+      "arcs": 9,
+      "proof": "serialized"
+    },
+    "EnglishWeakTailContext.bin": {
+      "normalized_sha256": "4a661639af031c2a8de912005944bc6438c19a67e47722090b1ff332349315a9",
+      "states": 116,
+      "arcs": 175,
+      "proof": "serialized"
+    },
+    "EnglishWeakTailReductions.bin": {
+      "normalized_sha256": "934eb9b9f5d4e70aeed7e36ef368bf466609e6110bbfc98171ed242e6e114209",
+      "states": 46,
+      "arcs": 506,
+      "proof": "serialized"
+    },
+    "EnglishWeakTailVowel.bin": {
+      "normalized_sha256": "4a661639af031c2a8de912005944bc6438c19a67e47722090b1ff332349315a9",
+      "states": 116,
+      "arcs": 175,
+      "proof": "serialized"
+    },
+    "EnglishWeakTailVowelStar.bin": {
+      "normalized_sha256": "284094148e2b9b4bfab74fcfc7c17539777732428b1f8317c22d1e31ae0c2b3c",
+      "states": 61,
+      "arcs": 95,
+      "proof": "serialized"
+    },
+    "GermanAuMonophthContext.bin": {
+      "normalized_sha256": "031cc26251d5b24b33c0cbee205f92fc7ea8ac3d576c0e8cc6591bc207581099",
+      "states": 3,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "GermanProtoInput.bin": {
+      "normalized_sha256": "73137ecb255ee99dde84c1bfccffead5f797fe8c0fb588f4efa0faf19347e92e",
+      "states": 660,
+      "arcs": 3964,
+      "proof": "serialized"
+    },
+    "GermanStopShiftBackLeft.bin": {
+      "normalized_sha256": "0560007dd3b73bdbc8c018db1946b604e3752dd959fb6f36ce0056f7767ffe26",
+      "states": 6,
+      "arcs": 13,
+      "proof": "serialized"
+    },
+    "GermanStopShiftBackVowel.bin": {
+      "normalized_sha256": "ffa29e2b15cf3d8ae6bbb7ec5583a89f0df8c6b2723156045b9ad11cf64ccc58",
+      "states": 4,
+      "arcs": 9,
+      "proof": "serialized"
+    },
+    "GermanStopShiftCodaRight.bin": {
+      "normalized_sha256": "c69e1e9652f58bf10545253520db5c04a78aa6f4d36dfc5ea255193a8b645b23",
+      "states": 4,
+      "arcs": 46,
+      "proof": "serialized"
+    },
+    "GermanStopShiftFrontLeft.bin": {
+      "normalized_sha256": "54baa9d2f7d154e94cfbbc0631d47b3b910e2e0c187b3fb8b63ea8f00f9d739d",
+      "states": 8,
+      "arcs": 18,
+      "proof": "serialized"
+    },
+    "GermanStopShiftFrontVowel.bin": {
+      "normalized_sha256": "4a8347f6ac48545a5ed4c5c160acfa85195ae4e94f0979025f1ecd46748273f5",
+      "states": 6,
+      "arcs": 13,
+      "proof": "serialized"
+    },
+    "GermanStopShiftLiquid.bin": {
+      "normalized_sha256": "350c6b566620ee649f3e0c16ba3beafac8d8ce7962d17a6270988a158ef7538c",
+      "states": 3,
+      "arcs": 3,
+      "proof": "serialized"
+    },
+    "GermanStopShiftSuffix.bin": {
+      "normalized_sha256": "fee4e03a8583341581f69e39ece36cee46e7a3ceba82e0eac850d2ff34799d2b",
+      "states": 9,
+      "arcs": 15,
+      "proof": "serialized"
+    },
+    "GermanSurface.bin": {
+      "normalized_sha256": "2a47387ea7dc3bea1180524db03a78f4d459b78c963cee9af886e1b9c9e8cb70",
+      "states": 20,
+      "arcs": 716,
+      "proof": "serialized"
+    },
+    "GermanSurfaceCoda.bin": {
+      "normalized_sha256": "0030214f5ed8b7d3bbaed8858761f05a9f635467bb2d05655cd3514419bf764d",
+      "states": 10,
+      "arcs": 156,
+      "proof": "serialized"
+    },
+    "GermanSurfaceConsonant.bin": {
+      "normalized_sha256": "10c0b6a8e2c765e0df8059263ecf9875b4e502000b5e06af39e65e6cbaddddc2",
+      "states": 4,
+      "arcs": 24,
+      "proof": "serialized"
+    },
+    "GermanSurfaceDiphthong.bin": {
+      "normalized_sha256": "51b041ee54fca38639fe47358ee840fe25c0a2c2bc6c91fb9f3477d6c1e7066d",
+      "states": 4,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "GermanSurfaceMacronVowel.bin": {
+      "normalized_sha256": "a6085be07e15e6562cd3c8c5fdd7310036bdcebb5f77067e884a69c6e6a656ff",
+      "states": 2,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "GermanSurfaceOnset.bin": {
+      "normalized_sha256": "0030214f5ed8b7d3bbaed8858761f05a9f635467bb2d05655cd3514419bf764d",
+      "states": 10,
+      "arcs": 156,
+      "proof": "serialized"
+    },
+    "GermanSurfaceShortVowel.bin": {
+      "normalized_sha256": "e8fdb7b6772634fbbeb424230380e7ab25d2698fc5b480f9acdd8480e6dd1b90",
+      "states": 2,
+      "arcs": 12,
+      "proof": "serialized"
+    },
+    "GermanSurfaceSyllable.bin": {
+      "normalized_sha256": "1ad40323c8b637338586ca7f2110b63cfbd44d08405bfae4d7f6305b3860a988",
+      "states": 22,
+      "arcs": 529,
+      "proof": "serialized"
+    },
+    "GermanSurfaceVowel.bin": {
+      "normalized_sha256": "c619486320898c83c6c295f5435078ca86a97e489b0d328e11c10ee4d763b99c",
+      "states": 4,
+      "arcs": 20,
+      "proof": "serialized"
+    },
+    "HvH.bin": {
+      "normalized_sha256": "edd90c1f8f44b92d5687ce7ff539258c0a1eeede022930baf32097677ed549cd",
+      "states": 13,
+      "arcs": 112,
+      "proof": "serialized"
+    },
+    "HvI.bin": {
+      "normalized_sha256": "39143eaa134c96217accc0f43405bcd261ec6431ba98298a47d9991e4abc9449",
+      "states": 21,
+      "arcs": 194,
+      "proof": "serialized"
+    },
+    "HvL.bin": {
+      "normalized_sha256": "cd266e796d5f16278f716b4993076bc8a8280949e181218db26aaeded15e71c8",
+      "states": 7,
+      "arcs": 26,
+      "proof": "serialized"
+    },
+    "HvP.bin": {
+      "normalized_sha256": "e240b554aa09e33fa1f43aa89056a9a45265fed25fec13618f499c2e3ed27efa",
+      "states": 19,
+      "arcs": 188,
+      "proof": "serialized"
+    },
+    "HvS.bin": {
+      "normalized_sha256": "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab",
+      "states": 5,
+      "arcs": 25,
+      "proof": "serialized"
+    },
+    "HvV.bin": {
+      "normalized_sha256": "6dfe06dc5b6f5f3973318755334d1e0c5c23671082ecb3cec388a6dd58c372bc",
+      "states": 9,
+      "arcs": 49,
+      "proof": "serialized"
+    },
+    "MPC.bin": {
+      "normalized_sha256": "7bd09892618d0502a83ce228b6002aeaf177e3dc158a94bbc770a94a104f1181",
+      "states": 3,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "MPLong.bin": {
+      "normalized_sha256": "9af8651e635a05b86ba42f369a2899b67692051077f9070cbc95dcda86d718f0",
+      "states": 8,
+      "arcs": 38,
+      "proof": "serialized"
+    },
+    "MPShort.bin": {
+      "normalized_sha256": "c268c0f3e4d19a93ea35b865ce535ca0cef0429f4d478ad74534c5d381f3d1ab",
+      "states": 5,
+      "arcs": 25,
+      "proof": "serialized"
+    },
+    "MPV.bin": {
+      "normalized_sha256": "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4",
+      "states": 10,
+      "arcs": 61,
+      "proof": "serialized"
+    },
+    "MPVStart.bin": {
+      "normalized_sha256": "b103a323685d8c55a140a55e742c35cac5d35cdf55296e2d39416dd915199057",
+      "states": 2,
+      "arcs": 41,
+      "proof": "serialized"
+    },
+    "OEARestoration.bin": {
+      "normalized_sha256": "269cbddf7269235efaceb897e47e1e48f1e82531da34af094a2dcdbbc86b0a05",
+      "states": 87,
+      "arcs": 1626,
+      "proof": "serialized"
+    },
+    "OEARestorationIntervening.bin": {
+      "normalized_sha256": "ce5047249d507ff2627a072bbac5d55e85ab72df0926bbb5785bf4ed17630a11",
+      "states": 29,
+      "arcs": 68,
+      "proof": "serialized"
+    },
+    "OEARestorationStrongOTail.bin": {
+      "normalized_sha256": "e51a2404cd869a0da9bd24f351a577bcf3dbc9904dc440f3984dad103f57e547",
+      "states": 28,
+      "arcs": 33,
+      "proof": "serialized"
+    },
+    "OEARestorationTriggerVowel.bin": {
+      "normalized_sha256": "f1dcbbd87255742771fd89250cbf3c70b728660793bdc75c4cd999efb689f27a",
+      "states": 3,
+      "arcs": 19,
+      "proof": "serialized"
+    },
+    "OEARestorationWeakTailVowel.bin": {
+      "normalized_sha256": "4a661639af031c2a8de912005944bc6438c19a67e47722090b1ff332349315a9",
+      "states": 116,
+      "arcs": 175,
+      "proof": "serialized"
+    },
+    "OEAnyConsonant.bin": {
+      "normalized_sha256": "7bd09892618d0502a83ce228b6002aeaf177e3dc158a94bbc770a94a104f1181",
+      "states": 3,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "OEHCluster.bin": {
+      "normalized_sha256": "6af585380382d658006cd695c76236e439c2b1d53435b84bf99458875012cf21",
+      "states": 5,
+      "arcs": 6,
+      "proof": "serialized"
+    },
+    "OEHeadedVowel.bin": {
+      "normalized_sha256": "54dc4a56d1bfeafa9a2baf8cdd61b07b77965beed740981b5052b4057c211ea0",
+      "states": 5,
+      "arcs": 11,
+      "proof": "serialized"
+    },
+    "OEOnset.bin": {
+      "normalized_sha256": "73e660617b98fa189c509eb26f3c98e63c5d4a37041dc23357c666a81055dddb",
+      "states": 2,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "OEPretonicInput.bin": {
+      "normalized_sha256": "a2b730144a666f41da3b6aecdeb171e46c6ce1d251e6bc129ae95b3f2f50d44d",
+      "states": 17,
+      "arcs": 199,
+      "proof": "serialized"
+    },
+    "OESonorant.bin": {
+      "normalized_sha256": "6169c4f58da27f3df04b929fef08bd461da2cebd56b9a524685fd259caf801b1",
+      "states": 3,
+      "arcs": 5,
+      "proof": "serialized"
+    },
+    "OEWsDiphthongPalatal.bin": {
+      "normalized_sha256": "3e152dbbdaaa7a5f8006cba1987b119128d4808f9e7a1fe74c461ff5bf83c685",
+      "states": 3,
+      "arcs": 6,
+      "proof": "serialized"
+    },
+    "OldEnglishSurface.bin": {
+      "normalized_sha256": "c307b70fed627be52cbdce1f787a9f19bedf9a0b0df342988477854e9fd5e14b",
+      "states": 16,
+      "arcs": 582,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceCoda.bin": {
+      "normalized_sha256": "b9792acf812010b365cffebbf5ca575567aa4e7f7063d589c96a98cb1455bbb0",
+      "states": 7,
+      "arcs": 97,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceConsonant.bin": {
+      "normalized_sha256": "7e80267f4c6fe3869d17360f6bbd82740d6ff8f64cb6d80d702890dbea165c9a",
+      "states": 3,
+      "arcs": 21,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceOnset.bin": {
+      "normalized_sha256": "b9792acf812010b365cffebbf5ca575567aa4e7f7063d589c96a98cb1455bbb0",
+      "states": 7,
+      "arcs": 97,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceStress.bin": {
+      "normalized_sha256": "23290cdd4c1da6314729b5ff10dd4d548ea042b54b291b5b458d9d36ad1f3167",
+      "states": 2,
+      "arcs": 1,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceSyllable.bin": {
+      "normalized_sha256": "add787a49bc56d867689d4b691a3677a3662ba5dd01ad81ec07fc0ce38b6c335",
+      "states": 18,
+      "arcs": 428,
+      "proof": "serialized"
+    },
+    "OldEnglishSurfaceVowel.bin": {
+      "normalized_sha256": "df9df54698f7e411d0600f86bf18d972de89829e191ae49fe1e81d3e1b8a37ec",
+      "states": 5,
+      "arcs": 24,
+      "proof": "serialized"
+    },
+    "PGCellCanonical.bin": {
+      "normalized_sha256": "48aa0222cd646d93f062611069b58a85233337ee796717dc4f9c790d035ebceb",
+      "states": 293,
+      "arcs": 2109,
+      "proof": "serialized"
+    },
+    "PGCellEnd.bin": {
+      "normalized_sha256": "0d06c4c1bef78f2ffc5035611903f731ce29e6598e534486e652bfec70ac3344",
+      "states": 15,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "PGCellInput.bin": {
+      "normalized_sha256": "b34ab8617cb35f7d554635d71897d40d149fa276540b9497d62e47412f460971",
+      "states": 202,
+      "arcs": 1977,
+      "proof": "serialized"
+    },
+    "PGCellPlain.bin": {
+      "normalized_sha256": "15b845357d7d2ec16bfeb6f324e33674d515caa98cd12d54e8252f7377bf37ba",
+      "states": 176,
+      "arcs": 885,
+      "proof": "serialized"
+    },
+    "PGCellPrefixed.bin": {
+      "normalized_sha256": "f3003b9498f934fd3e44d244ed3156e221e708a5905e907a778abf299af1c6a6",
+      "states": 183,
+      "arcs": 893,
+      "proof": "serialized"
+    },
+    "PGCellRaw.bin": {
+      "normalized_sha256": "849aa09d58e81f78b2f590bd7194f495bca7a21b76899b9e1114e92a8e38ec88",
+      "states": 252,
+      "arcs": 1922,
+      "proof": "serialized"
+    },
+    "PGCellRoot.bin": {
+      "normalized_sha256": "8a3a19fad2063a1bfd3b896fa3a468cd1b0ebf27e2f1ac66b89a44fe45454d60",
+      "states": 156,
+      "arcs": 558,
+      "proof": "serialized"
+    },
+    "PGCellStem.bin": {
+      "normalized_sha256": "de053bfd0df0eadc6e6c21c3b491a0fd6e91784e449eb153d7cfed1b6bb4cd6c",
+      "states": 27,
+      "arcs": 48,
+      "proof": "serialized"
+    },
+    "PGCellStrip.bin": {
+      "normalized_sha256": "d41ac1497890eec56948ae1d9a4cfc807e16ab3ef581e61de5b8cc409666a251",
+      "states": 1,
+      "arcs": 49,
+      "proof": "serialized"
+    },
+    "PGWeakTails.bin": {
+      "normalized_sha256": "f70eb03b4f0a837ca2e2617684c44047687f24091b8945817297b71711f8ae92",
+      "states": 30,
+      "arcs": 36,
+      "proof": "serialized"
+    },
+    "PGmcStarAcuteVowel.bin": {
+      "normalized_sha256": "3c97bbffc69b67c2759f743ee58b35c583172bc505d2b936684965ce765b25ff",
+      "states": 3,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "PGmcStarBackVowel.bin": {
+      "normalized_sha256": "baea02ef5d8f4654ba5d98b1dba40611d083d16583982b0b830d17c561726477",
+      "states": 3,
+      "arcs": 18,
+      "proof": "serialized"
+    },
+    "PGmcStarConsonant.bin": {
+      "normalized_sha256": "04d8033bcc00a9c41e009dada89f677f497041b5dd5bd3251b1bf1c08df40409",
+      "states": 3,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "PGmcStarDiphthong.bin": {
+      "normalized_sha256": "891ff59264ac7b1b7c85e9d5e98c5faac0b052abb8b6e10254f6b645e3296479",
+      "states": 9,
+      "arcs": 26,
+      "proof": "serialized"
+    },
+    "PGmcStarFrontTrigger.bin": {
+      "normalized_sha256": "7eeffeab21470e6abdda4ad6e3ec00d7f73480d1c456832e9be0a54d3a27ecb7",
+      "states": 6,
+      "arcs": 26,
+      "proof": "serialized"
+    },
+    "PGmcStarFrontVowel.bin": {
+      "normalized_sha256": "7d334fbd59b23bbbc60d63aaab23b1c47d708883cd16109a3826e695484fed3c",
+      "states": 3,
+      "arcs": 20,
+      "proof": "serialized"
+    },
+    "PGmcStarGraveVowel.bin": {
+      "normalized_sha256": "ed07725a9f8387bfc575b252aa4ccfd668bf03f17f48744992da6605bf243465",
+      "states": 3,
+      "arcs": 7,
+      "proof": "serialized"
+    },
+    "PGmcStarStressedVowel.bin": {
+      "normalized_sha256": "d393ced2dff8c7c8206679b80d4e4d1ee6f4b1dccd45a25c508db6a3a51e20cb",
+      "states": 4,
+      "arcs": 13,
+      "proof": "serialized"
+    },
+    "PGmcStarVocalic.bin": {
+      "normalized_sha256": "097e72ee3615d5dc0c7e92a1d9e03242315e79c42dfb6923ea178b3ecb3beaf4",
+      "states": 10,
+      "arcs": 61,
+      "proof": "serialized"
+    },
+    "PGmcStarVowel.bin": {
+      "normalized_sha256": "f55a9c486aa10c39694e4b5434cc44f4292ce1aeff7898943468d1346a4cb29d",
+      "states": 4,
+      "arcs": 45,
+      "proof": "serialized"
+    },
+    "ProtoCoda.bin": {
+      "normalized_sha256": "1ae3143c2cd0841de1a27dfcf6d70b5828fe812f8af629d7221b95dcd0100004",
+      "states": 3,
+      "arcs": 244,
+      "proof": "serialized"
+    },
+    "ProtoCodaCore.bin": {
+      "normalized_sha256": "b5041fdec89b84b58c1fcd41b48f6b51bcfc3cf905496cfbf030d1ef8afa1316",
+      "states": 2,
+      "arcs": 122,
+      "proof": "serialized"
+    },
+    "ProtoConsonant.bin": {
+      "normalized_sha256": "0add290fcb9861a8619c85763b1b4c177097e5b90a8b367e03c940a5d5467911",
+      "states": 2,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "ProtoNucleus.bin": {
+      "normalized_sha256": "08743b89e3fd6b4e71b3d986634d4888f08610457c493b3b3aa7f76dae821cd4",
+      "states": 4,
+      "arcs": 14,
+      "proof": "serialized"
+    },
+    "ProtoOnset.bin": {
+      "normalized_sha256": "7b89984f661f971c967629a4e52da450ac3bf5b5d385bbfc819ec968562e73de",
+      "states": 2,
+      "arcs": 126,
+      "proof": "serialized"
+    },
+    "ProtoOnsetCore.bin": {
+      "normalized_sha256": "61ad0666227fc435bad83c8e30614876a65f14cefb21547386ac539a863166f5",
+      "states": 2,
+      "arcs": 126,
+      "proof": "serialized"
+    },
+    "ProtoStrongSyllable.bin": {
+      "normalized_sha256": "e0f5c4b6612a42dd7d38fc837bcc1ca6662ad5bb97c09ec47eb146b3117573ae",
+      "states": 7,
+      "arcs": 639,
+      "proof": "serialized"
+    },
+    "ProtoVowel.bin": {
+      "normalized_sha256": "25e027f56fee0367cef33ca5de0cec7186048f63c246aa8350829fe09fccfaa0",
+      "states": 2,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "ProtoWeakCoda.bin": {
+      "normalized_sha256": "24be038e8f5f3d08cb8e4fe300cc8ad1adeb8063ff831b6f1923acf677b25fb9",
+      "states": 2,
+      "arcs": 10,
+      "proof": "serialized"
+    },
+    "ProtoWeakNasalNucleus.bin": {
+      "normalized_sha256": "e35be71ea4db451b48cd065392975487ebc08f7d9a7f488151215a9b56b483c0",
+      "states": 2,
+      "arcs": 1,
+      "proof": "serialized"
+    },
+    "ProtoWeakNasalSyllable.bin": {
+      "normalized_sha256": "1a110701bbdfa93a985fadb65470d29291fc22899fd7861e238417feae624100",
+      "states": 3,
+      "arcs": 30,
+      "proof": "serialized"
+    },
+    "ProtoWeakOnset.bin": {
+      "normalized_sha256": "9bd36c1d834f791428a420a1e22c27b6d13aa05de954b24082056e8eca564790",
+      "states": 2,
+      "arcs": 28,
+      "proof": "serialized"
+    },
+    "ProtoWeakOralNucleus.bin": {
+      "normalized_sha256": "22955624f5fe2cc6028229efcefcc10cacd746950980104eab0beca62c7ffcd5",
+      "states": 2,
+      "arcs": 9,
+      "proof": "serialized"
+    },
+    "ProtoWeakOralSyllable.bin": {
+      "normalized_sha256": "073b2d42223a68a8cd454b7f8cdb3affe15f1aff91e62c55d5cf271ee07c4bfd",
+      "states": 4,
+      "arcs": 56,
+      "proof": "serialized"
+    },
+    "ProtoWeakTail.bin": {
+      "normalized_sha256": "408f62ffd26c02b23324f5f7494754f85c079f0ad6ddcb5941f567341fd292aa",
+      "states": 7,
+      "arcs": 144,
+      "proof": "serialized"
+    },
+    "ProtoWord.bin": {
+      "normalized_sha256": "d9cc7d75874051fc00f7da7eed5ace3d109809aadf94b1544b10fe85ea8f35a1",
+      "states": 13,
+      "arcs": 868,
+      "proof": "serialized"
+    },
+    "SC047ExtraCell.bin": {
+      "normalized_sha256": "bde897fbacfad7f8abaed5862c8da34b5ec1b7711108506802c89b5686c5a8fa",
+      "states": 331,
+      "arcs": 2204,
+      "proof": "serialized"
+    },
+    "SC047ProtoInput.bin": {
+      "normalized_sha256": "7d3f26d52c967fe8fdbf44ab28b2a8bf26267130aae3f5b6a4885d9b6978ce42",
+      "states": 1353,
+      "arcs": 8884,
+      "proof": "serialized"
+    },
+    "Vowel.bin": {
+      "normalized_sha256": "25e027f56fee0367cef33ca5de0cec7186048f63c246aa8350829fe09fccfaa0",
+      "states": 2,
+      "arcs": 22,
+      "proof": "serialized"
+    },
+    "pgrmCausativeSuffix.bin": {
+      "normalized_sha256": "2c38d514cf1b642d74997f40b55457e5a27fbd80fd45c52c9efe73d0ab927ade",
+      "states": 5,
+      "arcs": 4,
+      "proof": "serialized"
+    },
+    "pgrmCoda.bin": {
+      "normalized_sha256": "e3b70939fae792ff2c22d2b174ce03b4e8fec371cafc3fbbf81c759c1f23c6d6",
+      "states": 84,
+      "arcs": 181,
+      "proof": "serialized"
+    },
+    "pgrmCodaComplex.bin": {
+      "normalized_sha256": "851646b802354da1e50f714836187a92a3bb828f0e1c5fe89a2d325c0b32b4a2",
+      "states": 83,
+      "arcs": 178,
+      "proof": "serialized"
+    },
+    "pgrmCodaNonEmpty.bin": {
+      "normalized_sha256": "30837bb4a9417d265f6e6d44f6e43a7dda1b4ccdfdab7cebdb84bda9432d4a31",
+      "states": 84,
+      "arcs": 181,
+      "proof": "serialized"
+    },
+    "pgrmCodaSimple.bin": {
+      "normalized_sha256": "5358880c2bdf551b46ddccd7ebd48192b4ff5fd5019548e57b50152827eabde4",
+      "states": 21,
+      "arcs": 38,
+      "proof": "serialized"
+    },
+    "pgrmCompoundFirst.bin": {
+      "normalized_sha256": "6e7fee9cb229b323e280107b6954be533eb8cd80924828a5bd8773d5883a7968",
+      "states": 160,
+      "arcs": 643,
+      "proof": "serialized"
+    },
+    "pgrmCompoundSecond.bin": {
+      "normalized_sha256": "1cc2b3f159c9a0983ef3a5bebee54a3a050ad046af70f3e8216a8b7793a9e515",
+      "states": 276,
+      "arcs": 1052,
+      "proof": "serialized"
+    },
+    "pgrmCompoundSep.bin": {
+      "normalized_sha256": "3783c54d536ad769aa9b7ac734b7b9974dd46ff0cac7e3f7fd7824f90bed860f",
+      "states": 2,
+      "arcs": 1,
+      "proof": "serialized"
+    },
+    "pgrmCompoundWord.bin": {
+      "normalized_sha256": "f797aabd3e72284183f9265922b57c10feb203a790edeaebbc93583eb1e434c5",
+      "states": 436,
+      "arcs": 1724,
+      "proof": "serialized"
+    },
+    "pgrmDiphthong.bin": {
+      "normalized_sha256": "3f535b33baca82504b5daf8cacd23981debd8f5935c448aa8d728a548a938512",
+      "states": 10,
+      "arcs": 16,
+      "proof": "serialized"
+    },
+    "pgrmIlaStemTails.bin": {
+      "normalized_sha256": "4a968b1b3874a1dab7f69c3c6025e5616e8e818858bd5487171179c03e52951a",
+      "states": 10,
+      "arcs": 10,
+      "proof": "serialized"
+    },
+    "pgrmInStemTails.bin": {
+      "normalized_sha256": "a2a171e7449c75713d6bf4b1c2a7f8c2f7034a83389e51f2d96b2e577db8ac51",
+      "states": 12,
+      "arcs": 13,
+      "proof": "serialized"
+    },
+    "pgrmInitSimple.bin": {
+      "normalized_sha256": "13e05352b621a39349fffb0bfb2fc1e304f509dd4a64d094887d7f74b9b8815f",
+      "states": 22,
+      "arcs": 40,
+      "proof": "serialized"
+    },
+    "pgrmInputTailVowel.bin": {
+      "normalized_sha256": "3b39fb7a04596945376bc57832b0652ca6e6378f63e391f6fdaecb88505737ea",
+      "states": 121,
+      "arcs": 179,
+      "proof": "serialized"
+    },
+    "pgrmLinkingVowel.bin": {
+      "normalized_sha256": "ca09d871293cdec89ad3c69ee34f30e50359e7bfc32a68998ee4efc7414af86e",
+      "states": 5,
+      "arcs": 6,
+      "proof": "serialized"
+    },
+    "pgrmLongVowel.bin": {
+      "normalized_sha256": "93dbc2d3b78dc4281b91f7cd4039be43b134383895624a722c286c869d7457e1",
+      "states": 11,
+      "arcs": 18,
+      "proof": "serialized"
+    },
+    "pgrmMedial.bin": {
+      "normalized_sha256": "e8a4a7fb75186411058dcc3e1ef25ad810922f077551c073543fcfb555eb8809",
+      "states": 6,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "pgrmNasalVowel.bin": {
+      "normalized_sha256": "c4ede658efa0e9b318e593dac182fcec76c2f53a7842872438d860703796c4bf",
+      "states": 5,
+      "arcs": 6,
+      "proof": "serialized"
+    },
+    "pgrmOnset.bin": {
+      "normalized_sha256": "037ebd248313a817547d117977f5e7c3ab7598d3b608e813834aacec76e3ccc6",
+      "states": 44,
+      "arcs": 98,
+      "proof": "serialized"
+    },
+    "pgrmOnsetCore.bin": {
+      "normalized_sha256": "407e28267bd19e53ed22ed4cffe031763022eb8b275b1871815f65f9bb62555e",
+      "states": 44,
+      "arcs": 98,
+      "proof": "serialized"
+    },
+    "pgrmPrefix.bin": {
+      "normalized_sha256": "9f80502201402077396b1cbb7c7cb62d37fcf3ce97c79157b7464771f16756e1",
+      "states": 8,
+      "arcs": 8,
+      "proof": "serialized"
+    },
+    "pgrmPrefixBi.bin": {
+      "normalized_sha256": "c61c70c787ad25c687f3a6a6b2480d0b31c817c1f89191fe9ef7e329b8f2f3dc",
+      "states": 5,
+      "arcs": 4,
+      "proof": "serialized"
+    },
+    "pgrmPrefixGa.bin": {
+      "normalized_sha256": "5d267e24b880fac601e5a605ff60473693aed369295f39426ab9f3544e3d97ad",
+      "states": 5,
+      "arcs": 4,
+      "proof": "serialized"
+    },
+    "pgrmShortVowel.bin": {
+      "normalized_sha256": "04f663083d722fe70f39a80674f45a33c25146e3ed24556319ef8e947dcf5c2f",
+      "states": 18,
+      "arcs": 32,
+      "proof": "serialized"
+    },
+    "pgrmSimpleWord.bin": {
+      "normalized_sha256": "084304a40e265c5c855965636d1264245c6a631401de93610d3f27d8ef35fd11",
+      "states": 371,
+      "arcs": 2307,
+      "proof": "serialized"
+    },
+    "pgrmStrongNasal.bin": {
+      "normalized_sha256": "bdb53c73bcec4ccb40a0f214f0e89827e0e107504cf14b137ad1cc7d2de03c0a",
+      "states": 48,
+      "arcs": 128,
+      "proof": "serialized"
+    },
+    "pgrmStrongNasalPrefixed.bin": {
+      "normalized_sha256": "2585195debe47ed17270fc7f841843c2be697d39568cd755a9ed97d6e2549a3c",
+      "states": 55,
+      "arcs": 136,
+      "proof": "serialized"
+    },
+    "pgrmStrongPlain.bin": {
+      "normalized_sha256": "4a0f6792893543ac21d1733e3ae2586bf3ea71084288a7d4582fadef99138cd3",
+      "states": 154,
+      "arcs": 538,
+      "proof": "serialized"
+    },
+    "pgrmStrongPlainHeavy.bin": {
+      "normalized_sha256": "8a3a19fad2063a1bfd3b896fa3a468cd1b0ebf27e2f1ac66b89a44fe45454d60",
+      "states": 156,
+      "arcs": 558,
+      "proof": "serialized"
+    },
+    "pgrmStrongPlainHeavyPrefixed.bin": {
+      "normalized_sha256": "82db830c64f098607b67877a32998449b5532fc6607ea22d7e9d288efc3d72bc",
+      "states": 163,
+      "arcs": 566,
+      "proof": "serialized"
+    },
+    "pgrmStrongPlainLight.bin": {
+      "normalized_sha256": "b3862c2152b9433a298b3254d262ec42caadee295e397db761863832866200a8",
+      "states": 61,
+      "arcs": 258,
+      "proof": "serialized"
+    },
+    "pgrmStrongPlainPrefixed.bin": {
+      "normalized_sha256": "49d17e43030c40ae1451eaa959b1015f5898782f37798227f09428c9c1c55334",
+      "states": 161,
+      "arcs": 546,
+      "proof": "serialized"
+    },
+    "pgrmWeakTailVowel.bin": {
+      "normalized_sha256": "89f71b8e80fbcc147adf744068cb36ecd40fb90102ac008f39f656ad242cf580",
+      "states": 114,
+      "arcs": 172,
+      "proof": "serialized"
+    },
+    "pgrmWord.bin": {
+      "normalized_sha256": "73137ecb255ee99dde84c1bfccffead5f797fe8c0fb588f4efa0faf19347e92e",
+      "states": 660,
+      "arcs": 3964,
+      "proof": "serialized"
+    }
+  },
+  "canonical_exports": {
+    "dutch.bin": {
+      "normalized_sha256": "d92b2c32cbdb620bd726d619bf2651359bac12df91e59c34298c42b94d380aff",
+      "states": 41,
+      "arcs": 555,
+      "proof": "serialized"
+    },
+    "english.bin": {
+      "normalized_sha256": "65facfe7524b56b2f61bcc3c4b909983c9233a1c11148fdd68fc90af16dcecf3",
+      "states": 215305,
+      "arcs": 2021411,
+      "proof": "serialized"
+    },
+    "german.bin": {
+      "normalized_sha256": "be28a5ac5869daf4087a36a578c9d732107f300eff28f16657d6a1fb963a8c12",
+      "states": 446,
+      "arcs": 6161,
+      "proof": "serialized"
+    },
+    "germanic-model-bins/dutch.bin": {
+      "normalized_sha256": "d92b2c32cbdb620bd726d619bf2651359bac12df91e59c34298c42b94d380aff",
+      "states": 41,
+      "arcs": 555,
+      "proof": "serialized"
+    },
+    "germanic-model-bins/english.bin": {
+      "normalized_sha256": "65facfe7524b56b2f61bcc3c4b909983c9233a1c11148fdd68fc90af16dcecf3",
+      "states": 215305,
+      "arcs": 2021411,
+      "proof": "serialized"
+    },
+    "germanic-model-bins/german.bin": {
+      "normalized_sha256": "be28a5ac5869daf4087a36a578c9d732107f300eff28f16657d6a1fb963a8c12",
+      "states": 446,
+      "arcs": 6161,
+      "proof": "serialized"
+    },
+    "germanic-model-bins/old_english_A.bin": {
+      "normalized_sha256": "1a367996e2d5e38088e957a6c50dab5b7a62396703b5d6e504fe59390db38bc3",
+      "states": 188946,
+      "arcs": 2066370,
+      "proof": "serialized"
+    },
+    "germanic-model-bins/old_english_B2.bin": {
+      "normalized_sha256": "35e4b16e70be2155f3f8ce67fb67bddbc076cba2e030e8c4c6f3960c3a23913e",
+      "states": 190054,
+      "arcs": 2071728,
+      "proof": "serialized"
+    },
+    "old_english.bin": {
+      "normalized_sha256": "1a367996e2d5e38088e957a6c50dab5b7a62396703b5d6e504fe59390db38bc3",
+      "states": 188946,
+      "arcs": 2066370,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_ai_monophthongization.bin": {
+      "normalized_sha256": "ca84068c99dac72a87c5f2196dcc7dc57d5852dc3913f8e3575fc4a78f6dfcc8",
+      "states": 10967,
+      "arcs": 81245,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_brightening.bin": {
+      "normalized_sha256": "fb4b3c98e7f11584c1d4c5d181f54a51f6ba5d5c9e476abb947f3938ce480f03",
+      "states": 11979,
+      "arcs": 89954,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_brightening_long_final.bin": {
+      "normalized_sha256": "4c3e072622568c471615c7f624b77e5a1d30361523a79ab77546409941e7c897",
+      "states": 11996,
+      "arcs": 90150,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_brightening_unstressed.bin": {
+      "normalized_sha256": "7cf852cbdd7ebcb31ea13c396e840cbdf2c06a560dd8255d756987f2ef564aa7",
+      "states": 11928,
+      "arcs": 89603,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_final_z_deletion.bin": {
+      "normalized_sha256": "40ca63e005818d599ee96cf5303caf095fc0509f85e733d2241bb761ab3d2458",
+      "states": 5216,
+      "arcs": 33695,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_hiatus_w_insertion.bin": {
+      "normalized_sha256": "3bb455e009c9c6391bf79f6af89ce2e9ea3f1cab64e05cc9afa8062fe0c4bfee",
+      "states": 13656,
+      "arcs": 102465,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_l_th_voicing.bin": {
+      "normalized_sha256": "b7c2dc17de42f833c1a3156d2583ca046761a2228e74e399a6755c1f94d38a30",
+      "states": 6631,
+      "arcs": 47981,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_long_a_fronting.bin": {
+      "normalized_sha256": "aea3aae3fc10db265785796750d44d7ea220b47ce51912f95c5026d63cce944e",
+      "states": 13870,
+      "arcs": 103176,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_long_a_nasal_rounding.bin": {
+      "normalized_sha256": "5ad41e884297351c14b69497a0eb7e7087473043edb9d4a963d8ff25ef29a00a",
+      "states": 13705,
+      "arcs": 102526,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_nasal_spirant_lengthening.bin": {
+      "normalized_sha256": "aeaf9e795197f2fa5bbb902f74fbb6899f756cd83f72b1b70a9344ce59bc8d8f",
+      "states": 13646,
+      "arcs": 102875,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_nasal_spirant_loss.bin": {
+      "normalized_sha256": "7b2d04dbab63766fc27b232ad117b356c18ad6d662c76c5e68dc7120b98a9225",
+      "states": 13590,
+      "arcs": 101561,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_nasalized_low_rounding.bin": {
+      "normalized_sha256": "91a051f5a48f2813087688cd0daf9abae1a637e78adad5b51effd2176c6c5e30",
+      "states": 13705,
+      "arcs": 102526,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_eaf_rhotacism.bin": {
+      "normalized_sha256": "9c6365d28482308b1ce5212732ef5ef994a4347193c691dff73fac70d062eb62",
+      "states": 13377,
+      "arcs": 100825,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_early_dorsal_w_loss_u.bin": {
+      "normalized_sha256": "07e285035568459077c73e5552c1c524310dffedfcca44dfa7f0956ae30897c4",
+      "states": 6396,
+      "arcs": 46028,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_final_iju.bin": {
+      "normalized_sha256": "a328fd65216f9c0ca18d5b512cea51e864a062c55c80a161ebb704132136da06",
+      "states": 4954,
+      "arcs": 31882,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_fng.bin": {
+      "normalized_sha256": "769403b4adaa87a39112a769af391a1342b9aa070a6ef3e7a21d5511081b5e50",
+      "states": 5527,
+      "arcs": 37501,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_fon.bin": {
+      "normalized_sha256": "28b91eaaf9425fcc2778ecd83662db389a1c4fbab8065fec162b613d2f1bb477",
+      "states": 5360,
+      "arcs": 36285,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_fw.bin": {
+      "normalized_sha256": "39a60df593bec146befd79d580f11ddce478a321ce6f5ded8978b1f08b9c0440",
+      "states": 6622,
+      "arcs": 48313,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_lab_join.bin": {
+      "normalized_sha256": "e5a91aa370aebb664313303e0be86e5075b498eedbb685c15e272066aa125649",
+      "states": 6666,
+      "arcs": 48618,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_lab_open_loss.bin": {
+      "normalized_sha256": "3f34e52c6cf0fe121d82066d16166d8f9573f4ce4dc1c6140e523f8aabe8cc34",
+      "states": 6657,
+      "arcs": 48582,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_monosyllabic_final_z_loss.bin": {
+      "normalized_sha256": "eb6b6d9eac95ccb6db089d7795fdcab350dae09608407bc39019a090916266b2",
+      "states": 13370,
+      "arcs": 100993,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_nwgmc_in_stem_n_loss.bin": {
+      "normalized_sha256": "c54ef9fa80368145e9bd712da4638c2b34acef71ca659f2c02d1f238fb0804bb",
+      "states": 11800,
+      "arcs": 89242,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_a_restoration.bin": {
+      "normalized_sha256": "a9d040fc7ea29f981ec7cf79f827e5eb4a4adfe1675d18cea7ae8cb18f17cd95",
+      "states": 16034,
+      "arcs": 120374,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_au_brightening.bin": {
+      "normalized_sha256": "aeda091d5074cc9e6f1e4017ee156b2bae50c755b4c1f8b27c9119f92a3fcb6f",
+      "states": 11359,
+      "arcs": 83598,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_awwj_resolution.bin": {
+      "normalized_sha256": "75604047a0881cb8a00b1a166c524619c4309b91e297fe8dbfb41313820ac187",
+      "states": 11122,
+      "arcs": 82316,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_back_mutation.bin": {
+      "normalized_sha256": "4f79fc78311ac9b11f60394cc5aac6c514df4c9a7312ad84246b2f0ac7e07940",
+      "states": 41674,
+      "arcs": 290269,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_breaking.bin": {
+      "normalized_sha256": "a9ff51517d84063c56347d05c88b9b808deec845435b0c6bf3a59aaeaf4c7be5",
+      "states": 13228,
+      "arcs": 100495,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_cj_cleanup.bin": {
+      "normalized_sha256": "bbee17629f5a7811962e8fbd4e95f467a067a60e860b359001171cfa2a9c2a0d",
+      "states": 235501,
+      "arcs": 1844076,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_compound_linking_syncope.bin": {
+      "normalized_sha256": "07f7ce35c28abf61baf2ee13e47b433be819ad57d33000d7bae756545f1b0455",
+      "states": 11321,
+      "arcs": 83381,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_contraction.bin": {
+      "normalized_sha256": "1b55eca3d9c4fb1483646b704d5386abbb41a2ca76f4450b329067dfbdbcef46",
+      "states": 205399,
+      "arcs": 1519551,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_dental_assimilation.bin": {
+      "normalized_sha256": "7e077a39be52fb3a5d1b0c0a25d2c96afacce521bcbcce829b15002b70e51435",
+      "states": 93854,
+      "arcs": 672846,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_diphthong_leveling.bin": {
+      "normalized_sha256": "ca80b73f403198e3c7d1cc9f01f053454a3ea7146e8afb7955cf2ec937b1f00c",
+      "states": 11321,
+      "arcs": 83381,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_early_o_shortening.bin": {
+      "normalized_sha256": "38604617f1e05eafb17b27dbdc2a0083c3590238f3af220c29b6ed873a8bc9c8",
+      "states": 96163,
+      "arcs": 699212,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_epenthetic_vowel.bin": {
+      "normalized_sha256": "5b3828ace9284b7e6c0efaffca7ed4bea889ea244ce7190f574908c81106b36d",
+      "states": 228080,
+      "arcs": 1768636,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ew_long_diphthong.bin": {
+      "normalized_sha256": "f3d9382465db39fc5fb0d603334bda8d6fb4f93b8e110a02c09c72b78f95911a",
+      "states": 11243,
+      "arcs": 83101,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_final_geminate_simplification.bin": {
+      "normalized_sha256": "b9598d69f8883fcac9a325b30fd8f8a3d3de2450a36336f44c5e4b36d629e06f",
+      "states": 186437,
+      "arcs": 1319641,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_final_unstressed_o_lowering.bin": {
+      "normalized_sha256": "553cf47ba8570d9f357278e337e3900405d9d247454a12ff34595c3d0999a9e5",
+      "states": 102589,
+      "arcs": 731612,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_h_loss.bin": {
+      "normalized_sha256": "4e27b89ad99b1d2cfcdfe432aeb0f597865091eec3fc6d8302145be4434872bd",
+      "states": 193870,
+      "arcs": 1414906,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_heavy_syllable_nasal_apocope.bin": {
+      "normalized_sha256": "7f687a0237b3a340233666f77484693602961aafe66626c091f0e0e0051973d2",
+      "states": 5363,
+      "arcs": 36408,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_high_link_syncope.bin": {
+      "normalized_sha256": "2c059053c099fbe1b917f7fc040ef429dfc020f13260481c2fe9efbf56aeaafc",
+      "states": 89451,
+      "arcs": 613064,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_high_stress_decode.bin": {
+      "normalized_sha256": "006f8cf0e2622efce226531ce9113f5ac142e8b62133791dbf2c41b32c942f64",
+      "states": 92789,
+      "arcs": 653844,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_high_vowel_apocope.bin": {
+      "normalized_sha256": "26b8bdbca93a989cf9118dc3352f1b518754999e7252b81b5c6c7253e32b6b24",
+      "states": 89203,
+      "arcs": 611689,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_i_umlaut.bin": {
+      "normalized_sha256": "5a2fc22e575f867134499df8d999815d1da0fd0663dfdd15beafdb939b0509e3",
+      "states": 36574,
+      "arcs": 247771,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_inter_stress_raising.bin": {
+      "normalized_sha256": "a73751e6c9524014af6b93443ba109f7dac3e2f0faf2c8af49a743ce6840c9a0",
+      "states": 11420,
+      "arcs": 84589,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_intervocalic_j_vocalization.bin": {
+      "normalized_sha256": "96b6855fa404b5761638b8a552b8aa39c81a0955310defeda96e7965fe46776a",
+      "states": 187734,
+      "arcs": 1333455,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_j_cluster_coalescence.bin": {
+      "normalized_sha256": "9b843a2229dcb499af9cb0e4790ad009f5874b38fc6414de4d9a4f2f6cf265a9",
+      "states": 39032,
+      "arcs": 273025,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_j_glide_io.bin": {
+      "normalized_sha256": "24dae91bb7f8df4aa6fac71f011d8ad31f9a88043bbc9d64dcf204314a3e77e3",
+      "states": 11725,
+      "arcs": 86672,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_j_loss_after_heavy.bin": {
+      "normalized_sha256": "af8c60bea1c937096161533a36c910377033f670efe0c59043ff1260f27385f0",
+      "states": 185759,
+      "arcs": 1308286,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_j_strengthening_after_front_diphthong.bin": {
+      "normalized_sha256": "42247ef1a993e46f19029b88c9c276be0d2bb48158af3c66ebeae0034ad847e6",
+      "states": 186999,
+      "arcs": 1325709,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_jww_simplification.bin": {
+      "normalized_sha256": "0d8578e137612555e0418d75304805e386c7814e8a2b96d9235168722546e638",
+      "states": 11351,
+      "arcs": 84203,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_l_adjacent_syncope.bin": {
+      "normalized_sha256": "310be76abdb88d666d959053872e4ca9fecb3af042eb22fc2c9748eba7902b21",
+      "states": 92718,
+      "arcs": 652687,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_late_o_shortening.bin": {
+      "normalized_sha256": "6237c6751bd467eac216242f1a7fc4c6ea0ce2d863f05d5fca60af69f680d932",
+      "states": 97521,
+      "arcs": 709036,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_late_palatal_diphthong.bin": {
+      "normalized_sha256": "20f4dd758ce70d4deb9030e40967d0c26ee168f2d3ed34304949905a39a8734e",
+      "states": 38896,
+      "arcs": 271853,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_late_unstressed_ag_suffix.bin": {
+      "normalized_sha256": "4aa8eb74de0ec6641aaeebc5e12d538c3bbf37161bf2c636c901f8e9193ed67f",
+      "states": 234710,
+      "arcs": 1828909,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_med_long_short.bin": {
+      "normalized_sha256": "536fb8abb8eef2057b086148fde88801f4ccd86fe5da8455c738dd14e436330f",
+      "states": 57421,
+      "arcs": 396060,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_med_unstressed_i_lowering.bin": {
+      "normalized_sha256": "c1481db60dfa573857da581433bb23a5dc42d4ed590c4cbec27e558a316f995d",
+      "states": 105714,
+      "arcs": 767063,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_med_unstressed_i_lowering_1.bin": {
+      "normalized_sha256": "26e045d172ee6ca2b342edbadbe6831cae6868cc8be3586ad042c339675410af",
+      "states": 104724,
+      "arcs": 758584,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_med_unstressed_o_raising.bin": {
+      "normalized_sha256": "72f1f09222722c664fdd04bd1f29c56e850adf68492ee73fa2a3203c79cc8605",
+      "states": 102860,
+      "arcs": 733538,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_med_unstressed_u_lowering.bin": {
+      "normalized_sha256": "72d6f9a79b6c1ed73b679ae0b8424ea47d638be38a2de58591eecf9ce8fae9fa",
+      "states": 184415,
+      "arcs": 1292571,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_medial_syncope.bin": {
+      "normalized_sha256": "e788d1b790640e845f08f075234a38515fac4089d3fb918db57c57637270fa86",
+      "states": 89203,
+      "arcs": 611689,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_non_high_syn.bin": {
+      "normalized_sha256": "7e959e2931aa628115131c4df38125ae60e4ca50fa0b57773b12b079e4c70ed5",
+      "states": 52745,
+      "arcs": 362976,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_palatal_fricative_merger.bin": {
+      "normalized_sha256": "77fd5350cd315111b91c2e0e5f56620dd8526dc88756fd45169ff8480b53c124",
+      "states": 234703,
+      "arcs": 1828902,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_post_velar_w_loss.bin": {
+      "normalized_sha256": "6ba50c3bf597de47cd4f72055cd20291500ed4e8ea04622b1257ce9967ddad52",
+      "states": 18459,
+      "arcs": 141043,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_preconsonantal_degemination.bin": {
+      "normalized_sha256": "bebfc1adbbccc9fffd02d5021f0d916bbc63fb544a8dce3b33355f8efbc4ead8",
+      "states": 96051,
+      "arcs": 698229,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_prefix_a_reduction.bin": {
+      "normalized_sha256": "3a2b5f2cd634dd5dd3b0037a5ad94babc222308f034d6a7022b02832f5d48f81",
+      "states": 18114,
+      "arcs": 138383,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_prefix_i_reduction.bin": {
+      "normalized_sha256": "770ca66628eed4085060ab7ded0a92eb40f3f0aafb03eb0f9c5e25acb00328fc",
+      "states": 184325,
+      "arcs": 1292273,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_r_metathesis.bin": {
+      "normalized_sha256": "149af4473e91c63aa4f3a2653c26a7d5f2cd66e2dc0ddf0273a3495be65f046d",
+      "states": 218161,
+      "arcs": 1652946,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_secondary_nasalization.bin": {
+      "normalized_sha256": "b4b29f8cce3fdcabe1d2ef8d2e5290d8da487ddbd7a8ce73ab93427d68316de5",
+      "states": 16077,
+      "arcs": 120835,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_sk_palatalization.bin": {
+      "normalized_sha256": "d1be5342e2a843024ce90c4f54f79761ad4cf69046e17237cbe100dff1a8d38c",
+      "states": 16735,
+      "arcs": 129741,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_stress_foot_context.bin": {
+      "normalized_sha256": "8a078f3fcf9beebb536fee80a615d6752b7aa7473c45312bffdb48a1210c6bb8",
+      "states": 10981,
+      "arcs": 81259,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_strip_secondary_stress.bin": {
+      "normalized_sha256": "f00c8fd1baf7a97d1b9c23802afb82935783320d3af8f0b347ba7042231e8a6d",
+      "states": 11311,
+      "arcs": 83371,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_unstressed_ae_merger.bin": {
+      "normalized_sha256": "bd4bf79c0fa0c06e16df0bbaff596017962635c9a105157419fbc4f5b907d1d8",
+      "states": 102586,
+      "arcs": 740419,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_unstressed_ei_contraction.bin": {
+      "normalized_sha256": "569582ad18e12cd166b05622ab83fd9501c3c74ab75e5c0e682d57ce19372214",
+      "states": 191743,
+      "arcs": 1385013,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_unstressed_fronting_early.bin": {
+      "normalized_sha256": "65df567c8085754ddf4ce2ee47c4dc881c89180a93e17754c992a83f6ccf84ec",
+      "states": 97389,
+      "arcs": 707548,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_unstressed_long_vowel_shortening.bin": {
+      "normalized_sha256": "366a853cab62615481b054d734db873dd4cb4f1d34b58d4541421ee3c5da2e54",
+      "states": 102438,
+      "arcs": 736013,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_velar_fricative_palatalization.bin": {
+      "normalized_sha256": "c9d40c9f4b1a94e6eab5af3f1fc1b0164f242bf5241303e53a2fdb8ebd7a8e5c",
+      "states": 13726,
+      "arcs": 103318,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_velar_palatalization.bin": {
+      "normalized_sha256": "69ca1b66a58d6cc59efafd5181ae1ea5502b090ca5b1d25a2dad9e79dd888a98",
+      "states": 18078,
+      "arcs": 138183,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_w_loss_before_i.bin": {
+      "normalized_sha256": "8b9c318ce296202b738f4f21ddd7273794c5133548deef67048f043d4cb3eb7c",
+      "states": 38809,
+      "arcs": 271412,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_weak_tail_nasal_loss.bin": {
+      "normalized_sha256": "6f9fa28ac013f2ddaec7b2d6bc172a581d22c147d127e6cda1885835a6d663b2",
+      "states": 42673,
+      "arcs": 295210,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_weak_tail_reduction.bin": {
+      "normalized_sha256": "c6fdf75e6e97e0dfa5fd6fc3fec28398f4026d9e2c41a6f07fd3c8f93703b66a",
+      "states": 184347,
+      "arcs": 1291627,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_weight_cleanup.bin": {
+      "normalized_sha256": "d9056a5e9b1f9222fe7b25d0a8c9a357d30430ab17a08f706a9aaa6ce22150cb",
+      "states": 191743,
+      "arcs": 1385013,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_weight_markers.bin": {
+      "normalized_sha256": "2cd0d5c0a99295af374c61b5aa1d8c38855d3baceb85a2cd338ea9d030443c65",
+      "states": 42673,
+      "arcs": 295210,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_wi_combinative_u_umlaut.bin": {
+      "normalized_sha256": "573acbf653e38dd43018f186cee6edfe9c100352937380a1f4c1efabdc4d91ef",
+      "states": 11749,
+      "arcs": 88247,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ws_io_merger.bin": {
+      "normalized_sha256": "66fdf927e91008f72fb261d61e147e7c5b197ab75ef23aaf1291fe3a90a12b3f",
+      "states": 237813,
+      "arcs": 1863862,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ws_palatal_diphthongization.bin": {
+      "normalized_sha256": "37fc635c412420c4eaaed3cc490728bce0f918a27ede0a1f53fc8fbf9993d56d",
+      "states": 19279,
+      "arcs": 146458,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ws_palatal_glide.bin": {
+      "normalized_sha256": "02e8128e95091e890cd38271a4dc1df1b1b6fd65e2703e298c68208f645f198d",
+      "states": 237005,
+      "arcs": 1930832,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ws_palatal_umlaut.bin": {
+      "normalized_sha256": "4c3a17ce1a78567c255c7f88a873aa314869093d2ee4773c6b9c36e9a7a98614",
+      "states": 42673,
+      "arcs": 295210,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_ww_simplification.bin": {
+      "normalized_sha256": "bdbb5514da10f74ef8cef3a1df0015a0d5f6dc1f64774aa979600bbc8dcbdb28",
+      "states": 3489,
+      "arcs": 23901,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_oe_xs_merge.bin": {
+      "normalized_sha256": "6f732cdd6bf285d420c95780c9e4e18a3743dc229d1ee26978b6e77444cc645e",
+      "states": 237524,
+      "arcs": 1862587,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_old_english_orthography.bin": {
+      "normalized_sha256": "a87fbc8a997d08c0445b77b8afe5f6eb90ea78033b71f1a7b324fa6dc6991d52",
+      "states": 230579,
+      "arcs": 1871093,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_old_english_remove_stars.bin": {
+      "normalized_sha256": "8231901df0b038c8158cdf3cb8a6dc28c0a92a0ab0edc963cb4fcbd808630d20",
+      "states": 176280,
+      "arcs": 1818007,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_old_english_surface.bin": {
+      "normalized_sha256": "ea75e5cedf137ec4b125d6443611b7f07c3a1e2d5bf7e83ae52814316cddbd0b",
+      "states": 188946,
+      "arcs": 2066370,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pgmc_b_allophony.bin": {
+      "normalized_sha256": "56c46e5d51bf284949597d12fd93d5c81f191979815b35e1ce7d09d8958c3f22",
+      "states": 54145,
+      "arcs": 378990,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pgmc_gm_simplification.bin": {
+      "normalized_sha256": "663a992b1a951f15aece94096def642ce1421910ade30e1c526d1a812b1c5d0a",
+      "states": 1367,
+      "arcs": 9074,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pgmc_nasal_loss_before_x.bin": {
+      "normalized_sha256": "155d5890c520d4059f2502edc0b8a971284e6a00d2197f175607bb795cd57bcc",
+      "states": 1392,
+      "arcs": 9438,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_a_to_u_before_m.bin": {
+      "normalized_sha256": "d5b62690b8c19e4fc2e7738d2e0c2299275230b7e90dd8f9d3464bbd859ac8ec",
+      "states": 2109,
+      "arcs": 14405,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_final_high_short.bin": {
+      "normalized_sha256": "740c9972bf69c4d18f498adf26dd688a53e0242aaeb212258c3f96a44920793d",
+      "states": 2109,
+      "arcs": 14617,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_final_long_o_raising.bin": {
+      "normalized_sha256": "155f914a91e82d8af240f7a7bbbe6d4f5fb1bbecaa546337ba4b95a544df9410",
+      "states": 4931,
+      "arcs": 31691,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_i_lowering.bin": {
+      "normalized_sha256": "d0994fe0cd327cc02d11e36064004f49817937b38d39f203fe20f07a864ffc97",
+      "states": 6766,
+      "arcs": 49391,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_long_e_lowering.bin": {
+      "normalized_sha256": "9034bfb93cda70e1618b85dda562ed5a5f29f5b5bf3544dc11e26bbf4b59a1bf",
+      "states": 2101,
+      "arcs": 14397,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_mn_dissimilation.bin": {
+      "normalized_sha256": "0f62b4a07a5482bc0b22b755df76e92d9af8ac2f4c42db6e6be79dfdca7ce3cf",
+      "states": 13445,
+      "arcs": 101288,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_monosyllabic_final_r_lengthening.bin": {
+      "normalized_sha256": "ce193d3d0fad201e2c5ea7ed94917c027c2ced644088f5b843ea429ca2ccc140",
+      "states": 4933,
+      "arcs": 31688,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_n_stem_n_loss.bin": {
+      "normalized_sha256": "02d32ce6c9c24af9c2391c80c164292f7809b7fa32ebbd75386c1700be6662b8",
+      "states": 2107,
+      "arcs": 14544,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_preconsonantal_x_loss.bin": {
+      "normalized_sha256": "529ac82ab31e743743d9741d40c84d4cd70b6de255eae80d03d0d004b10c7f55",
+      "states": 6552,
+      "arcs": 47242,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_stressed_monosyllable_o_raising.bin": {
+      "normalized_sha256": "d2e2541f0932dc5c67da08ddc0b494722bc3306a8af83e2154deb53337c05d52",
+      "states": 6766,
+      "arcs": 49391,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_u_lowering.bin": {
+      "normalized_sha256": "7a6a54c244340bd8abea7c5a0c94aceb6d4e19e98c753e926ff49c8e9b6078d9",
+      "states": 4932,
+      "arcs": 31680,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pnwgmc_unstressed_ai_monophthongization.bin": {
+      "normalized_sha256": "a233ca6075ba243671468753ec2e4f25eeb3669b9668390990a9578bb4dc4036",
+      "states": 1590,
+      "arcs": 10849,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_coronal_w_assimilation.bin": {
+      "normalized_sha256": "fef6ee9cc3a67d487a04241c38e65907b9984bfcb88993381c7a858745644ec3",
+      "states": 3237,
+      "arcs": 22247,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_dental_hardening.bin": {
+      "normalized_sha256": "16b384c93e569eda5bc1c670538404bba417fb41809dd3ca5f06fc10665c9592",
+      "states": 6582,
+      "arcs": 47932,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_early_i_apocope.bin": {
+      "normalized_sha256": "2401e8955bcd2a0c023ae72dc00676e7188f6b83629ce873e4b6d705652504e2",
+      "states": 3142,
+      "arcs": 21154,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_final_bare_a_loss.bin": {
+      "normalized_sha256": "eeaa9d8ebc86ebdcc5f51dc8bba82b3d347e319b24b6b50f84426734bf1222c5",
+      "states": 5206,
+      "arcs": 34679,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_final_or_lowering.bin": {
+      "normalized_sha256": "98d404c4456da81eb1a9179bc88d9a32259de420cad20e62194a86cc9304a84a",
+      "states": 3154,
+      "arcs": 21323,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_ij_contraction.bin": {
+      "normalized_sha256": "81d4769bd719ab4fd17876eb2906683ad0d003a77fa74da4ca81d43ab88e834d",
+      "states": 3573,
+      "arcs": 24912,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_j_gemination.bin": {
+      "normalized_sha256": "34b72e57073517d2325271814712bf8b8e9ef78d74de0ad7bf5c53c6765f000f",
+      "states": 6321,
+      "arcs": 45466,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_surviving_bimoric_o_unrounding.bin": {
+      "normalized_sha256": "8944b00aa2b41820b3da48806e26e3306a6ea066288f5ece3a2179300ec3a9a9",
+      "states": 11854,
+      "arcs": 89687,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_syllabic_j.bin": {
+      "normalized_sha256": "fa2933a15f6d1327828e325cefc4ad5522bcd32a2b00274592b4d6c975d549ed",
+      "states": 6396,
+      "arcs": 46028,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_pwgmc_unstressed_word_final_i_apocope.bin": {
+      "normalized_sha256": "c0651608c13195b83d61ad1842fa0ca9e5a63303037f25b6cdf4bd8964d0df8a",
+      "states": 13300,
+      "arcs": 100162,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_root_noun_nom_z_loss.bin": {
+      "normalized_sha256": "6607de94b1b169877c654726c3534198767b1db465fc98f1ea7a52da3ae52de8",
+      "states": 1593,
+      "arcs": 10852,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_sc_047_final_ii.bin": {
+      "normalized_sha256": "b0ce3c1455d618897f055b87072f4d7034994cdf07e52d6f21dabe7051421506",
+      "states": 38838,
+      "arcs": 271575,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_sc_047_final_oi.bin": {
+      "normalized_sha256": "51db322d98cb068f61cf0c786bdc9890766fdc1bac4c898d34602dacfe4f7078",
+      "states": 1607,
+      "arcs": 11179,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_sc_047_proto_input.bin": {
+      "normalized_sha256": "7d3f26d52c967fe8fdbf44ab28b2a8bf26267130aae3f5b6a4885d9b6978ce42",
+      "states": 1353,
+      "arcs": 8884,
+      "proof": "serialized"
+    },
+    "old_english_sandbox_after_sievers_law_syncope.bin": {
+      "normalized_sha256": "d361703e0fb1aeb8c986299ebac328f1df3af82b6c8443be491bb71b9cf102f1",
+      "states": 16141,
+      "arcs": 124315,
+      "proof": "serialized"
+    }
+  },
+  "unrestricted_research": {
+    "unrestricted.bin": {
+      "normalized_sha256": "440ab179f7352319b0f1c367bb7483789b9188f09c7186b401ef670fd34d9822",
+      "states": 2392335,
+      "arcs": 31734200,
+      "proof": "serialized"
+    }
+  },
+  "synthetic_probes": {
+    "pgrmDiphthong": {
+      "forward": {
+        "ai": [
+          "*ai"
+        ],
+        "ái": [
+          "*ái"
+        ],
+        "a": [],
+        "a-i": []
+      },
+      "inverse": {
+        "*ai": [
+          "ai"
+        ],
+        "*a*i": [],
+        "*ái": [
+          "ái"
+        ]
+      }
+    },
+    "pgrmIlaStemTails": {
+      "forward": {
+        "ilaz": [
+          "*i*l*a*z"
+        ],
+        "ilas": [
+          "*i*l*a*s"
+        ],
+        "ilō": [],
+        "ilōn": [],
+        "ila": []
+      },
+      "inverse": {
+        "*i*l*a*z": [
+          "ilaz"
+        ],
+        "*i*l*a*s": [
+          "ilas"
+        ],
+        "*i*l*ō": []
+      }
+    },
+    "pgrmInStemTails": {
+      "forward": {
+        "īn": [
+          "*ī*n"
+        ],
+        "īnaz": [
+          "*ī*n*a*z"
+        ],
+        "īni": [
+          "*ī*n*i"
+        ],
+        "īniz": [
+          "*ī*n*i*z"
+        ],
+        "īnų": [
+          "*ī*n*ų"
+        ],
+        "īną": []
+      },
+      "inverse": {
+        "*ī*n": [
+          "īn"
+        ],
+        "*ī*n*a*z": [
+          "īnaz"
+        ],
+        "*ī*n*i": [
+          "īni"
+        ],
+        "*ī*n*i*z": [
+          "īniz"
+        ],
+        "*ī*n*ų": [
+          "īnų"
+        ],
+        "*ī*n*ą": []
+      }
+    },
+    "pgrmInputTailVowel": {
+      "forward": {
+        "aizōz": [
+          "*ai*z*ō*z"
+        ],
+        "izōz": [
+          "*i*z*ō*z"
+        ]
+      },
+      "inverse": {
+        "*ai*z*ō*z": [
+          "aizōz"
+        ],
+        "*i*z*ō*z": [
+          "izōz"
+        ]
+      }
+    },
+    "pgrmWeakTailVowel": {
+      "forward": {
+        "aizōz": [],
+        "izōz": [],
+        "ilōn": [
+          "*i*l*ō*n"
+        ],
+        "īną": []
+      },
+      "inverse": {
+        "*ai*z*ō*z": [],
+        "*i*z*ō*z": [],
+        "*i*l*ō*n": [
+          "ilōn"
+        ]
+      }
+    },
+    "EnglishWeakTailContext": {
+      "forward": {
+        "aizōz": [],
+        "ilaz": [
+          "*i*l*a*z"
+        ],
+        "*ɔ̆": [],
+        "*i*l*a*z": []
+      },
+      "inverse": {
+        "*ɔ̆": [],
+        "*i*l*a*z": [
+          "ilaz"
+        ],
+        "*ai*z*ō*z": []
+      }
+    },
+    "PGmcStarAcuteVowel": {
+      "forward": {
+        "*á": [
+          "*á"
+        ],
+        "*ǽ": [],
+        "*ḗ": [
+          "*ḗ"
+        ],
+        "*à": []
+      }
+    },
+    "PGmcStarGraveVowel": {
+      "forward": {
+        "*ǽ": [
+          "*ǽ"
+        ],
+        "*á": [],
+        "*à": [
+          "*à"
+        ],
+        "*a": []
+      }
+    },
+    "pgrmCodaComplex": {
+      "forward": {
+        "ll": [
+          "*l*l"
+        ],
+        "nn": [
+          "*n*n"
+        ],
+        "nk": [
+          "*n*k"
+        ],
+        "ŋk": [],
+        "rt": [
+          "*r*t"
+        ],
+        "ttm": [
+          "*t*t*m"
+        ],
+        "kw": [],
+        "str": [],
+        "kkkk": []
+      }
+    },
+    "pgrmOnset": {
+      "forward": {
+        "ll": [
+          "*l*l"
+        ],
+        "nn": [],
+        "nk": [],
+        "rt": [],
+        "kw": [
+          "*k*w"
+        ],
+        "str": [
+          "*s*t*r"
+        ],
+        "ttm": []
+      }
+    },
+    "EnglishProtoNative": {
+      "forward": {
+        "gai": [
+          "*g*a*i",
+          "*g*ai"
+        ],
+        "regna-bugô": [
+          "*r*e*g*n*a*b*u*g*ô"
+        ],
+        "wir-aldiz": [
+          "*w*i*r*a*l*d*i*z"
+        ],
+        "nátilōn": [
+          "*n*á*t*i*l*ō*n"
+        ],
+        "fúrxtīnaz": [
+          "*f*ú*r*x*t*ī*n*a*z"
+        ],
+        "θístilas": [
+          "*θ*í*s*t*i*l*a*s"
+        ]
+      }
+    },
+    "PGCellCanonical": {
+      "forward": {
+        "gai": [
+          "*g*ai"
+        ]
+      }
+    },
+    "EnglishProtoInput": {
+      "forward": {
+        "gai": [],
+        "regna-bugô": [
+          "*r*e*g*n*a*b*u*g*ô"
+        ],
+        "wir-aldiz": [
+          "*w*i*r*a*l*d*i*z"
+        ],
+        "skápaizōz": [
+          "*s*k*á*p*ai*z*ō*z"
+        ]
+      }
+    },
+    "SC047ProtoInput": {
+      "forward": {
+        "gai": [],
+        "wúndōdē": [
+          "*w*ú*n*d*ō*d*ē"
+        ],
+        "liznōną": [
+          "*l*i*z*n*ō*n*ą"
+        ],
+        "spannô": [
+          "*s*p*a*n*n*ô"
+        ]
+      }
+    },
+    "EnglishShortVowelContextual": {
+      "forward": {
+        "u*z*ī*n": [
+          "ʊ*z*ī*n"
+        ],
+        "u*zīn": [
+          "ʊ*zīn"
+        ],
+        "u*z*ɔ̆": [
+          "ʊ*z*ɔ̆"
+        ],
+        "u*z": [
+          "ʊ*z"
+        ],
+        "*wu*l*ɔ̆": [
+          "*wʊ*l*ɔ̆"
+        ],
+        "u*t": [
+          "ʊ*t"
+        ]
+      }
+    },
+    "EnglishStrutRescue": {
+      "forward": {
+        "ʊ*n*ɔ̆": [
+          "ʌ*n*ɔ̆"
+        ],
+        "ʊ*nīn": [
+          "ʌ*nīn"
+        ],
+        "ʊ*ŋ*ɔ̆": [
+          "ʊ*ŋ*ɔ̆"
+        ],
+        "ʊ*p*ɔ̆": [
+          "ʊ*p*ɔ̆"
+        ]
+      }
+    },
+    "EnglishWeakTailReductions": {
+      "forward": {
+        "*a*ɔ̆": [
+          "*a*ɔ̆"
+        ],
+        "*aīnaz": [
+          "*aīnaz"
+        ],
+        "*a*ī*n*a*z": [
+          "*ə*ī*n*a*z"
+        ],
+        "*a*b": [
+          "*a*b"
+        ]
+      }
+    },
+    "OEARestoration": {
+      "forward": {
+        "*b*æ*r*u": [
+          "*b*a*r*u"
+        ],
+        "*b*æ*r*ō": [
+          "*b*a*r*ō"
+        ],
+        "*b*æ*r*e": [
+          "*b*æ*r*e"
+        ],
+        "*b*ǽ*r*u": [
+          "*b*à*r*u"
+        ]
+      }
+    }
+  },
+  "conditioning_frames": {
+    "short_u_z": {
+      "upper": {
+        "applies": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ],
+        "does_not_apply": []
+      },
+      "lower": {
+        "applies": [
+          "*ɔ̆",
+          "*a",
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ô",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": []
+      }
+    },
+    "short_u_wl": {
+      "upper": {
+        "applies": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ],
+        "does_not_apply": []
+      },
+      "lower": {
+        "applies": [
+          "*ɔ̆",
+          "*a",
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ô",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": []
+      }
+    },
+    "strut_n": {
+      "upper": {
+        "applies": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ],
+        "does_not_apply": []
+      },
+      "lower": {
+        "applies": [
+          "*ɔ̆",
+          "*a",
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ô",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": []
+      }
+    },
+    "reduction": {
+      "upper": {
+        "applies": [],
+        "does_not_apply": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ]
+      },
+      "lower": {
+        "applies": [
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ô",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": [
+          "*ɔ̆",
+          "*a"
+        ]
+      }
+    },
+    "restoration_primary": {
+      "upper": {
+        "applies": [],
+        "does_not_apply": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ]
+      },
+      "lower": {
+        "applies": [
+          "*a",
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*ô",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": [
+          "*ɔ̆",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų"
+        ]
+      }
+    },
+    "restoration_secondary": {
+      "upper": {
+        "applies": [],
+        "does_not_apply": [
+          "*ɔ̆",
+          "a",
+          "agą",
+          "ai",
+          "alō",
+          "amiz",
+          "an",
+          "anaz",
+          "anjō",
+          "aną",
+          "anē",
+          "anǭ",
+          "aras",
+          "araz",
+          "as",
+          "az",
+          "aθ",
+          "enaz",
+          "er",
+          "eraz",
+          "ez",
+          "i",
+          "ijaną",
+          "ijaz",
+          "ilas",
+          "ilaz",
+          "ilō",
+          "ilōn",
+          "inaz",
+          "ingaz",
+          "istuz",
+          "iz",
+          "iθō",
+          "janą",
+          "ją",
+          "o",
+          "on",
+          "onų",
+          "or",
+          "u",
+          "udą",
+          "ukaz",
+          "ukz",
+          "ulô",
+          "um",
+          "un",
+          "unaz",
+          "undī",
+          "unθ",
+          "unθiz",
+          "uwōn",
+          "uz",
+          "wōn",
+          "wōr",
+          "ô",
+          "ą",
+          "ē",
+          "ēną",
+          "ēr",
+          "ēsi",
+          "ēθi",
+          "īn",
+          "īnaz",
+          "īni",
+          "īniz",
+          "īnų",
+          "ō",
+          "ōdē",
+          "ōjaną",
+          "ōn",
+          "ōndz",
+          "ōną",
+          "ōr",
+          "ōrez",
+          "ōz",
+          "ōθ",
+          "ōθi",
+          "ōθz",
+          "ǭ"
+        ]
+      },
+      "lower": {
+        "applies": [
+          "*a",
+          "*a*g*ą",
+          "*ai",
+          "*a*l*ō",
+          "*a*m*i*z",
+          "*a*n",
+          "*a*n*a*z",
+          "*a*n*j*ō",
+          "*a*n*ą",
+          "*a*n*ē",
+          "*a*n*ǭ",
+          "*a*r*a*s",
+          "*a*r*a*z",
+          "*a*s",
+          "*a*z",
+          "*a*θ",
+          "*o",
+          "*o*n",
+          "*o*n*ų",
+          "*o*r",
+          "*u",
+          "*u*d*ą",
+          "*u*k*a*z",
+          "*u*k*z",
+          "*u*l*ô",
+          "*u*m",
+          "*u*n",
+          "*u*n*a*z",
+          "*u*n*d*ī",
+          "*u*n*θ",
+          "*u*n*θ*i*z",
+          "*u*w*ō*n",
+          "*u*z",
+          "*ô",
+          "*ō",
+          "*ō*d*ē",
+          "*ō*j*a*n*ą",
+          "*ō*n",
+          "*ō*n*d*z",
+          "*ō*n*ą",
+          "*ō*r",
+          "*ō*r*e*z",
+          "*ō*z",
+          "*ō*θ",
+          "*ō*θ*i",
+          "*ō*θ*z",
+          "*ǭ"
+        ],
+        "does_not_apply": [
+          "*ɔ̆",
+          "*e*n*a*z",
+          "*e*r",
+          "*e*r*a*z",
+          "*e*z",
+          "*i",
+          "*i*j*a*n*ą",
+          "*i*j*a*z",
+          "*i*l*a*s",
+          "*i*l*a*z",
+          "*i*l*ō",
+          "*i*l*ō*n",
+          "*i*n*a*z",
+          "*i*n*g*a*z",
+          "*i*s*t*u*z",
+          "*i*z",
+          "*i*θ*ō",
+          "*j*a*n*ą",
+          "*j*ą",
+          "*w*ō*n",
+          "*w*ō*r",
+          "*ą",
+          "*ē",
+          "*ē*n*ą",
+          "*ē*r",
+          "*ē*s*i",
+          "*ē*θ*i",
+          "*ī*n",
+          "*ī*n*a*z",
+          "*ī*n*i",
+          "*ī*n*i*z",
+          "*ī*n*ų"
+        ]
+      }
+    }
+  },
+  "cold_compilations": {
+    "foundations": {
+      "baseline": {
+        "source_sha256": "8bac3b39bba15ae5550035122dd5085d01b8435b5e4a2f7bfaf593950218784b",
+        "wall_s": 48.95455614600001,
+        "user_s": 47.923906,
+        "sys_s": 0.9761169999999999,
+        "peak_rss_kib": 1012496,
+        "export_count": 183,
+        "archive_bytes": 145402
+      },
+      "candidate": {
+        "source_sha256": "df7ad3342282b0ce976919e1e54f670fcee4aef673ae15b6e8f986bf5acdeafd",
+        "wall_s": 53.26943073299999,
+        "user_s": 52.151322,
+        "sys_s": 1.108829,
+        "peak_rss_kib": 1012432,
+        "export_count": 183,
+        "archive_bytes": 145388
+      }
+    },
+    "research": {
+      "baseline": {
+        "source_sha256": "0a839a86eb052029c1b26d2b1b2af807cbb1a6faa0238e874ecec8c49915263f",
+        "wall_s": 109.35415942499992,
+        "user_s": 105.920206,
+        "sys_s": 3.400403,
+        "peak_rss_kib": 5448092,
+        "export_count": 1,
+        "archive_bytes": 58064471
+      },
+      "candidate": {
+        "source_sha256": "df7ad3342282b0ce976919e1e54f670fcee4aef673ae15b6e8f986bf5acdeafd",
+        "wall_s": 108.09575042400002,
+        "user_s": 103.339054,
+        "sys_s": 4.725443,
+        "peak_rss_kib": 5450400,
+        "export_count": 1,
+        "archive_bytes": 58064471
+      }
+    },
+    "stages": {
+      "baseline": {
+        "source_sha256": "0a839a86eb052029c1b26d2b1b2af807cbb1a6faa0238e874ecec8c49915263f",
+        "wall_s": 104.36440325599983,
+        "user_s": 102.8121,
+        "sys_s": 1.53403,
+        "peak_rss_kib": 1902628,
+        "export_count": 126,
+        "archive_bytes": 139441997
+      },
+      "candidate": {
+        "source_sha256": "df7ad3342282b0ce976919e1e54f670fcee4aef673ae15b6e8f986bf5acdeafd",
+        "wall_s": 104.80631125500008,
+        "user_s": 103.083336,
+        "sys_s": 1.706226,
+        "peak_rss_kib": 1902680,
+        "export_count": 126,
+        "archive_bytes": 139441974
+      }
+    }
+  },
+  "strict_serial": {
+    "revision": "e271694ff36d3515b735d4a6b00cbf4d999d974b",
+    "source_identity_sha256": "b33fa5452c7323277e8f4d93f840390ae1b4c0cef720ce3258baab90e8d0724f",
+    "receipt_sha256": "263f9163206b0604d03b6b46aa178a631f7a58a4aac3618da2a30ccf58bda23b",
+    "stdout_sha256": "81b44ee2160b3d7ccabc7e77a104dd3ac08a351b16c6fde73e7a3ad95120b328",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "junit_sha256": "df70d08fb8349d2b71160839f7899cf58bf6a881c9ba4638c0836917c061e24a",
+    "test_counts": {
+      "tests": 12419,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 5
+    },
+    "render_or_worktree_changes_after": {}
+  },
+  "strict_exclusive": {
+    "revision": "e271694ff36d3515b735d4a6b00cbf4d999d974b",
+    "source_identity_sha256": "b33fa5452c7323277e8f4d93f840390ae1b4c0cef720ce3258baab90e8d0724f",
+    "receipt_sha256": "7b5789b701e1ade286c5cb8914e8c8bed2a2e30cb0a37d616a3a0e178d05588b",
+    "stdout_sha256": "32c601cad592aaab2ea3bb4793c2defcd6ebd09361264d4820fc2a421c05a897",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "junit_sha256": "5b5404ab3721b2e1b76b70fa76dc8337def20c63c002e24009b9269f0f506122",
+    "test_counts": {
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "render_or_worktree_changes_after": {}
+  },
+  "strict_publication": {
+    "revision": "e271694ff36d3515b735d4a6b00cbf4d999d974b",
+    "source_identity_sha256": "b33fa5452c7323277e8f4d93f840390ae1b4c0cef720ce3258baab90e8d0724f",
+    "receipt_sha256": "f6bdc3c6306dc3bd3b3b2eea44fd4b9e52db176ec8faa4ee4dfbb8c4039f110e",
+    "stdout_sha256": "49a748f2260ff64067562ed95ed681db7336c9ce29e2965dc30af0bcdf1cdf7e",
+    "stderr_sha256": "de2aad5d9a46a5abea2c6bc988ffe3ce2b09b0ff398a3bf6625bf0704a154c13",
+    "junit_sha256": null,
+    "test_counts": null,
+    "render_or_worktree_changes_after": {
+      "Germanic/docs/assembly/capr_book_draft_alpha_01.pdf": "472d626ffad15047c18a5876fff0168d96bf390447562ffc065a41486b4b3190",
+      "Germanic/docs/assembly/capr_book_draft_alpha_01.tex": "absent",
+      "Germanic/docs/assembly/capr_book_intro_alpha_01.pdf": "cb27baed7fa79aa04d4940c90ba698d3582c4b75aff1f1cf4a476b91b90ce6ac",
+      "Germanic/docs/assembly/lexical_volume_alpha_01.pdf": "e21ca33571adacdd56092fce1e1e0f31283fa17c4fee986521e948e10033a9bb",
+      "Germanic/docs/assembly/lexical_volume_alpha_01_build.log": "4df5185eaf35986138bd2c105bd997d8a8f728763b95c079fbcb5e290607ab66",
+      "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.pdf": "15f51a4846a50e71b5c88d2c915e18be8c31b8c6f5ecb3c8a35cb0c4163bffe2"
+    }
+  },
+  "publication_layout_text_sha256": {
+    "Germanic/docs/assembly/capr_book_draft_alpha_01.pdf": "b98d2c323f8ed5077872c5733c6806f5fdf753e865cd00c76147c7e49e852acd",
+    "Germanic/docs/assembly/capr_book_intro_alpha_01.pdf": "89e8e930a7df805aca82544b3aa35f1cae445bf68737b34a353b521853f55c73",
+    "Germanic/docs/assembly/lexical_volume_alpha_01.pdf": "0f93a9801eebc9ac7e29d1552cd7afc48a74266fb93c7147b993405b680182d2",
+    "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.pdf": "c4a932d6d83cfe19400b385df40c5ec01359bb43049bc36e1dd9c1469291df16",
+    "Germanic/docs/models/sc047/A-volume.pdf": "632271dadf340de8e7102bf0c9940e05d87ac0878069492d731892ad5f85e736",
+    "Germanic/docs/models/sc047/B2-volume.pdf": "1e5be4484bb4646f517fd9326ba0b2f2e116620d704e981cc3d2678c60431eb0"
+  }
+}

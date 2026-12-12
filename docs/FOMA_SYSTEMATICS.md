@@ -226,7 +226,42 @@ full trace retains the same body for all 404 derivations across 122
 checkpoints. The two A/B2 captures differ only in FST provenance: Model A
 still has 395 matches and Model B2 has 396, with no ambiguous selected output
 in either. Exact comparisons retain the full admitted inverse candidate
-space as well as forward behavior.
+space as well as forward behavior. The unrestricted research network is
+also identical (2,392,335 states and 31,734,200 arcs).
+
+Measured in separate cold compiler processes, using one matched pair per
+lane in the pinned arm64 backend, excluding Docker startup and cache hits:
+
+| Lane | Campaign V → VI wall seconds | CPU seconds | Peak RSS KiB |
+|---|---:|---:|---:|
+| Production plus 122 checkpoints | 104.36 → 104.81 | 104.35 → 104.79 | 1,902,628 → 1,902,680 |
+| Unrestricted research | 109.35 → 108.10 | 109.32 → 108.06 | 5,448,092 → 5,450,400 |
+| Named-export proof build | 48.95 → 53.27 | 48.90 → 53.26 | 1,012,496 → 1,012,432 |
+
+The named-export timing difference accumulated mainly in unchanged
+whole-network constructions, not in the refactored early definitions.
+The checkpoint archives total about 139.4 MB in both runs and the research
+archive is byte-for-byte the same size. This is not a speedup claim or a
+precise throughput estimate; the matched stage and research measurements
+show no material regression.
+
+The executable commit `ced1d1f454224f060bb002e38c16114e216e5b01` includes the
+FST, the narrow literal-source historical test adapter, and its canonical
+projections together. The adapter authenticates only the ten reviewed
+definition bodies before replaying the previous historical source check;
+it adds no runtime fixture or Foma invocation. The interaction table stayed
+byte-identical and no scientific baseline was refrozen.
+
+Strict serial (2,165 tests and 10,249 subtests, five expected skips),
+exclusive (26 tests), and the strict publication build ran on the clean
+revision `e271694ff36d3515b735d4a6b00cbf4d999d974b`. All four regenerated
+publication PDFs and both model companion PDFs match Campaign V's
+layout-extracted text. The publication worktree's generated PDF/build-log
+changes and default cleanup of the generated TeX were not adopted.
+The [machine-readable results](foma-systematics-results.json) bind the
+proofs, traces, probes, timings, and validation receipts to their exact
+identities; the subsequent evidence-only commit is not a separate strict
+execution.
 
 ## Campaign V adoption boundary
 
