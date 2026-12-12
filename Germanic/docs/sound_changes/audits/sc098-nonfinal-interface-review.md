@@ -93,6 +93,31 @@ does more Foma work because it assembles two context-aware
 application endpoints; the canonical capture path without
 application binaries does not.
 
+The independent direct union and the candidate's shared suffix
+have identical paired-label graphs in both models. Model A has
+258,613 states and 2,761,161 arcs; B2 has 260,577 states and
+2,770,350 arcs. The old/new upper-domain intersection is empty, so
+the extension preserves every old pair, not just selected outputs.
+The complete selected scientific trace and both model capture bodies
+were unchanged by canonical refresh.
+
+In single cold Model A builds with other review work running, the
+baseline, shared suffix and independent direct union took respectively
+77.0, 194.0 and 202.8 CPU seconds; peak resident memory was 818,
+1,119 and 818 MiB. The shared suffix is cheaper in CPU than the
+direct union but has higher peak memory. Median forward lookup batch
+times were 0.753, 1.222 and 2.298 seconds, respectively; median
+inverse batches took 14.177, 25.911 and 23.609 seconds. These timings
+include lookup and output handling; the inverse output populations
+are not matched. These are not an isolated throughput benchmark.
+
+For example, nonfinal `ízwiz` predicts `īei` (citation `īe`,
+weak-final `ēow`). The context-specific native inverse for `īei`
+contains 25,647 distinct inputs in A and 22,983 in B2; the
+selected-board inverse is intentionally limited to verified
+published candidates. The native inverse sets contain predictions,
+not attestations.
+
 ## Residue
 
 An explicit nonfinal input is not a promise that it survives the
