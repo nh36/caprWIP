@@ -1291,7 +1291,7 @@ define EnglishGlideDeletion [
 ];
 
 define EnglishGhDeletion [
-    {*GH} -> 0 || EnglishStarVocalic _ [0 | {*t} | {*d} | .#.]
+    {*GH} -> 0 || EnglishStarVocalic _ [{*t} | {*d} | .#.]
 ];
 
 define EnglishRhoticWeakTail [{*ą} | {*ɔ̆}];
