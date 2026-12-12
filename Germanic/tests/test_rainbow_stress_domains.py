@@ -129,10 +129,10 @@ def joint_sources():
     return before, after
 
 
-def before_joint_adoption(current):
-    """Authenticate the adopted layer before applying older historical guards."""
+def before_joint_adoption():
+    """Authenticate the archived adopted layer before applying older guards."""
     from test_sc047_adjudication import before_sc047_adoption
-    current = before_sc047_adoption(current)
+    current = before_sc047_adoption()
     before, after = joint_sources()
     assert current.keys() == after.keys()
     for name in current:
@@ -145,8 +145,11 @@ def test_unapplied_review_diff_matches_the_exact_compiled_definitions():
     from test_sc059_clause_separation import before_sc059_separation
     _, after = joint_sources()
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
-    current = before_sc059_separation(before_foma_listing_cleanup(current))
     mapping = json.loads((EVIDENCE / "manifest.json").read_text())["candidate_definitions"]
+    names = set(mapping.values())
+    current = before_foma_listing_cleanup(current, names)
+    if "OEBackMutation" in names:
+        current = before_sc059_separation(current)
     assert {name: current[name].body for name in mapping.values()} == {
         name: after[name].body for name in mapping.values()}
 

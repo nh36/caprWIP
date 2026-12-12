@@ -56,19 +56,22 @@ class PalatalClassSplitTests(unittest.TestCase):
                            "oe_palatal_class_recipes.json").read_text())
         recipe = next(row for row in data["recipes"] if row["id"] == "p-coupled")
         source = SOURCE.read_text()
-        historical = before_foma_elegance(before_formal_correctness(parse_defines(source)))
-        for current, private in (
+        kernels = (
             ("OEWsPalatalDiphthongization", "AFOrd"),
             ("OELatePalatalDiphthong", "AFLate"),
             ("OEPalatalFricativeMerger", "AFMerge"),
             ("OEIntervocalicJVocalization", "AFJV"),
-        ):
+        )
+        suffix = "OELateUnstressedAgSuffix"
+        names = {suffix, *(current for current, _ in kernels)}
+        historical = before_foma_elegance(
+            before_formal_correctness(parse_defines(source), names), names)
+        for current, private in kernels:
             self.assertEqual(compact(historical[current].definition_raw, current),
                              compact(recipe["definitions"], private), current)
         private = compact(recipe["definitions"], "AFPal")
         self.assertEqual(private[1:-1].removesuffix(".o.OEVelarPalatalization"),
                          compact(source, "OEGFricativePalatal"))
-        suffix = "OELateUnstressedAgSuffix"
         self.assertEqual(compact(historical[suffix].definition_raw, suffix),
                          compact(recipe["definitions"], "AFSuffix")[1:-1])
         self.assertEqual(compact(source, "OEVelarPalatalization"),

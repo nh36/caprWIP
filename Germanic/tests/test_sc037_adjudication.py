@@ -32,10 +32,10 @@ FINAL_NASAL_CHANGED = {
 }
 
 
-def before_flask_adoption(current):
+def before_flask_adoption():
     """Validate the exact later promotions before checking older source freezes."""
     from test_sc044_adjudication import before_sc044_adoption
-    current = before_sc044_adoption(current)
+    current = before_sc044_adoption()
     previous = parse_defines(subprocess.check_output(
         ["git", "show", "07829f2e88e5afb60e7949adbf77bdd9e4909b00:Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True))
@@ -114,8 +114,7 @@ def assert_intervention_scope():
     assert not old.keys() - tested.keys()
     assert {name for name in old if old[name].definition_raw != tested[name].definition_raw} == (
         INTERVENTION_CHANGED)
-    current = before_flask_adoption(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+    current = before_flask_adoption()
     for name in (INTERVENTION_ADDED | INTERVENTION_CHANGED) - CONSOLIDATION_CHANGED:
         assert current[name].definition_raw == tested[name].definition_raw
     consolidated_base = parse_defines(subprocess.check_output(

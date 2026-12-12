@@ -12,7 +12,6 @@ ASSAY = ROOT / "Germanic/docs/sound_changes/audits/sc036-experiments"
 sys.path.insert(0, str(ROOT / "Germanic/tools"))
 import adjudicate
 import oe_pipeline
-from executable_facts import parse_defines
 from check_bibliography_sanity import parse_entries
 from test_sc037_adjudication import (
     INTERVENTION_ADDED, INTERVENTION_CHANGED, CONSOLIDATION_ADDED,
@@ -45,7 +44,6 @@ def test_receipt_identifies_its_actual_source_and_overlapping_populations():
 
 def test_sc036_and_separately_adjudicated_changes_remain_bounded():
     assert_intervention_scope()
-    source = (ROOT / "Germanic/fsts/germanic.txt").read_text()
     base = git_bytes(receipt()["base_commit"], "Germanic/fsts/germanic.txt").decode()
 
     def definitions(text):
@@ -53,7 +51,7 @@ def test_sc036_and_separately_adjudicated_changes_remain_bounded():
                 oe_pipeline._define_bodies(oe_pipeline._strip_comments(text)).items()}
 
     current = {name: re.sub(r"\s+", "", fact.body)
-               for name, fact in before_flask_adoption(parse_defines(source)).items()}
+               for name, fact in before_flask_adoption().items()}
     old = definitions(base)
     # The input-gate extension (audits/lexical-witnesses-2335-2336,
     # commit 7d79e179) is adjudicated separately and pinned exactly by

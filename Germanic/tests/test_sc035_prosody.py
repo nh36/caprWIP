@@ -15,7 +15,6 @@ ASSAY = SC / "audits/sc035-prosody"
 sys.path.insert(0, str(ROOT / "Germanic/tools"))
 import oe_pipeline
 import adjudicate
-from executable_facts import parse_defines
 from capr_runtime import run_in_runner
 from check_bibliography_sanity import parse_entries
 from historical_sc035 import historical_runtime
@@ -78,8 +77,7 @@ def test_context_lifting_preserves_the_other_segmental_rule_kernels():
         ["git", "show", receipt()["accepted_base_commit"] + ":Germanic/fsts/germanic.txt"],
         cwd=ROOT, text=True)
     previous = oe_pipeline._define_bodies(oe_pipeline._strip_comments(old))
-    current = {name: fact.body for name, fact in before_flask_adoption(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())).items()}
+    current = {name: fact.body for name, fact in before_flask_adoption().items()}
     retired_source = subprocess.check_output(
         ["git", "show", "ab20881f:Germanic/fsts/germanic.txt"], cwd=ROOT, text=True)
     with tempfile.TemporaryDirectory() as directory:

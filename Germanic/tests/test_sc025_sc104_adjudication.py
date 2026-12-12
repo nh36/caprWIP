@@ -353,7 +353,7 @@ class NasalizedLowVowelAdjudicationTests(unittest.TestCase):
         attested coda clusters; the filter applies only to the input side."""
         from test_sc047_adjudication import before_foma_foundations, parse_defines
 
-        definitions = before_foma_foundations(parse_defines(self.text))
+        definitions = before_foma_foundations(parse_defines(self.text), {"pgrmCodaComplex"})
         self.assertRegex(definitions["pgrmCodaComplex"].body,
                          r"n:\{\*n\}\s+x:\{\*x\}\s+t:\{\*t\}")
 

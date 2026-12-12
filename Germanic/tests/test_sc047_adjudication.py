@@ -14,6 +14,10 @@ import pytest
 ROOT = Path(__file__).resolve().parents[2]
 AUDIT = ROOT / "Germanic/docs/sound_changes/audits/sc047-sc048-evidence"
 BASE = "3f2bbd90307e0b4157e8c544da55b1de8f759a93"
+FORMAL_BEFORE = "cd2821f41be4c9a8720375f68ed1c51b573e3bf9"
+FORMAL_AFTER = "679a3fc33e0bf3f729ade5bca908e906e3d15f4e"
+# Paired-graph and canonical-export evidence: capr-formal-correctness-review.
+FORMAL_DELTA = "1e78a6af2acc50334095c400395003537afe5169a0bf6716e50888a2b0b018ef"
 sys.path.insert(0, str(ROOT / "Germanic/tools"))
 from executable_facts import parse_defines
 from oe_trace_parse import parse_entries
@@ -41,11 +45,13 @@ def foma_elegance_sources():
                        "789bff8193937bd6eb1f0419f0f508a51e627471"))
 
 
-def before_foma_elegance(current):
+def before_foma_elegance(current, names=None):
     """Undo only the reviewed, equivalent source spellings for historical guards."""
     before, after = foma_elegance_sources()
     result = dict(current)
     for name, fact in after.items():
+        if names is not None and name not in names:
+            continue
         if name in before and fact.definition_raw == before[name].definition_raw:
             continue
         assert current[name].definition_raw == fact.definition_raw, name
@@ -84,7 +90,7 @@ def before_systematics_source():
         cwd=ROOT, text=True))
 
 
-def before_foma_systematics(current):
+def before_foma_systematics(current, names=None):
     """Undo only the reviewed stress and weak-tail definitions."""
     changes = {
         "EnglishShortVowelContextual": "3cbb2cae2a0e9bcaa0044940646246e2311db9e378fa5c94fc3bb67784f1c33d",
@@ -101,6 +107,8 @@ def before_foma_systematics(current):
     previous = before_systematics_source()
     result = dict(current)
     for name, digest in changes.items():
+        if names is not None and name not in names:
+            continue
         assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
         if name in previous:
             result[name] = previous[name]
@@ -116,9 +124,8 @@ def before_conditioning_source():
         cwd=ROOT, text=True))
 
 
-def before_conditioning_vocabulary(current):
+def before_conditioning_vocabulary(current, names=None):
     """Keep archived shape guards on the last pre-vocabulary source."""
-    current = before_formal_correctness(current)
     shapes = {
         "PGmcStarShortHighVowel": "3ec13c9f3487f37725a43fd5ecb4b4cfcffc6a9bbaab7438c041a0ba6dcc4661",
         "PWGmcUnprotectedPenult": "9e13cd7172e100a130407f6020f2b598a4943fc8108e3b48778e46d39c4d7f26",
@@ -131,9 +138,10 @@ def before_conditioning_vocabulary(current):
         "OEBackMutation": "aba11e98119c63677cb735884dad3e305ff656c7408dd2778abef86b6a71e9bb",
     }
     previous = before_conditioning_source()
-    result = dict(current)
-    for name, digest in shapes.items():
-        assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
+    result = before_formal_correctness(current, names)
+    for name in shapes if names is None else sorted(set(names).intersection(shapes)):
+        digest = shapes[name]
+        assert hashlib.sha256(result[name].definition_raw.encode()).hexdigest() == digest, name
         if name in previous:
             result[name] = previous[name]
         else:
@@ -141,26 +149,38 @@ def before_conditioning_vocabulary(current):
     return result
 
 
+def normalized_definition(facts, name):
+    return facts[name].definition_raw if name in facts else "-"
+
+
 @functools.lru_cache(maxsize=1)
-def before_formal_correctness_source():
-    return parse_defines(subprocess.check_output(
-        ["git", "show", "cd2821f41be4c9a8720375f68ed1c51b573e3bf9:Germanic/fsts/germanic.txt"],
-        cwd=ROOT, text=True))
+def formal_transformation():
+    before, after = (parse_defines(subprocess.check_output(
+        ["git", "show", f"{commit}:Germanic/fsts/germanic.txt"], cwd=ROOT, text=True))
+        for commit in (FORMAL_BEFORE, FORMAL_AFTER))
+    changed = tuple(name for name in sorted(before.keys() | after.keys())
+                    if normalized_definition(before, name) != normalized_definition(after, name))
+    delta = "\n".join(f"{name}\t{normalized_definition(after, name)}" for name in changed)
+    assert hashlib.sha256(delta.encode()).hexdigest() == FORMAL_DELTA
+    return before, after, changed
 
 
-def before_formal_correctness(current):
-    """Verify the exact compiled-equivalent campaign delta before historical replay."""
-    before = before_formal_correctness_source()
-    delta = "\n".join(
-        f"{name}\t{current[name].definition_raw if name in current else '-'}"
-        for name in sorted(before.keys() | current.keys())
-        if name not in before or name not in current
-        or before[name].definition_raw != current[name].definition_raw
-    )
-    assert hashlib.sha256(delta.encode()).hexdigest() == (
-        "1e78a6af2acc50334095c400395003537afe5169a0bf6716e50888a2b0b018ef"
-    ), "Live definitions differ from the independently compared formal-correctness delta"
-    return before
+def before_formal_correctness(current, names=None):
+    """Reverse just the relevant, authenticated equivalent spellings."""
+    before, after, changed = formal_transformation()
+    result = dict(current)
+    for name in changed if names is None else sorted(set(names).intersection(changed)):
+        assert normalized_definition(current, name) == normalized_definition(after, name), name
+        if name in before:
+            result[name] = before[name]
+        else:
+            del result[name]
+    return result
+
+
+def formal_archive():
+    """Read the pinned post-campaign tree for historical whole-source assertions."""
+    return formal_transformation()[1]
 
 
 @functools.lru_cache(maxsize=1)
@@ -170,8 +190,8 @@ def before_listing_cleanup_source():
         cwd=ROOT, text=True))
 
 
-def before_foma_listing_cleanup(current):
-    current = before_conditioning_vocabulary(current)
+def before_foma_listing_cleanup(current, names=None):
+    current = before_conditioning_vocabulary(current, names)
     shapes = {
         "PWGmcJGemination": "ddd86a8628ffe28675dcc30a55d4873594a8243033686356b21afc5c3e3c1628",
         "OEIUmlautFronting": "3c3d9756d7967dee1a9b5bce2a65c3ff6f1f8359544ae6d8cb2160e7cdd6b7fd",
@@ -180,18 +200,22 @@ def before_foma_listing_cleanup(current):
     previous = before_listing_cleanup_source()
     result = dict(current)
     for name, digest in shapes.items():
+        if names is not None and name not in names:
+            continue
         assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
         result[name] = previous[name]
     return result
 
 
-def before_foma_foundations(current):
+def before_foma_foundations(current, names=None):
     """Project back only the exact paired-grammar refactor."""
-    current = before_foma_listing_cleanup(current)
-    current = before_foma_systematics(current)
+    current = before_foma_listing_cleanup(current, names)
+    current = before_foma_systematics(current, names)
     before, after = foma_foundation_sources()
     result = dict(current)
     for name, fact in after.items():
+        if names is not None and name not in names:
+            continue
         if name in before and fact.definition_raw == before[name].definition_raw:
             continue
         assert current[name].definition_raw == fact.definition_raw, name
@@ -202,9 +226,9 @@ def before_foma_foundations(current):
     return result
 
 
-def before_compatibility_retirement(current):
+def before_compatibility_retirement():
     """Keep the original source guards on the last compatibility tree."""
-    current = before_foma_foundations(current)
+    current = before_foma_foundations(formal_archive())
     current = before_foma_elegance(before_foma_composition(current))
     compact = lambda body: "".join(body.split())
     pre_nuclei = parse_defines(subprocess.check_output(
@@ -363,10 +387,10 @@ def before_compatibility_retirement(current):
     return previous
 
 
-def before_sc047_adoption(current):
-    """Authenticate the current narrow deltas before applying older exact guards."""
+def before_sc047_adoption():
+    """Authenticate the archived narrow deltas before applying older exact guards."""
     from test_sc059_clause_separation import before_sc059_separation
-    current = before_compatibility_retirement(current)
+    current = before_compatibility_retirement()
     before_ws, adopted_ws = west_saxon_sources()
     compact = lambda body: "".join(body.split())
     assert adopted_ws.keys() - before_ws.keys() == {"OEWsIoMerger"}
@@ -534,8 +558,26 @@ def test_archived_matrix_authenticates_execution_and_distinct_mechanisms():
 
 
 def test_only_the_source_backed_productive_input_tails_change():
-    before_sc047_adoption(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+    before_sc047_adoption()
+
+
+def test_formal_projection_authenticates_only_approved_replacements():
+    before, after, changed = formal_transformation()
+    assert before_formal_correctness(after) == before | {
+        name: after[name] for name in after if name not in changed}
+    guarded = "OEJLossAfterHeavy"
+    unrelated = "DutchConsonantRules"
+    assert guarded in changed and unrelated not in changed
+    new = parse_defines(f"define {guarded} 0; define {unrelated} 0;")
+    live = after | {unrelated: new[unrelated]}
+    assert before_formal_correctness(live)[unrelated] == new[unrelated]
+    live[guarded] = new[guarded]
+    with pytest.raises(AssertionError, match=guarded):
+        before_formal_correctness(live)
+    # A successor verdict replaces its owning live assertion; it does not
+    # get reverse-projected through an equivalence it no longer satisfies.
+    assert before_formal_correctness(live, {unrelated})[guarded] == new[guarded]
+    assert formal_archive()[guarded] == after[guarded]
 
 
 @pytest.mark.runtime

@@ -98,8 +98,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         snapshot = "snapshot/" + receipt["inputs"]["source"]["snapshot_name"]
         certified = parse_defines(archive.extractfile(snapshot).read().decode())
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
-    previous = before_sc044_adoption(current)
-    before_elegance = before_foma_elegance(before_formal_correctness(current))
+    previous = before_sc044_adoption()
     names = ["MP" + suffix for suffix in (
         "C", "V", "VStart", "Short", "Long", "Prefix", "L", "H", "S",
         "First", "Rest", "Syll", "Accent", "Unsyll", "Foot", "Decode", "ULower")]
@@ -107,6 +106,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
               "EnglishStarShortVowel", "EnglishStarShortDiphthong",
               "EnglishStarConsonant", "EnglishPalatalConsonant",
               "SentenceCtx", "FootCtx", "Ctx", "OEStressFootContext"]
+    before_elegance = before_foma_elegance(before_formal_correctness(current, names), names)
     compact = lambda body: "".join(body.split())
     for name in names:
         assert compact(previous[name].body) == compact(certified[name].body), name
@@ -116,7 +116,7 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         assert compact(before_elegance[name].body) == compact(expected), name
     pipeline = [stage.foma_identifier for stage in parse_stages()]
     assert pipeline.index("OEBreaking") < pipeline.index("OEMedUnstressedULowering")
-    assert "{*ǽ}->{*æ}" in compact(before_joint_adoption(current)["OEBreaking"].body)
+    assert "{*ǽ}->{*æ}" in compact(before_joint_adoption()["OEBreaking"].body)
     assert pipeline.index("OENonHighSyn") < pipeline.index("OEMedUnstressedULowering")
     assert compact(current["OENonHighSyn"].body).endswith(".o.OESecondaryFrontDecode")
     assert "{*ǽ}->{*æ}" in compact(current["OESecondaryFrontDecode"].body)

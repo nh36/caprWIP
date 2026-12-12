@@ -77,7 +77,8 @@ def test_archived_candidate_is_the_live_clause_separation():
     from test_sc047_adjudication import before_conditioning_vocabulary
     _, after = separated_sources()
     current = before_conditioning_vocabulary(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()),
+        {"OEBackMutation"})
     assert current["OEBackMutation"].body == after["OEBackMutation"].body
     query = observations()["queries"]["separate:local"]
     assert query["outputs"] == [

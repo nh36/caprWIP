@@ -45,8 +45,7 @@ def test_certificates_are_bound_to_the_archived_parser_closure_and_orthography()
     assert_intervention_scope()
     source = frozen("snapshot/candidate.txt")
     expected = parse_defines(source)
-    current = before_flask_adoption(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+    current = before_flask_adoption()
     pending = ["EnglishProtoInput", "OldEnglishOrthography",
                "EnglishStarAlphabet", "EnglishPalatalConsonant"]
     visited = set()

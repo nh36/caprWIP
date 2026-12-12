@@ -91,9 +91,9 @@ def test_immutable_assays_authenticate_logs_and_preserve_the_sc042_definition():
                 content = archive.read("execution/" + Path(receipt[field]).name)
                 assert hashlib.sha256(content).hexdigest() == receipt[field.replace("_log", "_sha256")]
     live = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
-    current = before_foma_elegance(before_formal_correctness(live))
     assayed = parse_defines(source)
     rule = "PWGmcSurvivingBimoricOUnrounding"
+    current = before_foma_elegance(before_formal_correctness(live, {rule}), {rule})
     assert current[rule].body == assayed[rule].body.replace(
         "{*ō} -> {*ā}", "[{*ō}|{*ǭ}] -> {*ā}")
 
@@ -169,7 +169,8 @@ def test_verification_preserves_genuine_failure_and_authenticates_the_local_repa
         prototype = parse_defines(repair["definitions"])["AF20"].body
         original = parse_defines(archive.read("initial/snapshot/current_fst.txt").decode())
     live = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
-    current = before_foma_elegance(before_formal_correctness(live))
+    names = {"EAFFinalZDeletion", "PWGmcSurvivingBimoricOUnrounding"}
+    current = before_foma_elegance(before_formal_correctness(live, names), names)
     normalize = lambda body: " ".join(body.split())
     expected = original["EAFFinalZDeletion"].body.replace(
         "EnglishStarVocalic ?* _ .#.", "[EnglishStarVocalic | {*ô}] ?* _ .#.")

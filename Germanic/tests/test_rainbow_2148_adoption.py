@@ -53,7 +53,8 @@ def test_only_the_authorized_clause_changes_and_no_order_or_scientific_field():
               "EnglishStarConsonantNoJ*EnglishStarNonHighVowel])")
     assert new == "[" + old + ".o." + clause + "]"
     current = before_conditioning_vocabulary(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()),
+        {"PNWGmcULowering"})
     assert current["PNWGmcULowering"].body == after["definitions"]["PNWGmcULowering"]
 
 

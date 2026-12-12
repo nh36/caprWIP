@@ -53,8 +53,7 @@ def test_extension_changes_only_input_grammar_not_sound_laws():
     old = parse_defines(subprocess.check_output(
         ["git", "show", f"{BASE}:Germanic/fsts/germanic.txt"], cwd=ROOT, text=True,
     ))
-    current = before_flask_adoption(
-        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+    current = before_flask_adoption()
     medial = {"MP" + suffix for suffix in (
         "C", "V", "VStart", "Short", "Long", "Prefix", "L", "H", "S",
         "First", "Rest", "Syll", "Accent", "Unsyll", "Foot", "Decode", "ULower")}

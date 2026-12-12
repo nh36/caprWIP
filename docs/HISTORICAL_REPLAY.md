@@ -10,6 +10,24 @@ scientific model and examines what changed relative to its immediate
 predecessor. Reconstructing historical grammars is a deliberate
 reproducibility operation, not a recurring cost of ordinary development.
 
+Whole-source adoption assertions replay the immutable engineering snapshot
+named by `FORMAL_AFTER` in `test_sc047_adjudication.py`. Their existing
+before/after assertions still run, but they no longer pass the live grammar
+through a sequence of historical whole-tree comparisons. The exact
+equivalence record there binds the two commits and the digest of their
+definition delta to the formal-correctness review evidence.
+
+Live source guards request only the definitions they assert. A scoped
+projection reverses a reviewed spelling only after checking that the live
+definition is exactly the authenticated replacement; it leaves all unrelated
+definitions intact. An unrelated authorized edit needs no projection entry.
+When an adjudication supersedes the relation of a guarded definition, update
+its owning live assertion to the successor verdict and live positive and
+negative controls in that same change. Retain the old assertion against its
+pinned source. Never add a substantive change to an equivalence delta or
+project it back to obtain a passing live check. Canonical runtime, trace,
+and frozen-baseline validation use the current transducers, not these views.
+
 ## 1. Inventory of historical mechanisms (audited 2026-10-30)
 
 ### 1.1 Historical Foma compilation (moved to the explicit replay lane)

@@ -34,10 +34,10 @@ def source_pair():
     return parse_defines(control.decode()), parse_defines(adopted.decode())
 
 
-def before_sc044_adoption(current):
-    """Verify the exact new promotion, then preserve all older historical guards."""
+def before_sc044_adoption():
+    """Verify the archived promotion without substituting it for the live grammar."""
     from test_rainbow_stress_domains import before_joint_adoption
-    current = before_joint_adoption(current)
+    current = before_joint_adoption()
     control, adopted = source_pair()
     retired = {"EnglishBreakingXContextNonWeakA", "EnglishBreakingXContextWeakTail"}
     assert current.keys() == adopted.keys() - retired
@@ -48,7 +48,7 @@ def before_sc044_adoption(current):
 
 @pytest.fixture(scope="module")
 def observed():
-    before_sc044_adoption(parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
+    before_sc044_adoption()
     return json.loads((AUDIT / "observed.json").read_text())
 
 

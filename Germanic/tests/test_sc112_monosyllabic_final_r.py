@@ -177,8 +177,9 @@ class Sc112Tests(unittest.TestCase):
                                ("ó", "ō"), ("ú", "ū")):
             self.assertIn(f"{{*{source}}} -> {{*{target}}}", experimental)
         self.assertIn("EnglishStarConsonant* _ {*r} .#.", experimental)
+        names = {"PNWGmcMonosyllabicFinalRLengthening"}
         historical = before_foma_elegance(
-            before_formal_correctness(parse_defines(self.text)))
+            before_formal_correctness(parse_defines(self.text), names), names)
         self.assertIn("EnglishStarConsonant* _ {*r} .#.",
                       historical["PNWGmcMonosyllabicFinalRLengthening"].body)
         self.assertNotIn("{*æ} -> {*ǣ}", experimental)
