@@ -59,11 +59,11 @@
 - `example_input`: 58
 - `expected_output`: 54
 - `model_stage`: 149
-- `notation_or_segment`: 1220
+- `notation_or_segment`: 1247
 - `yielded_output`: 49
 
 - Reader-facing include_in_example_index=yes: 611
-- Reader-facing include_in_example_index=no: 1220
+- Reader-facing include_in_example_index=no: 1247
 
 ## Print-unique entry audit
 
@@ -251,11 +251,11 @@ _None._
 
 ## Reader-facing example rows (sample)
 
-- `PGmcX` (oe, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:100)
-- `*wullō` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1001)
-- `*z` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1005)
-- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1025)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1026)
-- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1026)
-- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1028)
-- `*scufel` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1042)
+- `*u` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1003)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1003)
+- `*ō` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
+- `*ǭ` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1004)
+- `*ô` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1005)
+- `*wullō` (, diagnostic_comparator; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1010)
+- `*z` (, notation_or_segment; include=no; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1014)
+- `*skulō` (, example_input; include=yes; Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:1034)

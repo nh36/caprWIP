@@ -23,7 +23,8 @@ are logical rather than chronological relations [@Barrack1975, p. 34].
 define OEBackMutation FootCtx([
     {*e} -> {*eo} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] {*u}
 ]) .o. FootCtx([
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*æ} -> {*ea} || .#. OEAnyConsonant* _
+        [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
 ]) .o. Ctx([
     {*é} -> {*éo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
 ]) .o. Ctx([

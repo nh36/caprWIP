@@ -4,7 +4,8 @@
 
 ```foma
 define OEMedUnstressedORaising Ctx([
-    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* EnglishStarVocalic
+    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _
+        OEAnyConsonant* EnglishStarVocalic
 ]);
 ```
 

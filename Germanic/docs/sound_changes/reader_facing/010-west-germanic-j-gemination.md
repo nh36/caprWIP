@@ -10,31 +10,22 @@ The change applies specifically after a short vowel before \emph{*j}, not to gem
 
 ```foma
 define PWGmcJGemination Ctx([
-    [
-    {*p} -> {*p} {*p} || EnglishStarShortVowel _ {*j},
-    {*b} -> {*b} {*b} || EnglishStarShortVowel _ {*j},
-    {*t} -> {*t} {*t} || EnglishStarShortVowel _ {*j},
-    {*d} -> {*d} {*d} || EnglishStarShortVowel _ {*j},
-    {*k} -> {*k} {*k} || EnglishStarShortVowel _ {*j},
-    {*g} -> {*g} {*g} || EnglishStarShortVowel _ {*j},
-    {*f} -> {*f} {*f} || EnglishStarShortVowel _ {*j},
-    {*s} -> {*s} {*s} || EnglishStarShortVowel _ {*j},
-    {*m} -> {*m} {*m} || EnglishStarShortVowel _ {*j},
-    {*n} -> {*n} {*n} || EnglishStarShortVowel _ {*j},
-    {*l} -> {*l} {*l} || EnglishStarShortVowel _ {*j},
-    {*ŋ} -> {*ŋ} {*ŋ} || EnglishStarShortVowel _ {*j},
-    {*x} -> {*x} {*x} || EnglishStarShortVowel _ {*j},
-    # *w is an ordinary member of the same law. Campbell §407 p. 167:
-    # "every consonant except r being affected after short syllables...
-    # The forms in which w is doubled are dealt with in §120.2."
-    # Ringe & Taylor p. 53: "it appears that that cluster too underwent
-    # gemination in PWGmc." The geminate this creates is the input that
-    # SC029 later resolves. Fulk §4.10 n. 1 dissents; see
-    # audits/sc010-w-gemination-and-hay-depth-adjudication.md.
-    {*w} -> {*w} {*w} || EnglishStarShortVowel _ {*j}
-]
+    {*p} -> {*p} {*p}, {*b} -> {*b} {*b},
+    {*t} -> {*t} {*t}, {*d} -> {*d} {*d},
+    {*k} -> {*k} {*k}, {*g} -> {*g} {*g},
+    {*f} -> {*f} {*f}, {*s} -> {*s} {*s},
+    {*m} -> {*m} {*m}, {*n} -> {*n} {*n},
+    {*l} -> {*l} {*l}, {*ŋ} -> {*ŋ} {*ŋ},
+    {*x} -> {*x} {*x}, {*w} -> {*w} {*w}
+        || EnglishStarShortVowel _ {*j}
 ]);
 ```
+
+The mappings all share that environment. In particular, \emph{*w} is
+an ordinary member of the same law; the geminate it supplies is the input
+of [SC029 OEAwwjResolution](#rule-OEAwwjResolution). Fulk dissents on
+the labial case [@Campbell1959, pp. 46, 167, §§120.2, 407;
+@RingeTaylor2014, p. 53; @Fulk2018, p. 73, §4.10 n. 1].
 
 OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
 

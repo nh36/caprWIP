@@ -4,14 +4,10 @@
 
 ```foma
 define OEMedLongShort FootCtx([
-    {*ī} -> {*i},
-    {*ū} -> {*u},
-    {*ȳ} -> {*y},
-    {*ā} -> {*a},
-    {*ē} -> {*e},
-    {*ǣ} -> {*æ},
-    {*ō} -> {*o}
-        || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
+    {*ī} -> {*i}, {*ū} -> {*u}, {*ȳ} -> {*y},
+    {*ā} -> {*a}, {*ē} -> {*e}, {*ǣ} -> {*æ}, {*ō} -> {*o}
+        || EnglishStarVocalic OEAnyConsonant+ _
+            OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
 ]);
 ```
 

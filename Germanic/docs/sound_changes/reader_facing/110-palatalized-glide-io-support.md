@@ -18,5 +18,5 @@ Existing [SC055 OEIUmlaut](#rule-OEIUmlaut) supplies the latter
 change. Ordinary inherited \emph{iu} without this palatal
 conditioner remains outside the component, as does short
 \emph{io}. This distinct realization does not adjudicate all the
-inherited atomic and split-symbol clauses in
+inherited singly and separately starred clauses in
 [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling).

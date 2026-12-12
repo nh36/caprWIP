@@ -22,6 +22,7 @@ import re
 from pathlib import Path
 
 import generate_registry_views
+from executable_facts import define_facts
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SC_DIR = REPO_ROOT / "Germanic/docs/sound_changes"
@@ -53,6 +54,31 @@ parts_front: list[str] = [
     "",
     "The evidence ranges from broadly attested sound laws to lexical constraints"
     " that establish only one chronological boundary.",
+    "",
+    "## Reading a formalization",
+    "",
+    "The star in `{*a}` is part of the cascade's internal spelling. Lexical"
+    " input and written output use unstarred forms. Braces write a string"
+    " of labels: `{ai}` is `a i`, not the single label `\"ai\"`."
+    " In the starred representation `{*ai}` is one marked nucleus,"
+    " whereas `{*a}{*i}` marks two. The label sequence and the historical"
+    " interpretation are separate questions.",
+    "",
+    "`A -> B || L _ R` replaces `A` with `B` between `L` and `R`;"
+    " `.#.` marks a word edge and `0` the empty string."
+    " `|` gives alternatives, and a named class such as `EnglishStarShortVowel`"
+    " selects exactly the spellings used by that operation."
+    " Comma-separated mappings before one `||` share its environment and"
+    " apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.",
+    "",
+    "`Ctx` carries sentence context; `FootCtx` also makes the stress-foot"
+    " domain available. Neither adds a reconstructed segment."
+    " The high-vowel rules use `HvS` for short nuclei and `HvL` for the"
+    " long or diphthongal tier (including trimoric `*ô`). `HvV` combines"
+    " those sets. `HvH`, `HvI`, and `HvP` match larger environments:"
+    " for instance, `HvH` recognizes a long nucleus or a short nucleus"
+    " before at least two consonants. These are operational weight tests,"
+    " not a general syllabification of reconstructed words.",
     "",
     "## Numbering note",
     "",
@@ -218,8 +244,10 @@ def render() -> dict[Path, str]:
         "",
     ])
 
+    manuscript = "\n".join(parts)
+    generate_registry_views.printed_foma_definitions(manuscript, define_facts())
     return {
-        OUT_MD: "\n".join(parts),
+        OUT_MD: manuscript,
         OUT_COVERAGE: render_coverage_report(
             manifest_files, file_sc_map, reader_sc_numbers),
     }

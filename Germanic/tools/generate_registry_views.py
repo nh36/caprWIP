@@ -525,6 +525,39 @@ def read_reader_sources():
     return read_tsv(READER_CHAPTERS)
 
 
+def printed_foma_definitions(text, canonical):
+    """Validate authoritative fences; .foma .illustrative is presentation only."""
+    definitions = {}
+    for block in re.finditer(
+            r"(?ms)^ {0,3}((`|~)\2{2,})(?!\2)([^\n]*)\n(.*?)(^ {0,3}\1\2*[ \t]*$|\Z)", text):
+        info = block[3].strip()
+        if info == "{.foma .illustrative}":
+            continue
+        if info != "foma":
+            if re.search(r"(?:^|[\s{])\.?foma(?:[\s}]|$)", info):
+                raise ValueError("use a plain foma fence or {.foma .illustrative}")
+            continue
+        if not block[5]:
+            raise ValueError("unclosed authoritative foma fence")
+        parsed = executable_facts.parse_defines(block[4])
+        if len(parsed) != 1:
+            raise ValueError("each authoritative foma fence needs exactly one define")
+        name, definition = next(iter(parsed.items()))
+        listing = " ".join(executable_facts._blank_comments(block[4]).split())
+        if listing.removesuffix(";").rstrip() + ";" != definition.definition_raw:
+            raise ValueError(f"printed definition {name} has extra commands")
+        if name in definitions:
+            raise ValueError(f"duplicate printed definition {name}")
+        if name not in canonical:
+            raise ValueError(f"printed definition {name} has no match in germanic.txt; "
+                             "label examples as {.foma .illustrative}")
+        if definition.definition_raw != canonical[name].definition_raw:
+            raise ValueError(f"printed definition {name} differs from germanic.txt; "
+                             "reconcile the accepted implementation and reader source")
+        definitions[name] = definition
+    return definitions
+
+
 def build_reader_manifest(reg, chapters, *, stages=None, reader_root=None):
     """Project individual published identities, then insert chapter boundaries.
 
@@ -584,9 +617,8 @@ def build_reader_manifest(reg, chapters, *, stages=None, reader_root=None):
                 if anchor in anchors:
                     errors.append(f"reader manifest: duplicate rule anchor {anchor}")
                 anchors.add(anchor)
-            foma = "\n".join(re.findall(r"```foma\n([\s\S]*?)```", text))
             try:
-                definitions = executable_facts.parse_defines(foma)
+                definitions = printed_foma_definitions(text, canonical_definitions)
             except ValueError as exc:
                 errors.append(f"reader manifest: {fname} invalid printed definitions: {exc}")
                 definitions = {}
@@ -594,11 +626,6 @@ def build_reader_manifest(reg, chapters, *, stages=None, reader_root=None):
                 errors.append(f"reader manifest: {fname} needs exactly one printed "
                               f"definition of primary network {r['fst_identifier']}")
             for name in definitions:
-                canonical = canonical_definitions.get(name)
-                if canonical and definitions[name].definition_raw != canonical.definition_raw:
-                    errors.append(f"reader manifest: {fname} printed definition {name} "
-                                  "differs from germanic.txt; reconcile the accepted "
-                                  "implementation and reader source, never edit a baseline")
                 if name in defined_names:
                     errors.append(f"reader manifest: duplicate printed definition {name} in {fname}")
                 defined_names.add(name)

@@ -1,14 +1,14 @@
 {
   "inputs": {
-    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "96aadb870ef328122857d81679760bb00e9f5d6f4058e84dc8c45732ba637890",
+    "Germanic/docs/models/sc047/captures/sc047-current.json.gz": "9a6e3b104f452eb3ea893e946ea5b07cc30a0f7c3b0d68e3ce021791c5d049aa",
     "Germanic/docs/models/sc047/publish.py": "51e760239dd2f37d334d3b4011f3ee248d44fbc93592a875a42819fc6cf7af4e",
     "docs/refs.bib": "e37e0e6fa350f1e34cb74237e8bc66d21deb2acf99206fb6aad19afb7f32ea71",
     "Germanic/docs/assembly/manifest_all_by_class.tsv": "6e36f4916ba081414798b616852a132ed579f62c0d6f7511a579d730660b804e",
-    "Germanic/docs/assembly/lexical_source_provenance.json": "3f84e1cfa7ec0837df68b406ca2482b229078adf01b3b0f5cef7f8871bd381a1",
+    "Germanic/docs/assembly/lexical_source_provenance.json": "d94ffdbd5ef02d50ccca0b4ae8cb760143c1432c875d5d17df1abcf9f01338bd",
     "Germanic/data/entry_stage_metadata.tsv": "f267756011b7dee382d6d1ce16ce2f4797f6e7ea5078eeea90d0e38c72959e60"
   },
   "pdfs": {
-    "A-volume.pdf": "8f001db1efbddd0f917f7cca920b1b35b3228929fe3b6476e8ab6b6d9993e5ea",
-    "B2-volume.pdf": "c6896bd3f46984dbebb06ab065ac00d987b97b4ec7f977ba1f219d644db100c5"
+    "A-volume.pdf": "64c731d0ddced667134c6a69a04cd2772d92d5f9bb02901e0f47f541da1dd976",
+    "B2-volume.pdf": "8f51ea7f5e35d7bfb6d61ba6d076f08e658eeec8aa595754d18a1bb7f06d88e9"
   }
 }

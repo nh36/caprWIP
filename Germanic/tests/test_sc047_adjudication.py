@@ -109,8 +109,30 @@ def before_foma_systematics(current):
     return result
 
 
+@functools.lru_cache(maxsize=1)
+def before_listing_cleanup_source():
+    return parse_defines(subprocess.check_output(
+        ["git", "show", "2ea7c989cecb9cfe03f8a6feeb11c65acbcbd5b5:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+
+
+def before_foma_listing_cleanup(current):
+    shapes = {
+        "PWGmcJGemination": "ddd86a8628ffe28675dcc30a55d4873594a8243033686356b21afc5c3e3c1628",
+        "OEIUmlautFronting": "3c3d9756d7967dee1a9b5bce2a65c3ff6f1f8359544ae6d8cb2160e7cdd6b7fd",
+        "OEIUmlautDiphthong": "879bc12314f9a3b832a0ab0cbffacd71ec9e16bb57e113839406f7b058750e9d",
+    }
+    previous = before_listing_cleanup_source()
+    result = dict(current)
+    for name, digest in shapes.items():
+        assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
+        result[name] = previous[name]
+    return result
+
+
 def before_foma_foundations(current):
     """Project back only the exact paired-grammar refactor."""
+    current = before_foma_listing_cleanup(current)
     current = before_foma_systematics(current)
     before, after = foma_foundation_sources()
     result = dict(current)

@@ -264,18 +264,17 @@ class WGeminationRepairTests(unittest.TestCase):
     def test_sc010_geminates_w_before_j(self):
         """Campbell §407 p. 167 makes *w an ordinary member of the law."""
         body = self.define_body("PWGmcJGemination")
-        self.assertIn("{*w} -> {*w} {*w} " + GEMINATION_ENV, body,
+        self.assertIn("{*w} -> {*w} {*w} " + GEMINATION_ENV, " ".join(body.split()),
                       "SC010 must supply the *wwj geminate that SC029 resolves")
 
     def test_the_w_branch_is_not_a_special_case(self):
         """It must use the same environment as every other member."""
         body = self.define_body("PWGmcJGemination")
-        clauses = [c.strip() for c in body.split(",") if c.strip()]
-        self.assertGreater(len(clauses), 10)
-        for clause in clauses:
-            self.assertTrue(clause.endswith(GEMINATION_ENV),
-                            f"clause {clause!r} does not use the shared "
-                            "short-vowel-before-*j environment")
+        mappings, context = body.split("||")
+        self.assertEqual("|| " + " ".join(context.split()), GEMINATION_ENV)
+        clauses = [" ".join(c.split()) for c in mappings.split(",")]
+        self.assertCountEqual(
+            clauses, [f"{{*{c}}} -> {{*{c}}} {{*{c}}}" for c in "pbtdkgfsmnlŋxw"])
 
     def test_r_and_z_stay_out_of_the_gemination_law(self):
         """R&T p. 52: *r and *z are its only genuine exceptions."""

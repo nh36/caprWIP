@@ -8,6 +8,14 @@ Rhotacism, brightening, breaking, umlaut, and apocope alternate with narrowly co
 
 The evidence ranges from broadly attested sound laws to lexical constraints that establish only one chronological boundary.
 
+## Reading a formalization
+
+The star in `{*a}` is part of the cascade's internal spelling. Lexical input and written output use unstarred forms. Braces write a string of labels: `{ai}` is `a i`, not the single label `"ai"`. In the starred representation `{*ai}` is one marked nucleus, whereas `{*a}{*i}` marks two. The label sequence and the historical interpretation are separate questions.
+
+`A -> B || L _ R` replaces `A` with `B` between `L` and `R`; `.#.` marks a word edge and `0` the empty string. `|` gives alternatives, and a named class such as `EnglishStarShortVowel` selects exactly the spellings used by that operation. Comma-separated mappings before one `||` share its environment and apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.
+
+`Ctx` carries sentence context; `FootCtx` also makes the stress-foot domain available. Neither adds a reconstructed segment. The high-vowel rules use `HvS` for short nuclei and `HvL` for the long or diphthongal tier (including trimoric `*ô`). `HvV` combines those sets. `HvH`, `HvI`, and `HvP` match larger environments: for instance, `HvH` recognizes a long nucleus or a short nucleus before at least two consonants. These are operational weight tests, not a general syllabification of reconstructed words.
+
 ## Numbering note
 
 SC numbers remain stable legacy identifiers, not chronological positions. Each published entry has one authoritative source. The book automatically follows the individual stages of Model A; neither filenames nor chapter membership can override that order.
@@ -468,7 +476,8 @@ The best controls are independently reconstructed a-stem dative plural [dágamaz
 define PNWGmcAToUBeforeM Ctx([
     [
     {*a} -> {*u} ||
-    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m}
+        [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
 ]
 ]);
 ```
@@ -2090,31 +2099,22 @@ The change applies specifically after a short vowel before \emph{*j}, not to gem
 
 ```foma
 define PWGmcJGemination Ctx([
-    [
-    {*p} -> {*p} {*p} || EnglishStarShortVowel _ {*j},
-    {*b} -> {*b} {*b} || EnglishStarShortVowel _ {*j},
-    {*t} -> {*t} {*t} || EnglishStarShortVowel _ {*j},
-    {*d} -> {*d} {*d} || EnglishStarShortVowel _ {*j},
-    {*k} -> {*k} {*k} || EnglishStarShortVowel _ {*j},
-    {*g} -> {*g} {*g} || EnglishStarShortVowel _ {*j},
-    {*f} -> {*f} {*f} || EnglishStarShortVowel _ {*j},
-    {*s} -> {*s} {*s} || EnglishStarShortVowel _ {*j},
-    {*m} -> {*m} {*m} || EnglishStarShortVowel _ {*j},
-    {*n} -> {*n} {*n} || EnglishStarShortVowel _ {*j},
-    {*l} -> {*l} {*l} || EnglishStarShortVowel _ {*j},
-    {*ŋ} -> {*ŋ} {*ŋ} || EnglishStarShortVowel _ {*j},
-    {*x} -> {*x} {*x} || EnglishStarShortVowel _ {*j},
-    # *w is an ordinary member of the same law. Campbell §407 p. 167:
-    # "every consonant except r being affected after short syllables...
-    # The forms in which w is doubled are dealt with in §120.2."
-    # Ringe & Taylor p. 53: "it appears that that cluster too underwent
-    # gemination in PWGmc." The geminate this creates is the input that
-    # SC029 later resolves. Fulk §4.10 n. 1 dissents; see
-    # audits/sc010-w-gemination-and-hay-depth-adjudication.md.
-    {*w} -> {*w} {*w} || EnglishStarShortVowel _ {*j}
-]
+    {*p} -> {*p} {*p}, {*b} -> {*b} {*b},
+    {*t} -> {*t} {*t}, {*d} -> {*d} {*d},
+    {*k} -> {*k} {*k}, {*g} -> {*g} {*g},
+    {*f} -> {*f} {*f}, {*s} -> {*s} {*s},
+    {*m} -> {*m} {*m}, {*n} -> {*n} {*n},
+    {*l} -> {*l} {*l}, {*ŋ} -> {*ŋ} {*ŋ},
+    {*x} -> {*x} {*x}, {*w} -> {*w} {*w}
+        || EnglishStarShortVowel _ {*j}
 ]);
 ```
+
+The mappings all share that environment. In particular, \emph{*w} is
+an ordinary member of the same law; the geminate it supplies is the input
+of [SC029 OEAwwjResolution](#rule-OEAwwjResolution). Fulk dissents on
+the labial case [@Campbell1959, pp. 46, 167, §§120.2, 407;
+@RingeTaylor2014, p. 53; @Fulk2018, p. 73, §4.10 n. 1].
 
 OE *nett* 'net' separates two predictions for the inherited direct singular. If early nasal loss strands the glide and it vocalizes before gemination, PGmc [nátją]{.recon} ‘net’ yields [*nete*]{.pred}; if the ending protects the glide through gemination, the direct route gives *nett*. The attested geminate constrains the order only if it is inherited in that cell, rather than extended from a protected form such as the dative *nette* [@RingeTaylor2014, pp. 44--47; @HoggFulk2011, pp. 20--21, §2.23].
 
@@ -2616,7 +2616,7 @@ consonantal \emph{w} of ‘your’ is not a vowel waiting to incorporate
 and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
 operate on the resulting nuclei. They account for the English
 outcomes \emph{ēa}, \emph{ēo}, and \emph{īo}; neither a later written
-diphthong nor the executable use of an indivisible symbol is
+diphthong nor its spelling as a single marked nucleus in the cascade is
 itself evidence for the date of the West Germanic event.
 Continental formations and inherited Germanic diphthongs help
 identify the nucleus types, but do not determine the absolute
@@ -4578,7 +4578,7 @@ Existing [SC055 OEIUmlaut](#rule-OEIUmlaut) supplies the latter
 change. Ordinary inherited \emph{iu} without this palatal
 conditioner remains outside the component, as does short
 \emph{io}. This distinct realization does not adjudicate all the
-inherited atomic and split-symbol clauses in
+inherited singly and separately starred clauses in
 [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling).
 
 ## Quantity-distinct English diphthong realization
@@ -4639,30 +4639,30 @@ define OEDiphthongLeveling Ctx([
     {*éu} -> {*ēo},
     {*iu} -> {*īo},
     {*íu} -> {*īo},
-    # Split symbols from palatal glide (stress preserved where present):
+    # Separately starred sequences (stress preserved where present):
     {*e} {*u} -> {*eo},
     {*é} {*u} -> {*éo},
     {*i} {*u} -> {*eo}
 ]);
 ```
 
-The retained definition is a compound realization proxy. Its atomic
-\emph{*aeu}, \emph{*eu} and \emph{*iu} symbols belong to the heavy,
+The retained definition is a compound realization proxy. Its singly starred
+\emph{*aeu}, \emph{*eu} and \emph{*iu} strings belong to the heavy,
 long-output tier; an acute mark does not itself indicate length.
-Atomic \emph{*aeu} records a fronted-au intermediate, not a claim
+The spelling \emph{*aeu} records a fronted-au intermediate, not a claim
 that a three-vowel phonetic sequence is demonstrated. The early
 \emph{*īo} result of \emph{*iu} remains separate from \emph{*ēo} until
 [SC118 OEWsIoMerger](#rule-OEWsIoMerger).
 I-mutation can neutralize the distinction earlier by producing
 long \emph{*īe}; that is a different conditioned development.
-The split-symbol e+u, é+u and i+u clauses instead produce short
+The separately starred e+u, é+u and i+u clauses instead produce short
 *eo*, retaining stress only in the é+u clause. Campbell distinguishes
 short breaking and back-umlaut diphthongs from their long equivalents,
-but his account does not specify these computational token boundaries
+but his account does not specify this computational marking
 [@Campbell1959, pp. 116--118].
 
-All 39 current applications use atomic long-tier inputs. The unaccented
-atomic alternatives and all three split-symbol clauses remain formal
+All 39 current applications use singly starred long-tier inputs. The unaccented
+long-tier alternatives and all three separately starred clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,
 and no additional stressed-i clause is inferred.
@@ -6427,20 +6427,11 @@ displacement failure supplies no positive historical terminus.
 
 ```foma
 define OEIUmlautFronting [
-    {*a} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*à} -> {*ǽ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*è} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ā} -> {*ǣ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*e} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*o} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ō} -> {*ē} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ù} -> {*ỳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*u} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ū} -> {*ȳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*á} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*é} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ó} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ú} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
+    {*a} -> {*æ}, {*e} -> {*i}, {*o} -> {*e}, {*u} -> {*y},
+    {*ā} -> {*ǣ}, {*ō} -> {*ē}, {*ū} -> {*ȳ},
+    {*à} -> {*ǽ}, {*è} -> {*i}, {*ù} -> {*ỳ},
+    {*á} -> {*æ}, {*é} -> {*i}, {*ó} -> {*e}, {*ú} -> {*y}
+        || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
 ];
 ```
 
@@ -6473,7 +6464,8 @@ their existing contexts; newly fronted *æ* across a mutation-produced
 @Campbell1959, pp. 80--81, §203].
 
 ```foma
-define EnglishIUmlautThroughU [EnglishIUmlautIntervening [{*u} EnglishIUmlautIntervening]*];
+define EnglishIUmlautThroughU [EnglishIUmlautIntervening
+    [{*u} EnglishIUmlautIntervening]*];
 ```
 
 The independent outmost/furthest reconstruction and the separate
@@ -6512,15 +6504,10 @@ system [@HoggPhonology1992, p. 113].
 
 ```foma
 define OEIUmlautDiphthong [
-    {*ea} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēa} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*io} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*īo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*eo} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*éa} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*éo} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ío} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
+    {*ea} -> {*ie}, {*io} -> {*ie}, {*eo} -> {*ie},
+    {*ēa} -> {*īe}, {*īo} -> {*īe}, {*ēo} -> {*īe},
+    {*éa} -> {*íe}, {*éo} -> {*íe}, {*ío} -> {*íe}
+        || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
 ];
 ```
 
@@ -6722,7 +6709,8 @@ are logical rather than chronological relations [@Barrack1975, p. 34].
 define OEBackMutation FootCtx([
     {*e} -> {*eo} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] {*u}
 ]) .o. FootCtx([
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*æ} -> {*ea} || .#. OEAnyConsonant* _
+        [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
 ]) .o. Ctx([
     {*é} -> {*éo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
 ]) .o. Ctx([
@@ -7123,14 +7111,10 @@ not an independently dated new lenition law or compound-specific exemption.
 
 ```foma
 define OEMedLongShort FootCtx([
-    {*ī} -> {*i},
-    {*ū} -> {*u},
-    {*ȳ} -> {*y},
-    {*ā} -> {*a},
-    {*ē} -> {*e},
-    {*ǣ} -> {*æ},
-    {*ō} -> {*o}
-        || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
+    {*ī} -> {*i}, {*ū} -> {*u}, {*ȳ} -> {*y},
+    {*ā} -> {*a}, {*ē} -> {*e}, {*ǣ} -> {*æ}, {*ō} -> {*o}
+        || EnglishStarVocalic OEAnyConsonant+ _
+            OEAnyConsonant+ [EnglishStarVocalic | {*ô}]
 ]);
 ```
 
@@ -7659,7 +7643,8 @@ motivated, not established by a lexical contrast.
 ### \CAPRRuleHeading{SC068. Preconsonantal degemination before sonorants}{OEPreconsonantalDegemination} {#rule-OEPreconsonantalDegemination}
 
 ```foma
-define OEPreconsonantalDegemination Ctx(OEPreconsonantalDegemTT .o. OEPreconsonantalDegemNN);
+define OEPreconsonantalDegemination Ctx(OEPreconsonantalDegemTT
+    .o. OEPreconsonantalDegemNN);
 ```
 
 Preconsonantal \emph{*tt} and \emph{*nn} simplify only after syncope has
@@ -7814,27 +7799,19 @@ The following rule handles the later shortening stage.
 
 ```foma
 define OELateOShortening Ctx([
-    # LATE: *ō → *o elsewhere (runs AFTER fronting; Campbell §355: the late
-    # product is "of too late origin to become æ").
-    # Stausland Johnsen 2015:28-30: unstressed long vowels shorten regularly in
-    # pre-OE AFTER the loss of short unstressed vowels (the *bursti-/*burstīz
-    # argument). The shortened vowel is a plain short *o — the ONLY source of
-    # unstressed *o at this stage (the earliest OE texts have just two
-    # unstressed back vowels, u and a: Stausland Johnsen 2015:21; classical-OE
-    # unstressed o arises only from the later 9th-c. lowering, SC040). Its
-    # split — u in medial syllables, a in final syllables — is carried out by
-    # OEMedUnstressedORaising (SC099) and OEFinalUnstressedOLowering (SC100)
-    # immediately below, replacing the old one-step *ō → *a compression that
-    # hard-coded the final-syllable outcome for all positions (van Helten's
-    # refuted conditioning aside, medial *ō would have surfaced wrongly as a:
-    # **wundade).
     {*ō} -> {*o} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant*
 ]);
 ```
 
-The rule shortens the remaining unstressed long \emph{*ō} after fronting. The
-shortened vowel is then resolved by the following medial/final distribution,
-not directly as \emph{a} [@StauslandJohnsen2015, pp. 28--31].
+The rule shortens the remaining unstressed long \emph{*ō} after fronting
+and after loss of short unstressed vowels. The resulting \emph{*o} is an
+intermediate, distinct from the later lowering in
+[SC040 OEMedUnstressedULowering](#rule-OEMedUnstressedULowering).
+[SC099 OEMedUnstressedORaising](#rule-OEMedUnstressedORaising) gives
+\emph{*u} medially; [SC100 OEFinalUnstressedOLowering](#rule-OEFinalUnstressedOLowering)
+gives \emph{*a} finally. Shortening straight to \emph{*a} would therefore
+give the wrong medial vowel in *wundode* 'wounded'
+[@StauslandJohnsen2015, pp. 21, 28--31; @Campbell1959, pp. 148--149, §355].
 
 The adopted weak-noun history supplies another final-syllable witness:
 nominative plural \emph{*fláskōniz} and dative singular
@@ -7855,7 +7832,8 @@ Moving the rule before [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFront
 
 ```foma
 define OEMedUnstressedORaising Ctx([
-    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _ OEAnyConsonant* EnglishStarVocalic
+    {*o} -> {*u} || EnglishStarVocalic OEAnyConsonant+ _
+        OEAnyConsonant* EnglishStarVocalic
 ]);
 ```
 
@@ -8322,8 +8300,10 @@ fixed only by the final \emph{nn} outcome in the following derivation.
 
 ```foma
 define OEJLossAfterHeavy [
-    {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong) [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
-    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || (EnglishStarLongVowel | EnglishStarDiphthong)
+        [EnglishStarConsonantNoR | EnglishPalatalConsonant] _,
+    {*j} -> 0 || EnglishStarShortVowel OEAnyConsonant
+        [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 ```
 

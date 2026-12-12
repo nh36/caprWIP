@@ -14,7 +14,7 @@ function CodeBlock(el)
         block = "\\noindent\\begin{minipage}{\\linewidth}\n" .. block ..
           "\n\\end{minipage}"
       end
-      return pandoc.RawBlock("latex", block)
+      return pandoc.RawBlock("latex", "\\CAPRFomaStart\n" .. block)
     end
   end
   return nil

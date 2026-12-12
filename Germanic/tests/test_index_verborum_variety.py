@@ -114,6 +114,22 @@ def test_failure_pair_report_allows_independent_comparisons_in_separate_paragrap
     checker.assert_reader_failure_pair_roles()
 
 
+def test_reader_does_not_index_foma_notation_as_lexical_examples(tmp_path, monkeypatch):
+    source = tmp_path / "reader.md"
+    source.write_text(
+        "## Reading a formalization\n\n"
+        "`FootCtx` marks a stress-foot domain.\n\n"
+        "## Rule discussion\n\n"
+        "Compare the Old English form `beard` here.\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(builder, "REPO_ROOT", tmp_path)
+    monkeypatch.setattr(builder, "CHRONOLOGY_PATH", source)
+    rows = {row["form"]: row for row in builder.build_reader_facing_example_rows([])}
+    assert rows["FootCtx"]["include_in_example_index"] == "no"
+    assert rows["beard"]["include_in_example_index"] == "yes"
+
+
 def test_failure_pair_report_still_rejects_missing_or_misclassified_forms(tmp_path, monkeypatch):
     checker, rows = _failure_pair_report(tmp_path, monkeypatch)
     case = unittest.TestCase()

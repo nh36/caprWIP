@@ -12,7 +12,8 @@ The best controls are independently reconstructed a-stem dative plural [dágamaz
 define PNWGmcAToUBeforeM Ctx([
     [
     {*a} -> {*u} ||
-    EnglishStarVocalic EnglishStarConsonant+ _ {*m} [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
+    EnglishStarVocalic EnglishStarConsonant+ _ {*m}
+        [0 | {*i} | {*z} | [{*i}|{*a}] {*z}] .#.
 ]
 ]);
 ```

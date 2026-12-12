@@ -56,30 +56,30 @@ define OEDiphthongLeveling Ctx([
     {*éu} -> {*ēo},
     {*iu} -> {*īo},
     {*íu} -> {*īo},
-    # Split symbols from palatal glide (stress preserved where present):
+    # Separately starred sequences (stress preserved where present):
     {*e} {*u} -> {*eo},
     {*é} {*u} -> {*éo},
     {*i} {*u} -> {*eo}
 ]);
 ```
 
-The retained definition is a compound realization proxy. Its atomic
-\emph{*aeu}, \emph{*eu} and \emph{*iu} symbols belong to the heavy,
+The retained definition is a compound realization proxy. Its singly starred
+\emph{*aeu}, \emph{*eu} and \emph{*iu} strings belong to the heavy,
 long-output tier; an acute mark does not itself indicate length.
-Atomic \emph{*aeu} records a fronted-au intermediate, not a claim
+The spelling \emph{*aeu} records a fronted-au intermediate, not a claim
 that a three-vowel phonetic sequence is demonstrated. The early
 \emph{*īo} result of \emph{*iu} remains separate from \emph{*ēo} until
 [SC118 OEWsIoMerger](#rule-OEWsIoMerger).
 I-mutation can neutralize the distinction earlier by producing
 long \emph{*īe}; that is a different conditioned development.
-The split-symbol e+u, é+u and i+u clauses instead produce short
+The separately starred e+u, é+u and i+u clauses instead produce short
 *eo*, retaining stress only in the é+u clause. Campbell distinguishes
 short breaking and back-umlaut diphthongs from their long equivalents,
-but his account does not specify these computational token boundaries
+but his account does not specify this computational marking
 [@Campbell1959, pp. 116--118].
 
-All 39 current applications use atomic long-tier inputs. The unaccented
-atomic alternatives and all three split-symbol clauses remain formal
+All 39 current applications use singly starred long-tier inputs. The unaccented
+long-tier alternatives and all three separately starred clauses remain formal
 compatibility paths without a selected-word application. Their
 retention does not establish an independent palatal-glide origin,
 and no additional stressed-i clause is inferred.

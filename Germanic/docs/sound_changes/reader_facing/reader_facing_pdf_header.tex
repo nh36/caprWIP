@@ -6,6 +6,12 @@
 \DeclareRobustCommand{\CAPRHeadingBreak}{%
   \texorpdfstring{\\}{ }%
 }
+\makeatletter
+\newcommand{\CAPRFomaStart}{%
+  % End a run-in heading before laying out a full-width listing.
+  \if@noskipsec\leavevmode\par\fi
+}
+\makeatother
 \DefineVerbatimEnvironment{ReaderFacingFoma}{Verbatim}{
   breaklines=true,
   breakanywhere=true,

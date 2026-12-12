@@ -58,7 +58,7 @@ consonantal \emph{w} of ‘your’ is not a vowel waiting to incorporate
 and [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling)
 operate on the resulting nuclei. They account for the English
 outcomes \emph{ēa}, \emph{ēo}, and \emph{īo}; neither a later written
-diphthong nor the executable use of an indivisible symbol is
+diphthong nor its spelling as a single marked nucleus in the cascade is
 itself evidence for the date of the West Germanic event.
 Continental formations and inherited Germanic diphthongs help
 identify the nucleus types, but do not determine the absolute

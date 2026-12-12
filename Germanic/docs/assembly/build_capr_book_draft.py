@@ -12,6 +12,8 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
 sys.path.insert(0, str(REPO_ROOT / "Germanic" / "tools"))
 from index_verborum_emission import build_emission_table, load_model_entry_headings, load_print_main
+from executable_facts import define_facts
+from generate_registry_views import printed_foma_definitions
 from sc047_comparison import B2_TRACE_NOTE, active_rows, load_capture, panel_rows, paradigm_pairs, scores
 INTRO_PATH = SCRIPT_DIR / "capr_book_intro_alpha_01.md"
 CHRONOLOGY_PATH = REPO_ROOT / "Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md"
@@ -385,7 +387,9 @@ def build_book_markdown() -> str:
         r"\addcontentsline{toc}{part}{Index verborum}",
         *index_parts,
     ]
-    return "\n\n".join(parts) + "\n"
+    manuscript = "\n\n".join(parts) + "\n"
+    printed_foma_definitions(manuscript, define_facts())
+    return manuscript
 
 
 def main() -> None:

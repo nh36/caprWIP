@@ -1723,20 +1723,13 @@ define MEndAw [
 # Per Fulk §7.11: Both geminated (betti) and non-geminated (beti) forms attest,
 # but gemination is the regular WGmc outcome.
 define PWGmcJGemination Ctx([
-    [
-    {*p} -> {*p} {*p} || EnglishStarShortVowel _ {*j},
-    {*b} -> {*b} {*b} || EnglishStarShortVowel _ {*j},
-    {*t} -> {*t} {*t} || EnglishStarShortVowel _ {*j},
-    {*d} -> {*d} {*d} || EnglishStarShortVowel _ {*j},
-    {*k} -> {*k} {*k} || EnglishStarShortVowel _ {*j},
-    {*g} -> {*g} {*g} || EnglishStarShortVowel _ {*j},
-    {*f} -> {*f} {*f} || EnglishStarShortVowel _ {*j},
-    {*s} -> {*s} {*s} || EnglishStarShortVowel _ {*j},
-    {*m} -> {*m} {*m} || EnglishStarShortVowel _ {*j},
-    {*n} -> {*n} {*n} || EnglishStarShortVowel _ {*j},
-    {*l} -> {*l} {*l} || EnglishStarShortVowel _ {*j},
-    {*ŋ} -> {*ŋ} {*ŋ} || EnglishStarShortVowel _ {*j},
-    {*x} -> {*x} {*x} || EnglishStarShortVowel _ {*j},
+    {*p} -> {*p} {*p}, {*b} -> {*b} {*b},
+    {*t} -> {*t} {*t}, {*d} -> {*d} {*d},
+    {*k} -> {*k} {*k}, {*g} -> {*g} {*g},
+    {*f} -> {*f} {*f}, {*s} -> {*s} {*s},
+    {*m} -> {*m} {*m}, {*n} -> {*n} {*n},
+    {*l} -> {*l} {*l}, {*ŋ} -> {*ŋ} {*ŋ},
+    {*x} -> {*x} {*x},
     # *w is an ordinary member of the same law. Campbell §407 p. 167:
     # "every consonant except r being affected after short syllables...
     # The forms in which w is doubled are dealt with in §120.2."
@@ -1744,8 +1737,8 @@ define PWGmcJGemination Ctx([
     # gemination in PWGmc." The geminate this creates is the input that
     # SC029 later resolves. Fulk §4.10 n. 1 dissents; see
     # audits/sc010-w-gemination-and-hay-depth-adjudication.md.
-    {*w} -> {*w} {*w} || EnglishStarShortVowel _ {*j}
-]
+    {*w} -> {*w} {*w}
+        || EnglishStarShortVowel _ {*j}
 ]);
 
 # Combine West Germanic rules in chronological order per R/T §3.1, §5.1.3.
@@ -2877,21 +2870,11 @@ define OELateUnstressedAgSuffix (
 );
 
 define OEIUmlautFronting [
-    {*a} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*à} -> {*ǽ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*è} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ā} -> {*ǣ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*e} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*o} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ō} -> {*ē} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ù} -> {*ỳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*u} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ū} -> {*ȳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-                                                           
-    {*á} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*é} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ó} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ú} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
+    {*a} -> {*æ}, {*e} -> {*i}, {*o} -> {*e}, {*u} -> {*y},
+    {*ā} -> {*ǣ}, {*ō} -> {*ē}, {*ū} -> {*ȳ},
+    {*à} -> {*ǽ}, {*è} -> {*i}, {*ù} -> {*ỳ},
+    {*á} -> {*æ}, {*é} -> {*i}, {*ó} -> {*e}, {*ú} -> {*y}
+        || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
 ];
 
 # R/T §6.6.2: I-umlaut of low front *æ → e. This is the standard OE i-umlaut
@@ -2908,16 +2891,11 @@ define OEIUmlautRaising [[
 # The *io rule handles breaking products; *eo rule handles breaking of *e.
 # See DEV_NOTES.md "Comprehensive Analysis" (2026-04-07) for sources.
 define OEIUmlautDiphthong [
-    {*ea} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēa} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*io} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*īo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*eo} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
+    {*ea} -> {*ie}, {*io} -> {*ie}, {*eo} -> {*ie},
+    {*ēa} -> {*īe}, {*īo} -> {*īe}, {*ēo} -> {*īe},
     # Stressed diphthong variants (stress preserved through i-umlaut):
-    {*éa} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*éo} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ío} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
+    {*éa} -> {*íe}, {*éo} -> {*íe}, {*ío} -> {*íe}
+        || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
 ];
 
 # Loss of *w before unstressed *i/ī (R/T vol.2 pp.258-260; Campbell §406).

@@ -4,20 +4,11 @@
 
 ```foma
 define OEIUmlautFronting [
-    {*a} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*à} -> {*ǽ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*è} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ā} -> {*ǣ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*e} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*o} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ō} -> {*ē} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ù} -> {*ỳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*u} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ū} -> {*ȳ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*á} -> {*æ} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*é} -> {*i} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ó} -> {*e} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger,
-    {*ú} -> {*y} || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
+    {*a} -> {*æ}, {*e} -> {*i}, {*o} -> {*e}, {*u} -> {*y},
+    {*ā} -> {*ǣ}, {*ō} -> {*ē}, {*ū} -> {*ȳ},
+    {*à} -> {*ǽ}, {*è} -> {*i}, {*ù} -> {*ỳ},
+    {*á} -> {*æ}, {*é} -> {*i}, {*ó} -> {*e}, {*ú} -> {*y}
+        || _ EnglishIUmlautThroughU EnglishIUmlautTrigger
 ];
 ```
 
@@ -50,7 +41,8 @@ their existing contexts; newly fronted *æ* across a mutation-produced
 @Campbell1959, pp. 80--81, §203].
 
 ```foma
-define EnglishIUmlautThroughU [EnglishIUmlautIntervening [{*u} EnglishIUmlautIntervening]*];
+define EnglishIUmlautThroughU [EnglishIUmlautIntervening
+    [{*u} EnglishIUmlautIntervening]*];
 ```
 
 The independent outmost/furthest reconstruction and the separate
@@ -89,15 +81,10 @@ system [@HoggPhonology1992, p. 113].
 
 ```foma
 define OEIUmlautDiphthong [
-    {*ea} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēa} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*io} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*īo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*eo} -> {*ie} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ēo} -> {*īe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*éa} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*éo} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger,
-    {*ío} -> {*íe} || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
+    {*ea} -> {*ie}, {*io} -> {*ie}, {*eo} -> {*ie},
+    {*ēa} -> {*īe}, {*īo} -> {*īe}, {*ēo} -> {*īe},
+    {*éa} -> {*íe}, {*éo} -> {*íe}, {*ío} -> {*íe}
+        || _ EnglishIUmlautIntervening EnglishIUmlautTrigger
 ];
 ```
 

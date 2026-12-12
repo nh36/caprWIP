@@ -14,7 +14,7 @@ I apply this method to the development of Proto-Germanic and early West Germanic
 
 A sound change defines a relation between strings. For each etymology I supply a reconstructed input to an ordered series of such relations and compare the result with an Old English form. Kaplan and Kay demonstrated that the familiar rewrite rules of phonology admit a finite-state interpretation [@KaplanKay1994]; Foma gives that interpretation executable form [@Hulden2009]. A toy rule deleting final \emph{*z} may be written:
 
-```foma
+```{.foma .illustrative}
 define ToyFinalZLoss [{*z} -> 0 || _ .#.];
 ```
 

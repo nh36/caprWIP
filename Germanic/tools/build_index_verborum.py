@@ -2122,6 +2122,8 @@ def has_development_chain_cues(semantic_text: str) -> bool:
 
 
 def broad_prose_notation_reason(candidate: CandidateOccurrence) -> str:
+    if candidate.heading == "## Reading a formalization":
+        return "Foma notation guide"
     reason = notation_or_metadata_reason(candidate.form)
     if reason:
         return reason

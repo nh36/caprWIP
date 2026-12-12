@@ -68,6 +68,9 @@ def test_all_foma_blocks_citations_and_semantic_tags_reach_both_books():
     reader = book.render()[book.OUT_MD]
     combined = (GERMANIC / "docs/assembly/capr_book_draft_alpha_01.md").read_text()
     combined = re.sub(r' (?:source_ref|occ_id)="[^"]+"', "", combined)
+    canonical = executable_facts.define_facts()
+    assert registry.printed_foma_definitions(reader, canonical).keys() == (
+        registry.printed_foma_definitions(combined, canonical).keys())
     for text in (reader, combined):
         discussion = "{#sc047-competing-chronologies .unnumbered}"
         assert text.count(discussion) == 1
@@ -133,7 +136,7 @@ def test_isolated_sc035_movement_crosses_a_chapter_without_source_or_membership_
 
 
 @pytest.fixture
-def example(tmp_path):
+def example(tmp_path, monkeypatch):
     reg = []
     stages = []
     chapters = []
@@ -149,6 +152,9 @@ def example(tmp_path):
         (tmp_path / f"intro{i}.md").write_text(f"# Chapter {i}\n\nContext.\n")
         chapters.append(dict(chapter_id=str(i), title=f"Chapter {i}",
                              intro_file=f"intro{i}.md", starts_at_sc=sc))
+    canonical = executable_facts.parse_defines(
+        "define Example1 [a -> b];\ndefine Example2 [a -> b];")
+    monkeypatch.setattr(executable_facts, "define_facts", lambda: canonical)
     return reg, chapters, stages, tmp_path
 
 
@@ -232,3 +238,27 @@ def test_printed_definition_must_match_the_canonical_executable_body(example, ca
         with pytest.raises(SystemExit):
             registry.build_reader_manifest(reg, chapters, stages=stages, reader_root=root)
     assert "differs from germanic.txt" in capsys.readouterr().err
+
+
+def test_illustration_cannot_pass_as_or_replace_an_authoritative_definition(example, capsys):
+    reg, chapters, stages, root = example
+    source = root / reg[0]["source_reader_facing_file"]
+    text = source.read_text()
+    toy = "\n```{.foma .illustrative}\ndefine Example1 [a -> c];\n```\n"
+    source.write_text(text + toy)
+    registry.build_reader_manifest(reg, chapters, stages=stages, reader_root=root)
+    source.write_text(text.replace("```foma", "```{.foma .illustrative}"))
+    with pytest.raises(SystemExit):
+        registry.build_reader_manifest(reg, chapters, stages=stages, reader_root=root)
+    assert "needs exactly one printed definition" in capsys.readouterr().err
+    source.write_text(text + toy.replace("{.foma .illustrative}", "foma")
+                      .replace("Example1", "Unregistered"))
+    with pytest.raises(SystemExit):
+        registry.build_reader_manifest(reg, chapters, stages=stages, reader_root=root)
+    assert "Unregistered has no match" in capsys.readouterr().err
+
+    canonical = registry.executable_facts.parse_defines("define Example1 a;")
+    with pytest.raises(ValueError, match="extra commands"):
+        registry.printed_foma_definitions("```foma\ndefine Example1 a;\nquit;\n```", canonical)
+    with pytest.raises(ValueError, match="unclosed authoritative"):
+        registry.printed_foma_definitions("```foma\ndefine Example1 a;\n", canonical)
