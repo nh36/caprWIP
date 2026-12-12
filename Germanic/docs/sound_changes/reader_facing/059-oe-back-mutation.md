@@ -19,18 +19,26 @@ are logical rather than chronological relations [@Barrack1975, p. 34].
 
 ## SC059. Back mutation before labials and liquids (`OEBackMutation`) {#rule-OEBackMutation}
 
+All branches share one intervening labial or liquid; the following
+trigger is not shared. The e-branches require \emph{*u}; the æ-branches
+use their own back-mutation trigger class.
+
+```foma
+define EnglishStarLabialOrLiquid [EnglishStarLabial | EnglishStarLiquid];
+```
+
 ```foma
 define OEBackMutation FootCtx([
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid {*u}
 ]) .o. FootCtx([
     {*æ} -> {*ea} || .#. OEAnyConsonant* _
-        [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+        EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*è} -> {*eo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*ǽ} -> {*ea} || _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);
 ```
 

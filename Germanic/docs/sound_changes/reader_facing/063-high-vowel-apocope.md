@@ -87,13 +87,29 @@ define OEHighVowelApocope FootCtx([
 ] .o. [{*ᶜ} -> 0]);
 ```
 
-The auxiliary expressions distinguish short and long nuclei, heavy
-syllables, the initial quantitative group and following permitted groups.
-Deletion targets a short unstressed high vowel at a group boundary;
-a medial target requires a following singleton onset and heavy syllable.
-The first root and separately transmitted prominence remain protected.
-The singleton-onset representation bounds this implementation; it is
-not a general parser for arbitrary historical syllabification.
+Read `HvS` as a short nucleus, including the short diphthong class,
+and `HvL` as a long vowel, long diphthong, or trimoric \emph{*ô}.
+`HvV` means either. `HvH` recognizes a single heavy configuration:
+a long nucleus with any number of following consonants (including none),
+or a short nucleus followed by at least two consonants.
+
+`HvI` admits an initial heavy configuration or a short nucleus,
+one consonant, either kind of nucleus, and at least one consonant.
+`HvP` admits each later group: a heavy configuration by itself, or a
+short nucleus and one consonant followed by either a short nucleus
+and one consonant or a heavy configuration. Thus `HvI` and `HvP`
+can span two nuclei; neither denotes a class of syllable nuclei.
+
+After those groups, the target may stand at the edge, or before a
+singleton onset and a long nucleus or a short nucleus closed by a
+consonant which itself precedes the edge or another consonant.
+This tests weight using strings of labels; it is not a general
+syllabification algorithm. The plain target set, rather than a separate
+stress test at the target, excludes marked stressed vowels.
+The printed cleanup is serial and inside `FootCtx`: it cannot act on a
+leading marker carried outside the rule. A trailing marker by itself
+does not pass the wrapper's segmental input filter. This is a limit of
+the executable interface, not a claim about nonfinal speech.
 
 Mutation must precede loss: *cȳ* 'cow' and *brȳd* 'bride' require the
 high vowel to perform its umlautal work. The selected *fȳlþe* 'filth'

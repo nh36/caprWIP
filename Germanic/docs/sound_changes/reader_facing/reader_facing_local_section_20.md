@@ -12,9 +12,17 @@ The evidence ranges from broadly attested sound laws to lexical constraints that
 
 The star in `{*a}` is part of the cascade's internal spelling. Lexical input and written output use unstarred forms. Braces write a string of labels: `{ai}` is `a i`, not the single label `"ai"`. In the starred representation `{*ai}` is one marked nucleus, whereas `{*a}{*i}` marks two. The label sequence and the historical interpretation are separate questions.
 
-`A -> B || L _ R` replaces `A` with `B` between `L` and `R`; `.#.` marks a word edge and `0` the empty string. `|` gives alternatives, and a named class such as `EnglishStarShortVowel` selects exactly the spellings used by that operation. Comma-separated mappings before one `||` share its environment and apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.
+`A -> B || L _ R` replaces `A` with `B` between `L` and `R`; `.#.` marks the edge of the string seen by the rule and `0` the empty string. `|` gives alternatives, and a named class such as `EnglishStarShortVowel` selects exactly the spellings used by that operation. Comma-separated mappings before one `||` share its environment and apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.
 
-`Ctx` carries sentence context; `FootCtx` also makes the stress-foot domain available. Neither adds a reconstructed segment. The high-vowel rules use `HvS` for short nuclei and `HvL` for the long or diphthongal tier (including trimoric `*ô`). `HvV` combines those sets. `HvH`, `HvI`, and `HvP` match larger environments: for instance, `HvH` recognizes a long nucleus or a short nucleus before at least two consonants. These are operational weight tests, not a general syllabification of reconstructed words.
+A named consonant or nucleus class is a fixed inventory, not an instruction to use every segment of that type. `OEAnyConsonant` adds the palatal consonant set to `EnglishStarConsonant`; neither name broadens the inherited inventory used in early i-apocope. A named environment can also subtract a blocking sequence, as in [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope).
+
+### Which left edge does the rule see?
+
+`SentenceCtx` passes an optional leading sentence marker through unchanged, outside the rule. The remaining input is restricted to the licensed segment inventory plus the foot marker. `Ctx` also passes a leading foot marker outside the rule, leaving the full segmental word visible. `FootCtx` instead passes that marker, an initial consonant run, and the first nucleus outside the rule. Without a foot marker, both `Ctx` and `FootCtx` expose the same full segmental input. Neither inserts a marker.
+
+For example, consider a test rule that changes `a` to `o` in the first nucleus. With no markers, all three wrappers expose the first `a` of the test string `batak`. With a leading foot marker, `SentenceCtx` leaves the marker visible: an initial consonant run cannot cross it. `Ctx` hides just the marker and still yields `botak`; `FootCtx` hides the marker and `ba`, so its rule sees `tak` and yields `batok` when the prefix is put back. A leading sentence marker outside that scope makes no difference to the three results.
+
+Sentence annotations encode unstressed final or nonfinal context; they are not lexical accents. The foot annotation is added within the cascade when one initial short-vowel sequence is followed by positive primary accent. It does not follow from a listed prefix or from the absence of an accent. Thus a pretonic sequence may be set aside by `FootCtx`, but a later member of a compound is not automatically treated as a new annotated foot. See [SC098 PWGmcUnstressedWordFinalIApocope](#rule-PWGmcUnstressedWordFinalIApocope) for sentence context and [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope) for the separate quantitative groups.
 
 ## Numbering note
 
@@ -612,14 +620,32 @@ Old English [geoguþ]{.iv lang=oe sort=geoguth role=evidence_form} ‘youth’ a
 
 ### SC006. Early i-apocope (`PWGmcEarlyIApocope`) {#rule-PWGmcEarlyIApocope}
 
+The protected penultimate sequence is plain short \emph{*i} or \emph{*u}
+followed by exactly one consonant. Subtract that sequence from the more
+general nucleus-plus-consonants environment:
+
+```foma
+define PGmcStarShortHighVowel [{*i}|{*u}];
+```
+
+```foma
+define PWGmcUnprotectedPenult [
+    [PGmcStarVocalic PGmcStarConsonant+]
+    - [PGmcStarShortHighVowel PGmcStarConsonant]
+];
+```
+
 ```foma
 define PWGmcEarlyIApocope Ctx([
     {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+
-        [[[PGmcStarVocalic - [{*i}|{*u}]] PGmcStarConsonant+]
-          | [PGmcStarVocalic PGmcStarConsonant PGmcStarConsonant+]]
+        PWGmcUnprotectedPenult
         _ [0|{*z}] .#.
 ]);
 ```
+
+The earlier stressed nucleus and its following consonant sequence remain
+required, but need not start the word. The target is plain \emph{*i},
+at the edge or immediately before edge-final \emph{*z}.
 
 #### The protected sequences
 
@@ -902,22 +928,21 @@ history does not by itself resolve the name's retained vowel
 ### \CAPRRuleHeading{SC017. Lowering of \emph{*u} before following non-high vowels}{PNWGmcULowering} {#rule-PNWGmcULowering}
 
 ```foma
+define PNWGmcULoweringIntervening [
+    [EnglishStarConsonantNoJ - EnglishStarNasal]
+    EnglishStarConsonantNoJ*
+];
+```
+
+```foma
 define PNWGmcULowering [Ctx([
-    [
-    {*u} -> {*o}
-        || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel,
+    {*u} -> {*o},
     {*ú} -> {*ó}
         || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
-    ]
+           PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ]) .o. Ctx([
-    {*ù} -> {*ò}
-        || _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
+    {*ù} -> {*ò} || _
+        PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ])];
 ```
 
@@ -1825,6 +1850,12 @@ define EAFFinalZDeletion Ctx([
     .#. OEOnset EnglishStarVocalic+ OEAnyConsonant+ _ .#.]
 ]);
 ```
+
+The first alternative looks for two nuclei separated by one or more
+consonants anywhere before edge-final \emph{*z}; the second starts at the
+left edge and requires an onset, a contiguous vocalic run and a
+nonempty coda before \emph{*z}. Here the onset may be empty. Neither
+alternative independently scans for a stress label.
 
 The rule deletes word-final \emph{*z} in unstressed syllables, stated through two environments. The first clause covers polysyllables, where the final syllable of these corpus forms is unstressed: this is the ordinary case, with 110 corpus derivations, such as PGmc [bárdaz]{.recon} 'beard' on its way to OE *beard* 'beard' and [rástōz]{.recon} 'rest' on its way to *ræste* 'rest'. The second clause covers post-consonantal \emph{*z} in monosyllables. By the time this rule runs, [SC096 RootNounNomZLoss](#rule-RootNounNomZLoss) has already removed the genuine root-noun nominative endings, so the only form reaching the second clause is [fríjōndz]{.recon} 'friend', contracted to monosyllabic \emph{*fríundz} by [SC009 PWGmcIjContraction](#rule-PWGmcIjContraction); its ending, like that of \emph{*fadurz}, stood in an unstressed syllable when the Proto-West Germanic change applied and so belongs here rather than to the root-noun development [@RingeTaylor2014, pp. 44--45, §3.1.1]. Stressed monosyllables ending in vowel plus \emph{*z} meet neither clause and are left for [SC097 MonosyllabicFinalZLoss](#rule-MonosyllabicFinalZLoss).
 
@@ -5592,15 +5623,25 @@ The early evidence does not uniformly decide between restoration and blocked fro
 
 ### \CAPRRuleHeading{SC046. Restoration of \emph{*a} before following back vowels}{OEARestoration} {#rule-OEARestoration}
 
+The two stress branches share a right context: an eligible consonant
+sequence followed by a back-vowel trigger, minus the same consonant
+sequence followed by a blocking weak tail. The consonant sequences are
+singletons, geminates, and clusters starting with \emph{*s} or \emph{*f}
+in the rule's consonant inventory. The weak-tail class already excludes
+the stipulated retained long or trimoric patterns.
+
+```foma
+define OEARestorationRightContext [
+    OEARestorationIntervening OEARestorationTriggerVowel
+    - OEARestorationIntervening OEARestorationWeakTailVowel
+];
+```
+
 ```foma
 define OEARestoration [FootCtx((
-    {*æ} -> {*a} || .#. OEAnyConsonant* _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
 ))] .o. [FootCtx((
-    {*ǽ} -> {*à} || _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*ǽ} -> {*à} || _ OEARestorationRightContext
 ))];
 ```
 
@@ -5956,7 +5997,11 @@ define OEGFricativePalatal [
 ];
 ```
 
-The guards keep gg/ng in their stop paths. The value ʝ is a real phonetic
+The forward-looking contexts require an edge or a preceding symbol
+other than \emph{*g}, \emph{*n}, or \emph{*ŋ}. The context after a
+front vowel instead tests the following edge or an inherited-class
+consonant other than \emph{*j} or \emph{*g}. The guards keep gg/ng
+in their stop paths. The value ʝ is a real phonetic
 class, not a tag recording a consonant's ancestry. It is transparent to a
 following mutation trigger, but is not itself j at that date.
 The source comparison normalizes older fricative notation to modern ɣ/ʝ,
@@ -5979,6 +6024,12 @@ define OEVelarPalatalizationKFront [
     {*k} -> {*ʧ} || _ {*j}
 ];
 ```
+
+Initial \emph{*k} takes the full front-vowel class on its right.
+The narrower set \emph{*i}, \emph{*ī}, \emph{*ḯ} can trigger from the
+right without the edge, or from the left before a front vowel or
+the final edge. The two before-\emph{*j} operations are successive,
+not additional alternatives in that vowel-conditioned block.
 
 Here ʧ is a telescoped eventual-reflex proxy, not a claim that early
 palatal stops were already affricates. Ringe and Taylor explicitly separate
@@ -6705,18 +6756,26 @@ are logical rather than chronological relations [@Barrack1975, p. 34].
 
 ### SC059. Back mutation before labials and liquids (`OEBackMutation`) {#rule-OEBackMutation}
 
+All branches share one intervening labial or liquid; the following
+trigger is not shared. The e-branches require \emph{*u}; the æ-branches
+use their own back-mutation trigger class.
+
+```foma
+define EnglishStarLabialOrLiquid [EnglishStarLabial | EnglishStarLiquid];
+```
+
 ```foma
 define OEBackMutation FootCtx([
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid {*u}
 ]) .o. FootCtx([
     {*æ} -> {*ea} || .#. OEAnyConsonant* _
-        [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+        EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*è} -> {*eo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*ǽ} -> {*ea} || _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);
 ```
 
@@ -7042,6 +7101,13 @@ define OENonHighSyn [FootCtx([
 ])] .o. OESecondaryFrontDecode;
 ```
 
+Inside the applicable foot, the left test starts at its edge: an optional
+onset, one or more consonant-separated nuclei, and finally a nonempty
+consonant run. On the right there must be exactly one consonant before
+the first following nucleus, then an admitted tail to the edge. Trimoric
+\emph{*ô} is admitted in that tail, but is not in the class used for
+the required first following nucleus.
+
 Surviving secondary low/front labels are decoded only after this deletion,
 so a marked subordinate-root vowel is not mistaken for an unstressed
 medial vowel. This is notation management, not a new historical destressing
@@ -7123,6 +7189,10 @@ This separately visible component belongs to
 It realizes the medial quantity required before
 [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope),
 without prematurely shortening final long vowels.
+The left test is a nucleus followed by one or more consonants; the
+right test is one or more consonants followed by a nucleus, explicitly
+including trimoric \emph{*ô}. The tests are adjacent to the target, but
+not anchored to the word edges.
 Goering distinguishes later \emph{*nētīn}, yielding *nēten* 'livestock',
 from the medially shortened inflected forms that yield *nētenu*
 'livestock' and *nētna* 'of livestock'
@@ -7247,13 +7317,29 @@ define OEHighVowelApocope FootCtx([
 ] .o. [{*ᶜ} -> 0]);
 ```
 
-The auxiliary expressions distinguish short and long nuclei, heavy
-syllables, the initial quantitative group and following permitted groups.
-Deletion targets a short unstressed high vowel at a group boundary;
-a medial target requires a following singleton onset and heavy syllable.
-The first root and separately transmitted prominence remain protected.
-The singleton-onset representation bounds this implementation; it is
-not a general parser for arbitrary historical syllabification.
+Read `HvS` as a short nucleus, including the short diphthong class,
+and `HvL` as a long vowel, long diphthong, or trimoric \emph{*ô}.
+`HvV` means either. `HvH` recognizes a single heavy configuration:
+a long nucleus with any number of following consonants (including none),
+or a short nucleus followed by at least two consonants.
+
+`HvI` admits an initial heavy configuration or a short nucleus,
+one consonant, either kind of nucleus, and at least one consonant.
+`HvP` admits each later group: a heavy configuration by itself, or a
+short nucleus and one consonant followed by either a short nucleus
+and one consonant or a heavy configuration. Thus `HvI` and `HvP`
+can span two nuclei; neither denotes a class of syllable nuclei.
+
+After those groups, the target may stand at the edge, or before a
+singleton onset and a long nucleus or a short nucleus closed by a
+consonant which itself precedes the edge or another consonant.
+This tests weight using strings of labels; it is not a general
+syllabification algorithm. The plain target set, rather than a separate
+stress test at the target, excludes marked stressed vowels.
+The printed cleanup is serial and inside `FootCtx`: it cannot act on a
+leading marker carried outside the rule. A trailing marker by itself
+does not pass the wrapper's segmental input filter. This is a limit of
+the executable interface, not a claim about nonfinal speech.
 
 Mutation must precede loss: *cȳ* 'cow' and *brȳd* 'bride' require the
 high vowel to perform its umlautal work. The selected *fȳlþe* 'filth'
@@ -8307,9 +8393,15 @@ define OEJLossAfterHeavy [
 ];
 ```
 
-The rule removes \emph{*j} after the relevant heavy-syllable configurations,
-after the earlier umlaut-sensitive vocalism has developed.
-The affected glide is \emph{*j}.
+Both clauses require a consonant immediately before \emph{*j}; that
+consonant cannot be \emph{*r}, although \emph{*r} may be earlier in a
+cluster. Read the second clause as short vowel plus two consonants.
+The first lists a long vowel or diphthong, but the round parentheses
+make that nucleus optional in the executable context. Taken in isolation,
+this branch therefore also admits a bare consonant before the glide.
+This is not the quantitative grouping used in
+[SC063 OEHighVowelApocope](#rule-OEHighVowelApocope); the accepted
+historical account and the literal domain of the relation are distinct.
 
 If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
 

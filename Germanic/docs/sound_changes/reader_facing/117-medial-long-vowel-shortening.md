@@ -16,6 +16,10 @@ This separately visible component belongs to
 It realizes the medial quantity required before
 [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope),
 without prematurely shortening final long vowels.
+The left test is a nucleus followed by one or more consonants; the
+right test is one or more consonants followed by a nucleus, explicitly
+including trimoric \emph{*ô}. The tests are adjacent to the target, but
+not anchored to the word edges.
 Goering distinguishes later \emph{*nētīn}, yielding *nēten* 'livestock',
 from the medially shortened inflected forms that yield *nētenu*
 'livestock' and *nētna* 'of livestock'

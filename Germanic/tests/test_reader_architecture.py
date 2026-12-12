@@ -69,8 +69,14 @@ def test_all_foma_blocks_citations_and_semantic_tags_reach_both_books():
     combined = (GERMANIC / "docs/assembly/capr_book_draft_alpha_01.md").read_text()
     combined = re.sub(r' (?:source_ref|occ_id)="[^"]+"', "", combined)
     canonical = executable_facts.define_facts()
-    assert registry.printed_foma_definitions(reader, canonical).keys() == (
+    listings = registry.printed_foma_definitions(reader, canonical)
+    assert listings.keys() == (
         registry.printed_foma_definitions(combined, canonical).keys())
+    assert {
+        "PGmcStarShortHighVowel", "PWGmcUnprotectedPenult",
+        "PNWGmcULoweringIntervening", "OEARestorationRightContext",
+        "EnglishStarLabialOrLiquid",
+    } <= listings.keys()
     for text in (reader, combined):
         discussion = "{#sc047-competing-chronologies .unnumbered}"
         assert text.count(discussion) == 1

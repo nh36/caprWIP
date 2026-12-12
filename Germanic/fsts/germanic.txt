@@ -1631,10 +1631,14 @@ define PNWGmcNStemNLoss [
     {*ō} {*n} -> {*ǭ} || _ .#.
 ];
 
+define PGmcStarShortHighVowel [{*i}|{*u}];
+define PWGmcUnprotectedPenult [
+    [PGmcStarVocalic PGmcStarConsonant+]
+    - [PGmcStarShortHighVowel PGmcStarConsonant]
+];
 define PWGmcEarlyIApocope Ctx([
     {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+
-        [[[PGmcStarVocalic - [{*i}|{*u}]] PGmcStarConsonant+]
-          | [PGmcStarVocalic PGmcStarConsonant PGmcStarConsonant+]]
+        PWGmcUnprotectedPenult
         _ [0|{*z}] .#.
 ]);
 
@@ -2177,17 +2181,18 @@ define OEARestorationWeakTailVowel [
     EnglishWeakTailContext - OEARestorationStrongOTail
 ];
 
+define OEARestorationRightContext [
+    OEARestorationIntervening OEARestorationTriggerVowel
+    - OEARestorationIntervening OEARestorationWeakTailVowel
+];
+
 # NOTE: In foma replacement rules, parentheses around the context make it OPTIONAL.
 # Use `_ A` for required context, `_ (A)` for optional context.
 # The context here MUST be required, not optional.
 define OEARestoration [FootCtx((
-    {*æ} -> {*a} || .#. OEAnyConsonant* _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
 ))] .o. [FootCtx((
-    {*ǽ} -> {*à} || _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*ǽ} -> {*à} || _ OEARestorationRightContext
 ))];
 
 # NOTE (2026-02-06): EnglishLiquidLowering DELETED. Investigation showed no
@@ -2227,14 +2232,15 @@ define EnglishStarNonHighVowel [
 # The plain/acute clauses retain the first-nucleus restriction, protecting
 # unstressed medial *u in *widuwōn. Inherited subordinate root stress also
 # licenses lowering; its grave survives for compound linking syncope.
+define PNWGmcULoweringIntervening [
+    [EnglishStarConsonantNoJ - EnglishStarNasal] EnglishStarConsonantNoJ*
+];
 define PNWGmcULowering [Ctx([
-    [
-    {*u} -> {*o} || .#. EnglishStarConsonant* _ [EnglishStarConsonantNoJ - EnglishStarNasal] EnglishStarConsonantNoJ* EnglishStarNonHighVowel,
-    # Stressed variant (stress preserved):
-    {*ú} -> {*ó} || .#. EnglishStarConsonant* _ [EnglishStarConsonantNoJ - EnglishStarNasal] EnglishStarConsonantNoJ* EnglishStarNonHighVowel
-]
+    {*u} -> {*o},
+    {*ú} -> {*ó}
+        || .#. EnglishStarConsonant* _ PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ]) .o. Ctx([
-    {*ù} -> {*ò} || _ [EnglishStarConsonantNoJ - EnglishStarNasal] EnglishStarConsonantNoJ* EnglishStarNonHighVowel
+    {*ù} -> {*ò} || _ PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ])];
 
 # SC015: selected consonant-conditioned account (Hill 2017, pp. 153-158).
@@ -3001,16 +3007,17 @@ define OEUnstressedEIContraction FootCtx([
 # NOTE: Use separate symbols {*e} {*o} not multichar {*eo} for proper pipeline handling.
 # NOTE: Context must NOT be optional — [X | Y] not (X | Y).
 
+define EnglishStarLabialOrLiquid [EnglishStarLabial | EnglishStarLiquid];
 define OEBackMutation FootCtx([
-    {*e} -> {*eo} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*e} -> {*eo} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid {*u}
 ]) .o. FootCtx([
-    {*æ} -> {*ea} || .#. OEAnyConsonant* _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*æ} -> {*ea} || .#. OEAnyConsonant* _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]) .o. Ctx([
-    {*é} -> {*éo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*é} -> {*éo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*è} -> {*eo} || _ [EnglishStarLabial | EnglishStarLiquid] {*u}
+    {*è} -> {*eo} || _ EnglishStarLabialOrLiquid {*u}
 ]) .o. Ctx([
-    {*ǽ} -> {*ea} || _ [EnglishStarLabial | EnglishStarLiquid] EnglishBackMutationTrigger
+    {*ǽ} -> {*ea} || _ EnglishStarLabialOrLiquid EnglishBackMutationTrigger
 ]);
 
 # §17.51.A1: OE combinative u-umlaut on *í (the "w-effect").

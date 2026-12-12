@@ -65,20 +65,50 @@ parts_front: list[str] = [
     " interpretation are separate questions.",
     "",
     "`A -> B || L _ R` replaces `A` with `B` between `L` and `R`;"
-    " `.#.` marks a word edge and `0` the empty string."
+    " `.#.` marks the edge of the string seen by the rule and `0` the empty string."
     " `|` gives alternatives, and a named class such as `EnglishStarShortVowel`"
     " selects exactly the spellings used by that operation."
     " Comma-separated mappings before one `||` share its environment and"
     " apply in parallel. In `A .o. B`, `B` instead reads the output of `A`.",
     "",
-    "`Ctx` carries sentence context; `FootCtx` also makes the stress-foot"
-    " domain available. Neither adds a reconstructed segment."
-    " The high-vowel rules use `HvS` for short nuclei and `HvL` for the"
-    " long or diphthongal tier (including trimoric `*ô`). `HvV` combines"
-    " those sets. `HvH`, `HvI`, and `HvP` match larger environments:"
-    " for instance, `HvH` recognizes a long nucleus or a short nucleus"
-    " before at least two consonants. These are operational weight tests,"
-    " not a general syllabification of reconstructed words.",
+    "A named consonant or nucleus class is a fixed inventory, not an"
+    " instruction to use every segment of that type. `OEAnyConsonant`"
+    " adds the palatal consonant set to `EnglishStarConsonant`;"
+    " neither name broadens the inherited inventory used in early"
+    " i-apocope. A named environment can also subtract a blocking"
+    " sequence, as in [SC006 PWGmcEarlyIApocope](#rule-PWGmcEarlyIApocope).",
+    "",
+    "### Which left edge does the rule see?",
+    "",
+    "`SentenceCtx` passes an optional leading sentence marker through"
+    " unchanged, outside the rule. The remaining input is restricted to"
+    " the licensed segment inventory plus the foot marker. `Ctx` also"
+    " passes a leading foot marker outside the rule, leaving the full"
+    " segmental word visible. `FootCtx` instead passes that marker, an"
+    " initial consonant run, and the first nucleus outside the rule."
+    " Without a foot marker, both `Ctx` and `FootCtx` expose the same"
+    " full segmental input. Neither inserts a marker.",
+    "",
+    "For example, consider a test rule that changes `a` to `o` in the"
+    " first nucleus. With no markers, all three wrappers expose the"
+    " first `a` of the test string `batak`. With a leading foot marker,"
+    " `SentenceCtx` leaves the marker visible: an initial consonant run"
+    " cannot cross it. `Ctx` hides just the marker and still yields"
+    " `botak`; `FootCtx` hides the marker and `ba`, so its rule sees"
+    " `tak` and yields `batok` when the prefix is put back."
+    " A leading sentence marker outside that scope makes no difference"
+    " to the three results.",
+    "",
+    "Sentence annotations encode unstressed final or nonfinal context;"
+    " they are not lexical accents. The foot annotation is added within"
+    " the cascade when one initial short-vowel sequence is followed by"
+    " positive primary accent. It does not follow from a listed prefix"
+    " or from the absence of an accent. Thus a pretonic sequence may"
+    " be set aside by `FootCtx`, but a later member of a compound is"
+    " not automatically treated as a new annotated foot. See"
+    " [SC098 PWGmcUnstressedWordFinalIApocope](#rule-PWGmcUnstressedWordFinalIApocope)"
+    " for sentence context and [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope)"
+    " for the separate quantitative groups.",
     "",
     "## Numbering note",
     "",

@@ -12,15 +12,25 @@ The early evidence does not uniformly decide between restoration and blocked fro
 
 ## SC046. Restoration of \emph{*a} before following back vowels (`OEARestoration`) {#rule-OEARestoration}
 
+The two stress branches share a right context: an eligible consonant
+sequence followed by a back-vowel trigger, minus the same consonant
+sequence followed by a blocking weak tail. The consonant sequences are
+singletons, geminates, and clusters starting with \emph{*s} or \emph{*f}
+in the rule's consonant inventory. The weak-tail class already excludes
+the stipulated retained long or trimoric patterns.
+
+```foma
+define OEARestorationRightContext [
+    OEARestorationIntervening OEARestorationTriggerVowel
+    - OEARestorationIntervening OEARestorationWeakTailVowel
+];
+```
+
 ```foma
 define OEARestoration [FootCtx((
-    {*æ} -> {*a} || .#. OEAnyConsonant* _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*æ} -> {*a} || .#. OEAnyConsonant* _ OEARestorationRightContext
 ))] .o. [FootCtx((
-    {*ǽ} -> {*à} || _
-        OEARestorationIntervening OEARestorationTriggerVowel
-        - OEARestorationIntervening OEARestorationWeakTailVowel
+    {*ǽ} -> {*à} || _ OEARestorationRightContext
 ))];
 ```
 

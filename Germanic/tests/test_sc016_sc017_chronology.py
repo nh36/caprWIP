@@ -92,7 +92,10 @@ class RuleBodyTests(unittest.TestCase):
         self.assertIn("{*ú} -> {*ó}", body)
         self.assertIn(".#. EnglishStarConsonant* _", body,
                       "SC017 must still admit onset consonants incl. *j")
-        self.assertIn("EnglishStarConsonantNoJ* EnglishStarNonHighVowel", body)
+        intervening = re.sub(r"\s+", " ", self._define("PNWGmcULoweringIntervening"))
+        self.assertIn("[EnglishStarConsonantNoJ - EnglishStarNasal] EnglishStarConsonantNoJ*",
+                      intervening)
+        self.assertIn("PNWGmcULoweringIntervening EnglishStarNonHighVowel", body)
 
 
 class CompositionOrderTests(unittest.TestCase):

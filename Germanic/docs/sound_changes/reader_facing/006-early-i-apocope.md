@@ -6,14 +6,32 @@ Old English [geoguþ]{.iv lang=oe sort=geoguth role=evidence_form} ‘youth’ a
 
 ## SC006. Early i-apocope (`PWGmcEarlyIApocope`) {#rule-PWGmcEarlyIApocope}
 
+The protected penultimate sequence is plain short \emph{*i} or \emph{*u}
+followed by exactly one consonant. Subtract that sequence from the more
+general nucleus-plus-consonants environment:
+
+```foma
+define PGmcStarShortHighVowel [{*i}|{*u}];
+```
+
+```foma
+define PWGmcUnprotectedPenult [
+    [PGmcStarVocalic PGmcStarConsonant+]
+    - [PGmcStarShortHighVowel PGmcStarConsonant]
+];
+```
+
 ```foma
 define PWGmcEarlyIApocope Ctx([
     {*i} -> 0 || PGmcStarStressedVowel PGmcStarConsonant+
-        [[[PGmcStarVocalic - [{*i}|{*u}]] PGmcStarConsonant+]
-          | [PGmcStarVocalic PGmcStarConsonant PGmcStarConsonant+]]
+        PWGmcUnprotectedPenult
         _ [0|{*z}] .#.
 ]);
 ```
+
+The earlier stressed nucleus and its following consonant sequence remain
+required, but need not start the word. The target is plain \emph{*i},
+at the edge or immediately before edge-final \emph{*z}.
 
 ### The protected sequences
 

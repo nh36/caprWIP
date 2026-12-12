@@ -34,6 +34,7 @@ def read(name):
 
 
 def test_only_the_authorized_clause_changes_and_no_order_or_scientific_field():
+    from test_sc047_adjudication import before_conditioning_vocabulary
     before, after = read("before"), read("after")
     base = subprocess.check_output(
         ["git", "show", before["base_commit"] + ":Germanic/fsts/germanic.txt"],
@@ -51,7 +52,8 @@ def test_only_the_authorized_clause_changes_and_no_order_or_scientific_field():
     clause = ("Ctx([{*ù}->{*ò}||_[EnglishStarConsonantNoJ-EnglishStarNasal]"
               "EnglishStarConsonantNoJ*EnglishStarNonHighVowel])")
     assert new == "[" + old + ".o." + clause + "]"
-    current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
+    current = before_conditioning_vocabulary(
+        parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text()))
     assert current["PNWGmcULowering"].body == after["definitions"]["PNWGmcULowering"]
 
 

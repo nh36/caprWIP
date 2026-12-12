@@ -90,22 +90,21 @@ history does not by itself resolve the name's retained vowel
 ## SC017. Lowering of \emph{*u} before following non-high vowels (`PNWGmcULowering`) {#rule-PNWGmcULowering}
 
 ```foma
+define PNWGmcULoweringIntervening [
+    [EnglishStarConsonantNoJ - EnglishStarNasal]
+    EnglishStarConsonantNoJ*
+];
+```
+
+```foma
 define PNWGmcULowering [Ctx([
-    [
-    {*u} -> {*o}
-        || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel,
+    {*u} -> {*o},
     {*ú} -> {*ó}
         || .#. EnglishStarConsonant* _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
-    ]
+           PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ]) .o. Ctx([
-    {*ù} -> {*ò}
-        || _
-           [EnglishStarConsonantNoJ - EnglishStarNasal]
-           EnglishStarConsonantNoJ* EnglishStarNonHighVowel
+    {*ù} -> {*ò} || _
+        PNWGmcULoweringIntervening EnglishStarNonHighVowel
 ])];
 ```
 

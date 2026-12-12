@@ -110,6 +110,37 @@ def before_foma_systematics(current):
 
 
 @functools.lru_cache(maxsize=1)
+def before_conditioning_source():
+    return parse_defines(subprocess.check_output(
+        ["git", "show", "b63c517ea80493742626ccafd84dc698dcc3a904:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+
+
+def before_conditioning_vocabulary(current):
+    """Keep archived shape guards on the last pre-vocabulary source."""
+    shapes = {
+        "PGmcStarShortHighVowel": "3ec13c9f3487f37725a43fd5ecb4b4cfcffc6a9bbaab7438c041a0ba6dcc4661",
+        "PWGmcUnprotectedPenult": "9e13cd7172e100a130407f6020f2b598a4943fc8108e3b48778e46d39c4d7f26",
+        "OEARestorationRightContext": "ef443850948bf4ecbd2bdf2879f6025cb7bacd8e96cf6d34d186cbabf911979d",
+        "PNWGmcULoweringIntervening": "5e3aa938439269a778879aac8fe684e807a1a813482cf0ae04f0e386f33ff15a",
+        "EnglishStarLabialOrLiquid": "8403681a57950a5819e5e453c1d64fa3450e1b59e5fe9e0b14fab2f2e8f052ca",
+        "PWGmcEarlyIApocope": "9150bb68c767fda6e448c9ad9bb9c2ec5d0ae3d4afe4825302441d231c19e3e8",
+        "PNWGmcULowering": "f36a5c0d2666d4b1e7bc6e225869495772c03d80b2bb48e7fb4d2625e5f1a1b1",
+        "OEARestoration": "76d56cc8df5b4f86dcfbca5ef41fcac0e33ce07dc9be723d845629fbba85cd6e",
+        "OEBackMutation": "aba11e98119c63677cb735884dad3e305ff656c7408dd2778abef86b6a71e9bb",
+    }
+    previous = before_conditioning_source()
+    result = dict(current)
+    for name, digest in shapes.items():
+        assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
+        if name in previous:
+            result[name] = previous[name]
+        else:
+            del result[name]
+    return result
+
+
+@functools.lru_cache(maxsize=1)
 def before_listing_cleanup_source():
     return parse_defines(subprocess.check_output(
         ["git", "show", "2ea7c989cecb9cfe03f8a6feeb11c65acbcbd5b5:Germanic/fsts/germanic.txt"],
@@ -117,6 +148,7 @@ def before_listing_cleanup_source():
 
 
 def before_foma_listing_cleanup(current):
+    current = before_conditioning_vocabulary(current)
     shapes = {
         "PWGmcJGemination": "ddd86a8628ffe28675dcc30a55d4873594a8243033686356b21afc5c3e3c1628",
         "OEIUmlautFronting": "3c3d9756d7967dee1a9b5bce2a65c3ff6f1f8359544ae6d8cb2160e7cdd6b7fd",

@@ -60,7 +60,11 @@ define OEGFricativePalatal [
 ];
 ```
 
-The guards keep gg/ng in their stop paths. The value ʝ is a real phonetic
+The forward-looking contexts require an edge or a preceding symbol
+other than \emph{*g}, \emph{*n}, or \emph{*ŋ}. The context after a
+front vowel instead tests the following edge or an inherited-class
+consonant other than \emph{*j} or \emph{*g}. The guards keep gg/ng
+in their stop paths. The value ʝ is a real phonetic
 class, not a tag recording a consonant's ancestry. It is transparent to a
 following mutation trigger, but is not itself j at that date.
 The source comparison normalizes older fricative notation to modern ɣ/ʝ,
@@ -83,6 +87,12 @@ define OEVelarPalatalizationKFront [
     {*k} -> {*ʧ} || _ {*j}
 ];
 ```
+
+Initial \emph{*k} takes the full front-vowel class on its right.
+The narrower set \emph{*i}, \emph{*ī}, \emph{*ḯ} can trigger from the
+right without the edge, or from the left before a front vowel or
+the final edge. The two before-\emph{*j} operations are successive,
+not additional alternatives in that vowel-conditioned block.
 
 Here ʧ is a telescoped eventual-reflex proxy, not a claim that early
 palatal stops were already affricates. Ringe and Taylor explicitly separate

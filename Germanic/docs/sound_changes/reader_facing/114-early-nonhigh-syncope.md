@@ -203,6 +203,13 @@ define OENonHighSyn [FootCtx([
 ])] .o. OESecondaryFrontDecode;
 ```
 
+Inside the applicable foot, the left test starts at its edge: an optional
+onset, one or more consonant-separated nuclei, and finally a nonempty
+consonant run. On the right there must be exactly one consonant before
+the first following nucleus, then an admitted tail to the edge. Trimoric
+\emph{*ô} is admitted in that tail, but is not in the class used for
+the required first following nucleus.
+
 Surviving secondary low/front labels are decoded only after this deletion,
 so a marked subordinate-root vowel is not mistaken for an unstressed
 medial vowel. This is notation management, not a new historical destressing
