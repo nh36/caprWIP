@@ -122,7 +122,8 @@ class ContextualLexicalFST:
             from foma import FST
             mark = context.marker
             prefix = f"0:{{{mark}}}" if mark else "0"
-            adapter = FST(f"[[{prefix}] [[? - [{{ᵘ}}|{{ᶜ}}]]*]]")
+            excluded = "|".join(f"{{{mark}}}" for mark in ANNOTATION_MARKS)
+            adapter = FST(f"[[{prefix}] [[? - [{excluded}]]*]]")
             self.networks[context] = adapter.compose(self.native)
         return self.networks[context]
 

@@ -564,7 +564,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import germanic_models
-from germanic_models import model_bins
+from germanic_models import board_apply_up, model_bins, model_bin_path
+from foma import FST
+from oe_input_context import board_context, lexical_fst
 from server import app
 
 client = app.test_client()
@@ -575,7 +577,7 @@ for requested, model, expected in (
     response = client.post("/get-transducers", json={"name": "germanic.txt", **requested})
     assert response.status_code == 200, response.data
     assert response.json["model"] == model
-    assert ("regex OldEnglish;" if model == "A" else "regex CAPRB2;") in response.json["transducer"]
+    assert f"regex CAPR{model};" in response.json["transducer"]
     fst = model_bins(model, ["Old_English"])["Old_English"]
     for form, output in zip(("nátją", "bádją", "kúnją", "xáwją", "xíwją"), expected):
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
@@ -584,6 +586,25 @@ for requested, model, expected in (
                          ("gakáwiθi", "ġeceiþe"), ("gakáwid", "ġeceid"),
                          ("séxwaną", "sēon"), ("sḯx", "sēoh")):
         assert set(fst.apply_down(form)) == {output}, (model, form, output)
+    weak = board_context({"checkpoint": "SC098", "wordStress": "unstressed",
+                          "phonologicalFinality": "final"})
+    nonfinal = board_context({"checkpoint": "SC098", "wordStress": "unstressed",
+                              "phonologicalFinality": "nonfinal"})
+    assert set(fst.apply_down("ízwiz")) == {"īe"}
+    assert set(fst.apply_down("ízwiz", weak)) == {"ēow"}
+    expected_nonfinal = {"ízwiz": "īei", "umbi": "ymbe", "fūri": "fȳre",
+                         "gástiz": "ġieste", "ríki": "riċe",
+                         "galáubijaną": "ġelīefan", "régna-bùgô": "reġnboga",
+                         "wír-àldiz": "weorold", "furi": "fyre"}
+    for form, output in expected_nonfinal.items():
+        assert set(fst.apply_down(form, nonfinal)) == {output}, (model, form, output)
+    for invalid in ("ᵘízwiz", "ᶜumbi", "umbiᶜ", "umbiᶠ", "nonsense"):
+        assert not list(fst.apply_down(invalid, nonfinal)), (model, invalid)
+    assert board_apply_up(fst, "īei", nonfinal, ("īei", "ízwiz")) == ("ízwiz",)
+    assert not board_apply_up(fst, "īei", weak, ("īei", "ízwiz"))
+    native = lexical_fst(FST.load(str(model_bin_path(model))), "Old_English")
+    assert "ízwiz" in native.apply_up("īei", nonfinal)
+    assert "ízwiz" not in native.apply_up("īei", weak)
     board = client.post("/new-board", json={"dataPath": "germanic-aligned-final.tsv",
                                          "transducer": "internal", **requested})
     assert board.status_code == 200, board.data

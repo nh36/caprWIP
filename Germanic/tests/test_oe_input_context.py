@@ -89,7 +89,7 @@ class InputContextTests(unittest.TestCase):
         with patch.dict(sys.modules, {"foma": SimpleNamespace(FST=constructor)}):
             projected = lexical_fst(native, "Old_English")
             lexical_apply_down(projected, "i")
-        constructor.assert_called_once_with("[[0] [[? - [{ᵘ}|{ᶜ}]]*]]")
+        constructor.assert_called_once_with("[[0] [[? - [{ᵘ}|{ᶜ}|{ᶠ}]]*]]")
         constructor.return_value.compose.assert_called_once_with(native)
         constructor.return_value.compose.return_value.apply_down.assert_called_once_with("i")
         self.assertIs(lexical_fst(native, "Old_Burmese"), native)

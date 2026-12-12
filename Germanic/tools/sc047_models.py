@@ -13,6 +13,7 @@ from unittest.mock import patch
 
 import anglo_frisian_experiments as compiler
 from capr_runtime import layout
+from oe_input_context import ANNOTATION_MARKS, WEAK_NONFINAL_MARK
 from oe_pipeline import CITATION_CONTEXT, METADATA_FILENAME, load_rows, parse_stages
 from sound_change_order_sensitivity import batch_apply_down
 
@@ -29,6 +30,10 @@ FROZEN_SHA = "f2962dde3a9f0e1771c6de1bab6cbd2b18f0f844bbddfcb6807b7dab81e43060"
 PROPOSAL = "399c50ad1dd339df4d235dda53334b39fb5fec14"
 NASAL = "OEHeavySyllableNasalApocope"
 GEM = "PWGmcJGemination"
+HVD = "OEHighVowelApocope"
+FOOT = "OEStressFootContext"
+NONFINAL_HVD = "CAPRNonfinalHvd"
+NONFINAL_RELEASE = "CAPRNonfinalRelease"
 
 
 def sha(path):
@@ -118,21 +123,47 @@ def trace(order, paths, inputs):
     return previous, changes
 
 
-def composition(model, order):
-    return f"define CAPR{model} " + "\n    .o. ".join(order) + ";\n"
+def nonfinal_definitions(source):
+    from executable_facts import parse_defines
+
+    body = parse_defines(source)[HVD].body
+    final_alternative = "[.#. | OEAnyConsonant"
+    if body.count(final_alternative) != 1:
+        raise ValueError("Expected one final choice in the SC063 right environment")
+    medial = body.replace(final_alternative, "[OEAnyConsonant")
+    marks = "|".join("{" + mark + "}" for mark in ANNOTATION_MARKS)
+    return (
+        f"define CAPRNonfinalInput [{{{WEAK_NONFINAL_MARK}}} [?* - [?* [{marks}] ?*]]];\n"
+        f"define {NONFINAL_RELEASE} [[?* - [?* [{{*ᶜ}}|{{*ᵘ}}] ?*]] {{*ᶜ}}:0];\n"
+        f"define {NONFINAL_HVD} {medial};\n"
+    )
+
+
+def application_export(model, order, filename):
+    split = order.index(HVD)
+    seam = order.index(FOOT)
+    if not seam < split:
+        raise ValueError("Nonfinal transport must be decoded before SC063")
+    marked = ["CAPRNonfinalInput", *order[:seam], NONFINAL_RELEASE,
+              *order[seam:split], NONFINAL_HVD]
+    join = " .o. ".join
+    return (
+        f"define CAPR{model} [[{join(order[:split + 1])}] | [{join(marked)}]]"
+        f" .o. {join(order[split + 1:])};\n"
+        f"clear stack\nregex CAPR{model};\nsave stack {filename}\n"
+    )
 
 
 def editor_source(model):
     source = layout().germanic_fst
     text = source.read_text(encoding="utf-8")
-    if model == "A":
-        return text + "\nquit\n"
     orders = model_orders([stage.foma_identifier for stage in parse_stages(source)])
-    export = "regex OldEnglish;\nsave stack old_english.bin"
+    export = "clear stack\nregex OldEnglish;\nsave stack old_english.bin"
     if text.count(export) != 1:
         raise ValueError("Expected exactly one Old English export")
-    return text.replace(export, composition(model, orders[model])
-                        + f"regex CAPR{model};\nsave stack old_english.bin") + "\nquit\n"
+    return (text.replace(export, "")
+            + "\n" + nonfinal_definitions(text)
+            + application_export(model, orders[model], "old_english.bin") + "\nquit\n")
 
 
 def run(models, forms=(), *, active=False, binaries=None):
@@ -155,9 +186,9 @@ def run(models, forms=(), *, active=False, binaries=None):
     orders = model_orders([stage.foma_identifier for stage in parse_stages(source)])
     cells = read_cells()
     components = set(orders["A"])
-    exports = (composition("B2", orders["B2"]) +
-               "clear stack\nregex CAPRB2;\nsave stack old_english_B2.bin"
-               if binaries is not None and "B2" in models else "")
+    exports = (nonfinal_definitions(source.read_text(encoding="utf-8"))
+               + "".join(application_export(model, orders[model], f"old_english_{model}.bin")
+                         for model in models) if binaries is not None else "")
     queries = {f"query:{i}": form for i, form in enumerate(forms)}
     results = {}
     with tempfile.TemporaryDirectory(prefix="capr-sc047-active-") as tmp:
@@ -181,8 +212,11 @@ def run(models, forms=(), *, active=False, binaries=None):
                         for row_id, override in overrides.items() if override}
             endpoints, traces = trace(orders[model], paths, diag | probes | selected | queries | live)
             if binaries is not None:
-                path = work / ("old_english.bin" if model == "A" else "old_english_B2.bin")
-                inputs_to_verify = diag | probes | selected | queries | live
+                path = work / f"old_english_{model}.bin"
+                inputs_to_verify = {
+                    key: form for key, form in (diag | probes | selected | queries | live).items()
+                    if not form.startswith(WEAK_NONFINAL_MARK)
+                }
                 composed = batch_apply_down(path, list(inputs_to_verify.values()))
                 for key, output in zip(inputs_to_verify, composed):
                     if sorted(set(output)) != endpoints[key]:
@@ -224,7 +258,7 @@ def run(models, forms=(), *, active=False, binaries=None):
             files = [f"old_english_{model}.bin" for model in models]
             files.extend(("english.bin", "german.bin", "dutch.bin"))
             for name in files:
-                path = work / ("old_english.bin" if name == "old_english_A.bin" else name)
+                path = work / name
                 with tempfile.NamedTemporaryFile(dir=binaries, delete=False) as tmp_bin:
                     tmp_bin.write(path.read_bytes())
                     temp_path = Path(tmp_bin.name)
