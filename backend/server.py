@@ -7,7 +7,7 @@ from compile_lexicon_to_json import compile_to_json, compile_to_json_full_cognat
 from refish import refish
 from compare_fst import compare_fst
 import glob
-from germanic_models import ModelUnavailable, UnknownModel, model_name, tool_path
+from germanic_models import ModelUnavailable, UnknownModel, model_bin_path, model_name, tool_path
 
 app = Flask(__name__)
 CORS(app)
@@ -85,6 +85,16 @@ def get_transducer(json_body):
         model = model_name(request.json.get("model"))
         tool_path()
         from sc047_models import editor_source
+        nonfinal = request.json.get("nonfinal")
+        if nonfinal is None:
+            try:
+                model_bin_path(model, nonfinal=True)
+                nonfinal = True
+            except ModelUnavailable:
+                pass
+        if nonfinal is True:
+            from oe_nonfinal_application import contextual_editor_source
+            editor_source = contextual_editor_source
         return {"name": json_body["name"], "model": model,
                 "transducer": editor_source(model)}
     files = [f.split("/")[-1] for f in glob.glob("/usr/app/fsts/*.txt")]

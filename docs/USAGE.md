@@ -43,6 +43,31 @@ The native Old English transducer produces orthographic forms, whereas some
 TSV IPA fields contain phonetic notation. Context selection does not convert
 between these existing representations or add a general prosody editor.
 
+#### Optional unstressed nonfinal lookup
+
+Provision the separate application artifact for A and B2 (or add `--model A`
+or `--model B2` for one):
+
+```sh
+docker compose exec -T backend python3 tools/build_germanic_models.py --nonfinal
+```
+
+Existing board rows and ordinary lookups do not change. An experimental row
+can supply `inputContext` on its word and syllable records with `checkpoint:
+"SC098"`, `wordStress: "unstressed"` and `phonologicalFinality: "nonfinal"`.
+Supply the segmental protoform without any context marker. Missing or stale
+optional binaries produce a 503 only when the internal model is asked to
+evaluate nonfinal context.
+
+The Germanic FST editor loads the extra export when the selected model's
+sidecar is provisioned. An API caller can explicitly request it with
+`"nonfinal": true` in `/get-transducers`, or request ordinary text with
+`"nonfinal": false`. Editor text containing the export builds it when run.
+For native `flookup` against the optional binary, the upper tape takes one
+leading `ᶜ` (e.g. `ᶜízwiz`); the application adds it from metadata and
+removes it from inverses. The example result `īei` is a prediction, not an
+attestation. Stressed nonfinal context is outside this interface.
+
 ## FST debugging workflow
 
 Starting a new FST? Trying to find out why a sound change isn't working like it should be? You can now use the FST editor to do basic FST debugging. 

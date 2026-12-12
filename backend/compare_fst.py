@@ -55,7 +55,7 @@ import json
 import csv
 from typing import Optional
 from oe_input_context import (
-    CITATION_CONTEXT, board_context, lexical_fst,
+    CITATION_CONTEXT, board_context,
 )
 
 from numpy import equal
@@ -201,8 +201,7 @@ def back_reconstruct_list(syllable_ids, fsts, words):
 # eprint('Program starts')
 
 # Compile transducers
-from foma import FST
-from germanic_models import board_apply_down, board_apply_up, model_bins
+from germanic_models import board_apply_down, board_apply_up, load_editor_fst, model_bins
 import tempfile
 import os
 import subprocess
@@ -236,9 +235,7 @@ def read_transducer(input_json, old_new, errors):
         for doculect_name in fst_index:
             binary = os.path.join(tmpdirname, fst_index[doculect_name] + '.bin')
             if os.path.isfile(binary):
-                ret[doculect_name] = lexical_fst(
-                    FST.load(binary), doculect_name
-                )
+                ret[doculect_name] = load_editor_fst(binary, doculect_name)
         eprint('FSTs loaded:', ', '.join(ret))
     return ret
 

@@ -38,7 +38,7 @@ import json
 import csv
 from functools import reduce
 from collections import Counter
-from oe_input_context import board_context, lexical_apply_up, lexical_fst
+from oe_input_context import board_context, lexical_apply_up
 from tabulate import tabulate
 
 ##### ROUTINES #####
@@ -186,8 +186,7 @@ def back_reconstruct_list(syllable_ids, fsts, words):
 import argparse
 
 # Compile transducers
-from foma import FST
-from germanic_models import board_apply_up, model_bins
+from germanic_models import board_apply_up, load_editor_fst, model_bins
 import tempfile
 import os
 import subprocess
@@ -238,7 +237,7 @@ def refish(jsonfile, csvfile="lexicon.tsv", fstfile="refishing-fst2.txt"):
                     continue
                 bin_path = os.path.join(tmpdirname, fst_path + ".bin")
                 if os.path.isfile(bin_path):
-                    fsts_new[doculect_name] = lexical_fst(FST.load(bin_path), doculect_name)
+                    fsts_new[doculect_name] = load_editor_fst(bin_path, doculect_name)
                 else:
                     eprint(f"[refish] Skipping {doculect_name}: missing {bin_path}")
             eprint("FSTs loaded:", ", ".join(fsts_new))

@@ -96,6 +96,25 @@ class InputContextTests(unittest.TestCase):
         native.alphabet.return_value = {"i", "x"}
         self.assertIs(lexical_fst(native, "Old_English"), native)
 
+    def test_optional_nonfinal_network_is_loaded_only_for_explicit_context(self):
+        with patch.dict(sys.modules, {"foma": SimpleNamespace(FST=Mock())}):
+            from germanic_models import DispatchedContextFST, ModelUnavailable
+
+            citation, nonfinal = Mock(), Mock()
+            loader = Mock(side_effect=[ModelUnavailable("not provisioned"), nonfinal])
+            fst = DispatchedContextFST(citation, loader)
+            weak_final = InputContext("unstressed", "final")
+            weak_nonfinal = InputContext("unstressed", "nonfinal")
+            fst.apply_down("ízwiz", CITATION_CONTEXT)
+            fst.apply_down("ízwiz", weak_final)
+            loader.assert_not_called()
+            with self.assertRaises(ModelUnavailable):
+                fst.apply_down("ízwiz", weak_nonfinal)
+            fst.apply_down("ízwiz", weak_nonfinal)
+            fst.apply_up("īei", weak_nonfinal)
+            self.assertIs(fst.nonfinal.native, nonfinal)
+            self.assertEqual(loader.call_count, 2)
+
     def test_board_context_defaults_explicitly_and_rejects_invalid_metadata(self):
         self.assertEqual(board_context(None), CITATION_CONTEXT)
         self.assertEqual(board_context({
