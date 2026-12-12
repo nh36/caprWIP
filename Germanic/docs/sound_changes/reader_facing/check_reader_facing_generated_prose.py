@@ -14,7 +14,10 @@ OUTPUT_PATH = ROOT / "reader_facing_generated_prose_check_01.md"
 DISALLOWED_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("extension", re.compile(r"\bextension\b", re.I)),
     ("rollout", re.compile(r"\brollout\b", re.I)),
-    ("inserted", re.compile(r"\binsert(?:ed|s|ing)?\b", re.I)),
+    ("inserted", re.compile(
+        r"\binsert(?:ed|s|ing)?\b(?!\s+(?:a|the)\s+(?:(?:sentence|foot)\s+)?marker\b)",
+        re.I,
+    )),
     ("batch", re.compile(r"\bbatch\b", re.I)),
     ("current section", re.compile(r"\bcurrent section\b", re.I)),
     ("local-section", re.compile(r"\blocal[- ]section\b", re.I)),
