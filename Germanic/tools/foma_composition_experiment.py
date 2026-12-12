@@ -77,18 +77,23 @@ def prototype(source, strategy, checkpoints):
     if strategy == "reference":
         return text
     if strategy.startswith("marker-"):
-        text = text.split("define MPAccent ", 1)[0]
+        operation, next_operation, consonant = (
+            ("MarkMedialUnits", "MarkClosedMedialHeads", "OEAnyConsonant")
+            if "define MarkMedialUnits " in text else ("MPSyll", "MPAccent", "MPC")
+        )
+        text = text.split(f"define {next_operation} ", 1)[0]
         if strategy == "marker-paired":
             from executable_facts import parse_defines
 
-            old = parse_defines(text)["MPSyll"].body
+            old = parse_defines(text)[operation].body
             prefix, singleton = old.rsplit(".o. [", 1)
             if singleton.count("{ᵇ} -> {ᵇ}") != 28:
                 raise ValueError("unexpected singleton marker block")
-            text = replace_definition(text, "MPSyll", "define MPSyll " + prefix + """
-    .o. [[0:{ᵇ} [[MPC - {*ɣ}] | {*ɡ} | {*h}] {ᵇ}:0] -> || _ MPV]
-];""")
-        return text + "\nclear stack\nregex MPSyll;\nsave stack marker.bin\n"
+            block = """
+    .o. [[0:{ᵇ} [[CONSONANT - {*ɣ}] | {*ɡ} | {*h}] {ᵇ}:0] -> || _ MPV]
+];""".replace("CONSONANT", consonant)
+            text = replace_definition(text, operation, f"define {operation} " + prefix + block)
+        return text + f"\nclear stack\nregex {operation};\nsave stack marker.bin\n"
     laws = composition_members_of(BUNDLE, source)
     *prelude, bundle = composition_members_of(CORE, source)
     if bundle != BUNDLE:

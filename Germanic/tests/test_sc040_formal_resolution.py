@@ -4,6 +4,7 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import re
 import tarfile
 
 import pytest
@@ -99,14 +100,22 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         certified = parse_defines(archive.extractfile(snapshot).read().decode())
     current = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
     previous = before_sc044_adoption()
-    names = ["MP" + suffix for suffix in (
-        "C", "V", "VStart", "Short", "Long", "Prefix", "L", "H", "S",
-        "First", "Rest", "Syll", "Accent", "Unsyll", "Foot", "Decode", "ULower")]
+    renamed = {
+        "MPVStart": "MedialNucleusStart", "MPLong": "MedialOtherNucleus",
+        "MPPrefix": "MedialPretonicSpan", "MPL": "MedialMarkedLight",
+        "MPH": "MedialMarkedHeavy", "MPS": "MedialMarkedUnit",
+        "MPFirst": "MedialInitialFoot", "MPRest": "MedialFollowingFoot",
+        "MPSyll": "MarkMedialUnits", "MPAccent": "MarkClosedMedialHeads",
+        "MPUnsyll": "ClearMedialUnitMarkers",
+    }
+    names = ["MPC", "MPV", "MPShort", "MPFoot", "MPDecode", "MPULower", *renamed]
     names += ["OEMedUnstressedULowering", "OEAnyConsonant", "EnglishStarVocalic",
               "EnglishStarShortVowel", "EnglishStarShortDiphthong",
               "EnglishStarConsonant", "EnglishPalatalConsonant",
               "SentenceCtx", "FootCtx", "Ctx", "OEStressFootContext"]
-    before_elegance = before_foma_elegance(before_formal_correctness(current, names), names)
+    from test_sc047_adjudication import formal_archive
+    before_elegance = before_foma_elegance(
+        before_formal_correctness(formal_archive(), names), names)
     compact = lambda body: "".join(body.split())
     for name in names:
         assert compact(previous[name].body) == compact(certified[name].body), name
@@ -114,6 +123,23 @@ def test_certified_closure_applies_after_the_breaking_carrier_is_decoded():
         if name == "EnglishStarShortVowel":
             expected = "[" + expected + " | {*ǽ}]"
         assert compact(before_elegance[name].body) == compact(expected), name
+    live_names = renamed | {"MPC": "OEAnyConsonant", "MPShort": "EnglishStarShortNucleus"}
+    normalize_names = lambda text: re.sub(
+        r"\b(" + "|".join(live_names) + r")\b", lambda match: live_names[match[0]], text)
+    for old, new in renamed.items():
+        old_name = renamed[old] if old in {"MPFirst", "MPRest"} else old
+        before_body = formal_archive()[old_name].body
+        expected = normalize_names(before_body)
+        if old == "MPLong" or old == "MPPrefix":
+            expected = expected.replace("MPV", "EnglishStarVocalic")
+        assert compact(current[new].body) == compact(expected), new
+    assert compact(current["OEMarkMedialProminence"].body) == compact(
+        normalize_names(formal_archive()["OEMarkMedialProminence"].body))
+    for name in ("MPV", "OEAnyConsonant", "EnglishStarVocalic", "EnglishStarShortNucleus",
+                 "EnglishStarShortVowel", "EnglishStarShortDiphthong", "EnglishStarConsonant",
+                 "EnglishPalatalConsonant", "SentenceCtx", "FootCtx", "Ctx", "OEStressFootContext",
+                 "OEMedUnstressedULowering", "OELowerUnmarkedMedialU", "OEClearMedialProminence"):
+        assert compact(current[name].body) == compact(formal_archive()[name].body), name
     pipeline = [stage.foma_identifier for stage in parse_stages()]
     assert pipeline.index("OEBreaking") < pipeline.index("OEMedUnstressedULowering")
     assert "{*ǽ}->{*æ}" in compact(before_joint_adoption()["OEBreaking"].body)

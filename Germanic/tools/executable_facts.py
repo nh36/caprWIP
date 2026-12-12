@@ -40,8 +40,8 @@ FST_REL = "Germanic/fsts/germanic.txt"
 # A '#' that is not part of the .#. word-boundary symbol starts a comment.
 _COMMENT_RE = re.compile(r"(?<!\.)#(?!\.)")
 _DEFINE_RE = re.compile(r"\bdefine\s+([A-Za-z][A-Za-z0-9_]*)")
-_PAREN_TOKEN = re.compile(
-    r'\.\#\.?|#[^\n]*|%[\s\S]|"(?:\\.|[^"\\])*"|{[^}]*}|'
+_REVIEW_TOKEN = re.compile(
+    r'\.\#\.|(?P<short_edge>\.\#)|#[^\n]*|%[\s\S]|"(?:\\.|[^"\\])*"|{[^}]*}|'
     r'[A-Za-z_][A-Za-z_0-9]*\(|(?P<optional>\()'
 )
 
@@ -51,15 +51,24 @@ STABLE_ANCHOR_RE = re.compile(r"^define\s+[A-Za-z][A-Za-z0-9_]*$")
 LINE_REF_RE = re.compile(r"\(\s*line\s+\d+\s*\)|\blines?\s+\d+", re.I)
 
 
-def regex_parentheses(text: str) -> list[tuple[int, int]]:
-    """Locate bare optionality operators, not literals, comments or calls."""
+def _syntax_positions(text: str, group: str) -> list[tuple[int, int]]:
     positions = []
-    for token in _PAREN_TOKEN.finditer(text):
-        if token.lastgroup == "optional":
+    for token in _REVIEW_TOKEN.finditer(text):
+        if token.lastgroup == group:
             start = token.start()
             positions.append((text.count("\n", 0, start) + 1,
                               start - text.rfind("\n", 0, start)))
     return positions
+
+
+def regex_parentheses(text: str) -> list[tuple[int, int]]:
+    """Locate bare optionality operators, not literals, comments or calls."""
+    return _syntax_positions(text, "optional")
+
+
+def truncated_boundaries(text: str) -> list[tuple[int, int]]:
+    """Locate unescaped .# tokens, which are not Foma replacement boundaries."""
+    return _syntax_positions(text, "short_edge")
 
 
 @dataclass(frozen=True)

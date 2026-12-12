@@ -2543,20 +2543,23 @@ define OEUnstressedLongVowelShortening FootCtx(
 # SC040, not inherited secondary labels carried through breaking.
 # No initial boundary is added: stranded onset consonants precede MedialInitialFoot
 # without contributing a nucleus or changing weight. See sc040-adjudication.md.
-define MPC OEAnyConsonant;
-define MPV EnglishStarVocalic;
-define MPVStart [{a}|{e}|{ĕ}|{i}|{o}|{u}|{y}|{ȳ}|{æ}|{ø}|{ā}|{ą}|{ã}|{ē}|{ę}|{ī}|{ō}|{ǭ}|{œ}|{ū}|{ų}|{ɑ}|{ɔ}|{ə}|{ɛ}|{ɜ}|{ʉ}|{ʊ}|{ǣ}|{á}|{é}|{í}|{ó}|{ú}|{ḯ}|{ḗ}|{à}|{è}|{ì}|{ò}|{ù}];
-define MPShort EnglishStarShortNucleus;
-define MPLong [MPV - MPShort];
-define MPPrefix [{*ᶠ} {ᵇ} MPC* MPV MPC*|0];
-define MPL [{ᵇ} MPC* MPShort];
-define MPH [{ᵇ} MPC* [MPLong MPC* | MPShort MPC+]];
-define MPS [MPL|MPH];
-define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
-define MedialFollowingFoot [MPH [0 | MPL] | MPL];
+define MedialNucleusStart [{a}|{e}|{ĕ}|{i}|{o}|{u}|{y}|{ȳ}|{æ}|{ø}|{ā}|{ą}|{ã}|{ē}|{ę}|{ī}|{ō}|{ǭ}|{œ}|{ū}|{ų}|{ɑ}|{ɔ}|{ə}|{ɛ}|{ɜ}|{ʉ}|{ʊ}|{ǣ}|{á}|{é}|{í}|{ó}|{ú}|{ḯ}|{ḗ}|{à}|{è}|{ì}|{ò}|{ù}];
+define MedialOtherNucleus [EnglishStarVocalic - EnglishStarShortNucleus];
+define MedialPretonicSpan [{*ᶠ} {ᵇ} OEAnyConsonant* EnglishStarVocalic OEAnyConsonant* | 0];
+define MedialMarkedLight [{ᵇ} OEAnyConsonant* EnglishStarShortNucleus];
+define MedialMarkedHeavy [
+    {ᵇ} OEAnyConsonant*
+    [MedialOtherNucleus OEAnyConsonant* | EnglishStarShortNucleus OEAnyConsonant+]
+];
+define MedialMarkedUnit [MedialMarkedLight | MedialMarkedHeavy];
+define MedialInitialFoot [
+    MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight MedialMarkedUnit
+];
+define MedialFollowingFoot [MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight];
 
-define MPSyll [
-    [{*} -> {ᵇ*} || _ MPVStart]
+define MPV EnglishStarVocalic;
+define MarkMedialUnits [
+    [{*} -> {ᵇ*} || _ MedialNucleusStart]
     .o. [{*s} {*k} {*r} {ᵇ} -> {ᵇ} {*s} {*k} {*r} || _ MPV]
     .o. [{*s} {*k} {*w} {ᵇ} -> {ᵇ} {*s} {*k} {*w} || _ MPV]
     .o. [{*s} {*p} {*l} {ᵇ} -> {ᵇ} {*s} {*p} {*l} || _ MPV]
@@ -2625,12 +2628,15 @@ define MPSyll [
             || _ MPV
     ]
 ];
-define MPAccent [
+define MarkClosedMedialHeads [
     {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
-        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
+        || .#. MedialPretonicSpan OEAnyConsonant* MedialInitialFoot
+            MedialFollowingFoot* {ᵇ} OEAnyConsonant* _ OEAnyConsonant+ {ᵇ}
 ];
-define MPUnsyll [{ᵇ} -> 0];
-define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+define ClearMedialUnitMarkers [{ᵇ} -> 0];
+define OEMarkMedialProminence SentenceCtx([
+    MarkMedialUnits .o. MarkClosedMedialHeads .o. ClearMedialUnitMarkers
+]);
 define OEClearMedialProminence Ctx([
     {*à}->{*a}, {*è}->{*e}, {*ì}->{*i}, {*ò}->{*o}, {*ù}->{*u}
 ]);
@@ -3740,7 +3746,7 @@ save stack old_english.bin
 ### 2. Sound laws
 define DutchConsonantRules [
     w -> {ʋ},
-    v -> {f} || .# _ ,
+    v -> {f},
     {dj} -> nd,
     g -> {x}
 ];

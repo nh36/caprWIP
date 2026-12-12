@@ -52,6 +52,16 @@ def test_foma_optional_regex_material_is_explicit():
     positions = regex_parentheses(FST.read_text(encoding="utf-8"))
     assert not positions, f"Use [0 | expression] for Foma optionality at {positions}"
 
+
+def test_foma_boundary_token_is_not_truncated():
+    sys.path.insert(0, str(GERMANIC / "tools"))
+    from executable_facts import FST, truncated_boundaries
+
+    text = 'regex [a -> b || .#. _ .#]; # .# in a comment\nregex {.#} ".#" %.%#;\n'
+    assert truncated_boundaries(text) == [(1, text.index(".#]") + 1)]
+    assert not truncated_boundaries(FST.read_text(encoding="utf-8"))
+
+
 VERDICT_VOCABULARY = (
     "RETAIN",
     "REFORMULATE",
