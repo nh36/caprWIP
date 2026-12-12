@@ -186,6 +186,24 @@ define pgrmStrongPlainHeavyPrefixed [pgrmPrefix pgrmStrongPlainHeavy];
 define pgrmStrongNasalPrefixed [pgrmPrefix pgrmStrongNasal];
 
 define pgrmWeakTailZero [0];
+
+# Gen.sg. of *-ila- a-stem masc.: PGmc *-ilas → OE -les (paradigm-cell
+# target for *þístilas → þistles; see DEV_NOTES §17.18). Parallel to
+# *-ilaz nom.sg. but with gen.sg. *-as ending — cluster is medial,
+# so no parasiting (Campbell §363, Hogg §6.36).
+define pgrmIlaStemTails i:{*i} l:{*l} a:{*a} [z:{*z} | s:{*s}];
+
+# Fem. in-stem (abstract / weak adjective) full PGmc oblique-singular and
+# plural inflectional tails. PROTOFORMs ending in any of these run through
+# EAFFinalZDeletion (gsg. *-īnaz → *-īna; npl. *-īniz → *-īni) →
+# PWGmcFinalBareALoss (gsg. *-īna → *-īn) and PWGmcEarlyIApocope (dsg.
+# *-īni → *-īn; npl. *-īni → *-īn) → NWGmcInStemNLoss (*-īn → *-ī) →
+# OEUnstressedLongVowelShortening (*-ī → *-i) → i-umlaut → surface -e.
+# Reconstruction per Kroonen 2011: 37 (Goth. bairandei paradigm),
+# Bammesberger 1990 §7.3.4, Fulk Comp.Gr. §7.34, R/T vol.2 §7.2.2.
+# See DEV_NOTES §17.45.3c. Bare -īn is retained alongside the full cells.
+define pgrmInStemTails ī:{*ī} n:{*n} [0 | a:{*a} z:{*z} | i:{*i} [0 | z:{*z}] | ų:{*ų}];
+
 # Exact tail templates, not freely combinable stems and endings. The same
 # relation also feeds downstream conditioning; admission-only tails are below.
 # The plain-a shapes date to the breve migration (§17.10.12, Phase 1d).
@@ -212,11 +230,8 @@ define pgrmWeakTailVowel [
     # e.g. *spannai → spanne
     {ai}:{*ai} |
     e:{*e} [n:{*n} a:{*a} z:{*z} | r:{*r} [0 | a:{*a} z:{*z}] | z:{*z}] |
-    # Gen.sg. of *-ila- a-stem masc.: PGmc *-ilas → OE -les (paradigm-cell
-    # target for *þístilas → þistles; see DEV_NOTES §17.18). Parallel to
-    # *-ilaz nom.sg. but with gen.sg. *-as ending — cluster is medial,
-    # so no parasiting (Campbell §363, Hogg §6.36).
-    i:{*i} l:{*l} [a:{*a} [z:{*z} | s:{*s}] | ō:{*ō} [0 | n:{*n}]] |
+    pgrmIlaStemTails |
+    i:{*i} l:{*l} ō:{*ō} [0 | n:{*n}] |
     # m. n-stem with inherited medial *u (PGmc *-ulô, NomSg trimoric *ô):
     # PROTOFORM *nábulô → OE nafola (R/T 2014 p.191, p.270; canonical
     # derivation PNWGmc *nabulō > *næbula > nafola). The medial *u is
@@ -278,16 +293,7 @@ define pgrmWeakTailVowel [
     # ja-stem neuter nom/acc sg (2026-03-18): *-ją, e.g. *natją 'net'
     j:{*j} ą:{*ą} |
     ē:{*ē} [n:{*n} ą:{*ą} | r:{*r}] |
-    # Fem. in-stem (abstract / weak adjective) full PGmc oblique-singular and
-    # plural inflectional tails. PROTOFORMs ending in any of these run through
-    # EAFFinalZDeletion (gsg. *-īnaz → *-īna; npl. *-īniz → *-īni) →
-    # PWGmcFinalBareALoss (gsg. *-īna → *-īn) and PWGmcEarlyIApocope (dsg.
-    # *-īni → *-īn; npl. *-īni → *-īn) → NWGmcInStemNLoss (*-īn → *-ī) →
-    # OEUnstressedLongVowelShortening (*-ī → *-i) → i-umlaut → surface -e.
-    # Reconstruction per Kroonen 2011: 37 (Goth. bairandei paradigm),
-    # Bammesberger 1990 §7.3.4, Fulk Comp.Gr. §7.34, R/T vol.2 §7.2.2.
-    # See DEV_NOTES §17.45.3c.
-    ī:{*ī} n:{*n} [0 | a:{*a} z:{*z} | i:{*i} [0 | z:{*z}] | ų:{*ų}] |
+    pgrmInStemTails |
     ō:{*ō} |
     # Inherited nasal bimoric accusative, distinct from oral ō and trimoric ô
     # (Ringe 2017 pp. 242-243; Fulk 2018 p. 155).
@@ -376,7 +382,13 @@ define pgrmWord [pgrmSimpleWord | pgrmCompoundWord];
 ## Proto-Germanic starred inventories        ##
 ##############################################
 
-define PGmcStarVowel [[
+# Acute = primary stress (Hauptton); grave = secondary stress (Nebenton).
+# The precomposed short ǽ carries fronted secondary à until SC044; its glyph
+# does not mean primary stress or long quantity. See DEV_NOTES §§16.6, 17.11, 17.46.
+define PGmcStarAcuteVowel [{*á}|{*é}|{*í}|{*ó}|{*ú}|{*ḯ}|{*ḗ}];
+define PGmcStarGraveVowel [[{*à}|{*è}|{*ì}|{*ò}|{*ù}] | {*ǽ}];
+
+define PGmcStarVowel [
     {*a} |
     {*e} |
     {*ĕ} |
@@ -413,22 +425,9 @@ define PGmcStarVowel [[
     {*ʉ} |
     {*ʊ} |
     {*ǣ} |
-    {*á} | {*é} | {*í} | {*ó} | {*ú} |
-    # §17.46 stressed long-vowel tier — *ḯ and *ḗ
-    {*ḯ} | {*ḗ} |
-    # Secondary-stress (Nebenton) short vowels — compound second-element
-    # root vowels marked with grave per Luick/Brunner/Bülbring convention.
-    # See DEV_NOTES §16.6.
-    {*à} | {*è} | {*ì} | {*ò} | {*ù}
-] | {*ǽ}];
-
-# The precomposed short ǽ carries fronted secondary à until SC044;
-# its glyph does not mean primary stress or long quantity.
-# §17.11: acute/grave short-vowel helpers for trough-conditioned changes.
-# Acute = primary stress (Hauptton); Grave = secondary stress (Nebenton).
-# See DEV_NOTES §§16.6, 17.11 for the Luick/Brunner/R-T/Fulk background.
-define PGmcStarAcuteVowel [{*á}|{*é}|{*í}|{*ó}|{*ú}|{*ḯ}|{*ḗ}];
-define PGmcStarGraveVowel [[{*à}|{*è}|{*ì}|{*ò}|{*ù}] | {*ǽ}];
+    PGmcStarAcuteVowel |
+    PGmcStarGraveVowel
+];
 
 define PGmcStarDiphthong [
     {*ai} |
@@ -934,7 +933,10 @@ define FootCtx(T) SentenceCtx([
 define EnglishIUmlautIntervening [EnglishStarConsonantNoJ | EnglishPalatalConsonant]*;
 define EnglishIUmlautThroughU [EnglishIUmlautIntervening [{*u} EnglishIUmlautIntervening]*];
 
-define EnglishWeakTailVowel [pgrmWeakTailVowel | {*ɔ̆}];
+# Downstream context, not the input gate. Keep both tapes of the shared
+# template and exclude admission-only extensions in pgrmInputTailVowel.
+define EnglishWeakTailContext [pgrmWeakTailVowel | {*ɔ̆}];
+define EnglishWeakTailVowel EnglishWeakTailContext;
 # Historical named relation retained for the SC017 replay tool.
 define EnglishWeakTailVowelStar [
     # §17.10.12 Phase 1d-α: plain-a twins mirroring pgrmWeakTailVowel.
@@ -1359,11 +1361,11 @@ define EnglishShortAFronting [
 define EnglishShortVowelContextual [
     {u} -> {ʊ} || _ EnglishStarVelarStop,
     {u} -> {ʊ} || _ {*z} EnglishStarVocalic,
-    {u} -> {ʊ} || _ {*z} EnglishWeakTailVowel,
+    {u} -> {ʊ} || _ {*z} EnglishWeakTailContext,
     {u} -> {ʊ} || _ ({*f} | {*s} | {*θ}) EnglishStarConsonant,
     {u} -> {ʊ} || _ ({*f} | {*s} | {*θ}) .#.,
     {u} -> {ʊ} || {*w} _ {*l} (EnglishStarConsonant | .#.),
-    {u} -> {ʊ} || {*w} _ {*l} EnglishWeakTailVowel,
+    {u} -> {ʊ} || {*w} _ {*l} EnglishWeakTailContext,
     {e} -> {ɪ} || _ (EnglishStarNasal | EnglishStarLiquid) EnglishStarConsonant,
     {e} -> {ɪ} || _ EnglishStarNasal .#.,
     {i} -> {ɪ} || _ EnglishStarConsonant,
@@ -1379,7 +1381,7 @@ define EnglishLMEShortVowelSplit EnglishShortVowelContextual .o. EnglishShortVow
 
 define EnglishStrutRescue [
     {ʊ} -> {ʌ} || _ EnglishStarNasal (EnglishStarConsonant | .#.),
-    {ʊ} -> {ʌ} || _ EnglishStarNasal EnglishWeakTailVowel
+    {ʊ} -> {ʌ} || _ EnglishStarNasal EnglishWeakTailContext
 ];
 
 # Old English & Middle English vowel developments feeding the later English cascade.
@@ -1421,7 +1423,7 @@ define EnglishStarTailConsonant [
 define EnglishWeakTailReductions (
     {*a} -> {*ə} || _ .#.
 ) .o. (
-    {*a} -> {*ə} || _ EnglishWeakTailVowel
+    {*a} -> {*ə} || _ EnglishWeakTailContext
 ) .o. (
     {*ą} -> {*ə}
 ) .o. (
@@ -2179,7 +2181,7 @@ define OEARestorationStrongOTail [
 ];
 
 define OEARestorationWeakTailVowel [
-    EnglishWeakTailVowel - OEARestorationStrongOTail
+    EnglishWeakTailContext - OEARestorationStrongOTail
 ];
 
 # NOTE: In foma replacement rules, parentheses around the context make it OPTIONAL.

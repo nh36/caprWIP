@@ -77,8 +77,41 @@ def foma_foundation_sources():
                        "ed5bb82905cb9bfaf66bbe8faa9946669d7f6aaa"))
 
 
+@functools.lru_cache(maxsize=1)
+def before_systematics_source():
+    return parse_defines(subprocess.check_output(
+        ["git", "show", "aa7a1c4ce3d637e700ab4560e1cfdeeecd8407ee:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+
+
+def before_foma_systematics(current):
+    """Undo only the reviewed stress and weak-tail definitions."""
+    changes = {
+        "EnglishShortVowelContextual": "3cbb2cae2a0e9bcaa0044940646246e2311db9e378fa5c94fc3bb67784f1c33d",
+        "EnglishStrutRescue": "476760a7378585772b7e5e7d03c241b72b0c21766ff9a94b803a751c21711f85",
+        "EnglishWeakTailContext": "17507969301310843fb921749e8cec5db2979924f1f2bde7195038ab223345ed",
+        "EnglishWeakTailReductions": "8d2ecbd160ce08ee9f5a73a66c34640fb77ca22490189348cb9aea355abbef84",
+        "EnglishWeakTailVowel": "85216b15199cef44d598b71d138338f97d6de87366a506488d6f03160ff449d8",
+        "OEARestorationWeakTailVowel": "871507fbca924cb85058231018116c0f24422886d6099d992af7ca82e6e3c440",
+        "PGmcStarVowel": "5da4e1a8ed648db8a10ebf6baea81fbfece43c3b5af3858a647b291efc98f6d8",
+        "pgrmIlaStemTails": "8253e63b19c6eb2b6bdb379e793c114a55a7dcb99e73d40a2277b436dd11327a",
+        "pgrmInStemTails": "1ca2ee85e694dfbdea862860ce9ff5764bebf57c85a0569096f4c02afdde839a",
+        "pgrmWeakTailVowel": "4b16b387ff6d379352fa647c9b8cd9e7466952abe5c1ebde656859f375987111",
+    }
+    previous = before_systematics_source()
+    result = dict(current)
+    for name, digest in changes.items():
+        assert hashlib.sha256(current[name].definition_raw.encode()).hexdigest() == digest, name
+        if name in previous:
+            result[name] = previous[name]
+        else:
+            del result[name]
+    return result
+
+
 def before_foma_foundations(current):
     """Project back only the exact paired-grammar refactor."""
+    current = before_foma_systematics(current)
     before, after = foma_foundation_sources()
     result = dict(current)
     for name, fact in after.items():
