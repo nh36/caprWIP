@@ -8315,25 +8315,70 @@ Moving the rule before [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedIL
 
 ### \CAPRRuleHeading{SC040. Lowering of medial unstressed \emph{*u}}{OEMedUnstressedULowering} {#rule-OEMedUnstressedULowering}
 
-The first two definitions group the intermediate marker-delimited units: `MPH` and `MPL` are the computed heavy and light configurations, and `MPS` admits either. `MPAccent` selects a closed short vowel after the initial and intervening groups. The outer operation computes, uses, then clears temporary prominence.
+The unit marker `ᵇ` is temporary. `MarkMedialUnits` first inserts it
+before a recognized nucleus onset spelling, then moves it leftward
+across onset clusters and single consonants in a fixed order. It does
+not change any segment or reconstruct lexical stress.
 
 ```foma
-define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
+define MedialOtherNucleus [EnglishStarVocalic - EnglishStarShortNucleus];
 ```
 
 ```foma
-define MedialFollowingFoot [MPH [0 | MPL] | MPL];
+define MedialMarkedLight [{ᵇ} OEAnyConsonant* EnglishStarShortNucleus];
 ```
 
 ```foma
-define MPAccent [
-    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
-        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
+define MedialMarkedHeavy [
+    {ᵇ} OEAnyConsonant*
+    [MedialOtherNucleus OEAnyConsonant* | EnglishStarShortNucleus OEAnyConsonant+]
 ];
 ```
 
 ```foma
-define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+define MedialMarkedUnit [MedialMarkedLight | MedialMarkedHeavy];
+```
+
+```foma
+define MedialInitialFoot [
+    MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight MedialMarkedUnit
+];
+```
+
+```foma
+define MedialFollowingFoot [MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight];
+```
+
+The heavy test admits a recognized vocalic string outside the short
+nucleus inventory, or a short nucleus closed by at least one consonant.
+It is a test on the marked representation, not a claim that everything
+in the complement is inherently long. An initial light unit must group
+with another unit, while a later light unit may stand alone. A positively
+marked pretonic span is outside the initial-foot calculation.
+
+```foma
+define MedialPretonicSpan [{*ᶠ} {ᵇ} OEAnyConsonant* EnglishStarVocalic OEAnyConsonant* | 0];
+```
+
+After the initial and intervening groups, a short vowel followed by
+one or more consonants and another unit marker receives a temporary grave.
+
+```foma
+define MarkClosedMedialHeads [
+    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
+        || .#. MedialPretonicSpan OEAnyConsonant* MedialInitialFoot
+            MedialFollowingFoot* {ᵇ} OEAnyConsonant* _ OEAnyConsonant+ {ᵇ}
+];
+```
+
+```foma
+define ClearMedialUnitMarkers [{ᵇ} -> 0];
+```
+
+```foma
+define OEMarkMedialProminence SentenceCtx([
+    MarkMedialUnits .o. MarkClosedMedialHeads .o. ClearMedialUnitMarkers
+]);
 ```
 
 ```foma
@@ -8366,7 +8411,7 @@ development distinguish the two periods
 The inherited ordering evidence from *wuduwe* 'widow' remains relevant:
 delaying
 [SC039 OEWICombinativeUUmlaut](#rule-OEWICombinativeUUmlaut) until after lowering yields
-[*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8277" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8277:1"} rather than the expected form. In the adopted sequence,
+[*wudowe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8322" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8322:1"} rather than the expected form. In the adopted sequence,
 *wuduwe* retains its medial vowel after accented \emph{*u}, whereas
 *weorold* 'world' undergoes lowering.
 
@@ -8450,7 +8495,7 @@ lowering preceded
 [SC072 OEUnstressedLongVowelShortening](#rule-OEUnstressedLongVowelShortening).
 That experiment inserted a front glide vowel early in the derivation;
 delayed lowering then encountered an altered preceding nucleus and
-produced [ġeogoþ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8361" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8361:1"}. With the adopted late
+produced [ġeogoþ]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8406" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8406:1"}. With the adopted late
 [SC016 OEWsPalatalGlide](#rule-OEWsPalatalGlide) spelling, the root retains
 phonological \emph{*u} through lowering and preserves the medial vowel.
 Moving lowering across shortening in this current architecture leaves
@@ -8547,12 +8592,12 @@ The rule reduces the remaining weak-tail vowels, preventing a broad class of
 I place the change after [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly)
 and before [SC086 OEContraction](#rule-OEContraction). Moving it before
 [SC070 OEUnstressedFrontingEarly](#rule-OEUnstressedFrontingEarly), PGmc
-[bákaną]{.recon} ‘bake’ yields [*bacen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8458" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8458:1"} rather than expected OE *bacan* ‘bake’, and PGmc
-[bíndaną]{.recon} ‘bind’ yields [*binden*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8459" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8459:1"} rather than expected *bindan* ‘bind’, alongside
+[bákaną]{.recon} ‘bake’ yields [*bacen*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8503" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8503:1"} rather than expected OE *bacan* ‘bake’, and PGmc
+[bíndaną]{.recon} ‘bind’ yields [*binden*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8504" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8504:1"} rather than expected *bindan* ‘bind’, alongside
 a much wider set of comparable \emph{-en} failures. If the rule is delayed until
 after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields
-[*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8462" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8462:1"} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’
-yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8463" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8463:1"} rather than expected *slēan* ‘slay’.
+[*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507:1"} rather than expected OE *flēon* ‘flee’, and PGmc [sláxaną]{.recon} ‘slay’
+yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8508" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8508:1"} rather than expected *slēan* ‘slay’.
 
 The earlier boundary spans a wide interval and does not establish a close
 neighboring relation. The later boundary is narrower:
@@ -8596,7 +8641,7 @@ historically heavy. Nor does the rule itself require a following
 vocalic ending. The condition differs from the quantitative
 grouping in [SC063 OEHighVowelApocope](#rule-OEHighVowelApocope).
 
-If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507:1"} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507:2"} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507:3"} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8507:4"} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
+If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [galáubijaną]{.recon} ‘believe’ yields [*ġelēafan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552:1"} rather than expected OE *ġelīefan* ‘believe’, PGmc [báugijaną]{.recon} ‘bow’ yields [*bēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552:2"} rather than expected *bīeġan* ‘bow’, and PGmc [fúlgijaną]{.recon} ‘follow’ yields [*fulġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552:3"} rather than expected *fylġan* ‘follow’. If it is delayed until after [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification), PGmc [lúnganjō]{.recon} ‘lungs’ yields [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8552:4"} rather than expected OE *lungen* ‘lungs’. I accordingly take [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification).
 
 The earlier boundary is broad, but the relation to final geminate
 simplification is local.
@@ -8615,7 +8660,7 @@ define OEFinalGeminateSimplification [
 
 The rule removes the extra final nasal in forms where the preceding derivation has already created a final geminate.
 
-Moving the rule before [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) makes PGmc [lúnganjō]{.recon} ‘lungs’ yield [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8526" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8526:1"} rather than expected OE *lungen* 'lungs'. These failures require [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification) to follow [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
+Moving the rule before [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy) makes PGmc [lúnganjō]{.recon} ‘lungs’ yield [*lungenn*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8571" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8571:1"} rather than expected OE *lungen* 'lungs'. These failures require [SC080 OEFinalGeminateSimplification](#rule-OEFinalGeminateSimplification) to follow [SC079 OEJLossAfterHeavy](#rule-OEJLossAfterHeavy). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
 
 ## J-strengthening after front diphthongs
 
@@ -8646,7 +8691,7 @@ define OEJStrengtheningAfterFrontDiphthong [
 
 After the relevant front diphthongs, \emph{*j} first strengthened to a consonantal outcome; otherwise it would have vocalized too early.
 
-If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [stráwjaną]{.recon} ‘strew’ yields [*strēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8557" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8557:1"} rather than expected OE *strīeġan* ‘strew’. If it is delayed until after [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization), the same PGmc form yields [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8557" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8557:2"} rather than *strīeġan*. The order test requires [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization).
+If the rule is moved before [SC055 OEIUmlaut](#rule-OEIUmlaut), PGmc [stráwjaną]{.recon} ‘strew’ yields [*strēaġan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8602" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8602:1"} rather than expected OE *strīeġan* ‘strew’. If it is delayed until after [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization), the same PGmc form yields [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8602" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8602:2"} rather than *strīeġan*. The order test requires [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) to follow [SC055 OEIUmlaut](#rule-OEIUmlaut) and precede [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization).
 
 The earlier constraint reaches back to [SC055 OEIUmlaut](#rule-OEIUmlaut) and
 therefore defines a wide interval. The *strīeġan* 'strew' derivation fixes the local
@@ -8664,7 +8709,7 @@ define OEIntervocalicJVocalization [
 ```
 
 The former unrestricted VjV matcher wrongly gave model-only
-[*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8575" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8575:1"} instead of *cǣġe* 'key'. Hogg's pre-OE
+[*cǣie*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8620" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8620:1"} instead of *cǣġe* 'key'. Hogg's pre-OE
 \emph{*kǣjæ} retains the glide [@Hogg1979, p. 105]. The bounded rule
 therefore excludes preceding non-high long front monophthongs.
 
@@ -8683,7 +8728,7 @@ The separately represented fricative ʝ passes through this zone without
 being treated as inherited j. Its later merger belongs to
 [SC109 OEPalatalFricativeMerger](#rule-OEPalatalFricativeMerger).
 
-Moving the rule before [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) makes PGmc [stráwjaną]{.recon} ‘strew’ yield [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594:1"} rather than expected OE *strīeġan* ‘strew’. Delaying it until after [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction) makes PGmc [búrōjaną]{.recon} ‘bore’ yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594:2"} rather than expected OE *borian* ‘bore’, PGmc [xándlōjaną]{.recon} ‘handle’ yield [*handleian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594:3"} rather than expected *handlian* ‘handle’, and PGmc [mákōjaną]{.recon} ‘make’ yield [*maceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8594:4"} rather than expected *macian* ‘make’. The witness forms require [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) to follow [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) and precede [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction).
+Moving the rule before [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) makes PGmc [stráwjaną]{.recon} ‘strew’ yield [*strīeian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639:1"} rather than expected OE *strīeġan* ‘strew’. Delaying it until after [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction) makes PGmc [búrōjaną]{.recon} ‘bore’ yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639:2"} rather than expected OE *borian* ‘bore’, PGmc [xándlōjaną]{.recon} ‘handle’ yield [*handleian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639:3"} rather than expected *handlian* ‘handle’, and PGmc [mákōjaną]{.recon} ‘make’ yield [*maceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8639:4"} rather than expected *macian* ‘make’. The witness forms require [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) to follow [SC081 OEJStrengtheningAfterFrontDiphthong](#rule-OEJStrengtheningAfterFrontDiphthong) and precede [SC083 OEUnstressedEIContraction](#rule-OEUnstressedEIContraction).
 
 [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization) is
 therefore ordered between strengthening and contraction.
@@ -8692,7 +8737,7 @@ therefore ordered between strengthening and contraction.
 
 ### SC083. Contraction of unstressed \emph{ei} (`OEUnstressedEIContraction`) {#rule-OEUnstressedEIContraction}
 
-In the weak suffix of verbs such as [macian]{.iv lang=oe sort=macian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8603" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8603:1"} ‘make’, earlier rounded
+In the weak suffix of verbs such as [macian]{.iv lang=oe sort=macian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8648" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8648:1"} ‘make’, earlier rounded
 vocalism was shortened and unrounded. Unstressed \emph{*-ej-} >
 \emph{-ij-}; further loss of the vowel was restricted to forms with a
 following heavy syllable. Early spellings with \emph{i} or \emph{iġ}
@@ -8706,24 +8751,24 @@ define OEUnstressedEIContraction FootCtx([
 
 The preceding rule represents the weak sequence as \emph{e.i}. Removing
 \emph{e} in that representation approximates the historical weak-vowel
-development in [borian]{.iv lang=oe sort=borian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8617" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8617:1"} ‘bore’ and [liccian]{.iv lang=oe sort=liccian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8617" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8617:2"} ‘lick’; the finite Vespasian
-gloss [liciað]{.iv lang=oe variety=merc sort=liciad role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8618" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8618:1"} ‘lick’ independently attests the suffix
+development in [borian]{.iv lang=oe sort=borian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8662" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8662:1"} ‘bore’ and [liccian]{.iv lang=oe sort=liccian role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8662" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8662:2"} ‘lick’; the finite Vespasian
+gloss [liciað]{.iv lang=oe variety=merc sort=liciad role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8663" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8663:1"} ‘lick’ independently attests the suffix
 [@RingeTaylor2014, pp. 32, 35, 228; @Sweet1885, p. 286 (Ps. 71:9)].
 The foot restriction keeps one annotated pretonic syllable outside the
 context that licenses deletion. This prevents its vowel from licensing
 loss of \emph{e} in the stressed root after earlier rules remove the
-root's overt accent. In Mercian [ġeċēð]{.iv lang=oe variety=merc sort=geced role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8623" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8623:1"} ‘calls’, the sequence arose
+root's overt accent. In Mercian [ġeċēð]{.iv lang=oe variety=merc sort=geced role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8668" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8668:1"} ‘calls’, the sequence arose
 inside the stressed root after loss of \emph{w} and developed a long
 vowel, not the weak outcome [@Campbell1959, §237.1b;
 @RingeTaylor2014, pp. 260, 318]. The foot marker does not itself model
 that contraction or diagnose stress after an unmarked longer prefix.
-The West Saxon third singular [ġeċīġð]{.iv lang=oe sort=gecigd role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8628" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8628:1"} ‘calls down’ in the *Pastoral
+The West Saxon third singular [ġeċīġð]{.iv lang=oe sort=gecigd role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8673" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8673:1"} ‘calls down’ in the *Pastoral
 Care* instead carries the long nucleus and stem-final palatal associated
 with the fuller stem. Model A and B2 leave the inherited singleton inputs
 of the present and participle unchanged at this boundary. The finite
 comparison remains a control on stress, not a selected derivation of the
 levelled West Saxon form [@Sweet1871, pp. 38--39; @Campbell1959, pp. 100, 328].
-The simplex infinitive [ċīeġan]{.iv lang=oe sort=ciegan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8634" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8634:1"} ‘call’ illustrates the donor: labial
+The simplex infinitive [ċīeġan]{.iv lang=oe sort=ciegan role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8679" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8679:1"} ‘call’ illustrates the donor: labial
 gemination gives rise to a diphthong and a palatal glide, whereas
 the inherited finite stem has singleton \emph{*w}. The constructed
 prefixed infinitive does not independently palatalize the root onset
@@ -8745,7 +8790,7 @@ high vowels [@RingeTaylor2014, pp. 259, 317--318].
 Moving this rule before [SC082 OEIntervocalicJVocalization](#rule-OEIntervocalicJVocalization)
 makes the reconstructed inputs [búrōjaną]{.recon} ‘bore’ and
 [líkkōjaną]{.recon} ‘lick’
-yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8656" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8656:1"} and [*licceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8656" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8656:2"} instead of the attested
+yield [*boreian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8701" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8701:1"} and [*licceian*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8701" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8701:2"} instead of the attested
 forms. This establishes that the two executable steps must be ordered in
 that way for these weak forms, not that the consonant became a separate
 vowel historically. No new failure was found towards
@@ -8824,7 +8869,7 @@ reproduces the toe boundary in two separately executed trials. Moving
 loss before [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger), or
 moving merger after loss, removes the palatal fricative while the ending
 is still \emph{æ}. The resulting \emph{ā + æ} neither meets the merger's
-consonantal context nor contracts, yielding [*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8735" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8735:1"} rather than
+consonantal context nor contracts, yielding [*tāæ*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8780" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8780:1"} rather than
 OE *tā* 'toe'. Unperturbed, merger first supplies \emph{e}; loss leaves
 \emph{ā + e}, and contraction gives *tā* 'toe'.
 The [earlier loss-displacement record](https://github.com/nh36/caprWIP/commit/196b8f6b73d825d86830bb8612834f50f865b9e4)
@@ -8836,7 +8881,7 @@ the clay witness instead puts loss before merger in that form. Whether this
 spelling distinguishes \emph{æ} from \emph{e} remains open; a successful
 contracted endpoint cannot decide it.
 
-If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747:1"} rather than expected OE *flēon* ‘flee’, PGmc [sláxaną]{.recon} ‘slay’ yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747:2"} rather than expected *slēan* ‘slay’, PGmc [téxun]{.recon} ‘draw’ yields [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747:3"} rather than expected *tēon* ‘draw’, and PGmc [táixōn]{.recon} ‘toe’ yields [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8747:4"} rather than expected *tā* ‘toe’. These outputs require loss before contraction in the current cascade. The four displacement witnesses agree with the glossary evidence for that sequence; neither their executable adjacency nor the copy dates establish an immediate historical succession.
+If loss is delayed until after [SC086 OEContraction](#rule-OEContraction), PGmc [fléuxaną]{.recon} ‘flee’ yields [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792:1"} rather than expected OE *flēon* ‘flee’, PGmc [sláxaną]{.recon} ‘slay’ yields [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792:2"} rather than expected *slēan* ‘slay’, PGmc [téxun]{.recon} ‘draw’ yields [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792:3"} rather than expected *tēon* ‘draw’, and PGmc [táixōn]{.recon} ‘toe’ yields [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8792:4"} rather than expected *tā* ‘toe’. These outputs require loss before contraction in the current cascade. The four displacement witnesses agree with the glossary evidence for that sequence; neither their executable adjacency nor the copy dates establish an immediate historical succession.
 
 ## Contraction of adjacent vowels
 
@@ -8871,11 +8916,11 @@ define OEContraction [
 
 The disappearance of the dorsal and the contraction of the vowels
 are separate. The earlier vowel may already be long, as in the
-infinitive [flēon]{.iv lang=oe sort=fleon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8782" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8782:1"} ‘flee’, or newly broken and short, as in [sēon]{.iv lang=oe sort=seon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8782" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8782:2"}
+infinitive [flēon]{.iv lang=oe sort=fleon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8827" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8827:1"} ‘flee’, or newly broken and short, as in [sēon]{.iv lang=oe sort=seon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8827" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8827:2"}
 ‘see’. In *sēon*, breaking gives the short nucleus of \emph{*seohan};
 loss gives \emph{*seoan}, still with hiatus; contraction makes the
 first nucleus long. In *flēon*, the long diphthong was present before
-the dorsal fell. [slēan]{.iv lang=oe sort=slean role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8786" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8786:1"} ‘strike, slay’ and [tēon]{.iv lang=oe sort=teon role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8786" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8786:2"} ‘pull, draw’ give
+the dorsal fell. [slēan]{.iv lang=oe sort=slean role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8831" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8831:1"} ‘strike, slay’ and [tēon]{.iv lang=oe sort=teon role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8831" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8831:2"} ‘pull, draw’ give
 further comparisons with different first vowels. The acute in the
 formal rule records supplied accent, not a historically distinct
 contraction or a second set of witnesses. It is carried from the
@@ -8885,13 +8930,13 @@ short or already long first element onto the long result
 
 #### Front and back weak vowels
 
-The West Saxon third singular subjunctives [flēo]{.iv lang=oe sort=fleo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8796" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8796:1"} ‘may flee’
-and [sēo]{.iv lang=oe sort=seo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8797" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8797:1"} ‘may see’, and the direct form *sēo* ‘pupil of the
+The West Saxon third singular subjunctives [flēo]{.iv lang=oe sort=fleo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8841" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8841:1"} ‘may flee’
+and [sēo]{.iv lang=oe sort=seo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8842" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8842:1"} ‘may see’, and the direct form *sēo* ‘pupil of the
 eye’, support a broken nucleus before the reconstructed front
 weak vowel as well as a back weak vowel in the infinitives.
 The early Mercian ‘see’ forms need not share that immediate
 input: smoothing had already replaced the diphthong before
-the dorsal fell. Compare [fēo]{.iv lang=oe sort=feo role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8802" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8802:1"} ‘wealth, dative’, supported by
+the dorsal fell. Compare [fēo]{.iv lang=oe sort=feo role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8847" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8847:1"} ‘wealth, dative’, supported by
 West Saxon and a likely Surrey witness, with the disputed
 exact weak-vowel reconstruction. The contracted vowel is much
 better supported than every executable spelling of its tail.
@@ -8907,12 +8952,12 @@ Ringe and Taylor reconstruct \emph{*þīohan} for the infinitive and
 \emph{*þīohæn} for the subjunctive. After dorsal loss, short *a*
 and short *æ* each contracted with the preceding long \emph{*īo}.
 For the participle, the Hatton text of the *Pastoral Care* gives
-[ðionde]{.iv lang=oe sort=dionde role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8818" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8818:1"} 'thriving', and the Cotton text gives [ðeonde]{.iv lang=oe sort=deonde role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8818" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8818:2"} 'thriving'.
+[ðionde]{.iv lang=oe sort=dionde role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8863" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8863:1"} 'thriving', and the Cotton text gives [ðeonde]{.iv lang=oe sort=deonde role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8863" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8863:2"} 'thriving'.
 The plural indicative
-[þeoþ]{.iv lang=oe sort=theoth role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8820" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8820:1"} 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
+[þeoþ]{.iv lang=oe sort=theoth role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8865" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8865:1"} 'they thrive' is the gloss on *pollent* in the *Liber Scintillarum*.
 Neither is an attestation of the simplex infinitive [@Sweet1871, pp.
 86--87, l. 25; @Rhodes1889, p. 221, l. 1].
-The infinitive [onwrīon]{.iv lang=oe sort=onwrion role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8823" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8823:1"} ‘uncover’, also recorded in Kentish, gives
+The infinitive [onwrīon]{.iv lang=oe sort=onwrion role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8868" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8868:1"} ‘uncover’, also recorded in Kentish, gives
 an independent back-vowel comparison. The comparative forms place
 the long vowel before breaking; the spellings alone do not measure
 quantity. In West Saxon the resulting \emph{*īo} later merged with
@@ -8947,10 +8992,10 @@ require its own evidence [@Campbell1959, pp. 98--100, 328;
 
 #### Retained hiatus and the ordering evidence
 
-Clay exposes the separate states. Épinal 3 [thohae]{.iv lang=oe sort=thohae role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8858" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8858:1"} 'clay' and Corpus 207
-[thoae]{.iv lang=oe sort=thoae role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8859" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8859:1"} 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].
+Clay exposes the separate states. Épinal 3 [thohae]{.iv lang=oe sort=thohae role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8903" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8903:1"} 'clay' and Corpus 207
+[thoae]{.iv lang=oe sort=thoae role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8904" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8904:1"} 'clay' are the diplomatic spellings [@Sweet1885, pp. 36, 41].
 Ringe and Taylor's normalized *thōhæ* 'clay' passes through attested
-hiatus *thōæ* 'clay' before contracted [þō]{.iv lang=oe sort=tho role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8861" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8861:1"} 'clay'
+hiatus *thōæ* 'clay' before contracted [þō]{.iv lang=oe sort=tho role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8906" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8906:1"} 'clay'
 [@RingeTaylor2014, p. 314, §6.9.3].
 The front ending is present before loss; contraction follows the hiatus
 state, rather than being inseparable from the disappearance of the
@@ -8960,7 +9005,7 @@ This models the sequence, not a proof that written \emph{ae} equals
 unstressed \emph{e}; see
 [SC073 OEUnstressedAEMerger](#rule-OEUnstressedAEMerger).
 
-The dative plural [wlōum]{.iv lang=oe sort=wloum role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8871" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8871:1"} 'fringe' is an attested hiatus comparison,
+The dative plural [wlōum]{.iv lang=oe sort=wloum role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8916" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8916:1"} 'fringe' is an attested hiatus comparison,
 discussed with its h-bearing counterpart under
 [SC085 OEHLoss](#rule-OEHLoss). Ringe and Taylor's contracted
 \emph{*wlōm} 'fringe' is reconstructed, not an attested endpoint in the
@@ -8968,7 +9013,7 @@ cited texts [@RingeTaylor2014, p. 314, §6.9.3].
 The evidence to preserve here is the hiatus with both segments of
 \emph{-um} retained, not an additional contraction target.
 
-Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8879:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
+Moving contraction before [SC085 OEHLoss](#rule-OEHLoss) makes PGmc [fléuxaną]{.recon} ‘flee’ yield [*flēoan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924:1"} rather than expected OE *flēon* 'flee', PGmc [sláxaną]{.recon} ‘slay’ yield [*sleaan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924:2"} rather than expected *slēan* 'slay', PGmc [téxun]{.recon} ‘draw’ yield [*teoon*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924:3"} rather than expected *tēon* 'draw', and PGmc [táixōn]{.recon} ‘toe’ yield [*tāe*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8924:4"} rather than expected *tā* 'toe'. The derivations require [SC086 OEContraction](#rule-OEContraction) to follow [SC085 OEHLoss](#rule-OEHLoss). Moving it later within the tested range before [SC087 OERMetathesis](#rule-OERMetathesis) creates no new failure.
 The more distant [SC078 OEWeakTailReduction](#rule-OEWeakTailReduction)
 relation establishes only that weak-tail reduction precedes contraction.
 
@@ -9058,7 +9103,7 @@ define OERMetathesis [
 
 The rule moves \emph{*r} across a following short vowel in the relevant late clusters, producing forms such as *berstan* ‘burst’ where an earlier order would still show a broken vowel sequence.
 
-Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8969" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:8969:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
+Moving the rule before [SC044 OEBreaking](#rule-OEBreaking) makes PGmc [bréstaną]{.recon} ‘burst’ yield [*beorstan*]{.pred source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9014" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9014:1"} rather than expected OE *berstan* ‘burst’. On this evidence, I take [SC087 OERMetathesis](#rule-OERMetathesis) to follow [SC044 OEBreaking](#rule-OEBreaking). Moving it later within the tested sequence alters no output.
 
 The lexical evidence fixes the earlier relation but does not identify a corresponding
 later constraint. For the selected West Saxon history, the sources support a late
@@ -9191,11 +9236,11 @@ does not support projecting the West Saxon direction of merger onto
 the long series there [@HoggGrammar1992, pp. 185--190, §§5.155--162;
 @RingeTaylor2014, pp. 338--339].
 
-Hogg's examples include earlier West Saxon [līoht]{.iv lang=oe sort=lioht role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9102" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9102:1"} ‘light’ beside
-[lēoht]{.iv lang=oe sort=leoht role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9103" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9103:1"} ‘light’, the *Pastoral Care* variants [dīofol]{.iv lang=oe sort=diofol role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9103" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9103:2"} ‘devil’ and
-[dēofol]{.iv lang=oe sort=deofol role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104:1"} ‘devil’, and the pronouns [hīo]{.iv lang=oe sort=hio role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104:2"} ‘she’ and [hēo]{.iv lang=oe sort=heo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9104:3"} ‘she’. His short examples
-include [hiora]{.iv lang=oe sort=hiora role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9105" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9105:1"} and [heora]{.iv lang=oe sort=heora role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9105" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9105:2"} ‘their’, where the earlier diphthong is
-due to back mutation. The alternation in [ēower]{.iv lang=oe sort=eower role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9106" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9106:1"} ‘your’ includes
+Hogg's examples include earlier West Saxon [līoht]{.iv lang=oe sort=lioht role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9147" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9147:1"} ‘light’ beside
+[lēoht]{.iv lang=oe sort=leoht role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9148" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9148:1"} ‘light’, the *Pastoral Care* variants [dīofol]{.iv lang=oe sort=diofol role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9148" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9148:2"} ‘devil’ and
+[dēofol]{.iv lang=oe sort=deofol role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149:1"} ‘devil’, and the pronouns [hīo]{.iv lang=oe sort=hio role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149:2"} ‘she’ and [hēo]{.iv lang=oe sort=heo role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9149:3"} ‘she’. His short examples
+include [hiora]{.iv lang=oe sort=hiora role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9150" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9150:1"} and [heora]{.iv lang=oe sort=heora role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9150" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9150:2"} ‘their’, where the earlier diphthong is
+due to back mutation. The alternation in [ēower]{.iv lang=oe sort=eower role=comparison_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9151" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9151:1"} ‘your’ includes
 spellings written against the merger's direction; it cannot alone
 determine an earlier phoneme. Earlier \emph{*frīond} ‘friend’ and
 \emph{*īower} have different sources from one another and from
@@ -9205,17 +9250,17 @@ not make those histories identical [@HoggGrammar1992, pp. 185--187,
 
 In ‘thrive’ and ‘uncover’, [SC086 OEContraction](#rule-OEContraction)
 had already removed the weak vowel left in hiatus after dorsal loss.
-Earlier West Saxon [onwrīon]{.iv lang=oe variety=ews sort=onwrion role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9116" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9116:1"} ‘uncover’ and later [onwrēon]{.iv lang=oe sort=onwreon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9116" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9116:2"} ‘uncover’
+Earlier West Saxon [onwrīon]{.iv lang=oe variety=ews sort=onwrion role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9161" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9161:1"} ‘uncover’ and later [onwrēon]{.iv lang=oe sort=onwreon role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9161" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9161:2"} ‘uncover’
 therefore compare two contracted forms. The merger lowers the
 long diphthong; it does not remove a syllable
 [@RingeTaylor2014, pp. 315--316, 338--339].
 
-In the derived noun [seohhe]{.iv lang=oe sort=seohhe role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9121" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9121:1"} 'strainer', the labial disappears but the
+In the derived noun [seohhe]{.iv lang=oe sort=seohhe role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9166" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9166:1"} 'strainer', the labial disappears but the
 geminate survives. Here the same merger lowers short \emph{*io} in
 \emph{*siohhæ}, not a sequence of vowels left by dorsal loss
 [@RingeTaylor2014, pp. 178--179, 338--339].
 
-In the singular imperative [sēoh]{.iv lang=oe sort=seoh role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9126" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9126:1"} ‘strain!’, breaking first gives
+In the singular imperative [sēoh]{.iv lang=oe sort=seoh role=evidence_form source_ref="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9171" occ_id="Germanic/docs/sound_changes/reader_facing/reader_facing_local_section_20.md:9171:1"} ‘strain!’, breaking first gives
 \emph{*sīox}; the final fricative is not lost. The long clause gives
 \emph{*sēox}, and spelling gives *sēoh*. An i-mutated nucleus
 \emph{*īe} is outside the operation. The executable rule acts late

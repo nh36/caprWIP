@@ -8223,25 +8223,70 @@ Moving the rule before [SC074 OEMedUnstressedILowering1](#rule-OEMedUnstressedIL
 
 ### \CAPRRuleHeading{SC040. Lowering of medial unstressed \emph{*u}}{OEMedUnstressedULowering} {#rule-OEMedUnstressedULowering}
 
-The first two definitions group the intermediate marker-delimited units: `MPH` and `MPL` are the computed heavy and light configurations, and `MPS` admits either. `MPAccent` selects a closed short vowel after the initial and intervening groups. The outer operation computes, uses, then clears temporary prominence.
+The unit marker `ᵇ` is temporary. `MarkMedialUnits` first inserts it
+before a recognized nucleus onset spelling, then moves it leftward
+across onset clusters and single consonants in a fixed order. It does
+not change any segment or reconstruct lexical stress.
 
 ```foma
-define MedialInitialFoot [MPH [0 | MPL] | MPL MPS];
+define MedialOtherNucleus [EnglishStarVocalic - EnglishStarShortNucleus];
 ```
 
 ```foma
-define MedialFollowingFoot [MPH [0 | MPL] | MPL];
+define MedialMarkedLight [{ᵇ} OEAnyConsonant* EnglishStarShortNucleus];
 ```
 
 ```foma
-define MPAccent [
-    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
-        || .#. MPPrefix MPC* MedialInitialFoot MedialFollowingFoot* {ᵇ} MPC* _ MPC+ {ᵇ}
+define MedialMarkedHeavy [
+    {ᵇ} OEAnyConsonant*
+    [MedialOtherNucleus OEAnyConsonant* | EnglishStarShortNucleus OEAnyConsonant+]
 ];
 ```
 
 ```foma
-define OEMarkMedialProminence SentenceCtx([MPSyll .o. MPAccent .o. MPUnsyll]);
+define MedialMarkedUnit [MedialMarkedLight | MedialMarkedHeavy];
+```
+
+```foma
+define MedialInitialFoot [
+    MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight MedialMarkedUnit
+];
+```
+
+```foma
+define MedialFollowingFoot [MedialMarkedHeavy [0 | MedialMarkedLight] | MedialMarkedLight];
+```
+
+The heavy test admits a recognized vocalic string outside the short
+nucleus inventory, or a short nucleus closed by at least one consonant.
+It is a test on the marked representation, not a claim that everything
+in the complement is inherently long. An initial light unit must group
+with another unit, while a later light unit may stand alone. A positively
+marked pretonic span is outside the initial-foot calculation.
+
+```foma
+define MedialPretonicSpan [{*ᶠ} {ᵇ} OEAnyConsonant* EnglishStarVocalic OEAnyConsonant* | 0];
+```
+
+After the initial and intervening groups, a short vowel followed by
+one or more consonants and another unit marker receives a temporary grave.
+
+```foma
+define MarkClosedMedialHeads [
+    {*a} -> {*à}, {*e} -> {*è}, {*i} -> {*ì}, {*o} -> {*ò}, {*u} -> {*ù}
+        || .#. MedialPretonicSpan OEAnyConsonant* MedialInitialFoot
+            MedialFollowingFoot* {ᵇ} OEAnyConsonant* _ OEAnyConsonant+ {ᵇ}
+];
+```
+
+```foma
+define ClearMedialUnitMarkers [{ᵇ} -> 0];
+```
+
+```foma
+define OEMarkMedialProminence SentenceCtx([
+    MarkMedialUnits .o. MarkClosedMedialHeads .o. ClearMedialUnitMarkers
+]);
 ```
 
 ```foma

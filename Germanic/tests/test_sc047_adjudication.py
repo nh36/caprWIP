@@ -568,12 +568,18 @@ def test_formal_projection_authenticates_only_approved_replacements():
     guarded = "OEJLossAfterHeavy"
     unrelated = "DutchConsonantRules"
     assert guarded in changed and unrelated not in changed
+    live = parse_defines(subprocess.check_output(
+        ["git", "show", "23ad59d8e26891cf70bc0dacbfe8f5bae718453a:Germanic/fsts/germanic.txt"],
+        cwd=ROOT, text=True))
+    projected = before_formal_correctness(live, {guarded})
+    assert projected[guarded] == before[guarded]
+    assert projected[unrelated] == live[unrelated]
     new = parse_defines(f"define {guarded} 0; define {unrelated} 0;")
-    live = after | {unrelated: new[unrelated]}
-    assert before_formal_correctness(live)[unrelated] == new[unrelated]
+    live[unrelated] = new[unrelated]
+    assert before_formal_correctness(live, {guarded})[unrelated] == new[unrelated]
     live[guarded] = new[guarded]
     with pytest.raises(AssertionError, match=guarded):
-        before_formal_correctness(live)
+        before_formal_correctness(live, {guarded})
     # A successor verdict replaces its owning live assertion; it does not
     # get reverse-projected through an equivalence it no longer satisfies.
     assert before_formal_correctness(live, {unrelated})[guarded] == new[guarded]
