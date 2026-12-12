@@ -2,7 +2,6 @@
 
 import csv
 import io
-import re
 import subprocess
 import unittest
 from pathlib import Path
@@ -99,17 +98,17 @@ class ChronologyAdoptionTests(unittest.TestCase):
     def test_readers_keep_actual_definitions_and_qualified_argument(self):
         import sys
         sys.path.insert(0, str(ROOT / "Germanic/tools"))
-        from executable_facts import parse_defines
-        definitions = parse_defines((ROOT / "Germanic/fsts/germanic.txt").read_text())
+        from executable_facts import define_facts
+        from generate_registry_views import printed_foma_definitions
+
+        definitions = define_facts()
         readers = ROOT / "Germanic/docs/sound_changes/reader_facing"
         for filename, name in [
             ("017-nwgmc-u-lowering.md", "PNWGmcULowering"),
             ("019-nwgmc-final-long-o-raising.md", "PNWGmcFinalLongORaising"),
         ]:
             text = (readers / filename).read_text()
-            excerpt = parse_defines(text.split("```foma\n", 1)[1].split("```", 1)[0])
-            self.assertEqual(re.sub(r"\s+", "", excerpt[name].body),
-                             re.sub(r"\s+", "", definitions[name].body))
+            self.assertIn(name, printed_foma_definitions(text, definitions))
         main = (readers / "019-nwgmc-final-long-o-raising.md").read_text()
         for phrase in ("explanatory economy", "not refute", "plausible but",
                        "not a claim of novelty", "separate positive chronological",
