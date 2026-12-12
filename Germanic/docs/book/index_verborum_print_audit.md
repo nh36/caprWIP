@@ -59,11 +59,11 @@
 - `example_input`: 58
 - `expected_output`: 54
 - `model_stage`: 149
-- `notation_or_segment`: 1278
+- `notation_or_segment`: 1280
 - `yielded_output`: 49
 
 - Reader-facing include_in_example_index=yes: 618
-- Reader-facing include_in_example_index=no: 1278
+- Reader-facing include_in_example_index=no: 1280
 
 ## Print-unique entry audit
 

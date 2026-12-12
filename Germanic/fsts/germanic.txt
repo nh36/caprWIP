@@ -1291,7 +1291,7 @@ define EnglishGlideDeletion [
 ];
 
 define EnglishGhDeletion [
-    {*GH} -> 0 || EnglishStarVocalic _ [0 | {*t} | {*d} | .#.]
+    {*GH} -> 0 || EnglishStarVocalic _ [{*t} | {*d} | .#.]
 ];
 
 define EnglishRhoticWeakTail [{*ą} | {*ɔ̆}];
@@ -1307,10 +1307,10 @@ define EnglishRhoticBreaking [
     [{*r} {*g} EnglishRhoticWeakTail -> {*r} {*əʊ}]
     .o.
     # {*bardăz}: OE ea reflects the weak-tail dental context.
-    [{*ɔː} {*r} {*d} EnglishRhoticWeakTail -> {*ɪə} {*r} {*d} EnglishRhoticWeakTail]
+    [{*ɔː} -> {*ɪə} || _ {*r} {*d} EnglishRhoticWeakTail]
     .o.
-    # {*burdiz}: rounded */ur/ before /d/ + high vowel becomes /ɜː/.
-    [{*ɔː} {*r} {*d} [0 | {*i} | {*ī}] -> {*ɜː} {*r} {*d} [0 | {*i} | {*ī}]]
+    # The previous high-vowel tail was optional; preserve the tail as received.
+    [{*ɔː} -> {*ɜː} || _ {*r} {*d}]
     .o.
     # {*erθo}: map `{*rθ/ð}` to a single /ɜːθ/ branch and `{*rd}` to /ɜːd/ so no parallel outputs survive.
     [{*æ} {*r} {*θ} -> {*ɜː} {*θ}]
@@ -1391,11 +1391,8 @@ define EnglishCoreVowelRules [
 ];
 
 define EnglishRhoticColoring [
-    {*a} EnglishStarConsonant {*r} -> {*æ} EnglishStarConsonant {*r},
-    {*e} EnglishStarConsonant {*r} -> {*ɛ} EnglishStarConsonant {*r},
-    {*i} EnglishStarConsonant {*r} -> {*ə} EnglishStarConsonant {*r},
-    {*u} EnglishStarConsonant {*r} -> {*ɔː} EnglishStarConsonant {*r},
-    {*o} EnglishStarConsonant {*r} -> {*ɔː} EnglishStarConsonant {*r}
+    [{*a}:{*æ} | {*e}:{*ɛ} | {*i}:{*ə} | {*u}:{*ɔː} | {*o}:{*ɔː}]
+        -> || _ EnglishStarConsonant {*r}
 ];
 
 # Deterministic Great Vowel Shift stages.

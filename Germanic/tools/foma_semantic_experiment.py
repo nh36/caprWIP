@@ -206,7 +206,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("out", type=Path)
-    parser.add_argument("family", choices=("sc079", "nonfinal", "daughter"))
+    parser.add_argument("family", choices=("sc079", "nonfinal", "daughter", "english-consolidation"))
     args = parser.parse_args()
     source = args.source.read_text(encoding="utf-8")
     facts = parse_defines(source)
@@ -219,6 +219,23 @@ def main():
         sc079_recipes(args.out, source, orders, modern)
     elif args.family == "nonfinal":
         nonfinal_recipes(args.out, source, facts, orders)
+    elif args.family == "english-consolidation":
+        for target in ("EnglishVowelRules", "EnglishVowelRulesPreRhotic",
+                       "EnglishVowelRulesPostRhotic", "EnglishOFrontContext",
+                       "EnglishUFrontContext", "EnglishLMEShortVowelSplit"):
+            modern = [member for stage in modern for member in (
+                members(stage) if stage == target else [stage])]
+        targets = {"EnglishGhDeletion", "EnglishRhoticBreaking", "EnglishRhoticColoring"}
+        if not targets <= set(modern):
+            raise ValueError("Expected all three consolidation targets in the Modern cascade")
+        write(args.out, "english-consolidation", source, {
+            label: expr
+            for name in sorted(targets)
+            for label, expr in (
+                (name + "Component", name),
+                (name + "Reached", chain(modern[:modern.index(name) + 1])),
+            )
+        })
     else:
         orders = {
             "English": [name for stage in modern for name in (

@@ -1,6 +1,6 @@
 === PROVENANCE ===
 trace_provenance_version: 2
-germanic.txt sha256: 76d7b6e25dda8910b93ee0fc2686017fe7ac0a7c887dbfd36fcbb43be419a812
+germanic.txt sha256: fc7cc72b5357bb74dd903f13614b77a49211ca94843cff3047a7244b6245e6ae
 old_english_sandbox.txt sha256: d3712b522ddff99dccac943a1d7e187d4dc12a6da5d0af914177c2ab51b0a24c
 germanic-aligned-final.tsv sha256: 6d72d866498ffa8339b1fdc6a6f834ad36af83c28535ec1411bdad5b0714b40c
 entry_context_metadata.tsv sha256: 6a69a8d450a0ad5898bed7150136dc70e5731422c29803608825cdefc6b0f914
@@ -9,14 +9,14 @@ oe_full_trace_report.py sha256: de6743604f05bf8827ccbe5bf9448e47ceb9a4d1544f4e94
 oe_pipeline.py sha256: b0a36123f9fd2630ba41c1bcd6e1bff8af97c0d1bccc5b97622af0ffd6331772
 sound_change_order_sensitivity.py sha256: e878ba70f33e90eec4d685ba31d86b754a5c774ea8c0c0e91a2d37ae53334c93
 capr_runtime.py sha256: e9f5e2613fdaaeb8d80801751c734bb6dea4a414ce3e4c18e0e425223f13c8ec
-old_english.bin sha256 (informational): e61fbaf962d19fa4d70d2b8fdac42d2d27e2eb88d2058c82c238d018818a9cfe
+old_english.bin sha256 (informational): 02ac12699926211b04a4cea6a3cd1568af77be797a42e3aa109eea3f9909c8cf
 bins_provenance: canonical (build manifest validated against current sources and expected bin set)
-build_manifest_built_at: 2026-12-12T16:47:29+0000
+build_manifest_built_at: 2026-12-12T18:26:08+0000
 build_manifest_runner: docker
 build_manifest_foma_version: foma 0.10.0alpha
 build_manifest_expected_bins: 123
 manifest:germanic-aligned-final.tsv sha256: 6d72d866498ffa8339b1fdc6a6f834ad36af83c28535ec1411bdad5b0714b40c
-manifest:germanic.txt sha256: 76d7b6e25dda8910b93ee0fc2686017fe7ac0a7c887dbfd36fcbb43be419a812
+manifest:germanic.txt sha256: fc7cc72b5357bb74dd903f13614b77a49211ca94843cff3047a7244b6245e6ae
 manifest:old_english_sandbox.txt sha256: d3712b522ddff99dccac943a1d7e187d4dc12a6da5d0af914177c2ab51b0a24c
 
 === BUCKET: exact_match (395) ===
