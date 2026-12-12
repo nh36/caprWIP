@@ -7,7 +7,7 @@ import subprocess
 import unittest
 
 from test_sc043_component_split import SC, SOURCE, definition, rows, segmental_definition
-from test_sc047_adjudication import before_foma_elegance
+from test_sc047_adjudication import before_foma_elegance, before_formal_correctness
 from executable_facts import parse_defines
 import oe_pipeline
 
@@ -56,7 +56,7 @@ class PalatalClassSplitTests(unittest.TestCase):
                            "oe_palatal_class_recipes.json").read_text())
         recipe = next(row for row in data["recipes"] if row["id"] == "p-coupled")
         source = SOURCE.read_text()
-        historical = before_foma_elegance(parse_defines(source))
+        historical = before_foma_elegance(before_formal_correctness(parse_defines(source)))
         for current, private in (
             ("OEWsPalatalDiphthongization", "AFOrd"),
             ("OELatePalatalDiphthong", "AFLate"),

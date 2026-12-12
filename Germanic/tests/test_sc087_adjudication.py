@@ -115,20 +115,13 @@ print(json.dumps({r["row_id"]: {"concept": r["concept"],
                           self.uncommented, re.DOTALL)
         self.assertIsNotNone(match, "OERMetathesis define missing")
         body = match.group(1)
-        clauses = [c.strip() for c in body.split(",") if c.strip()]
-        self.assertEqual(len(clauses), 8,
-                         "OERMetathesis must keep its 8 short-vowel clauses")
-        for clause in clauses:
-            self.assertRegex(
-                clause,
-                r"^\{\*r\}\s*\{\*[euioaéóá]\}\s*->\s*\{\*[euioaéóá]\}\s*\{\*r\}"
-                r"\s*\|\|\s*EnglishStarConsonant\s*_\s*\{\*s\}\s*\{\*t\}$",
-                "every clause must keep the left consonant context and the "
-                "st cluster requirement (RETAIN verdict; Barrack broadening "
-                "rejected by counterfactual receipts)")
-        self.assertNotIn("{*n}", body,
-                         "no nasal context: the Barrack 459.1 s/n broadening "
-                         "was rejected (corrupts brandes/drenc/streng)")
+        mappings, context = body.split("||")
+        self.assertEqual(context.split(), ["EnglishStarConsonant", "_", "{*s}", "{*t}"],
+                         "the shared context must retain the narrow C _ st guard")
+        self.assertCountEqual(
+            [re.sub(r"\s+", "", clause) for clause in mappings.split(",")],
+            [f"{{*r}}{{*{vowel}}}->{{*{vowel}}}{{*r}}" for vowel in "euioaéóá"],
+            "OERMetathesis must keep exactly the eight short-vowel mappings")
         self.assertIn("OERMetathesis", self.positions,
                       "rule must stay a live numbered cascade stage")
         self.assertNotIn("OERRegressiveMetathesis", self.uncommented,

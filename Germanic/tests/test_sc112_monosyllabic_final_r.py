@@ -21,7 +21,7 @@ import pytest
 import oe_pipeline
 from capr_runtime import check_build_manifest, layout, run_in_runner
 from executable_facts import parse_defines
-from test_sc047_adjudication import before_foma_elegance
+from test_sc047_adjudication import before_foma_elegance, before_formal_correctness
 
 
 def rows(path):
@@ -58,12 +58,7 @@ class Sc112Tests(unittest.TestCase):
         ).group(1)
         normalized = re.sub(r"\s+", "", body)
         expected = re.sub(r"\s+", "", """
-    {*i} -> {*e} ||
-        .#. EnglishStarConsonant* _
-        [{*z} [EnglishStarConsonant | .#.]
-         | {*s} {*t}
-         | {*r}],
-    {*í} -> {*é} ||
+    {*i} -> {*e}, {*í} -> {*é} ||
         .#. EnglishStarConsonant* _
         [{*z} [EnglishStarConsonant | .#.]
          | {*s} {*t}
@@ -182,7 +177,8 @@ class Sc112Tests(unittest.TestCase):
                                ("ó", "ō"), ("ú", "ū")):
             self.assertIn(f"{{*{source}}} -> {{*{target}}}", experimental)
         self.assertIn("EnglishStarConsonant* _ {*r} .#.", experimental)
-        historical = before_foma_elegance(parse_defines(self.text))
+        historical = before_foma_elegance(
+            before_formal_correctness(parse_defines(self.text)))
         self.assertIn("EnglishStarConsonant* _ {*r} .#.",
                       historical["PNWGmcMonosyllabicFinalRLengthening"].body)
         self.assertNotIn("{*æ} -> {*ǣ}", experimental)

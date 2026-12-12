@@ -135,6 +135,10 @@ def selected_definitions(text, requested):
 
 def model_definitions(source):
     definitions = parse_defines(source.read_text())
+    i_breaking = definitions["OEBreakingI"].body
+    initial_context = ".#. OEOnset _"
+    if i_breaking.count(initial_context) != 1:
+        raise ValueError("Expected one onset guard in the i-breaking intervention")
     extra = """
 define AFPass ?*;
 define AFOld037 Ctx([
@@ -154,8 +158,7 @@ define AFLateN NWGmcInStemNLoss;
 define AFOldW Ctx([{*w} -> 0 || EnglishStarVocalic _ {*i} .#.]);
 define AFEarlyB """ + definitions["PGmcBAllophony"].body + """;
 define AFHighHandling [OEHighVowelApocope .o. OEMedialSyncope .o. OEHighLinkSyncope .o. OEHighStressDecode];
-define AFBadI """ + definitions["OEBreakingI"].body.replace(
-        ".#. OEAnyConsonant* _", "_") + """;
+define AFBadI """ + i_breaking.replace(initial_context, "_") + """;
 define AFBadBr FootCtx(OEBreakingA .o. OEBreakingE .o. AFBadI);
 define AFOpaqueFront """ + definitions["OEIUmlautFronting"].body.replace(
         "EnglishIUmlautThroughU", "EnglishIUmlautIntervening") + """;
