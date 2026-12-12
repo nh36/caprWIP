@@ -89,8 +89,21 @@ the other. In the pinned compiler:
 The scan also checked literal segment permutations and marker movement:
 explicit segment pairs do not have this class-binding problem. A
 many-to-one rewrite such as consuming the weak tail in `*r*g` is not
-itself evidence of a defect. The compiled counterfactuals are not adopted
-as English historical predictions.
+itself evidence of a defect.
+
+This counterfactual branch implements the two rhotic identity repairs
+without changing English historical predictions. The full prefixes
+composed with each original and proposed operation independently
+serialize identically: 218,220 states / 1,630,192 arcs at breaking and
+258,061 / 1,856,907 at coloring. Applying the first repair therefore
+does not change the relation entering the second repair. Both independently
+rebuilt Modern English endpoints have 215,305 states / 2,021,411 arcs and
+normalized SHA-256
+`80093e4a76c44b839fa9f1192e985017a0a240b9ac7e6aec8b9f871328708f22`.
+Equality preserves the complete forward and inverse string-pair relations.
+The constituent controls still show why the repair matters when those
+operations are reused outside the present cascade. No strict runtime or
+publication certificate is claimed for this candidate branch.
 
 `GermanStopShift` illustrates why removing one nullable arm can be
 ineffective: `GermanStopShiftSuffix` independently admits epsilon, so
