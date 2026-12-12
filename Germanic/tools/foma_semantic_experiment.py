@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 from executable_facts import parse_defines
+from foma_composition_experiment import replace_definition
 from oe_pipeline import composition_members_of, parse_stages
 from sc047_models import model_orders
 
@@ -122,11 +123,12 @@ def sc079_recipes(out, source, orders, modern):
             **({f"JTail{index}": name for index, name in enumerate(order[j + 1:], j + 1)}
                if model == "A" else {}),
         }, variants)
-    order = orders["A"][2:orders["A"].index("OERMetathesis") + 1]
-    for label, rule in {"Reference": SC079, **{key: key for key in variants}}.items():
-        write(out, f"sc079-Research-{label}", source, {
-            "ResearchEndpoint": chain(["?*", *substitute(order, SC079, rule)]),
-        }, variants if rule in variants else None)
+    for label, body in {"Reference": None, **variants}.items():
+        text = source if body is None else replace_definition(
+            source, SC079, f"define {SC079} {body};")
+        write(out, f"sc079-Research-{label}", text, {
+            "ResearchEndpoint": "EnglishProtoToOE(?*)",
+        })
 
 
 def daughter_recipes(out, source, facts, orders):

@@ -5,9 +5,11 @@ import argparse
 import gzip
 import itertools
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 from functools import lru_cache
 
 from capr_runtime import layout
@@ -48,17 +50,44 @@ def relation(left, right):
 graph_digest = lru_cache(maxsize=32)(paired_graph_digest)
 
 
-def comparison(old, new, inputs, *, forward_outputs=None):
+def inverse_summary(path, surface, witness):
+    query = (surface + "\n").encode()
+    sought = witness.encode()
+    paths = 0
+    found = False
+    with tempfile.TemporaryFile() as results:
+        with subprocess.Popen(["flookup", str(path)], stdin=subprocess.PIPE,
+                              stdout=subprocess.PIPE) as process:
+            process.stdin.write(query)
+            process.stdin.close()
+            for line in process.stdout:
+                _, separator, value = line.rstrip(b"\n").partition(b"\t")
+                if separator and value != b"+?":
+                    paths += 1
+                    found |= value == sought
+                    results.write(value + b"\n")
+            if process.wait() != 0:
+                raise RuntimeError(f"Foma inverse failed for {path}")
+        results.seek(0)
+        with subprocess.Popen(["sort", "-u", "-S", "16M"], stdin=results,
+                              stdout=subprocess.PIPE, env=os.environ | {"LC_ALL": "C"}) as sort:
+            distinct = sum(1 for _ in sort.stdout)
+            if sort.wait() != 0:
+                raise RuntimeError("Unable to count distinct Foma inverse candidates")
+    return distinct, paths, found
+
+
+def comparison(old, new, inputs, *, forward_outputs=None, longer_witness=False):
     a, b = forward_outputs or (look(old, inputs), look(new, inputs))
     changes = {form: [a[form], b[form]] for form in inputs if set(a[form]) != set(b[form])}
     inverse = {}
     if changes:
-        witness = next(iter(changes))
-        output = min(set(a[witness]) ^ set(b[witness]))
-        x, y = (look(p, [output], forward=False)[output] for p in (old, new))
-        inverse = {"surface": output, "input": witness, "prior_count": len(set(x)),
-                   "new_count": len(set(y)), "prior_paths": len(x), "new_paths": len(y),
-                   "prior_contains": witness in x, "new_contains": witness in y}
+        pairs = ((form, out) for form in changes for out in sorted(set(a[form]) ^ set(b[form])))
+        witness, output = max(pairs, key=lambda pair: len(pair[1])) if longer_witness else next(pairs)
+        x, y = (inverse_summary(path, output, witness) for path in (old, new))
+        inverse = {"surface": output, "input": witness, "prior_count": x[0],
+                   "new_count": y[0], "prior_paths": x[1], "new_paths": y[1],
+                   "prior_contains": x[2], "new_contains": y[2]}
     return {"query_count": len(inputs), "changed_sets": len(changes),
             "changed_multisets": sum(a[f] != b[f] for f in inputs),
             "examples": dict(itertools.islice(changes.items(), 25)), "inverse": inverse}
@@ -316,7 +345,8 @@ def daughter_results(root, rows, requested):
         result[name] = {"component": component, "endpoint": endpoint,
                         "reachable": relation(path / "ReferenceReachable.bin",
                                               path / "CandidateReachable.bin"),
-                        "sweep": comparison(reference, path / "Endpoint.bin", all_daughter)}
+                        "sweep": comparison(reference, path / "Endpoint.bin", all_daughter,
+                                            longer_witness=True)}
     return result
 
 
