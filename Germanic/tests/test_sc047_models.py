@@ -564,9 +564,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import germanic_models
-from germanic_models import board_apply_up, model_bins, model_bin_path
-from foma import FST
-from oe_input_context import board_context, lexical_fst
+from germanic_models import board_apply_up, model_bins
+from oe_input_context import board_context
 from server import app
 
 client = app.test_client()
@@ -602,9 +601,8 @@ for requested, model, expected in (
         assert not list(fst.apply_down(invalid, nonfinal)), (model, invalid)
     assert board_apply_up(fst, "īei", nonfinal, ("īei", "ízwiz")) == ("ízwiz",)
     assert not board_apply_up(fst, "īei", weak, ("īei", "ízwiz"))
-    native = lexical_fst(FST.load(str(model_bin_path(model))), "Old_English")
-    assert "ízwiz" in native.apply_up("īei", nonfinal)
-    assert "ízwiz" not in native.apply_up("īei", weak)
+    assert "ízwiz" in fst.network.apply_up("īei", nonfinal)
+    assert "ízwiz" not in fst.network.apply_up("īei", weak)
     board = client.post("/new-board", json={"dataPath": "germanic-aligned-final.tsv",
                                          "transducer": "internal", **requested})
     assert board.status_code == 200, board.data

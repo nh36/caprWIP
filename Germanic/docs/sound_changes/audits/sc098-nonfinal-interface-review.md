@@ -41,7 +41,12 @@ surface. Inverse lookup in the editor/native path projects one
 context at a time. The published board path tests its selected
 protoform in that same context rather than enumerating the open
 inverse relation. Invalid or mixed raw annotation combinations do
-not activate this branch.
+not activate this branch. The actual A and B2 application bins
+match the direct disjoint unions by complete paired-label graph
+comparison. For example, the newly supported nonfinal inverse of
+`īei` has 25,647 distinct inputs (41,354 paths) in A and 22,983
+distinct inputs (37,182 paths) in B2. The previous raw inverse
+paths in the other contexts are unchanged.
 
 Both complete first-loss scans have just three rejecting stages after
 marker release: `OEEwLongDiphthong` (e.g. pre-stage `*aeu`),
@@ -81,9 +86,12 @@ The new export changes the selectable Old English A/B2 application
 paths only. It does not replace production `old_english.bin`, the
 unrestricted relation, or the frozen scientific baseline. The tests
 use existing provisioned-model runs and add forward, inverse, and
-invalid-annotation controls. The provisioner itself does more Foma
-work because it assembles two context-aware application endpoints;
-the canonical capture path without application binaries does not.
+invalid-annotation controls, reusing the same context projections
+for both native and board checks. No additional model build or
+broader fixture is introduced by the test. The provisioner itself
+does more Foma work because it assembles two context-aware
+application endpoints; the canonical capture path without
+application binaries does not.
 
 ## Residue
 
