@@ -207,3 +207,61 @@ The possible nonfinal interface limitation and the historical
 interpretation of SC079's literal optional nucleus are outside this
 review. Neither is silently “fixed”. No scientific baseline is
 refrozen, and SC050 remains untouched.
+
+## Final validation and review edition
+
+The canonical refresh and read-only status check passed on the precommit
+review snapshot; the refresh ended with `CONTROL PLANE CLEAN`. The
+strict serial and exclusive lanes then passed, in that order, from the
+same clean commit `c05da7ca40530853107fcb98b523c88744d89743` (source
+identity `f62dd8d9e7f976ddec103dc55327a43ad94383b0e7c17f446cb2b9c68b2a2d90`).
+The serial lane recorded 2,167 passed, 5 skipped and 10,249 successful
+subtests; the exclusive lane recorded 26 passed and no skips. The latter
+ran the live evidence checks against the isolated canonical runtime,
+not the portable fallback.
+
+| Receipt in `.ci-results/conditioning/` | SHA-256 |
+|---|---|
+| `conditioning-refresh-docker-typesetting-a4e0e2d6bc9c45fabb328aae1a2d9fe2.receipt.json` | `9f35321af326d95a9c22182d10252c613149045431f259d84d214daac1e9ebcc` |
+| `conditioning-status-6fb5e3c3672946a3b6b67eb37ccf69b7.receipt.json` | `34524827e130e00c6ed086066e6779596cb17dee6c46f9ee147380cc17e0407c` |
+| `conditioning-final-serial-31b47ed08f8943408443a89c144a80dc.receipt.json` | `fd877c2ea8a5fbded711bdc80be8022e47b26a435ecb2845e4a5bf9abe2e9c0e` |
+| `conditioning-final-exclusive-b0f99a4c81194350b7d69ee5514e654f.receipt.json` | `39e7351fc18064f6f814e544589664cb60c624338db1153179e5c2b9e1675e11` |
+| `conditioning-publication-final-da2588ae3c84460eb12b42f137f54963.receipt.json` (render worktree) | `6a3163a1933e57f58adca3bf606956b963482424fac3db46c0a04f2d1fd69e0c` |
+
+Serial and exclusive JUnit SHA-256s, respectively:
+`aef1855859b4033cca192bb131696c114ff85deffe260959a379609e82530520`
+and `c65514fd279526538f6fc776c3e70a4264c8d9f136b0441fed4b311254f72acf`.
+The original serial run failed because the SC017/SC019 reader check
+assumed the law was the first listing. The passing run uses the
+authoritative multi-listing checker and still requires the live law and
+the qualified historical prose.
+
+The strict Docker publication gate ran from clean
+`76926958a7132ee9aaed31dbd674334238347c39` (source identity
+`cdeb684c3a65d31a5c7ee9011338b3912c57677a3e10594ae3d581ad9cf8056b`).
+The only difference between that revision and the strict runtime test
+revision is `Germanic/tests/test_sc017_sc019_adoption.py`; it is not a
+publication input. This delivery addendum changes no runtime or
+publication inputs. Both manuscripts contain 132 exact authoritative
+listings. Publication reported zero over-width Foma fences, citation
+issues or unresolved internal references, retained exact executable
+order across 108 published identities, and passed the print index
+readiness and 18 negative index checks.
+
+Visual inspection used physical PDF pages: combined 1, 9–10, 23, 29,
+43, 103, 109, 118–120, 123–124, 126, 140 and 362–363; standalone
+reader 8–9, 21, 26, 40, 97, 103, 112–113, 117–118, 120 and 134;
+first pages of the introduction, lexical volume and both model
+companions. The boundary and stress glyphs, helper boxes and their
+continuations, annotation example, index and distinct A/B2 openings
+were legible, with no clipping in the inspected listings.
+
+The [370-page combined PDF](https://github.com/nh36/caprWIP/releases/download/capr-conditioning-vocabulary-review/CAPR-combined-book.pdf)
+and [complete review edition](https://github.com/nh36/caprWIP/releases/tag/capr-conditioning-vocabulary-review)
+were published as a separate prerelease tagged at the render revision.
+The six PDFs, `manifest.json` and `SHA256SUMS` matched GitHub's upload
+digests and were then anonymously downloaded and compared byte for
+byte. The manifest binds the PDFs to the publication and companion
+inputs. Production `update` remained at `59baee495c5ca07a0b538b49cec0b8623b310dda`;
+Campaign VII's reporting branch remained at `b63c517e`. No merge or
+deployment was performed.
