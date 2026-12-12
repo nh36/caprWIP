@@ -2886,9 +2886,13 @@ define SieversLawSyncope Ctx([
     {*i} -> 0 || OEAnyConsonant _ {*j}
 ]);
 
-# Loss of internal j after heavy syllables; block after r.
+# Review candidate: independent nucleus quantity plus consonant count.
+define OEJLongNucleus [EnglishStarLongVowel | EnglishStarLongDiphthong];
+define OEJShortNucleus [EnglishStarShortVowel | EnglishStarShortDiphthong];
+define OEJHeavyPreJ [OEJLongNucleus OEAnyConsonant* | OEJShortNucleus OEAnyConsonant+];
+
 define OEJLossAfterHeavy [
-    {*j} -> 0 || [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
+    {*j} -> 0 || OEJHeavyPreJ [EnglishStarConsonantNoR | EnglishPalatalConsonant] _
 ];
 
 # Final geminate simplification after j-loss (Campbell §457; Erdmann 1972).
