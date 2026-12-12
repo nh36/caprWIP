@@ -245,3 +245,67 @@ group, mapping or annotation operation; publish its canonical
 definition rather than expecting the reader to infer it from an
 abbreviation. Preserve exact starred, accented, transitional and
 unstarred inventories.
+
+## Certification and review edition
+
+The five application binaries match in normalized serialization
+(`canonical-application-proof.json`, SHA-256
+`f3a220190375d13d6f38c18b0b26214dbb5b1dfa0f2db9e91a99645704c40ad2`),
+bringing the total to 131 canonical exports. A fresh reference build
+also matches the unrestricted research relation: 2,392,335 states and
+31,734,200 arcs (`research-proof.json`, SHA-256
+`5d78c738593987eecccfd588ca51f7af243b462db0d2e675ffaa2b83f64c071a`).
+These comparisons preserve paired-label forward and inverse behavior,
+including outside the selected corpus. No scientific baseline was refrozen.
+
+The matched checkpoint logs record elapsed times to completion of
+individual prefixes, not standalone prefix CPU times. SC044 completed
+at 42.897 → 42.371 s (13,228 states, 100,495 arcs); SC072 at
+47.957 → 47.552 s (102,438 states, 736,013 arcs); SC086 at
+56.746 → 55.922 s (205,399 states, 1,519,551 arcs); and the surface
+stage at 75.525 → 75.276 s (188,946 states, 2,066,370 arcs).
+
+**Remaining boundary issue.** The source-wide scan also found `.#`
+in `DutchConsonantRules`. The pinned compiler gives this component
+the same relation as removing the ineffective guard. Substituting
+`.#.` in place also restricts other mappings: the component stops
+changing `awa`, `ag` and `adja`. A separately scoped initial-v rule
+preserves those mappings but still changes the complete Dutch endpoint
+for `ava` from `ɑfɑ` to `ɑvɑ`. Both variants are rejected for this
+exact revision. The compiled probes are in `dutch-short-edge-*`.
+The separate SC098 interface candidate also admits marked prefix and
+compound controls in both models without altering the existing
+citation or weak-final outputs (`nonfinal-prefix-compound-probes.txt`).
+That extension and SC079's stricter weight hypothesis remain private.
+
+**Strict runtime.** The first full run exposed historical guards
+that still read the old spelling and an existing SC037 counterfactual
+whose text edit no longer hit its target. The test-only repair uses
+the authenticated historical projection, checks the exact factored
+mapping tables, and restores the original onset-removal
+intervention. It adds no compile, rebuild, fixture scope or sweep.
+Both lanes started and ended clean at
+`de2fbff81307dce48760e7463ef6ab08b9f66ca1`, source identity
+`9432b48d7cd8de6abfce6d9923cd8e1ac2936018c024e48442e11ee282e22732`.
+Serial passed 2,168 tests and 10,249 subtests with five intentional
+historical skips; exclusive passed 26 tests. The receipt SHA-256s
+are `bddc41384ca3bed6bde88d16026a22cda0b76a22a3d5b9592b5063dd9396b0ae`
+and `f4902e18a70eb80987eb8794d92e070cb7f515f2d82454c44cd6a4daf3ce3616`.
+
+**Strict publication.** The clean render started at
+`679a3fc33e0bf3f729ade5bca908e906e3d15f4e`, source identity
+`558e3fa146a2c2abdcc5d60fba6775586af26cb5def296e4871c6cb66cbc8f0e`.
+The receipt (SHA-256
+`36b8c5a5f1aee051c1ffb7ef05155666a5f998be866b7e56b375c886c2345c9f`)
+records only generated output changes. The five files between the
+publication and runtime revisions are test files; no manuscript,
+executable or publication inputs changed. No receipt is transferred
+to another commit. Publication checked 160 canonical fences, the
+108 published identities in order and 18 negative index cases.
+Visual review covered notation, breaking, the SC063 quantity groups,
+SC072 across its page break, the named i-lowering and e-raising
+operations, contraction, the SC098 annotation and the printed index.
+The [review edition](https://github.com/nh36/caprWIP/releases/tag/capr-formal-correctness-review)
+contains the 371-page combined book, 153-page sound-change reader,
+198-page lexical volume, five-page introduction, distinct ten-page
+companions for Models A and B2, a manifest, checksums and evidence.
