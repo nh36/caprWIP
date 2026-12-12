@@ -904,8 +904,8 @@ define EnglishStarAlphabet [
 ];
 
 # Nonsegmental context is lifted once around a rule's phonological domain.
-# The transient *áeu must remain visible before diphthong leveling.
-define ContextSegments [[EnglishStarAlphabet - [{*ᵘ}|{*ᶜ}]] | {*áeu}];
+# Both atomic outputs of au-fronting must reach diphthong leveling.
+define ContextSegments [[EnglishStarAlphabet - [{*ᵘ}|{*ᶜ}]] | {*aeu} | {*áeu}];
 define ContextSegmentRun ContextSegments*;
 define SentenceCtx(T) [
     [{*ᵘ}|{*ᶜ}|0]

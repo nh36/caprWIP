@@ -30,7 +30,11 @@ adds the later loss of the labial in ‘strainer’, without scoring the
 word or generalizing the earlier formation of its geminate.
 A West Saxon rule for stressed medial *e.i* contraction remains deferred.
 The ordinary programme still resumes
-at SC050. The [bounded pre-*u* adjudication](sound_changes/audits/sc123-adjudication.md)
+at SC050. Keep the [SC079 formulation audit](sound_changes/audits/sc079-formulation-history.md)
+at hand: distinguishing inherited consonantal *j* from syllabic *i* at
+SC050 may clarify which inputs reach the later deletion, but does not
+by itself settle SC079's conditioning or chronology.
+The [bounded pre-*u* adjudication](sound_changes/audits/sc123-adjudication.md)
 addresses medial *kw* only. The separate [early labial-stem adjudication](sound_changes/audits/sc125-adjudication.md)
 adopts the independently supported short open loss, stranded-final
 vocalization and short nucleus incorporation. The Vespasian ‘tree’ plural

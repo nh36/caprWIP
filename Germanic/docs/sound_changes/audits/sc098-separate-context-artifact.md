@@ -62,9 +62,11 @@ endpoint or checkpoint exports as intermediate artifacts. Ordinary
 scientific refresh uses the previous build path and does not ask for an
 optional recipe, compile an optional network, or validate its receipt.
 Thus it has no additional Foma work. The optional binary is lazily loaded
-only for an explicitly nonfinal internal request. Editor text can include
-its own export; that costs an additional composition when the text is run,
-not at scientific refresh or ordinary native lookup.
+only for an explicitly nonfinal internal request. In the integrated editor,
+**Include nonfinal FST on load** is off by default. Opted-in text includes
+its own export whether or not a sidecar has been provisioned. Running that
+text costs one additional composition, not at scientific refresh or ordinary
+native lookup.
 
 Median fresh `flookup` child CPU seconds (three trials each):
 
@@ -96,6 +98,13 @@ digests:
 
 - A: `97ec74c0f61746785f325ae5d95051ef67b7ba65e463b18d8db4f00d6757cbff`
 - B2: `6be335918d48a25dae2b66db4904e41832fa686ac413dc04aac3fb8dde37ce3c`
+
+These are the independently reviewed digests **before** the `*aeu`
+transport repair. The integrated artifacts are checked for complete pair
+preservation on those old domains, not equality of their enlarged domains.
+Run `python3 tools/check_nonfinal_application.py --editor` in the provisioned
+backend for live route, forward/inverse, and editor-loading controls. Omit
+`--editor` to reuse the binaries without another Foma compilation.
 
 Use `flookup -i` for raw forward lookup and `flookup` for raw inverse.
 The focused context tests use mocks only; no compile, sweep or extra

@@ -1,6 +1,7 @@
 """Optional Old English application export; not a scientific build input."""
 
 import hashlib
+import re
 
 from capr_runtime import layout
 from executable_facts import parse_defines
@@ -14,12 +15,25 @@ def definition(model):
     source = layout().germanic_fst
     text = source.read_text(encoding="utf-8")
     order = model_orders([stage.foma_identifier for stage in parse_stages(source)])[model]
-    foot = order.index("OEStressFootContext")
-    hvd = order.index("OEHighVowelApocope")
-    body = parse_defines(text)[order[hvd]].body
-    edge = "[.#. | OEAnyConsonant"
-    if foot >= hvd or body.count(edge) != 1:
-        raise ValueError("Expected the nonfinal release before the SC063 final alternative")
+    relocation, seam, apocope = ("PWGmcUnstressedWordFinalIApocope",
+                                 "OEStressFootContext", "OEHighVowelApocope")
+    if any(order.count(stage) != 1 for stage in (relocation, seam, apocope)):
+        raise ValueError("Nonfinal export requires unique SC098, foot seam and SC063 stages")
+    foot, hvd = order.index(seam), order.index(apocope)
+    facts = parse_defines(text)
+    if any(stage not in facts for stage in (relocation, seam, apocope)):
+        raise ValueError("Nonfinal export requires defined SC098, foot seam and SC063 stages")
+    if (not order.index(relocation) < foot < hvd
+            or re.sub(r"\s+", "", facts[seam].body)
+            != "SentenceCtx([[0:{*ᶠ}OEPretonicInput]|[EnglishStarAlphabet*-OEPretonicInput]])"
+            or not re.search(r"\{\*ᶜ\}:0\s+\[EnglishStarAlphabet - \{\*ᶜ\}\]\*\s+0:\{\*ᶜ\}",
+                             facts[relocation].body)):
+        raise ValueError("Nonfinal export requires SC098 marker relocation before the pretonic foot seam")
+    body = facts[apocope].body
+    medial, count = re.subn(r"(?<=HvdLaterGroup\*)\s+_\s+\[\s*\.#\.\s*\|\s*(?=OEAnyConsonant\b)",
+                           " _ [", body)
+    if count != 1:
+        raise ValueError("Nonfinal export requires the outer SC063 final-apocope alternative")
     marks = "|".join("{" + mark + "}" for mark in ANNOTATION_MARKS)
     stages = [
         "NFInput", *order[:foot], "NFRelease", *order[foot:hvd], "NFHvd", *order[hvd + 1:],
@@ -27,7 +41,7 @@ def definition(model):
     return text, {
         "NFInput": f"[{{{WEAK_NONFINAL_MARK}}} [?* - [?* [{marks}] ?*]]]",
         "NFRelease": "[[?* - [?* [{*ᶜ}|{*ᵘ}] ?*]] {*ᶜ}:0]",
-        "NFHvd": body.replace(edge, "[OEAnyConsonant"),
+        "NFHvd": medial,
         "CAPRNonfinal": " .o. ".join(stages),
     }
 

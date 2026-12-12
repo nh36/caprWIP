@@ -4468,7 +4468,9 @@ The proportions matter for what the rule is. This is the general Old English
 treatment of \emph{*au}, to which the resolution of \emph{*awj} contributes two
 further inputs; the history of *hīeġ* ‘hay’ and *strīeġan* ‘strew’ does not define it.
 
-The fronted \emph{*æu} has no independent life. It is taken up at once by the
+The literals in the two clauses are single symbols for the unaccented
+and accented fronted diphthong, not reconstructions of a three-part
+nucleus. Both pass through the intervening operations to
 [SC032 OEDiphthongLeveling](#rule-OEDiphthongLeveling), which lowers
 the offglide and delivers *ēa*.
 Ringe and Taylor give that order explicitly when they place the tensing and

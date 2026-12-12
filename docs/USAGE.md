@@ -59,10 +59,11 @@ Supply the segmental protoform without any context marker. Missing or stale
 optional binaries produce a 503 only when the internal model is asked to
 evaluate nonfinal context.
 
-The Germanic FST editor loads the extra export when the selected model's
-sidecar is provisioned. An API caller can explicitly request it with
-`"nonfinal": true` in `/get-transducers`, or request ordinary text with
-`"nonfinal": false`. Editor text containing the export builds it when run.
+In the Germanic FST editor, select **Include nonfinal FST on load** before
+clicking **Load**, or send `"nonfinal": true` to `/get-transducers`.
+The default editor text never includes the optional export, even when a
+sidecar is provisioned. The editor compiles its own export when the text is
+run; it does not need a provisioned sidecar.
 For native `flookup` against the optional binary, the upper tape takes one
 leading `ᶜ` (e.g. `ᶜízwiz`); the application adds it from metadata and
 removes it from inverses. The example result `īei` is a prediction, not an

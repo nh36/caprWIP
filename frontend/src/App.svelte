@@ -44,6 +44,7 @@ let loaded: CognateApp = window.localStorage.getItem('boards') == null ? {
 // Set hasLoaded to true while we are just testing for POC.
 let hasLoaded = false;
 let germanicModel = "A";
+let includeNonfinal = false;
 
 // Status info for the top bar.
 let statusMessage = "Board loaded."
@@ -153,10 +154,15 @@ const handleRefish = async () => {
 								},
 								body: JSON.stringify({
 										name: `${selectedDataPath.value.split("-")[0]}.txt`,
-										model
+										model,
+										nonfinal: isGermanic && includeNonfinal
 								})
 						})
-								.then((res => res.json()))
+								.then(async res => {
+									const data = await res.json();
+									if (!res.ok) throw new Error(data.message);
+									return data;
+								})
 							.then((data: any) => {
 									// If we have our data, we should have loaded correctly.
 									console.log("Successfully loaded existing transducer.")
@@ -167,6 +173,8 @@ const handleRefish = async () => {
 									// If we have an error, we've got some issues.
 									console.log("Error encountered while loading existing transducer:")
 									console.error(e);
+									statusError = true;
+									statusMessage = e.message;
 							})
 			}
 }
@@ -311,6 +319,12 @@ $: if (files) {
 						<option value="B2">B2 (Dahl–Hogg–Fulk)</option>
 					</select>
 				</label>
+				{#if !showCognateInterface}
+					<label>
+						<input type="checkbox" bind:checked={includeNonfinal} />
+						Include nonfinal FST on load
+					</label>
+				{/if}
 			{/if}
 			<button on:click={() => {showCognateInterface = !showCognateInterface}}>{showCognateInterface ? "Show FST Editor" : "Show Cognate Editor"}</button>
 	</div>
